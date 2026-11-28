@@ -96,7 +96,9 @@ The level prompt offers the highest existing party level as a starting suggestio
 
 A PC starts with `type: Creature`, `subtype: PC`, and `status: Active`. The PC uses a single `campaign` property instead of an NPC's `campaigns` list. It includes player, race, class, level, background, personality, and relationship information.
 
-PCs use this status order on the dashboard: **Active → Unknown → Missing → Departed → Retired → Presumed Dead → Dead**. Names are alphabetized within a status group. Use these standard statuses to keep the display predictable.
+PCs use this status order on the dashboard: **Active → Away → Unknown → Missing → Departed → Retired → Presumed Dead → Dead → Player Departed**. Names are alphabetized within a status group. Use these standard statuses to keep the display predictable.
+
+Use **Away** when a character is still a party member but is temporarily absent or adventuring separately (for example, on a sidequest). Return them to **Active** when they rejoin. Use **Missing** when their whereabouts are unknown, **Departed** when the character has left the party, and **Player Departed** when the player has left the campaign. Update `statusAsOf` to the journal that supports a status change.
 
 **Do not use New Person for a PC**, and do not use New Party Member for an NPC. Their notes have different destinations, metadata, and dashboard behaviors.
 

@@ -161,7 +161,7 @@ The **People → The Party** section has a separate **New Party Member** button.
 
 **Expected result:** A party note (`type: Creature`, `subtype: PC`) in the campaign rather than the world's NPC directory.
 
-The Party table orders characters by status: **Active → Unknown → Missing → Departed → Retired → Presumed Dead → Dead**, alphabetically within each group. Statuses outside these values appear after the standard statuses, making them easier to spot and normalize.
+The Party table orders characters by status: **Active → Away → Unknown → Missing → Departed → Retired → Presumed Dead → Dead → Player Departed**, alphabetically within each group. Statuses outside these values appear after the standard statuses, making them easier to spot and normalize.
 
 ### Character Reference
 
