@@ -6,15 +6,16 @@ tags: []
 campaigns:
 - Sands of Desolation
 locationType: Site/Monument
-status: Unknown
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]]"
-attitude: Unknown
-parentLocation: null
+status: Active
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]]'
+attitude: Mixed
+parentLocation: "[[Foo Fighters]]"
 map: null
 location: null
-mapmarker: null
+mapmarker: Landmark
 aliases: []
 image: null
+summary: A riddle-gated dungeon with selectable environments, guided by the Curator; the core objective remains in progress.
 ---
 # Infinite Mausoleum
 
@@ -64,7 +65,7 @@ image: null
 
 ## Description
 
-The **Infinite Mausoleum** is a large, imposing structure whose entrance is marked by enormous iron-and-wood doors bearing a word riddle. A small market of traders and enchanters operates outside. In [[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] the party reaches the site after stopping in a nearby town; the particular geography, builders, and connection to rumored northern mausoleums remain unknown.
+The **Infinite Mausoleum** is a large, imposing structure whose entrance is marked by enormous iron-and-wood doors bearing a word riddle. A small market of traders and enchanters operates outside. In [[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] the party reaches the site after stopping in a nearby town; the site lies within [[Worlds/Astodan/Places/Foo Fighters|Foo Fighters]] territory, although its precise position, builders, and connection to rumored northern mausoleums remain unknown.
 
 ## Notable Locations
 ```dataviewjs
@@ -670,9 +671,15 @@ if (results.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** The company reaches the entrance and studies the riddle. The surviving audio stops before the answer, but Zach's independent notes say [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]] and [[Campaigns/Sands of Desolation/The Party/Mirage|Mirage]] solve it and the party enters. A subsequent orb-to-map event is uncertain. No interior exploration from Session 29 is imported into this entry.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Infinidungeon Explorers|Infinidungeon Explorers]] (Session 29):** Owlbear changed the orb, altering the landscape and dungeon selection; the party fought a Dracohydra.
+- **[[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...|A Fucking Hydra of all Things...]] (Session 30):** Defeated the Dracohydra and encountered the genuine Deck of Many Things.
+- **[[Campaigns/Sands of Desolation/Session Journal/We Be Fishing|We Be Fishing]] (Session 31):** Accidentally selected an ocean room, constructed a boat, fought an Aboleth and reached an island where the Curator waited. A bean raised a pyramid.
+- **[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]] (Session 32):** The Curator directed the party to secure and free the core; completing rooms shortened the distance. In a ruined elven city, Mirage reduced his apparent corruption and he rebooted.
+
 ## Additional Details
 
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > Keep player-only information separate from what the party knows.
 > Link the original OOC source note here when applicable.
+> Retrospective clarification (November 27, 2026): the exact historical timing of revelations about the Mausoleum’s purpose remains uncertain; see the [[Reconstruction/Phase 3/SOD_Phase3_Batch10_Clarification_Ledger|restricted reconstruction ledger]]. The first-room meeting with the Curator is confirmed but not dated to a specific session.

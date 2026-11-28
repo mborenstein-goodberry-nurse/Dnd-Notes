@@ -18,14 +18,14 @@ class: '[[Wizard]]'
 subclass: '[[School of Necromancy]]'
 level: 9
 home: null
-location: '[[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]'
+location: '[[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]'
 affiliations: []
 relations:
 - person: "[[Worlds/Astodan/People/Ursula|Ursula]]"
-  type: "Husband; Ursula was killed in Cinderfang's lair"
+  type: "Wife; killed in Cinderfang's lair"
   certainty: "Confirmed (Jonks testimony)"
 - person: "[[Worlds/Astodan/People/Cinderfang|Cinderfang]]"
-  type: "Former enslaved servant; master killed Ursula"
+  type: "Former enslaving master; killed Ursula"
   certainty: "Confirmed (Session 22)"
 - person: "[[Worlds/Astodan/People/Jonks Jr|Jonks Jr.]]"
   type: "Creator/former master and continuing loyal companion"
@@ -39,11 +39,11 @@ image: null
 >
 > **Race:** `=this.race`
 >
-> **Class:** `=this.class`
+> **Class:** `=this.class` (`=this.subclass`)
 >
 > **Level:** `VIEW[{level}]`
 >
-> **Status:** `INPUT[inlineSelect(option(Active), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
+> **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
 >
 > **Home:** `=this.home`
 >
@@ -302,6 +302,9 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]]:** Recognized [[Worlds/Astodan/People/Cinderfang|Cinderfang]]'s former lair and remembered his wife [[Worlds/Astodan/People/Ursula|Ursula]]'s death. Drew on his necromancer master's knowledge to help bypass the gate, nearly fell onto the exposed hemisphere, and attacked Cinderfang after finding him imprisoned. The dragon survived and was later freed.
 - **[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]:** Investigated [[Worlds/Astodan/People/Luz|Luz]], identified her as a visibly manifested whole soul, and gave her a temporary name. Cast *[[The Wanderer's Guide to the Multiverse/Spells/Summon Greater Demon|Summon Greater Demon]]* and was reunited with [[Worlds/Astodan/People/Jonks Jr|Jonks Jr.]], whom Wiley identified as the same former companion. JJ remained loyal and apparently drew fiends away. Jonks gained a level of exhaustion; future summoning mechanics are unconfirmed.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...|A Fucking Hydra of all Things...]] (Session 30):** Deceived by Evil Noisy Owlbear, attacked the original, and was swallowed by Mirage. Drew Vizier, Void, Knight, Rogue and Key from the genuine deck; actual effects pending Wiley’s notebook.
+- **[[Campaigns/Sands of Desolation/Session Journal/We Be Fishing|We Be Fishing]] (Session 31):** Participated in the voyage and fought the Mummy Lord. Jonks Jr. attempted to rescue him from the water.
 
 ## Additional Details
 

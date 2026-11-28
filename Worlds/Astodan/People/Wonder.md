@@ -24,7 +24,7 @@ relations:
   certainty: "Wonder testimony (Session 27)"
 aliases:
   - Luz
-summary: "Warrick's wife, missing since before Session 19; her luminous disembodied self was called Luz until she reunited with her body in Session 27."
+summary: "Warrick's wife; her luminous disembodied self was called Luz until she regained her body in Session 27 and reunited with Warrick after leaving the Caldera."
 portrait: null
 tags: []
 ---
@@ -304,7 +304,7 @@ Her subsequent fate and the sword's whereabouts are not established at the openi
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]] (Session 23; identity still unknown):** The party frees a luminous figure from a Caldera obelisk. They do not yet know that this is Wonder.
 - **[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]] (Session 24):** The disembodied woman is temporarily named [[Worlds/Astodan/People/Luz|Luz]] by Jonks; she has incomplete memories and is perceived as a manifest soul. Her real identity is still unknown to the party.
-- **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27 — identity established):** When Isabelle uses the chamber's **release** control, the luminous figure merges into the suspended woman's body, which revives. She identifies herself as **Wonder**, [[Worlds/Astodan/People/Warrick|Warrick]]'s wife, and names [[Worlds/Astodan/People/Gideon|Gideon]] as her patron who helped try to restore her body. The group later escapes the Caldera with her. The precise separation/imprisonment mechanism remains unexplained.
+- **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27 — identity established):** When Isabelle uses the chamber's **release** control, the luminous figure merges into the suspended woman's body, which revives. She identifies herself as **Wonder**, [[Worlds/Astodan/People/Warrick|Warrick]]'s wife, and names [[Worlds/Astodan/People/Gideon|Gideon]] as her patron who helped try to restore her body. The group later escapes the Caldera with her, and she reunites with [[Worlds/Astodan/People/Warrick|Warrick]]. The precise separation/imprisonment mechanism remains unexplained.
 
 ## Additional Details
 

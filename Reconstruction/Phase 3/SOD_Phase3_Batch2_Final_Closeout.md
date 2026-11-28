@@ -28,7 +28,7 @@ Source preservation: Keep Phase 2 recording ledgers and evidence crosswalk, orig
 - **[[Gideon]]:** `Presumed Dead` (user-approved), last personally confirmed in Session 5, not the Session 6 aftermath.
 - **[[The Fox]]:** `attitude: Unknown` as of Session 6. Earlier-campaign Waffles history, the Oath of the Crown tenets, and whether obedience can be compelled remain in collapsed OOC provenance; they are not shared SOD party knowledge.
 - **[[Duke Ingrail]]:** Death confirmed by the player; Arthur as killer and Billy disguise remain tentative recollections. [[Who Is Billy]] remains Unresolved.
-- **[[Xerac]] and [[Lunatir|Lunitari]]:** Related updates reviewed; correct spoken spelling **Lunitari**, with `Lunatir.md` retained temporarily for link continuity.
+- **[[Xerac]] and [[Lunitari|Lunitari]]:** Related updates reviewed; correct spoken spelling **Lunitari**, with `Lunatir.md` retained temporarily for link continuity.
 - **Party members:** Eight reviewed for Batch 2; last *confirmed* individual appearance for Cain and Krieg remains Session 4, and `startingLevel: 9` does not imply their present-day `level` field is 9.
 
 ### Places

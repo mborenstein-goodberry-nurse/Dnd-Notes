@@ -87,7 +87,7 @@ There is a large pane glass of Isabel, and large arches. No chandelier
 **[[Radiant]] does not do nearly as much as we hoped against [[Biara]]** 
 You will relisten to yourself at minute 37 
 [[Diane]] is [[charmed]], attacks [[Jimminey]] 
-[[Weary]] thinks it's still a dream by Lunatir. he casts [[Reverse Gravity]] on the entire room XD 
+[[Weary]] thinks it's still a dream by [[Worlds/Astodan/People/Lunitari|Lunitari]]. he casts [[Reverse Gravity]] on the entire room XD 
 The roof is **65 feet** high 
 Some of us hit the beam at **35 feet** 
 [[Weary]] then blows a hole in the roof and knocks our a bunch of paladins and [[Jimminey]] 

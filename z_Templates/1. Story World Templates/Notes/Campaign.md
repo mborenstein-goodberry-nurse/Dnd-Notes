@@ -419,10 +419,10 @@ const party = dv.pages(`"Campaigns/${current.campaign}/The Party"`)
     )
     .array()
     .sort((a, b) => {
-        // Match the eight standard Party Member statuses; Active first.
+        // Match the Party Member statuses; Active first, then temporarily Away.
         // Alphabetize character names within each status group.
         const statusOrder = [
-            "Active", "Unknown", "Missing", "Departed", "Retired",
+            "Active", "Away", "Unknown", "Missing", "Departed", "Retired",
             "Presumed Dead", "Dead", "Player Departed"
         ];
         const rank = (status) => {

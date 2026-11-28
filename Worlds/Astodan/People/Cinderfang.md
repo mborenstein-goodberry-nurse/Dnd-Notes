@@ -17,7 +17,7 @@ relations:
     type: Killed by the Sovereign before the party met him; skull used as a weapon
     certainty: Confirmed (party discovery and player clarification, Session 25)
   - person: "[[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]]"
-    type: Former enslaving master of Jonks
+    type: Former enslaved servant of Cinderfang
     certainty: Confirmed (Jonks testimony)
   - person: "[[Worlds/Astodan/People/Ursula|Ursula]]"
     type: Caused Ursula's death; intent disputed

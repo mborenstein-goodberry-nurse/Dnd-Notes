@@ -11,7 +11,7 @@ level: 9
 status: Active
 statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]]"
 home: null
-location: '[[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]'
+location: '[[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]'
 affiliations: []
 relations:
 - person: '[[Falatir]]'
@@ -34,7 +34,7 @@ tags: []
 >
 > **Level:** `VIEW[{level}]`
 >
-> **Status:** `INPUT[inlineSelect(option(Active), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
+> **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
 >
 > **Home:** `=this.home`
 >
@@ -304,6 +304,9 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]:** Rejoined the rest of the company near the Caldera rim and remained involved as they prepared to descend.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27):** Operates the Sovereign's control panel, releasing the suspended woman's body. An ornate case then yields a soul fragment that Isabelle reabsorbs. She feels more complete and remembers a possible earlier encounter with the Pirate King at a ball, but the timing and identity details remain unsettled; she does **not** tell the others these private impressions.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Infinidungeon Explorers|Infinidungeon Explorers]] (Session 29):** Rode her steed during the Dracohydra encounter and helped Owlbear investigate the magical seeds.
+- **[[Campaigns/Sands of Desolation/Session Journal/We Be Fishing|We Be Fishing]] (Session 31):** Found seven beans with Owlbear; retained the [[Campaigns/Sands of Desolation/Other/Bag of Beans|Bag of Beans]] after one was planted, leaving six on the recorded evidence.
 
 ## Additional Details
 

@@ -6,14 +6,14 @@ campaign: Sands of Desolation
 world: Astodan
 alignment: Unaligned
 rarity: Legendary
-summary: null
+summary: Genuine deck encountered in the Infinite Mausoleum in Session 30; recorded card draws and actual outcomes tracked separately.
 status: null
 tags: []
 attunement: false
 ---
 *`=this.summary`*
 
-### [[Deck of Many Things]]
+### [[The Wanderer's Guide to the Multiverse/Treasure/Deck of Many Things|Deck of Many Things]]
 
 **Type**: `INPUT[inlineSelect(option(Armor), option(Potion), option(Ring), option(Rod), option(Scroll), option(Staff), option(Wand), option(Weapon), option(Wondrous Item)):subtype]`
 **Rarity**: `INPUT[inlineSelect(option(Common), option(Uncommon), option(Rare), option(Very Rare), option(Legendary), option(Artifact)):rarity]`
@@ -150,3 +150,7 @@ You can grant the following additional magical properties to the cards of the De
 **Throne.** As an action, you can speak a command word while holding this card to gain advantage on Charisma (Intimidation or Persuasion) checks for 1 minute. In addition, for that duration, you can use this card to cast the [Command](http://dnd5e.wikidot.com/spell:Command) spell (save DC 17) as an action. Once this property is used, it can’t be used again until the next dawn.
 
 **Void.** As an action, you can brandish this card and attempt to banish up to three creatures you can see within 120 feet of yourself. If the target is from a different plane of existence than the plane you’re on, the target must succeed on a DC 17 Charisma saving throw or be banished, returning to that other plane. Once this property is used, it can’t be used again until the next dawn.
+
+## Campaign History & Knowledge
+
+- **[[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...|A Fucking Hydra of all Things...]]:** Genuine deck found on a pedestal, distinct from the [[Campaigns/Sands of Desolation/Other/Counterfeit Deck of Many Things|counterfeit deck]]. See the journal’s card table for all nine recorded draws and standard effects. Weary drew Throne, Jingles Star and Fates, Jonks Vizier, Void, Knight, Rogue and Key, and Mirage Balance. Mirage changed from Lawful Neutral to Chaotic Neutral. The chosen Star score, Jonks’s actual applied effects and weapon/fighter remain unknown; Wiley has the results in his notebook. A table exception is likely according to the player. Do not assume every recorded card took effect or identify the Rogue enemy. Current custody of deck not established.

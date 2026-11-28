@@ -16,7 +16,10 @@ location:
 home:
 origin:
 affiliations: []
-relations: []
+relations:
+- person: "[[Campaigns/Sands of Desolation/The Party/Falatir|Falatir]]"
+  type: "Private acquaintance; extent of sponsorship uncertain"
+  certainty: Confirmed private encounter; wider relationship uncertain
 portrait:
 ---
 # The Fox

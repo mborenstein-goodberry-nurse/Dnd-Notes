@@ -424,10 +424,10 @@ const party = dv.pages(`"Campaigns/${current.campaign}/The Party"`)
     )
     .array()
     .sort((a, b) => {
-        // Match the eight standard Party Member statuses; Active first.
+        // Match the Party Member statuses; Active first, then temporarily Away.
         // Alphabetize character names within each status group.
         const statusOrder = [
-            "Active", "Unknown", "Missing", "Departed", "Retired",
+            "Active", "Away", "Unknown", "Missing", "Departed", "Retired",
             "Presumed Dead", "Dead", "Player Departed"
         ];
         const rank = (status) => {
@@ -574,7 +574,29 @@ if (party.length) {
         row.insertCell().appendChild(characterCell(p));
         appendValue(row.insertCell(), p.player, p.file.path);
         appendValue(row.insertCell(), p.race, p.file.path);
-        appendValue(row.insertCell(), p.class, p.file.path);
+        const classCell = row.insertCell();
+        const classes = isArrayValue(p.class) ? Array.from(p.class) : [p.class];
+        const subclasses = isArrayValue(p.subclass) ? Array.from(p.subclass) : [p.subclass];
+        if (!classes.some(hasContent)) {
+            appendValue(classCell, p.subclass, p.file.path);
+        } else if (classes.length === subclasses.length) {
+            classes.forEach((value, i) => {
+                if (i) classCell.appendChild(document.createTextNode("; "));
+                appendValue(classCell, value, p.file.path);
+                if (hasContent(subclasses[i])) {
+                    classCell.appendChild(document.createTextNode(" ("));
+                    appendValue(classCell, subclasses[i], p.file.path);
+                    classCell.appendChild(document.createTextNode(")"));
+                }
+            });
+        } else {
+            appendValue(classCell, p.class, p.file.path);
+            if (hasContent(p.subclass)) {
+                classCell.appendChild(document.createTextNode(" ("));
+                appendValue(classCell, p.subclass, p.file.path);
+                classCell.appendChild(document.createTextNode(")"));
+            }
+        }
         appendValue(row.insertCell(), p.level, p.file.path);
         appendValue(row.insertCell(), p.status ?? "Unknown", p.file.path);
     }

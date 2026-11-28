@@ -14,7 +14,7 @@ origin: null
 affiliations: []
 relations:
 - person: "[[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]]"
-  type: "Wife"
+  type: "Husband"
   certainty: "Confirmed (Jonks testimony)"
 - person: "[[Worlds/Astodan/People/Cinderfang|Cinderfang]]"
   type: "Killed by Cinderfang; whether intentional is disputed"

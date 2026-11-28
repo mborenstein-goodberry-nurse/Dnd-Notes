@@ -13,7 +13,7 @@ startingLevel: 9
 status: Active
 statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]"
 home: '[[Tangambalanga]]'
-location: '[[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]'
+location: '[[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]'
 affiliations: []
 relations:
 - person: '[[Worlds/Astodan/People/Ernon Quest|Ernon Quest]]'
@@ -34,9 +34,12 @@ relations:
 - person: '[[Wonder]]'
   type: Sister-in-law
   certainty: Confirmed
-- person: '[[Lunatir]]'
+- person: '[[Lunitari]]'
   type: Private encounter after Wild Magic surge; patron influence not fully understood
   certainty: Confirmed
+- person: '[[Worlds/Astodan/People/Buster|Buster]]'
+  type: Has imp companion
+  certainty: Confirmed by player review (Session 31)
 aliases:
 - Weary Quest
 - Weary Consistently Chaotic Oddball Quest
@@ -51,11 +54,11 @@ tags: []
 >
 > **Race:** `=this.race`
 >
-> **Class:** `=this.class`
+> **Class:** `=this.class` (`=this.subclass`)
 >
 > **Level:** `VIEW[{level}]`
 >
-> **Status:** `INPUT[inlineSelect(option(Active), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
+> **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
 >
 > **Home:** `=this.home`
 >
@@ -344,10 +347,10 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 
 - **[[We Give a Celestial a Piss Kink|Session 4]] — The hidden towers:** Weary cast *[[The Wanderer's Guide to the Multiverse/Spells/Dispel Magic|Dispel Magic]]* to expose the concealed [[Tower of Icarus]]. The corrupted magical wellspring triggered a harmful Wild Magic surge that summoned a hostile [[The Wanderer's Guide to the Multiverse/Bestiary/Glabrezu|Glabrezu]]. Later, he attempted to join Arthur and Cain in their antics around the imprisoned idol, but [[Diane]] stopped him.
 - **[[A Second Session has Hit the Towers|Session 6]] — Hemisphere and escape:** After [[Thornwick]] recovered the hemisphere, Weary cast *[[The Wanderer's Guide to the Multiverse/Spells/Nystul's Magic Aura|Nystul's Magic Aura]]* to conceal its magical signature. He used *[[The Wanderer's Guide to the Multiverse/Spells/Vortex Warp|Vortex Warp]]* to move Diane across a gap and his [[The Wanderer's Guide to the Multiverse/Treasure/Astral Shard|Astral Shard]] to reposition himself. He then cast twinned *[[The Wanderer's Guide to the Multiverse/Spells/Polymorph|Polymorph]]* so that he and Diane could attempt to rescue their falling companions as giant owls. Later, his *[[The Wanderer's Guide to the Multiverse/Spells/Mordenkainen's Private Sanctum|Mordenkainen's Private Sanctum]]* triggered a neutral Wild Magic surge during the cave camp.
-- **Session 6 — Private encounter with [[Lunatir|Lunitari]]:** Weary experienced an apparent future life with an older Diane, then recognized that the scenario was false. The visitor revealed herself as Lunitari, associated with magic, illusions, knowledge and trickery, and said she had answered his magical call. Weary objected to her impersonation of his wife. The DM explained out of character that the earlier neutral surge had attracted a **neutral patron**; the exact ongoing obligations and effects were not disclosed. Weary did **not** share the encounter with the whole party at this checkpoint.
+- **Session 6 — Private encounter with [[Lunitari|Lunitari]]:** Weary experienced an apparent future life with an older Diane, then recognized that the scenario was false. The visitor revealed herself as Lunitari, associated with magic, illusions, knowledge and trickery, and said she had answered his magical call. Weary objected to her impersonation of his wife. The DM explained out of character that the earlier neutral surge had attracted a **neutral patron**; the exact ongoing obligations and effects were not disclosed. Weary did **not** share the encounter with the whole party at this checkpoint.
 
 > [!warning]- ✧ Reconstruction provenance (OOC)
-> Lunitari's name was explicitly spelled out in B10; her existing file is still `Lunatir.md`. The patron outcome is OOC mechanical context rather than a publicly known party revelation. No additional spells, subclass abilities, or permanent new character powers have been inferred. Evidence: B06–B07, B09–B10 and the approved journals.
+> Lunitari's name was explicitly spelled out in recording segment B10 (Session 6); the canonical filename is `Lunitari.md`. The patron outcome is OOC mechanical context rather than a publicly known party revelation. No additional spells, subclass abilities, or permanent new character powers have been inferred. Evidence: B06–B07, B09–B10 and the approved journals.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/We find Thornwick's Son|Session 13]]:** Created temporary leather treads for the caravan using [[The Wanderer's Guide to the Multiverse/Spells/Creation|Creation]] in the Wastes. His Wild Magic began behaving more unpredictably near the necrotic spire.
 - **[[Campaigns/Sands of Desolation/Session Journal/Blueberry Weary|Session 14]]:** A Wild Magic surge inflated him into a round ball. His normal purple coloration inspired the table's **"blueberry"** nickname.
@@ -365,6 +368,11 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 - **[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]]:** While holding [[Campaigns/Sands of Desolation/Other/Havoc's Sword|Hero's Bane]], privately met [[Worlds/Astodan/People/Havoc|Havoc]], who displayed the missing slice of Weary's soul and proposed release terms: additional soul fragments or killing the Sovereign. No return of the fragment was documented in this encounter.
 - **[[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]]:** After [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] took Hero's Bane and vanished during a witnessed exchange, Havoc manifested before the party and Weary's missing soul fragment was **restored**. The precise bargain and Grayson's fate remain unknown.
 - **[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]:** Confirmed he possessed his whole soul again, though some of the earlier red coloration remained. Used *[[The Wanderer's Guide to the Multiverse/Spells/Invisibility|Invisibility]]* on [[Worlds/Astodan/People/Luz|Luz]] during the crater-rim approach; her glow still marked the ground.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27):** Witnessed [[Worlds/Astodan/People/Wonder|Wonder]] regain her body in the Sovereign's chamber. After leaving the Caldera, she reunited with his brother [[Worlds/Astodan/People/Warrick|Warrick]].
+- **[[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...|A Fucking Hydra of all Things...]] (Session 30):** Drew Throne from the genuine [[Campaigns/Sands of Desolation/Other/Deck of Many Things|Deck of Many Things]]. Standard effect grants a claim to a monster-held keep and enhanced Persuasion; location and possession not established.
+- **[[Campaigns/Sands of Desolation/Session Journal/We Be Fishing|We Be Fishing]] (Session 31):** Killed the [[The Wanderer's Guide to the Multiverse/Bestiary/Aboleth|Aboleth]] with Scorching Ray after lifting it into the air; acquired [[Worlds/Astodan/People/Buster|Buster]] through a Wild Magic surge.
+- **[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]] (Session 32):** Received a second chance from [[Worlds/Astodan/People/Lunitari|Lunitari]]: take devotion seriously, cultivate magic and show her his best spell next meeting.
 
 ## Additional Details
 

@@ -6,9 +6,9 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Unknown
-statusAsOf: null
-attitude: Unknown
-location: null
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]]'
+attitude: Helpful
+location: '[[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]'
 home: null
 origin: null
 affiliations: []
@@ -32,7 +32,7 @@ relations:
   type: Patron of; Narci identifies as servant
   certainty: Confirmed (Session 19)
 aliases: []
-summary: Divine figure whom Narci named as her patron and master; not encountered directly by the party through Session 21.
+summary: Creator deity named by Narci; appeared to Noisy Owlbear as a green-armored knight in the Infinite Mausoleum.
 portrait: null
 tags: []
 ---
@@ -72,7 +72,7 @@ tags: []
 
 Vigor is the **divine figure Narci invoked as her patron** during the party's Session 19 visit to her grove. She described herself as his faithful servant and said she needed to consult him before providing certain further assistance. **Vigor did not appear or speak to the party** in the surviving Session 19–21 evidence.
 
-No witnessed physical form, voice, temperament, location, or direct intervention can be described from the party's current historical knowledge. His wider place in Astodan's pantheon is documented separately under **Out-of-Character Knowledge**, rather than presented as something the party learned by meeting Narci.
+Through Session 21 no direct appearance was established. In Session 32, he appeared to Owlbear in green armor and a bull helm. His wider place in Astodan's pantheon is documented separately under **Out-of-Character Knowledge**, rather than presented as something the party learned by meeting Narci.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -306,6 +306,8 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Travel & Lore for Weary|Travel & Lore for Weary]] (Session 19 — mentioned, not encountered):** [[Worlds/Astodan/People/Narci|Narci]] identified herself as Vigor's faithful servant and said she would consult him about further help for the travelers. The party received guidance from Narci, **not a direct audience with Vigor**. No direct contact with him is established through Session 21.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]] (Session 32):** Appeared to Owlbear in green armor and a bull helm. The Blessing of Heroism was associated with his appearance; its mechanics are not recalled.
+
 ## Additional Details
 
 **Historical knowledge boundary:** Through Session 21, the party knows Vigor by name because [[Worlds/Astodan/People/Narci|Narci]] declared herself his servant in Session 19. There is **no direct appearance** or evidence that the party understood Vigor's wider status.
@@ -315,7 +317,7 @@ if (mysteries.length) {
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Retrospective setting knowledge, not established to the Sands party through Session 21.*
 >
-> **Creator deity:** Vigor is one of the Five ([[Worlds/Astodan/People/Guile|Guile]], [[Worlds/Astodan/People/Dread|Dread]], [[Worlds/Astodan/People/Hostility|Hostility]], [[Worlds/Astodan/People/Vigor|Vigor]], and [[Worlds/Astodan/People/Purity|Purity]]). Wiley confirmed that these gods embody concepts connected to their names, rather than fixed moral alignment categories (04:01-04:45). Vigor is male by corrected player testimony; no physical form or full domain explanation is recorded.
+> **Creator deity:** Vigor is one of the Five ([[Worlds/Astodan/People/Guile|Guile]], [[Worlds/Astodan/People/Dread|Dread]], [[Worlds/Astodan/People/Hostility|Hostility]], [[Worlds/Astodan/People/Vigor|Vigor]], and [[Worlds/Astodan/People/Purity|Purity]]). Wiley confirmed that these gods embody concepts connected to their names, rather than fixed moral alignment categories (04:01-04:45). Vigor is male by corrected player testimony; no physical form was recorded in that interview; the Session 32 appearance is documented above. A full domain explanation is not established.
 >
 > **Chosen:** [[Worlds/Astodan/People/Narci|Narci]], the blind female monk and shaman encountered in Session 19, is **Vigor's Chosen**, confirmed by the player after checking earlier-campaign knowledge. This identity was not established in-character in Session 19.
 >

@@ -150,7 +150,7 @@ The bone golem's dreadful laughter **frightened two characters** whose identitie
 >
 > **Earlier campaign connection:** The player recalls Diane and Weary encountering similar augmented undead en route to **[[Worlds/Astodan/Places/Resurgence|Resurgence]]** during an earlier Astodan campaign, possibly the first. This clarifies what the original session's reference to earlier foes likely meant, but does **not** establish the enemies' origin or a connection to the spires.
 >
-> **Wild Magic / magic rules:** Weary's Creation does **not** trigger a confirmed surge. Players discuss possible outcomes from a Wild Magic table (including extraordinary effects), but those effects are **not rolled into existence**. Jokes about natural ones and [[Worlds/Astodan/People/Lunatir|Lunatir]] do not establish divine intervention. The strain on Diane's magic is environmental and is **not proven to be a permanent restriction**.
+> **Wild Magic / magic rules:** Weary's Creation does **not** trigger a confirmed surge. Players discuss possible outcomes from a Wild Magic table (including extraordinary effects), but those effects are **not rolled into existence**. Jokes about natural ones and [[Worlds/Astodan/People/Lunitari|Lunitari]] do not establish divine intervention. The strain on Diane's magic is environmental and is **not proven to be a permanent restriction**.
 >
 > **Combat boundary:** The surprise-round account is preserved without importing Session 14's “Arthur killed everything,” collection of two necrotic bones, arrival in New Phyrexia, or Pirate King material. Those are **subsequent-session events** pending the Session 14 review. Some detailed numbers and speaker/condition attributions are unreliable due to overlapping table conversation and transcription.
 

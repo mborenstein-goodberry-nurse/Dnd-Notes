@@ -4,8 +4,8 @@ subtype: PC
 date: 03-29-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Arthur Morgan, an adventurer from Sparrow traveling with the company in New Phyrexia.
-status: Active
+summary: Adventurer from Sparrow sharing a body with Damien and Soren; temporarily away on a sidequest while the company explores the Infinite Mausoleum.
+status: Away
 aliases:
 - Arthur
 - Arthur Morgan
@@ -14,14 +14,14 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Unaligned
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]"
+statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]]"
 player: Emily
 race: '[[Human]]'
 class: '[[Paladin]]'
 subclass: '[[Oath of Redemption]]'
 level: 9
 home: '[[Sparrow]]'
-location: '[[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]'
+location: '[[Worlds/Astodan/Places/Foo Fighters|Foo Fighters]]'
 affiliations: []
 relations:
 - person: "[[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]]"
@@ -39,11 +39,11 @@ image: null
 >
 > **Race:** `=this.race`
 >
-> **Class:** `=this.class`
+> **Class:** `=this.class` (`=this.subclass`)
 >
 > **Level:** `VIEW[{level}]`
 >
-> **Status:** `INPUT[inlineSelect(option(Active), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
+> **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
 >
 > **Home:** `=this.home`
 >
@@ -314,7 +314,7 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]:** Damien scouted the crater rim and identified the route to a structure and stairs leading down into the Caldera.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27):** The shared body is involved in the argument over joining the engine hemispheres. The transcript associates the most violent gauntlet retaliation with [[Campaigns/Sands of Desolation/Other/Soren|Soren]]; the player thinks that attribution likely, but the precise transitions among Arthur, Damien and Soren remain unclear. Do not assign all acts to Arthur as an individual.
-- **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** Emily temporarily plays [[Campaigns/Sands of Desolation/The Party/Mirage|Mirage]] instead, while the Arthur/Damien/Soren body takes a break. **This is a player-character switch, not evidence of permanent departure, injury or death.**
+- **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** Emily temporarily plays [[Campaigns/Sands of Desolation/The Party/Mirage|Mirage]] instead, while the Arthur/Damien/Soren body takes a break. The shared body temporarily leaves the main company on a sidequest, as confirmed by the campaign note-taker during Batch 10. **Away** indicates temporary separation, not permanent departure, injury or death. The precise sidequest destination and activities are not established.
 
 ## Additional Details
 

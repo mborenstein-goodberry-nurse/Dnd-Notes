@@ -5,19 +5,19 @@ date: 03-29-2026
 campaign: Sands of Desolation
 world: Astodan
 summary: Exiled fairy king seeking his son; he attributes his ruined kingdom and skull curse to Baba Eris Whitewood.
-status: Active
+status: Away
 aliases:
 - Thornwick Nightshade
 tags: []
 attitude: Helpful
 alignment: Chaotic Good
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]"
+statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]]"
 player: Dalton
 race: '[[Fairy]]'
 class: '[[Fighter]]'
 level: 9
 home: '[[Feywild]]'
-location: '[[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]'
+location: '[[Worlds/Astodan/Places/Foo Fighters|Foo Fighters]]'
 affiliations: []
 relations:
 - person: '[[Worlds/Astodan/People/Baba Eris Whitewood]]'
@@ -36,7 +36,7 @@ image: null
 >
 > **Level:** `VIEW[{level}]`
 >
-> **Status:** `INPUT[inlineSelect(option(Active), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
+> **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
 >
 > **Home:** `=this.home`
 >
@@ -313,6 +313,8 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]]:** Accompanied the party toward Cinderfang and the Caldera. During the handling of the hemisphere at the fiendish gate, another companion's stumble nearly pulled him onto its dangerous exposed side.
 - **[[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]]:** Joined the group investigating the lightning-wreathed obelisk and was later reported flying around the Caldera while enormously enlarged. The spell or ability involved is not firmly established.
 - **[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]:** Rejoined the others at the crater rim and continued toward the descent into the Caldera.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** Temporarily steps away from the main company on a sidequest while the others enter the Infinite Mausoleum. Dalton plays [[Campaigns/Sands of Desolation/The Party/Jingles|Jingles]] during the separation. The precise destination and activities are not established. Status: **Away**.
 
 ## Additional Details
 

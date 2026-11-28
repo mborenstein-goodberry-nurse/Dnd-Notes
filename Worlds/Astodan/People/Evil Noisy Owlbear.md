@@ -1,28 +1,29 @@
 ---
 type: Creature
 subtype: NPC
-date: 04-30-2026
+date: 11-27-2026
 world: Astodan
-status: Alive
-attitude: Mixed
-alignment: Chaotic Good
-aliases: [Lunitari, Lunatari]
-tags: []
-summary: Goddess of magic and illusions who answered Weary’s wild magic as a neutral patron.
 campaigns:
 - Sands of Desolation
-statusAsOf: "[[A Second Session has Hit the Towers]]"
-location: null
+status: Unknown
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...|A Fucking Hydra of all Things...]]'
+attitude: Hostile
+location: '[[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]'
 home: null
 origin: null
 affiliations: []
 relations:
-- person: "[[Weary]]"
-  type: "Appeared privately following his wild-magic surge"
-  certainty: Confirmed
+- person: '[[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]]'
+  type: Hostile counterpart of
+  certainty: DM confirmed origin (Session 29)
+aliases:
+- Evil Owlbear
+- EOB
+summary: Hostile counterpart of Noisy Owlbear created by a bad Wild Magic surge.
 portrait: null
+tags: []
 ---
-# Lunitari
+# Evil Noisy Owlbear
 
 > [!fas-infobox|right] ✧ NPC Overview
 > ```dataviewjs
@@ -56,9 +57,7 @@ portrait: null
 
 ## Description
 
-
-
-**Lunitari** (spelled **L-U-N-I-T-A-R-I aloud by the DM** in Session 6) identified herself as a goddess associated with magic, illusions, knowledge, and trickery. She first appeared to [[Weary]] through a personalized vision, presenting herself as an older Diane before revealing a tall woman in red robes with gold-orange trim. Weary disliked her using Diane's face. A neutral wild-magic surge gave Weary the **influence of a neutral patron**, not proof of a long-standing worship relationship.
+A hostile counterpart of [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]]. Wiley confirms its origin in a bad Wild Magic surge and a successful deception of Jonks. Whether it is independent, and where it went, remain unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -162,7 +161,6 @@ const current = dv.current();
 const quests = dv.pages('"Campaigns"')
     .where(q =>
         q.type === "Quest" &&
-        String(q.status ?? "").trim().toLowerCase() !== "undiscovered" &&
         q.world === current.world
     );
 
@@ -291,13 +289,10 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-
-
-- **Session 6:** Contacted Weary after his Private Sanctum wild-magic surge during a protected camp. Explained her playful illusion, then departed. The experience was private and Weary did not tell the whole party.
-- **Name provenance:** Original note filename `Lunatir` is retained to avoid breaking old links. The DM spelled the name **Lunitari** in B10; a future Obsidian rename can align the filename when reviewed.
+- **[[Campaigns/Sands of Desolation/Session Journal/Infinidungeon Explorers|Infinidungeon Explorers]] (Session 29):** Appears following a bad Wild Magic surge after Owlbear snorts an unidentified substance.
+- **[[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...|A Fucking Hydra of all Things...]] (Session 30):** Deceives Jonks into believing the original Owlbear is evil; player tentatively recalls the double fleeing, but destination is unknown.
 
 ## Additional Details
 
-
-> [!warning]- ✧ Out-of-Character Knowledge
-> *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
+> [!warning]- Reconstruction provenance
+> Zach’s contemporaneous notes and November 27, 2026 player/DM clarification. Later outcomes and unobserved mechanics are not established here.

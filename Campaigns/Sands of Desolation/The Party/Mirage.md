@@ -12,13 +12,14 @@ level:
 status: Active
 statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]]"
 home:
-location: "[[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]"
+location: '[[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]'
 affiliations: []
 relations: []
 aliases: []
 summary: "Small, one-eyed soul-bound metallic PC introduced near the Infinite Mausoleum in Session 28; played by Emily."
 image:
 tags: []
+alignment: Chaotic Neutral
 ---
 # Mirage
 
@@ -31,7 +32,7 @@ tags: []
 >
 > **Level:** `VIEW[{level}]`
 >
-> **Status:** `INPUT[inlineSelect(option(Active), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
+> **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
 >
 > **Home:** `=this.home`
 >
@@ -281,7 +282,13 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** Introduced at the magic shop, asks to accompany the company to the mausoleum, is temporarily nicknamed **Dan** by a Ring of Spelling alteration of Banishment (not a lasting name or identity change), and helps solve the entrance puzzle according to Zach's notes.
 
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Infinidungeon Explorers|Infinidungeon Explorers]] (Session 29):** Severed heads of the Dracohydra.
+- **[[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...|A Fucking Hydra of all Things...]] (Session 30):** Intervened in the conflict with Jonks, swallowed him (possibly an ability), and drew Balance, changing from Lawful Neutral to Chaotic Neutral.
+- **[[Campaigns/Sands of Desolation/Session Journal/We Be Fishing|We Be Fishing]] (Session 31):** Fought the Aboleth and killed the Mummy Lord with Sneak Attack.
+- **[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]] (Session 32):** Questions arose about her connection to Modrons and a collective mind. Used Mending on the Curator, reducing apparent corruption and prompting a reboot.
+
 ## Additional Details
 
 > [!warning]- OOC / source boundaries
 > Confirmed PC played by Emily while temporarily stepping away from Arthur/Damien/Soren; **not** a replacement due to Arthur's death or retirement. Soul-binding is described in the recording but the underlying magical mechanics are unknown. First observed in [[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]].
+> Emily’s November 27, 2026 clarification: Mirage was not a Modron, but worked for them. The circumstances of separation and possible pursuit remain mysteries to the party; do not backdate this player-only fact.

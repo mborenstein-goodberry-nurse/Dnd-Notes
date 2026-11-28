@@ -12,7 +12,7 @@ level:
 status: Active
 statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]]"
 home:
-location: "[[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]"
+location: '[[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]'
 affiliations: []
 relations: []
 aliases: []
@@ -31,7 +31,7 @@ tags: []
 >
 > **Level:** `VIEW[{level}]`
 >
-> **Status:** `INPUT[inlineSelect(option(Active), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
+> **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
 >
 > **Home:** `=this.home`
 >
@@ -280,6 +280,10 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** Escapes from a tavern arrangement with the party's help, joins the mausoleum expedition, and uses [[The Wanderer's Guide to the Multiverse/Spells/Polymorph|Polymorph]] on [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]], transforming Owlbear into a baboon. The player recalls Jingles may have appeared earlier; this has not been located in the reconstructed history.
 
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Infinidungeon Explorers|Infinidungeon Explorers]] (Session 29):** Recognized something about the dungeon on an exceptional History check (information lost); summoned ten berserk warriors.
+- **[[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...|A Fucking Hydra of all Things...]] (Session 30):** Nearly choked on plant ooze; drew Star and Fates. Ability score selected and use of Fates unknown.
+- **[[Campaigns/Sands of Desolation/Session Journal/We Be Fishing|We Be Fishing]] (Session 31):** Experienced temporary-seeming Wild Magic effects including glow, wings and mermaid-like transformation; poisoned during the voyage, exact cause/duration unknown.
 
 ## Additional Details
 

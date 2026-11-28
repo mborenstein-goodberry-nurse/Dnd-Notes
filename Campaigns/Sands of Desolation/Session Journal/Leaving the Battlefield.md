@@ -10,7 +10,7 @@ fc-date:
   month: 0
   day: 0
 fc-category: Sessions
-summary: "In the Sovereign's chamber, Wonder regains her body and Isabelle recovers a soul fragment. The company secures both engine hemispheres, climbs out of the Caldera, meets the summoned centaur guide Nocturne, and survives a bitter dispute over joining the halves before making its way back to Foo Fighters territory."
+summary: "In the Sovereign's chamber, Wonder regains her body and Isabelle recovers a soul fragment. The company secures both engine hemispheres, climbs out of the Caldera, meets the summoned centaur guide Nocturne, and survives a bitter dispute over joining the halves before making its way back to Foo Fighters territory, where Wonder and Warrick reunite."
 tags: []
 gameDate: Unknown (historical date not verified)
 ---
@@ -48,6 +48,7 @@ gameDate: Unknown (historical date not verified)
 > > > > [!todo|green no-title no-icon]
 > > > > ### People & Encounters
 > > > > - **[[Worlds/Astodan/People/Wonder|Wonder]]** — restored to her physical body
+> > > > - [[Worlds/Astodan/People/Warrick|Warrick]]
 > > > > - **[[Worlds/Astodan/People/The Sovereign|The Sovereign]]** — corpse expelled into an opening beneath the throne
 > > > > - **[[Worlds/Astodan/People/Havoc|Havoc]]** — appears at the campsite; offers infernal disguises or uncertain teleportation
 > > > > - **Nocturne Stormclaw** <span class="new-tag">new</span> — centaur guide called by Wonder; spelling to verify
@@ -82,7 +83,7 @@ gameDate: Unknown (historical date not verified)
 > > - [[Worlds/Astodan/People/Havoc|Havoc]] appears and offers aid in crossing the Caldera. The conflict turns violent: [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] restrains combatants with magic; someone in [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] / [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] / [[Campaigns/Sands of Desolation/Other/Soren|Soren]]'s shared body retaliates; Jonks is knocked unconscious and then stabilized.
 > > ---
 > > **Over the mountains**
-> > - Following a full rest, the company bears a protective fiend-like disguise and follows Nocturne across the mountains. It returns to [[Worlds/Astodan/Places/Foo Fighters|Foo Fighters]] territory.
+> > - Following a full rest, the company bears a protective fiend-like disguise and follows Nocturne across the mountains. It returns to [[Worlds/Astodan/Places/Foo Fighters|Foo Fighters]] territory, and [[Worlds/Astodan/People/Wonder|Wonder]] reunites with [[Worlds/Astodan/People/Warrick|Warrick]].
 >
 > > [!footer]
 > > **Previous Session:** [[Campaigns/Sands of Desolation/Session Journal/Sovereign Fight Part 2|Sovereign Fight Part 2]]
@@ -129,7 +130,7 @@ The struggle continued despite the magical restraint. The recording associates *
 
 By morning the DM confirmed the group had received a long rest, its acute exhaustion had abated, and Jonks was conscious again. The party's disagreement was less easily resolved. [[Worlds/Astodan/People/Havoc|Havoc]]'s promised magic was visible as a reddish glow around the travelers; although they could not perceive themselves as fully transformed, the protection was understood to make them appear like fiends while escaping the Caldera. The half [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] had held was now with **[[Campaigns/Sands of Desolation/The Party/Weary|Weary]]**, and the half Diane had guarded had passed to the [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] / [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] / [[Campaigns/Sands of Desolation/Other/Soren|Soren]] shared body.
 
-The group set out with **Nocturne** guiding a route over the mountains rather than risking unreliable tunnels or the main entrance. They crossed ridges and descended toward greener land after a long, difficult trek. At last they emerged into **[[Worlds/Astodan/Places/Foo Fighters|Foo Fighters]] territory**, beyond the immediate reach of the Caldera. They had escaped the battlefield, but carried the divided engine and the unresolved effects of a bitter night with them.
+The group set out with **Nocturne** guiding a route over the mountains rather than risking unreliable tunnels or the main entrance. They crossed ridges and descended toward greener land after a long, difficult trek. At last they emerged into **[[Worlds/Astodan/Places/Foo Fighters|Foo Fighters]] territory**, beyond the immediate reach of the Caldera. They had escaped the battlefield, but carried the divided engine and the unresolved effects of a bitter night with them. After leaving the Caldera, [[Worlds/Astodan/People/Wonder|Wonder]] reunited with [[Worlds/Astodan/People/Warrick|Warrick]].
 
 ## ✧ Questions & Mysteries
 

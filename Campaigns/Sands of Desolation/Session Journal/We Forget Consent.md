@@ -121,7 +121,7 @@ The pubic in Goldsmare is in full support of [[Isabelle]]
 Zach feels lighter of mind, clearer, after a good religion check 
 
 ### [[Weary]]'s dream state
-[[Weary]] wakes in a dream state, and sees his god Lunatir in the cuck chair. 
+[[Weary]] wakes in a dream state, and sees his god [[Worlds/Astodan/People/Lunitari|Lunitari]] in the cuck chair. 
 She warns of the crossroads that shows the event coming in 2 days time. 
 Warns that certain words or actions can still ward off the event. 
 Summoning a member of the court, such as Joseph, the cleric with the stolen charm, could tip the scales in their favor. 

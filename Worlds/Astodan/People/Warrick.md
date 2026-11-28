@@ -6,7 +6,7 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Alive
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Into the Fiery Butthole|Into the Fiery Butthole]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]]'
 attitude: Unknown
 location: '[[Worlds/Astodan/Places/Foo Fighters|Foo Fighters]]'
 home: '[[Tangambalanga]]'
@@ -302,6 +302,7 @@ These events precede Sands of Desolation and are known from the player's retrosp
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Travel & Lore for Weary|Travel & Lore for Weary]] (Session 19):** Reunited with [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] and [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] at the approach to [[Worlds/Astodan/People/Narci|Narci]]'s grove. Warrick **claimed** a fiend promised him a gateway to Hell but gave him a different ritual, resulting in the necrotic spires. He said [[Worlds/Astodan/People/Wonder|Wonder]] and Weary's parents were missing, and that he had lost [[Campaigns/Sands of Desolation/Other/Havoc's Sword|Havoc's Sword]] after hearing it speak to him. Weary offered help if Warrick could escape his pact; no pact was broken on record. **DM retrospective follow-up (November 2026):** Wiley also recalled the company expecting another fight but being surprised by a Warrick who had found “inner peace”; Wiley said Warrick briefly fought them to verify they were flesh and blood. The exact placement of this test within Session 19 is not confirmed, and it should **not** be used to backfill the undocumented Session 18.
 - **[[Campaigns/Sands of Desolation/Session Journal/Into the Fiery Butthole|Into the Fiery Butthole]] (Session 20):** Accompanied the party toward the Caldera tunnel, then **remained with the cart** while the adventurers entered. He did not travel through the tunnel in the documented account.
+- **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27):** Reunited with his wife [[Worlds/Astodan/People/Wonder|Wonder]] after the party escaped the Caldera. She had regained her body in the Sovereign's chamber. The details of their reunion are not recorded.
 
 ## Additional Details
 

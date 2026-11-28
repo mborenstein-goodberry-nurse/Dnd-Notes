@@ -17,7 +17,7 @@ class: Unknown
 level: 9
 startingLevel: 9
 home:
-location:
+location: '[[Worlds/Astodan/Places/Tower of Icarus|Tower of Icarus]]'
 affiliations: []
 relations: []
 image:
@@ -33,7 +33,7 @@ image:
 >
 > **Level:** `VIEW[{level}]`
 >
-> **Status:** `INPUT[inlineSelect(option(Active), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
+> **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
 >
 > **Home:** `=this.home`
 >

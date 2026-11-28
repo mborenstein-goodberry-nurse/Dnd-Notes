@@ -46,7 +46,7 @@ gameDate: Unknown
 > > > > ### People
 > > > > - [[Worlds/Astodan/People/Gideon|Gideon]]
 > > > > - [[Worlds/Astodan/People/The Fox|The Fox]] <span class="new-tag">new</span>
-> > > > - [[Worlds/Astodan/People/Lunatir|Lunitari]] <span class="new-tag">new</span>
+> > > > - [[Worlds/Astodan/People/Lunitari|Lunitari]] <span class="new-tag">new</span>
 > > >
 > > > > [!todo|purple no-title no-icon]
 > > > > ### Gains & Conditions
@@ -59,7 +59,7 @@ gameDate: Unknown
 > > - A remaining [[The Wanderer's Guide to the Multiverse/Bestiary/Radiant Idol|Radiant Idol]] draws the three towers into one structure.
 > > - The party survives a dramatic descent and heads west to the Dwarven Forge.
 > > - [[The Fox]] privately approaches Falatir and Thornwick later recognizes a familiar token imprint.
-> > - Diane suffers a traumatic childhood vision; [[Weary]] meets [[Lunatir|Lunitari]] in a separate vision.
+> > - Diane suffers a traumatic childhood vision; [[Weary]] meets [[Lunitari|Lunitari]] in a separate vision.
 > >
 >
 > > [!footer]
@@ -91,7 +91,7 @@ During a later watch, [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornw
 
 On a later watch, **Diane** experienced an overwhelming vision of the burning of her childhood village. She saw the destruction of her home and the death of her mother, and recalled her father carrying her away from the carnage. The event was presented through a deeply frightening sensory vision; Diane trembled and collapsed before returning to her senses. **Weary** stayed with her and offered comfort. The vision is part of Diane's own past, not proof that a new attack had occurred outside the cave that night.
 
-Soon afterward, **Weary** experienced a separate impossible scene: the wagon and surrounding world gave way to a future-seeming domestic setting where he and an older Diane had apparently lived together for decades. In this scene, his skin was its original purple rather than its familiar altered coloration. The apparent Diane spoke in an unfamiliar way; Weary questioned the illusion. The visitor dropped the disguise and introduced herself as **[[Worlds/Astodan/People/Lunatir|Lunitari]]**, a goddess associated with **magic, illusions, knowledge, and trickery**. She said she had heard Weary's magical call and intended the scene as a playful introduction, but Weary objected strongly to her borrowing his wife's face. The scene ended, leaving him awake near the wagon and Diane still asleep.
+Soon afterward, **Weary** experienced a separate impossible scene: the wagon and surrounding world gave way to a future-seeming domestic setting where he and an older Diane had apparently lived together for decades. In this scene, his skin was its original purple rather than its familiar altered coloration. The apparent Diane spoke in an unfamiliar way; Weary questioned the illusion. The visitor dropped the disguise and introduced herself as **[[Worlds/Astodan/People/Lunitari|Lunitari]]**, a goddess associated with **magic, illusions, knowledge, and trickery**. She said she had heard Weary's magical call and intended the scene as a playful introduction, but Weary objected strongly to her borrowing his wife's face. The scene ended, leaving him awake near the wagon and Diane still asleep.
 
 Out-of-character discussion clarified that Weary's **neutral wild-magic surge during the Private Sanctum** had resulted in the influence of a **neutral patron**. The deity's larger intentions were not disclosed. Weary did **not** tell the whole party about the encounter at this checkpoint. On waking, Diane prayed to **Apollo** and felt reassured after the nightmare. The company then continued traveling, passing into the settled, craft-oriented lands of the Dwarven Forge, where the session ended.
 
@@ -103,7 +103,7 @@ Out-of-character discussion clarified that Weary's **neutral wild-magic surge du
 - [[Campaigns/Sands of Desolation/Mysteries/The Golden Eye of Icarus|Who controlled the gold eye that followed Diane?]]
 - [[Campaigns/Sands of Desolation/Mysteries/Falatir's Search|What is Falatir collecting shards for, and what does the Fox know about the woman he seeks?]]
 - [[Campaigns/Sands of Desolation/Mysteries/The Fox's Token|What is the Fox's token]], and why did [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] recognize its shape with sorrow?
-- Why did [[Worlds/Astodan/People/Lunatir|Lunitari]] respond to [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]'s wild magic, and what does her patron influence entail?
+- Why did [[Worlds/Astodan/People/Lunitari|Lunitari]] respond to [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]'s wild magic, and what does her patron influence entail?
 - [[Campaigns/Sands of Desolation/Mysteries/The Corruption of the Tower of Icarus|What caused the towers' corruption]], and how much of the damaged forest can recover?
 
 ---
@@ -113,4 +113,4 @@ Out-of-character discussion clarified that Weary's **neutral wild-magic surge du
 >
 > **Missing scene:** B09 starts with Gideon already absent. Thornwick tearing out the hemisphere is in the original written Session 6 account and has been directly corroborated by the player, who specifies a successful **Strength check** in Session 5. The combat sequence is **not** recorded in the supplied audio. The other recorded characters sometimes say *sphere* or *orb* while describing the object; *hemisphere* is the legacy journal's consistent name. No specific artifact statistics have been independently identified.
 >
-> **Name correction:** The DM **spells Lunitari aloud as L-U-N-I-T-A-R-I** in B10. The existing world note is `Lunatir.md`, an apparent earlier misspelling, and this draft links to it by path while displaying the DM's spelling. The legacy filename is retained deliberately until a safe Obsidian rename updates existing links. The DM calls her a neutral patron produced by a wild surge, **not an established primary deity** of Weary. Do not retroactively share private Fox, Arthur, Diane, or Weary scenes with the other PCs.
+> **Name correction:** The DM **spells Lunitari aloud as L-U-N-I-T-A-R-I** in B10. The existing world note is `Lunitari.md`, an apparent earlier misspelling, and this draft links to it by path while displaying the DM's spelling. The legacy filename is retained deliberately until a safe Obsidian rename updates existing links. The DM calls her a neutral patron produced by a wild surge, **not an established primary deity** of Weary. Do not retroactively share private Fox, Arthur, Diane, or Weary scenes with the other PCs.

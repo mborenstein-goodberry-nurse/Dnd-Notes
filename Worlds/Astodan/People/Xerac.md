@@ -18,7 +18,7 @@ origin:
 affiliations: []
 relations:
 - person: "[[Falatir]]"
-  type: "Contract holder; claims Falatir's soul and posthumous service"
+  type: "Bound by soul-service contract; Falatir owes posthumous service"
   certainty: Confirmed
 - person: "[[Grayson]]"
   type: "Patron of Grayson Underwood"

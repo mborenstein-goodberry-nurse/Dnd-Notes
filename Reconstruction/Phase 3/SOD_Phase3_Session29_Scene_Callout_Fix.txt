@@ -1,0 +1,6 @@
+Session 29 callout-only follow-up patch
+
+Fixed the Detailed Scene Overview collapsed callout by changing its quote depth from > to > >, matching Session 28.
+The section remains inside the full-width Session Overview and is collapsed by default.
+No narrative, dashboard cards, YAML, wiki links, or other session notes were changed.
+Apply over the previous Session 29 Review Corrections patch in the SOD-Migration vault root.

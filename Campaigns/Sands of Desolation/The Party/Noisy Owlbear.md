@@ -11,11 +11,14 @@ level:
 status: Active
 statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Sovereign Fight|Sovereign Fight]]"
 home:
-location: "[[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]"
+location: '[[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]'
 affiliations: []
-relations: []
+relations:
+- person: '[[Worlds/Astodan/People/Evil Noisy Owlbear|Evil Noisy Owlbear]]'
+  type: Original of hostile counterpart
+  certainty: DM confirmed origin (Session 29)
 aliases: []
-summary: "Satyr druid played by Zach Glass; truly died in Session 16, unexpectedly returned by the Sovereign fight, and participated through Session 28."
+summary: Satyr druid played by Zach Glass; died in Session 16, returned by the Sovereign fight, and explored the Infinite Mausoleum.
 image:
 tags: []
 ---
@@ -30,7 +33,7 @@ tags: []
 >
 > **Level:** `VIEW[{level}]`
 >
-> **Status:** `INPUT[inlineSelect(option(Active), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
+> **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
 >
 > **Home:** `=this.home`
 >
@@ -38,15 +41,19 @@ tags: []
 
 ## Description
 
-A new adventuring companion encountered at the Voluptuous Breasts tavern in [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]]. The present frontmatter identifies him as a satyr druid, but the surviving Sessions 14–15 sources do not independently confirm those mechanics; his level and detailed background remain unclear.
+A satyr druid who joined the adventuring company at the Voluptuous Breasts tavern in [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]]. He has repeatedly used magic, improvised solutions and a bow in the company’s adventures. His level, subclass, appearance and earlier life are not established by the surviving sources.
 
 
 
 ## Background & History
 
+Owlbear joined the company in New Phyrexia and helped guide its search for the Phantom Blades. He was killed during the journey through the Wastes, then returned by fighting through Hell while the planes were temporarily merged, according to Wiley’s retrospective clarification. He rejoined the company during the Sovereign confrontation and later entered the Infinite Mausoleum.
+
+Wiley tentatively remembers **Machaimia** as a religion started by Owlbear; the relationship to the settlement and its residents is not fully established.
 
 ## Personality & Motivations
 
+His recorded actions show a willingness to experiment with magic and unfamiliar objects, improvising solutions and sometimes taking serious risks. He has also tried to protect or rescue companions, including Weary and Jingles, and has prayed for the slain elves in the Mausoleum. His private motives and earlier personal history remain unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -277,20 +284,22 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Blueberry Weary|Session 14]]:** Introduced as a new adventuring character (player: **Zach Glass**, also Grayson's player). Met the company in New Phyrexia and helped lead the search for the Phantom Blades.
-- **[[Campaigns/Sands of Desolation/Session Journal/The Session of Surge|Session 15]]:** Assisted amid Weary's Wild Magic complications. A tread merchant accepted his **acorn** as payment for replacement caravan treads. Later surges created a duplicate, briefly transformed the duplicate into a turtle, and gave the original a fire aura and fire resistance. Some effects persisted toward the interlude; do not assign exact end times without evidence.
+- **[[Campaigns/Sands of Desolation/Session Journal/Blueberry Weary|Blueberry Weary]]:** Introduced as a new adventuring character (player: **Zach Glass**, also Grayson's player). Met the company at the Voluptuous Breasts tavern in New Phyrexia and attempted to guide the search for the Phantom Blades; whether he knew the route was unclear.
+- **[[Campaigns/Sands of Desolation/Session Journal/The Session of Surge|The Session of Surge]]:** Helped move Weary during his Wild Magic complications and attempted to help him breathe with a helmet and smith’s tools. His peyote pouch became a catalyst for further surges. A tread merchant accepted his **acorn** as payment for replacement caravan treads. Later surges created a duplicate, briefly transformed the duplicate into a turtle, and gave the original a fire aura and fire resistance. Some effects persisted toward the interlude; do not assign exact end times without evidence.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]] — Final journey:** Assisted the party in preparing and navigating the caravan out of New Phyrexia. During the pursuit by a towering skeletal creature amid a supernatural storm near Foo Fighter territory, Owlbear charged the threat and was killed. **The player confirms his death was actual, not merely an apparent defeat.** His last documented location is in the Wastes near the territorial boundary; the precise spot is unknown.
+- **[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]] — Final journey:** Helped recruit [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] in a potion shop, lifted the caravan to fit its treads, and attempted to guide the party through the Wastes, where it lost its way. He picked up Diane’s discarded note from Pleasure but saw only a blank page. During the pursuit by a towering skeletal creature near Foo Fighter territory, Owlbear charged into the storm, used [[The Wanderer's Guide to the Multiverse/Spells/Gust of Wind|Gust of Wind]] against the foe, and was killed. **The player confirms his death was actual, not merely an apparent defeat.** At the time of his death in Session 16, his last documented location was in the Wastes near the territorial boundary; the precise spot is unknown.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Sovereign Fight|Sovereign Fight]] (Session 25):** Returns during or just before the Sovereign confrontation despite his confirmed earlier death. Player recollection suggests a hellish portal, but its existence, origin, and whether the event was a resurrection are **unconfirmed**. Status returns to **Active** at this checkpoint; this does not erase the earlier death.
-- **[[Campaigns/Sands of Desolation/Session Journal/Sovereign Fight Part 2|Sovereign Fight Part 2]] (Session 26):** Participates in the prolonged fight, sustains combat effects including a reported Strength reduction, and survives the defeat.
+- **[[Campaigns/Sands of Desolation/Session Journal/Sovereign Fight|Sovereign Fight]] (Session 25):** Returns during or just before the Sovereign confrontation despite his confirmed earlier death. Wiley later clarified that Owlbear fought his way through Hell while the planes were temporarily merged. The exact mechanism of his return to life and what he told the party remain unknown. Status returns to **Active** at this checkpoint; this does not erase the earlier death.
+- **[[Campaigns/Sands of Desolation/Session Journal/Sovereign Fight Part 2|Sovereign Fight Part 2]] (Session 26):** Summoned a spirit bear to assist with healing, was struck by a dark blast and by Arthur (motive unknown), and suffered a reported Strength reduction. Helped Weary remove the life-associated engine hemisphere and survived the fight.
 - **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27):** Helps handle one dangerous engine hemisphere and continues with the company out of the Caldera.
-- **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** Accompanies the mausoleum expedition, is briefly polymorphed into a baboon, and helps solve the entrance riddle according to Zach's notes. A later orb/map-related interaction is uncertain.
+- **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** Accompanied the expedition through the goblinoid settlement, where signs referred to Machaimia; Wiley tentatively associates it with a religion Owlbear started. Jingles briefly transformed him into a baboon with [[The Wanderer's Guide to the Multiverse/Spells/Polymorph|Polymorph]]. Helped Mirage solve the entrance riddle according to Zach’s notes. The orb interaction near the Session 28–29 boundary is not precisely dated.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Infinidungeon Explorers|Infinidungeon Explorers]] (Session 29):** Altered dungeon selection with the orb, killed two unidentified opponents during the [[The Wanderer's Guide to the Multiverse/Bestiary/Dracohydra|Dracohydra]] fight, and discovered magical seeds and dirt with Isabelle. A bad Wild Magic surge after snorting an unidentified substance produced [[Worlds/Astodan/People/Evil Noisy Owlbear|Evil Noisy Owlbear]].
+- **[[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...|A Fucking Hydra of all Things...]] (Session 30):** Killed the [[The Wanderer's Guide to the Multiverse/Bestiary/Dracohydra|Dracohydra]]; attempted CPR and held Jingles upside down after he choked on plant ooze; found [[Campaigns/Sands of Desolation/Other/Pot of Awakening|Pot of Awakening]] and was attacked by Jonks after his double’s deception.
+- **[[Campaigns/Sands of Desolation/Session Journal/We Be Fishing|We Be Fishing]] (Session 31):** Threw Mirage overboard and began fishing. Attacked the [[The Wanderer's Guide to the Multiverse/Bestiary/Aboleth|Aboleth]] (nicknamed Dave) with his bow, and lassoed Jingles after his mermaid-like transformation. Found the [[Campaigns/Sands of Desolation/Other/Bag of Beans|Bag of Beans]] with Isabelle and planted one bean, raising a pyramid; attacked the [[The Wanderer's Guide to the Multiverse/Bestiary/Mummy Lord|Mummy Lord]] inside. Isabelle retained the remaining beans.
+- **[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]] (Session 32):** Encountered [[Worlds/Astodan/People/Vigor|Vigor]] in green armor and a bull helm and received the Blessing of Heroism; mechanics unknown. Teleported to the guard barracks in the ruined elven city, attempted to gag Weary during a Wild Magic surge, prayed for the slain elves, and suspected [[Worlds/Astodan/People/The Curator|The Curator]] was corrupted.
 
 ## Additional Details
 
 **Return explanation (Wiley retrospective, November 2026):** Owlbear **fought his way through Hell** during the temporary planar merger. This is the DM's recollection, not a confirmed portal spell, resurrection mechanic or proof that every companion learned the details in-character.
 
-
-> [!question]- Follow-up for Wiley — return mechanism
-> How did Noisy Owlbear return around [[Campaigns/Sands of Desolation/Session Journal/Sovereign Fight|Sovereign Fight]]? Was there a hellish portal, and was it a resurrection, summons, or something else? This question is open; the character was truly dead in Session 16.
