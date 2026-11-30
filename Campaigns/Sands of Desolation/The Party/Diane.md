@@ -17,7 +17,7 @@ startingLevel: 9
 status: Active
 statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]"
 home: '[[Sun Home]]'
-location: '[[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]'
+location: "[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]"
 affiliations: []
 relations:
 - person: '[[Weary]]'
@@ -356,6 +356,12 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Infinidungeon Explorers|Infinidungeon Explorers]] (Session 29):** Held back during the Dracohydra fight; the notes’ “D-word” reference is ambiguous.
 - **[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]] (Session 32):** Prayed to Apollo for strength. Experienced flashes of childhood and a vision of her village burning while pushing past Modify Memory; exact recovery and completeness are unknown. See [[Campaigns/Sands of Desolation/Mysteries/Diane’s Altered Memories|Diane’s Altered Memories]].
+
+- **[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]] (Session 34):** Travels with the party into Sirvana proper.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]] (Session 35):** Meets Ozzy in the outer cities.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** Attempts unsuccessfully to revive Owlbear (likely Revivify), casts Speak with Dead on him and learns Isabelle is the key to the Spirit Walk; researches Isabelle and House Belladonna in a library. Accompanies Thrax to the Mechanical Wonders guild hall.
 
 ## Additional Details
 

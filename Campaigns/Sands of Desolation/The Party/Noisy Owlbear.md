@@ -8,17 +8,17 @@ player: Zach Glass
 race: "[[Satyr]]"
 class: "[[Druid]]"
 level:
-status: Active
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Sovereign Fight|Sovereign Fight]]"
+status: Dead
+statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]]"
 home:
-location: '[[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]'
+location: "[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]"
 affiliations: []
 relations:
 - person: '[[Worlds/Astodan/People/Evil Noisy Owlbear|Evil Noisy Owlbear]]'
   type: Original of hostile counterpart
   certainty: DM confirmed origin (Session 29)
 aliases: []
-summary: Satyr druid played by Zach Glass; died in Session 16, returned by the Sovereign fight, and explored the Infinite Mausoleum.
+summary: "Satyr druid played by Zach Glass; returned after his Session 16 death, then died in Session 36 after touching the joined hemispheres."
 image:
 tags: []
 ---
@@ -299,7 +299,16 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/We Be Fishing|We Be Fishing]] (Session 31):** Threw Mirage overboard and began fishing. Attacked the [[The Wanderer's Guide to the Multiverse/Bestiary/Aboleth|Aboleth]] (nicknamed Dave) with his bow, and lassoed Jingles after his mermaid-like transformation. Found the [[Campaigns/Sands of Desolation/Other/Bag of Beans|Bag of Beans]] with Isabelle and planted one bean, raising a pyramid; attacked the [[The Wanderer's Guide to the Multiverse/Bestiary/Mummy Lord|Mummy Lord]] inside. Isabelle retained the remaining beans.
 - **[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]] (Session 32):** Encountered [[Worlds/Astodan/People/Vigor|Vigor]] in green armor and a bull helm and received the Blessing of Heroism; mechanics unknown. Teleported to the guard barracks in the ruined elven city, attempted to gag Weary during a Wild Magic surge, prayed for the slain elves, and suspected [[Worlds/Astodan/People/The Curator|The Curator]] was corrupted.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]] (Session 34):** Performs a symbolic burial for Mirage and Jingles, receives guidance from Vigor, draws Comet (modified effect unknown), finds Sprout in the cart and marks a pillar for his tribe.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]] (Session 35):** Works in the Hellton mines, smokes peyote and experiences a Wild Magic vision of Damien on a balcony, Isabelle below, and a crash. Persuades the party to investigate the vision.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** Touches the joined hemispheres and suffers fatal damage; Ozzy pulls the artifact away, but Diane’s revival attempt fails. His spirit is reported to have moved on to the bear spirit.
+
 ## Additional Details
 
 **Return explanation (Wiley retrospective, November 2026):** Owlbear **fought his way through Hell** during the temporary planar merger. This is the DM's recollection, not a confirmed portal spell, resurrection mechanic or proof that every companion learned the details in-character.
 
+### Unique Abilities — Peyote-induced Wild Magic
+
+Each hit triggers random Wild Magic. Smoking three times in a day introduces a risk of exhaustion (DM confirmed, November 30, 2026); exact roll and subsequent thresholds not established.

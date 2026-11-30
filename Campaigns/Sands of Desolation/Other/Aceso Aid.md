@@ -43,3 +43,8 @@ The source provides **no mechanical vehicle statistics**, carrying capacity, spe
 - **Dating clue:** Player's tentative retrospective recollection (2026-11-05) places receipt of the cart after the marriage, not necessarily on the wedding date.
 - **Related:** [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]], [[Diane - Character Reference]], [[Weary - Character Reference]].
 - **Artwork:** The original PDF contains illustrative reference art; it has not been extracted, redistributed, or treated as an exact depiction of the campaign-specific cart.
+
+## Campaign History & Knowledge
+
+- **[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]]:** Jingles’s clown nose coated in an unexplained substance is placed in a jar and retained in the cart. Sprout is rediscovered hiding inside.
+- **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]]:** The joined hemispheres are kept in the cart. Contact with the orb kills Owlbear; Ozzy pulls it away with a tarp.

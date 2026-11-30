@@ -30,6 +30,9 @@ relations:
 - person: "[[Campaigns/Sands of Desolation/Other/Soren|Soren]]"
   type: "Shares physical body"
   certainty: "Confirmed"
+- person: "[[Worlds/Astodan/People/Sprout|Sprout]]"
+  type: Has warlock familiar
+  certainty: Confirmed by player review (Session 34)
 image: null
 ---
 # Arthur Morgan
@@ -315,6 +318,10 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27):** The shared body is involved in the argument over joining the engine hemispheres. The transcript associates the most violent gauntlet retaliation with [[Campaigns/Sands of Desolation/Other/Soren|Soren]]; the player thinks that attribution likely, but the precise transitions among Arthur, Damien and Soren remain unclear. Do not assign all acts to Arthur as an individual.
 - **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** Emily temporarily plays [[Campaigns/Sands of Desolation/The Party/Mirage|Mirage]] instead, while the Arthur/Damien/Soren body takes a break. The shared body temporarily leaves the main company on a sidequest, as confirmed by the campaign note-taker during Batch 10. **Away** indicates temporary separation, not permanent departure, injury or death. The precise sidequest destination and activities are not established.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]] (Session 34):** Sprout, his carrot golem warlock familiar, is rediscovered by Owlbear in the cart.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** In a separate scene, Evil Owlbear attempts unsuccessfully to turn Arthur and Thornwick against the party. Main party did not witness this; Arthur remains Away.
 
 ## Additional Details
 

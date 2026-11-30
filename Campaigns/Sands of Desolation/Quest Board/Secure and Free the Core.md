@@ -13,7 +13,7 @@ fc-date:
   day: 0
 pixel-banner-flag-color: blue
 fc-category: Quests
-status: Active
+status: Completed
 summary: Reach, secure and free the Infinite Mausoleum’s core as directed by the Curator.
 tags: []
 questGiver: '[[Worlds/Astodan/People/The Curator|The Curator]]'
@@ -55,15 +55,17 @@ The Curator instructs the party to secure and free the core. Completing rooms sh
 
 - [x] Receive the instructions ([[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]]).
 - [x] Reach the ruined elven city and the golden doors.
-- [ ] Secure and free the core.
+- [x] Secure and free the core ([[Campaigns/Sands of Desolation/Session Journal/The Mausoleum’s Final Test|The Mausoleum’s Final Test]]).
 
 #### Developments
 
 - **[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]]:** Mirage reduces the Curator’s apparent corruption with Mending. He reboots; the core objective remains unfinished.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/The Mausoleum’s Final Test|The Mausoleum’s Final Test]]:** The party defeated a monster to free the core and passed the Curator’s test.
+
 #### Rewards
 
-No reward established by the end of Session 32.
+Items intended to defeat aberrations; individual items and recipients remain unknown.
 
 #### Related Entities
 ```dataviewjs

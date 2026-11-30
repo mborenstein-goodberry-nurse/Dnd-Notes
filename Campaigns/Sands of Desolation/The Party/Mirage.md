@@ -9,14 +9,14 @@ race:
 class:
 subclass:
 level:
-status: Active
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]]"
+status: Presumed Dead
+statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]]"
 home:
-location: '[[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]'
+location: "[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]"
 affiliations: []
 relations: []
 aliases: []
-summary: "Small, one-eyed soul-bound metallic PC introduced near the Infinite Mausoleum in Session 28; played by Emily."
+summary: "Small, one-eyed soul-bound metallic PC played by Emily; presumed dead after being seized and dragged away."
 image:
 tags: []
 alignment: Chaotic Neutral
@@ -286,6 +286,8 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...|A Fucking Hydra of all Things...]] (Session 30):** Intervened in the conflict with Jonks, swallowed him (possibly an ability), and drew Balance, changing from Lawful Neutral to Chaotic Neutral.
 - **[[Campaigns/Sands of Desolation/Session Journal/We Be Fishing|We Be Fishing]] (Session 31):** Fought the Aboleth and killed the Mummy Lord with Sneak Attack.
 - **[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]] (Session 32):** Questions arose about her connection to Modrons and a collective mind. Used Mending on the Curator, reducing apparent corruption and prompting a reboot.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]] (Session 34):** Seized from outside the cart, struck and dragged away by an unidentified attacker; belongings recovered. Presumed dead, not confirmed dead.
 
 ## Additional Details
 

@@ -316,6 +316,8 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** Temporarily steps away from the main company on a sidequest while the others enter the Infinite Mausoleum. Dalton plays [[Campaigns/Sands of Desolation/The Party/Jingles|Jingles]] during the separation. The precise destination and activities are not established. Status: **Away**.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** In a separate scene, Evil Owlbear attempts unsuccessfully to turn Thornwick and Arthur against the party. Main party did not witness this; Thornwick remains Away.
+
 ## Additional Details
 
 

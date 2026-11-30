@@ -7,7 +7,7 @@ campaigns:
 - Sands of Desolation
 locationType: Site/Monument
 status: Active
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]]'
+statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/The Mausoleum’s Final Test|The Mausoleum’s Final Test]]"
 attitude: Mixed
 parentLocation: "[[Foo Fighters]]"
 map: null
@@ -15,7 +15,7 @@ location: null
 mapmarker: Landmark
 aliases: []
 image: null
-summary: A riddle-gated dungeon with selectable environments, guided by the Curator; the core objective remains in progress.
+summary: A riddle-gated training dungeon guided by the Curator; the party completed its test and freed the core.
 ---
 # Infinite Mausoleum
 
@@ -675,6 +675,10 @@ if (results.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...|A Fucking Hydra of all Things...]] (Session 30):** Defeated the Dracohydra and encountered the genuine Deck of Many Things.
 - **[[Campaigns/Sands of Desolation/Session Journal/We Be Fishing|We Be Fishing]] (Session 31):** Accidentally selected an ocean room, constructed a boat, fought an Aboleth and reached an island where the Curator waited. A bean raised a pyramid.
 - **[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]] (Session 32):** The Curator directed the party to secure and free the core; completing rooms shortened the distance. In a ruined elven city, Mirage reduced his apparent corruption and he rebooted.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Mausoleum’s Final Test|The Mausoleum’s Final Test]] (Session 33):** The company defeats a monster to free the core. The corruption originated with the Curator as a test to prepare heroes against an unidentified enemy. The party passes and receives items intended to defeat aberrations.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]] (Session 34):** The party likely departs at the beginning of this session.
 
 ## Additional Details
 

@@ -11,7 +11,7 @@ level: 9
 status: Active
 statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]]"
 home: null
-location: '[[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]'
+location: "[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]"
 affiliations: []
 relations:
 - person: '[[Falatir]]'
@@ -307,6 +307,10 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Infinidungeon Explorers|Infinidungeon Explorers]] (Session 29):** Rode her steed during the Dracohydra encounter and helped Owlbear investigate the magical seeds.
 - **[[Campaigns/Sands of Desolation/Session Journal/We Be Fishing|We Be Fishing]] (Session 31):** Found seven beans with Owlbear; retained the [[Campaigns/Sands of Desolation/Other/Bag of Beans|Bag of Beans]] after one was planted, leaving six on the recorded evidence.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]] (Session 34):** Attempts to help Owlbear during the border incident.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** Identified by Owlbear’s corpse as the key to the Spirit Walk. This is information learned by Diane; Isabelle’s attendance is not established.
 
 ## Additional Details
 

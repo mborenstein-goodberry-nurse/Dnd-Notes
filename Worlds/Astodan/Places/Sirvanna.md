@@ -4,8 +4,8 @@ date: 11-05-2026
 world: Astodan
 campaigns:
   - Sands of Desolation
-status: Unknown
-statusAsOf:
+status: Active
+statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]]"
 attitude: Unknown
 locationType: Kingdom
 parentLocation: "[[The Grand Eye]]"
@@ -14,7 +14,7 @@ location:
 mapmarker: Region/Nature
 aliases:
   - Sirvana
-summary: Kingdom containing Sun Home and the Resurgence.
+summary: "Kingdom containing Sun Home and the Resurgence; central gilded city and affiliated outer city-states or vassals."
 image:
 tags: []
 ---
@@ -680,6 +680,12 @@ Before Sands of Desolation, the surrounding sub-kingdoms repeatedly intervened a
 
 **Spelling note:** The player reports *Sirvanna*; some existing session notes use *Sirvana*. The latter is retained as an alias pending review of primary records.
 
+
+- **[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]] (Session 34):** Party enters Sirvana proper, a gilded, wealth-conscious city. Guards are rude and hostile toward foreigners; stone credit cards are used. Wiley explains flagged map regions are city-states/vassals of the centrally named region. Capital status and payment mechanics remain unknown.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]] (Session 35):** The party travels into the western outer cities and visits [[Worlds/Astodan/Places/The Hellton|The Hellton]]. Learns [[Worlds/Astodan/Organizations/House Greymont|House Greymont]] currently rules and [[Worlds/Astodan/Organizations/House Belladonna|House Belladonna]] formerly ruled; reported status-based rituals await clarification.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** The party visits a library and subsequently a Mechanical Wonders guild hall; exact settlement/location of library unconfirmed.
 
 ## Additional Details
 

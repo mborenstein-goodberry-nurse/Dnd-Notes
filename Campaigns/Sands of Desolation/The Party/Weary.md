@@ -13,7 +13,7 @@ startingLevel: 9
 status: Active
 statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]"
 home: '[[Tangambalanga]]'
-location: '[[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]'
+location: "[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]"
 affiliations: []
 relations:
 - person: '[[Worlds/Astodan/People/Ernon Quest|Ernon Quest]]'
@@ -373,6 +373,12 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 - **[[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...|A Fucking Hydra of all Things...]] (Session 30):** Drew Throne from the genuine [[Campaigns/Sands of Desolation/Other/Deck of Many Things|Deck of Many Things]]. Standard effect grants a claim to a monster-held keep and enhanced Persuasion; location and possession not established.
 - **[[Campaigns/Sands of Desolation/Session Journal/We Be Fishing|We Be Fishing]] (Session 31):** Killed the [[The Wanderer's Guide to the Multiverse/Bestiary/Aboleth|Aboleth]] with Scorching Ray after lifting it into the air; acquired [[Worlds/Astodan/People/Buster|Buster]] through a Wild Magic surge.
 - **[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]] (Session 32):** Received a second chance from [[Worlds/Astodan/People/Lunitari|Lunitari]]: take devotion seriously, cultivate magic and show her his best spell next meeting.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]] (Session 34):** Experiences a Wild Magic surge while helping Owlbear after he sinks into the earth.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]] (Session 35):** Travels through the Hellton and agrees to investigate Owlbear’s vision.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** Finds a book of old lineages in the restricted library section; dispels its magic and a Wild Magic surge starts a fire. Recovery of the book is unconfirmed.
 
 ## Additional Details
 

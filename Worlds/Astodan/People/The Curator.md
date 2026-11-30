@@ -6,7 +6,7 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Unknown
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]]'
+statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/The Mausoleum’s Final Test|The Mausoleum’s Final Test]]"
 attitude: Mixed
 location: '[[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]'
 home: null
@@ -15,7 +15,7 @@ affiliations: []
 relations: []
 aliases:
 - Curator
-summary: Mechanical guide within the Infinite Mausoleum; assigns the core objective and shows signs of corruption.
+summary: Mechanical guide of the Infinite Mausoleum who tested the party through apparent corruption.
 portrait: null
 tags: []
 ---
@@ -287,6 +287,8 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/We Be Fishing|We Be Fishing]] (Session 31):** Already known from an earlier first-room encounter; waits on an island reached after the ocean voyage. Exact introduction session unknown.
 - **[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]] (Session 32):** Instructs the party to secure and free the core. Mirage reduces apparent hardware corruption with Mending; he reboots and senses only himself on the network.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Mausoleum’s Final Test|The Mausoleum’s Final Test]] (Session 33):** The party learns the apparent corruption originated with the Curator as a test; defeats a monster rather than the Curator, frees the core and receives anti-aberration items. The unidentified enemy and wider network remain unexplained.
 
 ## Additional Details
 

@@ -6,9 +6,9 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Unknown
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...|A Fucking Hydra of all Things...]]'
+statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]]"
 attitude: Hostile
-location: '[[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]'
+location: null
 home: null
 origin: null
 affiliations: []
@@ -291,6 +291,8 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Infinidungeon Explorers|Infinidungeon Explorers]] (Session 29):** Appears following a bad Wild Magic surge after Owlbear snorts an unidentified substance.
 - **[[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...|A Fucking Hydra of all Things...]] (Session 30):** Deceives Jonks into believing the original Owlbear is evil; player tentatively recalls the double fleeing, but destination is unknown.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** In a separate scene known to the players, tries unsuccessfully to turn Arthur and Thornwick against the party. Location unknown; main party did not witness this.
 
 ## Additional Details
 

@@ -9,14 +9,14 @@ race: "[[The Wanderer's Guide to the Multiverse/Races/Eladrin|Eladrin]]"
 class:
 subclass:
 level:
-status: Active
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]]"
+status: Presumed Dead
+statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]]"
 home:
-location: '[[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]'
+location: "[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]"
 affiliations: []
 relations: []
 aliases: []
-summary: "Autumn eladrin clown and temporary PC played by Dalton, seen traveling with the group in Session 28."
+summary: "Autumn eladrin clown played by Dalton; presumed dead after disappearing, leaving his clown nose."
 image:
 tags: []
 ---
@@ -284,6 +284,8 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Infinidungeon Explorers|Infinidungeon Explorers]] (Session 29):** Recognized something about the dungeon on an exceptional History check (information lost); summoned ten berserk warriors.
 - **[[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...|A Fucking Hydra of all Things...]] (Session 30):** Nearly choked on plant ooze; drew Star and Fates. Ability score selected and use of Fates unknown.
 - **[[Campaigns/Sands of Desolation/Session Journal/We Be Fishing|We Be Fishing]] (Session 31):** Experienced temporary-seeming Wild Magic effects including glow, wings and mermaid-like transformation; poisoned during the voyage, exact cause/duration unknown.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]] (Session 34):** Vanishes, leaving his clown nose coated with a strange substance. The party jars it and retains it in the cart. Presumed dead; the party did not witness or identify the cause.
 
 ## Additional Details
 

@@ -306,6 +306,8 @@ if (quests.length) {
 - **[[Amorphous Dreams|Session 11]]:** Awarded seven 500 gp bags to the company following the raiders' defeat and recovery of stolen equipment. Drax identified Gideon's hemisphere as a portion of an ancient rejuvenation engine. The brothers also helped modify Thornwick's axe. Isabelle commissioned a steel defender for 500 gp, delivered in Session 12.
 - **[[We Meet the Fox|Session 12]]:** The founders investigated **five missing rings**. Three were recovered and two remained missing. An earlier source attributes their taking to Arthur/Damien without independent confirmation in the available recordings; do not treat that attribution as fact. Guild relations continued after the incident.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** Thrax escorts the party to a guild hall in Sirvana following the library fire. No change to headquarters established.
+
 ## Additional Details
 
 

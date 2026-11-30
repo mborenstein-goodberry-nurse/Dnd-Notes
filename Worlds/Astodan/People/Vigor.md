@@ -6,9 +6,9 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Unknown
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]]'
+statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]]"
 attitude: Helpful
-location: '[[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]'
+location: null
 home: null
 origin: null
 affiliations: []
@@ -307,6 +307,8 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Travel & Lore for Weary|Travel & Lore for Weary]] (Session 19 — mentioned, not encountered):** [[Worlds/Astodan/People/Narci|Narci]] identified herself as Vigor's faithful servant and said she would consult him about further help for the travelers. The party received guidance from Narci, **not a direct audience with Vigor**. No direct contact with him is established through Session 21.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]] (Session 32):** Appeared to Owlbear in green armor and a bull helm. The Blessing of Heroism was associated with his appearance; its mechanics are not recalled.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]] (Session 34):** Appears following Owlbear’s symbolic burial; tells him to follow his heart. A bear god is mentioned, but the precise exchange remains unclear.
 
 ## Additional Details
 

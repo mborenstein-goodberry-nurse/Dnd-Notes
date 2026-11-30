@@ -154,3 +154,5 @@ You can grant the following additional magical properties to the cards of the De
 ## Campaign History & Knowledge
 
 - **[[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...|A Fucking Hydra of all Things...]]:** Genuine deck found on a pedestal, distinct from the [[Campaigns/Sands of Desolation/Other/Counterfeit Deck of Many Things|counterfeit deck]]. See the journal’s card table for all nine recorded draws and standard effects. Weary drew Throne, Jingles Star and Fates, Jonks Vizier, Void, Knight, Rogue and Key, and Mirage Balance. Mirage changed from Lawful Neutral to Chaotic Neutral. The chosen Star score, Jonks’s actual applied effects and weapon/fighter remain unknown; Wiley has the results in his notebook. A table exception is likely according to the player. Do not assume every recorded card took effect or identify the Rogue enemy. Current custody of deck not established.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]] (Session 34):** Noisy Owlbear draws Comet. The table used a modified effect; exact mechanics and outcome remain pending Wiley’s notebook.

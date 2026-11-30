@@ -2,22 +2,23 @@
 type: Creature
 subtype: PC
 date: 03-29-2026
-campaign: z_Scratch Notes
+campaign: Sands of Desolation
 world: Astodan
-summary: null
-status: Still Alive
+summary: "White-and-blue-skinned tiefling played by Vanessa; joined after being chased from a shop for stealing. Rogue; subclass unknown."
+status: Active
 aliases:
 - Ozzy
 tags: []
 attitude: Mixed
-alignment: Chaotic Evil
-statusAsOf: null
-player: null
-race: null
-class: null
+alignment: Unaligned
+statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]]"
+player: Vanessa
+race: "[[The Wanderer's Guide to the Multiverse/Races/Tiefling|Tiefling]]"
+class: "[[The Wanderer's Guide to the Multiverse/Classes/Rogue/Rogue|Rogue]]"
+subclass: null
 level: null
 home: null
-location: null
+location: "[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]"
 affiliations: []
 relations: []
 image: null
@@ -41,6 +42,7 @@ image: null
 
 ## Description
 
+A mostly white- and blue-skinned tiefling. Played by Vanessa, a new player. A [[The Wanderer's Guide to the Multiverse/Classes/Rogue/Rogue|Rogue]] (confirmed by Emily via the player, November 30, 2026); subclass remains unknown.
 
 ## Background & History
 
@@ -278,6 +280,10 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]] (Session 35):** Joins the party after being chased from a shop for stealing. Drinks rat poison with the Hellton tavern owner without apparent ill effect; discovers hidden passages likely beneath the keep.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** Pulls the joined orb away from Owlbear using a tarp, recovers unspecified belongings after his death, attempts to steal a library orb and kills a guard during the fire. Recovery of the library orb is unknown.
 
 ## Additional Details
 

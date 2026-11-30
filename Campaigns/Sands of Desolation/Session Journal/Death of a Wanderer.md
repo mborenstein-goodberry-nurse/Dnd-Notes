@@ -77,7 +77,7 @@ gameDate: Unknown (historical date not verified)
 
 ### Death of a wanderer
 
-The company begins outside a location or device Zach calls the “mirage machine.” Nocturne Stormclaw appears from the shadows, accompanied by a smell of pies and the sound of circus music. The meaning of these sensations and the nature of the machine are not established.
+The company begins outside a location or device Zach calls the “mirage machine.” Nocturne Stormclaw appears from the shadows, accompanied by a smell of pies and the sound of circus music. The nature of the machine and the meaning of these sensations were not established by the party.
 
 The [[Campaigns/Sands of Desolation/Mysteries/The Hemisphere of Gideon|joined hemispheres]] form the orb kept in the [[Campaigns/Sands of Desolation/Other/Aceso Aid|cart]]. When [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]] touches the orb, he suffers severe damage and loses consciousness. [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] uses a tarp to pull the orb away and succeeds, but Owlbear dies following a natural 1, recalled as likely an attempt to pull away from the orb. Ozzy loots him; the recovered items are not recorded. [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] attempts to revive Owlbear (likely [[The Wanderer's Guide to the Multiverse/Spells/Revivify|Revivify]]), but his spirit has already moved on to the bear spirit, according to the notes. The revival does not succeed.
 
@@ -87,7 +87,7 @@ The [[Campaigns/Sands of Desolation/Mysteries/The Hemisphere of Gideon|joined he
 
 [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] casts [[The Wanderer's Guide to the Multiverse/Spells/Speak with Dead|Speak with Dead]] on Owlbear and learns that [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] is the key to the spirit walk. No further useful information from the questioning is established; the nature of the spirit walk remains unclear.
 
-The company visits a library <span class="new-tag">new</span> in the Sirvana area. Diane researches Isabelle's past and House Belladonna, while [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] goes into the restricted section. The results of Diane's research are not recorded.
+The company visits a library <span class="new-tag">new</span> in the Sirvana area. Diane researches Isabelle's past and [[Worlds/Astodan/Organizations/House Belladonna|House Belladonna]], while [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] goes into the restricted section. The results of Diane's research are not recorded.
 
 ### The library fire
 
@@ -102,7 +102,7 @@ Ozzy discovers an orb in the restricted section and attempts to steal it. The no
 ## ✧ Questions & Mysteries
 
 - Why are the [[Campaigns/Sands of Desolation/Mysteries/The Hemisphere of Gideon|joined hemispheres]] so dangerous to touch, and can they be handled safely?
-- What does it mean that [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] is the key to the spirit walk?
+- What does it mean that [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] is the key to [[Campaigns/Sands of Desolation/Mysteries/The Spirit Walk|the Spirit Walk]]?
 - What information about Isabelle and House Belladonna could be recovered from the library?
 - What is the purpose of the restricted library orb and the book of old lineages?
 
@@ -114,3 +114,5 @@ Ozzy discovers an orb in the restricted section and attempts to steal it. The no
 > **Separate scene / knowledge boundary:** A starred note at the end of IMG_8055 says [[Worlds/Astodan/People/Evil Noisy Owlbear|Evil Noisy Owlbear]] tries to turn [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] and [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]] against the party. Player confirms this was a separate scene known to players, not the main party, and that Evil Owlbear did not succeed in turning either character against the group. Exact timing and location remain unclear; do not count Arthur or Thornwick as main-party attendance or restore their active status on this evidence.
 >
 > **Open details:** Exact attendance, the mirage machine, Nocturne's appearance, exact fatal roll and revival spell, loot, spirit walk, research results, library identity, and purpose of Thrax's visit. See [[Reconstruction/Phase 3/SOD_Phase3_Batch11_Session36_Initial_Review|initial review]].
+
+> **DM clarification (November 30, 2026):** Wiley referred the Mirage Machine question to Zach. The pies and circus music alluded to Nocturne’s past (retrospective context only). He thinks something was set on fire, but did not specify whether he meant the book, orb or library. Neither object’s recovery or destruction is confirmed. No further Spirit Walk details recalled.

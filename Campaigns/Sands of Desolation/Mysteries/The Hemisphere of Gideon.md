@@ -4,12 +4,12 @@ date: 11-05-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: "Both halves of an ancient rejuvenation engine were recovered and joined by Session 28. Can it restore the Wastes, and what are the dangers of its power?"
+summary: "Both halves of an ancient rejuvenation engine were joined by Session 28. Contact with the assembled artifact killed Owlbear in Session 36; can it restore the Wastes, and how can it be handled safely?"
 people: ["[[Gideon]]", "[[Thornwick]]"]
 organizations: ['[[Mechanical Wonders]]']
 places: ["[[Tower of Icarus]]", "[[Anvil's Flame]]"]
 firstSeen: "[[Battle for the Bulge]]"
-lastSeen: "[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]]"
+lastSeen: "[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]]"
 tags: []
 ---
 # [[The Hemisphere of Gideon]]
@@ -45,6 +45,8 @@ tags: []
 - **[[Campaigns/Sands of Desolation/Session Journal/Sovereign Fight Part 2|Sovereign Fight Part 2]] (Session 26):** The complementary life-associated hemisphere is recovered from a yellow containment sphere in the Sovereign's chamber, fulfilling the original Caldera retrieval objective.
 - **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27):** The party holds the halves **separately**; Jonks attempts to combine them without consensus and is violently stopped. No assembly is accomplished.
 - **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** Zach's notes document the halves joined; the player confirms they **remained joined afterward**. The assembler and exact moment are unknown. An experiment briefly produces a sandwich-like shape from dirt; a voice linked to the device objects to such a trivial request. The player suspects the halves could no longer be separated but has **not confirmed an intrinsic magical constraint**. The engine's true capabilities and risks remain unresolved.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** The joined artifact in the cart inflicts severe damage on contact; Owlbear dies despite Ozzy pulling it away with a tarp and Diane attempting revival. Exact mechanism and safe handling remain unknown. The restricted library orb is not established as related.
 
 ## Discoveries
 
