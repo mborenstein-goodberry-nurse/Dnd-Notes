@@ -18,6 +18,8 @@
 
 | 10 - Infinite Mausoleum | Sessions 29–32 (legacy 29, 30, 32, 33) | **Player-reviewed; final scoped static QA passed after corrective overlay; final import/commit pending** | [[Reconstruction/Phase 3/SOD_Phase3_Batch10_Final_Closeout|Batch 10 Closeout]] · [[Reconstruction/Phase 3/SOD_Phase3_Batch10_Clarification_Ledger|Clarification ledger]] |
 
+| 11 - Mausoleum conclusion & Sirvana | Sessions 33–36 (legacy 35, 37, 39, 40) | **Player-reviewed; final scoped static QA passed after corrective overlay; import/commit pending** | [[Reconstruction/Phase 3/SOD_Phase3_Batch11_Final_Closeout|Batch 11 Closeout]] · [[Reconstruction/Phase 3/SOD_Phase3_Batch11_Clarification_Ledger|Clarification ledger]] |
+
 ## Supplemental historical clarifications — Batches 0–9 (November 2026)
 
 DM Wiley's and player Emily's spoiler-limited retrospective clarifications for Sessions 0–28 have been collected in [[Reconstruction/Phase 3/SOD_Phase3_Historical_DM_Clarifications_Nov2026|Historical DM Clarifications]]. The associated patch updates affected journals, character biographies, worldbuilding and mysteries, while marking tentative memories and direct-source conflicts. **Session 18 remains unreconstructed**; Wiley's Warrick recollection likely concerns Session 19. **Patch import and Git commit are not verified here**. This is a supplemental pass and does not change the review state of Batches 0–9; Batch 10 is tracked separately above.
@@ -34,6 +36,6 @@ DM Wiley's and player Emily's spoiler-limited retrospective clarifications for S
 
 ## Permanent evidence policy
 
-Keep Phase 2 ledgers and the master crosswalk, original Google Docs PDF, Zach photographs, and the per-session collapsible OOC reconstruction provenance as historical evidence. Intermediate ZIPs, scripts and troubleshooting pages are optional operational artifacts, not replacements for sources.
+Keep Phase 2 ledgers and the master crosswalk, original Google Docs PDF, Zach photographs, and the per-session collapsible OOC reconstruction provenance as historical evidence. Retain the permanent TXT/SRT archive under `Reconstruction/Sources/Session Transcripts/`, grouped by campaign and original recording batches, in Production and SOD-Migration only. Intermediate ZIPs, scripts and troubleshooting pages are optional operational artifacts, not replacements for sources.
 
 **World names:** Astodan = world; Astofen = elven kingdom; The Grand Eye = continent.

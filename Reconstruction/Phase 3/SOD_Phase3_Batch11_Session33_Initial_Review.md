@@ -21,7 +21,7 @@
 - Core quest likely complete, but exact handling unrecorded. Corruption origin/purpose established at this endpoint; retain Greater Good/network uncertainties. New mystery candidate: unidentified enemy. Update only after journal review.
 - Prewar sanctuary discussion (22:35 interview 15:19–17:39): tentative recollection, not an independently dated Session 33 discovery. Preserve for review of earlier Mausoleum lore.
 - OOC player theory only: possible Scorpinox Empire–Mausoleum connection, prompted by Wiley's tone when asked about the Empire. No answer establishing the connection; keep separate from IC journal and confirmed lore. Revisit in later theorizing.
-- July 3 played per player; contents unknown. Planned scope through legacy 40 / corrected 37, with June gap numbering provisional.
+- Initial July 3 recollection was superseded: planning chat and consultation with the DM’s wife confirm cancellation. Final scope through legacy 40 / corrected 36; June gap numbering remains provisional.
 
 ## Static QA
 - YAML and wiki targets checked against initial ZIP plus this patch. Visual verification in Obsidian pending.

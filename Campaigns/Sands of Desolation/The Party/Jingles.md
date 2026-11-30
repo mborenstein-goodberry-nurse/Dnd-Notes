@@ -278,7 +278,7 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** Escapes from a tavern arrangement with the party's help, joins the mausoleum expedition, and uses [[The Wanderer's Guide to the Multiverse/Spells/Polymorph|Polymorph]] on [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]], transforming Owlbear into a baboon. The player recalls Jingles may have appeared earlier; this has not been located in the reconstructed history.
+- **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** Escapes from a tavern arrangement with the party's help, joins the [[Worlds/Astodan/Places/Infinite Mausoleum|mausoleum]] expedition, and uses [[The Wanderer's Guide to the Multiverse/Spells/Polymorph|Polymorph]] on [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]], transforming Owlbear into a baboon. The player recalls Jingles may have appeared earlier; this has not been located in the reconstructed history.
 
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Infinidungeon Explorers|Infinidungeon Explorers]] (Session 29):** Recognized something about the dungeon on an exceptional History check (information lost); summoned ten berserk warriors.

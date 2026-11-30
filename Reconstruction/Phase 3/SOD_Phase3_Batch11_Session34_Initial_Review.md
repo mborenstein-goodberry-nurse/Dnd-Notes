@@ -18,7 +18,7 @@
 ## Deferred worldbuilding
 - Mirage and Jingles: Presumed Dead as of Session 34; no status or history edits until worldbuilding. Nose and jar: retain in caravan inventory/history; strange substance and disappearances as mystery leads. Do not assume magic properties, new item note, or definite death.
 - Vigor and Noisy Owlbear: burial and guidance; Comet draw in existing genuine campaign deck and Owlbear history; applied outcome pending. Sprout is already mentioned in earlier journals, not a new introduction. Consider companion note only after review. Sirvanna: travel/arrival, no new city note without confirmation. Add relevant party histories and reciprocal relationships only when supported. No Scorpinox theory promoted to lore.
-- Session 35 is confirmed played July 3 by player; contents unknown. Keep source numbering and later links unchanged until respective reconstruction.
+- Superseded initial assumption: July 3 was canceled, confirmed through planning chat and consultation with the DM’s wife. Next played session is canonical 35 / legacy 39, Into Sirvana.
 
 ## Static QA
 - YAML, wiki targets against baseline plus Session 33 player patch, full-width dashboard validator, and archive integrity checked. Visual verification in Obsidian pending.

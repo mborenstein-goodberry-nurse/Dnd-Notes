@@ -678,7 +678,7 @@ if (results.length) {
 
 Before Sands of Desolation, the surrounding sub-kingdoms repeatedly intervened against demonic summoning in the Resurgence. The original pre-session notes attribute the Resurgence's continued tolerance to its production of valuable trading resources; this is an **attributed historical explanation**, not independent confirmation of its rulers' actual motives. This overview comes from the player's retrospective account (2026-11-05).
 
-**Spelling note:** The player reports *Sirvanna*; some existing session notes use *Sirvana*. The latter is retained as an alias pending review of primary records.
+**Spelling note:** The player’s preferred spelling is now *Sirvana*. The existing `Sirvanna.md` path is retained for link stability, with Sirvana as an alias.
 
 
 - **[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]] (Session 34):** Party enters Sirvana proper, a gilded, wealth-conscious city. Guards are rude and hostile toward foreigners; stone credit cards are used. Wiley explains flagged map regions are city-states/vassals of the centrally named region. Capital status and payment mechanics remain unknown.

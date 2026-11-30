@@ -2,7 +2,7 @@
 
 Historical cutoff: end of Session 36. Based on the Midway Snapshot and consolidated journal patch. Import journal patch first, then this patch. New lore may be added after Zach/Wiley/Vanessa answer; this is not final closeout.
 
-- Core quest Completed; Curator corruption **Partially Answered** because the Greater Good and network portions remain open, even though the primary cause is answered.
+- Core quest Completed. Initial Partially Answered decision superseded by player review: Curator corruption **Resolved**, because it was staged, not real. Greater Good/network questions remain separate.
 - Mirage and Jingles Presumed Dead as of Session 34, Owlbear Dead as of Session 36; Ozzy Active as of introduction. No dedicated Nocturne note. Rogue confirmed by Emily via the player on November 30, 2026; subclass and alignment unestablished (stub previously held Chaotic Evil without evidence).
 - Sprout NPC and reciprocal Arthur familiar relation; Hellton settlement; two noble houses; four new mysteries (unidentified enemy, companion losses, vision, Spirit Walk). No specific keep or library orb note yet. Sirvanna filename retained to avoid broken references; Sirvana alias already present. No capital status assumed. No new character attendance inferred.
 - Cart and Deck history expanded; Comet effect and anti-aberration items pending. Separate Evil Owlbear scene retained as player knowledge only; Arthur and Thornwick remain Away.

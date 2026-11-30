@@ -676,7 +676,7 @@ if (results.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/We Be Fishing|We Be Fishing]] (Session 31):** Accidentally selected an ocean room, constructed a boat, fought an Aboleth and reached an island where the Curator waited. A bean raised a pyramid.
 - **[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]] (Session 32):** The Curator directed the party to secure and free the core; completing rooms shortened the distance. In a ruined elven city, Mirage reduced his apparent corruption and he rebooted.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/The Mausoleum’s Final Test|The Mausoleum’s Final Test]] (Session 33):** The company defeats a monster to free the core. The corruption originated with the Curator as a test to prepare heroes against an unidentified enemy. The party passes and receives items intended to defeat aberrations.
+- **[[Campaigns/Sands of Desolation/Session Journal/The Mausoleum’s Final Test|The Mausoleum’s Final Test]] (Session 33):** The company defeats a monster to free the core. The apparent corruption was staged by the Curator as a test, not genuine corruption, designed to prepare heroes against an unidentified enemy. The party passes and receives items intended to defeat aberrations.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]] (Session 34):** The party likely departs at the beginning of this session.
 
@@ -686,4 +686,4 @@ if (results.length) {
 > [!warning]- ✧ Out-of-Character Knowledge
 > Keep player-only information separate from what the party knows.
 > Link the original OOC source note here when applicable.
-> Retrospective clarification (November 27, 2026): the exact historical timing of revelations about the Mausoleum’s purpose remains uncertain; see the [[Reconstruction/Phase 3/SOD_Phase3_Batch10_Clarification_Ledger|restricted reconstruction ledger]]. The first-room meeting with the Curator is confirmed but not dated to a specific session.
+> Retrospective clarification (November 27, 2026): the precise timing of earlier revelations remains uncertain; the test’s purpose was established by Session 33; see the [[Reconstruction/Phase 3/SOD_Phase3_Batch10_Clarification_Ledger|restricted reconstruction ledger]]. The first-room meeting with the Curator is confirmed but not dated to a specific session.

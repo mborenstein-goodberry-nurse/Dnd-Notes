@@ -13,7 +13,7 @@ Source: player reviews and Wiley’s Discord replies supplied November 29–30, 
 - June 12 probable, not independently confirmed. June 5/6 and 19/20 canceled.
 - July 3 canceled (planning chat and DM’s wife); no gap journal. July 11 and 18 are canonical 35 and 36.
 - July 25 and August 1, 15, 22, 29 confirmed via planning chat. August 8 explicitly canceled (Wiley out of state). Legacy 43 excluded. Legacy 44 and 46 remain real missing journals (provisional canonical 39 and 41).
-- Downstream renumbering and crosswalk/tracker update deferred to closeout.
+- Canonical mapping recorded in the Phase 2 crosswalk at closeout; later journal frontmatter remains legacy-numbered until its batch is reconstructed or the June gap is confirmed.
 
 ## OOC theory
 Possible Scorpinox Empire–Mausoleum connection based on the player's impression of Wiley’s tone, not confirmed evidence. Anti-aberration rewards suggest a possible connection to the unidentified enemy, not proof of its identity. Keep separate from party knowledge.

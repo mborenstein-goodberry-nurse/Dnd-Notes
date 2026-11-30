@@ -4,23 +4,23 @@ subtype: NPC
 date: 11-27-2026
 world: Astodan
 campaigns:
-- Sands of Desolation
-status: Unknown
+  - Sands of Desolation
+status: Alive
 statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]]"
 attitude: Hostile
-location: null
-home: null
-origin: null
+location:
+home:
+origin:
 affiliations: []
 relations:
-- person: '[[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]]'
-  type: Hostile counterpart of
-  certainty: DM confirmed origin (Session 29)
+  - person: "[[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]]"
+    type: Hostile counterpart of
+    certainty: DM confirmed origin (Session 29)
 aliases:
-- Evil Owlbear
-- EOB
+  - Evil Owlbear
+  - EOB
 summary: Hostile counterpart of Noisy Owlbear created by a bad Wild Magic surge.
-portrait: null
+portrait:
 tags: []
 ---
 # Evil Noisy Owlbear

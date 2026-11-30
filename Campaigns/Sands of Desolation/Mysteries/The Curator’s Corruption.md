@@ -3,8 +3,8 @@ type: Mystery
 date: 11-27-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Partially Answered
-summary: The Curator originated the corruption as a test; the Greater Good and disrupted network remain unexplained.
+status: Resolved
+summary: The Curator’s apparent corruption was a staged part of the Infinite Mausoleum’s test, not genuine corruption.
 people:
 - '[[Worlds/Astodan/People/The Curator|The Curator]]'
 - '[[Campaigns/Sands of Desolation/The Party/Mirage|Mirage]]'
@@ -33,7 +33,7 @@ tags: []
 
 - [[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]]: Owlbear suspects corruption or malfunction. Mirage’s Mending reduces the apparent corruption; after reboot, the Curator senses only himself. The core remains unsecured. The actual cause and when the party learned it are not established at this historical checkpoint.
 
-- [[Campaigns/Sands of Desolation/Session Journal/The Mausoleum’s Final Test|The Mausoleum’s Final Test]]: The party learns the apparent corruption originated with the Curator as a test. It defeats a monster to free the core. The main cause is answered, but the Greater Good and network remain unresolved.
+- [[Campaigns/Sands of Desolation/Session Journal/The Mausoleum’s Final Test|The Mausoleum’s Final Test]]: The party learns the apparent corruption originated with the Curator as a test. It defeats a monster to free the core. The apparent corruption was staged as part of the test, rather than a genuine corruption or malfunction. This resolves the mystery. The Greater Good and the network remain separate unanswered questions.
 
 ## Discoveries
 
@@ -174,4 +174,4 @@ if (!hasAssociations) {
 ## Related Notes
 
 - [[Worlds/Astodan/People/The Curator|The Curator]] — apparent corruption and network.
-- [[Campaigns/Sands of Desolation/Quest Board/Secure and Free the Core|Secure and Free the Core]] — current objective.
+- [[Campaigns/Sands of Desolation/Quest Board/Secure and Free the Core|Secure and Free the Core]] — completed objective.

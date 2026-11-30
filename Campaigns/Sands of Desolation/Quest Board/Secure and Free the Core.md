@@ -154,4 +154,4 @@ for (const [heading, values] of categories) {
 #### Additional Details
 
 > [!info]- Reconstruction provenance (OOC)
-> The May 30 handwritten notes establish the assignment and the reboot, not completion. The later retrospective description of the test is retained separately; do not mark this quest completed until its outcome is established in the appropriate session.
+> The May 30 handwritten notes establish the assignment and the reboot, not completion. The retrospective description and Wiley’s clarification establish completion in the probable Session 33, when the party defeated a monster to free the core.

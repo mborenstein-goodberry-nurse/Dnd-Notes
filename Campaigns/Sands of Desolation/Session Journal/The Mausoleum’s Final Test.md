@@ -55,7 +55,7 @@ gameDate: Unknown (historical date not verified)
 > > [!tip|session-scenes]- Detailed scene overview (expand)
 > > **The final test**
 > > - The party fights the corruption within the [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]], rather than the Curator himself, and overcomes it.
-> > - The apparent [[Campaigns/Sands of Desolation/Mysteries/The Curator’s Corruption|corruption]] originated with [[Worlds/Astodan/People/The Curator|the Curator]] as part of a test of the party's capabilities.
+> > - The apparent [[Campaigns/Sands of Desolation/Mysteries/The Curator’s Corruption|corruption]] originated with [[Worlds/Astodan/People/The Curator|the Curator]] as a staged test of the party's capabilities, not genuine corruption.
 > > - The Mausoleum was designed to train heroes to fight an unidentified enemy. The party passes the test and receives items intended to defeat aberrations.
 >
 > > [!footer]
@@ -67,7 +67,7 @@ gameDate: Unknown (historical date not verified)
 
 Following the last documented encounter with [[Worlds/Astodan/People/The Curator|the Curator]], the party confronted the corruption within the [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]. They fought the corruption itself, rather than the Curator, and overcame it. The party defeated a monster to free the core; the creature’s identity and combat details are not preserved.
 
-The apparent [[Campaigns/Sands of Desolation/Mysteries/The Curator’s Corruption|corruption]] had originated with [[Worlds/Astodan/People/The Curator|the Curator]] as part of a test. The Mausoleum was intended to train heroes capable of fighting an enemy whose identity was not disclosed. The party successfully passed the test and received items intended to defeat aberrations, although their identities and recipients are not recorded.
+The apparent [[Campaigns/Sands of Desolation/Mysteries/The Curator’s Corruption|corruption]] had been staged by [[Worlds/Astodan/People/The Curator|the Curator]] as part of a test; he was not genuinely corrupted. The Mausoleum was intended to train heroes capable of fighting an enemy whose identity was not disclosed. The party successfully passed the test and received items intended to defeat aberrations, although their identities and recipients are not recorded.
 
 The party had reached the conclusion of the Mausoleum’s test. Their objective had been to [[Campaigns/Sands of Desolation/Quest Board/Secure and Free the Core|secure and free the core]]; the objective was achieved by defeating the monster. The party likely departed at the beginning of the following session.
 
@@ -75,7 +75,7 @@ The party had reached the conclusion of the Mausoleum’s test. Their objective 
 ## ✧ Questions & Mysteries
 
 - **[[Campaigns/Sands of Desolation/Mysteries/The Mausoleum’s Unidentified Enemy|The Mausoleum’s Unidentified Enemy]]:** Who or what was the [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]] designed to prepare heroes to fight?
-- **[[Campaigns/Sands of Desolation/Mysteries/The Curator’s Corruption|The Curator’s corruption]]:** What did the “Greater Good” and the disrupted network signify, if anything beyond the test?
+- **Greater Good and network:** The [[Campaigns/Sands of Desolation/Mysteries/The Curator’s Corruption|apparent corruption]] is resolved as a staged test. What, if anything, did the “Greater Good” and disrupted network signify beyond that test?
 
 > [!warning]- ✧ OOC Reconstruction Provenance — Probable Session
 > **Chronology:** No original journal, contemporary recording or indexed handwritten page has been located for legacy slot 35. The player considers a June 12, 2025 session probable based on the missing narrative interval; Wiley could not confirm the date. In the subsequent player review, the player recalled that the apparent losses actually occurred at the beginning of the following session, not this one. The player was absent from Session 33 and cannot establish the rest of the attendance; presence of individual characters is unverified. June 12 is the provisional calendar date (June 13 under the adjacent journal-date convention). Corrected session number 33 assumes the session occurred. June 5/6 and June 19/20 were canceled. The title is editorial, not an original session title, and was approved during player review.

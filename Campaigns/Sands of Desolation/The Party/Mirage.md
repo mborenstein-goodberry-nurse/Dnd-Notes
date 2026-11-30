@@ -5,7 +5,7 @@ date: 11-20-2026
 campaign: Sands of Desolation
 world: Astodan
 player: Emily
-race: 
+race: "[[The Wanderer's Guide to the Multiverse/Races/Autognome|Autognome]]"
 class:
 subclass:
 level:
@@ -40,7 +40,7 @@ alignment: Chaotic Neutral
 
 ## Description
 
-An unusually small, one-eyed metallic being encountered at [[Worlds/Astodan/People/Zoff|Zoff]]'s shop in a settlement near [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]. It can alter its size and says a soul is bound within its body. Its **race, class, level, origin and mechanical nature remain unknown**; do not infer a standard Construct race from its appearance.
+An unusually small, one-eyed metallic being encountered at [[Worlds/Astodan/People/Zoff|Zoff]]'s shop in a settlement near [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]. It can alter its size and says a soul is bound within its body. Its race is **Autognome**, confirmed out of character by Emily. Its actual class, subclass, level, origin and soul-binding mechanics remain unconfirmed.
 
 ## Background & History
 
@@ -279,13 +279,13 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** Introduced at the magic shop, asks to accompany the company to the mausoleum, is temporarily nicknamed **Dan** by a Ring of Spelling alteration of Banishment (not a lasting name or identity change), and helps solve the entrance puzzle according to Zach's notes.
+- **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** Introduced at the magic shop, asks to accompany the company to the [[Worlds/Astodan/Places/Infinite Mausoleum|mausoleum]], is temporarily nicknamed **Dan** by a [[Campaigns/Sands of Desolation/Other/Ring of Spelling|Ring of Spelling]] alteration of [[The Wanderer's Guide to the Multiverse/Spells/Banishment|Banishment]] (not a lasting name or identity change), and helps solve the entrance puzzle according to Zach's notes.
 
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Infinidungeon Explorers|Infinidungeon Explorers]] (Session 29):** Severed heads of the Dracohydra.
-- **[[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...|A Fucking Hydra of all Things...]] (Session 30):** Intervened in the conflict with Jonks, swallowed him (possibly an ability), and drew Balance, changing from Lawful Neutral to Chaotic Neutral.
-- **[[Campaigns/Sands of Desolation/Session Journal/We Be Fishing|We Be Fishing]] (Session 31):** Fought the Aboleth and killed the Mummy Lord with Sneak Attack.
-- **[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]] (Session 32):** Questions arose about her connection to Modrons and a collective mind. Used Mending on the Curator, reducing apparent corruption and prompting a reboot.
+- **[[Campaigns/Sands of Desolation/Session Journal/Infinidungeon Explorers|Infinidungeon Explorers]] (Session 29):** Severed heads of the [[The Wanderer's Guide to the Multiverse/Bestiary/Dracohydra|Dracohydra]].
+- **[[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...|A Fucking Hydra of all Things...]] (Session 30):** Intervened in the conflict with [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]], swallowed him (possibly an ability), and drew Balance, changing from Lawful Neutral to Chaotic Neutral.
+- **[[Campaigns/Sands of Desolation/Session Journal/We Be Fishing|We Be Fishing]] (Session 31):** Fought the [[The Wanderer's Guide to the Multiverse/Bestiary/Aboleth|Aboleth]] and killed the [[The Wanderer's Guide to the Multiverse/Bestiary/Mummy Lord|Mummy Lord]] with Sneak Attack.
+- **[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]] (Session 32):** Questions arose about her connection to Modrons and a collective mind. Used [[The Wanderer's Guide to the Multiverse/Spells/Mending|Mending]] on [[Worlds/Astodan/People/The Curator|the Curator]], reducing apparent corruption and prompting a reboot.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]] (Session 34):** Seized from outside the cart, struck and dragged away by an unidentified attacker; belongings recovered. Presumed dead, not confirmed dead.
 
@@ -294,3 +294,4 @@ if (mysteries.length) {
 > [!warning]- OOC / source boundaries
 > Confirmed PC played by Emily while temporarily stepping away from Arthur/Damien/Soren; **not** a replacement due to Arthur's death or retirement. Soul-binding is described in the recording but the underlying magical mechanics are unknown. First observed in [[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]].
 > Emily’s November 27, 2026 clarification: Mirage was not a Modron, but worked for them. The circumstances of separation and possible pursuit remain mysteries to the party; do not backdate this player-only fact.
+> Emily confirmed Mirage is an Autognome (November 30, 2026). Wiley described her class as “you think a rogue”; Rogue is a tentative impression, not a confirmed class or subclass. The observed Sneak Attack is consistent with that impression but does not establish her actual build. These retrospective clarifications do not establish when the party learned her race or class.

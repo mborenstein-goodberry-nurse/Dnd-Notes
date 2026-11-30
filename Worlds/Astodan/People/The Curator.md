@@ -4,19 +4,19 @@ subtype: NPC
 date: 11-27-2026
 world: Astodan
 campaigns:
-- Sands of Desolation
-status: Unknown
+  - Sands of Desolation
+status: Alive
 statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/The Mausoleum’s Final Test|The Mausoleum’s Final Test]]"
 attitude: Mixed
-location: '[[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]'
-home: null
-origin: null
+location: "[[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]"
+home:
+origin:
 affiliations: []
 relations: []
 aliases:
-- Curator
+  - Curator
 summary: Mechanical guide of the Infinite Mausoleum who tested the party through apparent corruption.
-portrait: null
+portrait:
 tags: []
 ---
 # The Curator
@@ -53,7 +53,7 @@ tags: []
 
 ## Description
 
-A mechanical figure encountered inside the [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]. He guides the party through the rooms and explains the core objective. His apparent corruption and network behavior remain unexplained to the characters at this checkpoint.
+A mechanical figure encountered inside the [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]. He guides the party through the rooms and explains the core objective. His apparent corruption was staged as part of the test, as established in Session 33. The wider network behavior remains unexplained.
 
 ## Relationships & Affiliations
 ```dataviewjs

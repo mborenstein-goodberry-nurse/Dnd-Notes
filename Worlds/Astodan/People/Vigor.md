@@ -4,36 +4,36 @@ subtype: NPC
 date: 11-18-2026
 world: Astodan
 campaigns:
-- Sands of Desolation
-status: Unknown
+  - Sands of Desolation
+status: Alive
 statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]]"
 attitude: Helpful
-location: null
-home: null
-origin: null
+location:
+home:
+origin:
 affiliations: []
 relations:
-- person: '[[Worlds/Astodan/People/Guile|Guile]]'
-  type: Fellow Creator
-  certainty: Confirmed (retrospective cosmology)
-- person: '[[Worlds/Astodan/People/Dread|Dread]]'
-  type: Fellow Creator
-  certainty: Confirmed (retrospective cosmology)
-- person: '[[Worlds/Astodan/People/Hostility|Hostility]]'
-  type: Fellow Creator
-  certainty: Confirmed (retrospective cosmology)
-- person: '[[Worlds/Astodan/People/Purity|Purity]]'
-  type: Fellow Creator
-  certainty: Confirmed (retrospective cosmology)
-- person: '[[Worlds/Astodan/People/Bastion|Bastion]]'
-  type: Associated arch-being
-  certainty: DM confirmed (retrospective)
-- person: '[[Worlds/Astodan/People/Narci|Narci]]'
-  type: Patron of; Narci identifies as servant
-  certainty: Confirmed (Session 19)
+  - person: "[[Worlds/Astodan/People/Guile|Guile]]"
+    type: Fellow Creator
+    certainty: Confirmed (retrospective cosmology)
+  - person: "[[Worlds/Astodan/People/Dread|Dread]]"
+    type: Fellow Creator
+    certainty: Confirmed (retrospective cosmology)
+  - person: "[[Worlds/Astodan/People/Hostility|Hostility]]"
+    type: Fellow Creator
+    certainty: Confirmed (retrospective cosmology)
+  - person: "[[Worlds/Astodan/People/Purity|Purity]]"
+    type: Fellow Creator
+    certainty: Confirmed (retrospective cosmology)
+  - person: "[[Worlds/Astodan/People/Bastion|Bastion]]"
+    type: Associated arch-being
+    certainty: DM confirmed (retrospective)
+  - person: "[[Worlds/Astodan/People/Narci|Narci]]"
+    type: Patron of; Narci identifies as servant
+    certainty: Confirmed (Session 19)
 aliases: []
 summary: Creator deity named by Narci; appeared to Noisy Owlbear as a green-armored knight in the Infinite Mausoleum.
-portrait: null
+portrait:
 tags: []
 ---
 # Vigor

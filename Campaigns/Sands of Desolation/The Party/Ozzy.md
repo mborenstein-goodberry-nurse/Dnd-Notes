@@ -281,9 +281,9 @@ if (mysteries.length) {
 ## Campaign History & Knowledge
 
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]] (Session 35):** Joins the party after being chased from a shop for stealing. Drinks rat poison with the Hellton tavern owner without apparent ill effect; discovers hidden passages likely beneath the keep.
+- **[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]] (Session 35):** Joins the party after being chased from a shop for stealing. Drinks rat poison with [[Worlds/Astodan/Places/The Hellton|the Hellton]] tavern owner without apparent ill effect; discovers hidden passages likely beneath the keep.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** Pulls the joined orb away from Owlbear using a tarp, recovers unspecified belongings after his death, attempts to steal a library orb and kills a guard during the fire. Recovery of the library orb is unknown.
+- **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** Pulls the [[Campaigns/Sands of Desolation/Mysteries/The Hemisphere of Gideon|joined orb]] away from [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Owlbear]] using a tarp, recovers unspecified belongings after his death, attempts to steal a library orb and kills a guard during the fire. Recovery of the library orb is unknown.
 
 ## Additional Details
 

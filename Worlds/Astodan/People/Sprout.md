@@ -4,21 +4,21 @@ subtype: NPC
 date: 11-30-2026
 world: Astodan
 campaigns:
-- Sands of Desolation
+  - Sands of Desolation
 status: Alive
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]]'
-attitude: Unknown
-location: '[[Worlds/Astodan/Places/Sirvanna|Sirvana]]'
-home: null
-origin: null
+statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]]"
+attitude: Helpful
+location: "[[Worlds/Astodan/Places/Sirvanna|Sirvana]]"
+home:
+origin:
 affiliations: []
 relations:
-- person: '[[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]]'
-  type: Warlock familiar of
-  certainty: Confirmed by player review (Session 34)
+  - person: "[[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]]"
+    type: Warlock familiar of
+    certainty: Confirmed by player review (Session 34)
 aliases: []
 summary: Carrot golem warlock familiar of Arthur Morgan; rediscovered in the party cart.
-portrait: null
+portrait:
 tags: []
 ---
 # Sprout

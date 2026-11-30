@@ -19,7 +19,40 @@
 - **27 numbered sessions have neither an audio candidate nor Zach photo match at present**; many still have existing journals, and Session 1 has a firsthand DM recap in B01 (not a live Session 1 scene). This is not the same as 27 sessions being historically undocumented.
 - Early **Batch C** directly helps Sessions **20, 22, 24, 25, 27, 28**. The chief recovered missing-journal candidate is **Session 24**.
 
-## Complete numbered-session crosswalk
+## Phase 3 chronology reconciliation — through Batch 11 (November 30, 2026)
+
+The original table and counts below are a frozen **legacy evidence inventory**, not the current canonical journal numbers. Preserve recording identifiers, original dates and photograph assignments. The following mapping supersedes earlier assumptions of weekly play. Canonical numbers remain conditional on the probable June 12/13 session; no global rewrite of later journal frontmatter yet.
+
+| Legacy slot | Canonical session | Date / disposition |
+|---:|---:|---|
+| 24 | 24 | March 28, 2025 — recovered from C05/C06 |
+| 29–30 | 29–30 | May 2 and 9 — reconstructed |
+| 31 | — | May 16 — SpongeBob one-shot, excluded |
+| 32 | 31 | May 23 — We Be Fishing |
+| 33 | 32 | May 30 — A Rest Before Battle |
+| 34 | — | June 5/6 — canceled |
+| 35 | 33 | June 12/13 — probable; The Mausoleum’s Final Test (reconstructed) |
+| 36 | — | June 19/20 — canceled |
+| 37 | 34 | June 27 — A Whole Thang |
+| 38 | — | July 3 — canceled, planning chat and DM’s wife |
+| 39 | 35 | July 11 — Into Sirvana |
+| 40 | 36 | July 18 — Death of a Wanderer |
+| 41 | 37 | July 25 — Duality of Mason, confirmed |
+| 42 | 38 | August 1 — Burn that shit, confirmed |
+| 43 | — | August 8 — explicit cancellation; Wiley out of state |
+| 44 | 39 | August 15 — confirmed played, journal missing |
+| 45 | 40 | August 22 — Highlander Rules, confirmed |
+| 46 | 41 | August 29 — confirmed played, journal missing |
+| 47–54 | 42–49 | September 5 to October 24 — retain original evidence assignments |
+| 55 | — | October 31 — separate canonical Halloween one-shot, outside main numbering |
+| 56–90 | 50–84 | November 7 onward — subtract six from legacy integer labels |
+| 74.5 | 68.5 | Supplemental entry, not an extra integer session |
+| 91 | 85 | Existing later journal and transcript files; not reconstructed |
+| 92 | 86 | Latest labeled transcript; journal not yet present in this snapshot |
+
+August 15 and 29 are the two known remaining missing integer journals. June 12 is the only unresolved session-existence question among these identified gaps; later calendar breaks and date discrepancies are not exhaustively verified. Legacy 72's duplicate date and legacy 81's empty journal remain later review items. Current projected total through legacy 92: 86 main sessions, conditional on these assumptions. The source archive now includes both Sands of Desolation and What Lies Beneath under Reconstruction/Sources/Session Transcripts; retain original filenames and TXT/SRT pairs in Production and SOD-Migration, not template branches.
+
+## Complete numbered-session crosswalk (original legacy inventory)
 
 Legend: **A** = existing numbered phone recording, **B** = early unidentified-batch recording, **C** = final nine, **Zach** = photo note reference. `?` after an identifier means candidate/uncertain assignment.
 
