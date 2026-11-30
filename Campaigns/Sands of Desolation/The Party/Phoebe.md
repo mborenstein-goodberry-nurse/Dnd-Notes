@@ -20,11 +20,13 @@ home: null
 location: null
 affiliations: []
 relations: []
-image: null
+image: '[[z_Assets/Sands of Desolation/Phoebe Sketch.jpg]]'
 ---
 # Phoebe
 
 > [!fas-infobox] ✧ Party Member Overview
+> ![[z_Assets/Sands of Desolation/Phoebe Sketch.jpg|240]]
+>
 > **Player:** `VIEW[{player}]`
 >
 > **Race:** `=this.race`

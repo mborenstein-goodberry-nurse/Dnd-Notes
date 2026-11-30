@@ -22,7 +22,7 @@ relations:
 aliases: []
 summary: Arch Fiend associated with Guile in older campaign lore; no Sands-party encounter established through Session
   21.
-portrait: null
+portrait: '[[z_Assets/Sands of Desolation/Iferit.jpg]]'
 tags: []
 ---
 # Iferit

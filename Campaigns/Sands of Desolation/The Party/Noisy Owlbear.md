@@ -19,12 +19,14 @@ relations:
   certainty: DM confirmed origin (Session 29)
 aliases: []
 summary: "Satyr druid played by Zach Glass; returned after his Session 16 death, then died in Session 36 after touching the joined hemispheres."
-image:
+image: '[[z_Assets/Sands of Desolation/Noisy Owlbear.png]]'
 tags: []
 ---
 # Noisy Owlbear
 
 > [!fas-infobox] ✧ Party Member Overview
+> ![[z_Assets/Sands of Desolation/Noisy Owlbear.png|240]]
+>
 > **Player:** `VIEW[{player}]`
 >
 > **Race:** `=this.race`

@@ -18,7 +18,7 @@ relations:
   certainty: Player account (retrospective)
 aliases: []
 summary: Arch Devil associated with Dread, encountered and reportedly freed in a previous Astodan campaign.
-portrait: null
+portrait: '[[z_Assets/Sands of Desolation/Withengar.jpg]]'
 tags: []
 ---
 # Withengar

@@ -23,11 +23,13 @@ relations:
 - person: '[[Worlds/Astodan/People/Baba Eris Whitewood]]'
   type: Enemy; Thornwick attributes his exile and skull curse to her
   certainty: Confirmed
-image: null
+image: '[[z_Assets/Sands of Desolation/Thornwick.jpg]]'
 ---
 # Thornwick
 
 > [!fas-infobox] ✧ Party Member Overview
+> ![[z_Assets/Sands of Desolation/Thornwick.jpg|240]]
+>
 > **Player:** `VIEW[{player}]`
 >
 > **Race:** `=this.race`
@@ -324,3 +326,7 @@ if (mysteries.length) {
 ### Unique Abilities
 
 ### Inventory
+
+> [!note]- Additional character art
+> **Thornwick on his axe**
+> ![[z_Assets/Sands of Desolation/Thornwick on his Axe.jpg|360]]

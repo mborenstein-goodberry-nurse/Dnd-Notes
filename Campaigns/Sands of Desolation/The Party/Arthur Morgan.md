@@ -33,11 +33,13 @@ relations:
 - person: "[[Worlds/Astodan/People/Sprout|Sprout]]"
   type: Has warlock familiar
   certainty: Confirmed by player review (Session 34)
-image: null
+image: '[[z_Assets/Sands of Desolation/Arthur Morgan (2).jpg]]'
 ---
 # Arthur Morgan
 
 > [!fas-infobox] ✧ Party Member Overview
+> ![[z_Assets/Sands of Desolation/Arthur Morgan (2).jpg|240]]
+>
 > **Player:** `VIEW[{player}]`
 >
 > **Race:** `=this.race`
@@ -345,3 +347,7 @@ if (mysteries.length) {
 ### Unique Abilities
 
 ### Inventory
+
+> [!note]- Additional character art
+> **Portrait sketch**
+> ![[z_Assets/Sands of Desolation/Arthur Morgan.jpg|360]]

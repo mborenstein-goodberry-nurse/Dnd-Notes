@@ -30,12 +30,14 @@ aliases:
 - Diane Aceso Quest
 - Diane Quest
 summary: Devotee of Apollo and Life Domain cleric with two Circle of Stars druid levels; Weary's wife and traveling companion.
-image: null
+image: '[[z_Assets/Sands of Desolation/Diane Quest.png]]'
 tags: []
 ---
 # Diane
 
 > [!fas-infobox] ✧ Party Member Overview
+> ![[z_Assets/Sands of Desolation/Diane Quest.png|240]]
+>
 > **Player:** `VIEW[{player}]`
 >
 > **Race:** `=this.race`
@@ -367,3 +369,7 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > The pre-campaign history is based on a retrospective player account. Preserve the order in which later-session information becomes known; do not backfill future reveals into Session 1. Do not assume Diane knew about Havoc while Weary was magically prevented from telling her.
+
+> [!note]- Additional character art
+> **Diane and Weary**
+> ![[z_Assets/Sands of Desolation/Diane and Weary.jpg|360]]

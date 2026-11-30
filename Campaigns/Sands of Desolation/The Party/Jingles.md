@@ -17,12 +17,14 @@ affiliations: []
 relations: []
 aliases: []
 summary: "Autumn eladrin clown played by Dalton; presumed dead after disappearing, leaving his clown nose."
-image:
+image: '[[z_Assets/Sands of Desolation/Jingles.jpg]]'
 tags: []
 ---
 # Jingles
 
 > [!fas-infobox] ✧ Party Member Overview
+> ![[z_Assets/Sands of Desolation/Jingles.jpg|240]]
+>
 > **Player:** `VIEW[{player}]`
 >
 > **Race:** `=this.race`

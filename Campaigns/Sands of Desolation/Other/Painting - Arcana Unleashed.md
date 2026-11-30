@@ -16,3 +16,9 @@ summary: A strange pairing we found in an old painting
 > - [[Graves Hellborne]] - Pirate king
 > - [[Drax]] 
 > - [[Karnet]]
+> - Zayine
+
+
+**Incomplete portrait reference**
+
+![[z_Assets/Sands of Desolation/Incomplete Arcana Unleashed Portrait.jpg|500]]

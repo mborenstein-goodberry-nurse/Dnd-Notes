@@ -20,12 +20,14 @@ relations:
 aliases:
 - Isabelle Veldrama
 summary: Falatir's wife and Ben's replacement PC, who joined the party in Session 10.
-image: null
+image: '[[z_Assets/Sands of Desolation/Isabelle.jpg]]'
 tags: []
 ---
 # Isabelle
 
 > [!fas-infobox] ✧ Party Member Overview
+> ![[z_Assets/Sands of Desolation/Isabelle.jpg|240]]
+>
 > **Player:** `VIEW[{player}]`
 >
 > **Race:** `=this.race`

@@ -30,11 +30,13 @@ relations:
 - person: "[[Worlds/Astodan/People/Jonks Jr|Jonks Jr.]]"
   type: "Creator/former master and continuing loyal companion"
   certainty: "DM confirmed (Session 24)"
-image: null
+image: '[[z_Assets/Sands of Desolation/Jonks.jpg]]'
 ---
 # Jonks
 
 > [!fas-infobox] ✧ Party Member Overview
+> ![[z_Assets/Sands of Desolation/Jonks.jpg|240]]
+>
 > **Player:** `VIEW[{player}]`
 >
 > **Race:** `=this.race`
@@ -312,3 +314,7 @@ if (mysteries.length) {
 ### Unique Abilities
 
 ### Inventory
+
+> [!note]- Additional character art
+> **Character sketch**
+> ![[z_Assets/Sands of Desolation/Jonks Sketch.jpg|360]]

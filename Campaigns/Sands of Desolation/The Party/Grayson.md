@@ -25,11 +25,13 @@ relations:
 - person: '[[Worlds/Astodan/People/Xerac]]'
   type: Warlock patron; pact terms unknown
   certainty: Confirmed
-image: null
+image: '[[z_Assets/Sands of Desolation/Grayson.jpg]]'
 ---
 # Grayson
 
 > [!fas-infobox] ✧ Party Member Overview
+> ![[z_Assets/Sands of Desolation/Grayson.jpg|240]]
+>
 > **Player:** `VIEW[{player}]`
 >
 > **Race:** `=this.race`

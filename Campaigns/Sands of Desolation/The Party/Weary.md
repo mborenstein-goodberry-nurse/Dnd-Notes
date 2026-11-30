@@ -44,12 +44,14 @@ aliases:
 - Weary Quest
 - Weary Consistently Chaotic Oddball Quest
 summary: Tiefling Wild Magic sorcerer from Tangambalanga, husband of Diane; scarred by a soul-consuming sword containing Havoc.
-image: null
+image: '[[z_Assets/Sands of Desolation/Weary Quest.jpg]]'
 tags: []
 ---
 # Weary
 
 > [!fas-infobox] ✧ Party Member Overview
+> ![[z_Assets/Sands of Desolation/Weary Quest.jpg|240]]
+>
 > **Player:** `VIEW[{player}]`
 >
 > **Race:** `=this.race`
@@ -387,3 +389,10 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > The pre-campaign history is based on a retrospective player account. Preserve the order in which later-session information becomes known; do not backfill future reveals into Session 1. Do not assume Diane knew about Havoc while Weary was magically prevented from telling her.
+
+> [!note]- Additional character art
+> **Diane and Weary**
+> ![[z_Assets/Sands of Desolation/Diane and Weary.jpg|360]]
+
+> [!note]- OOC later progression evidence
+> See [[Reconstruction/Phase 3/SOD_Phase3_Batch12_Supplemental_Evidence|Batch 12 supplemental evidence]] for player-confirmed later multiclass/patron information. Exact timing remains unverified; the historical checkpoint is unchanged.

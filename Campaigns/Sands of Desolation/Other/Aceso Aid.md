@@ -16,6 +16,8 @@ tags: []
 
 #### Overview
 
+![[z_Assets/Sands of Desolation/Aceso Aide.jpg|500]]
+
 **Transport Medium:** `=this.transport`  
 **Transport Type:** `=this.transportType`  
 **Status:** `=this.status`  

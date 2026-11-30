@@ -18,11 +18,13 @@ home: null
 location: '[[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]'
 affiliations: []
 relations: []
-image: null
+image: '[[z_Assets/Sands of Desolation/Amorpha.jpg]]'
 ---
 # Amorpha
 
 > [!fas-infobox] ✧ Party Member Overview
+> ![[z_Assets/Sands of Desolation/Amorpha.jpg|240]]
+>
 > **Player:** `VIEW[{player}]`
 >
 > **Race:** `=this.race`
