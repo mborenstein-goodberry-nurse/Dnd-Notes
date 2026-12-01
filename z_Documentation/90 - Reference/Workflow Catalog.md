@@ -19,7 +19,7 @@
 | **After play** | Edit journal and relevant notes; inspect trackers | Produce a readable chronicle, link established entities, update statuses and open threads |
 | **Occasional upkeep** | Check dates, links, assets, metadata and queries | Preserve historical accuracy and correct uncertain or stale information |
 
-[[z_Documentation/05 - Your First Session|Your First Session]] is the beginner-friendly walkthrough.
+[[z_Documentation/03 - Your First Session|Your First Session]] is the beginner-friendly walkthrough.
 
 ## Recommended human post-session process
 

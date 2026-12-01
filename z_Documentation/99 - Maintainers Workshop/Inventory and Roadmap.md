@@ -1,6 +1,7 @@
 # Documentation Inventory and Roadmap
 
-**Audit date:** November 30, 2026  
+**Framework audit date:** November 30, 2026  
+**Documentation milestone review:** December 1, 2026  
 **Framework source:** `Development 12.zip`; cross-checked against `Production Batch 12.zip` and `Migration Batch 12.zip`.  
 **Historical process source:** Reconstruction notes in `Migration Batch 12.zip`, through Batch 11 closeout and Batch 12 supplemental evidence.  
 **Verification status:** Static file/configuration review. Owner reported successful calendar and standard session creation in Developments and SOD-Migration, and a successful People Viewer smoke test. ZIPs do not prove live rendering or Git state.
@@ -55,16 +56,21 @@ The general user handbook always presents the **simplest supported no-AI, no-rec
 - Keep humor occasional and subordinate to clarity; never embed it in commands or risk warnings.
 - Documentation should accompany framework changes, but the original project's branches and merge strategy are an internal example rather than a consumer instruction.
 
-## Chapters drafted from the Development snapshot
+## Core user manual — written
 
-- [[z_Documentation/03 - Getting Started|Getting Started]] — first-open orientation and basic dependency checks.
-- [[z_Documentation/04 - Creating Your First Campaign|Creating Your First Campaign]] — what the New Campaign macro actually creates, the Setup Quest, calendar requirements and verification.
-- [[z_Documentation/05 - Your First Session|Your First Session]] — ordinary session lifecycle.
-- [[z_Documentation/06 - The Campaign Dashboard|The Campaign Dashboard]] — verified dashboard controls, contextual actions and dynamic sections.
+- [[z_Documentation/01 - Getting Started|Getting Started]] — first-open orientation and basic dependency checks.
+- [[z_Documentation/02 - Creating Your First Campaign|Creating Your First Campaign]] — what the New Campaign macro actually creates, the Setup Quest, calendar requirements and verification.
+- [[z_Documentation/03 - Your First Session|Your First Session]] — ordinary session lifecycle.
+- [[z_Documentation/04 - The Campaign Dashboard|The Campaign Dashboard]] — verified dashboard controls, contextual actions and dynamic sections.
 
-- [[z_Documentation/07 - People, Places, and Organizations|People, Places, and Organizations]] — record types, field relationships, People Viewer, PC status and chronological history.
+- [[z_Documentation/05 - People, Places, and Organizations|People, Places, and Organizations]] — record types, field relationships, People Viewer, PC status and chronological history.
 
-These are source-reviewed drafts; individual successful smoke tests do not replace full live walkthroughs.
+- [[z_Documentation/06 - Quests and Mysteries|Quests and Mysteries]] — objectives, discovery, priority, and related records.
+- [[z_Documentation/07 - Session Journals and Character References|Session Journals and Character References]] — journal dashboard, chronology, and personal play references.
+- [[z_Documentation/08 - Maps, Images, and Assets|Maps, Images, and Assets]] — map configuration, markers, artwork and banners.
+- [[z_Documentation/09 - DM Screen and the Wanderer's Guide|DM Screen and the Wanderer's Guide]] — shared rules references, spells and the Bestiary.
+
+All nine core user-manual chapters have been written as of December 1, 2026. These are source-reviewed drafts; individual successful smoke tests do not replace full live walkthroughs.
 
 ## Completed framework improvements
 
@@ -75,10 +81,12 @@ These are source-reviewed drafts; individual successful smoke tests do not repla
 
 ## Next chapters
 
-8. Quests and Mysteries.
-9. Session Journals and Character References.
-10. Maps, Images and Assets.
-11. DM Screen and the Wanderer's Guide.
+10. Preparing for a Session.
+11. Chronicling a Session.
+12. Maintaining Your World.
+13. Recordkeeping Conventions.
+
+Optional advanced chapters follow: 14. Working with AI; 15. From Recording to Chronicle; 16. Historical Reconstruction; 17. The AI Collaboration Guide.
 
 Then complete everyday workflows, optional advanced workflows and AI handoff, technical reference, troubleshooting, and the separate Maintainer's Workshop. Finish with a clean-vault walkthrough and link/metadata review.
 
@@ -87,7 +95,7 @@ Then complete everyday workflows, optional advanced workflows and AI handoff, te
 | Finding | Evidence | Next step |
 |---|---|---|
 | Party status parity | Production lacks Away in the Party Member and Campaign templates | Transfer only the reviewed framework change when ready; preserve campaign records |
-| Optional subclass field | Party Member template has race and class but no subclass key | Document manual addition when known; consider template refinement later |
+| Class and subclass display | December 1 framework update introduces separate `class` and `subclass` properties with combined display; Migration existing-note update passed static audit | Confirm live rendering and template installation; integrate the targeted framework change as appropriate |
 | Outdated first-run checklist | `z_System/First Time Setup.md` is only a few bullets and contains an editing artifact | Replace with full onboarding documentation |
 | Stale DM Screen terminology | End of `DM Screen.md` still refers to `Session Reference` | Update to `Character Reference` after review |
 | Sands prompt copy/paste mistake | `z_System/Transcription Prompts.md` uses `What Lies Beneath` under the Sands heading | Correct as part of optional transcription documentation |
@@ -107,7 +115,8 @@ Then complete everyday workflows, optional advanced workflows and AI handoff, te
 - [ ] Validate Main Quest selection, mystery filtering, party sorting and last appearances.
 - [ ] Verify maps, geography relationships, images and inherited banners.
 - [ ] Validate saved plugin and hotkey configuration in a clean installation.
-- [x] Draft the basic manual session overview; expand to a complete daily workflow.
+- [x] Write all nine core user-manual chapters (01–09).
+- [ ] Expand the basic manual session overview into complete everyday workflows (10–13).
 - [ ] Draft optional AI-from-written-notes and recording/transcription/AI workflows as separate tutorials.
 - [ ] Draft archival reconstruction guide using ledgers and reviewed closeouts.
 - [ ] Have a new user follow the guides and an unfamiliar assistant follow the AI handoff.

@@ -10,26 +10,29 @@ aliases:
 > [!info] Welcome, prospective archivist
 > You need not master every arcane mechanism to record a grand adventure. We strongly recommend, however, learning which buttons create entire folders before pressing them at random.
 
-**Start here:** This handbook is for anyone using this Obsidian D&D vault. When I began developing this vault for my own campaigns, I experimented with many different methods to do what I wanted to do. While I've settled on a system that works, **you do not need Git, ChatGPT, recordings, transcripts, or a particular style of campaign to use it.** Those 'advanced processes' are documented in the [[z_Documentation/02 - Workflow Catalog|optional and advanced workflows]] for you to use or disregard. Enjoy!
+**Start here:** This handbook is for anyone using this Obsidian D&D vault. When I began developing this vault for my own campaigns, I experimented with many different methods to do what I wanted to do. While I've settled on a system that works, **you do not need Git, ChatGPT, recordings, transcripts, or a particular style of campaign to use it.** Those 'advanced processes' are documented in the [[z_Documentation/90 - Reference/Workflow Catalog|optional and advanced workflows]] for you to use or disregard. Enjoy!
 
-**Documentation status:** Existing chapters were synchronized against the Development vault on November 30, 2026, with Production and Migration used as cross-checks. Calendar creation and standard session creation have been live-tested; the People Viewer has been smoke-tested. Other procedures still require a complete live walkthrough.
+**Documentation status:** All nine core user-manual chapters (01–09) are written as of December 1, 2026. The framework baseline is the November 30 Development vault, with Production and Migration used as cross-checks and the December 1 class/subclass update incorporated. Everyday and advanced workflow guides and technical references are still in progress. Calendar creation and standard session creation have been live-tested; the People Viewer has been smoke-tested. Other procedures still require a complete live walkthrough.
 
 ## Start your adventure
 
-1. [[z_Documentation/03 - Getting Started|Getting Started]] — what the vault contains, what it needs, and where to begin.
-2. [[z_Documentation/04 - Creating Your First Campaign|Creating Your First Campaign]] — step-by-step setup, calendar, Setup Quest, and verification.
-3. [[z_Documentation/05 - Your First Session|Your First Session]] — prepare for and record your first adventure.
-4. [[z_Documentation/06 - The Campaign Dashboard|The Campaign Dashboard]] — every dashboard button, its purpose, and the records it creates.
-
-5. [[z_Documentation/07 - People, Places, and Organizations|People, Places, and Organizations]] — connect world records, party members and their histories.
+1. [[z_Documentation/01 - Getting Started|Getting Started]] — what the vault contains, what it needs, and where to begin.
+2. [[z_Documentation/02 - Creating Your First Campaign|Creating Your First Campaign]] — step-by-step setup, calendar, Setup Quest, and verification.
+3. [[z_Documentation/03 - Your First Session|Your First Session]] — prepare for and record your first adventure.
+4. [[z_Documentation/04 - The Campaign Dashboard|The Campaign Dashboard]] — every dashboard button, its purpose, and the records it creates.
+5. [[z_Documentation/05 - People, Places, and Organizations|People, Places, and Organizations]] — connect world records, party members and their histories.
+6. [[z_Documentation/06 - Quests and Mysteries|Quests and Mysteries]] — manage objectives, discoveries, unanswered questions, and their relationships.
+7. [[z_Documentation/07 - Session Journals and Character References|Session Journals and Character References]] — chronicle adventures and maintain personal play references.
+8. [[z_Documentation/08 - Maps, Images, and Assets|Maps, Images, and Assets]] — build interactive maps and enrich campaign records with artwork.
+9. [[z_Documentation/09 - DM Screen and the Wanderer's Guide|DM Screen and the Wanderer's Guide]] — navigate, use, and extend the shared gameplay reference library.
 
 ## Reference and deeper learning
 
-- [[z_Documentation/01 - Feature Catalog|Feature Catalog]] — technical feature inventory, separate from the user-facing instructions.
-- [[z_Documentation/02 - Workflow Catalog|Workflow Catalog]] — normal practices and **optional** AI, transcription and reconstruction paths.
-- [[z_Documentation/00 - Inventory and Roadmap|Documentation Roadmap]] — what's verified, what still needs testing, and what we're writing next.
+- [[z_Documentation/90 - Reference/Feature Catalog|Feature Catalog]] — technical feature inventory, separate from the user-facing instructions.
+- [[z_Documentation/90 - Reference/Workflow Catalog|Workflow Catalog]] — normal practices and **optional** AI, transcription and reconstruction paths.
+- [[z_Documentation/99 - Maintainers Workshop/Inventory and Roadmap|Documentation Roadmap]] — what's verified, what still needs testing, and what we're writing next.
 
-- [[z_Documentation/08 - Maintainers Workshop|Maintainer's Workshop]] — technical maintenance notes, separate from ordinary use.
+- [[z_Documentation/99 - Maintainers Workshop|Maintainer's Workshop]] — technical maintenance notes, separate from ordinary use.
 
 ## Read the labels
 

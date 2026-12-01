@@ -94,13 +94,24 @@ Party members use a different button and a different note type:
 
 The level prompt offers the highest existing party level as a starting suggestion, or level **1** if the party is empty. It can be changed to the correct positive whole-number level during creation.
 
-A PC starts with `type: Creature`, `subtype: PC`, and `status: Active`. The PC uses a single `campaign` property instead of an NPC's `campaigns` list. It includes player, race, class, level, background, personality, and relationship information.
+A PC starts with `type: Creature`, `subtype: PC`, and `status: Active`. The PC uses a single `campaign` property instead of an NPC's `campaigns` list. In the updated template, it includes player, race, class, subclass, level, background, personality, and relationship information.
 
 PCs use this status order on the dashboard: **Active → Away → Unknown → Missing → Departed → Retired → Presumed Dead → Dead → Player Departed**. Names are alphabetized within a status group. Use these standard statuses to keep the display predictable.
 
 Use **Away** when a character is still a party member but is temporarily absent or adventuring separately (for example, on a sidequest). Return them to **Active** when they rejoin. Use **Missing** when their whereabouts are unknown, **Departed** when the character has left the party, and **Player Departed** when the player has left the campaign. Update `statusAsOf` to the journal that supports a status change.
 
-**Character rules references:** Where a matching race or class note exists in the Wanderer's Guide, link the `race` and `class` properties to it. An optional `subclass` property can be added manually when established; the current Party Member template does not create it or display it automatically. Keep unknowns blank. For multiclass characters, preserve all confirmed classes/subclasses and make the pairing clear; do not guess levels or subclasses.
+**Character rules references:** Link `race`, `class`, and `subclass` to matching rules notes in the Wanderer's Guide when available. Class and subclass are separate properties, but the Party Member Overview and Campaign Dashboard show them together (for example, Paladin (Oath of Redemption)). A character without an established subclass displays just their class. For a single-class character, enter one class and, if known, one subclass. For a multiclass character, use lists in the same order, one subclass slot for each class. Use `Unknown` as a placeholder for a missing subclass in a multiclass list so subsequent entries stay aligned; the display omits that placeholder. If lists differ in length, the display lists known subclasses separately rather than guessing pairings. Do not guess classes, levels, or subclasses. Older combined class entries can still display when `subclass` is empty; split them into the two properties when convenient.
+
+```yaml
+class:
+  - "[[Cleric]]"
+  - "[[Druid]]"
+subclass:
+  - Unknown
+  - "[[Circle of Stars]]"
+```
+
+This example displays **Cleric; Druid (Circle of Stars)**. The class and subclass links remain independently clickable.
 
 **Do not use New Person for a PC**, and do not use New Party Member for an NPC. Their notes have different destinations, metadata, and dashboard behaviors.
 
@@ -389,5 +400,6 @@ Start with the simplest checks and avoid changing scripts before checking the re
 > [!note] Concerning the location of important persons
 > The records office does not guarantee that a character will remain where the paperwork places them. Adventurers are particularly troublesome in this regard. Update their last known location when the story warrants it.
 
-**Previously:** [[z_Documentation/06 - The Campaign Dashboard|The Campaign Dashboard]]  
+**Next:** [[z_Documentation/06 - Quests and Mysteries|Quests and Mysteries]]
+**Previously:** [[z_Documentation/04 - The Campaign Dashboard|The Campaign Dashboard]]  
 **Return:** [[z_Documentation/The Archivist's Handbook|The Archivist's Handbook]]

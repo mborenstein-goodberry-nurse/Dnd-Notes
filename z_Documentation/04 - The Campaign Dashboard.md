@@ -54,7 +54,7 @@ The buttons in individual dashboard sections may repeat the same action, so ther
 
 **Important:** The in-game date is captured when the note is created; later calendar changes do not automatically rewrite it. If creation fails because the calendar/date is missing, inspect the folder for any partial note before trying again.
 
-**Learn more:** [[z_Documentation/05 - Your First Session|Your First Session]].
+**Learn more:** [[z_Documentation/03 - Your First Session|Your First Session]].
 
 ### New Person
 
@@ -219,6 +219,6 @@ If this is a campaign you intend to use, choose real starting information. Other
 > [!note] A final warning from the records office
 > Pressing a creation button repeatedly because the table has not refreshed is an excellent way to create confusing duplicates. Check the file explorer first. The archivists have enough mysteries already.
 
-**Next:** [[z_Documentation/07 - People, Places, and Organizations|People, Places, and Organizations]]  
-**Previously:** [[z_Documentation/05 - Your First Session|Your First Session]]  
+**Next:** [[z_Documentation/05 - People, Places, and Organizations|People, Places, and Organizations]]  
+**Previously:** [[z_Documentation/03 - Your First Session|Your First Session]]  
 **Return:** [[z_Documentation/The Archivist's Handbook|The Archivist's Handbook]]

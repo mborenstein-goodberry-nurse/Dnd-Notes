@@ -109,5 +109,5 @@ The reference is **not** a replacement for your character sheet or the universal
 | Current in-game date is invalid | Set the calendar's **current** date (year, month, and day), then try creating a **new** session after inspecting any partial note |
 | The Setup Quest remains Main Quest | Check whether its `status` is still Active; while active, it is meant to take priority |
 
-**Next:** [[z_Documentation/05 - Your First Session|Your First Session]].  
+**Next:** [[z_Documentation/03 - Your First Session|Your First Session]].  
 **Return:** [[z_Documentation/The Archivist's Handbook|Handbook]]

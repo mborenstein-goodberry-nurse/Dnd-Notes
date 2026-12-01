@@ -51,7 +51,7 @@ If a block displays as code instead of a button or list, check whether its relev
 - [ ] Open the DM Screen and look at its sections.
 - [ ] Find a rule, spell or creature in the Wanderer's Guide.
 - [ ] Return to the Campaign Index.
-- [ ] Follow [[z_Documentation/04 - Creating Your First Campaign|Creating Your First Campaign]].
+- [ ] Follow [[z_Documentation/02 - Creating Your First Campaign|Creating Your First Campaign]].
 
 ## Troubleshooting the landing page
 
@@ -63,5 +63,5 @@ If a block displays as code instead of a button or list, check whether its relev
 | A layout looks different | Check theme, CSS snippets and relevant layout plugins; basic Markdown content should still be accessible |
 | Content appears out of date | Reload or reopen the affected note; if still stale, fully restart Obsidian |
 
-**Next:** [[z_Documentation/04 - Creating Your First Campaign|Creating Your First Campaign]].  
+**Next:** [[z_Documentation/02 - Creating Your First Campaign|Creating Your First Campaign]].  
 **Return:** [[z_Documentation/The Archivist's Handbook|Handbook]]

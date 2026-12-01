@@ -70,5 +70,5 @@ This recovery procedure remains useful even with automatic calendar creation; it
 
 Your campaign has a readable journal for the session, its trackers reflect any updated notes, and open questions remain available for future play.
 
-**Next:** [[z_Documentation/06 - The Campaign Dashboard|The Campaign Dashboard]].  
+**Next:** [[z_Documentation/04 - The Campaign Dashboard|The Campaign Dashboard]].  
 **Return:** [[z_Documentation/The Archivist's Handbook|Handbook]]
