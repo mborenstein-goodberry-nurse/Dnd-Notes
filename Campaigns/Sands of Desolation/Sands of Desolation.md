@@ -550,6 +550,24 @@ function appendValue(cell, value, sourcePath) {
     appendPart(value);
 }
 
+function formatPartyClass(character) {
+    const list = value => value == null ? [] : (Array.isArray(value) || dv.isArray(value)) ? Array.from(value) : [value];
+    const text = value => value == null ? "" : typeof value.markdown === "function" ? value.markdown() : String(value).trim();
+    const present = value => { const s = text(value); return s !== "" && s.toLowerCase() !== "null"; };
+    const knownSubclass = value => present(value) && text(value).toLowerCase() !== "unknown";
+    const classes = list(character.class);
+    const subclasses = list(character.subclass);
+    const classText = classes.filter(present).map(text).join("; ");
+    const subclassText = subclasses.filter(knownSubclass).map(text).join("; ");
+    if (!classText) return subclassText ? "Subclass: " + subclassText : "-";
+    if (!subclassText) return classText;
+    if (classes.length === subclasses.length && classes.every(present)) {
+        return classes.map((value, i) => text(value) + (knownSubclass(subclasses[i]) ? " (" + text(subclasses[i]) + ")" : "")).join("; ");
+    }
+    // Never infer a class-subclass pairing from differently sized lists.
+    return classText + " (Subclasses: " + subclassText + ")";
+}
+
 if (party.length) {
     const table = document.createElement("table");
     table.className = "dataview table-view-table";
@@ -574,29 +592,7 @@ if (party.length) {
         row.insertCell().appendChild(characterCell(p));
         appendValue(row.insertCell(), p.player, p.file.path);
         appendValue(row.insertCell(), p.race, p.file.path);
-        const classCell = row.insertCell();
-        const classes = isArrayValue(p.class) ? Array.from(p.class) : [p.class];
-        const subclasses = isArrayValue(p.subclass) ? Array.from(p.subclass) : [p.subclass];
-        if (!classes.some(hasContent)) {
-            appendValue(classCell, p.subclass, p.file.path);
-        } else if (classes.length === subclasses.length) {
-            classes.forEach((value, i) => {
-                if (i) classCell.appendChild(document.createTextNode("; "));
-                appendValue(classCell, value, p.file.path);
-                if (hasContent(subclasses[i])) {
-                    classCell.appendChild(document.createTextNode(" ("));
-                    appendValue(classCell, subclasses[i], p.file.path);
-                    classCell.appendChild(document.createTextNode(")"));
-                }
-            });
-        } else {
-            appendValue(classCell, p.class, p.file.path);
-            if (hasContent(p.subclass)) {
-                classCell.appendChild(document.createTextNode(" ("));
-                appendValue(classCell, p.subclass, p.file.path);
-                classCell.appendChild(document.createTextNode(")"));
-            }
-        }
+        appendValue(row.insertCell(), formatPartyClass(p), p.file.path);
         appendValue(row.insertCell(), p.level, p.file.path);
         appendValue(row.insertCell(), p.status ?? "Unknown", p.file.path);
     }
