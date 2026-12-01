@@ -9,11 +9,11 @@
 - **Optional:** AI assistance, with or without recordings; **recording → transcription → AI** is a combined advanced tutorial. Recording alone can also be used to verify details. Historical reconstruction is another specialized optional process.
 - **Maintainer-specific:** Our source project's Git branches, testing and migration routines. These are not instructions for ordinary users.
 
-## Standard session lifecycle — no recordings, AI or Git
+## Standard session lifecycle
 
 | Stage | Core tool | Recommended practice |
 |---|---|---|
-| **Campaign setup** | Create campaign, folder structure, Setup Quest, Session 0 and trackers; configure calendar for dated sessions | Fill in the party, character reference, world and starting objectives |
+| **Campaign setup** | Create campaign, folder structure, Setup Quest, Session 0 and trackers; review starter calendar and set current date | Fill in the party, character reference, world and starting objectives |
 | **Before play** | Open dashboard, character reference, DM Screen and relevant notes | Review quests/mysteries and prepare a session journal or scratch notes |
 | **During play** | Type in the Session Journal; create or open supporting notes as needed | Capture chronology, decisions, people, places, meaningful gains and questions |
 | **After play** | Edit journal and relevant notes; inspect trackers | Produce a readable chronicle, link established entities, update statuses and open threads |
@@ -27,13 +27,13 @@ These are the **quality standards**, not extra software prerequisites:
 
 1. Review the material you actually have, even if it is only your own handwritten or typed notes.
 2. Arrange events chronologically. Avoid mistaking recaps, recollections or out-of-character conversation for new scenes.
-3. Write a neutral Session Journal. Capture scene-specific loot, favors, discoveries, outcomes and changes; place outstanding questions in Questions & Mysteries.
+3. Write a neutral Session Journal. Keep the overview cards concise; record lasting gains and conditions there. Put detailed scene-specific loot, favors, discoveries, outcomes and changes in the Detailed scene overview or Log; place outstanding questions in Questions & Mysteries.
 4. Link established people, places, organizations, quests, mysteries, items, spells and rules when helpful. Don't invent missing details.
 5. Update worldbuilding **after** reviewing the session account. Track statuses and knowledge as they stood in the recorded session.
 6. Keep player theories, character beliefs and OOC spoilers distinguishable from confirmed world facts.
 7. Check metadata, links, assets, displayed dates and trackers. When Dataview looks stale despite correct values, **reload or reopen the affected note first**; fully restart Obsidian if that fails, before modifying properties or queries.
 
-A Git diff and commit are **not** standard post-session requirements. Use whatever ordinary backup or file-management approach is appropriate for your copy of the vault; the separate Maintainer's Workshop will describe the original project's Git workflow.
+Use an appropriate backup approach for your copy of the vault.
 
 ## Optional advanced routes (same quality checks)
 
@@ -76,7 +76,8 @@ SOD-Migration's work is an evidence-heavy **special operation**, not the normal 
 4. Separate historical timeline, DM recaps, original eyewitness records, later player memory and uncertain reconstruction.
 5. Review session notes first; then audit People, Places, Party, Quests, Mysteries and Theories **as-of the batch checkpoint**.
 6. Preserve the original evidence, intermediate decisions and OOC reconstruction provenance.
-7. Create a final **closeout** with evidence, changes, questions, QC, and explicit import/commit status. Verify branch merges separately.
+7. Audit only the notes created or edited in the batch: parse YAML, resolve link targets, review reciprocal/inverse relationship entries and roles where appropriate, preserve existing manual edits, check journal layout and chronology, and flag unresolved evidence.
+8. Create a final **closeout** with evidence, changes, questions, QC, and explicit import/commit status. Verify branch merges separately.
 
 **Reference files from Reconstruction archive:**
 
@@ -86,6 +87,8 @@ SOD-Migration's work is an evidence-heavy **special operation**, not the normal 
 - `Reconstruction/Phase 2/SOD_Phase_2_Zach_Notes_Evidence_Index.md` — independent written evidence.
 - `Reconstruction/Phase 3/SOD_Phase3_Batch1_Final_Closeout.md` and `SOD_Phase3_Batch2_Final_Closeout.md` — reviewed change/quality-control examples.
 - `Reconstruction/Phase 3/SOD_Phase3_Reconstruction_Status.md` — historical checkpoint; **does not prove later commits or merges**.
+
+Later examples in the Migration snapshot include `SOD_Phase3_Batch10_Clarification_Ledger.md`, `SOD_Phase3_Batch11_Party_History_Link_Review.md`, `SOD_Phase3_Batch11_Final_Checks_Audit.md`, and `SOD_Phase3_Batch11_Final_Closeout.md`. These demonstrate attributed clarifications, title-display journal links, scoped reciprocal relationship review, and provisional date/number mappings without globally renumbering unreconstructed records. Ask for only information known at the historical checkpoint; accept spoiler boundaries and retain unresolved uncertainty.
 
 These files remain in the Reconstruction archive and should not be duplicated into campaign-neutral framework instructions. Point to them as examples when needed.
 

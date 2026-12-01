@@ -2,7 +2,7 @@
 
 **Category:** Core functionality  
 **Audience:** Someone opening this vault for the first time  
-**Source check:** Development framework ZIP, November 10, 2026  
+**Source check:** Development 12.zip, November 30, 2026  
 **Verification:** File/configuration review; live clean-install test still required
 
 > [!tip] Your first assignment

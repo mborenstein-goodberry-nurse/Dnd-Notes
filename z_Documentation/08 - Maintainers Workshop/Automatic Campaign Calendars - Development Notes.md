@@ -2,7 +2,7 @@
 
 **Scope:** Framework maintenance; not part of the ordinary user guide.  
 **Reference build:** Calendarium 2.1.0 in the supplied Development vault.  
-**Status:** Source reviewed and static tests completed; requires a live Obsidian smoke test.
+**Status:** Source reviewed and static tests completed. Owner reported successful live creation of a new campaign/calendar and standard Session 1 in Developments and SOD-Migration. Full failure-path, custom-date, second-calendar isolation and Master validation are not established by the supplied snapshots.
 
 ## New behavior
 

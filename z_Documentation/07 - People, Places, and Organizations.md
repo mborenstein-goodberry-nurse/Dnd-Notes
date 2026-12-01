@@ -3,7 +3,7 @@
 **Category:** Core functionality, with recommended recordkeeping practices  
 **Audience:** Someone who has used the Campaign Dashboard and wants to build a connected world  
 **Where to begin:** Your campaign's dashboard, `Campaigns/<Campaign>/<Campaign>.md`  
-**Source check:** Development vault NPC, Party Member, Place, Organization, and Campaign templates; QuickAdd creation scripts (November 10, 2026 snapshot)  
+**Source check:** Development vault NPC, Party Member, Place, Organization, and Campaign templates; QuickAdd creation scripts (November 30, 2026 snapshot)  
 **Verification:** Source-reviewed. The creation and relationship instructions still benefit from a complete live walkthrough in Obsidian.
 
 > [!tip] The archivist's first law of connections
@@ -77,7 +77,7 @@ The NPC status dropdown includes **Unknown, Alive, Undead, Dead, Missing,** and 
 
 #### How `statusAsOf` works
 
-In this version of the dashboard, NPCs in **Other Characters** are sorted by the session number of the journal linked in `statusAsOf`, newest first. A link to Session 0 sorts above unlinked NPCs; unlinked NPCs sort alphabetically at the bottom.
+The campaign dashboard shows up to ten NPCs in **Other Characters**. Click that heading to open the full People Viewer (`Campaigns/<Campaign>/People.md`), generated for new campaigns. It shows all matching NPCs in this campaign, with Character, Attitude, Status, Last Appearance, Last Known Location and Summary columns. Both views filter the world People folder by `type: Creature`, `subtype: NPC` and campaign association, and sort by the session number of the journal linked in `statusAsOf`, newest first (alphabetical for equal session numbers). A link to Session 0 sorts above unlinked NPCs; unlinked NPCs sort alphabetically at the bottom.
 
 For example, an NPC whose status or most recently relevant appearance is documented in Session 3 might use a link to that campaign's **Session 3** journal in `statusAsOf`.
 
@@ -99,6 +99,8 @@ A PC starts with `type: Creature`, `subtype: PC`, and `status: Active`. The PC u
 PCs use this status order on the dashboard: **Active → Away → Unknown → Missing → Departed → Retired → Presumed Dead → Dead → Player Departed**. Names are alphabetized within a status group. Use these standard statuses to keep the display predictable.
 
 Use **Away** when a character is still a party member but is temporarily absent or adventuring separately (for example, on a sidequest). Return them to **Active** when they rejoin. Use **Missing** when their whereabouts are unknown, **Departed** when the character has left the party, and **Player Departed** when the player has left the campaign. Update `statusAsOf` to the journal that supports a status change.
+
+**Character rules references:** Where a matching race or class note exists in the Wanderer's Guide, link the `race` and `class` properties to it. An optional `subclass` property can be added manually when established; the current Party Member template does not create it or display it automatically. Keep unknowns blank. For multiclass characters, preserve all confirmed classes/subclasses and make the pairing clear; do not guess levels or subclasses.
 
 **Do not use New Person for a PC**, and do not use New Party Member for an NPC. Their notes have different destinations, metadata, and dashboard behaviors.
 
@@ -326,6 +328,10 @@ Use them for different purposes:
 
 **Recommended:** When a person's status, a location's condition, or an organization's leadership changes, update the appropriate current property and preserve the earlier history in prose. An up-to-date property is useful for lists; a dated narrative preserves *how* it changed.
 
+**Recommended history format:** Keep Campaign History & Knowledge chronological, oldest session first. Use an unambiguous journal link with its title as display text (for example, `Session 3 — [[Campaigns/Example Campaign/Session Journal/The Lantern Hall|The Lantern Hall]]`). Link meaningful people, places, organizations, spells, items and mysteries to verified existing notes at their first meaningful mention in an independent entry; relink for important events or after intervening paragraphs where useful. Avoid redundant links and self-links. Preserve aliases, uncertainty and what the party actually knew at that point.
+
+For mutual relationships, record reciprocal entries where they convey genuinely reciprocal roles (for example, parent/child or patron/servant); reverse-reference tables do not require duplicating every one-way mention. Verify target and role direction before updating either note.
+
 The note's **Related Quests**, **Related Mysteries**, or relationship tables often appear automatically from links recorded in other notes. Don't assume you must type those headings' contents manually. For instance, placing an NPC link in a Quest's relevant people or quest-giver field can help that NPC's note discover the Quest.
 
 ## 7. What will appear automatically?
@@ -334,7 +340,7 @@ Here is a quick reference for where to expect results:
 
 | When you set... | Look for... |
 |---|---|
-| An NPC's `campaigns` | NPC in that campaign's **Other Characters** list |
+| An NPC's `campaigns` | NPC in the full People Viewer and, if among the ten newest, the dashboard **Other Characters** preview |
 | A Place's `campaigns` | Place in that campaign's **Places** list |
 | An Organization's `campaigns` | Organization in that campaign's **Organizations** list |
 | NPC's `location`, `home`, or `origin` | Appropriate **People & Organizations** lists on Place notes |
@@ -363,6 +369,7 @@ Start with the simplest checks and avoid changing scripts before checking the re
 | A guild's member table is empty | Check the person's `affiliations` entry and its `organization` field. A name written only in the guild's prose or `leader` field does not create membership. |
 | A guild's PC members are missing | Confirm the organization includes that PC's campaign in its `campaigns` property. |
 | An Organization is missing from a Place's list | Check the Organization's `headquarters` is a link to the actual Place (or one of its child Places). |
+| NPC is absent from the recent preview | Open the full People Viewer; only ten NPCs appear on the dashboard. If missing there, check campaign association, world and type/subtype |
 | NPCs sort unexpectedly in **Other Characters** | Check the journal link in `statusAsOf`. An absent or unresolved session link leaves the NPC among the unreferenced alphabetical entries. |
 | A section seems stale even though the properties are correct | **Reload the affected note/page first.** If still stale, fully close and reopen Obsidian. Only after that investigate metadata indexing, link resolution, queries, or scripts. |
 | You receive a duplicate-name or incorrect-context creation error | Check the existing world note and confirm that the correct Campaign Dashboard is active before running the creation button again. |

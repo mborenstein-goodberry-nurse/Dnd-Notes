@@ -3,7 +3,7 @@
 **Category:** Core functionality  
 **Audience:** Someone who has created or joined a campaign  
 **Where to find it:** `Campaigns/<Campaign>/<Campaign>.md`  
-**Source check:** Development vault Campaign template, QuickAdd configuration, creation scripts and note templates (November 10, 2026 snapshot)  
+**Source check:** Development vault Campaign template, QuickAdd configuration, creation scripts and note templates (November 30, 2026 snapshot)  
 **Verification:** Source-reviewed; exact prompts, appearance and refresh behavior should still be tested in Obsidian
 
 > [!tip] The archivist's desk
@@ -48,7 +48,7 @@ The buttons in individual dashboard sections may repeat the same action, so ther
 1. Confirm the campaign's Calendarium calendar exists and its **current in-game date** is correct. Its name must exactly match the campaign's name.
 2. Open the campaign dashboard and select **New Session**.
 3. The macro creates a Session Journal and the template numbers it using the highest existing `sessionNum` plus one.
-4. The new journal opens for editing. Use its **Log**, overview and **Questions & Mysteries** sections as play proceeds.
+4. The new journal opens for editing. Use the full-width **Session Overview** (including Party, Locations, People & Encounters, Gains and Conditions), collapsed Detailed scene overview, **Log**, and **Questions & Mysteries** as play proceeds.
 
 **Expected result:** A note named `Session <number>.md` under that campaign's `Session Journal` folder. `Session 0` is the pre-campaign synopsis, created separately when the campaign is first made. New ordinary sessions begin at 1.
 
@@ -181,12 +181,12 @@ The sections beneath Controls are automatically generated from your notes and me
 | **Mysteries** | Up to 10 unresolved or partially answered questions | Click its heading to open the full Mystery Viewer |
 | **Journals** | The 10 most recent Session Journals, newest session number first | Click **Journals** to open the complete Session Journal viewer |
 | **The Party** | PCs of this campaign, grouped by status | Open each party member's note |
-| **Other Characters** | NPCs associated with this campaign, most recently referenced appearance first | Open the NPC note; `statusAsOf` provides the reference used for sorting |
+| **Other Characters** | Up to 10 NPCs associated with this campaign, newest recorded appearance first | Click **Other Characters** for the full campaign People Viewer (`People.md`); `statusAsOf` supplies the sorting reference |
 | **Organizations** | Associated organizations with parent/child hierarchy | Open an organization note |
 | **Maps** | Maps for the campaign's world that are associated with the campaign | Open the map note |
 | **Places** | Associated places organized by parent location | Open a Place note |
 
-**Why some lists are short:** Journals and Mysteries deliberately show concise dashboard previews. A note missing from those previews is not necessarily missing from the vault. Open the corresponding viewer before investigating.
+**Why some lists are short:** Journals, Mysteries and Other Characters deliberately show concise dashboard previews. A note missing from those previews is not necessarily missing from the vault. Open the corresponding viewer before investigating.
 
 **Why some lists are empty:** World records are associated with campaigns through properties. If a world-level NPC, Place or Organization should appear but does not, confirm its `world`, `type` and `campaigns` fields before changing any scripts. A Map uses its campaign association similarly.
 
@@ -198,7 +198,7 @@ After creating your first campaign and configuring its calendar:
 2. Create a relevant **Place** and associate the NPC's location with it.
 3. Create a **Mystery** that involves the NPC and link both notes as appropriate.
 4. Return to the dashboard and confirm those records appear in the expected sections.
-5. Open the Quest Board, Mystery Viewer and Session Journal viewer to learn the difference between a quick dashboard preview and a full listing.
+5. Open the Quest Board, Mystery Viewer, Session Journal viewer and People Viewer to learn the difference between a quick dashboard preview and a full listing.
 
 If this is a campaign you intend to use, choose real starting information. Otherwise, perform the exercise in a disposable test campaign rather than creating meaningless records in your main world.
 
@@ -211,6 +211,7 @@ If this is a campaign you intend to use, choose real starting information. Other
 | A Quest doesn't appear as Main Quest | Check that it is Active and its numeric priority/quest number relative to other active quests |
 | The latest session does not appear | Check `type: Session Journal`, `sessionNum` and the correct campaign folder; then reload the dashboard |
 | **New Session cannot be created because its calendar is missing** | Check for a partial `New Session` note. In **Settings → Calendarium**, create a calendar named exactly after the campaign (or correct its name), set its current date, then retry only after checking for duplicates. Newly created campaigns normally receive a starter calendar automatically |
+| An NPC is not among the ten recent characters | Open Other Characters for the full People Viewer; if absent there too, check world, type/subtype, campaign association and refresh. If the linked viewer is missing in an older campaign, check whether `Campaigns/<Campaign>/People.md` exists; do not recreate the campaign just to restore it |
 | Mysteries seem to have vanished | Open the full Mystery Viewer; the dashboard shows only the first 10 unresolved/partially answered mysteries |
 | Data appears old despite correct note properties | **Reload the affected note first** (reopen it or run **Reload Page**). If still stale, **fully close and reopen Obsidian**. Only then inspect indexing, queries or scripts |
 | A button appears as code rather than a button | Check that the Buttons and QuickAdd plugins are available and enabled |
@@ -218,5 +219,6 @@ If this is a campaign you intend to use, choose real starting information. Other
 > [!note] A final warning from the records office
 > Pressing a creation button repeatedly because the table has not refreshed is an excellent way to create confusing duplicates. Check the file explorer first. The archivists have enough mysteries already.
 
+**Next:** [[z_Documentation/07 - People, Places, and Organizations|People, Places, and Organizations]]  
 **Previously:** [[z_Documentation/05 - Your First Session|Your First Session]]  
 **Return:** [[z_Documentation/The Archivist's Handbook|The Archivist's Handbook]]

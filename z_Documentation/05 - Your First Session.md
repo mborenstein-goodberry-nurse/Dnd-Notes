@@ -3,7 +3,7 @@
 **Category:** Core features and recommended note-taking practice  
 **Audience:** Any campaign participant using the vault  
 **Source check:** Development Campaign and Session Journal templates  
-**Verification:** Source review only; live click-through still pending
+**Verification:** Source-reviewed against November 30, 2026 snapshot; standard session creation live-tested by owner, full journal walkthrough pending
 
 This is the everyday workflow for preparing a session, recording what happens, and keeping your campaign records current.
 
@@ -17,13 +17,29 @@ This is the everyday workflow for preparing a session, recording what happens, a
 
 The journal template sets the session number, campaign and world, a real-world creation date, and the current in-game date. It creates a note in `Campaigns/<Campaign>/Session Journal/` and renames it `Session <number>`. **Session 0** is the pre-game synopsis; normal sessions begin at **Session 1**.
 
+## Understand the Session Overview
+
+At the top of the journal, the full-width **Session Overview** shows the session number, real-world date, in-game date and the `summary` property. Expand **Session details** (open by default) to view the five cards:
+
+| Card | Recommended contents |
+|---|---|
+| Party | Participating party members, preferably linked |
+| Locations | Meaningful visited locations, preferably linked |
+| People & Encounters | Relevant NPCs or encounters, with links where available |
+| Gains | Brief lasting loot, rewards or other meaningful acquisitions |
+| Conditions | Brief conditions or changes that matter beyond the scene |
+
+Keep the first three cards to names/links rather than mini-biographies. The standard journal's **Detailed scene overview** is collapsed by default; expand it for chronological scene summaries and scene-specific events. The **Log** is available for the fuller chronicle. **Questions & Mysteries** holds unanswered questions. Session 0 uses the same overview cards but does not include the standard journal's Detailed scene overview.
+
+**Recommended:** Mark genuinely new people/places with a consistent NEW tag immediately after their name or link, on the overview and first meaningful introduction; do not repeat the marker on later mentions. The tag is an editorial convention, not a field the software requires.
+
 ## While playing
 
 Keep notes in the journal's **Log** and relevant sections. Consider recording:
 
 - What happened, in the order it happened; important choices, conflicts, travel and conversations.
 - Names and places encountered (link existing notes where appropriate).
-- **Gains** such as loot, information, favors, discoveries and consequential outcomes, recorded with the scene in which they occurred—not just a list of defeated creatures.
+- Loot, information, favors, discoveries and consequential outcomes in the relevant scene; summarize lasting gains and conditions in their cards.
 - Unresolved questions for the journal's **Questions & Mysteries** section.
 
 **Recommended convention, not a software requirement:** Write events as a neutral chronicle. A player theory or out-of-character revelation should not silently become an established fact about the world. You can keep these in separate notes and link them when useful.

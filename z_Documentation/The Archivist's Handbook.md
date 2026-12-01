@@ -12,7 +12,7 @@ aliases:
 
 **Start here:** This handbook is for anyone using this Obsidian D&D vault. When I began developing this vault for my own campaigns, I experimented with many different methods to do what I wanted to do. While I've settled on a system that works, **you do not need Git, ChatGPT, recordings, transcripts, or a particular style of campaign to use it.** Those 'advanced processes' are documented in the [[z_Documentation/02 - Workflow Catalog|optional and advanced workflows]] for you to use or disregard. Enjoy!
 
-**Documentation status:** These chapters are based on a **static review of the Development vault** provided November 10, 2026. The procedures still need to be verified in Obsidian.
+**Documentation status:** Existing chapters were synchronized against the Development vault on November 30, 2026, with Production and Migration used as cross-checks. Calendar creation and standard session creation have been live-tested; the People Viewer has been smoke-tested. Other procedures still require a complete live walkthrough.
 
 ## Start your adventure
 
@@ -21,11 +21,15 @@ aliases:
 3. [[z_Documentation/05 - Your First Session|Your First Session]] — prepare for and record your first adventure.
 4. [[z_Documentation/06 - The Campaign Dashboard|The Campaign Dashboard]] — every dashboard button, its purpose, and the records it creates.
 
+5. [[z_Documentation/07 - People, Places, and Organizations|People, Places, and Organizations]] — connect world records, party members and their histories.
+
 ## Reference and deeper learning
 
 - [[z_Documentation/01 - Feature Catalog|Feature Catalog]] — technical feature inventory, separate from the user-facing instructions.
 - [[z_Documentation/02 - Workflow Catalog|Workflow Catalog]] — normal practices and **optional** AI, transcription and reconstruction paths.
 - [[z_Documentation/00 - Inventory and Roadmap|Documentation Roadmap]] — what's verified, what still needs testing, and what we're writing next.
+
+- [[z_Documentation/08 - Maintainers Workshop|Maintainer's Workshop]] — technical maintenance notes, separate from ordinary use.
 
 ## Read the labels
 

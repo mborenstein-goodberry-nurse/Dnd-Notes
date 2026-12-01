@@ -3,7 +3,7 @@
 **Category:** Core workflow, with recommended setup steps clearly distinguished  
 **Audience:** New campaign owners and players  
 **Source check:** Development QuickAdd configuration, `prepareNewCampaign.js`, Campaign/Setup Quest/Session 0 templates  
-**Verification:** Static source review; the full click-through needs testing in Obsidian
+**Verification:** Source-reviewed against November 30, 2026 snapshot; calendar/session creation and People Viewer smoke-tested by owner. Full onboarding click-through pending.
 
 > [!note] Before invoking a little creation magic
 > The **Add New Campaign** button creates several folders and notes. Use a new campaign name; it is not intended to update an existing campaign.
@@ -34,6 +34,7 @@ You do not need to know every character, quest or location yet. Fill in only wha
 Campaigns/<Campaign>/
   <Campaign>.md             (campaign dashboard)
   Character Reference.md   (blank character-focused reference)
+  People.md                (full campaign NPC viewer)
   Quest Board/
     <Campaign> Setup Quest.md
     Quest Board.md
@@ -92,7 +93,7 @@ The reference is **not** a replacement for your character sheet or the universal
 
 - [ ] New campaign appears on the Campaign Index (its session count starts at **0**, because the count uses the highest session number rather than counting Session 0).
 - [ ] Its dashboard opens without visibly broken controls.
-- [ ] Setup Quest, Quest Board, Mysteries viewer, Session Journal viewer and Session 0 exist.
+- [ ] Setup Quest, Quest Board, Mysteries viewer, Session Journal viewer, People viewer and Session 0 exist.
 - [ ] Blank Character Reference exists.
 - [ ] Your chosen world has People, Places, Organizations and Maps folders.
 - [ ] The generated (or manually created) Calendarium calendar has the correct name and a valid current in-game date **before** you create Session 1.
