@@ -8,7 +8,7 @@ player: Mason
 race: '[[Tiefling]]'
 class: '[[Sorcerer]]'
 subclass: '[[Wild Magic - Revised]]'
-level: 9
+level: 13
 startingLevel: 9
 status: Active
 statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]"
@@ -68,7 +68,9 @@ tags: []
 
 ## Description
 
-The original character plan lists Weary as **Sorcerer 9 at the beginning of Sands of Desolation**. The displayed **level 9** remains a provisional historical roster placeholder until later advancement can be verified from his sheet.
+**Level history (OOC):** Starting level 9 (Session 0–1); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Original character plan establishes level 9. Level 14 by October 17, 2025, not applied to July checkpoint.
+
+The original character plan lists Weary as **Sorcerer 9 at the beginning of Sands of Desolation**.
 
 Weary Quest is a tiefling sorcerer with innate Wild Magic, born into a prominent, quasi-noble metalworking family in [[Tangambalanga]], within the [[Griffin Empire]]. The family smelted and crafted fine goods; the heat tolerance associated with tieflings suited the work.
 

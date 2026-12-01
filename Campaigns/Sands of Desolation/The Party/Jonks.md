@@ -16,7 +16,8 @@ player: Daniel
 race: '[[The Wanderer''s Guide to the Multiverse/Races/Kobold|Kobold]]'
 class: '[[Wizard]]'
 subclass: '[[School of Necromancy]]'
-level: 9
+level: 13
+startingLevel: 12
 home: null
 location: '[[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]'
 affiliations: []
@@ -52,6 +53,8 @@ image: '[[z_Assets/Sands of Desolation/Jonks.jpg]]'
 > **Last Known Location:** `=this.location`
 
 ## Description
+
+**Level history (OOC):** Starting level 12 (Session 16); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Joined after level 12 was established and before the confirmed level 13 reminder.
 
 Jonks is a **kobold wizard who practices necromancy**. He introduced himself to the company in a New Phyrexia potion shop and joined the expedition while avoiding an unnamed wealthy necromancer. The historical record does not reliably establish his physical features beyond being a kobold, his age, or where he was born.
 
@@ -295,9 +298,6 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]]:** Joined the traveling party after the New Phyrexia potion-shop encounter; accompanied the company during the unnatural storm and flight toward Foo Fighter territory.
 - **[[Campaigns/Sands of Desolation/Session Journal/Session of Nat 20s|Session of Nat 20s]]:** Joined the investigation of the devastated Outskirts settlement. Acquired a body he intended to reanimate as an undead servant; the original journal does not record the completed animation, but the player later confirmed this was when [[Worlds/Astodan/People/Jonks Jr|Jonks Jr.]] was created. Received a coin from [[Worlds/Astodan/People/The Fox]], with no established effect.
-
-> [!note]- Historical level uncertainty
-> Jonks was reportedly the same level as the other characters at introduction, but the exact level for Sessions 16–17 has not been recovered. `level: 9` is a **provisional database placeholder**, not confirmation of his precise level at the time.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Into the Fiery Butthole|Into the Fiery Butthole]] (Session 20):** Used *[[The Wanderer's Guide to the Multiverse/Spells/Rope Trick|Rope Trick]]* as a refuge during the sword-driven intraparty conflict.
 - **[[Campaigns/Sands of Desolation/Session Journal/A Mound of Flesh|A Mound of Flesh]] (Session 21):** Extracted [[Campaigns/Sands of Desolation/Other/Havoc's Sword|Havoc's Sword]] using a magical hand and suffered visible hand corruption. The person called "Haley" (probably [[Campaigns/Sands of Desolation/The Party/Amorpha|Amorpha]]) stabbed him to interrupt the hold. Lasting harm or full reversal is unverified.

@@ -16,7 +16,8 @@ player: Ben
 race:
 class:
 subclass:
-level: 9
+level: 11
+startingLevel: 9
 home:
 location: "[[Worlds/Astodan/Places/Dwarven Forge|Dwarven Forge region]]"
 affiliations: []
@@ -50,6 +51,8 @@ image:
 > **Last Known Location:** `=this.location`
 
 ## Description
+
+**Level history (OOC):** Starting level 9 (Session 1); current/final level 11 at the Session 37 reconstruction checkpoint, based on shared party progression. Last supported party level at disappearance in Session 9; level 12 timing remains uncertain.
 
 Falatir, also called **Fal**, was one of the original members of the Sands of Desolation adventuring company and a character played by Ben. He carried a private purpose throughout the party's early journey: finding the woman he had lost. His **physical appearance, race, and class are not established** in the surviving material, so those metadata fields remain blank.
 

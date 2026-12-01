@@ -1,0 +1,54 @@
+# Sands of Desolation - Party Level Progression
+
+**Checkpoint:** Session 37, July 25, 2025 (Batch 12; reconstruction in progress).
+
+This is an out-of-character reconstruction ledger, not a record of in-world knowledge. Numeric character `level` fields are working values for the historical checkpoint, not necessarily verified individual sheet values.
+
+## Party milestones
+
+| Level | Evidence / timing | Confidence |
+|---|---|---|
+| 9 | Original Diane and Weary character plans; player review in Session 4, *We Give a Celestial a Piss Kink* | Confirmed |
+| 10 | Between Session 4 and the level 11 announcement, if advancement was sequential | Inferred; no separate milestone located |
+| 11 | Session 6, *A Second Session has Hit the Towers*, Batch B Recording 10 (04-Nov-2026 14-37-58): explicit discussion of leveling up to 11 | Confirmed party milestone |
+| 12 | By Session 11, *Amorphous Dreams*, Batch B Recording 14 (04-Nov-2026 15-47-12): explicit correction to 12; reconstructed journal also records level 12 | Confirmed party milestone |
+| 13 | Discord reminder by Skeletor, February 28, 2025, 10:32 PM: party to level up to 13; Session 21 date matches | Confirmed by this date; likely Sessions 20–21, exact award session unknown |
+| 14 | Weary character sheet dated October 17, 2025, reported by player in Batch 12; party shared level per player | Confirmed by player report; not applied to July checkpoint |
+
+The original October 10, 2025 journal *Zach Dies Again* says the party leveled up two sessions earlier. The snapshot lists that earlier session as September 26, 2025 (*The Meetings Keep Dragon On*, currently numbered 50 in the unreconstructed portion). This is a possible level 14 milestone, not a verified level number for that date. Later session numbering remains subject to reconstruction.
+
+## Working roster
+
+`startingLevel` is the party level when a PC originally joined; `level` is the party level at the current reconstruction checkpoint or at the PC's last supported active appearance/departure. These are inferred shared-party levels unless a character sheet independently establishes them. A returning PC catches up; the original starting level does not change. Level 13 is now confirmed by February 28, 2025. We retain level 13 at the July checkpoint unless evidence establishes an earlier level 14 milestone.
+
+| Character | Joined (session) | Starting level | Current / final level | Basis and uncertainty |
+|---|---|---:|---:|---|
+| Amorpha | 11 | 12 | 13 | Level 12 is documented by Session 11; exact timing relative to her introduction is not known. Continued participation at Session 37 is not independently verified; existing Active status retained. |
+| Arthur Morgan | 1 | 9 | 13 | Returned in Session 37; existing Away status retained pending worldbuilding. |
+| Cain | 4 | 9 | 9 | Last confirmed attendance Session 4; no later advancement assigned. |
+| Diane | 0–1 | 9 | 13 | Original character plan establishes level 9. |
+| Falatir | 1 | 9 | 11 | Last supported party level at disappearance in Session 9; level 12 timing remains uncertain. |
+| Grayson | 4 | 9 | 13 | Present in Session 21; disappeared by Session 23. |
+| Isabelle | 10 | 11 | 13 | Level 11 is the last confirmed party milestone before her introduction; level 12 is possible if awarded before Session 11. |
+| Jingles | 28 | 13 | 13 | Presumed dead in Session 34; no later advancement assigned. |
+| Jonks | 16 | 12 | 13 | Joined after level 12 was established and before the confirmed level 13 reminder. |
+| Krieg | 4 | 9 | 9 | Last definite individual appearance Session 4; Session 6 attendance only probable, retirement recapped in Session 10. Level 11 or 12 at retirement is possible; retain conservative 9 pending confirmation. |
+| Linus Lightfoot | 20 | 12 | 13 | Level 12 is the last supported level at introduction; level 13 may have been awarded around Sessions 20–21. Continued participation at Session 37 is not independently verified; existing Active status retained. |
+| Mirage | 28 | 13 | 13 | Presumed dead in Session 34; no later advancement assigned. |
+| Noisy Owlbear | 14 | 12 | 13 | First incarnation joined at level 12 and died in Session 16; second returned at party level 13 in Session 25 and died in Session 36. Displayed level refers to the second incarnation. |
+| Ozzy | 35 | 13 | 13 | Joined in Session 35, after the level 13 milestone. |
+| Thornwick | 1 | 9 | 13 | Returned in Session 37; existing Away status retained pending worldbuilding. |
+| Weary | 0–1 | 9 | 13 | Original character plan establishes level 9. Level 14 by October 17, 2025, not applied to July checkpoint. |
+
+## Advancement policy
+
+- Active PCs advance together; returning PCs catch up unless evidence indicates otherwise.
+- PCs who permanently leave, retire or die retain their final level; a recorded return allows subsequent advancement.
+- New PCs enter at the party's level unless evidence indicates otherwise. Kona (Session 37) would enter at level 13 if confirmed as a PC; no note exists yet. Phoebe and any PCs not yet introduced at this checkpoint are unchanged.
+- For uncertain joining or departure levels, use the last supported party level and record the uncertainty rather than claim exact sheet values. Amorpha's level at joining uses the milestone documented by her introduction session.
+- Non-player companions, other campaigns, classes, subclasses, statuses, relationships and artwork are outside this update.
+- Outstanding: exact level 10, 12, 13 and 14 award sessions; Isabelle and Linus joining levels; Krieg's last active level; individual sheets where available.
+
+## Supplemental source
+
+Player-provided Discord screenshot (shared during Batch 12): Skeletor, February 28, 2025, 10:32 PM, reminds the Adventurer group to level up to 13. Session 21 (*A Mound of Flesh*) is dated February 28; Session 20 (*Into the Fiery Butthole*) is dated February 21. The reminder establishes the level by that date, but does not identify the exact session in which the milestone was awarded.

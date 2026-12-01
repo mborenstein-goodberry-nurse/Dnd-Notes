@@ -8,7 +8,8 @@ player: Emily
 race: "[[The Wanderer's Guide to the Multiverse/Races/Autognome|Autognome]]"
 class:
 subclass:
-level:
+level: 13
+startingLevel: 13
 status: Presumed Dead
 statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]]"
 home:
@@ -40,7 +41,9 @@ alignment: Chaotic Neutral
 
 ## Description
 
-An unusually small, one-eyed metallic being encountered at [[Worlds/Astodan/People/Zoff|Zoff]]'s shop in a settlement near [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]. It can alter its size and says a soul is bound within its body. Its race is **Autognome**, confirmed out of character by Emily. Its actual class, subclass, level, origin and soul-binding mechanics remain unconfirmed.
+**Level history (OOC):** Starting level 13 (Session 28); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Presumed dead in Session 34; no later advancement assigned.
+
+An unusually small, one-eyed metallic being encountered at [[Worlds/Astodan/People/Zoff|Zoff]]'s shop in a settlement near [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]. It can alter its size and says a soul is bound within its body. Its race is **Autognome**, confirmed out of character by Emily. Its actual class, subclass, individual sheet level, origin and soul-binding mechanics remain unconfirmed.
 
 ## Background & History
 

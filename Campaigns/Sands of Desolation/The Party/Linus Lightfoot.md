@@ -8,7 +8,8 @@ player: Ryan
 race: "[[The Wanderer's Guide to the Multiverse/Races/Aasimar|Aasimar]]"
 class: "[[The Wanderer's Guide to the Multiverse/Classes/Bard/Bard|Bard]]"
 subclass:
-level: 9
+level: 13
+startingLevel: 12
 status: Active
 statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]]"
 home:
@@ -38,6 +39,8 @@ tags: []
 > **Last Known Location:** `=this.location`
 
 ## Description
+
+**Level history (OOC):** Starting level 12 (Session 20); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Level 12 is the last supported level at introduction; level 13 may have been awarded around Sessions 20–21. Continued participation at Session 37 is not independently verified; existing Active status retained.
 
 Linus Lightfoot is an **aasimar bard** who joined the company shortly before its entry into the Luciferian Caldera. In his recorded character introduction, he described himself as **strikingly attractive and attentive to his appearance**, with a theatrical manner of presenting himself. His precise age, clothing, and identifying physical traits are not securely documented.
 

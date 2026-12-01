@@ -17,7 +17,7 @@ player: Zach Glass
 race: '[[Human]]'
 class: '[[Warlock]]'
 subclass:
-level: 9
+level: 13
 startingLevel: 9
 home: null
 location: '[[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]'
@@ -48,6 +48,8 @@ image: '[[z_Assets/Sands of Desolation/Grayson.jpg]]'
 > **Last Known Location:** `=this.location`
 
 ## Description
+
+**Level history (OOC):** Starting level 9 (Session 4); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Present in Session 21; disappeared by Session 23.
 
 Grayson Underwood entered the story as a **human warlock** carrying a staff and a deck of cards, with a small imp described near him. His original appearance should not be confused with his **later skeletal body**, documented by the Caldera expedition; the transformation's exact cause and timing remain incompletely reconstructed. His patron is [[Worlds/Astodan/People/Xerac|Xerac]], though their bargain is not known in full.
 

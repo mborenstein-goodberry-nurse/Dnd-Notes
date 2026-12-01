@@ -12,7 +12,7 @@ class:
 subclass:
 - '[[Life Domain]]'
 - '[[Circle of Stars]]'
-level: 9
+level: 13
 startingLevel: 9
 status: Active
 statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]"
@@ -54,7 +54,9 @@ tags: []
 
 ## Description
 
-At the start of Sands of Desolation, Diane was a **level 9 character (Life cleric 7 / Stars druid 2)**, according to the original character plan. Her current level remains to be verified from her sheet.
+**Level history (OOC):** Starting level 9 (Session 0–1); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Original character plan establishes level 9.
+
+At the start of Sands of Desolation, Diane was a **level 9 character (Life cleric 7 / Stars druid 2)**, according to the original character plan.
 
 Diane Aceso Quest was raised in [[Sun Home]], a sub-kingdom of [[Sirvanna]] whose Sun Religion venerates Apollo. She is a Life Domain cleric with two levels in Circle of Stars druid. Her druid training includes *Goodberry*, which she combines with her cleric abilities.
 

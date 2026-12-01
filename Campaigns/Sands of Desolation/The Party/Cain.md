@@ -42,6 +42,8 @@ image:
 
 ## Description
 
+**Level history (OOC):** Starting level 9 (Session 4); current/final level 9 at the Session 37 reconstruction checkpoint, based on shared party progression. Last confirmed attendance Session 4; no later advancement assigned.
+
 
 
 Introduced as **Cain** (the player spells it C-A-I-N). He is pale with elf-like features, one red-glowing mechanical eye, a bandana covering the other eye, a mechanical right arm incorporating a revolver, and a mechanical right leg. He can walk on walls and ceilings. His actual ancestry and class were not established by the recording.

@@ -14,7 +14,8 @@ player: Alondra
 race: '[[Hobgoblin]]'
 class: null
 subclass:
-level: 9
+level: 13
+startingLevel: 12
 home: null
 location: '[[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]'
 affiliations: []
@@ -41,6 +42,8 @@ image: '[[z_Assets/Sands of Desolation/Amorpha.jpg]]'
 > **Last Known Location:** `=this.location`
 
 ## Description
+
+**Level history (OOC):** Starting level 12 (Session 11); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Level 12 is documented by Session 11; exact timing relative to her introduction is not known. Continued participation at Session 37 is not independently verified; existing Active status retained.
 
 Amorpha is a **hobgoblin** who joined the company in [[Worlds/Astodan/Places/Anvil's Flame|Anvil's Flame]]. She presented herself as an opportunistic pickpocket, stealing several companions' coin purses shortly after arriving. Her precise age, clothing, distinctive features, and fighting style have not been reliably established; the earlier records do not support a more detailed physical portrait.
 

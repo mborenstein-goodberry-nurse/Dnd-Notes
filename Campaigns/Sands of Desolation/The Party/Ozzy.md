@@ -16,7 +16,8 @@ player: Vanessa
 race: "[[The Wanderer's Guide to the Multiverse/Races/Tiefling|Tiefling]]"
 class: "[[The Wanderer's Guide to the Multiverse/Classes/Rogue/Rogue|Rogue]]"
 subclass: null
-level: null
+level: 13
+startingLevel: 13
 home: null
 location: "[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]"
 affiliations: []
@@ -41,6 +42,8 @@ image: null
 > **Last Known Location:** `=this.location`
 
 ## Description
+
+**Level history (OOC):** Starting level 13 (Session 35); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Joined in Session 35, after the level 13 milestone.
 
 A mostly white- and blue-skinned tiefling. Played by Vanessa, a new player. A [[The Wanderer's Guide to the Multiverse/Classes/Rogue/Rogue|Rogue]] (confirmed by Emily via the player, November 30, 2026); subclass remains unknown.
 

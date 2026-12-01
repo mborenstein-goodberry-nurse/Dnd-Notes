@@ -8,7 +8,8 @@ player: Dalton
 race: "[[The Wanderer's Guide to the Multiverse/Races/Eladrin|Eladrin]]"
 class:
 subclass:
-level:
+level: 13
+startingLevel: 13
 status: Presumed Dead
 statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]]"
 home:
@@ -41,7 +42,9 @@ tags: []
 
 ## Description
 
-An **autumn eladrin** performer known as Jingles, encountered working at a tavern on the approach to [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]. He was apparently restrained by an owner to whom he owed a substantial debt. Party members helped him remove his restraints, and he joined their journey. His **class, subclass, level, debt arrangements and earlier appearances** remain unverified.
+**Level history (OOC):** Starting level 13 (Session 28); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Presumed dead in Session 34; no later advancement assigned.
+
+An **autumn eladrin** performer known as Jingles, encountered working at a tavern on the approach to [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]. He was apparently restrained by an owner to whom he owed a substantial debt. Party members helped him remove his restraints, and he joined their journey. His **class, subclass, individual sheet level, debt arrangements and earlier appearances** remain unverified.
 
 ## Background & History
 

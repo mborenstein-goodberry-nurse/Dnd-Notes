@@ -19,7 +19,8 @@ player: Emily
 race: '[[Human]]'
 class: '[[Paladin]]'
 subclass: '[[Oath of Redemption]]'
-level: 9
+level: 13
+startingLevel: 9
 home: '[[Sparrow]]'
 location: '[[Worlds/Astodan/Places/Foo Fighters|Foo Fighters]]'
 affiliations: []
@@ -55,6 +56,8 @@ image: '[[z_Assets/Sands of Desolation/Arthur Morgan (2).jpg]]'
 > **Last Known Location:** `=this.location`
 
 ## Description
+
+**Level history (OOC):** Starting level 9 (Session 1); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Returned in Session 37; existing Away status retained pending worldbuilding.
 
 Arthur Morgan is a **human paladin in the party's roster**, originally from [[Sparrow]]. He has deliberately presented a **disguised appearance** to others; in a private conversation with [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]], he explained that people perceived as different had been mistreated. The appearance underneath that disguise has not been securely documented. Arthur and [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]] are distinct people sharing the same body, a secret first explicitly discussed with only selected companions. [[Campaigns/Sands of Desolation/Other/Soren|Soren]] is documented separately; do not assign a particular scene to him without evidence.
 

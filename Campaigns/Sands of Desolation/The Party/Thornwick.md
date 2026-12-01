@@ -16,7 +16,8 @@ player: Dalton
 race: '[[Fairy]]'
 class: '[[Fighter]]'
 subclass:
-level: 9
+level: 13
+startingLevel: 9
 home: '[[Feywild]]'
 location: '[[Worlds/Astodan/Places/Foo Fighters|Foo Fighters]]'
 affiliations: []
@@ -46,6 +47,8 @@ image: '[[z_Assets/Sands of Desolation/Thornwick.jpg]]'
 > **Last Known Location:** `=this.location`
 
 ## Description
+
+**Level history (OOC):** Starting level 9 (Session 1); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Returned in Session 37; existing Away status retained pending worldbuilding.
 
 Thornwick Nightshade is a **fairy and exiled king** whose face bears a **skull fused to it by a curse**. He wields an extraordinary ancient axe that was later enchanted to hover at his side. His family's signet ring is a powerful personal reminder of the kingdom and son taken from him; the fused skull-mask was **not** removed when a separate axe-related transformation was dispelled. His exact clothing, stature, and other physical features beyond his fairy nature and curse are not firmly documented.
 

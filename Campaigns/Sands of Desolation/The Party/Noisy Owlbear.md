@@ -8,7 +8,8 @@ player: Zach Glass
 race: "[[Satyr]]"
 class: "[[Druid]]"
 subclass:
-level:
+level: 13
+startingLevel: 12
 status: Dead
 statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]]"
 home:
@@ -44,7 +45,9 @@ tags: []
 
 ## Description
 
-A satyr druid who joined the adventuring company at the Voluptuous Breasts tavern in [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]]. He has repeatedly used magic, improvised solutions and a bow in the company’s adventures. His level, subclass, appearance and earlier life are not established by the surviving sources.
+**Level history (OOC):** Starting level 12 (Session 14); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. First incarnation joined at level 12 and died in Session 16; second returned at party level 13 in Session 25 and died in Session 36. Displayed level refers to the second incarnation.
+
+A satyr druid who joined the adventuring company at the Voluptuous Breasts tavern in [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]]. He has repeatedly used magic, improvised solutions and a bow in the company’s adventures. His individual sheet level, subclass, appearance and earlier life are not established by the surviving sources.
 
 
 

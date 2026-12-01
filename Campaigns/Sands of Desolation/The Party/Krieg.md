@@ -42,6 +42,8 @@ image:
 
 ## Description
 
+**Level history (OOC):** Starting level 9 (Session 4); current/final level 9 at the Session 37 reconstruction checkpoint, based on shared party progression. Last definite individual appearance Session 4; Session 6 attendance only probable, retirement recapped in Session 10. Level 11 or 12 at retirement is possible; retain conservative 9 pending confirmation.
+
 
 
 Known as **Krieg**, expressly compared at the table to the spelling in *Blitzkrieg*. The initial description is of a tiefling who carries himself with confidence despite seeming unsure what is going on. The exact appearance and abilities are not reliably established.

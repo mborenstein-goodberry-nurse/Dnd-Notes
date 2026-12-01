@@ -8,7 +8,8 @@ player: Ben
 race: '[[Human]]'
 class: '[[Druid]]'
 subclass:
-level: 9
+level: 13
+startingLevel: 11
 status: Active
 statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]]"
 home: null
@@ -45,10 +46,10 @@ tags: []
 
 ## Description
 
+**Level history (OOC):** Starting level 11 (Session 10); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Level 11 is the last confirmed party milestone before her introduction; level 12 is possible if awarded before Session 11.
+
 Isabelle Veldrama is a [[The Wanderer's Guide to the Multiverse/Races/Human|human]] druid, [[Campaigns/Sands of Desolation/The Party/Falatir|Falatir]]'s wife, and Ben's replacement party character. Her physical appearance, age, and distinctive clothing are **not reliably described** by the surviving reconstructed sources. Her abilities involve animal companions and at least one primordial or wildfire-associated companion; the exact subclass is not confirmed.
 
-
-The displayed **level 9** is a provisional historical roster placeholder; her exact advancement at this checkpoint is not independently established.
 
 ## Background & History
 
