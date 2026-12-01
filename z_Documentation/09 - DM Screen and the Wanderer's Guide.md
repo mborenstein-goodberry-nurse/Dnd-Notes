@@ -479,5 +479,6 @@ When adding a homebrew rule or a different edition, prefer a distinct article or
 > [!note] A final word from the archive
 > The Guide contains many excellent descriptions of dragons. None should be interpreted as a guarantee that the dragon presently approaching you has read its own entry.
 
+**Next:** [[z_Documentation/10 - Preparing for a Session|Preparing for a Session]] 
 **Previously:** [[z_Documentation/08 - Maps, Images, and Assets|Maps, Images, and Assets]]  
-**Return:** [[z_Documentation/The Archivist's Handbook|The Archivist's Handbook]]
+**Return:** [[z_Documentation/The Archivist's Handbook|The Archivist's Handbook]] 

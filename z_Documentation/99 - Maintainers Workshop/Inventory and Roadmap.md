@@ -79,16 +79,23 @@ All nine core user-manual chapters have been written as of December 1, 2026. The
 - Campaign-specific People Viewer (`People.md`), with ten recent NPCs on the dashboard; owner reported smoke-test success.
 - Nine Party Member statuses, including Away, in Developments and Migration. Production still uses the earlier eight-status template in this snapshot.
 
-## Next chapters
+## Everyday workflows — written
 
-10. Preparing for a Session.
-11. Chronicling a Session.
-12. Maintaining Your World.
-13. Recordkeeping Conventions.
+- [[z_Documentation/10 - Preparing for a Session|Chapter 10 — Preparing for a Session]] — preparation and a usable pre-session checklist.
+- [[z_Documentation/11 - Chronicling a Session|Chapter 11 — Chronicling a Session]] — capture, review, chronicle and close out a session.
+- [[z_Documentation/12 - Maintaining Your World|Chapter 12 — Maintaining Your World]] — update connected records while preserving history.
+- [[z_Documentation/13 - Recordkeeping Conventions|Chapter 13 — Recordkeeping Conventions]] — chronology, links, uncertainty, metadata and scoped review.
 
-Optional advanced chapters follow: 14. Working with AI; 15. From Recording to Chronicle; 16. Historical Reconstruction; 17. The AI Collaboration Guide.
+All four everyday workflow chapters are written as of December 1, 2026. They stand on their own as recommended manual workflows; complete live walkthroughs remain pending.
 
-Then complete everyday workflows, optional advanced workflows and AI handoff, technical reference, troubleshooting, and the separate Maintainer's Workshop. Finish with a clean-vault walkthrough and link/metadata review.
+## Next chapters — optional advanced workflows
+
+14. Working with AI — assistance using ordinary written notes.
+15. From Recording to Chronicle — recording, transcription and AI-assisted processing; audio-only verification as an alternative.
+16. Historical Reconstruction — evidence inventories, chronology, batches, clarification and review.
+17. The AI Collaboration Guide — portable instructions, reusable prompts, deliverables and human review.
+
+Then complete the technical references, troubleshooting, and the separate Maintainer's Workshop. Finish with a clean-vault walkthrough, AI handoff test, and link/metadata review.
 
 ## Findings requiring review
 
@@ -116,7 +123,7 @@ Then complete everyday workflows, optional advanced workflows and AI handoff, te
 - [ ] Verify maps, geography relationships, images and inherited banners.
 - [ ] Validate saved plugin and hotkey configuration in a clean installation.
 - [x] Write all nine core user-manual chapters (01–09).
-- [ ] Expand the basic manual session overview into complete everyday workflows (10–13).
+- [x] Expand the basic manual session overview into complete everyday workflows (10–13).
 - [ ] Draft optional AI-from-written-notes and recording/transcription/AI workflows as separate tutorials.
 - [ ] Draft archival reconstruction guide using ledgers and reviewed closeouts.
 - [ ] Have a new user follow the guides and an unfamiliar assistant follow the AI handoff.

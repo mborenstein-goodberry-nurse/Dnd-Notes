@@ -12,7 +12,7 @@ aliases:
 
 **Start here:** This handbook is for anyone using this Obsidian D&D vault. When I began developing this vault for my own campaigns, I experimented with many different methods to do what I wanted to do. While I've settled on a system that works, **you do not need Git, ChatGPT, recordings, transcripts, or a particular style of campaign to use it.** Those 'advanced processes' are documented in the [[z_Documentation/90 - Reference/Workflow Catalog|optional and advanced workflows]] for you to use or disregard. Enjoy!
 
-**Documentation status:** All nine core user-manual chapters (01–09) are written as of December 1, 2026. The framework baseline is the November 30 Development vault, with Production and Migration used as cross-checks and the December 1 class/subclass update incorporated. Everyday and advanced workflow guides and technical references are still in progress. Calendar creation and standard session creation have been live-tested; the People Viewer has been smoke-tested. Other procedures still require a complete live walkthrough.
+**Documentation status:** All nine core user-manual chapters (01–09) and all four everyday workflow chapters (10–13) are written as of December 1, 2026. The framework baseline is the November 30 Development vault, with Production and Migration used as cross-checks and the December 1 class/subclass update incorporated. Optional advanced workflow guides and technical references are next; the complete handbook still requires final validation. Calendar creation and standard session creation have been live-tested; the People Viewer has been smoke-tested. Other procedures still require a complete live walkthrough.
 
 ## Start your adventure
 
@@ -25,6 +25,13 @@ aliases:
 7. [[z_Documentation/07 - Session Journals and Character References|Session Journals and Character References]] — chronicle adventures and maintain personal play references.
 8. [[z_Documentation/08 - Maps, Images, and Assets|Maps, Images, and Assets]] — build interactive maps and enrich campaign records with artwork.
 9. [[z_Documentation/09 - DM Screen and the Wanderer's Guide|DM Screen and the Wanderer's Guide]] — navigate, use, and extend the shared gameplay reference library.
+
+## Everyday Workflows
+
+10. [[z_Documentation/10 - Preparing for a Session|Preparing for a Session]] — review your campaign and prepare for the next adventure.
+11. [[z_Documentation/11 - Chronicling a Session|Chronicling a Session]] — capture events, write a chronicle, and update connected records.
+12. [[z_Documentation/12 - Maintaining Your World|Maintaining Your World]] — maintain accurate, interconnected world records.
+13. [[z_Documentation/13 - Recordkeeping Conventions|Recordkeeping Conventions]] — preserve chronology, consistency and knowledge boundaries.
 
 ## Reference and deeper learning
 
