@@ -2,66 +2,31 @@
 type: Creature
 subtype: Creature
 statblock: inline
-tags:
+aliases: []
+source:
 ---
 
-```statblock  
-dice: false 
-image: <% tp.file.title %>.png
+# <% tp.file.title %>
+
+<!-- Describe the general creature’s appearance, behavior, and notable abilities in concise prose. Include relevant reusable rules links; keep campaign encounters out of this note. -->
+
+<!-- Fill the required statblock fields from the verified source and remove unused placeholders. See the Custom Creature Guide for optional fields. -->
+
+```statblock
+dice: false
 name: <% tp.file.title %>
-size: Medium
-type: Beast
-alignment: unaligned
-ac: Number
-hp: Number
-hit_dice: Dice
-speed: 30 ft.
-stats: [10, 10, 10, 10, 10, 10]
-saves:
-  - strength: 
-  - dexterity: 
-  - constitution:
-  - intelligence:
-  - widsom:
-  - charisma: 
-skillsaves:
-  - perception: 
-  - stealth: 
-damage_vulnerabilities: String
-damage_resistances: String
-damage_immunities: String
-condition_immunities: String
-senses: darkvision 60 ft., Passive Perception 10
-languages: -
-cr: number
-spells:
-  - 
-  - 
-  -  
-traits:
-  - name: ""
-    desc: ""
-  - name: ""
-    desc: ""
-actions:
-  - name: ""
-    desc: ""
-  - name: ""
-    desc: ""
-legendary_actions:
-  - name: ""
-    desc: ""
-  - name: ""
-    desc: ""
-bonus_actions:
-  - name: ""
-    desc: ""
-  - name: ""
-    desc: ""
-reactions:
-  - name: ""
-    desc: ""
-  - name: ""
-    desc: ""
-source: 5e SRD
+size:
+type:
+alignment:
+ac:
+hp:
+hit_dice:
+speed:
+stats: []
+senses:
+languages:
+cr:
+source:
 ```
+
+> *Rules source: <!-- Publication, edition, or homebrew attribution; identify uncertainty if applicable. -->*

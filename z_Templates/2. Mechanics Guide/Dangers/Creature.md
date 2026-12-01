@@ -1,82 +1,17 @@
-# Template - [[z_Templates/2. Mechanics Guide/Dangers/Creature]] 
+---
+type: Creature
+subtype: Creature
+aliases: []
+source:
+---
 
-## Overview 
+# <% tp.file.title %>
 
-### Placeholder Portrait 
+<!-- Describe the general creature’s appearance, behavior, and notable abilities in concise prose. Include relevant reusable rules links; keep campaign encounters out of this note. -->
 
-![Placeholder Portrait](https://publish-01.obsidian.md/access/36b98e212e9d73fe1bd4813f96b0fd71/z_Assets/Misc/ImagePlaceholder.png)  
-[open outside](https://obsidianttrpgtutorials.com/z_Assets/Misc/ImagePlaceholder.png)
+```statblock
+creature: <% tp.file.title %>
+dice: false
+```
 
-**Alignment**: Neutral
-
-**Armor Class**: Placeholder
-
-**Hit Points**: Placeholder
-
-**Speed**: Placeholder
-
-**Challenge**: CR 1
-
-**Experience**: Placeholder
-
-Placeholder
-
-## Other Details 
-
-**Ability Scores**: 
-| STR | DEX | CON | WIS | INT | CHA |  
-|---|---|---|---|---|---|  
-| 0(+0) | 0(+0) | 0(+0) | 0(+0) | 0(+0) | 0(+0) |
-
-| STR   | DEX   | CON   | WIS   | INT   | CHA   |
-| ----- | ----- | ----- | ----- | ----- | ----- |
-| 0(+0) | 0(+0) | 0(+0) | 0(+0) | 0(+0) | 0(+0) |
-
-
-**Saving Throws**: Placeholder
-
-**Skills**: Placeholder
-
-**Damage Vulnerabilities**: Placeholder
-
-**Damage Resistances**: Placeholder
-
-**Damage Immunities**: Placeholder
-
-**Condition Immunities**: Placeholder
-
-**Senses**: Placeholder
-
-**Languages**: Placeholder
-
-**Size**: Medium
-
-**Type**: Humanoid
-
-**Creature Tags**: Aarakocra
-
-Placeholder
-
-## Special Traits 
-
-Placeholder
-
-## Actions 
-
-Placeholder
-
-## Reactions 
-
-Placeholder
-
-## Legendary Actions 
-
-Placeholder
-
-## Description 
-
-Placeholder
-
-## Additional Details 
-
-Placeholder
+> *Rules source: <!-- Publication, edition, or homebrew attribution; identify uncertainty if applicable. -->*

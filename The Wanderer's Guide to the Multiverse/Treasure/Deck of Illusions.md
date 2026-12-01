@@ -16,7 +16,7 @@ The illusion lasts until its card is moved or the illusion is dispelled. When th
 |:------------------|:---------------------------------|
 | Ace of hearts     | Red dragon                       |
 | King of hearts    | Knight and four guards           |
-| Queen of hearts   | Succubus or incubus              |
+| Queen of hearts   | [[The Wanderer's Guide to the Multiverse/Bestiary/Succubus]] or [[The Wanderer's Guide to the Multiverse/Bestiary/Incubus\|incubus]]              |
 | Jack of hearts    | Druid                            |
 | Ten of hearts     | Cloud giant                      |
 | Nine of hearts    | Ettin                            |
@@ -29,7 +29,7 @@ The illusion lasts until its card is moved or the illusion is dispelled. When th
 | Ten of diamonds   | Fire giant                       |
 | Nine of diamonds  | Ogre mage                        |
 | Eight of diamonds | Gnoll                            |
-| Two of diamonds   | Kobold                           |
+| Two of diamonds   | [[The Wanderer's Guide to the Multiverse/Bestiary/Kobold]]                           |
 | Ace of spades     | Lich                             |
 | King of spades    | Priest and two acolytes          |
 | Queen of spades   | Medusa                           |
@@ -39,11 +39,11 @@ The illusion lasts until its card is moved or the illusion is dispelled. When th
 | Eight of spades   | Hobgoblin                        |
 | Two of spades     | Goblin                           |
 | Ace of clubs      | Iron golem                       |
-| King of clubs     | Bandit captain and three bandits |
-| Queen of clubs    | Erinyes                          |
+| King of clubs     | Bandit captain and three [[The Wanderer's Guide to the Multiverse/Bestiary/Bandit\|bandits]] |
+| Queen of clubs    | [[The Wanderer's Guide to the Multiverse/Bestiary/Erinyes]]                          |
 | Jack of clubs     | Berserker                        |
 | Ten of clubs      | Hill giant                       |
 | Nine of clubs     | Ogre                             |
 | Eight of clubs    | Orc                              |
-| Two of clubs      | Kobold                           |
+| Two of clubs      | [[The Wanderer's Guide to the Multiverse/Bestiary/Kobold]]                           |
 | Jokers (2)        | You (the deck's owner)           |

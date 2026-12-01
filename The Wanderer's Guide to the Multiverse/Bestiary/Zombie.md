@@ -5,31 +5,14 @@ aliases:
   - zombie
 source: 5e SRD 5.1
 ---
+
 # Zombie
 
-**Creature type:** Undead  
-**Size:** Medium  
-**Challenge rating:** 1/4  
-**Armor Class:** 8  
-**Hit Points:** 22  
-**Speed:** 20 ft.
-
-## Description
-
-A zombie is a corpse animated by necromantic power rather than restored life. Zombies seldom show cunning or self-preservation; they follow crude commands or the instincts imposed by the magic that animates them.
-
-## Abilities and Behavior
-
-**Notable traits:** Slow movement, basic melee attacks, and Undead Fortitude, which can sometimes keep a zombie moving after what should have been a finishing blow.
-
-## Adventurer's Notes
-
-A common early-game undead foe. The [[Circle of the Spores]] druid can create a zombie through its Fungal Infestation feature, subject to that feature's rules.
-## Statblock
+A zombie is a corpse animated by necromantic power rather than restored life. Slow and lacking self-preservation, it follows crude commands or the instincts imposed by its animating magic. Its Undead Fortitude can keep it moving after a seemingly fatal blow. The [[Circle of the Spores]] druid can create a zombie through Fungal Infestation, subject to that feature’s rules.
 
 ```statblock
 creature: Zombie
 dice: false
 ```
 
-*Stats and rules context: 2014 D&D 5e / SRD 5.1. Uses the built-in Fantasy Statblocks creature entry rather than duplicating a full stat block.*
+> *Rules source: 2014 D&D 5e / SRD 5.1. Fantasy Statblocks lookup.*

@@ -237,7 +237,13 @@ A reference to a plane or deity in the Guide does not establish that it exists i
 
 The Bestiary holds reusable creature descriptions and statblocks. A creature reference can describe a species, an opponent archetype, or a particular published creature variant without recording every appearance of that creature in your adventures.
 
-For example, the Bestiary's [[The Wanderer's Guide to the Multiverse/Bestiary/Bandit|Bandit]] note describes a general opponent archetype. A particular named bandit with an allegiance, home, and history belongs in an NPC note. The Session Journal records the encounter. All three may refer to one another without duplicating the underlying statistics.
+For example, the Bestiary's [[The Wanderer's Guide to the Multiverse/Bestiary/Bandit|Bandit]] note describes a general opponent archetype. A particular named bandit with an allegiance, home, and history belongs in an NPC note. The Session Journal records the encounter. Campaign records may link to the shared reference without duplicating statistics. Keep campaign-specific links and encounter histories out of the shared creature note.
+
+### Scope and layout
+
+The core vault includes creature notes that support existing Guide references, such as spells, class features, magic items, and rules examples. It is not intended to duplicate the entire Fantasy Statblocks library. Individual campaign vaults may add reusable creature references as needed, while keeping encounter histories in campaign records.
+
+Use the creature title and optional artwork, followed by concise prose on appearance, behavior, and notable abilities, then the statblock and an italic source/context blockquote. Add relevant rules links where useful.
 
 ### How statblocks work
 
@@ -254,7 +260,7 @@ Some notes also use `extends` to build on a registered creature. This is useful 
 
 ### A lookup statblock
 
-The existing Owlbear and Bandit notes use this approach. The following is a minimal example based on the Bandit reference:
+The existing Air Elemental and Bandit notes use this approach. The following is a minimal example based on the Bandit reference:
 
 ````markdown
 ```statblock
@@ -269,7 +275,7 @@ The note's filename and the lookup name do not have to be identical, but matchin
 
 ### An inline statblock
 
-An inline statblock keeps the statistics in the note rather than relying only on a named lookup. The snapshot includes examples such as Catoblepas, Ice Spider Queen, and The Lonely. The following fictional creature illustrates the structure; its numbers and feature are invented only to demonstrate formatting, not official rules.
+An inline statblock keeps the statistics in the note rather than relying only on a named lookup. The Bestiary includes examples such as Incubus and Succubus. The following fictional creature illustrates the structure; its numbers and feature are invented only to demonstrate formatting, not official rules.
 
 ````markdown
 ---
@@ -281,6 +287,8 @@ source: "Homebrew example"
 ---
 
 # Lantern Wisp
+
+A small elemental light that can extinguish its own glow.
 
 ```statblock
 dice: false
@@ -304,6 +312,8 @@ actions:
     desc: "The wisp extinguishes its own glow until the end of its next turn."
 source: Homebrew example
 ```
+
+> *Rules source: Homebrew example (fictional formatting example only).*
 ````
 
 The outer Properties and inner code block are different scopes. The note's `type: Creature` identifies the vault record, while the statblock's `type: Elemental` describes the creature's game-mechanical category. Do not change one to match the other.
@@ -333,7 +343,7 @@ Indentation is significant. Keep list items nested under their corresponding fie
 6. Open Reading view and verify the name, ability scores, traits, actions, and other relevant statistics against the intended source. If the note is meant to be reusable by name, check that the configured parsing recognizes it.
 7. Link the reference from any relevant NPC, journal, or Character Reference. Keep encounter-specific facts in those campaign records.
 
-The existing story-world templates `Creatures/Creature.md` and `Creatures/New Creature.md` are starting points for lookup and inline forms respectively. The first also populates campaign/world fields using the current context; do not rely on those helper values for a general Bestiary entry. The second includes placeholder stats, an assumed image filename, blank actions, and a misspelled `widsom` key in its example saving throws. Replace placeholders, correct keys where necessary, and check the result. Other creature templates in `z_Templates` are older or different scaffolds, including a Markdown-only article. They are not all equivalent.
+Use the dedicated Mechanics Guide templates [[z_Templates/2. Mechanics Guide/Dangers/Creature|Creature]] (lookup) and [[z_Templates/2. Mechanics Guide/Dangers/Creature (Inline)|Creature (Inline)]] (inline). Both use campaign-independent Properties, a source field, a concise general description, the statblock, and an italic source/context blockquote below it. Avoid separate description, abilities, or adventurer's notes headings and duplicated statistics. Fill the source and verified statistics, remove unused placeholders, and check Reading view. The inline scaffold intentionally starts incomplete and does not assume an image exists. See the [[The Wanderer's Guide to the Multiverse/Bestiary/Custom Creatures/Custom Creature Guide|Custom Creature Guide]] for examples and optional fields. The story-world `Creatures/Creature.md` template remains appropriate for campaign-specific creature records, because it populates campaign/world context; it is not a general Bestiary template. Other older scaffolds, including `Mondster.md`, are not the recommended Bestiary workflow.
 
 > [!note] A creature is not always an NPC
 > A generic wolf encounter may need only the shared Wolf reference and a short journal entry. A recurring named wolf companion may deserve a separate world record with its own relationships and history. Both can use the same general rules reference. A unique homebrew variant can have its own explicitly labeled statblock without changing the generic Wolf reference.

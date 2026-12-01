@@ -30,6 +30,6 @@ An *identify* spell reveals that a creature is inside the flask, but the only wa
 | 91    | Planetar          |
 | 92‒95 | Salamander        |
 | 96    | Solar             |
-| 97‒99 | Succubus/incubus  |
+| 97‒99 | [[The Wanderer's Guide to the Multiverse/Bestiary/Succubus]]/[[The Wanderer's Guide to the Multiverse/Bestiary/Incubus\|incubus]]  |
 | 100   | Xorn              |
 |       |                   |
