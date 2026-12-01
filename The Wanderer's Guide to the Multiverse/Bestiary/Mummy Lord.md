@@ -1,22 +1,18 @@
 ---
 type: Creature
 subtype: Creature
-date: 11-27-2026
-campaign: Bestiary
-world:
-summary:
-status:
-tags: []
+aliases:
+- mummy lord
+source: 5e SRD 5.1
 ---
+
+# Mummy Lord
+
+A mummy lord is a powerful undead mummy often associated with ancient tombs. Its curse, spellcasting, and supernatural defenses make it far more dangerous than an ordinary mummy.
 
 ```statblock
 creature: Mummy Lord
 dice: false
 ```
 
-## Campaign encounters
-
-- **[[Campaigns/Sands of Desolation/Session Journal/We Be Fishing|We Be Fishing]]:** Awakened within the pyramid raised by a magical bean; Mirage killed it with Sneak Attack.
-
-> [!warning]- Reference boundary
-> Named bestiary lookup follows the vault’s existing convention. Local statblock-library availability is not verified; the encounter account is independent of the generic reference.
+> *Rules source: 2014 D&D 5e / SRD 5.1. Fantasy Statblocks lookup.*

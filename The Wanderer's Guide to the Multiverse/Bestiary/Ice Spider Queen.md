@@ -2,34 +2,33 @@
 type: Creature
 subtype: Creature
 statblock: inline
-tags:
+aliases:
+- ice spider queen
+source: Storm King's Thunder
 ---
 
-```statblock  
-dice: false 
+# Ice Spider Queen
+
+An ice spider queen is a large spider adapted to cold environments. Its cold aura, climbing ability, venomous bite, and icy webbing make it dangerous to nearby creatures.
+
+```statblock
+dice: false
 image: Ice Spider Queen.png
 name: Ice Spider Queen
 size: Large
-type: beast
+type: Beast
 alignment: unaligned
-ac: 14 (Natural Armor)
+ac: 14
+ac_class: natural armor
 hp: 44
 hit_dice: 7d10+7
 speed: 30 ft., climb 30 ft.
 stats: [14, 16, 12, 2, 11, 4]
-saves:
-  - strength: 
-  - dexterity: 
-  - constitution:
-  - intelligence:
-  - widsom:
-  - charisma: 
 skillsaves:
   - stealth: +7
-damage_vulnerabilities: 
 damage_resistances: cold
 senses: blindsight 10 ft., darkvision 60 ft., Passive Perception 10
-languages: -
+languages: '-'
 cr: 2
 traits:
   - name: "Spider Climb."
@@ -47,3 +46,5 @@ actions:
     desc: "Ranged Weapon Attack: +5 to hit, range 30/60 ft., one creature. Hit: The target is restrained by webbing. As an action, the restrained target can make a DC 12 Strength check, bursting the webbing on a success. While restrained in the ice spider queen's web, a creature takes 2 (1d4) cold damage at the start of each of its turns. The webbing can also be attacked and destroyed (AC 10; hp 5; vulnerability to fire damage; immunity to poison and psychic damage)."
 source: Storm King's Thunder
 ```
+
+> *Rules source: Storm King's Thunder.*

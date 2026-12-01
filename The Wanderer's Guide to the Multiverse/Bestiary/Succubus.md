@@ -2,11 +2,17 @@
 type: Creature
 subtype: Creature
 statblock: inline
-tags:
+aliases:
+- succubus
+source: 5e SRD
 ---
 
-```statblock  
-dice: true 
+# Succubus
+
+A succubus is a shapechanging fiend capable of assuming a humanoid appearance. It uses charm and telepathic communication to influence others, can harm victims with a draining kiss, and can travel ethereally.
+
+```statblock
+dice: false
 image: Succubus.png
 name: Succubus
 size: Medium
@@ -17,15 +23,8 @@ hp: 66
 hit_dice: 12d8+12
 speed: 30 ft., fly 60 ft.
 stats: [8, 17, 13, 15, 12, 20]
-saves:
-  - strength: 
-  - dexterity: 
-  - constitution:
-  - intelligence:
-  - widsom:
-  - charisma: 
 skillsaves:
-  - deception: +9 
+  - deception: +9
   - insight: +5
   - perception: +5
   - persuasion: +9
@@ -50,3 +49,5 @@ actions:
     desc: "The fiend magically enters the Ethereal Plane from the Material Plane, or vice versa."
 source: 5e SRD
 ```
+
+> *Rules source: 5e SRD.*

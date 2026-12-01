@@ -1,18 +1,20 @@
 ---
 type: Creature
 subtype: Creature
-date: 05-12-2026
-campaign: Bestiary
-world:
-summary:
-status:
-tags:
+aliases:
+- erinyes
+source: 5e SRD 5.1
 ---
+
+# Erinyes
 
 ![Erinyes|200x140](Erinyes.png)
 
-```statblock  
+An erinyes is a winged devil with a humanoid appearance. A formidable martial fiend, it can fight both at range and in melee.
+
+```statblock
 creature: Erinyes
 dice: false
 ```
 
+> *Rules source: 2014 D&D 5e / SRD 5.1. Fantasy Statblocks lookup.*

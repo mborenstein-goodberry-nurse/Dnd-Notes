@@ -3,29 +3,14 @@ type: Creature
 subtype: Creature
 statblock: inline
 aliases:
-  - Mouths of Grolantor
-source: "Volo's Guide to Monsters (2016), p. 149; reprinted in Mordenkainen Presents: Monsters of the Multiverse (2022), p. 187"
+- Mouths of Grolantor
+source: 'Volo''s Guide to Monsters (2016), p. 149; reprinted in Mordenkainen Presents: Monsters of the Multiverse (2022),
+  p. 187'
 ---
+
 # Mouth of Grolantor
 
-**Huge giant (hill giant), chaotic evil — CR 6 (2,300 XP)**  
-**Armor Class:** 14 (natural armor) · **Hit Points:** 105 (10d12 + 40) · **Speed:** 50 ft.
-
-## Combat Reference
-
-**Uncontrolled hunger:** Each turn, the giant moves toward the nearest creature or anything it believes it can eat. Its attack pattern is chosen randomly with a d10, not by a normal Multiattack action.
-
-| d10 | Attack pattern |
-| --- | --- |
-| 1–3 | Three fist strikes against one randomly chosen target in reach; if nobody is available, it becomes enraged and gains advantage on attacks until the end of its next turn. |
-| 4–5 | One fist strike against every creature it can reach; with no other targets, it strikes itself. |
-| 6–7 | One bite against a random target in reach; with no other targets, it is stunned until its next turn begins. |
-| 8–10 | One bite and two fist strikes against a randomly chosen target in reach; with nobody available, it enters the same brief rage as on 1–3. |
-
-**Bite:** +8 to hit, 5-ft. reach; 15 (3d6 + 5) piercing damage. The giant heals for the damage actually dealt.  
-**Fist:** +8 to hit, 10-ft. reach; 18 (3d8 + 5) bludgeoning damage.
-
-## Statblock
+A mouth of Grolantor is a dangerously emaciated hill giant driven by uncontrollable hunger. It pursues whatever it believes it can eat, including allies and enemies alike, and its erratic behavior determines whether it lashes out with its fists, bites, or attacks in a frenzy. Its bite restores health, making it particularly difficult to contain.
 
 ```statblock
 dice: false
@@ -69,10 +54,8 @@ actions:
     desc: >-
       Melee weapon attack: +8 to hit, reach 10 ft., one target.
       Hit: 18 (3d8 + 5) bludgeoning damage.
+source: 'Volo''s Guide to Monsters (2016), p. 149; reprinted in Mordenkainen Presents: Monsters
+  of the Multiverse (2022), p. 187'
 ```
 
-## Description
-
-A mouth of Grolantor is a dangerously emaciated hill giant driven by a hunger it cannot control. Its relentless pursuit of anything edible makes it a threat to allies and enemies alike. The creature's speed, erratic attacks, and ability to recover health by biting make it unusually hard to contain once unleashed.
-
-*Rules source: **Volo's Guide to Monsters** (2016), p. 149; later reprinted in **Mordenkainen Presents: Monsters of the Multiverse** (2022), p. 187. This is a concise, paraphrased 2014-era mechanical reference, not a transcription of the published rules. Consult the sourcebook for exact rules text. Campaign appearances belong in campaign session journals, not this shared Bestiary.*
+> *Rules source: Volo's Guide to Monsters (2016), p. 149; later reprinted in Mordenkainen Presents: Monsters of the Multiverse (2022), p. 187. This statblock is a paraphrased 2014-era reference.*

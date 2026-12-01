@@ -3,23 +3,13 @@ type: Creature
 subtype: Creature
 statblock: inline
 aliases:
-  - Radiant Idols
-source: "Eberron: Rising from the Last War (2019), p. 308"
+- Radiant Idols
+source: 'Eberron: Rising from the Last War (2019), p. 308'
 ---
+
 # Radiant Idol
 
-**Large celestial, lawful evil — CR 11 (7,200 XP)**  
-**Armor Class:** 18 (natural armor) · **Hit Points:** 142 (15d10 + 60) · **Speed:** 40 ft.
-
-## Combat Reference
-
-**Aura of False Divinity:** A creature beginning its turn within 30 ft. must save against DC 17 Wisdom or be charmed. It can retry at the end of its turns; a successful save provides 24-hour protection from that idol's aura.
-
-**Spellcasting (Charisma; DC 17):** At will: [[Charm Person]], [[Cure Wounds]], [[Disguise Self]], [[Thaumaturgy]]. Once per day each: [[Commune]], [[Dominate Person]], [[Insect Plague]], [[Mass Suggestion]], [[Raise Dead]]. No material components are required.
-
-**Notable offense:** Two flail attacks or a once-per-day area of radiant damage. The idol also has advantage on saving throws against magic.
-
-## Statblock
+A radiant idol is a powerful celestial that exerts an aura of false divinity, charming nearby creatures. It can wield powerful magic, including [[Charm Person]], [[Cure Wounds]], [[Disguise Self]], [[Thaumaturgy]], [[Commune]], [[Dominate Person]], [[Insect Plague]], [[Mass Suggestion]], and [[Raise Dead]]. It attacks with a flail or bursts of radiant energy and has advantage on saving throws against magic.
 
 ```statblock
 dice: false
@@ -61,6 +51,7 @@ actions:
     desc: "Melee attack +10, reach 5 ft., one target; 10 (1d8 + 6) bludgeoning plus 18 (4d8) radiant damage."
   - name: Radiant Strike (1/Day)
     desc: "Chooses a visible ground point within 60 ft. A light-filled cylinder (30-ft. radius, 40-ft. height) lasts until the start of its next turn. Creatures inside when it appears, or ending a turn there, make a DC 17 Constitution save; failure deals 36 (8d8) radiant damage, success half."
+source: 'Eberron: Rising from the Last War (2019), p. 308'
 ```
 
-*Rules source: Eberron: Rising from the Last War (2019), p. 308. Concise mechanical restatement, not an SRD creature. Consult the published source for exact rules wording. Campaign-specific appearances belong in campaign journals.*
+> *Rules source: Eberron: Rising from the Last War (2019), p. 308. Paraphrased mechanical reference.*

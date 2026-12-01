@@ -2,14 +2,14 @@
 type: Creature
 subtype: Creature
 statblock: inline
-date: 11-28-2026
-campaign: Bestiary
-world:
-summary:
-status:
-tags: []
-source: "2014 D&D 5e / SRD 5.1"
+aliases:
+- imp
+source: 2014 D&D 5e / SRD 5.1
 ---
+
+# Imp
+
+An imp is a small shapechanging devil that relies on invisibility, supernatural sight, a venomous sting, and resistance to magic.
 
 ```statblock
 dice: false
@@ -50,11 +50,9 @@ actions:
   - name: Invisibility
     desc: >-
       Becomes magically invisible, including worn or carried equipment. The effect ends when the imp attacks or loses concentration (as for a spell).
+source: 2014 D&D 5e / SRD 5.1
 ```
 
-## Campaign encounters
-
-- **[[Campaigns/Sands of Desolation/Session Journal/We Be Fishing|We Be Fishing]] (Session 31):** [[Worlds/Astodan/People/Buster|Buster]], a normal imp, appears as Weary's companion through a Wild Magic surge. Species confirmed in the Batch 10 player review.
-
-> [!warning]- Reference boundary
-> Standard 2014 fifth-edition creature statistics (CR 1; 200 XP; proficiency bonus +2). See [D&D Basic Rules (2014)](https://www.dndbeyond.com/sources/dnd/basic-rules-2014/monster-stat-blocks-i) and [SRD 5.1](https://dnd.wizards.com/resources/systems-reference-document). Generic alignment and abilities are not evidence that Buster has displayed every ability or shares the default alignment.
+> *Rules source: 2014 D&D 5e / SRD 5.1.*
+>
+> *References: [D&D Basic Rules (2014)](https://www.dndbeyond.com/sources/dnd/basic-rules-2014/monster-stat-blocks-i), [SRD 5.1](https://dnd.wizards.com/resources/systems-reference-document).*

@@ -1,13 +1,15 @@
 ---
 type: Creature
 subtype: Creature
-date: 11-27-2026
-campaign: Bestiary
-world:
-summary:
-status:
-tags: []
+statblock: inline
+aliases:
+- dracohydra
+source: Fizban's Treasury of Dragons (2021), p. 176
 ---
+
+# Dracohydra
+
+A dracohydra is a many-headed draconic monstrosity whose severed heads can regrow unless radiant damage prevents it. Its combined breath weapon can inflict several different damage types.
 
 ```statblock
 dice: false
@@ -46,11 +48,9 @@ actions:
   - name: Prismatic Breath (Recharge 4-6)
     desc: >-
       All heads combine their breath into one 60-foot cone. Creatures in the cone make a DC 17 Dexterity save, taking 33 (6d10) damage on failure or half on success. The dracohydra chooses acid, cold, fire, lightning, or poison damage.
+source: Fizban's Treasury of Dragons (2021), p. 176
 ```
 
-## Campaign encounters
-
-- **[[Campaigns/Sands of Desolation/Session Journal/Infinidungeon Explorers|Infinidungeon Explorers]]:** Wiley identifies the many-headed creature fought in Sessions 29–30 as a Dracohydra. Heads were severed and regrew, and a breath attack was attempted. Noisy Owlbear killed it in [[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...|A Fucking Hydra of all Things...]].
-
-> [!warning]- Reference boundary
-> The inline statblock summarizes the published 5e rules in *Fizban’s Treasury of Dragons* (2021), p. 176 (CR 11; 7,200 XP; proficiency bonus +4). See [5e.tools](https://5e.tools/bestiary/dracohydra-ftd.html), [AideDD](https://www.aidedd.org/dnd/monstres.php?vo=dracohydra), and [Onyx](https://onyx5e.com/en/bestiary/dracohydra/). These are generic creature mechanics, not independently verified statistics for Wiley’s specific encounter.
+> *Rules source: Fizban's Treasury of Dragons (2021), p. 176.*
+>
+> *References: [5e.tools](https://5e.tools/bestiary/dracohydra-ftd.html), [AideDD](https://www.aidedd.org/dnd/monstres.php?vo=dracohydra), [Onyx](https://onyx5e.com/en/bestiary/dracohydra/).*
