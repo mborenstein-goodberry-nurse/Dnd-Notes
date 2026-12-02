@@ -9,8 +9,8 @@ let raw = await tp.system.clipboard() || "";
 ============================================================ */
 let lines = raw.split("\n");
 
-// Find the first line that contains "-level"
-let levelLine = lines.find(l => l.toLowerCase().includes("-level")) || "";
+// Find a numbered spell level or a school-first cantrip line.
+let levelLine = lines.map(l => l.trim()).find(l => /^(?:\d+(?:st|nd|rd|th)-level\s+[a-zA-Z]+|[a-zA-Z]+\s+cantrip\b)/i.test(l)) || "";
 
 let level = "";
 let school = "";
@@ -24,7 +24,12 @@ if (levelMatch) {
 // Extract school after the "-level" keyword
 let schoolMatch = levelLine.match(/\d+(?:st|nd|rd|th)-level\s+([a-zA-Z]+)/i);
 if (schoolMatch) {
-    school = schoolMatch[1].charAt(0).toUpperCase() + schoolMatch[1].slice(1);
+    school = schoolMatch[1].charAt(0).toUpperCase() + schoolMatch[1].slice(1).toLowerCase();
+}
+const cantripMatch = levelLine.match(/^([a-zA-Z]+)\s+cantrip\b/i);
+if (cantripMatch) {
+    level = 0;
+    school = cantripMatch[1].charAt(0).toUpperCase() + cantripMatch[1].slice(1).toLowerCase();
 }
 
 /* ============================================================
@@ -42,7 +47,7 @@ if (levelLine.toLowerCase().includes("(ritual)")) {
 
 // --- Concentration detection ---
 // Look for the "Duration:" line
-let durationLine = lines.find(l => l.toLowerCase().startsWith("duration"));
+let durationLine = lines.find(l => /^\s*Duration\s*:/i.test(l));
 if (durationLine && durationLine.toLowerCase().includes("concentration")) {
     isConcentration = true;
 }
@@ -81,7 +86,7 @@ let spellListsOutput = `**Spell Lists**. ${formattedSpellLists}`;
 ============================================================ */
 tR += `---\n`;
 tR += `type: Spell\n`;
-tR += `Level: ${level || ""}\n`;
+tR += `Level: ${level}\n`;
 tR += `School: ${school || ""}\n`;
 tR += `Class:\n`;
 parsedClasses.forEach(obj => tR += `  - ${obj.base}\n`);
@@ -107,11 +112,15 @@ text = text.replace(
   `$1[[\$3]]`
 );
 
+// Cantrips use a school-first classification.
+text = text.replace(/^([a-zA-Z]+)(\s+cantrip\b.*)$/gim, `[[${"$1"}]]$2`);
+
 /* -------------------- 2) Linkify (ritual) -------------------- */
 text = text.replace(/\(ritual\)/gi, "([[Ritual]])");
 
 /* -------------------- 3) Italicize level line -------------------- */
 text = text.replace(/^(\d+(st|nd|rd|th)-level .*?)$/gm, `*$1*`);
+text = text.replace(/^(\[\[[a-zA-Z]+\]\]\s+cantrip\b.*)$/gim, `*$1*`);
 
 /* -------------------- 4) Bold standard labels -------------------- */
 const fields = ["Casting Time", "Range", "Components", "Duration"];

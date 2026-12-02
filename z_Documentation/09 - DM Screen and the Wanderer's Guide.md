@@ -163,13 +163,13 @@ The reference notes use capitalized property names for spell classification. The
 | `School` | Name of the school, such as `Divination`. |
 | `Class` | List of class names associated with the spell. Existing entries generally use plain text. |
 | `Subclass` | List of additional subclass associations, when known; existing entries can include labels such as `Cleric (Life)`. |
-| `Ritual` | Boolean true or false when recorded by the newer spell template. Older notes may omit it. |
-| `Concentration` | Boolean true or false when recorded by the newer spell template. Older notes may omit it. |
+| `Ritual` | Boolean true or false indicating whether the spell can be cast as a ritual. |
+| `Concentration` | Boolean true or false indicating whether the spell requires concentration. |
 | `aliases` | Optional alternate names. Use a list when supplying more than one. |
 
-These fields classify a general rules note; they are not a character's spell preparation data and do not track whether a spell was cast in a session. Casting time, range, components, and duration are typically written in the article body, not as separate required YAML properties. An absent Boolean is not proof that the feature is false; look at the source description before filling it in.
+These fields classify a general rules note; they are not a character's spell preparation data and do not track whether a spell was cast in a session. Casting time, range, components, and duration are typically written in the article body, not as separate required YAML properties. Both Boolean properties should be present in every spell note. Verify the spell description before setting either value.
 
-For example, the following is an illustrative normalized set of properties for the existing Detect Magic reference. It adds the two Boolean fields, which are not present in that note in the supplied snapshot. It is not a replacement for the actual article or its complete class lists.
+For example, the following is an illustrative normalized set of properties for the existing Detect Magic reference. Both Boolean fields are populated in the current reference library. It is not a replacement for the actual article or its complete class lists.
 
 ```yaml
 ---
@@ -213,6 +213,8 @@ A Character Reference may link directly to an individual feature using a note's 
 
 For race or ancestry options, use the appropriate note from `Races`, rather than a creature statblock with the same name. For feats and backgrounds, use their individual articles when available. These references explain available mechanics; the campaign record explains the character who actually has them.
 
+Individual feat notes use `type: Feat` and `subtype: Normal` or `subtype: Racial`. Use `Racial` for ancestry-based feat options (including the racial feat collection), and `Normal` for other feats. Record the publication source and any prerequisites in the body, linking the appropriate race or rules reference when useful. The [[z_Templates/2. Mechanics Guide/Abilities/Feat|Feat template]] provides the standard structure; change the subtype when creating a racial feat.
+
 ### Equipment, treasure, and individual items
 
 The Guide contains both ordinary equipment and magic item references. For example, [[The Wanderer's Guide to the Multiverse/Treasure/Potion of Healing|Potion of Healing]] describes the general item and its variants. A particular potion the party purchases or receives belongs in the campaign's records or inventory, with a link to that reusable description if helpful.
@@ -228,6 +230,31 @@ The Guide contains both ordinary equipment and magic item references. For exampl
 For a unique item, the supplied story-world `Item.md` template can be applied to a new note in an appropriate campaign context using Templater. It includes `type: Item`, `date`, `campaign`, `world`, and `tags`. Its body contains two Meta Bind selectors which write `subtype` and `rarity`, followed by Features/Abilities and Notes. The `subtype` choices are Armor, Potion, Ring, Rod, Scroll, Staff, Wand, Weapon, and Wondrous Item. The rarity choices are Common, Uncommon, Rare, Very Rare, Legendary, and Artifact. A separate campaign item macro is not exposed in the current eight-button Campaign Dashboard; a normal note can also hold this information.
 
 If an item's true abilities or rarity have not been established, leave the uncertain information blank or record what the party actually knows. Do not overwrite the standard Guide article to make it match a unique campaign artifact. The general item and the campaign version can coexist, using full-path links if their names overlap.
+
+### Magic item reference properties
+
+Individual Treasure notes use four properties, independent of any campaign inventory:
+
+| Property | Meaning |
+|---|---|
+| `type` | `Magic Item` |
+| `subtype` | Armor, Potion, Ring, Rod, Scroll, Staff, Wand, Weapon, or Wondrous Item |
+| `rarity` | List of all applicable rarity values, even when only one applies (Common, Uncommon, Rare, Very Rare, Legendary, Artifact, or other source-defined values) |
+| `attunement` | Boolean true or false indicating whether the item requires attunement; not whether someone is currently attuned |
+
+For example, the Bag of Holding has these properties:
+
+```yaml
+---
+type: Magic Item
+subtype: Wondrous Item
+rarity:
+  - Uncommon
+attunement: false
+---
+```
+
+Use the [[z_Templates/2. Mechanics Guide/Equipment/Magic Item|Magic Item template]] for a new reusable Treasure entry. Complete the four properties from the verified rules source, then write the italicized item classification and attunement requirements, the description and mechanics, and an italicized source label at the bottom. Bold important mechanical values and link meaningful references to spells, conditions, creatures, and other rules, without duplicating the item’s wording. Preserve variant-specific requirements in the body. Source attribution belongs in the note body, not a fifth metadata property. General Treasure articles are not individual items and do not need this schema.
 
 ### Rules that vary by campaign
 
@@ -365,7 +392,7 @@ The Guide is intended to be useful as supplied, but it can grow with the campaig
 5. Update any static indexes or DM Screen shortcuts that should list the new entry.
 6. Test the note and links in Reading view. For a statblock, verify the plugin output as well.
 
-The folder `z_Templates/2. Mechanics Guide` contains article templates for feats, spells, creatures, diseases, hazards, poisons, traps, equipment, weapons, armor, and vehicles. Some are plain placeholder scaffolds, while the spell templates perform clipboard processing. You need not use a template for every ordinary reference. A concise, correct article with clear source information is more useful than a complete-looking template full of invented values.
+The folder `z_Templates/2. Mechanics Guide` contains article templates for feats, spells, creatures, diseases, hazards, poisons, traps, equipment, weapons, armor, magic items, and vehicles. Some are plain placeholder scaffolds, while the spell templates perform clipboard processing. You need not use a template for every ordinary reference. A concise, correct article with clear source information is more useful than a complete-looking template full of invented values.
 
 ### Optional: use the spell formatting template
 
@@ -373,13 +400,13 @@ The existing `Spell.md` and `Spell (Paste Template).md` under `z_Templates/2. Me
 
 Use the template on a new, empty note named for the spell:
 
-1. Copy the spell text you are authorized to include from the appropriate rules source. The parser expects ordinary text with lines such as `1st-level Divination`, `Casting Time:`, `Range:`, `Components:`, `Duration:`, and `Spell Lists. Cleric, Wizard`. Those are example input labels, not a complete spell.
+1. Copy the spell text you are authorized to include from the appropriate rules source. The parser expects ordinary text with lines such as `1st-level Divination` (or `Evocation cantrip`), `Casting Time:`, `Range:`, `Components:`, `Duration:`, and `Spell Lists. Cleric, Wizard`. Those are example input labels, not a complete spell.
 2. Create the blank note in the Guide's Spells folder, and make it the active note.
 3. Open the command palette and select Templater's insert-template command, then choose the intended spell template. Do not confuse it with Obsidian's built-in Templates command. The supplied vault has Templater enabled and `z_Templates` configured as its template directory; the built-in Templates plugin is disabled.
 4. Inspect the generated Properties, article body, and links. Confirm the spell's source, level, school, class list, subclass associations, ritual status, and concentration status against the actual source text.
 5. Correct the formatting and add the spell to the appropriate static indexes manually.
 
-The parser looks for a numbered `-level` line, which means cantrips are not automatically classified correctly by that logic. It detects ritual status from the level line and concentration from the duration line. Class information comes from a specifically formatted `Spell Lists.` line; subclass information is not inferred. Different input formatting can therefore produce blank or inaccurate values. The automation adds links and emphasis to recognized terms, but those links can be ambiguous or unresolved. Review all output, including any new links to damage types or abilities. Never insert the template into a populated note unless you intentionally want its entire output added there.
+The parser recognizes a numbered `-level` line or a school-first cantrip line (for example, `Evocation cantrip`, yielding Level 0 and School Evocation). It detects ritual status from the level line and concentration from the duration line. Class information comes from a specifically formatted `Spell Lists.` line; subclass information is not inferred. Different input formatting can therefore produce blank or inaccurate values. The automation adds links and emphasis to recognized terms, but those links can be ambiguous or unresolved. Review all output, including any new links to damage types or abilities. Never insert the template into a populated note unless you intentionally want its entire output added there.
 
 The F3 hotkey in the snapshot refers to the built-in insert-template command, not explicitly to Templater. Since the built-in plugin is disabled, use the command palette or configure an appropriate Templater hotkey yourself. This avoids silently relying on an inactive binding.
 

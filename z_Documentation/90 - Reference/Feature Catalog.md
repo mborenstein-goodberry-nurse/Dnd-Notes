@@ -43,11 +43,11 @@ Other top-level actions include **Reload Page**, **Apply Map Settings** and **Ne
 
 **Important:** Some files only prepare variables for QuickAdd, some are Templater helpers and others may be legacy. Do not assume every script has a user-visible button.
 
-## Template inventory: 36 Markdown files
+## Template inventory: 38 Markdown files
 
 **Story World:** NPC, Party Member, Creature, New Creature, Mystery, Quest, Setup Quest, Organization, Campaign, Character Reference, Mystery Viewer, Note Frontmatter, People Viewer, Quest Board, Session 0 Journal, Session Journal Viewer, Session Journal, Item, Map, Old Place, Place, Vehicle.
 
-**Mechanics:** Feat, Spell, Spell (Paste Template), Creature, Disease, Hazard, Poison, Trap, General Equipment Article, Mundane Armor/Shield, Mundane Item, Mundane Weapon, Vehicle.
+**Mechanics:** Feat, Spell, Spell (Paste Template), Creature, Creature (Inline), Disease, Hazard, Poison, Trap, General Equipment Article, Mundane Armor/Shield, Mundane Item, Mundane Weapon, Magic Item, Vehicle.
 
 **Other:** `Mondster.md`. Determine which older/alternative templates are actively supported before writing end-user instructions.
 

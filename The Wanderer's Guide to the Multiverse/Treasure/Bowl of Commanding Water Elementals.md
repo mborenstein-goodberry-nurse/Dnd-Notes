@@ -1,7 +1,16 @@
+---
+type: Magic Item
+subtype: Wondrous Item
+rarity:
+  - Rare
+attunement: false
+---
 ### Bowl of Commanding Water Elementals
 
 *Wondrous item, rare*
 
-While this bowl is filled with water, you can use an action to speak the bowl's command word and summon a water elemental, as if you had cast the *conjure elemental* spell. The bowl can't be used this way again until the next dawn.
+While this bowl is filled with water, you can **use an action** to speak the bowl's command word and summon a [[The Wanderer's Guide to the Multiverse/Bestiary/Water Elemental|water elemental]], as if you had cast the *[[The Wanderer's Guide to the Multiverse/Spells/Conjure Elemental|conjure elemental]]* spell. The bowl can't be used this way again **until the next dawn**.
 
-The bowl is about 1 foot in diameter and half as deep. It weighs 3 pounds and holds about 3 gallons.
+The bowl is about **1 foot** in diameter and half as deep. It weighs **3 pounds** and holds about **3 gallons**.
+
+*Source: System Reference Document 5.1 (2014 D&D 5e).*

@@ -15,12 +15,12 @@ aliases:
 
 Source: Player's Handbook
 
-7th-level evocation
+*7th-level evocation*
 
-Casting Time: 1 action
-Range: Self (60-foot cone)
-Components: V, S
-Duration: Instantaneous
+**Casting Time**: 1 action
+**Range**: Self (60-foot cone)
+**Components**: V, S
+**Duration**: Instantaneous
 
 **Eight** multicolored rays of light flash from your hand. Each ray is a different color and has a different power and purpose. Each creature in a **60-foot cone** must make a **[[Dexterity]] saving throw**. For each target, roll a d8 to determine which color ray affects it.  
 

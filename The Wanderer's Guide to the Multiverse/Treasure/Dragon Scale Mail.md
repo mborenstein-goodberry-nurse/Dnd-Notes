@@ -1,12 +1,19 @@
+---
+type: Magic Item
+subtype: Armor
+rarity:
+  - Very Rare
+attunement: true
+---
 ### Dragon Scale Mail
 
-*Armor (scale mail), very rare (requires attunement)*
+*Armor ([[The Wanderer's Guide to the Multiverse/Equipment/Armor#Medium Armor|scale mail]]), very rare (requires attunement)*
 
 Dragon scale mail is made of the scales of one kind of dragon. Sometimes dragons collect their cast-off scales and gift them to humanoids. Other times, hunters carefully skin and preserve the hide of a dead dragon. In either case, dragon scale mail is highly valued.
 
-While wearing this armor, you gain a +1 bonus to AC, you have advantage on saving throws against the Frightful Presence and breath weapons of dragons, and you have resistance to one damage type that is determined by the kind of dragon that provided the scales (see the table).
+While wearing this armor, you gain a **+1 bonus** to AC, you have **[[The Wanderer's Guide to the Multiverse/Dictionary/Advantage|advantage]] on saving throws** against the Frightful Presence and breath weapons of dragons, and you have resistance to one damage type that is determined by the kind of dragon that provided the scales (see the table).
 
-Additionally, you can focus your senses as an action to magically discern the distance and direction to the closest dragon within 30 miles of you that is of the same type as the armor. This special action can't be used again until the next dawn.
+Additionally, you can focus your senses **as an action** to magically discern the distance and direction to the closest dragon within **30 miles** of you that is of the same type as the armor. This special action can't be used again **until the next dawn**.
 
 **Table- Dragon Scale Mail**
 
@@ -22,3 +29,5 @@ Additionally, you can focus your senses as an action to magically discern the di
 | Red    | Fire       |
 | Silver | Cold       |
 | White  | Cold       |
+
+*Source: System Reference Document 5.1 (2014 D&D 5e).*
