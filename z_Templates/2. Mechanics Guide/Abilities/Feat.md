@@ -1,15 +1,11 @@
-# Template - [[Feat]] 
+---
+type: Feat
+subtype: Normal
+---
+Source: <!-- Publication and edition, if needed. -->
 
-## Overview 
+<!-- Change subtype to Racial for a feat requiring a specific race/ancestry or belonging to the racial feat collection. Remove this comment before saving. -->
 
-Placeholder
+<!-- If applicable, add an italicized prerequisite and link the relevant race or other rules note. -->
 
-## Requirements and Restrictions 
-
-**Prerequisite**: Placeholder
-
-Placeholder
-
-## Effects 
-
-Placeholder
+<!-- Describe the feat and its benefits. Use bullets and meaningful rules links where useful. -->
