@@ -7,6 +7,7 @@ session-hero: false
 ---
 # [[Campaign Index]]
 
+_📖 [[z_Documentation/The Archivist's Handbook|The Archivist's Handbook]] · Instructions & workflows_ 
 ## List of current campaigns
 ```button
 name Add New Campaign
