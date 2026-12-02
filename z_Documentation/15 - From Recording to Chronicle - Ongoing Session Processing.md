@@ -13,6 +13,20 @@ A session recording can preserve details that are difficult to capture while pla
 
 This is an optional extension of [[z_Documentation/14 - Working with AI|Chapter 14 — Working with AI]]. It is not a requirement for the vault. A recording may also be kept solely as a personal reference for checking historical accuracy. You can transcribe a recording and review it yourself, or use the combined recording, transcription and AI workflow described here. Use the simplest approach that meets your needs.
 
+> [!abstract]- Table of Contents
+> - [[#1. Understand the workflow]]
+> - [[#2. Agree on recording and protect personal information]]
+> - [[#3. Record the session]]
+> - [[#4. Identify and preserve the recording]]
+> - [[#5. Transcribe locally with Buzz]]
+> - [[#6. Choose and review the transcript formats]]
+> - [[#7. Give the assistant a reviewable evidence package]]
+> - [[#8. Turn the review into a chronicle]]
+> - [[#9. Practical walkthrough — The Midnight Ward]]
+> - [[#10. Import, verify and close out]]
+> - [[#11. Troubleshooting and practical alternatives]]
+> - [[#12. Further tool references]]
+
 ## 1. Understand the workflow
 
 The recording is the original evidence. The transcript is a machine-produced representation of that evidence. The Session Journal is a reviewed account of the relevant events, not a verbatim transcript. These are three different records, with different purposes.
@@ -31,6 +45,8 @@ The recording is the original evidence. The transcript is a machine-produced rep
 The last four stages use the same principles as Chapter 14. A transcript changes the amount and type of available evidence, not the standard of accuracy. Do not skip review merely because the source is long or appears detailed.
 
 You need not write down every sentence during play. A short note about a significant name, decision or unusual event is valuable, even when a recording exists. It can provide correct spelling, an approximate time, or a clue about the scene that the transcription system cannot reliably reconstruct.
+
+↑ [[#Chapter 15 — From Recording to Chronicle: Ongoing Session Processing|Back to top]]
 
 ## 2. Agree on recording and protect personal information
 
@@ -61,6 +77,8 @@ If permission to process particular material is uncertain, leave it out. Do not 
 Agree on an appropriate retention period and access arrangements. Store recordings and unredacted transcripts in a private location with suitable protection, rather than in a shared campaign folder or an automatically synchronized location by default. Keep recoverable copies where appropriate, while respecting agreements about removal and retention.
 
 The public-facing campaign note can preserve the evidence-supported events without preserving every personal discussion. A collapsed Obsidian callout is a visual convenience, not an access control. Private or restricted material must actually be kept out of shared files.
+
+↑ [[#Chapter 15 — From Recording to Chronicle: Ongoing Session Processing|Back to top]]
 
 ## 3. Record the session
 
@@ -106,6 +124,8 @@ Keep the normal journal or scratch notes available. Useful short entries include
 
 Do not make the recording a reason to stop paying attention to the game. A small amount of contemporaneous context often saves substantial work during review.
 
+↑ [[#Chapter 15 — From Recording to Chronicle: Ongoing Session Processing|Back to top]]
+
 ## 4. Identify and preserve the recording
 
 Use a stable identifier for each recording. Session number, recording number, play date and transcription date are not necessarily the same thing. A session might span multiple audio files; one audio file might include a recap of an earlier session; a file may be received days after the event. Do not derive a session number from a recorder's sequence number alone.
@@ -130,6 +150,8 @@ This is an example naming scheme, not a required vault folder or a change to any
 In the source notes, record the campaign, session if known, real-world play date if established, recording parts and order, any known gaps or interruptions, and transcription settings. Record an uncertain date as uncertain. If the source was received with a generic filename, preserve that original name in the source notes even if you use a clearer working name.
 
 When a recording consists of multiple parts, keep the parts in order and distinguish each one's timestamps. The time `00:05:00` in Part 2 is not the same point in the adventure as `00:05:00` in Part 1. If you combine or trim audio, record the relationship to the original times; otherwise a reviewer may be unable to find the cited moment.
+
+↑ [[#Chapter 15 — From Recording to Chronicle: Ongoing Session Processing|Back to top]]
 
 ## 5. Transcribe locally with Buzz
 
@@ -208,6 +230,8 @@ The original project experimented with speaker identification and found it insuf
 
 Never automatically equate a speaker label, player identity and character identity. If a statement is important, listen to the recording or ask someone who was present. A useful neutral journal can often be written without identifying every speaker. Write “the party discussed opening the door” when individual attribution is unknown; do not turn that discussion into a successful action.
 
+↑ [[#Chapter 15 — From Recording to Chronicle: Ongoing Session Processing|Back to top]]
+
 ## 6. Choose and review the transcript formats
 
 | Format | Contains | Best use |
@@ -266,6 +290,8 @@ Before sharing, work through this local checklist. Do it for the actual files yo
 Replace a removed section with a neutral marker such as `[unrelated discussion omitted]` where appropriate. In a timestamped transcript keep the elapsed range if it is safe to do so; if you omit entire sections, disclose the omissions and preserve original offsets. If a privacy redaction also removes game-relevant evidence, record only the permissible game fact if it can be confirmed separately, or leave the issue unresolved. Do not ask the assistant to reconstruct what was intentionally removed.
 
 Be careful with player aliases inside existing vault notes: replacing a name in a transcript alone does not sanitize a package if the original name appears in `player` properties, screenshots or filenames. Prepare an export copy, leave the private vault untouched, and keep links to fictional campaign entities intact. Any returned notes should be merged locally without replacing private fields with invented or temporary identities.
+
+↑ [[#Chapter 15 — From Recording to Chronicle: Ongoing Session Processing|Back to top]]
 
 ## 7. Give the assistant a reviewable evidence package
 
@@ -333,6 +359,8 @@ this outline and clarify what I can before we proceed.
 
 Review the assistant's questions yourself or with the relevant participants. If the answer is unavailable, preserve the uncertainty. Do not require everyone to remember every detail; small gaps are a normal feature of historical records.
 
+↑ [[#Chapter 15 — From Recording to Chronicle: Ongoing Session Processing|Back to top]]
+
 ## 8. Turn the review into a chronicle
 
 After the initial review, resolve significant transcription issues before drafting. Use the following distinctions:
@@ -375,6 +403,8 @@ records until the journal has been approved.
 ```
 
 The journal's reader should not have to study the complete recording to understand what happened. Equally, the archivist should be able to return to the evidence when a significant question arises. A private review note or source manifest can retain timestamps for disputed events without filling the player-facing chronicle with transcription references.
+
+↑ [[#Chapter 15 — From Recording to Chronicle: Ongoing Session Processing|Back to top]]
 
 ## 9. Practical walkthrough — The Midnight Ward
 
@@ -448,6 +478,8 @@ Once the Session Journal is approved, review the changes in the same way as Chap
 
 The assistant may propose a new Mystery for the creator, but the archivist decides whether it is worth tracking separately. If approved, follow the creation and property guidance in [[z_Documentation/06 - Quests and Mysteries|Chapter 6]]. Do not invent its first appearance or supporting discoveries.
 
+↑ [[#Chapter 15 — From Recording to Chronicle: Ongoing Session Processing|Back to top]]
+
 ## 10. Import, verify and close out
 
 Use the worldbuilding review and final verification prompts in Chapter 14, adding any recording-specific limitations. Work from the latest local versions of the target notes. Review proposed changes against those versions before importing; if a sanitized export has temporary aliases or omitted private properties, merge the approved game information back locally rather than blindly overwriting the full original files.
@@ -474,6 +506,8 @@ If a Dataview display does not reflect an imported change, reload or reopen the 
 
 You may retain a short processing note locally with the source identifiers, significant corrections, unresolved questions and the records changed. Keep it proportionate to the session. A full evidence ledger is usually unnecessary for ordinary play; the next chapter discusses that approach for historical reconstruction.
 
+↑ [[#Chapter 15 — From Recording to Chronicle: Ongoing Session Processing|Back to top]]
+
 ## 11. Troubleshooting and practical alternatives
 
 | Problem | Recommended response |
@@ -495,6 +529,8 @@ Not every session warrants a complete transcription. A short recording may only 
 
 The goal remains the same: preserve the adventure accurately and make the records useful for future play. A transcript is a tool for that work, not the final measure of success.
 
+↑ [[#Chapter 15 — From Recording to Chronicle: Ongoing Session Processing|Back to top]]
+
 ## 12. Further tool references
 
 These are external application references, not vault prerequisites. Tool interfaces and available models may change. Verify the instructions against the version you actually install.
@@ -507,6 +543,8 @@ These are external application references, not vault prerequisites. Tool interfa
 > [!note] From the archive
 > The Archivist recommends recording adventures only with the consent of those participating. The fact that a device is capable of remembering everything is not a compelling argument that it ought to.
 
-**Next:** [[z_Documentation/16 - Historical Reconstruction|Historical Reconstruction]] 
-**Previously:** [[z_Documentation/14 - Working with AI|Working with AI]]  
+**Previous:** [[z_Documentation/14 - Working with AI|Working with AI]]  
+**Next:** [[z_Documentation/16 - Historical Reconstruction|Historical Reconstruction]]  
 **Return:** [[z_Documentation/The Archivist's Handbook|The Archivist's Handbook]]
+
+**↑ [[#Chapter 15 — From Recording to Chronicle: Ongoing Session Processing|Back to top]]**

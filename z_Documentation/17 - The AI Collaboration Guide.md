@@ -59,6 +59,8 @@ The supporting handbook chapters explain the actual fields and note formats:
 
 For the handoff to work without these additional chapters, Section 4 repeats the essential rules. However, a prompt cannot contain every implementation detail of every possible vault version. The current templates and actual notes are necessary when asking for importable files. Do not ask an assistant to reconstruct an entire note schema from the prose in a handbook.
 
+↑ [[#Chapter 17 — The AI Collaboration Guide|Back to top]]
+
 ## 2. Assemble a trustworthy working package
 
 A fresh snapshot is a copy of the files as they currently exist, not a promise that an assistant has access to the live vault. Name it clearly enough to distinguish it from older copies. A full vault ZIP can be useful, but a focused package works if it includes the dependencies required for the requested changes.
@@ -144,6 +146,8 @@ When beginning a task, supply the current note with the appropriate Chapter 17 p
 
 The point is to make collaboration transparent and adaptable, not to impose another administrative step after every session. There is no need to fill every section before beginning.
 
+↑ [[#Chapter 17 — The AI Collaboration Guide|Back to top]]
+
 ## 3. Establish review gates and deliverables
 
 A common failure is asking an assistant to "update everything" and receiving a complete set of rewritten notes before anyone has checked what the sources actually establish. A staged process is easier to review, especially when an event affects many records.
@@ -187,6 +191,8 @@ Local checks: [what still needs verification in Obsidian]
 ```
 
 A ZIP extraction adds or replaces files; it does not remove an obsolete file just because a renamed copy exists in the ZIP. Plan renames or deletions separately, including incoming links and asset dependencies. Do not silently delete any source, existing note or old version of a historical record.
+
+↑ [[#Chapter 17 — The AI Collaboration Guide|Back to top]]
 
 ## 4. Core instructions for any assistant
 
@@ -443,6 +449,8 @@ Not every unanswered question belongs in the campaign's Mystery Viewer. The assi
 
 For a normal session, a short grouped review is sufficient. The historical route may record these categories in its existing clarification ledger. An administrative question can be closed because the archivist confirms an answer is unavailable or a proposed change is deferred, while the narrative mystery remains open. Conversely, a mystery may be resolved even if the transcript leaves a minor detail of the discovery unclear. Apply the actual Mystery status to the in-world question, not the completeness of the review.
 
+↑ [[#Chapter 17 — The AI Collaboration Guide|Back to top]]
+
 ## 5. Prompt A — One current session from written notes
 
 Use this route when there are ordinary notes rather than a transcript. It is a complete one-session workflow when used with the core instructions, and does not depend on historical reconstruction.
@@ -480,6 +488,8 @@ then use Prompt D for connected records and Prompt E for final checks.
 ```
 
 If all you want is an organized narrative rather than a file, change the deliverable to prose or a replacement Log section. Do not supply an entire archive just to correct the punctuation in a paragraph. The same evidence and knowledge rules still apply.
+
+↑ [[#Chapter 17 — The AI Collaboration Guide|Back to top]]
 
 ## 6. Prompt B — One current recorded session
 
@@ -571,6 +581,8 @@ not start worldbuilding until I authorize that stage.
 
 After reviewing the revised result, explicitly authorize the journal patch. The assistant should not interpret a response such as "that name sounds familiar" as confirmation of every related assertion.
 
+↑ [[#Chapter 17 — The AI Collaboration Guide|Back to top]]
+
 ## 7. Prompt C — Historical reconstruction
 
 Use this specialized route for a backlog of existing sessions. Chapter 16 describes the human-facing methodology. It is useful when evidence needs to be matched to journals, chronology needs reconciliation, or the campaign's historical world state needs to be rebuilt progressively. The scope of a batch is an editorial decision, not a fixed number of sessions imposed by the vault.
@@ -661,6 +673,8 @@ The following are example headings for a clarification ledger, not required new 
 | Who created the ward? | Relevant journal scene and later clarification | Unknown | Target session | Unresolved in-character | Keep the question open; no creator relation |
 
 For real historical work, maintain the actual evidence filenames and identifiers. An illustrative ledger must never be mistaken for verified campaign records.
+
+↑ [[#Chapter 17 — The AI Collaboration Guide|Back to top]]
 
 ## 8. Prompt D — Worldbuilding review and application
 
@@ -778,6 +792,8 @@ baseline has changed or an affected counterpart is missing, flag it
 before overwriting that file.
 ```
 
+↑ [[#Chapter 17 — The AI Collaboration Guide|Back to top]]
+
 ## 9. Prompt E — Final checks and closeout
 
 Use this prompt after importing the approved files. A final snapshot is useful because the archivist may have edited notes between receiving and importing a patch. Compare it with the starting snapshot and the accepted changes rather than blindly comparing it with an old draft.
@@ -852,6 +868,8 @@ A static audit can detect a missing quote prefix or a misspelled property. It ca
 
 For a small normal session, a closeout can be one paragraph and a short checklist. A batch closeout may warrant a separate review note and an update to its tracker. Do not turn the latter into the former's mandatory paperwork.
 
+↑ [[#Chapter 17 — The AI Collaboration Guide|Back to top]]
+
 ## 10. Worked example — The Midnight Ward
 
 This example continues the fictional Briarford campaign introduced earlier in the Handbook. It demonstrates the assistant's decisions and review gates, not a new vault feature or additional required workflow. The campaign and names are illustrative, and the source excerpt below is invented for training purposes.
@@ -905,6 +923,8 @@ The closeout might read:
 
 The wording must reflect the actual state: if the archivist has not confirmed import, replace "imported" with "patch prepared; import pending." The purpose of the example is to show a complete workflow with minimal bureaucracy, not to impose a specific number of review files.
 
+↑ [[#Chapter 17 — The AI Collaboration Guide|Back to top]]
+
 ## 11. Continue in a new conversation
 
 A long-running collaboration can accumulate a great deal of context. It is safer to make important decisions visible in files and handoff notes than to assume a new conversation, assistant, or account will remember them. A conversation summary is useful orientation, but it is not a substitute for the actual current files or evidence.
@@ -937,6 +957,8 @@ there is a reason to revisit them.
 
 The more important a decision is to later work, the more important it is to capture it somewhere durable. The journal and world records should carry the accepted facts, while any necessary review record carries their provenance and unresolved questions. There is no need to preserve every conversational aside indefinitely.
 
+↑ [[#Chapter 17 — The AI Collaboration Guide|Back to top]]
+
 ## 12. Troubleshooting an assistant's work
 
 A plausible-looking response is not proof of accurate processing. Review the work against the supplied evidence, current files, and the approved stage.
@@ -957,6 +979,8 @@ A plausible-looking response is not proof of accurate processing. Review the wor
 If an assistant struggles with a large session, divide the evidence into chronological sections while retaining the common session identifier and coverage log. Ask it to integrate scenes only after reviewing the complete available source. This is different from splitting one game into separate session journals. Do not let chunk boundaries determine chronology or create duplicate scene conclusions.
 
 If a patch cannot be safely imported, a correct and limited text proposal is still useful. Accurate partial work is preferable to a complete-looking but unsupported replacement archive.
+
+↑ [[#Chapter 17 — The AI Collaboration Guide|Back to top]]
 
 ## 13. Test the handoff before relying on it
 
@@ -988,5 +1012,7 @@ The aim is not to eliminate human judgment. It is to preserve the archivist's ju
 > [!note] From the archive
 > The use of an additional intelligence does not transfer responsibility for the archive. It merely provides someone else with whom to discuss the alarming number of unresolved mysteries.
 
-**Previously:** [[z_Documentation/16 - Historical Reconstruction|Chapter 16 — Historical Reconstruction]]  
+**Previous:** [[z_Documentation/16 - Historical Reconstruction|Historical Reconstruction]]  
 **Return:** [[z_Documentation/The Archivist's Handbook|The Archivist's Handbook]]
+
+**↑ [[#Chapter 17 — The AI Collaboration Guide|Back to top]]**

@@ -1,6 +1,17 @@
 # Workflow Catalog — Operating the Vault
 
-**Status:** Process inventory, not yet full tutorials. The ordinary workflow is based on the Development framework and established practices; the historical reconstruction material is separately sourced from **SOD-Migration** and remains optional.
+**Status:** Quick-reference process inventory; the full tutorials are now written in Chapters 10–17. The ordinary workflow is based on the Development framework and established practices; the historical reconstruction material is separately sourced from **SOD-Migration** and remains optional.
+
+> [!abstract]- Table of Contents
+> - [[#Four levels, not one personal workflow]]
+> - [[#Standard session lifecycle]]
+> - [[#Recommended human post-session process]]
+> - [[#Optional advanced routes (same quality checks)]]
+> - [[#Evidence and knowledge boundaries]]
+> - [[#Optional recording → transcription → AI guide]]
+> - [[#Optional historical reconstruction guide]]
+> - [[#AI handoff and reproducibility checklist (optional)]]
+> - [[#Maintainer-specific history (not a usage prerequisite)]]
 
 ## Four levels, not one personal workflow
 
@@ -109,3 +120,5 @@ These files remain in the Reconstruction archive and should not be duplicated in
 The original project uses **Master** (clean template), **Production** (active play), **Developments** (framework changes) and **SOD-Migration** (historical reconstruction). This is an example of one project's maintenance structure. The ordinary vault user never needs to reproduce it; documentation and release procedures belong in a separate **Maintainer's Workshop**.
 
 Return to [[z_Documentation/The Archivist's Handbook|Handbook]].
+
+[[#Workflow Catalog — Operating the Vault|Back to top]]

@@ -1,4 +1,4 @@
-# People, Places, and Organizations
+# Chapter 5 — People, Places, and Organizations
 
 **Category:** Core functionality, with recommended recordkeeping practices  
 **Audience:** Someone who has used the Campaign Dashboard and wants to build a connected world  
@@ -8,6 +8,19 @@
 
 > [!tip] The archivist's first law of connections
 > A town is more useful when its inhabitants can be found. A guild is more useful when its members are known. And a mysterious stranger is considerably easier to investigate when someone remembers where they were last seen.
+
+> [!abstract]- Table of Contents
+> - [[#What are we connecting?]]
+> - [[#Before you begin: properties and links]]
+> - [[#1. People: NPCs and party members]]
+> - [[#2. Places: give your world a geography]]
+> - [[#3. Organizations: connect factions and members]]
+> - [[#4. Putting it all together: one connected example]]
+> - [[#5. Relationship lists: the precise format]]
+> - [[#6. Keep facts, uncertainties, and history distinct]]
+> - [[#7. What will appear automatically?]]
+> - [[#8. Troubleshooting people, places, and organizations]]
+> - [[#A short practice checklist]]
 
 ## What are we connecting?
 
@@ -26,6 +39,8 @@ The **Party** is different: a PC's note belongs to its particular campaign. The 
 
 **Recommended:** Create a record once you have something meaningful to track, even if some details are unknown. Empty fields are preferable to invented information.
 
+↑ [[#Chapter 5 — People, Places, and Organizations|Back to top]]
+
 ## Before you begin: properties and links
 
 A note's **properties** are its structured details, found at the top of the note. The rest of the note holds descriptions, history, and other prose. Some properties also appear as editable dropdowns in the note's overview panel.
@@ -39,6 +54,8 @@ There are three kinds of information worth recognizing:
 **The field matters.** Writing “lives in Briarford” in an NPC's description is useful prose, but it does not populate the Place note's **Residents** table. Linking Briarford in the NPC's `home` property does.
 
 For ordinary use, edit properties with Obsidian's Properties interface whenever possible. The more detailed list examples later in this chapter show the underlying format for fields that hold several relationships.
+
+↑ [[#Chapter 5 — People, Places, and Organizations|Back to top]]
 
 ## 1. People: NPCs and party members
 
@@ -115,6 +132,8 @@ This example displays **Cleric; Druid (Circle of Stars)**. The class and subclas
 
 **Do not use New Person for a PC**, and do not use New Party Member for an NPC. Their notes have different destinations, metadata, and dashboard behaviors.
 
+↑ [[#Chapter 5 — People, Places, and Organizations|Back to top]]
+
 ## 2. Places: give your world a geography
 
 ### Create a new Place
@@ -184,6 +203,8 @@ The automatic people lists currently search **world NPCs**, not campaign PC reco
 
 **Creating a Place from a Map:** If you use a supported Place-creation control from an existing Map note, the script can fill the new Place's `map` field with that active Map. From a campaign dashboard, the field begins empty. Interactive map setup is a separate procedure.
 
+↑ [[#Chapter 5 — People, Places, and Organizations|Back to top]]
+
 ## 3. Organizations: connect factions and members
 
 ### Create an Organization
@@ -226,6 +247,8 @@ Suppose the Lantern Guild is a chapter of the **Wayfarers' Alliance**:
 
 Organization hierarchy is not the same as `relations`. Use `parentOrganization` for a formal parent/child structure; use `relations` for other relationships.
 
+↑ [[#Chapter 5 — People, Places, and Organizations|Back to top]]
+
 ## 4. Putting it all together: one connected example
 
 This walkthrough uses **fictional records**. You can follow it in a practice campaign or apply the same sequence to your actual setting.
@@ -259,6 +282,8 @@ Open **Mira Vale**, **Lantern Guild**, **Lantern Hall**, **Briarford**, and your
 
 > [!note] If you prefer the Properties editor
 > Use the normal Obsidian Properties interface for simple links and single-value properties. The next examples are for fields containing *lists of structured relationships*, which may be easier to edit in Source mode if your Properties editor does not offer a convenient form.
+
+↑ [[#Chapter 5 — People, Places, and Organizations|Back to top]]
 
 ## 5. Relationship lists: the precise format
 
@@ -323,6 +348,8 @@ Use the actual campaign names exactly as recorded in their Campaign notes. This 
 
 **Take care with shared notes:** An edit to the shared NPC, Place, or Organization is visible from every campaign using that record. Put campaign-specific discoveries in the **Campaign History & Knowledge** section and distinguish them clearly. Do not accidentally reveal information learned only in another campaign.
 
+↑ [[#Chapter 5 — People, Places, and Organizations|Back to top]]
+
 ## 6. Keep facts, uncertainties, and history distinct
 
 The templates have room for **Description**, **Campaign History & Knowledge**, and **Additional Details**. NPC, Place, and Organization notes also provide a collapsed **Out-of-Character Knowledge** callout.
@@ -344,6 +371,8 @@ Use them for different purposes:
 For mutual relationships, record reciprocal entries where they convey genuinely reciprocal roles (for example, parent/child or patron/servant); reverse-reference tables do not require duplicating every one-way mention. Verify target and role direction before updating either note.
 
 The note's **Related Quests**, **Related Mysteries**, or relationship tables often appear automatically from links recorded in other notes. Don't assume you must type those headings' contents manually. For instance, placing an NPC link in a Quest's relevant people or quest-giver field can help that NPC's note discover the Quest.
+
+↑ [[#Chapter 5 — People, Places, and Organizations|Back to top]]
 
 ## 7. What will appear automatically?
 
@@ -367,6 +396,8 @@ Not every list shows every possible record. For example, a dashboard lists world
 
 Some automatically generated sections remain hidden or empty when no matches exist. That alone is not an error.
 
+↑ [[#Chapter 5 — People, Places, and Organizations|Back to top]]
+
 ## 8. Troubleshooting people, places, and organizations
 
 Start with the simplest checks and avoid changing scripts before checking the record itself.
@@ -387,6 +418,8 @@ Start with the simplest checks and avoid changing scripts before checking the re
 
 **When in doubt, check the saved property and the file location first.** A visible note title, a link in the prose, and the structured field used by a Dataview query are not interchangeable.
 
+↑ [[#Chapter 5 — People, Places, and Organizations|Back to top]]
+
 ## A short practice checklist
 
 - [ ] Create a Place and give it a parent Place if appropriate.
@@ -400,6 +433,8 @@ Start with the simplest checks and avoid changing scripts before checking the re
 > [!note] Concerning the location of important persons
 > The records office does not guarantee that a character will remain where the paperwork places them. Adventurers are particularly troublesome in this regard. Update their last known location when the story warrants it.
 
-**Next:** [[z_Documentation/06 - Quests and Mysteries|Quests and Mysteries]]
-**Previously:** [[z_Documentation/04 - The Campaign Dashboard|The Campaign Dashboard]]  
+**Previous:** [[z_Documentation/04 - The Campaign Dashboard|The Campaign Dashboard]]  
+**Next:** [[z_Documentation/06 - Quests and Mysteries|Quests and Mysteries]]  
 **Return:** [[z_Documentation/The Archivist's Handbook|The Archivist's Handbook]]
+
+**↑ [[#Chapter 5 — People, Places, and Organizations|Back to top]]**

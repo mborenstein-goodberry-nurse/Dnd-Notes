@@ -1,11 +1,28 @@
 # Chapter 8 — Maps, Images, and Assets
 
+**Category:** Core functionality, with recommended recordkeeping practices  
+**Audience:** Anyone creating maps or adding visual assets to campaign records  
+**Verification:** Prior authoring review against the v2 framework; final live walkthrough and current-framework confirmation remain pending.
+
 > [!abstract] In this chapter
 > Turn a map image into an interactive map, connect locations to its markers, calibrate distance measurements, and add portraits, illustrations, and banners to your records. Learn which information belongs in the note, which belongs in an image file, and which is maintained by the map itself.
 >
 > **Before beginning:** [[z_Documentation/04 - The Campaign Dashboard|The Campaign Dashboard]] and [[z_Documentation/05 - People, Places, and Organizations|People, Places, and Organizations]].
 
 A map is a useful answer to the question of where something is. A Place note is a useful answer to the considerably more complicated question of what happened there. The two work especially well together.
+
+> [!abstract]- Table of Contents
+> - [[#1. Choose the right kind of visual record]]
+> - [[#2. Organizing the files]]
+> - [[#3. Creating a Map note]]
+> - [[#4. Understanding Map Setup]]
+> - [[#5. Connecting Places and map markers]]
+> - [[#6. Practical walkthrough — Mapping Briarford]]
+> - [[#7. Portraits, illustrations, and other embedded images]]
+> - [[#8. Campaign banners and inheritance]]
+> - [[#9. Maintaining assets and maps as the campaign grows]]
+> - [[#10. Troubleshooting]]
+> - [[#A short practice checklist]]
 
 ## 1. Choose the right kind of visual record
 
@@ -23,6 +40,8 @@ The vault supports both ordinary illustrations and interactive maps. They serve 
 For example, a drawing of Briarford can be stored as an image, used by a **Briarford Map** note, and referenced by several Place notes. Those Place notes still hold the actual information about the town and its buildings. You do not need a separate copy of the drawing for every note that uses it.
 
 All of these visuals are optional additions to your campaign's records. A perfectly useful Place note can have neither an image nor a map marker.
+
+↑ [[#Chapter 8 — Maps, Images, and Assets|Back to top]]
 
 ## 2. Organizing the files
 
@@ -67,6 +86,8 @@ The campaign subfolder under `z_Assets` is a recommended organization, not an au
 The default attachment and Image Converter settings are preferences, not a guarantee of the destination if you change those settings. The current Image Converter presets preserve the original filename and use no conversion or resize by default. Avoid changing those presets inadvertently when importing a carefully calibrated map.
 
 **Recommended:** Use Obsidian to move or rename linked assets where practical. Automatic internal link updating is enabled in the supplied configuration, but it is still worth checking custom properties, HTML image paths, and plugin-managed marker data after a move. A file referenced by multiple notes should not be deleted just because one note no longer needs it.
+
+↑ [[#Chapter 8 — Maps, Images, and Assets|Back to top]]
 
 ## 3. Creating a Map note
 
@@ -114,6 +135,8 @@ description: "Regional map of Northmarch and its settlements."
 ```
 
 Use your own exact campaign names. The dashboard only scans the current world's Maps folder and requires either the singular campaign or an entry in the list to match. It sorts the resulting maps alphabetically by filename. A prose link to the map in a journal does not, on its own, add the map to this table.
+
+↑ [[#Chapter 8 — Maps, Images, and Assets|Back to top]]
 
 ## 4. Understanding Map Setup
 
@@ -216,6 +239,8 @@ This is an explanation of the generated configuration, not a block that you need
 > [!warning] Preserve map identity and geometry
 > Leaflet associates manually placed markers with a map ID and image layer. Renaming a Map note, changing the image path, changing the ID, or replacing the artwork with a differently sized image may leave existing markers pointing to the wrong location or layer. Keep the ID stable, preserve the original artwork where practical, and verify every affected marker after such changes. Recalibrate the distance scale if image dimensions change.
 
+↑ [[#Chapter 8 — Maps, Images, and Assets|Back to top]]
+
 ## 5. Connecting Places and map markers
 
 There are three separate pieces of information involved in placing a location on a map:
@@ -307,6 +332,8 @@ The manually placed marker is stored in Leaflet's own saved map data (in the sup
 > [!tip] Avoid duplicate pins
 > Do not maintain a manual pin and an automatic note-based pin at the same position unless you intend to show both. Switching to Assigned Places or All World Places can expose an existing note-based pin alongside a manual marker. Inspect their sources before deleting anything. Removing an individual manual marker from the map is different from deleting the Place note.
 
+↑ [[#Chapter 8 — Maps, Images, and Assets|Back to top]]
+
 ## 6. Practical walkthrough — Mapping Briarford
 
 Continue the fictional example from Chapters 5 and 6. You already have Northmarch, Briarford, Lantern Hall, Mira Vale, and the Lantern Guild. Now you can give those places a visual context.
@@ -344,6 +371,8 @@ If a party uncovers the midnight ward during a session, record that discovery in
 Open the Campaign Dashboard, the two Map notes, and the Place notes for Briarford and Lantern Hall. Check that each marker opens the correct note. If a scale is established, use Leaflet's distance measurement to compare two known points. In the installed desktop version, Alt-click can start a measurement; move to the destination to inspect the distance and click normally to finish. Shift-click also supports measurement and constrains the segment horizontally or vertically. Do not mistake the measured straight line for the actual road journey.
 
 Confirm that Briarford still shows Lantern Hall under **Locations Within**, and that the Lantern Guild's headquarters relation remains intact. Moving a marker should not alter the underlying worldbuilding records unless you deliberately change their properties.
+
+↑ [[#Chapter 8 — Maps, Images, and Assets|Back to top]]
 
 ## 7. Portraits, illustrations, and other embedded images
 
@@ -425,6 +454,8 @@ The snippet also supports a `relative` flag combined with a size flag (for examp
 
 If you only need to illustrate one scene in a Session Journal, embed the image beside the relevant Log entry rather than giving every associated note a new copy. A concise caption or surrounding prose can explain what the image represents and when it was obtained.
 
+↑ [[#Chapter 8 — Maps, Images, and Assets|Back to top]]
+
 ## 8. Campaign banners and inheritance
 
 The Campaign Dashboard begins with the default artwork `z_Assets/System/RPG Group.jpg`. Pixel Banner (listed under the plugin ID `pexels-banner` in the configuration) uses the `banner` property to display artwork at the top of notes. The campaign's decorative header and the journal's ornamental title frame are separate presentation elements.
@@ -481,6 +512,8 @@ In Session Journals, a separate HTML frame and CSS snippets style the title. Dep
 > [!note] The archive's decorative resources
 > `z_Assets/System/Medieval-Banner.png` is used for the ornamental session title frame. The default campaign image, the placeholder map, and the Quest Board image are also shared system resources. Leave them in their expected paths unless intentionally maintaining the framework. A custom campaign image belongs in your own assets rather than overwriting the shared default.
 
+↑ [[#Chapter 8 — Maps, Images, and Assets|Back to top]]
+
 ## 9. Maintaining assets and maps as the campaign grows
 
 A well-organized visual archive should remain usable long after the initial adventure. The following are recommended habits rather than required metadata rules.
@@ -495,6 +528,8 @@ A well-organized visual archive should remain usable long after the initial adve
 - Use smaller copies of illustrations where file size becomes troublesome, but preserve the detail required to read labels and distinguish locations on maps. For imported artwork, keep attribution or source information when appropriate and respect the creator's sharing permissions.
 
 The image converter's optional conversion and resizing presets can reduce storage for ordinary illustrations. The supplied default preserves the image format and dimensions. Changing an image's display width using an embed is non-destructive; converting or resizing the file itself can change the pixels that a map depends upon. Avoid applying bulk image conversion to a calibrated map collection without checking its consequences.
+
+↑ [[#Chapter 8 — Maps, Images, and Assets|Back to top]]
 
 ## 10. Troubleshooting
 
@@ -527,6 +562,8 @@ For maps, also distinguish the note's saved properties from the currently render
 | Banner overlaps the journal's title or differs in edit mode | Check Reading view, the banner plugin settings, the note's own banner fields, and the note-hero/banner-overlay snippets. The ornamental frame is separate from the banner image. |
 | Images or pins break after moving the vault | Verify that all required assets were copied, and that the relative paths, Map IDs, and saved Leaflet marker data are still present. |
 
+↑ [[#Chapter 8 — Maps, Images, and Assets|Back to top]]
+
 ## A short practice checklist
 
 - [ ] Import a map image without changing its original dimensions.
@@ -544,6 +581,8 @@ For maps, also distinguish the note's saved properties from the currently render
 > [!note] A final word from the archive
 > Should you discover that a mountain has moved thirty miles overnight, first check the map's scale. Only after that should you contact the appropriate deity.
 
-**Next:** [[z_Documentation/09 - DM Screen and the Wanderer's Guide|DM Screen and the Wanderer's Guide]] 
-**Previously:** [[z_Documentation/07 - Session Journals and Character References|Session Journals and Character References]]  
+**Previous:** [[z_Documentation/07 - Session Journals and Character References|Session Journals and Character References]]  
+**Next:** [[z_Documentation/09 - DM Screen and the Wanderer's Guide|DM Screen and the Wanderer's Guide]]  
 **Return:** [[z_Documentation/The Archivist's Handbook|The Archivist's Handbook]]
+
+**↑ [[#Chapter 8 — Maps, Images, and Assets|Back to top]]**

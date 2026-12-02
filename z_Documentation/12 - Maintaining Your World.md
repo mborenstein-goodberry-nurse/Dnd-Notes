@@ -13,6 +13,16 @@
 
 The goal is not to rewrite the world after every adventure. It is to keep the parts that matter accurate enough to use next time, while preserving what the party learned and how it learned it.
 
+> [!abstract]- Table of Contents
+> - [[#1. Start with the changes, not the entire world]]
+> - [[#2. Decide whether to create, update or simply link]]
+> - [[#3. Maintain the current state and preserve the history]]
+> - [[#4. Maintain connections rather than duplicating lists]]
+> - [[#5. Shared worlds and separate campaign knowledge]]
+> - [[#6. Worked example — after The Midnight Ward]]
+> - [[#7. When you find an older mistake]]
+> - [[#8. A short world-maintenance checklist]]
+
 ## 1. Start with the changes, not the entire world
 
 Review the finished journal's summary, five detail cards, Log and Questions & Mysteries. The overview is a useful starting point, but the Log may contain changes that did not warrant a place in the overview. Identify the records actually affected.
@@ -31,6 +41,8 @@ A battle with an ordinary bandit may require nothing more than a journal entry a
 
 For a short session, a handful of edits may be all that is necessary. For a significant turning point, keep a scratch list of affected notes and work through it. Do not start by opening every Person or Place in the world.
 
+↑ [[#Chapter 12 — Maintaining Your World|Back to top]]
+
 ## 2. Decide whether to create, update or simply link
 
 Search for an existing note before creating one. Check the name, aliases, world, note type and existing description. Two similar names may refer to different people, and two different names may refer to the same person.
@@ -48,6 +60,8 @@ Search for an existing note before creating one. Check the name, aliases, world,
 Names, objects and locations do not become less real because they lack their own note. A journal can preserve a minor detail until it becomes important enough to track separately.
 
 When creating a note after its first introduction, use the relevant historical journal for its discovery context. Its file creation date is not necessarily the date the party first encountered it. Chapter 13 explains the NEW marker and chronological reference conventions in detail.
+
+↑ [[#Chapter 12 — Maintaining Your World|Back to top]]
 
 ## 3. Maintain the current state and preserve the history
 
@@ -89,6 +103,8 @@ Review `status`, `attitude`, `headquarters`, `leader`, `parentOrganization` and 
 Maintain the objective in the Quest and the question in the Mystery. Add useful progression or discovery entries with journal links. Use the actual quest status selector and preserve the objective's original meaning. A change in priority can legitimately alter the Main Quest without changing any other Quest's status.
 
 For Mysteries, maintain `firstSeen` as the original established discovery and advance `lastSeen` when new relevant information is established. Use `Partially Answered` when some important part of the question remains open, and `Resolved` when its defined question has been answered. A new question can be recorded separately; it does not automatically reopen the old one. Keep earlier discoveries, including incomplete explanations, in chronological order.
+
+↑ [[#Chapter 12 — Maintaining Your World|Back to top]]
 
 ## 4. Maintain connections rather than duplicating lists
 
@@ -132,6 +148,8 @@ These are examples of the schema, not additional established Briarford story eve
 
 Affiliation membership status is distinct from a person's life status. For example, membership ending does not require changing the NPC's status to Dead or the PC's status to Departed. A former affiliation can be retained with a descriptive membership status and historical context if that information is useful.
 
+↑ [[#Chapter 12 — Maintaining Your World|Back to top]]
+
 ## 5. Shared worlds and separate campaign knowledge
 
 NPC, Place and Organization records live in the world and can be associated with several campaigns through their `campaigns` list. Party Member notes, Quests, Mysteries and Session Journals are campaign-specific. Adding an association can make a world note appear in another campaign's dashboard, but does not create a separate copy of the world note.
@@ -139,6 +157,8 @@ NPC, Place and Organization records live in the world and can be associated with
 If two parties visit the same city at different times, a shared current summary may no longer describe the city's condition at both points in the story. Keep clearly labeled campaign histories and dated changes. Do not rewrite an older party's journal merely because a later party has discovered more. Where parallel timelines or different knowledge boundaries make a shared note unsuitable, decide explicitly how to separate the information rather than silently treating the two parties as one.
 
 A collapsed Out-of-Character callout is a reading convenience, not a permission system. If people with different spoiler boundaries share the vault, keep genuinely private information in a separately controlled record or workspace. Do not rely on a collapsed section or a status value to hide it.
+
+↑ [[#Chapter 12 — Maintaining Your World|Back to top]]
 
 ## 6. Worked example — after The Midnight Ward
 
@@ -174,6 +194,8 @@ The completed Quest should retain its status. The resolved Mystery should no lon
 
 This maintenance pass may take only a few minutes. Its success is measured by preserving the right information, not the number of notes changed.
 
+↑ [[#Chapter 12 — Maintaining Your World|Back to top]]
+
 ## 7. When you find an older mistake
 
 Distinguish a new discovery from a correction to the historical record.
@@ -183,6 +205,8 @@ Distinguish a new discovery from a correction to the historical record.
 - An **unresolved discrepancy** needs a question or explicitly marked uncertainty, not a forced decision.
 
 If renaming or consolidating an established note, check Obsidian's link-update setting, review aliases, and inspect affected links and structured properties afterward. Do not delete the old record until its useful history and relationships have been preserved and its references have been checked. Keep a backup before widespread changes.
+
+↑ [[#Chapter 12 — Maintaining Your World|Back to top]]
 
 ## 8. A short world-maintenance checklist
 
@@ -199,6 +223,8 @@ If renaming or consolidating an established note, check Obsidian's link-update s
 
 **Expected result:** The records needed for the next adventure reflect the latest established information, while earlier journals and history entries still explain how the world reached its present state.
 
+**Previous:** [[z_Documentation/11 - Chronicling a Session|Chronicling a Session]]  
 **Next:** [[z_Documentation/13 - Recordkeeping Conventions|Recordkeeping Conventions]]  
-**Previously:** [[z_Documentation/11 - Chronicling a Session|Chronicling a Session]]  
 **Return:** [[z_Documentation/The Archivist's Handbook|The Archivist's Handbook]]
+
+**↑ [[#Chapter 12 — Maintaining Your World|Back to top]]**

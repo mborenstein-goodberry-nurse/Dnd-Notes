@@ -13,6 +13,15 @@
 
 A chronicle is not a verbatim account of everything said at the table. It is a record of the adventure, with sufficient context to understand decisions, discoveries and consequences later. Accuracy matters more than length, elegant prose, or completing every field.
 
+> [!abstract]- Table of Contents
+> - [[#1. Separate capture from review]]
+> - [[#2. Capture the adventure while playing]]
+> - [[#3. Review the material after play]]
+> - [[#4. Build the finished Session Journal]]
+> - [[#5. Update connected records after reviewing the chronicle]]
+> - [[#6. A worked example — The Midnight Ward]]
+> - [[#7. Close out the session]]
+
 ## 1. Separate capture from review
 
 There are two useful modes of work: taking notes while playing, and reviewing those notes when the game is over. During play, capture enough information to preserve what happened without interrupting the game. After play, organize and connect it.
@@ -25,6 +34,8 @@ There are two useful modes of work: taking notes while playing, and reviewing th
 | Quick links when convenient | Verified links, updated related records, checked properties |
 
 You can type directly into the Session Journal, take handwritten notes to transfer later, or keep a short scratch note. Choose whichever allows you to stay engaged in the game. If you already wrote a clear chronicle while playing, the review may be very brief.
+
+↑ [[#Chapter 11 — Chronicling a Session|Back to top]]
 
 ## 2. Capture the adventure while playing
 
@@ -75,6 +86,8 @@ Link known names or open relevant references while playing if doing so is quick.
 
 Do not add a new NPC just because an existing NPC has a new title or alias. Search for the person before creating a second record. Likewise, keep a creature's individual identity separate from its general Bestiary reference.
 
+↑ [[#Chapter 11 — Chronicling a Session|Back to top]]
+
 ## 3. Review the material after play
 
 Start with the material that actually exists: your journal, scratch notes, handwritten notes, and any relevant clarification from the group. It is helpful to review soon after play while the events are fresh, but the same principles apply if you return to notes later.
@@ -86,6 +99,8 @@ Start with the material that actually exists: your journal, scratch notes, handw
 5. Write or refine the journal before changing the current-state records. This gives the related updates a clear historical source.
 
 Do not discard rough notes containing unique information until you have checked the finished record. You do not need to copy every aside into the final journal. Retaining a useful source note is reasonable when the meaning of an event may need revisiting.
+
+↑ [[#Chapter 11 — Chronicling a Session|Back to top]]
 
 ## 4. Build the finished Session Journal
 
@@ -127,6 +142,8 @@ Read the end of the Log and identify questions the session has actually left ope
 
 If a question has been answered, record the answer in the Log and the existing Mystery, rather than leaving it open to inflate the list. Link the resolved record in the chronicle for historical context. A new question that arises from the answer can become its own Mystery if it is meaningful. A character-specific concern can also be a reminder under Personal Open Questions in the Character Reference.
 
+↑ [[#Chapter 11 — Chronicling a Session|Back to top]]
+
 ## 5. Update connected records after reviewing the chronicle
 
 The journal preserves the event; the other notes explain the current state and accumulated history. Do not rely on a mention in the Log to populate structured properties automatically. Review only the records the session materially affects.
@@ -148,6 +165,8 @@ Keep **current status** distinct from the event that explains it. If a character
 ### A note about incomplete sessions
 
 A useful journal can be short or incomplete. If you missed a session, record only information you can establish and identify its source (for example, a recap from another player). If no reliable account exists, mark the gap instead of turning guesses into a chronicle. Do not treat empty cards as proof that nothing occurred. An uncertain historical date, outcome, or participant can be corrected later. Preserve earlier established records rather than overwriting them with the latest recollection.
+
+↑ [[#Chapter 11 — Chronicling a Session|Back to top]]
 
 ## 6. A worked example — The Midnight Ward
 
@@ -198,6 +217,8 @@ The new journal appears in the Journal Viewer in its Session 3 position. Its tit
 
 This is the important transition: the journal records what happened, while the connected notes preserve what that event means for future play.
 
+↑ [[#Chapter 11 — Chronicling a Session|Back to top]]
+
 ## 7. Close out the session
 
 Use a quick check rather than an exhaustive audit of the entire vault. A short session with no meaningful state changes may only require the journal.
@@ -223,6 +244,8 @@ Keep an appropriate backup of the campaign records. Review a correction to an ea
 > [!note] From the archive
 > A short truthful account is preferable to a magnificent account of an adventure that did not occur.
 
-**Next:** [[z_Documentation/12 - Maintaining Your World|Maintaining Your World]] 
-**Previously:** [[z_Documentation/10 - Preparing for a Session|Preparing for a Session]]  
+**Previous:** [[z_Documentation/10 - Preparing for a Session|Preparing for a Session]]  
+**Next:** [[z_Documentation/12 - Maintaining Your World|Maintaining Your World]]  
 **Return:** [[z_Documentation/The Archivist's Handbook|The Archivist's Handbook]]
+
+**↑ [[#Chapter 11 — Chronicling a Session|Back to top]]**

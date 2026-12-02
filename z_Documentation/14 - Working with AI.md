@@ -15,6 +15,18 @@ This chapter starts with ordinary written notes, whether typed during play or co
 
 The standards in [[z_Documentation/11 - Chronicling a Session|Chapter 11]], [[z_Documentation/12 - Maintaining Your World|Chapter 12]] and [[z_Documentation/13 - Recordkeeping Conventions|Chapter 13]] still apply. What changes is who performs the initial drafting and organization, not what qualifies as an established fact.
 
+> [!abstract]- Table of Contents
+> - [[#1. Choose the assistance you actually need]]
+> - [[#2. Establish boundaries before sharing material]]
+> - [[#3. Give the assistant enough context]]
+> - [[#4. Review the source before drafting]]
+> - [[#5. Draft the Session Journal]]
+> - [[#6. Propose updates to the connected records]]
+> - [[#7. A worked example — Briarford's third session]]
+> - [[#8. Receive and import approved changes safely]]
+> - [[#9. Review, troubleshoot and close out]]
+> - [[#10. Carry the workflow into future sessions]]
+
 ## 1. Choose the assistance you actually need
 
 An AI assistant can help with a small task without being entrusted with the whole campaign. Start with a narrowly defined task and expand its scope only when the results are useful.
@@ -33,6 +45,8 @@ You do not need to use all of these steps for every session. If your journal is 
 AI is particularly useful at restructuring text, comparing supplied documents, finding inconsistencies, drafting alternative wording, and suggesting which records may need updating. It is less dependable at deciding what actually happened when the source is ambiguous, identifying an unfamiliar name without context, or knowing what a particular character witnessed. A polished answer is not evidence of accuracy.
 
 The workflow is independent of a particular assistant. ChatGPT is one possible tool; another assistant with suitable text and file capabilities can be used in the same way. The available file formats, context limits, data-handling policies and editing capabilities vary between services. Check what your chosen assistant can actually access before assigning a task. No AI-specific plugin is required for the workflow in this chapter.
+
+↑ [[#Chapter 14 — Working with AI|Back to top]]
 
 ## 2. Establish boundaries before sharing material
 
@@ -70,6 +84,8 @@ Give the assistant permission to propose changes, not blanket permission to rewr
 Keep an unchanged copy of your rough notes, even if they are untidy. If they are stored in the draft Session Journal itself, copy them to a scratch note or separate working file before replacing that material. A photograph of handwritten notes is useful when a service supports images, but any uncertain reading should be checked against the original rather than silently corrected.
 
 Make a recoverable backup of the files you plan to modify. Use a working copy when testing an unfamiliar assistant or a large proposed update. A proposal is easy to discard; an unreviewed replacement of a campaign's history is considerably less convenient.
+
+↑ [[#Chapter 14 — Working with AI|Back to top]]
 
 ## 3. Give the assistant enough context
 
@@ -134,6 +150,8 @@ A larger selection can be useful when a long session affects many established re
 
 Do not equate uploading a vault with granting permission to modify it. An assistant may be able to inspect uploaded copies and return proposed files without having any access to the local Obsidian installation. Unless the actual editing capability and authorization are established, treat all returned material as a proposal. Keep changes within the specified campaign, world and records; request further files if a dependency cannot be checked.
 
+↑ [[#Chapter 14 — Working with AI|Back to top]]
+
 ## 4. Review the source before drafting
 
 The everyday workflow begins by reviewing what happened. Asking an assistant to perform this stage explicitly gives you an opportunity to correct misunderstandings before they spread into polished prose and worldbuilding updates.
@@ -179,6 +197,8 @@ These are illustrative clarification formats, not additional facts in the Briarf
 
 For a very short session, you may be able to approve the outline immediately. For complicated events, repeat this review until the major uncertainties have appropriate treatment. A complete account of everything that occurred is not always possible; a dependable partial account is an acceptable result.
 
+↑ [[#Chapter 14 — Working with AI|Back to top]]
+
 ## 5. Draft the Session Journal
 
 Once you have reviewed the account, ask the assistant to turn it into a journal using the actual generated note as its starting point. The journal is the historical foundation for the related record changes.
@@ -220,6 +240,8 @@ Then compare the summary, cards, and scene overview with the Log. Check particip
 
 Ask for corrections to the draft as needed. If the assistant produces a new revision, it should preserve the parts you already approved and identify any other changes. Approving the journal means that its account is sufficiently supported to inform the next stage; it does not mean every source question has been answered.
 
+↑ [[#Chapter 14 — Working with AI|Back to top]]
+
 ## 6. Propose updates to the connected records
 
 The assistant can now use the reviewed journal to identify what changed. Refer to [[z_Documentation/12 - Maintaining Your World|Chapter 12]] for the everyday maintenance method and the feature references in Chapters 5 and 6 for the exact property conventions.
@@ -249,6 +271,8 @@ Do not write files until I approve the proposal. Ask for the current content of 
 ```
 
 After approving the proposed changes, ask for only those files or edits. Require complete replacements to be based on the actual current files, not on summaries or remembered versions. For each changed note, preserve unrelated content and manual edits, update history in chronological order, and verify supported statuses and structured property types. Explicitly mark any proposed new notes and link targets. If no suitable source exists for a field, leave it appropriately blank or unknown rather than inventing it.
+
+↑ [[#Chapter 14 — Working with AI|Back to top]]
 
 ## 7. A worked example — Briarford's third session
 
@@ -313,6 +337,8 @@ For the existing Mystery, inspect its real note before editing. Preserve the ear
 
 This is enough for a useful ordinary session review. No global metadata cleanup, complete world audit, or further mystery is required simply because the assistant could propose one.
 
+↑ [[#Chapter 14 — Working with AI|Back to top]]
+
 ## 8. Receive and import approved changes safely
 
 The method depends on the assistant's actual file capabilities and the scope of the task. A text-only assistant can provide Markdown to paste into Obsidian. A file-capable assistant may be able to return complete notes, a patch, or an archive. Neither method eliminates the need to review changes.
@@ -342,6 +368,8 @@ Check the changed files for valid YAML, supported property values, resolved wiki
 A successful static check is useful, but does not demonstrate that Dataview, callouts, or other plugins render correctly in the reader's installation. The final confirmation belongs to the person operating the vault.
 
 Before final checks, revisit the approved journal after approved worldbuilding changes establish new record targets. Reconcile provisional names, meaningful wikilinks, overview cards and NEW markers against those records. Preserve the approved narrative; seek approval for substantive corrections. See [[z_Documentation/17 - The AI Collaboration Guide#8. Prompt D — Worldbuilding review and application|Chapter 17, Prompt D]] for the detailed procedure.
+
+↑ [[#Chapter 14 — Working with AI|Back to top]]
 
 ## 9. Review, troubleshoot and close out
 
@@ -376,6 +404,8 @@ Use the checklist below after applying changes. Scale it to the work you approve
 
 The final deliverable should be an accurate, useful campaign record that you understand and accept. If the assistant's help creates more review work than doing the task manually, reduce its scope next time. You can use it only for outlines, prose revision, or a second opinion while continuing to maintain the vault yourself.
 
+↑ [[#Chapter 14 — Working with AI|Back to top]]
+
 ## 10. Carry the workflow into future sessions
 
 For recurring use, maintain a small reusable context package: the current recordkeeping conventions, a short description of the campaign and knowledge audience, the relevant templates, and your preferred task prompts. Refresh the actual campaign notes for each session. Do not rely on an assistant's recollection of an earlier upload or assume that every previous conversation is accessible.
@@ -389,6 +419,8 @@ The next advanced chapter expands this same workflow to a more detailed source: 
 > [!note] From the archive
 > The assistant may be entrusted with drafting the minutes of a council meeting. Determining whether the council actually met remains the responsibility of the archivist.
 
-**Next:** [[z_Documentation/15 - From Recording to Chronicle - Ongoing Session Processing|From Recording to Chronicle]] 
-**Previously:** [[z_Documentation/13 - Recordkeeping Conventions|Recordkeeping Conventions]]  
+**Previous:** [[z_Documentation/13 - Recordkeeping Conventions|Recordkeeping Conventions]]  
+**Next:** [[z_Documentation/15 - From Recording to Chronicle - Ongoing Session Processing|From Recording to Chronicle: Ongoing Session Processing]]  
 **Return:** [[z_Documentation/The Archivist's Handbook|The Archivist's Handbook]]
+
+**↑ [[#Chapter 14 — Working with AI|Back to top]]**

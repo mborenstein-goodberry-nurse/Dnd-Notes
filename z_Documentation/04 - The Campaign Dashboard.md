@@ -1,4 +1,4 @@
-# The Campaign Dashboard
+# Chapter 4 — The Campaign Dashboard
 
 **Category:** Core functionality  
 **Audience:** Someone who has created or joined a campaign  
@@ -8,6 +8,14 @@
 
 > [!tip] The archivist's desk
 > The Campaign Dashboard is the place to begin most campaign work. The buttons do not summon the notes into existence from thin air. They consult several small pieces of machinery, which are best left to their mysterious but generally reliable business.
+
+> [!abstract]- Table of Contents
+> - [[#What is the dashboard?]]
+> - [[#The eight main controls]]
+> - [[#Other controls and useful links]]
+> - [[#Reading the dashboard]]
+> - [[#A short practice run]]
+> - [[#If a button or list misbehaves]]
 
 ## What is the dashboard?
 
@@ -23,6 +31,8 @@ Two kinds of information are intentionally kept separate:
 You can run multiple campaigns in the same world without duplicating every town or recurring character. A world note appears on a campaign's dashboard when its properties associate it with that campaign.
 
 **Before using a creation button:** Open the intended **campaign dashboard** as the active note. Creation commands use the active file to identify the campaign and/or world. Some buttons also appear in other sections, but starting from the dashboard is the safest default.
+
+↑ [[#Chapter 4 — The Campaign Dashboard|Back to top]]
 
 ## The eight main controls
 
@@ -148,6 +158,8 @@ The buttons in individual dashboard sections may repeat the same action, so ther
 
 **Expected result:** A general-purpose campaign note. It does not automatically join a specialized tracker merely because it is stored in `Other/`.
 
+↑ [[#Chapter 4 — The Campaign Dashboard|Back to top]]
+
 ## Other controls and useful links
 
 ### New Party Member
@@ -171,6 +183,8 @@ A blank reference is created when the campaign is created. A separate QuickAdd c
 
 **Note:** The dashboard link initially targets the generic `Character Reference` filename. The Setup Quest recommends renaming that note after choosing a character; confirm that your link remains valid after any rename. Obsidian's automatic internal-link updating can help when enabled.
 
+↑ [[#Chapter 4 — The Campaign Dashboard|Back to top]]
+
 ## Reading the dashboard
 
 The sections beneath Controls are automatically generated from your notes and metadata:
@@ -190,6 +204,8 @@ The sections beneath Controls are automatically generated from your notes and me
 
 **Why some lists are empty:** World records are associated with campaigns through properties. If a world-level NPC, Place or Organization should appear but does not, confirm its `world`, `type` and `campaigns` fields before changing any scripts. A Map uses its campaign association similarly.
 
+↑ [[#Chapter 4 — The Campaign Dashboard|Back to top]]
+
 ## A short practice run
 
 After creating your first campaign and configuring its calendar:
@@ -201,6 +217,8 @@ After creating your first campaign and configuring its calendar:
 5. Open the Quest Board, Mystery Viewer, Session Journal viewer and People Viewer to learn the difference between a quick dashboard preview and a full listing.
 
 If this is a campaign you intend to use, choose real starting information. Otherwise, perform the exercise in a disposable test campaign rather than creating meaningless records in your main world.
+
+↑ [[#Chapter 4 — The Campaign Dashboard|Back to top]]
 
 ## If a button or list misbehaves
 
@@ -219,6 +237,8 @@ If this is a campaign you intend to use, choose real starting information. Other
 > [!note] A final warning from the records office
 > Pressing a creation button repeatedly because the table has not refreshed is an excellent way to create confusing duplicates. Check the file explorer first. The archivists have enough mysteries already.
 
+**Previous:** [[z_Documentation/03 - Your First Session|Your First Session]]  
 **Next:** [[z_Documentation/05 - People, Places, and Organizations|People, Places, and Organizations]]  
-**Previously:** [[z_Documentation/03 - Your First Session|Your First Session]]  
 **Return:** [[z_Documentation/The Archivist's Handbook|The Archivist's Handbook]]
+
+**↑ [[#Chapter 4 — The Campaign Dashboard|Back to top]]**

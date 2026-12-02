@@ -1,4 +1,4 @@
-# Your First Session
+# Chapter 3 — Your First Session
 
 **Category:** Core features and recommended note-taking practice  
 **Audience:** Any campaign participant using the vault  
@@ -6,6 +6,13 @@
 **Verification:** Source-reviewed against November 30, 2026 snapshot; standard session creation live-tested by owner, full journal walkthrough pending
 
 This is the everyday workflow for preparing a session, recording what happens, and keeping your campaign records current.
+
+> [!abstract]- Table of Contents
+> - [[#Before the game]]
+> - [[#Understand the Session Overview]]
+> - [[#While playing]]
+> - [[#After playing]]
+> - [[#Expected result]]
 
 ## Before the game
 
@@ -16,6 +23,8 @@ This is the everyday workflow for preparing a session, recording what happens, a
 5. Use **New Session** on the campaign dashboard to create the journal for the upcoming session.
 
 The journal template sets the session number, campaign and world, a real-world creation date, and the current in-game date. It creates a note in `Campaigns/<Campaign>/Session Journal/` and renames it `Session <number>`. **Session 0** is the pre-game synopsis; normal sessions begin at **Session 1**.
+
+↑ [[#Chapter 3 — Your First Session|Back to top]]
 
 ## Understand the Session Overview
 
@@ -33,6 +42,8 @@ Keep the first three cards to names/links rather than mini-biographies. The stan
 
 **Recommended:** Mark genuinely new people/places with a consistent NEW tag immediately after their name or link, on the overview and first meaningful introduction; do not repeat the marker on later mentions. The tag is an editorial convention, not a field the software requires.
 
+↑ [[#Chapter 3 — Your First Session|Back to top]]
+
 ## While playing
 
 Keep notes in the journal's **Log** and relevant sections. Consider recording:
@@ -43,6 +54,8 @@ Keep notes in the journal's **Log** and relevant sections. Consider recording:
 - Unresolved questions for the journal's **Questions & Mysteries** section.
 
 **Recommended convention, not a software requirement:** Write events as a neutral chronicle. A player theory or out-of-character revelation should not silently become an established fact about the world. You can keep these in separate notes and link them when useful.
+
+↑ [[#Chapter 3 — Your First Session|Back to top]]
 
 ## After playing
 
@@ -66,9 +79,14 @@ A normal journal requires a Calendarium calendar whose name matches the campaign
 
 This recovery procedure remains useful even with automatic calendar creation; it also covers older campaigns.
 
+↑ [[#Chapter 3 — Your First Session|Back to top]]
+
 ## Expected result
 
 Your campaign has a readable journal for the session, its trackers reflect any updated notes, and open questions remain available for future play.
 
-**Next:** [[z_Documentation/04 - The Campaign Dashboard|The Campaign Dashboard]].  
-**Return:** [[z_Documentation/The Archivist's Handbook|Handbook]]
+**Previous:** [[z_Documentation/02 - Creating Your First Campaign|Creating Your First Campaign]]  
+**Next:** [[z_Documentation/04 - The Campaign Dashboard|The Campaign Dashboard]]  
+**Return:** [[z_Documentation/The Archivist's Handbook|The Archivist's Handbook]]
+
+**↑ [[#Chapter 3 — Your First Session|Back to top]]**

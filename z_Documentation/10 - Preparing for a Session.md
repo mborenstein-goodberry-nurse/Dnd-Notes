@@ -13,6 +13,16 @@ The preceding chapters explain the records and controls available in the vault. 
 
 If you are playing your first session, [[z_Documentation/03 - Your First Session|Chapter 3 — Your First Session]] provides the shorter introduction. The following routine becomes particularly useful once the campaign has accumulated several journals and active story threads.
 
+> [!abstract]- Table of Contents
+> - [[#1. The preparation loop]]
+> - [[#2. Reorient yourself in the campaign]]
+> - [[#3. Review the story threads]]
+> - [[#4. Prepare your character and useful references]]
+> - [[#5. Check the world and the calendar]]
+> - [[#6. Prepare the journal and workspace]]
+> - [[#7. A worked example — returning to Briarford]]
+> - [[#8. A short checklist for ordinary use]]
+
 ## 1. The preparation loop
 
 | Step | Open or check | Outcome |
@@ -25,6 +35,8 @@ If you are playing your first session, [[z_Documentation/03 - Your First Session
 | Arrange the workspace | A few convenient tabs | Spend less time looking for things during play |
 
 These are recommended steps, not a gate the vault enforces. On a short or familiar adventure, several may take only seconds. If the previous game ended with a difficult decision or a long break has intervened, give the review more time.
+
+↑ [[#Chapter 10 — Preparing for a Session|Back to top]]
 
 ## 2. Reorient yourself in the campaign
 
@@ -43,6 +55,8 @@ Start with the summary and Session details cards. Expand Detailed scene overview
 Distinguish what the journal says from what you merely remember or expect. If a detail matters and is unclear, make a short reminder to confirm it with the group. Do not rewrite the previous journal to make an unverified recollection fit. A recap at the table may supply a correction; note that correction with its source when it becomes established.
 
 The Party card describes participation in that session, whereas the Party table on the campaign dashboard describes the latest stored character state. An Active character need not have attended the previous game; an Away character may return during the next one. Do not change statuses simply to prepare for a presumed attendance list.
+
+↑ [[#Chapter 10 — Preparing for a Session|Back to top]]
 
 ## 3. Review the story threads
 
@@ -75,6 +89,8 @@ Write a few reminders in a scratch note or another convenient working area if yo
 
 Do not put these intentions in the finished journal's Log as if they already happened. After playing, discard or revise the list as appropriate; record actual outcomes in the journal.
 
+↑ [[#Chapter 10 — Preparing for a Session|Back to top]]
+
 ## 4. Prepare your character and useful references
 
 Open your Party Member note and your personal Character Reference. The **My Character Reference** link on the dashboard opens the generic campaign reference; if you use a named reference, open that one instead. The methods for creating and organizing references are in [[z_Documentation/07 - Session Journals and Character References|Chapter 7 — Session Journals and Character References]].
@@ -93,6 +109,8 @@ It is rarely necessary to open an entire library of spells before play. Pin the 
 
 For a game master, the equivalent review may include relevant NPC motivations, a location map, encounter statistics and private preparation. Keep future scenes, encounter plans and secret answers distinct from the confirmed public campaign record. Do not make a planned encounter into a journal entry before it occurs.
 
+↑ [[#Chapter 10 — Preparing for a Session|Back to top]]
+
 ## 5. Check the world and the calendar
 
 Look up the few world records likely to be relevant: the people the party intends to meet, locations it may revisit, organizations connected to the objective, and a map if travel matters. Review the relevant history and last known state rather than reading each note from top to bottom.
@@ -108,6 +126,8 @@ Check the campaign's Calendarium calendar before creating the next journal:
 A normal journal captures the calendar's current date **when the note is created**. Moving the calendar afterward does not change the stored `gameDate` or `fc-date`. If you create the journal early, review its real-world and in-game date at the actual start of play. Correct both in-game date fields together if the captured date is wrong; Chapter 7 explains their format. Do not advance a calendar on the assumption that an expected journey or rest has occurred.
 
 If no matching calendar exists, follow the missing-calendar recovery in [[z_Documentation/03 - Your First Session|Chapter 3]] before attempting repeated journal creation. The starter calendar normally exists in a newly created campaign, but older campaigns may need recovery.
+
+↑ [[#Chapter 10 — Preparing for a Session|Back to top]]
 
 ## 6. Prepare the journal and workspace
 
@@ -127,6 +147,8 @@ A useful workspace can be as simple as three tabs:
 
 Open a map or character sheet separately when useful. Avoid keeping so many tabs that it takes longer to find the right one than it would to open the note again. Pin a frequently used tab if helpful. Chapter 7 describes the supplied hotkeys and how to check your own settings.
 
+↑ [[#Chapter 10 — Preparing for a Session|Back to top]]
+
 ## 7. A worked example — returning to Briarford
 
 Continue the fictional campaign from Chapters 5–9. Session 2, *The Empty Wagon*, ended with the recovered shipment returned to Mira Vale. The Lantern Guild rewarded the party, and they learned that a ward beneath the road deliberately extinguishes the lanterns. They did not yet establish why. The shipment quest is Completed and **The Midnight Lanterns** is Partially Answered.
@@ -141,6 +163,8 @@ Before Session 3:
 6. Open your Character Reference and any actual rules you expect to consult.
 
 The session is now ready to record. The preparation has preserved the distinction between an established fact, a proposed action and an unanswered question. [[z_Documentation/11 - Chronicling a Session|Chapter 11]] continues this example once the party has actually played.
+
+↑ [[#Chapter 10 — Preparing for a Session|Back to top]]
 
 ## 8. A short checklist for ordinary use
 
@@ -159,6 +183,8 @@ If a dashboard shows stale information, first reload or reopen the affected note
 
 **Expected result:** You know where the campaign stands, have the relevant references at hand, and have a journal ready to capture the next adventure without prejudging its outcome.
 
+**Previous:** [[z_Documentation/09 - DM Screen and the Wanderer's Guide|DM Screen and the Wanderer's Guide]]  
 **Next:** [[z_Documentation/11 - Chronicling a Session|Chronicling a Session]]  
-**Previously:** [[z_Documentation/09 - DM Screen and the Wanderer's Guide|DM Screen and the Wanderer's Guide]]  
 **Return:** [[z_Documentation/The Archivist's Handbook|The Archivist's Handbook]]
+
+**↑ [[#Chapter 10 — Preparing for a Session|Back to top]]**

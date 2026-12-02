@@ -1,11 +1,27 @@
 # Chapter 9 — DM Screen and the Wanderer's Guide
 
+**Category:** Core functionality, with recommended recordkeeping practices  
+**Audience:** Players, game masters and archivists using the shared gameplay reference library  
+**Verification:** Prior authoring review against the v2 framework; final live walkthrough and current-framework confirmation remain pending.
+
 > [!abstract] In this chapter
 > Find rules quickly during play, navigate the shared reference library, link spells and character abilities, use the Bestiary and its statblocks, and extend the library without confusing general game mechanics with the history of your world.
 >
 > **Before beginning:** [[z_Documentation/05 - People, Places, and Organizations|People, Places, and Organizations]] and [[z_Documentation/07 - Session Journals and Character References|Session Journals and Character References]].
 
 The adventurer who has forgotten how grappling works need not consult every chronicle ever written about grappling. Fortunately, the archivists have arranged the rules in a separate wing.
+
+> [!abstract]- Table of Contents
+> - [[#1. Choose the right reference]]
+> - [[#2. Using the DM Screen]]
+> - [[#3. The Wanderer's Guide to the Multiverse]]
+> - [[#4. Spells and spellcasting]]
+> - [[#5. Character options and other rules]]
+> - [[#6. The Bestiary]]
+> - [[#7. Extend the reference library]]
+> - [[#8. Practical walkthrough — a reference at the table in Briarford]]
+> - [[#9. Maintaining and troubleshooting references]]
+> - [[#A short practice checklist]]
 
 ## 1. Choose the right reference
 
@@ -25,6 +41,8 @@ A link between these records is often more useful than copying an entire rules d
 
 > [!important] Rules and rulings
 > The supplied DM Screen follows the 2014 D&D 5e conventions used by the Guide. The library is not a complete or automatically updated rules database. Check the edition, source, errata, and your table's rulings before relying on an entry. Your DM's interpretation takes precedence for your campaign. A campaign using different rules can still use the vault's organizational features; its gameplay references may need adaptation.
+
+↑ [[#Chapter 9 — DM Screen and the Wanderer's Guide|Back to top]]
 
 ## 2. Using the DM Screen
 
@@ -72,6 +90,8 @@ To add a row, switch to an editing view and follow the existing table's Markdown
 ```
 
 Check Reading view afterward. The **Quick Access** and **Back to Quick Access** links depend on the existing headings; if you rename a heading, check its navigation links too.
+
+↑ [[#Chapter 9 — DM Screen and the Wanderer's Guide|Back to top]]
 
 ## 3. The Wanderer's Guide to the Multiverse
 
@@ -128,6 +148,8 @@ In those situations, link to the full vault-relative path and give the link a sh
 The text before the pipe identifies the note; the text after it controls what the reader sees. Obsidian's link suggestions help select the intended path. Do not add `.md` to these examples. Follow the link after creating it to confirm that it opens the intended reference rather than another similarly named note.
 
 A reference note may also define `aliases` in Properties. An alias provides another searchable name for the same note; it does not create a separate reference. Avoid creating duplicates just because the term you searched for uses different capitalization or an alternative name.
+
+↑ [[#Chapter 9 — DM Screen and the Wanderer's Guide|Back to top]]
 
 ## 4. Spells and spellcasting
 
@@ -194,6 +216,8 @@ In a Character Reference, link to the spells that are useful to your character. 
 
 In a Session Journal, link a spell where it matters to an event, such as identifying a magical effect or overcoming a hazard. Record the observed result rather than copying the complete spell description. Do not assign an exact spell name merely because an effect resembles it; if the spell was not identified, record the observed effect and retain that uncertainty.
 
+↑ [[#Chapter 9 — DM Screen and the Wanderer's Guide|Back to top]]
+
 ## 5. Character options and other rules
 
 ### Classes, subclasses, races, and feats
@@ -259,6 +283,8 @@ Use the [[z_Templates/2. Mechanics Guide/Equipment/Magic Item|Magic Item templat
 ### Rules that vary by campaign
 
 A reference to a plane or deity in the Guide does not establish that it exists in your setting. The same applies to a creature's typical behavior, a class's flavor, and an item description. Worldbuilding records should reflect your DM's world. When a rule is modified at your table, document the confirmed modification with its scope and link the general rule for comparison. For rules that differ between editions, label the version clearly. Do not treat a discrepancy between your game and a reference as proof that the campaign notes are wrong.
+
+↑ [[#Chapter 9 — DM Screen and the Wanderer's Guide|Back to top]]
 
 ## 6. The Bestiary
 
@@ -379,6 +405,8 @@ Use the dedicated Mechanics Guide templates [[z_Templates/2. Mechanics Guide/Dan
 
 Fantasy Statblocks is configured alongside Initiative Tracker and Dice Roller in this vault. Those plugins are available as additional table tools, but the DM Screen itself does not create an encounter, update initiative, roll dice, or synchronize a creature's current hit points. You may use the reference statblocks without using the encounter tools at all. Plugin-specific setup and customization belong in the technical reference; verify the actual plugin controls in your installation before relying on any automation during a game.
 
+↑ [[#Chapter 9 — DM Screen and the Wanderer's Guide|Back to top]]
+
 ## 7. Extend the reference library
 
 The Guide is intended to be useful as supplied, but it can grow with the campaign. Add a reference when you repeatedly need something not already available, rather than creating a duplicate for every mention in a journal.
@@ -409,6 +437,8 @@ Use the template on a new, empty note named for the spell:
 The parser recognizes a numbered `-level` line or a school-first cantrip line (for example, `Evocation cantrip`, yielding Level 0 and School Evocation). It detects ritual status from the level line and concentration from the duration line. Class information comes from a specifically formatted `Spell Lists.` line; subclass information is not inferred. Different input formatting can therefore produce blank or inaccurate values. The automation adds links and emphasis to recognized terms, but those links can be ambiguous or unresolved. Review all output, including any new links to damage types or abilities. Never insert the template into a populated note unless you intentionally want its entire output added there.
 
 The F3 hotkey in the snapshot refers to the built-in insert-template command, not explicitly to Templater. Since the built-in plugin is disabled, use the command palette or configure an appropriate Templater hotkey yourself. This avoids silently relying on an inactive binding.
+
+↑ [[#Chapter 9 — DM Screen and the Wanderer's Guide|Back to top]]
 
 ## 8. Practical walkthrough — a reference at the table in Briarford
 
@@ -460,6 +490,8 @@ For the dashboard, the potion can appear in Gains if it was a meaningful acquisi
 
 The result is a connected record: the journal says what happened, the mystery records what remains uncertain, the item reference describes the potion, and the rules library explains the mechanics. Each can be read without changing the others.
 
+↑ [[#Chapter 9 — DM Screen and the Wanderer's Guide|Back to top]]
+
 ## 9. Maintaining and troubleshooting references
 
 ### What changes when you edit a reference?
@@ -491,6 +523,8 @@ When adding a homebrew rule or a different edition, prefer a distinct article or
 > [!note] Existing terminology
 > The footer of the supplied DM Screen refers to each campaign's “Session Reference.” This is older terminology for the current Character Reference approach described in Chapter 7. Use the actual Character Reference link in your campaign. The universal DM Screen remains a separate reference.
 
+↑ [[#Chapter 9 — DM Screen and the Wanderer's Guide|Back to top]]
+
 ## A short practice checklist
 
 - [ ] Open the DM Screen and use its Quick Access and return links.
@@ -506,6 +540,8 @@ When adding a homebrew rule or a different edition, prefer a distinct article or
 > [!note] A final word from the archive
 > The Guide contains many excellent descriptions of dragons. None should be interpreted as a guarantee that the dragon presently approaching you has read its own entry.
 
-**Next:** [[z_Documentation/10 - Preparing for a Session|Preparing for a Session]] 
-**Previously:** [[z_Documentation/08 - Maps, Images, and Assets|Maps, Images, and Assets]]  
-**Return:** [[z_Documentation/The Archivist's Handbook|The Archivist's Handbook]] 
+**Previous:** [[z_Documentation/08 - Maps, Images, and Assets|Maps, Images, and Assets]]  
+**Next:** [[z_Documentation/10 - Preparing for a Session|Preparing for a Session]]  
+**Return:** [[z_Documentation/The Archivist's Handbook|The Archivist's Handbook]]
+
+**↑ [[#Chapter 9 — DM Screen and the Wanderer's Guide|Back to top]]**

@@ -2,6 +2,14 @@
 
 **Evidence:** Source code and Obsidian configuration in `Development 12.zip`. Configured features are not necessarily verified as running in Obsidian.
 
+> [!abstract]- Table of Contents
+> - [[#Entry points and dashboards]]
+> - [[#Configured creation buttons]]
+> - [[#Script inventory: 25 files]]
+> - [[#Template inventory: 38 Markdown files]]
+> - [[#Technical behavior worth explaining carefully]]
+> - [[#Plugins and settings]]
+
 ## Entry points and dashboards
 
 | Entry point | Source file | Confirmed purpose |
@@ -75,3 +83,5 @@ Other top-level actions include **Reload Page**, **Apply Map Settings** and **Ne
 **Hotkeys from config:** `F3` insert template, `Mod+R` reload page macro, `Mod+Shift+P` pin/unpin, `Alt+Mod+B` backlinks, `Alt+Mod+M` maximize pane, `Ctrl+Tab` / `Ctrl+Shift+Tab` switch tabs. `Mod` generally means Control on Windows; verify machine-specific conflicts.
 
 Return to [[z_Documentation/The Archivist's Handbook|Handbook]].
+
+[[#Feature Catalog — Development Framework|Back to top]]

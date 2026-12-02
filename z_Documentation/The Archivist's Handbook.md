@@ -12,7 +12,7 @@ aliases:
 
 **Start here:** This handbook is for anyone using this Obsidian D&D vault. When I began developing this vault for my own campaigns, I experimented with many different methods to do what I wanted to do. While I've settled on a system that works, **you do not need Git, ChatGPT, recordings, transcripts, or a particular style of campaign to use it.** Those 'advanced processes' are documented in the [[z_Documentation/90 - Reference/Workflow Catalog|optional and advanced workflows]] for you to use or disregard. Enjoy!
 
-**Documentation status:** All 17 instructional chapters are written as of December 2, 2026: nine core user-manual chapters (01–09), four everyday workflow chapters (10–13), and four optional advanced workflow chapters (14–17). The framework baseline is the November 30 Development vault, with Production and Migration used as cross-checks and the December 1 class/subclass update incorporated. Technical references, troubleshooting and maintainer documentation are next; the complete handbook still requires final validation, including an independent AI handoff test. Calendar creation and standard session creation have been live-tested; the People Viewer has been smoke-tested. Other procedures still require a complete live walkthrough.
+**Documentation status:** All 17 instructional chapters and all seven Stage 5 reference notes are written. The December 2, 2026 editorial pass adds section indexes and consistent chapter navigation. The supplied framework files were rechecked against the December 2 post-editorial Development snapshot; the technical references now include the newer reusable rules templates. Plugin configuration remains based on the earlier Batch 12 snapshot because the latest archive intentionally omits `.obsidian`. Clean-vault walkthrough, current configuration confirmation, independent AI handoff and release remain pending. Calendar and standard session creation and the People Viewer have previously been smoke-tested.
 
 ## Start your adventure
 
@@ -44,9 +44,18 @@ aliases:
 
 - [[z_Documentation/90 - Reference/Feature Catalog|Feature Catalog]] — technical feature inventory, separate from the user-facing instructions.
 - [[z_Documentation/90 - Reference/Workflow Catalog|Workflow Catalog]] — normal practices and **optional** AI, transcription and reconstruction paths.
-- [[z_Documentation/99 - Maintainers Workshop/Inventory and Roadmap|Documentation Roadmap]] — what's verified, what still needs testing, and what we're writing next.
+- [[z_Documentation/90 - Reference/Metadata Reference|Metadata Reference]] — property definitions, supported formats, defaults, and automatic dependencies.
+- [[z_Documentation/90 - Reference/Plugin Reference|Plugin Reference]] — installed plugins, configuration, dependencies, and maintenance.
+- [[z_Documentation/90 - Reference/Troubleshooting Reference|Troubleshooting Reference]] — diagnose common problems, recover safely, and verify repairs.
+
+## Maintainer's Workshop (optional)
 
 - [[z_Documentation/99 - Maintainers Workshop|Maintainer's Workshop]] — technical maintenance notes, separate from ordinary use.
+- [[z_Documentation/99 - Maintainers Workshop/Framework Architecture|Framework Architecture]] — scripts, templates, macros, dependencies and change impact analysis. 
+- [[z_Documentation/99 - Maintainers Workshop/Development and Customization|Development and Customization]] — safely modify, test, migrate and distribute framework improvements. 
+- [[z_Documentation/99 - Maintainers Workshop/Our Git Workflow|Our Git Workflow]] — our branch structure, worktrees, framework transfers, campaign synchronization and releases.
+- [[z_Documentation/99 - Maintainers Workshop/Documentation Change Log|Documentation Change Log]] — track framework changes, documentation updates, verification and deferred improvements.
+- [[z_Documentation/99 - Maintainers Workshop/Inventory and Roadmap|Documentation Roadmap]] — verified baseline, outstanding tests and release planning.
 
 ## Read the labels
 

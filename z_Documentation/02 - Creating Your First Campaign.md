@@ -1,4 +1,4 @@
-# Creating Your First Campaign
+# Chapter 2 — Creating Your First Campaign
 
 **Category:** Core workflow, with recommended setup steps clearly distinguished  
 **Audience:** New campaign owners and players  
@@ -8,6 +8,15 @@
 > [!note] Before invoking a little creation magic
 > The **Add New Campaign** button creates several folders and notes. Use a new campaign name; it is not intended to update an existing campaign.
 
+> [!abstract]- Table of Contents
+> - [[#What you need]]
+> - [[#Create the campaign]]
+> - [[#Open the Setup Quest]]
+> - [[#Review the in-game calendar]]
+> - [[#Set up your character reference]]
+> - [[#Verify your new campaign]]
+> - [[#If something goes wrong]]
+
 ## What you need
 
 - The provided vault open in Obsidian.
@@ -15,6 +24,8 @@
 - A campaign name and a decision to use an existing world or create a new one.
 
 You do not need to know every character, quest or location yet. Fill in only what is established at the beginning of the campaign.
+
+↑ [[#Chapter 2 — Creating Your First Campaign|Back to top]]
 
 ## Create the campaign
 
@@ -59,6 +70,8 @@ Worlds/<World>/
 
 An existing world's files are reused; the macro creates missing folders rather than duplicating the world. It does not prepopulate every NPC or location.
 
+↑ [[#Chapter 2 — Creating Your First Campaign|Back to top]]
+
 ## Open the Setup Quest
 
 The new campaign dashboard contains a **Main Quest** display. Initially, this should be the automatically created **Setup Quest**. It uses `questNum: 0`, `priority: 0`, and `status: Active`, so it legitimately outranks other active quests until you finish it.
@@ -70,6 +83,8 @@ Use its checklist as your guided first-run process. In particular:
 3. **Recommended:** Fill in your character and the other known PCs, starting lore, quests and open mysteries.
 4. **Recommended:** Turn Session 0 into a concise factual synopsis of what is established before Session 1.
 5. Mark the Setup Quest **Completed** after the tasks that apply to your campaign are done. It then stops occupying the Main Quest slot.
+
+↑ [[#Chapter 2 — Creating Your First Campaign|Back to top]]
 
 ## Review the in-game calendar
 
@@ -83,11 +98,15 @@ The creation macro tries to create a **basic editable Calendarium calendar** wit
 
 **Why this matters:** The ordinary Session Journal template reads Calendarium's *current* date when creating the note. **Session 0** can exist without a matching calendar; normal session creation cannot. The date is recorded once; advancing the calendar later does not rewrite older journals.
 
+↑ [[#Chapter 2 — Creating Your First Campaign|Back to top]]
+
 ## Set up your character reference
 
 The campaign creation macro creates a blank `Character Reference.md` in your campaign folder. The Setup Quest recommends renaming it in Obsidian to `<Character Name> - Character Reference.md` when your character is known. Fill it with useful personal reminders: abilities, reactions, spells and resources, roleplay convictions, bonds and personal questions.
 
 The reference is **not** a replacement for your character sheet or the universal DM Screen. It is a quick-access companion. The framework also has a standalone **New Character Reference** macro, designed for additional named references without overwriting an existing file. We will cover that control in the button-by-button guide.
+
+↑ [[#Chapter 2 — Creating Your First Campaign|Back to top]]
 
 ## Verify your new campaign
 
@@ -97,6 +116,8 @@ The reference is **not** a replacement for your character sheet or the universal
 - [ ] Blank Character Reference exists.
 - [ ] Your chosen world has People, Places, Organizations and Maps folders.
 - [ ] The generated (or manually created) Calendarium calendar has the correct name and a valid current in-game date **before** you create Session 1.
+
+↑ [[#Chapter 2 — Creating Your First Campaign|Back to top]]
 
 ## If something goes wrong
 
@@ -109,5 +130,8 @@ The reference is **not** a replacement for your character sheet or the universal
 | Current in-game date is invalid | Set the calendar's **current** date (year, month, and day), then try creating a **new** session after inspecting any partial note |
 | The Setup Quest remains Main Quest | Check whether its `status` is still Active; while active, it is meant to take priority |
 
-**Next:** [[z_Documentation/03 - Your First Session|Your First Session]].  
-**Return:** [[z_Documentation/The Archivist's Handbook|Handbook]]
+**Previous:** [[z_Documentation/01 - Getting Started|Getting Started]]  
+**Next:** [[z_Documentation/03 - Your First Session|Your First Session]]  
+**Return:** [[z_Documentation/The Archivist's Handbook|The Archivist's Handbook]]
+
+**↑ [[#Chapter 2 — Creating Your First Campaign|Back to top]]**

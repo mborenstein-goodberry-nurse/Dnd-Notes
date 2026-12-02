@@ -1,4 +1,4 @@
-# Session Journals and Character References
+# Chapter 7 — Session Journals and Character References
 
 **Category:** Core functionality, with recommended recordkeeping practices  
 **Audience:** An archivist who has created a campaign and understands its people, places, quests and mysteries  
@@ -8,6 +8,18 @@
 
 > [!tip] On the preservation of adventures
 > A chronicle is a record of what happened. A character reference is a reminder of what one might do when something happens again. Confusing the two produces a remarkably long document that is of very little use when a dragon is approaching.
+
+> [!abstract]- Table of Contents
+> - [[#1. Choose the right record]]
+> - [[#2. Creating and finding Session Journals]]
+> - [[#3. Journal properties: what drives the automatic features]]
+> - [[#4. The Session Overview dashboard]]
+> - [[#5. From notes to a readable chronicle]]
+> - [[#6. A connected example: the empty wagon]]
+> - [[#7. The Journal Viewer and campaign session count]]
+> - [[#8. Your Character Reference]]
+> - [[#9. Troubleshooting]]
+> - [[#A short practice checklist]]
 
 ## 1. Choose the right record
 
@@ -24,6 +36,8 @@
 | DM Screen | Look up general rules that apply to play | Combat or spellcasting rules |
 
 A journal is a historical record, not a continuously updated summary of the entire campaign. A Character Reference is a working aid, not a second character sheet. Link to the appropriate record rather than copying its complete contents into every note.
+
+↑ [[#Chapter 7 — Session Journals and Character References|Back to top]]
 
 ## 2. Creating and finding Session Journals
 
@@ -61,6 +75,8 @@ The numbering script searches immediately within the campaign's Session Journal 
 When it can find the note numbered exactly one less than the new journal, the template inserts a **Previous Session** footer with a link displaying the previous journal's title. This is created once, not a live navigation query. After inserting historical sessions, renumbering, or correcting gaps, review the footer manually. An interlude or a missing previous number may leave this link absent or pointing past an interlude. This is not a reason to invent a journal for a session that did not happen.
 
 Rename through Obsidian rather than an external file manager when practical, so its internal-link update behavior can help preserve connections. Verify important links after a rename, particularly if automatic link updates are disabled.
+
+↑ [[#Chapter 7 — Session Journals and Character References|Back to top]]
 
 ## 3. Journal properties: what drives the automatic features
 
@@ -117,6 +133,8 @@ For an adventure spanning several days, keep the journal's starting in-game date
 
 The banner behaves similarly: the normal template copies the campaign's custom banner properties at creation. It does not set up a permanent synchronization with the campaign banner. See the forthcoming maps and assets chapter for appearance customization.
 
+↑ [[#Chapter 7 — Session Journals and Character References|Back to top]]
+
 ## 4. The Session Overview dashboard
 
 A standard journal opens with a decorative header, then a full-width Session Overview. Its layout is intended to let you regain the context of an adventure without reading the entire chronicle.
@@ -170,6 +188,8 @@ Use the existing card placeholders where possible. The `>` characters define the
 
 The Conditions card is a separate callout at the three-quote level. Scene headings and bullets belong inside the scene callout at the two-quote level. Leave a quoted blank line between distinct parts rather than inserting a horizontal rule within the card grid. If a section appears to swallow another, check the quote depth in Source mode before editing the styling. The `+` and `-` after a callout header mean expanded and collapsed by default; click its header to toggle it when reading.
 
+↑ [[#Chapter 7 — Session Journals and Character References|Back to top]]
+
 ## 5. From notes to a readable chronicle
 
 The Detailed scene overview and Log are complementary. The scene overview is a quick, chronological index of important events; the Log is the fuller account. You can write a short session with relatively little duplication, or expand the Log when complexity warrants it. Do not feel obliged to repeat every line in both places.
@@ -199,6 +219,8 @@ Session 1 — [[Campaigns/Example Campaign/Session Journal/Trouble in Briarford|
 ```
 
 A link to a Mystery from the journal has a particularly useful effect: it can make the journal appear in that Mystery's Sessions Referencing This Mystery table. Chapter 6 explains the criteria and the separate `firstSeen`/`lastSeen` fields. Other links primarily provide navigation and context; do not assume every link changes a structured relationship automatically.
+
+↑ [[#Chapter 7 — Session Journals and Character References|Back to top]]
 
 ## 6. A connected example: the empty wagon
 
@@ -264,6 +286,8 @@ The campaign dashboard should show Session 2 above Session 1 and Session 0, with
 
 If an automatic display does not change immediately, reload or reopen the affected note before investigating its data. The example is a set of expected outcomes based on the source queries; it is not a claim that the fictional campaign already exists in your vault.
 
+↑ [[#Chapter 7 — Session Journals and Character References|Back to top]]
+
 ## 7. The Journal Viewer and campaign session count
 
 Click **Journals** on the campaign dashboard to open `Campaigns/<Campaign>/Session Journal/Session Journal.md`. This is a Reference Sheet, not another session. It builds a table from notes with `type: Session Journal` in that folder and its subfolders, sorted by numeric `sessionNum` descending. The table contains the title, session number, real-world date, and summary, with working links to the journals and linked entities in summaries.
@@ -277,6 +301,8 @@ Click **Journals** on the campaign dashboard to open `Campaigns/<Campaign>/Sessi
 The Dashboard preview additionally requires the `campaign` property to match. The full viewer uses the folder and type rather than that additional filter. Keep the folder, type and campaign consistent to avoid differing results. The dashboard Date column uses `displayDate` if present, otherwise `date`; the full viewer uses `date`. Neither automatically derives a date from the title or the Log.
 
 For example, Session 0, 1, 2, 2.5 and 3 would produce five journal rows and a Campaign Index count of three. This is intentional: interludes and setup records remain accessible without inflating the whole-session indicator. A gap, duplicate number or incorrectly filed journal can also affect these views; the Index is not proof that every numbered session exists.
+
+↑ [[#Chapter 7 — Session Journals and Character References|Back to top]]
 
 ## 8. Your Character Reference
 
@@ -346,6 +372,8 @@ Open the campaign dashboard, current Session Journal and Character Reference in 
 
 For general rules, use the DM Screen. The Character Reference should help you act quickly, not require you to search a copy of every rule in the game.
 
+↑ [[#Chapter 7 — Session Journals and Character References|Back to top]]
+
 ## 9. Troubleshooting
 
 If a Dataview result seems stale, **reload or reopen the affected note first**. If it remains incorrect, fully close and reopen Obsidian. Then inspect the relevant properties, file paths and filters before attempting to alter a query or script.
@@ -371,6 +399,8 @@ If a Dataview result seems stale, **reload or reopen the affected note first**. 
 | Reference level or abilities disagree with the character sheet | The reference is manually maintained. Verify the sheet and update the relevant reminder; there is no automatic synchronization. |
 | Quick Access links or shortcuts do not work | Check section heading links and your current hotkey configuration; template text is not itself a hotkey binding. |
 
+↑ [[#Chapter 7 — Session Journals and Character References|Back to top]]
+
 ## A short practice checklist
 
 - [ ] Review Session 0 and distinguish starting knowledge from later discoveries.
@@ -387,6 +417,8 @@ If a Dataview result seems stale, **reload or reopen the affected note first**. 
 > [!note] A final word from the archive
 > The perfect chronicle is not necessarily the longest one. It is the one that tells you, six months later, why the party is carrying a lantern into a perfectly well-lit room.
 
-**Next:** [[z_Documentation/08 - Maps, Images, and Assets|Maps, Images, and Assets]] 
-**Previously:** [[z_Documentation/06 - Quests and Mysteries|Quests and Mysteries]]  
+**Previous:** [[z_Documentation/06 - Quests and Mysteries|Quests and Mysteries]]  
+**Next:** [[z_Documentation/08 - Maps, Images, and Assets|Maps, Images, and Assets]]  
 **Return:** [[z_Documentation/The Archivist's Handbook|The Archivist's Handbook]]
+
+**↑ [[#Chapter 7 — Session Journals and Character References|Back to top]]**

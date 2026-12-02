@@ -1,4 +1,4 @@
-# Quests and Mysteries
+# Chapter 6 — Quests and Mysteries
 
 **Category:** Core functionality, with recommended recordkeeping practices  
 **Audience:** An archivist who can create campaign records and connect people, places, and organizations  
@@ -8,6 +8,16 @@
 
 > [!tip] On the nature of quests
 > An objective is something you intend to accomplish. A mystery is something you intend to understand. Adventurers are remarkably adept at acquiring both, usually while attempting to dispose of the first.
+
+> [!abstract]- Table of Contents
+> - [[#1. When to use a Quest or a Mystery]]
+> - [[#2. Create and maintain a Quest]]
+> - [[#3. Create and maintain a Mystery]]
+> - [[#4. Connect the records instead of duplicating the information]]
+> - [[#5. A connected example: the missing shipment of Briarford]]
+> - [[#6. Maintain objectives and questions during an ongoing campaign]]
+> - [[#7. Troubleshooting]]
+> - [[#A short practice checklist]]
 
 ## 1. When to use a Quest or a Mystery
 
@@ -23,6 +33,8 @@ The two types of records serve different purposes, even when they concern the sa
 A quest can be completed without answering a related mystery. A mystery can be answered without completing a related quest. Linking them makes the connection visible; it does not synchronize their statuses.
 
 You do not need to create a Quest for every minor errand or a Mystery for every passing curiosity. Create a dedicated record when an objective or question is worth revisiting across sessions, when it involves several clues or steps, or when losing track of it would make the story harder to follow. A short entry in the Session Journal is sufficient for smaller matters.
+
+↑ [[#Chapter 6 — Quests and Mysteries|Back to top]]
 
 ## 2. Create and maintain a Quest
 
@@ -136,6 +148,8 @@ The dashboard itself shows a compact Main Quest table and the remaining active q
 
 Some existing records may have `status: Undiscovered`, a convention used to retain objectives not yet known to the party. This is not a normal choice in the completion toggle. Such records are excluded from both the Active and Completed tables, and the Mystery note's Related Quests query excludes them. This is a display filter, **not a secrecy feature**: the files and some reverse relationship tables may still reveal them. For ordinary player records, create the quest when it is actually discovered, or change a pre-existing undiscovered record to Active only when appropriate. Do not use a shared player vault to store secret DM material merely because it has an Undiscovered status.
 
+↑ [[#Chapter 6 — Quests and Mysteries|Back to top]]
+
 ## 3. Create and maintain a Mystery
 
 ### Create a new Mystery
@@ -195,6 +209,8 @@ The dashboard contains at most ten open mysteries (`Unresolved`, `Partially Answ
 
 Click the **Mysteries** heading to open the full viewer at `Campaigns/<Campaign>/Mysteries/Mysteries.md`. This is a Reference Sheet, not itself a Mystery. It shows all campaign mysteries, including resolved ones, grouped in status order (Unresolved, Partially Answered, Resolved, then unrecognized values), and sorted by the same discovery recency within each group. Its table includes **Mystery**, **Question**, **Status**, and **Last Discovery**. The dashboard omits the Last Discovery column and resolved entries. Neither view requires you to maintain the list by hand.
 
+↑ [[#Chapter 6 — Quests and Mysteries|Back to top]]
+
 ## 4. Connect the records instead of duplicating the information
 
 The people, places, and organizations introduced in Chapter 5 are useful here too. The vault's automatic lists use particular properties to discover related records.
@@ -218,6 +234,8 @@ These are directional connections. You do not need to add the same quest to anot
 Some reverse lists search across campaigns, rather than only the campaign displayed on your dashboard. Shared-world NPCs and Places can therefore show information from more than one adventure. The Organization quest query and the Person mystery queries match their linked entities without an explicit world filter. Use unambiguous links to the intended records, and check the Campaign column when a note concerns more than one adventure.
 
 For Places, the current queries follow the `parentLocation` hierarchy. A quest linked to a building can appear in that building as **Directly Associated**, and in its town as **Within Area**. Mysteries follow the same concept; the current mystery query compares Place names when walking the hierarchy, so duplicated Place names in the same world can cause ambiguous results. Prefer unique names within a world, and investigate unexpected associations rather than adding redundant links to every ancestor.
+
+↑ [[#Chapter 6 — Quests and Mysteries|Back to top]]
 
 ## 5. A connected example: the missing shipment of Briarford
 
@@ -316,6 +334,8 @@ If the information does not appear immediately, reload the affected note and che
 
 The result is a record of what the adventurers did, what they learned, and what remains worth investigating. Each note has a different job, without requiring you to maintain the same information in several places.
 
+↑ [[#Chapter 6 — Quests and Mysteries|Back to top]]
+
 ## 6. Maintain objectives and questions during an ongoing campaign
 
 A short review after each session is usually enough. Start with the Session Journal and ask:
@@ -332,6 +352,8 @@ Update the appropriate records rather than rewriting entire histories. A Quest's
 **Recommended recordkeeping:** Separate confirmed information from suspicions, distinguish a witness's claim from a verified discovery, and do not present information the character could not know as if the party had learned it. Keep theories and out-of-character information separate from factual records. Link to supporting records when useful, using a full path with a short display alias if names are ambiguous. For example, `[[Campaigns/Example Campaign/Session Journal/Trouble in Briarford|Trouble in Briarford]]` reads as the journal title while identifying the intended note. Record the numerical session reference outside the link where it adds useful chronological context.
 
 Completing or resolving a record is not the same as deleting it. Retaining old quests and mysteries preserves the adventure's history and lets the relationship tables continue to provide context later.
+
+↑ [[#Chapter 6 — Quests and Mysteries|Back to top]]
 
 ## 7. Troubleshooting
 
@@ -358,6 +380,8 @@ For an apparently stale Dataview table, **reload or reopen the affected note fir
 
 If a file appears in one view but not another, compare the view's scope and filters first. For example, the full Quest Board scans matching quests across Campaigns, while the dashboard scans the intended Quest Board folder. The full Mystery Viewer includes resolved records; the dashboard intentionally excludes them. Different results do not automatically indicate a broken script.
 
+↑ [[#Chapter 6 — Quests and Mysteries|Back to top]]
+
 ## A short practice checklist
 
 - [ ] Create a Quest from the Campaign Dashboard and enter its summary, mission type and priority.
@@ -372,6 +396,8 @@ If a file appears in one view but not another, compare the view's scope and filt
 > [!note] The final word on mysteries
 > A question that has been answered is not a question that should be thrown away. It is a small victory for the archive, and quite possibly the only evidence that the adventurers were paying attention.
 
-**Next:** [[z_Documentation/07 - Session Journals and Character References|Session Journals and Character References]]
-**Previously:** [[z_Documentation/05 - People, Places, and Organizations|People, Places, and Organizations]]  
+**Previous:** [[z_Documentation/05 - People, Places, and Organizations|People, Places, and Organizations]]  
+**Next:** [[z_Documentation/07 - Session Journals and Character References|Session Journals and Character References]]  
 **Return:** [[z_Documentation/The Archivist's Handbook|The Archivist's Handbook]]
+
+**↑ [[#Chapter 6 — Quests and Mysteries|Back to top]]**

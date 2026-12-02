@@ -4,6 +4,11 @@
 **Reference build:** Calendarium 2.1.0 in the supplied Development vault.  
 **Status:** Source reviewed and static tests completed. Owner reported successful live creation of a new campaign/calendar and standard Session 1 in Developments and SOD-Migration. Full failure-path, custom-date, second-calendar isolation and Master validation are not established by the supplied snapshots.
 
+> [!abstract]- Table of Contents
+> - [[#New behavior]]
+> - [[#Smoke test (in Developments before porting to Master)]]
+> - [[#Compatibility]]
+
 ## New behavior
 
 `z_Scripts/prepareNewCampaign.js` now attempts to create a starter calendar after campaign folders are prepared, using `z_System/Default Campaign Calendar.json` as its template. It uses Calendarium's internal `settings$.addCalendar` method (the same method invoked by its own settings interface in the inspected release). This **is not a documented public API** and should be reviewed after plugin upgrades.
@@ -32,3 +37,5 @@
 ## Compatibility
 
 If Calendarium changes its internal settings API, automatic creation will stop working rather than silently modifying its data file. Follow the beginner troubleshooting guide to create a matching calendar manually until the integration is reviewed.
+
+[[#Development Note - Automatic Campaign Calendars|Back to top]]

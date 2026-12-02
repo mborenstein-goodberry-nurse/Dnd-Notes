@@ -13,6 +13,17 @@ This chapter collects the recordkeeping conventions introduced throughout the Ha
 
 You do not need to perfect every old note before continuing your campaign. Apply the conventions to new notes, and improve earlier ones when revisiting them or when a correction affects current play.
 
+> [!abstract]- Table of Contents
+> - [[#1. Know the difference between a requirement and a convention]]
+> - [[#2. Record chronology without inventing precision]]
+> - [[#3. Write a neutral chronicle]]
+> - [[#4. Give uncertainty somewhere to live]]
+> - [[#5. Link intentionally]]
+> - [[#6. Keep each layer of a record useful]]
+> - [[#7. Maintain properties consistently]]
+> - [[#8. Correct carefully, and review only what changed]]
+> - [[#9. A portable review checklist]]
+
 ## 1. Know the difference between a requirement and a convention
 
 The vault uses properties and links to generate many of its displays. Some formats are necessary for those features to work. Other decisions simply make the archive clearer and more consistent.
@@ -26,6 +37,8 @@ The vault uses properties and links to generate many of its displays. Some forma
 A missing required property may remove a record from a table. A differently worded narrative does not normally break that table. Do not mistake the supplied writing conventions for mandatory software rules.
 
 For the exact property schema, creation methods and supported displays, refer to [[z_Documentation/04 - The Campaign Dashboard|Chapter 4]], [[z_Documentation/05 - People, Places, and Organizations|Chapter 5]], [[z_Documentation/06 - Quests and Mysteries|Chapter 6]] and [[z_Documentation/07 - Session Journals and Character References|Chapter 7]].
+
+↑ [[#Chapter 13 — Recordkeeping Conventions|Back to top]]
 
 ## 2. Record chronology without inventing precision
 
@@ -53,6 +66,8 @@ Use a session's actual number and title in references. For example:
 
 Here the numbers remain outside the links; the displayed links use the journal titles rather than long paths. The full path disambiguates the target. Replace the example campaign folder with your own and verify the files exist. If the exact order of two events is unknown, describe the known sequence without forcing a precise date or scene order.
 
+↑ [[#Chapter 13 — Recordkeeping Conventions|Back to top]]
+
 ## 3. Write a neutral chronicle
 
 The journal's Log should make it possible to understand what the party did, why decisions were made, what people said, and what consequences followed. Neutral does not mean humorless or stripped of character. Important jokes, disagreements, reactions and conversations can belong in the narrative when they actually occurred and provide useful context.
@@ -69,6 +84,8 @@ Avoid writing motives, private thoughts, causation or certainty that the record 
 These examples illustrate writing choices, not additional established events in Briarford. Do not turn a character's speculation into a setting fact simply because it makes a more satisfying narrative.
 
 Chronicle scenes in the order they occurred. Summaries may condense them; they should not add new conclusions. Preserve meaningful uncertainty at the point where it arose and use the final Questions & Mysteries section for things that remain open. If a question was answered later in the same session, the Log can show its development without treating it as an outstanding question at the end.
+
+↑ [[#Chapter 13 — Recordkeeping Conventions|Back to top]]
 
 ## 4. Give uncertainty somewhere to live
 
@@ -100,6 +117,8 @@ Keep these distinctions explicit:
 A character who was absent from a scene does not automatically know its discoveries. Record the sharing of information if it happened. A player-only revelation may belong in a clearly labeled OOC section, not in an in-character summary or relationship field that would reveal it. Collapsed callouts are not access controls.
 
 When reviewing older events, preserve the information available at the point being recorded. Current summaries can reflect established later developments, but must not make those developments seem known in earlier sessions. If a shared world record is used across campaigns, label which party or campaign learned something and when.
+
+↑ [[#Chapter 13 — Recordkeeping Conventions|Back to top]]
 
 ## 5. Link intentionally
 
@@ -139,6 +158,8 @@ The party met [[Mira Vale]] <span class="new-tag">new</span>, a courier of the L
 
 Use it in the relevant dashboard card and at the first meaningful introduction in the journal's narrative or detailed introduction. Do not repeat it in every scene, later mentions or subsequent sessions. A character returning after an absence is not new, and creating a note for an already encountered character does not make their present encounter their first introduction. The marker is a visual convention, not metadata or a query condition.
 
+↑ [[#Chapter 13 — Recordkeeping Conventions|Back to top]]
+
 ## 6. Keep each layer of a record useful
 
 The session dashboard, scene overview and Log have different jobs. The following conventions keep them from becoming three copies of the same narrative.
@@ -158,6 +179,8 @@ The session dashboard, scene overview and Log have different jobs. The following
 A temporary effect that mattered during combat belongs in the Log even if it expired before the session ended. A lasting condition that affects next session belongs in the overview as well. If an item was gained and consumed in the same scene, the Log may be enough; the Gains card need not imply it is still owned. Record actual spell slots, health and other changing mechanical resources in the character sheet rather than trying to turn the journal into a second character sheet.
 
 When adding nested callouts, preserve their quote prefixes. Chapter 7 contains the source-format example for the two-column grid. Keep Session details expanded and Detailed Scene Overview collapsed in the standard dashboard layout; a personal change to the reading layout is not a historical event.
+
+↑ [[#Chapter 13 — Recordkeeping Conventions|Back to top]]
 
 ## 7. Maintain properties consistently
 
@@ -180,6 +203,8 @@ The display is Cleric; Druid (Circle of Stars). Use actual linked rules notes an
 
 When editing relationships, verify the linked note, relationship direction, role and certainty. A reciprocal entry can clarify a genuinely mutual relationship; an automatically discovered reverse reference is not a reason to duplicate all links. Keep older relationship context in the history if the current relationship changes. Chapter 12 explains the maintenance workflow in more detail.
 
+↑ [[#Chapter 13 — Recordkeeping Conventions|Back to top]]
+
 ## 8. Correct carefully, and review only what changed
 
 A typo or wrong link can usually be corrected directly. A substantive historical error warrants more care: identify the source of the correction, preserve relevant prior context, and update only dependent records that are affected. A later revelation is not necessarily a correction of an earlier truthful account of what the party knew then.
@@ -194,6 +219,8 @@ For a normal session, review the journal and the records you created or edited. 
 | Journal chronology seems wrong | Check `sessionNum`, dates and previous-session links rather than sorting by file modification time. |
 | A summary contradicts an earlier journal | Determine whether this is a later discovery, an actual historical correction or an unresolved disagreement. |
 | A note contains information a character did not know | Move or label the information appropriately; review related summaries and properties for unintended disclosure. |
+
+↑ [[#Chapter 13 — Recordkeeping Conventions|Back to top]]
 
 ## 9. A portable review checklist
 
@@ -216,6 +243,8 @@ The core user manual and these everyday workflows are enough to maintain a campa
 > [!note] From the archive
 > The perfect chronicle is not the one with the most pages. It is the one that allows the party to remember which dragon they promised not to annoy.
 
-**Next (Optional):** [[z_Documentation/14 - Working with AI|Working with AI]] 
-**Previously:** [[z_Documentation/12 - Maintaining Your World|Maintaining Your World]]  
+**Previous:** [[z_Documentation/12 - Maintaining Your World|Maintaining Your World]]  
+**Next (Optional):** [[z_Documentation/14 - Working with AI|Working with AI]]  
 **Return:** [[z_Documentation/The Archivist's Handbook|The Archivist's Handbook]]
+
+**↑ [[#Chapter 13 — Recordkeeping Conventions|Back to top]]**

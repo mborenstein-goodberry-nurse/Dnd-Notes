@@ -15,6 +15,19 @@ The objective is not to make every session look complete. It is to establish wha
 
 This chapter describes the method developed while reconstructing a long-running campaign. It can be followed manually, or with the assistance described in [[z_Documentation/14 - Working with AI|Chapter 14 — Working with AI]] and [[z_Documentation/15 - From Recording to Chronicle - Ongoing Session Processing|Chapter 15 — From Recording to Chronicle]]. Its more elaborate ledgers, batches and checks are useful for a large historical project; they are not requirements for ordinary weekly session notes.
 
+> [!abstract]- Table of Contents
+> - [[#1. Decide what you are reconstructing]]
+> - [[#2. Preserve and inventory the evidence]]
+> - [[#3. Establish the campaign chronology]]
+> - [[#4. Organize work into manageable batches]]
+> - [[#5. Reconstruct and approve the Session Journals]]
+> - [[#6. Handle genuine gaps without inventing a story]]
+> - [[#7. Review worldbuilding at the historical checkpoint]]
+> - [[#8. A worked example — recovering a missing stretch of Briarford]]
+> - [[#9. Final checks and batch closeout]]
+> - [[#10. Reusable reconstruction records]]
+> - [[#11. Troubleshooting and scaling the project]]
+
 ## 1. Decide what you are reconstructing
 
 ### A. Establish the scope and intended result
@@ -49,6 +62,8 @@ For example, a campaign may have played Session 60 while the reconstruction has 
 Follow [[z_Documentation/14 - Working with AI|Chapter 14, Section 2.A — including A Note on Player Names]] and Chapter 15's recording and consent guidance. Older material deserves the same review as newly recorded material. It may contain unrelated conversations, identifying filenames, account details, private messages, real player identities or material that was never intended to be shared externally.
 
 Keep original evidence and any private alias dictionary in an appropriate local, access-controlled location. Share only permitted, sanitized excerpts and relevant campaign context. Respect the limited allowance for minimal player identifiers described in Chapter 14; full names and unnecessary identifying information should not be included. Do not send an unreviewed archive to an assistant merely to ask it to locate sensitive material. A collapsed OOC callout is not a privacy barrier. Follow the agreed retention policy, including requests to remove material; preserving provenance does not override those obligations.
+
+↑ [[#Chapter 16 — Historical Reconstruction|Back to top]]
 
 ## 2. Preserve and inventory the evidence
 
@@ -117,6 +132,8 @@ If the material is long, first produce a source map with rough scene boundaries 
 
 For a recording containing a recap and new play, distinguish the two in the ledger, for example `00:00–05:40 recap of prior session; 05:41 onward current play`. If the boundary cannot be established precisely, mark it as approximate. A recap can support an earlier historical event, but the event does not automatically belong to the session in which it was recounted.
 
+↑ [[#Chapter 16 — Historical Reconstruction|Back to top]]
+
 ## 3. Establish the campaign chronology
 
 ### A. Build a master session-to-evidence crosswalk
@@ -160,6 +177,8 @@ See [[z_Documentation/07 - Session Journals and Character References|Chapter 7]]
 Before reconstructing the first adventure, establish the campaign's known starting situation: initial party roster, starting locations, relevant relationships, established character classes and levels if supported, and initial objectives. A Session 0 or a separate foundations review can hold relevant pre-campaign information. Do not introduce later revelations into Session 0 simply because they describe events that happened before the adventure began.
 
 Record what existed in the world separately from what the players or characters knew about it. A hidden patron may have acted long before the campaign began, but its identity should not appear as party knowledge until established in play.
+
+↑ [[#Chapter 16 — Historical Reconstruction|Back to top]]
 
 ## 4. Organize work into manageable batches
 
@@ -216,6 +235,8 @@ Propose session reconstructions for review before changing connected
 records. Preserve the legacy mapping, current manual edits and source
 files. Do not change templates, unrelated notes or later session metadata.
 ```
+
+↑ [[#Chapter 16 — Historical Reconstruction|Back to top]]
 
 ## 5. Reconstruct and approve the Session Journals
 
@@ -304,6 +325,8 @@ If appropriate, add compact provenance at the end of the journal. This is a hist
 
 Only include information permitted for the audience of that note. Keep restricted material in a separate private source or review file. Collapse is not access control.
 
+↑ [[#Chapter 16 — Historical Reconstruction|Back to top]]
+
 ## 6. Handle genuine gaps without inventing a story
 
 One of the original project's reviewed sessions retained a blank historical journal with no matched recording or handwritten account. Its replacement documented the lack of reliable narrative, kept its original metadata and previous-session link, and explicitly distinguished the preceding documented state from a verified opening scene. A later recollection appeared to concern the next session, so it was not used to fill the gap. No worldbuilding was changed on the basis of that gap alone.
@@ -335,6 +358,8 @@ The example assumes a verified session exists. Adapt the wording if existence is
 Use `Not documented` or `Unknown` in the relevant dashboard cards. Do not use `None` where that might imply a verified absence. Do not copy participants, locations, gains or conditions forward from the previous session to make the dashboard look complete. A missing source is a legitimate result of a historical review, not a failure that must be concealed.
 
 If a new recording or clarification arrives later, reopen only the affected review. Compare the new evidence with the gap record, decide what can now be established, and update the journal and related worldbuilding in a supplemental pass. Keep a record of the change in the closeout or clarification ledger.
+
+↑ [[#Chapter 16 — Historical Reconstruction|Back to top]]
 
 ## 7. Review worldbuilding at the historical checkpoint
 
@@ -401,6 +426,8 @@ Keep this review separate from the original source and from the final audit. A p
 
 Before final checks, reconcile the approved journals with the newly established record targets, including verified wikilinks, overview cards and NEW markers. Preserve the accepted historical narrative and seek separate approval for substantive corrections. See [[z_Documentation/17 - The AI Collaboration Guide#8. Prompt D — Worldbuilding review and application|Chapter 17, Prompt D]].
 
+↑ [[#Chapter 16 — Historical Reconstruction|Back to top]]
+
 ## 8. A worked example — recovering a missing stretch of Briarford
 
 This is a fictional continuation of the example used throughout the Handbook. The following sources, dates and events are invented to demonstrate the method. The previously approved Session 3, The Midnight Ward, established the reason for the darkness but did not identify the ward's creator.
@@ -464,6 +491,8 @@ The proposal is reviewed and approved before import. If the watchtower already e
 The archivist checks the three reviewed journals, the crosswalk, the new or changed Place and Mystery notes, and the clarification ledger. The cancellation and new numbering are recorded, and B01's attribution remains an explicit non-blocking question. No later journal is renumbered outside the approved scope. The next batch begins with the accepted checkpoint and a current snapshot, not the original incomplete archive.
 
 The success of this batch is not measured by its word count. It is measured by the fact that a reader can distinguish a supported short session, a canceled game, an uncertain recording and a later revelation without being misled about any of them.
+
+↑ [[#Chapter 16 — Historical Reconstruction|Back to top]]
 
 ## 9. Final checks and batch closeout
 
@@ -549,6 +578,8 @@ Example reusable closeout form:
 
 Update the progress tracker when the actual stage changes. A batch with supported journals, approved worldbuilding and passed static QA can be ready for import without yet being locally complete. If uncertainty remains but does not invalidate the supported narrative, record it as non-blocking and proceed. If the uncertainty changes session attribution, identity or a consequential status change, defer the affected update or keep the mapping provisional until the evidence supports a decision.
 
+↑ [[#Chapter 16 — Historical Reconstruction|Back to top]]
+
 ## 10. Reusable reconstruction records
 
 The following records can be Markdown files, local tables or another suitable format. You do not need specialized plugins to maintain them. For smaller projects, combine related records rather than copying the entire directory structure.
@@ -583,6 +614,8 @@ Do not claim import, live rendering or local completion without confirmation.
 
 [[z_Documentation/17 - The AI Collaboration Guide|Chapter 17 — The AI Collaboration Guide]] provides a more comprehensive collaboration guide designed to be handed directly to an unfamiliar assistant. The records above are still useful if you conduct every review yourself.
 
+↑ [[#Chapter 16 — Historical Reconstruction|Back to top]]
+
 ## 11. Troubleshooting and scaling the project
 
 | Problem | Recommended response |
@@ -604,6 +637,8 @@ Historical reconstruction can become a project without an obvious end if every g
 > [!note] From the archive
 > The Archivist has located the missing session, two canceled sessions, and a recording of a conversation that had nothing whatsoever to do with the campaign. This is considered a successful inventory, if not an especially eventful adventure.
 
-**Next:** [[z_Documentation/17 - The AI Collaboration Guide|The AI Collaboration Guide]] 
-**Previously:** [[z_Documentation/15 - From Recording to Chronicle - Ongoing Session Processing|From Recording to Chronicle]]  
+**Previous:** [[z_Documentation/15 - From Recording to Chronicle - Ongoing Session Processing|From Recording to Chronicle: Ongoing Session Processing]]  
+**Next:** [[z_Documentation/17 - The AI Collaboration Guide|The AI Collaboration Guide]]  
 **Return:** [[z_Documentation/The Archivist's Handbook|The Archivist's Handbook]]
+
+**↑ [[#Chapter 16 — Historical Reconstruction|Back to top]]**
