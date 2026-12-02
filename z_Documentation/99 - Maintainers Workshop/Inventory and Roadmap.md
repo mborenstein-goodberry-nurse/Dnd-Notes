@@ -1,7 +1,7 @@
 # Documentation Inventory and Roadmap
 
 **Framework audit date:** November 30, 2026  
-**Documentation milestone review:** December 1, 2026  
+**Documentation milestone review:** December 2, 2026  
 **Framework source:** `Development 12.zip`; cross-checked against `Production Batch 12.zip` and `Migration Batch 12.zip`.  
 **Historical process source:** Reconstruction notes in `Migration Batch 12.zip`, through Batch 11 closeout and Batch 12 supplemental evidence.  
 **Verification status:** Static file/configuration review. Owner reported successful calendar and standard session creation in Developments and SOD-Migration, and a successful People Viewer smoke test. ZIPs do not prove live rendering or Git state.
@@ -88,14 +88,28 @@ All nine core user-manual chapters have been written as of December 1, 2026. The
 
 All four everyday workflow chapters are written as of December 1, 2026. They stand on their own as recommended manual workflows; complete live walkthroughs remain pending.
 
-## Next chapters — optional advanced workflows
+## Optional advanced workflows — written
 
-14. Working with AI — assistance using ordinary written notes.
-15. From Recording to Chronicle — recording, transcription and AI-assisted processing; audio-only verification as an alternative.
-16. Historical Reconstruction — evidence inventories, chronology, batches, clarification and review.
-17. The AI Collaboration Guide — portable instructions, reusable prompts, deliverables and human review.
+14. [[z_Documentation/14 - Working with AI|Working with AI]] — assistance using ordinary written notes.
+15. [[z_Documentation/15 - From Recording to Chronicle - Ongoing Session Processing|From Recording to Chronicle: Ongoing Session Processing]] — normal single-session recording, transcription and AI-assisted processing; audio-only verification as an alternative.
+16. [[z_Documentation/16 - Historical Reconstruction|Historical Reconstruction]] — evidence inventories, chronology, batches, clarification and review.
+17. [[z_Documentation/17 - The AI Collaboration Guide|The AI Collaboration Guide]] — portable instructions, reusable prompts, review gates, journal reconciliation and optional Shared Processing Standards.
 
-Then complete the technical references, troubleshooting, and the separate Maintainer's Workshop. Finish with a clean-vault walkthrough, AI handoff test, and link/metadata review.
+All four advanced chapters are written as of December 2, 2026. The Stage 4 snapshot was checked for navigation and cross-chapter consistency. Independent AI handoff and live workflow tests remain pending.
+
+## Next — Stage 5: Technical Reference and Maintenance
+
+- Metadata reference: property names, types, valid values, defaults, relationships and display dependencies.
+- Plugin and configuration reference: required versus supplementary functionality, first-run checks and relevant settings.
+- Troubleshooting reference: symptoms, least-disruptive recovery, and escalation.
+- Framework architecture: scripts, templates, macros and their dependencies.
+- Maintainer's Workshop: project-specific Git/worktrees, targeted transfers, testing, releases and documentation change log.
+
+## Stage 6 — Final validation and release
+
+- Add compact, collapsible section indexes to substantial notes; verify heading links and chapter navigation, and normalize introductions and formatting.
+- Perform a clean-vault walkthrough and feature audit, then test a fresh assistant with the Handbook and representative evidence.
+- Verify actual framework baseline, links, metadata, and final publication state. Defer theorizing and ordinary long-term follow-up procedures until they have been practiced.
 
 ## Findings requiring review
 
@@ -124,8 +138,11 @@ Then complete the technical references, troubleshooting, and the separate Mainta
 - [ ] Validate saved plugin and hotkey configuration in a clean installation.
 - [x] Write all nine core user-manual chapters (01–09).
 - [x] Expand the basic manual session overview into complete everyday workflows (10–13).
-- [ ] Draft optional AI-from-written-notes and recording/transcription/AI workflows as separate tutorials.
-- [ ] Draft archival reconstruction guide using ledgers and reviewed closeouts.
+- [x] Write optional AI-from-written-notes and ongoing recording/transcription/AI workflows (14–15).
+- [x] Write archival reconstruction guide using ledgers and reviewed closeouts (16).
+- [x] Write portable AI collaboration guide and agreed refinements (17).
+- [ ] Complete technical references and Maintainer's Workshop.
+- [ ] Add section indexes and complete editorial/navigation review.
 - [ ] Have a new user follow the guides and an unfamiliar assistant follow the AI handoff.
 - [ ] If maintaining the original project, confirm Git branch state before integrating framework updates. This is not required for ordinary users.
 

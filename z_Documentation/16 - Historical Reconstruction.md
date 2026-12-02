@@ -13,7 +13,7 @@ Historical reconstruction is the process of recovering a reliable campaign histo
 
 The objective is not to make every session look complete. It is to establish what can be supported, preserve what cannot yet be established, and build useful connected records without destroying the evidence from which they were derived.
 
-This chapter describes the method developed while reconstructing a long-running campaign. It can be followed manually, or with the assistance described in [[z_Documentation/14 - Working with AI|Chapter 14 — Working with AI]] and [[z_Documentation/15 - From Recording to Chronicle|Chapter 15 — From Recording to Chronicle]]. Its more elaborate ledgers, batches and checks are useful for a large historical project; they are not requirements for ordinary weekly session notes.
+This chapter describes the method developed while reconstructing a long-running campaign. It can be followed manually, or with the assistance described in [[z_Documentation/14 - Working with AI|Chapter 14 — Working with AI]] and [[z_Documentation/15 - From Recording to Chronicle - Ongoing Session Processing|Chapter 15 — From Recording to Chronicle]]. Its more elaborate ledgers, batches and checks are useful for a large historical project; they are not requirements for ordinary weekly session notes.
 
 ## 1. Decide what you are reconstructing
 
@@ -399,6 +399,8 @@ A useful worldbuilding review contains the historical cutoff, current baseline, 
 
 Keep this review separate from the original source and from the final audit. A proposed change is not an approved change. A prepared patch is not an imported patch. Once the review is accepted, apply the journal patch before dependent worldbuilding changes, or use a consolidated package built from the latest accepted state. Do not blindly overlay an earlier full-note replacement after a later correction.
 
+Before final checks, reconcile the approved journals with the newly established record targets, including verified wikilinks, overview cards and NEW markers. Preserve the accepted historical narrative and seek separate approval for substantive corrections. See [[z_Documentation/17 - The AI Collaboration Guide#8. Prompt D — Worldbuilding review and application|Chapter 17, Prompt D]].
+
 ## 8. A worked example — recovering a missing stretch of Briarford
 
 This is a fictional continuation of the example used throughout the Handbook. The following sources, dates and events are invented to demonstrate the method. The previously approved Session 3, The Midnight Ward, established the reason for the darkness but did not identify the ward's creator.
@@ -579,7 +581,7 @@ Report checks actually performed and limitations. Keep raw sources unchanged.
 Do not claim import, live rendering or local completion without confirmation.
 ```
 
-Chapter 17 will provide a more comprehensive collaboration guide designed to be handed directly to an unfamiliar assistant. The records above are still useful if you conduct every review yourself.
+[[z_Documentation/17 - The AI Collaboration Guide|Chapter 17 — The AI Collaboration Guide]] provides a more comprehensive collaboration guide designed to be handed directly to an unfamiliar assistant. The records above are still useful if you conduct every review yourself.
 
 ## 11. Troubleshooting and scaling the project
 
@@ -602,5 +604,6 @@ Historical reconstruction can become a project without an obvious end if every g
 > [!note] From the archive
 > The Archivist has located the missing session, two canceled sessions, and a recording of a conversation that had nothing whatsoever to do with the campaign. This is considered a successful inventory, if not an especially eventful adventure.
 
-**Previously:** [[z_Documentation/15 - From Recording to Chronicle|From Recording to Chronicle]]  
+**Next:** [[z_Documentation/17 - The AI Collaboration Guide|The AI Collaboration Guide]] 
+**Previously:** [[z_Documentation/15 - From Recording to Chronicle - Ongoing Session Processing|From Recording to Chronicle]]  
 **Return:** [[z_Documentation/The Archivist's Handbook|The Archivist's Handbook]]

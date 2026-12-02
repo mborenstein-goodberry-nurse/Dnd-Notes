@@ -1,4 +1,4 @@
-# Chapter 15 — From Recording to Chronicle
+# Chapter 15 — From Recording to Chronicle: Ongoing Session Processing
 
 **Category:** Optional advanced workflow  
 **Audience:** Archivists who wish to use recordings and transcription to assist with campaign notes  
@@ -452,6 +452,8 @@ The assistant may propose a new Mystery for the creator, but the archivist decid
 
 Use the worldbuilding review and final verification prompts in Chapter 14, adding any recording-specific limitations. Work from the latest local versions of the target notes. Review proposed changes against those versions before importing; if a sanitized export has temporary aliases or omitted private properties, merge the approved game information back locally rather than blindly overwriting the full original files.
 
+After worldbuilding is approved, reconcile the approved journal against newly established record targets as described in Chapter 14 and [[z_Documentation/17 - The AI Collaboration Guide#8. Prompt D — Worldbuilding review and application|Chapter 17, Prompt D]]. This is a link/card reconciliation, not permission to rewrite the approved account.
+
 A final review should include:
 
 ```markdown
@@ -461,6 +463,7 @@ A final review should include:
 - [ ] Questions answered or explicitly left unresolved.
 - [ ] Session Journal approved before connected records updated.
 - [ ] Connected changes individually reviewed and approved.
+- [ ] Approved journal links, overview cards and NEW markers reconciled with the approved world records.
 - [ ] No identifying or restricted information added to shared records.
 - [ ] Existing private fields, unrelated edits and original sources preserved.
 - [ ] Relevant YAML properties, links and dashboards checked.

@@ -12,7 +12,7 @@ aliases:
 
 **Start here:** This handbook is for anyone using this Obsidian D&D vault. When I began developing this vault for my own campaigns, I experimented with many different methods to do what I wanted to do. While I've settled on a system that works, **you do not need Git, ChatGPT, recordings, transcripts, or a particular style of campaign to use it.** Those 'advanced processes' are documented in the [[z_Documentation/90 - Reference/Workflow Catalog|optional and advanced workflows]] for you to use or disregard. Enjoy!
 
-**Documentation status:** All nine core user-manual chapters (01–09) and all four everyday workflow chapters (10–13) are written as of December 1, 2026. The framework baseline is the November 30 Development vault, with Production and Migration used as cross-checks and the December 1 class/subclass update incorporated. Optional advanced workflow guides and technical references are next; the complete handbook still requires final validation. Calendar creation and standard session creation have been live-tested; the People Viewer has been smoke-tested. Other procedures still require a complete live walkthrough.
+**Documentation status:** All 17 instructional chapters are written as of December 2, 2026: nine core user-manual chapters (01–09), four everyday workflow chapters (10–13), and four optional advanced workflow chapters (14–17). The framework baseline is the November 30 Development vault, with Production and Migration used as cross-checks and the December 1 class/subclass update incorporated. Technical references, troubleshooting and maintainer documentation are next; the complete handbook still requires final validation, including an independent AI handoff test. Calendar creation and standard session creation have been live-tested; the People Viewer has been smoke-tested. Other procedures still require a complete live walkthrough.
 
 ## Start your adventure
 
@@ -32,11 +32,14 @@ aliases:
 11. [[z_Documentation/11 - Chronicling a Session|Chronicling a Session]] — capture events, write a chronicle, and update connected records.
 12. [[z_Documentation/12 - Maintaining Your World|Maintaining Your World]] — maintain accurate, interconnected world records.
 13. [[z_Documentation/13 - Recordkeeping Conventions|Recordkeeping Conventions]] — preserve chronology, consistency and knowledge boundaries.
+
 ## Optional Advanced Workflows
 
 14. [[z_Documentation/14 - Working with AI|Working with AI]] — use an AI assistant to organize written notes, draft chronicles, and maintain campaign records.
-15. [[z_Documentation/15 - From Recording to Chronicle|From Recording to Chronicle]] — record, transcribe, and reconstruct sessions through reviewed evidence.
+15. [[z_Documentation/15 - From Recording to Chronicle - Ongoing Session Processing|From Recording to Chronicle: Ongoing Session Processing]] — record, transcribe, and reconstruct sessions through reviewed evidence.
 16. [[z_Documentation/16 - Historical Reconstruction|Historical Reconstruction]] — recover incomplete campaign histories through evidence mapping, chronological reconstruction, and reviewed batches.
+17. [[z_Documentation/17 - The AI Collaboration Guide|The AI Collaboration Guide]] — portable instructions and reusable prompts for independent AI-assisted campaign processing.
+
 ## Reference and deeper learning
 
 - [[z_Documentation/90 - Reference/Feature Catalog|Feature Catalog]] — technical feature inventory, separate from the user-facing instructions.

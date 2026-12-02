@@ -341,6 +341,8 @@ Check the changed files for valid YAML, supported property values, resolved wiki
 
 A successful static check is useful, but does not demonstrate that Dataview, callouts, or other plugins render correctly in the reader's installation. The final confirmation belongs to the person operating the vault.
 
+Before final checks, revisit the approved journal after approved worldbuilding changes establish new record targets. Reconcile provisional names, meaningful wikilinks, overview cards and NEW markers against those records. Preserve the approved narrative; seek approval for substantive corrections. See [[z_Documentation/17 - The AI Collaboration Guide#8. Prompt D — Worldbuilding review and application|Chapter 17, Prompt D]] for the detailed procedure.
+
 ## 9. Review, troubleshoot and close out
 
 Use the checklist below after applying changes. Scale it to the work you approved; a one-paragraph rewrite does not need an audit of the entire campaign.
@@ -352,6 +354,7 @@ Use the checklist below after applying changes. Scale it to the work you approve
 - [ ] Summary, cards, scene overview and Log agree.
 - [ ] Correct date, session number, properties, campaign/world and meaningful links retained.
 - [ ] Worldbuilding changes follow the approved journal and change list.
+- [ ] Approved journal reconciled with newly created or updated record targets; substantive corrections separately approved.
 - [ ] Affected histories, status dates and reciprocal relationships checked where relevant.
 - [ ] New notes and links correspond to real intended targets.
 - [ ] Unrelated edits, local assets and existing valid content preserved.
@@ -386,6 +389,6 @@ The next advanced chapter expands this same workflow to a more detailed source: 
 > [!note] From the archive
 > The assistant may be entrusted with drafting the minutes of a council meeting. Determining whether the council actually met remains the responsibility of the archivist.
 
-**Next:** [[z_Documentation/15 - From Recording to Chronicle|From Recording to Chronicle]] 
+**Next:** [[z_Documentation/15 - From Recording to Chronicle - Ongoing Session Processing|From Recording to Chronicle]] 
 **Previously:** [[z_Documentation/13 - Recordkeeping Conventions|Recordkeeping Conventions]]  
 **Return:** [[z_Documentation/The Archivist's Handbook|The Archivist's Handbook]]

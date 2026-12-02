@@ -58,17 +58,17 @@ For AI-assisted paths, the human remains responsible for checking what happened,
 | Player theory | Track separately from verified discoveries |
 | Missing session/audio | State the gap; do not invent a scene to fill it |
 
-## Optional recording → transcription → AI guide to write
+## Optional recording → transcription → AI guide
 
 The original maintainers have used Discord recordings and **Buzz/Whisper**, exporting **TXT and SRT**, as inputs to an AI-assisted review. Speaker identification may be unreliable. The Whisper initial prompt can help with D&D terms and names, but does not establish a guaranteed persistent dictionary; excessive names can introduce false matches.
 
 **Source:** `z_System/Transcription Prompts.md` (its Sands example contains a copied campaign title and needs correction before publication).
 
-**Detailed guide planned:** participant awareness and appropriate permission, recording, file naming/date preservation, storing originals, Buzz transcription settings, TXT/SRT, speaker/name correction, AI handoff, human review and fallback when media or AI is unavailable. This is one optional package, not a prerequisite for the main handbook.
+**Detailed guide:** [[z_Documentation/15 - From Recording to Chronicle - Ongoing Session Processing|Chapter 15 — From Recording to Chronicle: Ongoing Session Processing]] covers the ordinary single-session route, including consent, original recordings, transcription, review and closeout. [[z_Documentation/14 - Working with AI|Chapter 14 — Working with AI]] covers written notes without recording. Both are optional.
 
-## Optional historical reconstruction guide to write
+## Optional historical reconstruction guide
 
-SOD-Migration's work is an evidence-heavy **special operation**, not the normal way to use the vault. Its most reusable process is:
+[[z_Documentation/16 - Historical Reconstruction|Chapter 16 — Historical Reconstruction]] documents this evidence-heavy **special operation**, not the normal way to use the vault. SOD-Migration is the original project example. Its most reusable process is:
 
 1. Preserve originals and create **source-batch ledgers**; never confuse recording ordinal with session number.
 2. Create a **master session-to-evidence crosswalk** with candidate mappings, confidence and missing-evidence markers.
@@ -94,7 +94,7 @@ These files remain in the Reconstruction archive and should not be duplicated in
 
 ## AI handoff and reproducibility checklist (optional)
 
-A future, unfamiliar assistant needs a standalone note that includes:
+[[z_Documentation/17 - The AI Collaboration Guide|Chapter 17 — The AI Collaboration Guide]] supplies portable core instructions and workflow prompts. A future, unfamiliar assistant needs instructions that include:
 
 - Vault structure and distinction between world records, campaign notes, the Guide, system scripts and templates.
 - Exact task mode: ordinary session, historical reconstruction, or framework development.
