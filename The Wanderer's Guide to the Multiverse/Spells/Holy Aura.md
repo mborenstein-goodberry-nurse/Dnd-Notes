@@ -6,6 +6,8 @@ Class:
   - Cleric
 Subclass:
   - Sorcerer (Divine Soul)
+Ritual: false
+Concentration: true
 aliases:
 ---
 ### [[Holy Aura]]

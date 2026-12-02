@@ -1,3 +1,7 @@
+---
+type: Feat
+subtype: Normal
+---
 Source: Tasha's Cauldron of Everything
 
 You've learned where to cut to have the greatest results, granting you the following benefits:

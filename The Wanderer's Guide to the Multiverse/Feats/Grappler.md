@@ -1,3 +1,7 @@
+---
+type: Feat
+subtype: Normal
+---
 Source: Player's Handbook
 
 _Prerequisite: [[Strength]] 13 or higher_

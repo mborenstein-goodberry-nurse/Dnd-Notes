@@ -9,6 +9,8 @@ Class:
   - Wizard
 Subclass:
   - Sorcerer (Divine Soul)
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Sunburst]]

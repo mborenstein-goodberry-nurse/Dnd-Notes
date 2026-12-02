@@ -6,6 +6,8 @@ Class:
   - Paladin
 Subclass:
   - Cleric (War)
+Ritual: false
+Concentration: true
 aliases:
 ---
 ### [[Divine Favor]]

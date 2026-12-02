@@ -6,6 +6,8 @@ Class:
   - Ranger
 Subclass:
   - Paladin (Ancients)
+Ritual: false
+Concentration: true
 aliases:
 ---
 ### [[Ensnaring Strike]]

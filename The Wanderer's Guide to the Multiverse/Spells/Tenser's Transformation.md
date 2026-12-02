@@ -5,6 +5,8 @@ School: Transmutation
 Class:
   - Wizard
 Subclass:
+Ritual: false
+Concentration: true
 aliases:
 ---
 ### [[Tenser's Transformation]]

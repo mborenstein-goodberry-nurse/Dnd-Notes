@@ -8,6 +8,8 @@ Class:
 Subclass:
   - Sorcerer (Divine Soul)
   - Warlock (Undying)
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Spare the Dying]]

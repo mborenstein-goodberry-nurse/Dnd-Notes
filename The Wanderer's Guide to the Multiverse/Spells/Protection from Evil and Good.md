@@ -9,6 +9,8 @@ Class:
   - Warlock
   - Wizard
 Subclass:
+Ritual: false
+Concentration: true
 aliases:
 ---
 ### [[Protection from Evil and Good]]

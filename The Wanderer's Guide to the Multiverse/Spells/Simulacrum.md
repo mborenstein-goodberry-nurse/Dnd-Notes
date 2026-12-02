@@ -5,6 +5,8 @@ School: Illusion
 Class:
   - Wizard
 Subclass:
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Simulacrum]]

@@ -1,3 +1,7 @@
+---
+type: Feat
+subtype: Normal
+---
 Source: Player's Handbook
 
 You have martial training that allows you to perform special combat maneuvers. You gain the following benefits.

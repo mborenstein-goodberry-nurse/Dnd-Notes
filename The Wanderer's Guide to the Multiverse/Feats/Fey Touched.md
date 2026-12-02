@@ -1,3 +1,7 @@
+---
+type: Feat
+subtype: Normal
+---
 Source: Tasha's Cauldron of Everything
 
 Your exposure to the Feywild's magic has changed you, granting you the following benefits:

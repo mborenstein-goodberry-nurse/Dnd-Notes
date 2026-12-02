@@ -9,6 +9,8 @@ Class:
 Subclass:
   - Fighter (Eldritch Knight)
   - Rogue (Arcane Trickster)
+Ritual: true
+Concentration: false
 aliases:
 ---
 ### [[Illusory Script]]

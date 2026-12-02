@@ -7,6 +7,8 @@ Class:
   - Druid
   - Wizard
 Subclass:
+Ritual: false
+Concentration: false
 aliases:
   - Antipathy/Sympathy
 ---

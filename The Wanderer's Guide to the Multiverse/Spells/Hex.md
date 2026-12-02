@@ -5,6 +5,8 @@ School: Enchantment
 Class:
   - Warlock
 Subclass:
+Ritual: false
+Concentration: true
 aliases:
 ---
 ### [[Hex]]

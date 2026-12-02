@@ -1,3 +1,7 @@
+---
+type: Feat
+subtype: Normal
+---
 Source: Player's Handbook
 
 _Prerequisite: [[Intelligence]] or [[Wisdom]] of 13 or higher_

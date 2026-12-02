@@ -5,6 +5,8 @@ School: Conjuration
 Class:
   - Ranger
 Subclass:
+Ritual: false
+Concentration: true
 aliases:
 ---
 ### [[Hail of Thorns]]

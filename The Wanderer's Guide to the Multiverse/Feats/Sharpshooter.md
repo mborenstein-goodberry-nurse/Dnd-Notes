@@ -1,3 +1,7 @@
+---
+type: Feat
+subtype: Normal
+---
 Source: Player's Handbook
 
 You have mastered ranged weapons and can make shots that others find impossible. You gain the following benefits:

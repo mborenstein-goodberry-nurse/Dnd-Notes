@@ -13,6 +13,8 @@ Subclass:
   - Rogue (Arcane Trickster)
   - Sorcerer (Divine Soul)
   - Warlock (Celestial)
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[The Wanderer's Guide to the Multiverse/Spells/Light]]

@@ -12,6 +12,8 @@ subtype: Monstrous
 
 **_Hobgoblins are generally taller than their goblin cousins but not quite as big as bugbears. They have curved, pointed ears and noses that turn bright red or blue during displays of emotion._**
 
+Source: Mordenkainen Presents: Monsters of the Multiverse
+
 - **Ability Score Increase.** When determining your character’s ability scores, increase one score by 2 and increase a different score by 1, or increase three different scores by 1. You can't raise any of your scores above 20.
 
 - **Creature Type.** You are a Humanoid. You are also considered a goblinoid for any prerequisite or effect that requires you to be a goblinoid.
@@ -39,6 +41,8 @@ subtype: Monstrous
 ### Hobgoblin 
 
 _**War is the lifeblood of hobgoblins. Its glories are the dreams that inspire them. Its horrors don't feature in their nightmares. Cowardice is more terrible to hobgoblins than dying, for they carry their living acts into the afterlife. A hero in death becomes a hero eternal.**_
+
+Source: Volo's Guide to Monsters
 
 - **Ability Score Increase.** Your [[Constitution]] score increases by 2, and your [[Intelligence]] score increases by 1.
 

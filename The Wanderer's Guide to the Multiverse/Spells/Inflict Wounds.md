@@ -7,6 +7,8 @@ Class:
 Subclass:
   - Paladin (Oathbreaker)
   - Sorcerer (Divine Soul)
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Inflict Wounds]]

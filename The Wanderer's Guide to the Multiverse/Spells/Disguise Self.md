@@ -13,6 +13,8 @@ Subclass:
   - Fighter (Eldritch Knight)
   - Ranger (Gloom Stalker)
   - Rogue (Arcane Trickster)
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Disguise Self]]

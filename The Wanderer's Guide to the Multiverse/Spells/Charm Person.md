@@ -13,6 +13,8 @@ Subclass:
   - Fighter (Eldritch Knight)
   - Ranger (Fey Wanderer)
   - Rogue (Arcane Trickster)
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Charm Person]]

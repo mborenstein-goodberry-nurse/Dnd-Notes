@@ -5,6 +5,8 @@ School: Evocation
 Class:
   - Cleric
 Subclass:
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Divine Word]]

@@ -10,6 +10,8 @@ Subclass:
   - Druid (Spores)
   - Fighter (Eldritch Knight)
   - Rogue (Arcane Trickster)
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Chill Touch]]

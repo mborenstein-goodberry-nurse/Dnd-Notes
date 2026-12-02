@@ -6,6 +6,8 @@ Class:
   - Bard
   - Wizard
 Subclass:
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Guards and Wards]]

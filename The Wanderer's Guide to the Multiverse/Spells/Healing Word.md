@@ -9,6 +9,8 @@ Class:
 Subclass:
   - Artificer (Alchemist)
   - Sorcerer (Divine Soul)
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Healing Word]]

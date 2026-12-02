@@ -6,6 +6,8 @@ Class:
   - Artificer
   - Druid
 Subclass:
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Thorn Whip]]

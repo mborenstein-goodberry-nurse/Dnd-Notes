@@ -1,3 +1,7 @@
+---
+type: Feat
+subtype: Normal
+---
 Source: Tasha's Cauldron of Everything
 
 You awaken the ability to mentally connect with others, granting you the following benefits:

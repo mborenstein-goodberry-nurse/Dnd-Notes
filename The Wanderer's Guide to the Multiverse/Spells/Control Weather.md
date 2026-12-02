@@ -7,6 +7,8 @@ Class:
   - Druid
   - Wizard
 Subclass:
+Ritual: false
+Concentration: true
 aliases:
 ---
 ### [[Control Weather]]

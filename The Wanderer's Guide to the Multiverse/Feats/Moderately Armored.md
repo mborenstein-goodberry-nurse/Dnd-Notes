@@ -1,3 +1,7 @@
+---
+type: Feat
+subtype: Normal
+---
 Source: Player's Handbook
 
 _Prerequisite: Proficiency with [[Light Armor]]_

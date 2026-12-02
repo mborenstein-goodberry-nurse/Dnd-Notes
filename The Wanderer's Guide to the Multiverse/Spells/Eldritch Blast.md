@@ -5,6 +5,8 @@ School: Evocation
 Class:
   - Warlock
 Subclass:
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Eldritch Blast]]

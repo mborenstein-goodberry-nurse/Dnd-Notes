@@ -1,3 +1,7 @@
+---
+type: Feat
+subtype: Normal
+---
 Source: Tasha's Cauldron of Everything
 
 You have a quick hand and keen eye when employing firearms, granting you the following benefits:

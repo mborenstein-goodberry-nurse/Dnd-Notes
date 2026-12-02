@@ -10,6 +10,8 @@ Subclass:
   - Paladin (Vengeance)
   - Sorcerer (Divine Soul)
   - Warlock (Undead)
+Ritual: false
+Concentration: true
 aliases:
 ---
 ### [[Bane]]

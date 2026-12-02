@@ -9,6 +9,8 @@ Class:
   - Wizard
 Subclass:
   - Sorcerer (Divine Soul)
+Ritual: false
+Concentration: true
 aliases:
 ---
 ### [[Sunbeam]]

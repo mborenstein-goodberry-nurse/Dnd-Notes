@@ -6,6 +6,8 @@ Class:
   - Ranger
 Subclass:
   - Paladin (Vengeance)
+Ritual: false
+Concentration: true
 aliases:
 ---
 ### [[Hunter's Mark]]

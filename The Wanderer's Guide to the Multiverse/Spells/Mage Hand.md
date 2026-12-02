@@ -12,6 +12,8 @@ Subclass:
   - Fighter (Eldritch Knight)
   - Rogue (Arcane Trickster)
   - Ranger (Swarmkeeper)
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Mage Hand]]

@@ -1,3 +1,7 @@
+---
+type: Feat
+subtype: Normal
+---
 Source: Player's Handbook
 
 You have mastered techniques to take advantage of every drop in any enemy's guard, gaining the following benefits.

@@ -9,6 +9,8 @@ Subclass:
   - Paladin (Glory)
   - Sorcerer (Divine Soul)
   - Warlock (Celestial)
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Guiding Bolt]]

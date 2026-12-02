@@ -7,6 +7,8 @@ Class:
   - Druid
 Subclass:
   - Sorcerer (Divine Soul)
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Heal]]

@@ -5,6 +5,8 @@ School: Conjuration
 Class:
   - Druid
 Subclass:
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Transport Via Plants]]

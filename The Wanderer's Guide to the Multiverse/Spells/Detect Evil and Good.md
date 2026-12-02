@@ -11,6 +11,8 @@ Subclass:
   - Warlock (Genie - Djinni)
   - Warlock (Genie - Efreeti)
   - Warlock (Genie - Marid)
+Ritual: false
+Concentration: true
 aliases:
 ---
 ### [[Detect Evil and Good]]

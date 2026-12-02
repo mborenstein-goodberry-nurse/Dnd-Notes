@@ -11,6 +11,8 @@ Subclass:
   - Fighter (Eldritch Knight)
   - Rogue (Arcane Trickster)
   - Monk (Shadow)
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Minor Illusion]]

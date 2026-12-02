@@ -10,6 +10,8 @@ Subclass:
   - Fighter (Eldritch Knight)
   - Rogue (Arcane Trickster)
   - Sorcerer (Lunar Sorcery)
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Color Spray]]

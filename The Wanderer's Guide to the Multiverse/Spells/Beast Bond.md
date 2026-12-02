@@ -6,6 +6,8 @@ Class:
   - Druid
   - Ranger
 Subclass:
+Ritual: false
+Concentration: true
 aliases:
 ---
 ### [[Beast Bond]]

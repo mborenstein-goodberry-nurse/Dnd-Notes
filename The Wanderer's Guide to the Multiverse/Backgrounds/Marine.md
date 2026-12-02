@@ -3,6 +3,8 @@ type: Background
 ---
 **_You were trained for battle on sandy beaches and rocky shores. You have launched midnight raids from swift ships whose names evoke terror in the hearts of your adversaries. The water is your second home, the rain your shelter, and the crashing waves your battle cry._**
 
+Source: Ghosts of Saltmarsh
+
 **Skill Proficiencies:** [[Athletics]], [[Survival]]  
 **Tool Proficiencies:** [[Vehicles (Land or Water)|Vehicles (Land & Water)]] 
 **Languages:** None  

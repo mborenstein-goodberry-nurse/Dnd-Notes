@@ -5,6 +5,8 @@ School: Transmutation
 Class:
   - Druid
 Subclass:
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Shillelagh]]

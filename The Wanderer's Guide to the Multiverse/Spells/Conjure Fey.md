@@ -6,6 +6,8 @@ Class:
   - Druid
   - Warlock
 Subclass:
+Ritual: false
+Concentration: true
 aliases:
 ---
 ### [[Conjure Fey]]

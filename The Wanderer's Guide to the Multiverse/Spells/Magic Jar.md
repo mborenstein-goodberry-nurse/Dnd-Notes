@@ -5,6 +5,8 @@ School: Necromancy
 Class:
   - Wizard
 Subclass:
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Magic Jar]]

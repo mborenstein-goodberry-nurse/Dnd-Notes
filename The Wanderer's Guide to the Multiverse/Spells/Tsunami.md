@@ -5,6 +5,8 @@ School: Conjuration
 Class:
   - Druid
 Subclass:
+Ritual: false
+Concentration: true
 aliases:
 ---
 ### [[Tsunami]]

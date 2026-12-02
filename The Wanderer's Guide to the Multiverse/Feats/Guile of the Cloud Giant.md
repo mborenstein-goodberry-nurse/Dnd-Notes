@@ -1,3 +1,7 @@
+---
+type: Feat
+subtype: Normal
+---
 Source: Bigby Presents - Glory of the Giants
 
 _Prerequisite: 4th Level, [Strike of the Giants](http://dnd5e.wikidot.com/feat:strike-of-the-giants) (Cloud Strike) Feat_

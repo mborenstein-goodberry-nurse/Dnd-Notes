@@ -1,6 +1,12 @@
+---
+type: Race
+subtype: Exotic
+---
+### Warforged
+
 _**The warforged were built to fight in the Last War. The first warforged were mindless automatons, but House Cannith devoted vast resources to improving these steel soldiers. An unexpected breakthrough produced fully sentient soldiers, blending organic and inorganic materials. Warforged are made from wood and metal, but they can feel pain and emotion. Built as weapons, they must now find a purpose beyond the war. A warforged can be a steadfast ally, a cold-hearted killing machine, or a visionary in search of purpose and meaning.**_
 
-# Eberron - Rising from the Last War
+Source: Eberron: Rising from the Last War
 
 - **Ability Score Increase.** Your [[Constitution]] score increases by 2, and one other ability score of your choice increases by 1.
 

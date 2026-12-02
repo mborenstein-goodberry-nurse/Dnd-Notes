@@ -11,6 +11,8 @@ Subclass:
   - Paladin (Watchers)
   - Rogue (Arcane Trickster)
   - Sorcerer (Clockwork Soul)
+Ritual: true
+Concentration: false
 aliases:
 ---
 ### [[Alarm]]

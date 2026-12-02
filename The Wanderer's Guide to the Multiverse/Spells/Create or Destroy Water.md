@@ -8,6 +8,8 @@ Class:
 Subclass:
   - Sorcerer (Divine Soul)
   - Warlock (Fathomless)
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Create or Destroy Water]]

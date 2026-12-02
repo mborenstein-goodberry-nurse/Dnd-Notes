@@ -1,3 +1,7 @@
+---
+type: Feat
+subtype: Normal
+---
 Source: Player's Handbook
 
 You are a dangerous foe to face while mounted. While you are mounted and aren't [[Incapacitated]], you gain the following benefits:

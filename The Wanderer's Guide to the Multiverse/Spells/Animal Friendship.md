@@ -8,6 +8,8 @@ Class:
   - Ranger
 Subclass:
   - Cleric (Nature)
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Animal Friendship]]
