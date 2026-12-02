@@ -5,6 +5,8 @@ School: Evocation
 Class:
   - Wizard
 Subclass:
+Ritual: false
+Concentration: true
 aliases:
 ---
 ### [[Wall of Ice]]

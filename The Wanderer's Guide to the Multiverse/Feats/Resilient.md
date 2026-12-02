@@ -1,3 +1,7 @@
+---
+type: Feat
+subtype: Normal
+---
 Source: Player's Handbook
 
 Choose one ability score. You gain the following benefits:

@@ -8,6 +8,8 @@ Class:
 Subclass:
   - Cleric (Life)
   - Sorcerer (Divine Soul)
+Ritual: false
+Concentration: true
 aliases:
 ---
 ### [[Bless]]

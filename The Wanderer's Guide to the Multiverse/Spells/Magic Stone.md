@@ -7,6 +7,8 @@ Class:
   - Druid
   - Warlock
 Subclass:
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Magic Stone]]

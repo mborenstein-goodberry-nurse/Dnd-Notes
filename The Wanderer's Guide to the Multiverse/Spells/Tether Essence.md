@@ -7,6 +7,8 @@ Class:
 Subclass:
   - Wizard (Chronurgy)
   - Wizard (Graviturge)
+Ritual: false
+Concentration: true
 aliases:
 ---
 ### [[Tether Essence]]

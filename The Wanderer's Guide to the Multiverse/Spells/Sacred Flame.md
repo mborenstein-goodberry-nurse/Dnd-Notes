@@ -8,6 +8,8 @@ Subclass:
   - Sorcerer (Divine Soul)
   - Sorcerer (Lunar Sorcery)
   - Warlock (Celestial)
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Sacred Flame]]

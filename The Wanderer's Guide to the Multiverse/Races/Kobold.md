@@ -10,6 +10,8 @@ subtype: Monstrous
 
 **_Whatever their relationship to dragons, kobold scales tend to be rust colored, although the occasional kobold sports a scale color more akin to that of a chromatic or a metallic dragon. A kobold’s cry can express a range of emotion: anger, resolve, elation, fear, and more. Regardless of the emotion expressed, their cry resonates with draconic power._**
 
+Source: Mordenkainen Presents: Monsters of the Multiverse
+
 - **Ability Score Increase.** When determining your character’s ability scores, increase one score by 2 and increase a different score by 1, or increase three different scores by 1. You can't raise any of your scores above 20.
 
 - **Creature Type.** You are a Humanoid.
@@ -34,6 +36,8 @@ subtype: Monstrous
 ### Kobold
 
 _**Kobolds are often dismissed as cowardly, foolish, and weak, but these little reptilian creatures actually have a strong social structure that stresses devotion to the tribe, are clever with their hands, and viciously work together in order to overcome their physical limitations.**_
+
+Source: Volo's Guide to Monsters
 
 - **Ability Score Increase.** Your [[Dexterity]] score increases by 2.
 

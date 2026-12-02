@@ -11,6 +11,8 @@ Subclass:
   - Cleric (Twilight)
   - Ranger (Swarmkeeper)
   - Warlock (Archfey)
+Ritual: false
+Concentration: true
 aliases:
 ---
 ### [[Faerie Fire]]

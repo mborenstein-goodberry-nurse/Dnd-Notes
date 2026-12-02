@@ -5,6 +5,8 @@ School: Conjuration
 Class:
   - Wizard
 Subclass:
+Ritual: true
+Concentration: false
 aliases:
 ---
 ### [[Drawmij's Instant Summons]]

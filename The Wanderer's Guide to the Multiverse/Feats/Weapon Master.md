@@ -1,3 +1,7 @@
+---
+type: Feat
+subtype: Normal
+---
 Source: Player's Handbook
 
 You have practiced extensively with a variety of weapons, gaining the following benefits:

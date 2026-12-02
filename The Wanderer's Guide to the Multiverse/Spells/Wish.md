@@ -10,6 +10,8 @@ Subclass:
   - Warlock (Genie - Djinni)
   - Warlock (Genie - Efreeti)
   - Warlock (Genie - Marid)
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### Wish

@@ -9,6 +9,8 @@ Class:
   - Ranger
 Subclass:
   - Sorcerer (Divine Soul)
+Ritual: true
+Concentration: true
 aliases:
 ---
 ### [[Detect Poison and Disease]]

@@ -1,3 +1,7 @@
+---
+type: Feat
+subtype: Normal
+---
 Source: Tasha's Cauldron of Everything
 
 You have achieved a penetrating precision in combat, granting you the following benefits:

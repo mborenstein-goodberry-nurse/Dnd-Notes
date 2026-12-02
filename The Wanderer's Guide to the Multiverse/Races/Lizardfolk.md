@@ -10,6 +10,8 @@ subtype: Monstrous
 
 **_Lizardfolk have colorful scales and exhibit a wide array of scale patterns. Their individual facial features are as varied as those of lizards._**
 
+Source: Mordenkainen Presents: Monsters of the Multiverse
+
 - **Ability Score Increase.** When determining your character’s ability scores, increase one score by 2 and increase a different score by 1, or increase three different scores by 1. You can't raise any of your scores above 20.
 
 - **Creature Type.** You are a Humanoid.
@@ -35,6 +37,8 @@ subtype: Monstrous
 ### Lizardfolk
 
 **Lizardfolk possess an alien and inscrutable mindset, their desires and thoughts driven by a different set of basic principles than those of warm-blooded creatures. Their dismal swamp homes might lie hundreds of miles from the nearest human settlement, but the gap between their way of thinking and that of the smooth-skins is far greater.**
+
+Source: Volo's Guide to Monsters
 
 - **Ability Score Increase.** Your [[Constitution]] score increase by 2, and your [[Wisdom]] score increases by 1.
 

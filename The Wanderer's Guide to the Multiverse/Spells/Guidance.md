@@ -10,6 +10,8 @@ Subclass:
   - Bard (Spirits)
   - Druid (Stars)
   - Sorcerer (Divine Soul)
+Ritual: false
+Concentration: true
 aliases:
 ---
 ### [[Guidance]]

@@ -1,12 +1,14 @@
 ---
 type: Spell
 Level: 1
-School:
+School: Enchantment
 Class:
   - Bard
 Subclass:
   - Sorcerer (Aberrant Mind)
   - Warlock (Great Old One)
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Dissonant Whispers]]

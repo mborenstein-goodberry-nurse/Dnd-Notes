@@ -10,6 +10,8 @@ Subclass:
   - Fighter (Eldritch Knight)
   - Rogue (Arcane Trickster)
   - Sorcerer (Aberrant Mind)
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Mind Sliver]]

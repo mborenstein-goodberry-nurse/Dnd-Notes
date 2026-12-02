@@ -14,6 +14,8 @@ Subclass:
   - Rogue (Arcane Trickster)
   - Warlock (Fiend)
   - Warlock (Genie - Efreeti)
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Burning Hands]]

@@ -6,6 +6,8 @@ Class:
   - Warlock
 Subclass:
   - Paladin (Conquest)
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Armor of Agathys]]

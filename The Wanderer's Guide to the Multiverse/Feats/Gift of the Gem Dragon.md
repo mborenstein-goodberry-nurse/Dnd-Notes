@@ -1,3 +1,7 @@
+---
+type: Feat
+subtype: Normal
+---
 Source: Fizban's Treasury of Dragons
 
 You’ve manifested some of the power of gem dragons, granting you the following benefits:

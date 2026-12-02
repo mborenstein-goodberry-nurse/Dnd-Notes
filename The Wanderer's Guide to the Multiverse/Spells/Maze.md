@@ -5,6 +5,8 @@ School: Conjuration
 Class:
   - Wizard
 Subclass:
+Ritual: false
+Concentration: true
 aliases:
 ---
 ### [[Maze]]

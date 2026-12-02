@@ -36,6 +36,8 @@ Source: Player's Handbook
 
 ## Mordenkainen's Tome of Foes
 
+Source: Mordenkainen's Tome of Foes
+
 #### Bloodline of Baalzebul
 
 **_The crumbling realm of Maladomini is ruled by Baalzebul, who excels at corrupting those whose minor sins can be transformed into acts of damnation. Tieflings linked to this archdevil can corrupt others both physically and psychically._**

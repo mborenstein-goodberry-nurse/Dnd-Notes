@@ -1,3 +1,7 @@
+---
+type: Feat
+subtype: Normal
+---
 Source: Tasha's Cauldron of Everything
 
 You have honed your proficiency with particular skills, granting you the following benefits:

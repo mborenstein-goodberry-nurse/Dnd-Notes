@@ -14,6 +14,8 @@ Subclass:
   - Paladin (Crown)
   - Sorcerer (Divine Soul)
   - Warlock (Fiend)
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Command]]

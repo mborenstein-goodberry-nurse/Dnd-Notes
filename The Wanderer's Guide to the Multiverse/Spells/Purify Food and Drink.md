@@ -14,6 +14,8 @@ Subclass:
   - Ranger (Monster Slayer)
   - Sorcerer (Clockwork Soul)
   - Sorcerer (Divine Soul)
+Ritual: true
+Concentration: false
 aliases:
 ---
 ### [[Purify Food and Drink]]

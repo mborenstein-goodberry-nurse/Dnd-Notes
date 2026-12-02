@@ -7,6 +7,8 @@ Class:
   - Warlock
   - Wizard
 Subclass:
+Ritual: false
+Concentration: true
 aliases:
 ---
 ### [[Blade of Disaster]] 

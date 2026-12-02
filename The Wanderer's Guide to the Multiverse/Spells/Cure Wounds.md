@@ -14,6 +14,8 @@ Subclass:
   - Druid (Wildfire)
   - Sorcerer (Divine Soul)
   - Warlock (Celestial)
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Cure Wounds]]

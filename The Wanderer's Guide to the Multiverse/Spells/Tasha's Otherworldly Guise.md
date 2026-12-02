@@ -7,6 +7,8 @@ Class:
   - Warlock
   - Wizard
 Subclass:
+Ritual: false
+Concentration: true
 aliases:
 ---
 ### [[Tasha's Otherworldly Guise]]

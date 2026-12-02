@@ -5,6 +5,8 @@ School: Abjuration
 Class:
   - Druid
 Subclass:
+Ritual: false
+Concentration: true
 aliases:
 ---
 ### [[Primordial Ward]]

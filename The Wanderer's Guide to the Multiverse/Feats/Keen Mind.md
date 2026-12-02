@@ -1,3 +1,7 @@
+---
+type: Feat
+subtype: Normal
+---
 Source: Player's Handbook
 
 You have a mind that can track time, direction, and detail with uncanny precision. You gain the following benefits.

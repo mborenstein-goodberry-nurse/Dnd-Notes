@@ -10,6 +10,8 @@ Subclass:
   - Cleric (Order)
   - Cleric (Peace)
   - Paladin (Glory)
+Ritual: false
+Concentration: true
 aliases:
 ---
 ### [[Heroism]]

@@ -7,6 +7,8 @@ Class:
 Subclass:
   - Wizard (Chronurgy)
   - Wizard (Graviturge)
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Gravity Fissure]]

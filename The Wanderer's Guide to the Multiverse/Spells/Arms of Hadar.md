@@ -6,6 +6,8 @@ Class:
   - Warlock
 Subclass:
   - Sorcerer (Aberrant Mind)
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Arms of Hadar]]

@@ -1,3 +1,7 @@
+---
+type: Feat
+subtype: Normal
+---
 Source: Player's Handbook
 
 Choose a class: [[Bard Spells|bard]], [[Cleric Spells|cleric]], [[Druid Spells|druid]], [[Sorcerer Spells|sorcerer]], [[Warlock Spells|warlock]], or [[Wizard Spells|wizard]]. You learn two cantrips of your choice from that class's spell list.

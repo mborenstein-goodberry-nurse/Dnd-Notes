@@ -6,6 +6,8 @@ Class:
   - Paladin
 Subclass:
   - Paladin (Crown)
+Ritual: false
+Concentration: true
 aliases:
 ---
 ### [[Compelled Duel]]

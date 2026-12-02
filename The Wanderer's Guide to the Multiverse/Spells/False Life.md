@@ -13,6 +13,8 @@ Subclass:
   - Rogue (Arcane Trickster)
   - Warlock (Undead)
   - Warlock (Undying)
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[False Life]]

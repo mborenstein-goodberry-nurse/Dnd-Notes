@@ -1,3 +1,7 @@
+---
+type: Feat
+subtype: Normal
+---
 Source: Bigby Presents - Glory of the Giants
 
 _Prerequisite: 4th Level, [[Strike of the Giants]] (Frost Strike) Feat_

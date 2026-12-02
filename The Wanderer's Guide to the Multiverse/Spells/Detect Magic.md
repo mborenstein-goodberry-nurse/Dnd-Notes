@@ -17,6 +17,8 @@ Subclass:
   - Paladin (Watchers)
   - Rogue (Arcane Trickster)
   - Sorcerer (Divine Soul)
+Ritual: true
+Concentration: true
 aliases:
 ---
 ### [[Detect Magic]]

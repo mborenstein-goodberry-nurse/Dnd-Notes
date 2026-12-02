@@ -1,3 +1,7 @@
+---
+type: Feat
+subtype: Normal
+---
 Source: Bigby Presents - Glory of the Giants
 
 _Prerequisite: Spellcasting Feature or Rune Carver Background_

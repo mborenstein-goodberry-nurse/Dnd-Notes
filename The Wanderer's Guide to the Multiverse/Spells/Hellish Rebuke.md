@@ -6,6 +6,8 @@ Class:
   - Warlock
 Subclass:
   - Paladin (Oathbreaker)
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Hellish Rebuke]]

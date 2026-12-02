@@ -20,6 +20,8 @@ subtype: Exotic
 |5|A ghostly halo crowning your head|
 |6|Rainbows gleaming on your skin|
 
+Source: Mordenkainen Presents: Monsters of the Multiverse
+
 - **Ability Score Increase.** When determining your character’s ability scores, increase one score by 2 and increase a different score by 1, or increase three different scores by 1. You can't raise any of your scores above 20.
 
 - **Creature Type.** You are a Humanoid.
@@ -50,6 +52,8 @@ subtype: Exotic
 **_Aasimar bear within their souls the light of the heavens. They are descended from humans with a touch of the power of Mount Celestia, the divine realm of many lawful good deities. Aasimar are born to serve as champions of the gods, their births hailed as blessed events. They are a people of otherworldly visages, with luminous features that reveal their celestial heritage._**
 
 **_An aasimar, except for one who has turned to evil, has a link to an angelic being. That being – usually a deva – provides guidance to the aasimar, though this connection functions only in dreams. As such, the guidance is not a direct command or a simple spoken word. Instead, the aasimar receives visions, prophecies, and feelings._**
+
+Source: Volo's Guide to Monsters
 
 - **Ability Score Increase.** Your [[Charisma]] score increases by 2.
 

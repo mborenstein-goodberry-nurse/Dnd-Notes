@@ -6,6 +6,8 @@ Class:
   - Bard
   - Warlock
 Subclass:
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Glibness]]

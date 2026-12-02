@@ -7,6 +7,8 @@ Class:
   - Paladin
 Subclass:
   - Sorcerer (Divine Soul)
+Ritual: true
+Concentration: false
 aliases:
 ---
 ### [[Ceremony]]

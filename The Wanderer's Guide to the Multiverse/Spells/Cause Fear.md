@@ -8,6 +8,8 @@ Class:
 Subclass:
   - Fighter (Eldritch Knight)
   - Rogue (Arcane Trickster)
+Ritual: false
+Concentration: true
 aliases:
 ---
 ### [[Cause Fear]]

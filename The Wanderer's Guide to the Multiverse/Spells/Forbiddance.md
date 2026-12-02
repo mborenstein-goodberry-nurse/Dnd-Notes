@@ -6,6 +6,8 @@ Class:
   - Cleric
 Subclass:
   - Sorcerer (Divine Soul)
+Ritual: true
+Concentration: false
 aliases:
 ---
 ### [[Forbiddance]]

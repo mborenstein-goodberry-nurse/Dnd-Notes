@@ -12,6 +12,8 @@ Subclass:
   - Rogue (Arcane Trickster)
   - Sorcerer (Lunar Sorcery)
   - Warlock (Undying)
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Ray of Sickness]]

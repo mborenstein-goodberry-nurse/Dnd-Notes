@@ -5,6 +5,8 @@ School: Enchantment
 Class:
   - Wizard
 Subclass:
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Encode Thoughts]]

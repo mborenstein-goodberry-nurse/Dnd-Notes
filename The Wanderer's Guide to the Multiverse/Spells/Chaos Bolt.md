@@ -5,6 +5,8 @@ School: Evocation
 Class:
   - Sorcerer
 Subclass:
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Chaos Bolt]]

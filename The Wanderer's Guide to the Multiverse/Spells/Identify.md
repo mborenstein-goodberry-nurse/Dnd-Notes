@@ -11,6 +11,8 @@ Subclass:
   - Cleric (Knowledge)
   - Fighter (Eldritch Knight)
   - Rogue (Arcane Trickster)
+Ritual: true
+Concentration: false
 aliases:
 ---
 ### [[Identify]]

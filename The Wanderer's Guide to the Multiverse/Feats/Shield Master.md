@@ -1,3 +1,7 @@
+---
+type: Feat
+subtype: Normal
+---
 Source: Player's Handbook
 
 You use shields not just for protection but also for offense. You gain the following benefits while you are wielding a [[The Wanderer's Guide to the Multiverse/Equipment/Shield]]:

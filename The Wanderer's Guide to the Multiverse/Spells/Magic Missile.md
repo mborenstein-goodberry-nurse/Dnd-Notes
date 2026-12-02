@@ -10,6 +10,8 @@ Subclass:
   - Cleric (Arcana)
   - Fighter (Eldritch Knight)
   - Rogue (Arcane Trickster)
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Magic Missile]]

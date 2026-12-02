@@ -6,6 +6,8 @@ Class:
   - Bard
   - Wizard
 Subclass:
+Ritual: false
+Concentration: true
 aliases:
 ---
 ### [[Otto's Irresistible Dance]]

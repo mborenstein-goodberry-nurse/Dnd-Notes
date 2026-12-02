@@ -6,6 +6,8 @@ Class:
   - Sorcerer
   - Wizard
 Subclass:
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Chain Lightning]]

@@ -8,6 +8,8 @@ Class:
   - Sorcerer
 Subclass:
   - Sorcerer (Divine Soul)
+Ritual: false
+Concentration: false
 aliases:
 ---
 ### [[Fire Storm]]

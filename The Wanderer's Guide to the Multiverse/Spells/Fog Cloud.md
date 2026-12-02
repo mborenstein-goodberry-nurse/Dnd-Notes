@@ -12,6 +12,8 @@ Subclass:
   - Fighter (Eldritch Knight)
   - Rogue (Arcane Trickster)
   - Warlock (Genie - Marid)
+Ritual: false
+Concentration: true
 aliases:
 ---
 ### [[Fog Cloud]]

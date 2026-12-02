@@ -35,6 +35,8 @@ Source: Mordenkainen Presents: Monsters of the Multiverse
 
 _**The serpent creatures known as yuan-ti are all that remains of an ancient, decadent human empire. Ages ago their dark gods taught them profane, cannibalistic rituals to mix their flesh with that of snakes, producing a caste-based society of hybrids in which the most snakelike are the leaders and the most humanlike are spies and agents in foreign lands.**_
 
+Source: Volo's Guide to Monsters
+
 - **Ability Score Increase.** Your [[Charisma]] score increases by 2, and your [[Intelligence]] score increases by 1.
 
 - **Age.** Purebloods mature at the same rate as humans and have lifespans similar in length to theirs.
