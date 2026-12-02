@@ -32,7 +32,11 @@ aliases:
 11. [[z_Documentation/11 - Chronicling a Session|Chronicling a Session]] — capture events, write a chronicle, and update connected records.
 12. [[z_Documentation/12 - Maintaining Your World|Maintaining Your World]] — maintain accurate, interconnected world records.
 13. [[z_Documentation/13 - Recordkeeping Conventions|Recordkeeping Conventions]] — preserve chronology, consistency and knowledge boundaries.
+## Optional Advanced Workflows
 
+14. [[z_Documentation/14 - Working with AI|Working with AI]] — use an AI assistant to organize written notes, draft chronicles, and maintain campaign records.
+15. [[z_Documentation/15 - From Recording to Chronicle|From Recording to Chronicle]] — record, transcribe, and reconstruct sessions through reviewed evidence.
+16. [[z_Documentation/16 - Historical Reconstruction|Historical Reconstruction]] — recover incomplete campaign histories through evidence mapping, chronological reconstruction, and reviewed batches.
 ## Reference and deeper learning
 
 - [[z_Documentation/90 - Reference/Feature Catalog|Feature Catalog]] — technical feature inventory, separate from the user-facing instructions.

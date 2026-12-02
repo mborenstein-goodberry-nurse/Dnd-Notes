@@ -216,5 +216,6 @@ The core user manual and these everyday workflows are enough to maintain a campa
 > [!note] From the archive
 > The perfect chronicle is not the one with the most pages. It is the one that allows the party to remember which dragon they promised not to annoy.
 
+**Next (Optional):** [[z_Documentation/14 - Working with AI|Working with AI]] 
 **Previously:** [[z_Documentation/12 - Maintaining Your World|Maintaining Your World]]  
 **Return:** [[z_Documentation/The Archivist's Handbook|The Archivist's Handbook]]
