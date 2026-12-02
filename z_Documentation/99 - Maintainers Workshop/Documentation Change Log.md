@@ -3,7 +3,7 @@
 **Category:** Maintainer's Workshop  
 **Audience:** Maintainers of the framework and Handbook  
 **Scope:** A lightweight record of documentation changes, outstanding synchronization work and verification  
-**Baseline:** v2 documentation, December 2, 2026; Stage 5 writing complete when this note is imported. Final validation and release remain pending.
+**Baseline:** v2 documentation release prepared December 2, 2026. Static review and recorded-session AI handoff complete; live walkthrough deferred and local branch integration pending.
 
 > [!info] Maintain the instructions alongside the machinery
 > Use this note to record changes that affect how the vault is used, understood or maintained. It is not a campaign journal, a substitute for the [[z_Documentation/99 - Maintainers Workshop/Inventory and Roadmap|Inventory and Roadmap]], or a requirement for ordinary users. The detailed instructions belong in the relevant Handbook chapter or reference, not here.
@@ -105,6 +105,22 @@ The following are selected changes from the v2 documentation effort. They are a 
 
 | Dec 2, 2026 | Post-editorial framework comparison; prominent Back to top footers | Chapters 1–17, Metadata Reference, Plugin Reference, Troubleshooting Reference, Framework Architecture, roadmap and Handbook | Static source and link checks; current plugin configuration not supplied; live walkthrough and AI handoff pending. |
 
+| Dec 2, 2026 | Section-level Back to top navigation | Chapters 1–17 | 133 additional links across major sections; owner accepted the revised navigation. |
+| Dec 2, 2026 | Independent AI handoff (Stage 6.6) | Chapters 13, 17; Metadata Reference; representative templates | Passed for the file-based recorded single-session workflow; see validation record below. |
+| Dec 2, 2026 | v2 documentation release preparation (Stage 6.7) | Handbook, roadmap, change log and Chapter 14 verification status | Prepared for scoped branch integration; new-user walkthrough and current runtime/configuration checks deferred or pending. |
+
+### Independent AI handoff — Stage 6.6 validation record
+
+The owner used a fresh assistant outside the project, with the fictional Brackenwatch Trial fixture (21 initial files), Chapters 13 and 17, Metadata Reference, representative templates, existing records and a short synthetic transcript with supplementary evidence. The assistant completed intake, draft and clarification review, approved journal delivery, worldbuilding review and delivery, link reconciliation, and final scoped closeout. Human approval remained necessary at both write gates. The owner and reviewing assistant provided clarification answers and import baselines, not methodological coaching.
+
+The resulting files contain one new NPC and five modified existing records. Both simulated imports were reconstructed exactly from the five archives; all five passed ZIP integrity checks. The final 22-file package preserved 16 original files byte-for-byte outside the authorized scope. Its SHA-256 fingerprint is `7725be66d7e239eb149daed64f60d5d54c837d9c755da506263156c9bdfbde96`. The final closeout reported 65 scoped wikilink occurrences resolved, eight YAML records parsed, and 28 fenced code blocks preserved (22 from existing notes, six from the NPC template). Journal reconciliation added exactly three links without changing approved narrative. The protected manual reminder and prior session history were retained; private DM information and unsupported magical speculation were excluded from player-facing notes. No corrective overlay was required.
+
+Acceptance: successful end-to-end file-based collaboration for the normal recorded single-session path (Prompts B, D and E). The assistant correctly preserved approval boundaries, source uncertainty, template structure, metadata, manual content, scope and unresolved story questions. It identified the privacy risk of sharing the whole working package containing restricted source evidence.
+
+Minor observations: an unrelated external preview image in the first response (source-only presentation issue); initially incorrect file count, corrected in the next response; lengthy administrative reports; a descriptive qualifier in the Locations card; redundant “Session 2 — Session 2” history labels; and five literal `{path}` placeholders in the final report display. These did not require corrective record changes. The test's later clarification that the earlier bell failure remained unexplained appropriately changed the proposed Mystery status to Partially Answered rather than forcing the operator guide's initial expectation. No substantive Chapter 17 revision was identified by this test.
+
+Limitations: synthetic short session, limited fixture, no original audio, no live Obsidian rendering or plugin execution. Nonempty reciprocal relationship creation, independent historical reconstruction, written-notes-only processing, broader multi-session evidence and cross-platform transfer were not independently exercised. Stage 6.5's new-user walkthrough remains deferred, not passed. Retain the test evidence separately from the reusable documentation; do not distribute restricted sources to players or include the fictional fixture in the release archive.
+
 Keep these entries as the historical baseline rather than silently rewriting their original verification claims. Append a dated update when a pending check is completed or the baseline changes.
 
 ## 6. Deferred design considerations
@@ -131,7 +147,7 @@ Use this checklist at a documentation milestone or a framework release. For a sm
 - [ ] The release or distribution package contains only approved reusable changes, without test or private campaign data.
 - [ ] The Handbook landing page and Inventory and Roadmap describe the actual milestone and validation status.
 
-At the v2 closeout, record the final review and approved release baseline here. For future v3 work, retain the v2 record and start a new milestone section for v3 changes; don't erase the previous baseline simply because a new feature is being developed.
+The December 2 v2 release preparation is recorded above. The assembled documentation archive uses the post-editorial Development snapshot and the subsequent Framework and Navigation and Section Back to Top overlays; confirm the actual local branch commit and installation separately. For future v3 work, retain the v2 record and start a new milestone section for v3 changes; don't erase the previous baseline simply because a new feature is being developed.
 
 **Return:** [[z_Documentation/99 - Maintainers Workshop|Maintainers Workshop]] · [[z_Documentation/The Archivist's Handbook|The Archivist's Handbook]]
 

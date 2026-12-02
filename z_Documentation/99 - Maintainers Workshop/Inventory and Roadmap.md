@@ -111,7 +111,7 @@ All four everyday workflow chapters are written as of December 1, 2026. They sta
 16. [[z_Documentation/16 - Historical Reconstruction|Historical Reconstruction]] — evidence inventories, chronology, batches, clarification and review.
 17. [[z_Documentation/17 - The AI Collaboration Guide|The AI Collaboration Guide]] — portable instructions, reusable prompts, review gates, journal reconciliation and optional Shared Processing Standards.
 
-All four advanced chapters are written as of December 2, 2026. The Stage 4 snapshot was checked for navigation and cross-chapter consistency. Independent AI handoff and live workflow tests remain pending.
+All four advanced chapters are written as of December 2, 2026. The Stage 4 snapshot was checked for navigation and cross-chapter consistency. The independent recorded-session AI handoff passed on December 2, 2026; live workflow tests remain deferred or pending within their stated scopes.
 
 ## Stage 5 — Technical Reference and Maintenance — written
 
@@ -127,8 +127,12 @@ All seven planned reference notes are present in the December 2 Stage 6 document
 
 - Static editorial pass: added collapsible section indexes, normalized numbered chapter headings and Previous/Next/Return navigation, and repaired the Workshop index. Live rendering and user click-through remain pending.
 - Current framework files compared with the prior baseline: all 25 scripts unchanged (normalizing line endings); 7 existing templates revised and 2 added, including the class/subclass patch and rules templates. Reconciled the technical references; current `.obsidian` configuration and runtime remain unverified. All 17 chapter footers have prominent Back to top links.
-- Perform a clean-vault walkthrough and feature audit, then test a fresh assistant with the Handbook and representative evidence.
-- Verify actual framework baseline, links, metadata, and final publication state. Defer theorizing and ordinary long-term follow-up procedures until they have been practiced.
+- Stage 6.1–6.3: editorial synchronization, collapsible indexes and chapter navigation complete; section-level Back to top links accepted by the owner. Broader live navigation checks remain pending.
+- Stage 6.4: static framework review complete against the named Development snapshot. Current plugin configuration, runtime behavior and destination-branch parity are not independently established.
+- Stage 6.5: clean-vault new-user walkthrough explicitly deferred by the owner for lack of time. Retain it as a validation backlog task; do not mark it passed or make it a prerequisite for this documentation-only release.
+- Stage 6.6: independent fresh-assistant handoff passed for the fictional recorded single-session workflow (Chapter 17 Prompts B, D and E). Both simulated imports reproduced exactly. The [[z_Documentation/99 - Maintainers Workshop/Documentation Change Log|Documentation Change Log]] records the scope, findings and remaining limitations.
+- Stage 6.7: v2 documentation release prepared from the post-editorial snapshot plus the two approved navigation/framework documentation overlays. Confirm branch integration locally; the prepared archive is not proof of a commit, push, deployment or runtime test.
+- Preserve the remaining live checks below. Defer theorizing and ordinary long-term follow-up procedures until they have been practiced.
 
 ## Findings requiring review
 
@@ -162,7 +166,10 @@ All seven planned reference notes are present in the December 2 Stage 6 document
 - [x] Write portable AI collaboration guide and agreed refinements (17).
 - [x] Complete technical references and Maintainer's Workshop.
 - [x] Add section indexes and normalize chapter navigation (static editorial pass; live presentation review pending).
-- [ ] Have a new user follow the guides and an unfamiliar assistant follow the AI handoff.
+- [ ] Stage 6.5: Have a new user follow the guides in a disposable campaign (deferred by owner).
+- [x] Stage 6.6: Independent assistant handoff for one recorded session, through journal, worldbuilding, reconciliation and file-based closeout.
+- [ ] Optional broader validation: independent historical reconstruction, handwritten-note processing, nonempty reciprocal relationship creation and cross-platform AI handoff.
+- [ ] Confirm the prepared documentation release is installed in the intended branches without overwriting unrelated content.
 - [ ] If maintaining the original project, confirm Git branch state before integrating framework updates. This is not required for ordinary users.
 
 Return to [[z_Documentation/The Archivist's Handbook|Handbook]].

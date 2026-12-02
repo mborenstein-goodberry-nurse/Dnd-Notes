@@ -4,7 +4,7 @@
 **Audience:** Anyone interested in using an AI assistant to organize written campaign notes  
 **Where to begin:** Your session notes, the appropriate Session Journal, and relevant existing campaign records  
 **Source check:** Stage 3 handbook snapshot, especially Chapters 7 and 10–13 and the Workflow Catalog; November 30 Development Session Journal template.  
-**Verification:** Source-reviewed workflow and illustrative prompts. The example is fictional; independent assistant handoff and live import tests remain pending.
+**Verification:** Source-reviewed workflow and illustrative prompts. A separate independent assistant handoff passed the file-based recorded single-session path in Chapter 17; this chapter’s written-notes-only path and live import behavior have not been independently tested.
 
 > [!tip] On scholarly assistance
 > An assistant that can produce a magnificent account of your adventure in seconds can also produce a magnificent account of an entirely different adventure in seconds. The discerning archivist learns to distinguish the two.
