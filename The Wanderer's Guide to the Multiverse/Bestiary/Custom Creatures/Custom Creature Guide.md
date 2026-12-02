@@ -2,6 +2,8 @@
 
 Use this guide to create reusable creature definitions for the Wanderer's Guide. Keep named individuals, encounter histories, secret lore, and campaign-only modifications in their appropriate campaign or world records. A portable homebrew creature type can belong here; a unique campaign version should not replace a general entry.
 
+The core vault includes creatures supporting existing Guide references. Add additional creature notes in an active campaign vault when needed, without putting encounter history in the reusable reference. The built-in Fantasy Statblocks library can be used without creating a note for every creature.
+
 ## Note layout
 
 Use the creature title and optional artwork, then a concise description covering appearance, behavior, and notable abilities. Place the statblock directly below the description, followed by a short italic source/context line in a Markdown blockquote (`>`). Avoid repeating AC, HP, CR, speed, and other statistics already displayed in the statblock. Do not add separate Description, Abilities and Behavior, or Adventurer’s Notes headings. Include useful general rules links in the description; keep detailed mechanics in the statblock.

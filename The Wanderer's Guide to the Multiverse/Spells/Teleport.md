@@ -15,12 +15,12 @@ aliases:
 
 Source: Player's Handbook
 
-*7th-level [[Conjuration]]
+*7th-level [[Conjuration]]*
 
 **Casting Time**: 1 action
-Range: 10 feet
-Components: V
-Duration: Instantaneous
+**Range**: 10 feet
+**Components**: V
+**Duration**: Instantaneous
 
 This spell instantly transports you and up to **eight willing creatures** of your choice that you can see within range, or a single object that you can see within range, to a destination you select. If you target an object, it must be able to fit entirely inside a **10-foot cube**, and it can’t be held or carried by an unwilling creature.
 
