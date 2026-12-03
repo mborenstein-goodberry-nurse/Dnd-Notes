@@ -5,7 +5,7 @@ date: 04-20-2026
 campaign: Sands of Desolation
 world: Astodan
 summary: Former player-controlled tiefling; an imp/sidekick transformation marks his departure from active play.
-status: Retired
+status: Player Departed
 aliases: []
 tags: []
 attitude: Unknown
