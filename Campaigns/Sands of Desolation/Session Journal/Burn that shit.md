@@ -10,7 +10,7 @@ fc-date:
   month: 0
   day: 0
 fc-category: Sessions
-summary: "Kona incites the mob outside Mechanical Wonders, and Thrax disperses the riot with a roar Diane recognizes from the destruction of her home. The company is banned from the guild, lays Noisy Owlbear to rest, receives an invitation from Kharnet and travels north to the upper town."
+summary: "Kona incites the mob outside Mechanical Wonders, and Thrax disperses the riot with a roar Diane recognizes from the destruction of her home. The company is banned from the guild, lays Noisy Owlbear to rest, receives an invitation from Karnet and travels north to the upper town."
 tags: []
 gameDate: Unknown (historical date not verified)
 ---
@@ -46,7 +46,7 @@ gameDate: Unknown (historical date not verified)
 > > > > [!todo|green no-title no-icon]
 > > > > ### People & Encounters
 > > > > - [[Worlds/Astodan/People/Thrax|Thrax]]
-> > > > - Kharnet
+> > > > - Karnet
 > > > > - Kyle <span class="new-tag">new</span> (vision; spelling provisional)
 > > > > - Kris <span class="new-tag">new</span> (vision; spelling provisional)
 > > >
@@ -70,7 +70,7 @@ gameDate: Unknown (historical date not verified)
 > > - [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] experiences a surge that inflicts psychic damage through insults. The party burns [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]] in a grave with peyote, without his axe. Several party members experience Wild Magic effects.
 > > ---
 > > **An invitation north**
-> > - As the party heads toward Diane’s home in the [[Campaigns/Sands of Desolation/Other/Aceso Aid|cart]], Kharnet approaches and invites them to a royal ball. [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] seeks guidance from her god. The group rests on the road and reaches the upper town.
+> > - As the party heads toward Diane’s home in the [[Campaigns/Sands of Desolation/Other/Aceso Aid|cart]], Karnet approaches and invites them to a royal ball. [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] seeks guidance from her god. The group rests on the road and reaches the upper town.
 >
 > > [!footer]
 > > **Previous Session:** [[Campaigns/Sands of Desolation/Session Journal/Duality of Mason|Duality of Mason]]
@@ -95,7 +95,7 @@ Thornwick calls Thrax sinister. Thrax says he sides with the winning side, claim
 
 - Nocturne glows like the sun.
 - [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] gains some awareness of the future but cannot tell it to others, according to the notes.
-- Kona experiences a vision or memory involving a performance associated with a name resembling Greymond, and the names Kris <span class="new-tag">new</span> and Kyle <span class="new-tag">new</span>. The notes associate Kyle with the Heralds of Draconia <span class="new-tag">new</span>; the precise content and chronology of the vision are unclear.
+- Kona experiences a vision or memory involving a performance associated with a name provisionally read as Greymont, and the names Kris <span class="new-tag">new</span> and Kyle <span class="new-tag">new</span>. The notes associate Kyle with the Heralds of Draconia <span class="new-tag">new</span>; the precise content and chronology of the vision are unclear.
 - [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] gains control of a duplicate of herself.
 - [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] disappears and reappears.
 - [[Campaigns/Sands of Desolation/Other/Soren|Soren]] becomes unable to lie.
@@ -105,7 +105,7 @@ The durations and persistence of these effects are not recorded.
 
 ### The invitation
 
-The company sets out toward Diane’s home in the [[Campaigns/Sands of Desolation/Other/Aceso Aid|cart]]. [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] and [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] discuss their concerns about [[Worlds/Astodan/People/Thrax|Thrax]]. Kharnet approaches and speaks with the party, inviting them to a ball at the main kingdom for a royal unveiling of a name provisionally read as Beladramas <span class="new-tag">new</span>. The notes also indicate that Threeman is to perform at the ball, though the exact meaning is unclear. Diane asks her god for guidance. The group rests while traveling north, reaching the upper town as the session ends.
+The company sets out toward Diane’s home in the [[Campaigns/Sands of Desolation/Other/Aceso Aid|cart]]. [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] and [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] discuss their concerns about [[Worlds/Astodan/People/Thrax|Thrax]]. Karnet approaches and speaks with the party, inviting them to a ball at the main kingdom for a royal unveiling of a name provisionally read as Beladramas <span class="new-tag">new</span>. The notes also indicate that Threeman is to perform at the ball, though the exact meaning is unclear. Diane asks her god for guidance. The group rests while traveling north, reaching the upper town as the session ends.
 
 ## ✧ Questions & Mysteries
 
@@ -113,11 +113,15 @@ The company sets out toward Diane’s home in the [[Campaigns/Sands of Desolatio
 - What determines worthiness for Thornwick’s axe?
 - What does Thrax know about [[Campaigns/Sands of Desolation/Mysteries/Where Is Thornwick's Son|Thornwick’s missing son]], and who holds him?
 - What did Kona’s vision reveal about Kris, Kyle and the Heralds of Draconia?
-- What is the purpose of Kharnet’s invitation and the royal unveiling?
+- What is the purpose of Karnet’s invitation and the royal unveiling?
 
 > [!warning]- ✧ OOC Reconstruction Provenance
 > **Chronology:** August 1, 2025, legacy Session 42 → canonical Session 38. IMG_8058 is dated July 25 and belongs to Session 37, despite being adjacent to this session’s photographs. IMG_8059–8061 are dated August 1 and provide the narrative. The original journal is an empty template. Retain its title verbatim.
 >
 > **Uncertainties:** Order’s Demand is recorded literally; its use does not establish Kona’s class. Nocturne’s character note does not exist yet. The theft reference looks like “Hally” (possibly a player name); avoid assigning it to a character without confirmation. The vision names, organization name and Beladramas reading are tentative; no assumed association with existing House Greymont. The starred centaur/table remarks and spy heading are not evidence of a confirmed spy identity or action. The axe’s ownership, temporary removal/return mechanism, exact effect durations and nature of the upper town are unverified. No level or worldbuilding metadata modified.
+>
+> **Player review (December 3, 2026):** Player tentatively recalls Diane realizing Thrax was responsible for burning her home; whether she shared this is unknown. The axe and exact information about Thornwick’s son remain unresolved. Player confirms the peyote cremation and accompanying Wild Magic effects by recollection; prefers Greymont as the spelling (still provisional). Karnet and the royal unveiling require Wiley’s clarification. Under the 2014-era 5e rules, Order’s Demand is the Order Domain Cleric’s 2nd-level Channel Divinity feature (Tasha’s Cauldron of Everything, p. 32); if accurately recorded and not homebrew, it supports at least two Cleric levels. Bard/Eloquence recollection remains unverified; possible multiclass. No class or subclass assigned.
+>
+> **Later evidence:** [[Reconstruction/Phase 3/SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|Arcana Unleashed supplemental evidence]]. Karnet is the confirmed spelling; other historical questions remain open.
 >
 > **Review:** [[Reconstruction/Phase 3/SOD_Phase3_Batch12_Session38_Initial_Review|Session 38 initial review]].

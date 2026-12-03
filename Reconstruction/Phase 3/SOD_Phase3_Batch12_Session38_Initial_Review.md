@@ -22,3 +22,14 @@
 ## Deferred worldbuilding
 
 Mechanical Wonders ban; Thrax/Diane recognition and knowledge boundaries; Thornwick axe and missing son mystery; Owlbear burial and peyote; Kona’s vision and Kharnet invitation; Nocturne profile pending earlier introduction verification. Maintain provisional level 13 unless new milestone evidence establishes otherwise.
+
+## Player review (December 3, 2026)
+
+- Diane: player tentatively recalls she realized Thrax was responsible; disclosure to others unknown. Keep journal at recognition of roar, with retrospective qualification in OOC.
+- Axe: no further recollection. Thornwick’s son and Kharnet/ball: ask Wiley.
+- Owlbear: peyote cremation and Wild Magic effects supported by player recollection. Greymont preferred spelling, still provisional. No linkage to House Greymont inferred.
+- Kona: Order’s Demand is the Order Domain Cleric’s level 2 Channel Divinity under 2014-era rules (Tasha’s Cauldron of Everything, p. 32). Possible Cleric or multiclass, not a confirmed class; verify with Zach. No additional attendance information.
+
+## Supplemental clarification
+
+[[Reconstruction/Phase 3/SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|Arcana Unleashed supplemental evidence]] supersedes earlier provisional spelling: Karnet. Other outstanding questions remain open.

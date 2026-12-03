@@ -47,7 +47,7 @@ gameDate: Unknown (historical date not verified)
 > > > > [!todo|green no-title no-icon]
 > > > > ### People & Encounters
 > > > > - [[Worlds/Astodan/People/Thrax|Thrax]]
-> > > > - Kharnet <span class="new-tag">new</span> (mentioned)
+> > > > - Karnet <span class="new-tag">new</span> (mentioned)
 > > > > - Gork <span class="new-tag">new</span>
 > > > > - Arnald <span class="new-tag">new</span>
 > > >
@@ -81,7 +81,7 @@ gameDate: Unknown (historical date not verified)
 
 The company awakens at the [[Worlds/Astodan/Organizations/Mechanical Wonders|Mechanical Wonders]] guild hall, described as a smaller guild belonging to [[Worlds/Astodan/People/Thrax|Thrax]]. Thrax is described as a black dragonborn with purple eyes. [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] speaks with him about runecraft, which is described as a long-forgotten dwarven practice. [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] and Thrax converse in Draconic, excluding Weary from the conversation.
 
-Thrax asks the company to retrieve a basin or container. The notes identify his patron as Kharnet <span class="new-tag">new</span>, though the spelling and nature of this relationship remain unverified. Weary examines the room and finds that the guild hall incorporates magic-dampening materials.
+Thrax asks the company to retrieve a basin or container. The notes identify his patron as Karnet <span class="new-tag">new</span>, though the spelling and nature of this relationship remain unverified. Weary examines the room and finds that the guild hall incorporates magic-dampening materials.
 
 ### The industrial center
 
@@ -106,13 +106,15 @@ After discussing the town, the group remains near the tavern. Kona slips out int
 ## ✧ Questions & Mysteries
 
 - What is the significance of the long-forgotten dwarven runecraft?
-- Who is Kharnet, and what is the nature of Thrax’s relationship with this patron?
+- Who is Karnet, and what is the nature of Thrax’s relationship with this patron?
 - Why does Thrax require the necromancy-associated alloy, and what is its intended purpose?
 - What happened to Kona’s missing brother or brothers, and is the Mechanical Wonders guild involved?
 
 > [!warning]- ✧ OOC Reconstruction Provenance
 > **Chronology:** July 25, 2025, matches the original journal and three handwritten pages. Legacy Session 41 becomes provisional Session 37 following Batch 11’s chronology. The second page is headed “Party Back Together” and shares the same date; retain the original journal title.
 >
-> **Sources:** IMG_8056.HEIC, IMG_8057.HEIC and IMG_8058.HEIC, under Reconstruction/Sources/Zach’s notes. The original journal is an unfilled template. Starred table remarks concerning the session title are omitted from the in-character account. Kona Threeman is player-confirmed; Kharnet, Gork and Arnald spellings remain provisional. The third page is dated July 25 and explicitly marks the session end; its starred Order’s Demand line is not treated as a completed action here, since the August 1 page records that action. The reference to Arthur remembering a name (possibly “Beledrama”) is unclear. The notes describe missing brothers in the public encounter and a brother’s disappearance as the motivation for the guild investigation; the exact number and relationship are unverified. The initial basin/container and delivered alloy are recorded in sequence without assuming their precise relationship. The spell name Vortex Warp is inferred from “vortex warps.” The body/rumors line is ambiguous. Player review: Zach’s replacement PC Kona is a French-accented, frequently smoking kobold; Bard likely, College of Eloquence possible but not confirmed. Arthur and Thornwick’s return supported; Isabelle, Jonks and Nocturne attendance unknown. Player recalls Kona likely inspired the riot over living conditions. Kharnet is familiar and becomes relevant later (OOC only). Ozzy became attached to Gork; timing/context unknown. Other questions remain open. No party status, level, quest, relationship or other worldbuilding metadata has been changed.
+> **Sources:** IMG_8056.HEIC, IMG_8057.HEIC and IMG_8058.HEIC, under Reconstruction/Sources/Zach’s notes. The original journal is an unfilled template. Starred table remarks concerning the session title are omitted from the in-character account. Kona Threeman is player-confirmed; Karnet spelling is player-confirmed by later evidence; Gork and Arnald spellings remain provisional. The third page is dated July 25 and explicitly marks the session end; its starred Order’s Demand line is not treated as a completed action here, since the August 1 page records that action. The reference to Arthur remembering a name (possibly “Beledrama”) is unclear. The notes describe missing brothers in the public encounter and a brother’s disappearance as the motivation for the guild investigation; the exact number and relationship are unverified. The initial basin/container and delivered alloy are recorded in sequence without assuming their precise relationship. The spell name Vortex Warp is inferred from “vortex warps.” The body/rumors line is ambiguous. Player review: Zach’s replacement PC Kona is a French-accented, frequently smoking kobold; Initial recollection suggests Bard, possibly College of Eloquence; Session 38’s recorded Order’s Demand also supports possible Order Domain Cleric levels. Class/subclass remain unverified pending Zach. Arthur and Thornwick’s return supported; Isabelle, Jonks and Nocturne attendance unknown. Player recalls Kona likely inspired the riot over living conditions. Karnet is familiar and becomes relevant later (OOC only). Ozzy became attached to Gork; timing/context unknown. Other questions remain open. No party status, level, quest, relationship or other worldbuilding metadata has been changed.
+>
+> **Later evidence:** [[Reconstruction/Phase 3/SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|Arcana Unleashed supplemental evidence]]. Karnet is the confirmed spelling; other historical questions remain open.
 >
 > **Review:** [[Reconstruction/Phase 3/SOD_Phase3_Batch12_Session37_Initial_Review|Session 37 initial review]].

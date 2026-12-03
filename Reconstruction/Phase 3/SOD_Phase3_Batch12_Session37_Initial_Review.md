@@ -32,3 +32,11 @@
 ## Supplemental page and player review (December 1, 2026)
 
 IMG_8058 is dated July 25 and explicitly marks the end of Session 37. Party discusses town; Arthur remembers an unclear name (possibly Beledrama); Kona slips into riots around the guild, guards hold back rioters with pikes. Starred Order’s Demand note may be an intended action; August 1 page records it as performed. Added the documented late scene without duplicating the charge. Player confirms Kona’s name, Zach as player, kobold race and return of Arthur/Thornwick; see consolidated clarification ledger for remaining uncertainty.
+
+## December 3 follow-up
+
+Session 38 records Order’s Demand, supporting possible Order Domain Cleric levels under standard 5e rules. Prior Bard/Eloquence recollection is not a confirmed class. Session 40 documents a brother named Kris; whether he is the brother from Session 37 remains open.
+
+## Supplemental clarification
+
+[[Reconstruction/Phase 3/SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|Arcana Unleashed supplemental evidence]] supersedes earlier provisional spelling: Karnet. Other outstanding questions remain open.
