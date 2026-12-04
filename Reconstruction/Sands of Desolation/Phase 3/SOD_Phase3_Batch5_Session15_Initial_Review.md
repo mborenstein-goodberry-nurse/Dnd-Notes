@@ -9,7 +9,7 @@
 | Source | Scope / what it supports |
 |---|---|
 | `Campaigns/Sands of Desolation/Session Journal/The Session of Surge.md` | Original summary of wheelbarrow, Joey reunion, stolen Brutalizers necklace, gill surge, tread-shop exchange, court, dog name, repeated surges, and clean-slate ending |
-| `Reconstruction/Sources/Zach’s notes/IMG_8025.heic` | Independent dated handwriting matching nearly all the original journal's major beats; photo visually inspected |
+| `Reconstruction/Sands of Desolation/Sources/Zach’s notes/IMG_8025.heic` | Independent dated handwriting matching nearly all the original journal's major beats; photo visually inspected |
 | `Session 15 - Recording 1` (`.txt`, `.srt`) | Session 14 recap, start of Session 15, wheelbarrow/market split, Joey encounter and theft, Wastes preparation, fountain survival scene and Wild Magic changes; no complete recording of final tread sale |
 | `Session 15 - Recording 2` (`.txt`, `.srt`) | Court arrival, Grayson and Creed departure, Amorpha dream recognition, Spore's name, Thornwick's ally-contact surge |
 | `Session 15 - Recording 3` (`.txt`, `.srt`) | Weary's private true-sight observation of Graves, peyote-related surges, duplicate Owlbear, turtle and fire aura, further effects and session-close discussion |

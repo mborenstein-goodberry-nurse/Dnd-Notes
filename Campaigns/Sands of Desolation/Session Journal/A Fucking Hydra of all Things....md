@@ -119,7 +119,7 @@ The card effects above are rules context, confirmed as the applicable ruleset by
 - **Weary’s keep:** Where is it, and when will he claim it?
 
 > [!warning]- ✧ OOC Reconstruction Provenance - Source Limits
-> **Primary evidence:** Zach's handwritten pages `Reconstruction/Sources/Zach’s notes/IMG_8042.HEIC` and `IMG_8043.HEIC`, both dated 5/9. The Phase 2 master crosswalk assigns both to Session 30 and lists no matching recording. The legacy journal supplies the year 2025; both sources agree on May 9.
+> **Primary evidence:** Zach's handwritten pages `Reconstruction/Sands of Desolation/Sources/Zach’s notes/IMG_8042.HEIC` and `IMG_8043.HEIC`, both dated 5/9. The Phase 2 master crosswalk assigns both to Session 30 and lists no matching recording. The legacy journal supplies the year 2025; both sources agree on May 9.
 >
 > **Party roster:** Only Weary, Noisy Owlbear, Jonks, Mirage, Jingles and Nocturne are explicitly named in these pages. Player review (November 27, 2026) confirms Diane attended. Wiley confirms Isabelle also attended. Nocturne Stormclaw is the provisional spelling already used in Session 27; Zach's handwritten surname differs or is difficult to read. He remains journal-only by prior player preference. No character status changes are implied by omission from the roster.
 >

@@ -2,7 +2,7 @@
 
 > **Status:** Historical content reviewed through the end of Session 3 (including Session 0 and interlude 2.5). **Ready for commit on `SOD-Migration`** following the player's final SourceTree check; this note does **not** assert that a commit or merge to Production has already happened. Review completed November 5, 2026.
 >
-> **Read this for the final state.** [[Reconstruction/Phase 3/SOD_Phase3_Batch1_Change_Review|Batch 1 Change Review]] documents the **initial reconstruction package**, not the numerous subsequent review corrections. This closeout supersedes its proposed metadata and unresolved initial-review questions where they differ.
+> **Read this for the final state.** [[SOD_Phase3_Batch1_Change_Review|Batch 1 Change Review]] documents the **initial reconstruction package**, not the numerous subsequent review corrections. This closeout supersedes its proposed metadata and unresolved initial-review questions where they differ.
 
 ## Reconstructed timeline and source boundaries
 
@@ -16,7 +16,7 @@
 
 **Recording mapping:** B01 = Session 2 (with Session 1 recap); B02 + B03 = Session 3. Session 1 and Session 2.5 have no independently identified live recording. B01 November 4, 2026 transcription is the primary text; October 20/28 transcriptions are alternate interpretations of the *same* recording. The B batch's original ordinal identifiers remain unchanged.
 
-**Other preserved sources:** [[Reconstruction/Phase 2/SOD_Phase_2_Master_Session_Evidence_Crosswalk|Phase 2 Master Crosswalk]], [[Reconstruction/Phase 2/SOD_Phase_2_Batch_B_Recording_Evidence_Ledger|Batch B Recording Ledger]], [[Reconstruction/Phase 2/SOD_Phase_2_Zach_Notes_Evidence_Index|Zach Notes Evidence Index]], and the original Google Docs PDF in `Reconstruction/Sources`. The Phase 2 documents are historical evidence snapshots. Their old **2026** Session 2.5 date describes an earlier *unfixed* journal state and is superseded by the tentative correction above; do not alter the original source or pretend this date was independently verified.
+**Other preserved sources:** [[SOD_Phase_2_Master_Session_Evidence_Crosswalk|Phase 2 Master Crosswalk]], [[SOD_Phase_2_Batch_B_Recording_Evidence_Ledger|Batch B Recording Ledger]], [[SOD_Phase_2_Zach_Notes_Evidence_Index|Zach Notes Evidence Index]], and the original Google Docs PDF in `Reconstruction/Sands of Desolation/Sources`. The Phase 2 documents are historical evidence snapshots. Their old **2026** Session 2.5 date describes an earlier *unfixed* journal state and is superseded by the tentative correction above; do not alter the original source or pretend this date was independently verified.
 
 ## Important decisions reached during review
 

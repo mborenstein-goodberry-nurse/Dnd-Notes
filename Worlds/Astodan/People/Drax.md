@@ -312,4 +312,4 @@ if (mysteries.length) {
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
 
 > [!warning]- ✧ Disputed historical portrait
-> The notes name Drax, but a later lore-contributor follow-up tentatively favors Thrax. [[Worlds/Astodan/Organizations/Arcana Unleashed|Arcana Unleashed]] membership and the identity of the corresponding portrait remain unresolved. See [[Reconstruction/Phase 3/SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|source review]].
+> The notes name Drax, but a later lore-contributor follow-up tentatively favors Thrax. [[Worlds/Astodan/Organizations/Arcana Unleashed|Arcana Unleashed]] membership and the identity of the corresponding portrait remain unresolved. See [[SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|source review]].

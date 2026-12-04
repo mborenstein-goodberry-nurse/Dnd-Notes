@@ -27,7 +27,7 @@
 
 ## Final QA and handoff
 
-See [[Reconstruction/Phase 3/SOD_Phase3_Batch9_Final_Checks_Audit|Batch 9 Final Checks Audit]] for verification details. The two-note final correction was prepared from the actual user's Final Checks ZIP rather than from an older patch version. After correction, every scoped relation target and intended inverse exists, all checked content links resolve against the combined vault inventory, all five dashboard cards render structurally in each journal, and scene-linking rules are applied.
+See [[SOD_Phase3_Batch9_Final_Checks_Audit|Batch 9 Final Checks Audit]] for verification details. The two-note final correction was prepared from the actual user's Final Checks ZIP rather than from an older patch version. After correction, every scoped relation target and intended inverse exists, all checked content links resolve against the combined vault inventory, all five dashboard cards render structurally in each journal, and scene-linking rules are applied.
 
 ### Outstanding questions for Wiley or later evidence
 

@@ -10,7 +10,7 @@
 - Session 23: original sparse journal, supported retrospectively by the opening DM recap from March 28; no direct Session 23 recording. A journal year typo was corrected to **March 14, 2025**, with player confirmation.
 - Session 24: C05 and C06 March 28 TXT/SRT recordings. Journal reconstructed as *A Soul of Light*; no original full Session 24 journal existed. Recording cuts off mid-stealth before a confirmed arrival at the descent structure.
 - Historical source custody is external to this final record: Phase 2 ledgers, the Master Session Evidence Crosswalk, and Zach's original photos remain preserved under `Reconstruction/`. Raw recording transcripts were separately supplied for this reconstruction and do not need to be duplicated here.
-- The Five Creators' divine-lore interview is indexed in [[Reconstruction/Phase 3/SOD_Divine_Lore_Source_2026-11-18|Divine Lore Source]] and stays out of unearned in-character knowledge.
+- The Five Creators' divine-lore interview is indexed in [[SOD_Divine_Lore_Source_2026-11-18|Divine Lore Source]] and stays out of unearned in-character knowledge.
 
 ## Reviewed outcomes
 
@@ -24,7 +24,7 @@
 
 ## Quality assurance
 
-See [[Reconstruction/Phase 3/SOD_Phase3_Batch8_Final_Checks_Audit|Batch 8 Final Checks Audit]] for detailed results.
+See [[SOD_Phase3_Batch8_Final_Checks_Audit|Batch 8 Final Checks Audit]] for detailed results.
 
 - Sessions 22–24 preserve the working Session 21 dashboard structure: two two-column callout grids, five cards, collapsed scenes and footer.
 - **Party-linking standard:** link first substantial mention in a scene, link again when separated by more than one paragraph, and always link a significant action/revelation. Avoid repeatedly linking every name in a single paragraph. Applied across all three sessions in the final patch, with 54 additional links in total (33 + 12 + 9).
