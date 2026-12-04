@@ -16,14 +16,14 @@ Worldbuilding overlay prepared for review. Carry open questions forward; do not 
 
 ## Arcana Unleashed — supplemental clarification
 
-[[Reconstruction/Phase 3/SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|Arcana Unleashed supplemental evidence]] records the four corroborated members (Graves Hellborne, Godric Griffith, Zayn Elrash, Karnet) and disputed fifth (Drax/Thrax), portrait inventory, and later OOC lore. Charles I, Drax/Thrax, group history, and historical knowledge boundaries remain open. Surname Elrash confirmed; later soul-split hints deferred.
+[[SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|Arcana Unleashed supplemental evidence]] records the four corroborated members (Graves Hellborne, Godric Griffith, Zayn Elrash, Karnet) and disputed fifth (Drax/Thrax), portrait inventory, and later OOC lore. Charles I, Drax/Thrax, group history, and historical knowledge boundaries remain open. Surname Elrash confirmed; later soul-split hints deferred.
 
 ## Session 42 supplemental player review
 
 - Fragmentation of Sirvana is a working term. New Phyrexia, Arbiters of Reason, Sun Home, Insurgence, The Dominion and Templars of Fate were former constituents; likely reunification objectives. Pirate Kingdom possible exception conflicts with existing New Phyrexia alias; clarify. Subsequent player clarification identifies Insurgence with Resurgence (canonical name); retain original source spelling for provenance.
 - Anuberath (likely correction of Enuberath) is eldest brother of Skeletor and Asriel. Lore contributor calls him “wise and can be reasoned with”. Sorcerer Kingdom likely their kingdom; possible participation in Equalizer War and connection to Infinite Mausoleum are retrospective interpretations, not confirmed history. Potential antagonist is theory only.
 - No definitive answer for Kris’s nine years, capture timing, Weary’s expulsion, covert activity or direction to Goldsmare. Zach/Wiley questions remain open.
-- No new level milestone. No future OOC information backdated. See [[Reconstruction/Deferred Evidence Ledger|Deferred Evidence Ledger]].
+- No new level milestone. No future OOC information backdated. See [[Deferred Evidence Ledger|Deferred Evidence Ledger]].
 
 ## Geographical follow-up
 

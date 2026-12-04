@@ -1,6 +1,6 @@
 # Sands of Desolation — Phase 3 / Batch 11 Final Closeout
 
-**Scope:** Session 33 The Mausoleum’s Final Test (probable June 12, legacy 35), Session 34 A Whole Thang (legacy 37), Session 35 Into Sirvana (legacy 39), Session 36 Death of a Wanderer (legacy 40). All four journals and worldbuilding player-reviewed. Final static QA: November 30, 2026. See [[Reconstruction/Phase 3/SOD_Phase3_Batch11_Final_Checks_Audit|final audit]] and [[Reconstruction/Phase 3/SOD_Phase3_Batch11_Clarification_Ledger|clarification ledger]].
+**Scope:** Session 33 The Mausoleum’s Final Test (probable June 12, legacy 35), Session 34 A Whole Thang (legacy 37), Session 35 Into Sirvana (legacy 39), Session 36 Death of a Wanderer (legacy 40). All four journals and worldbuilding player-reviewed. Final static QA: November 30, 2026. See [[SOD_Phase3_Batch11_Final_Checks_Audit|final audit]] and [[SOD_Phase3_Batch11_Clarification_Ledger|clarification ledger]].
 
 ## Results
 
@@ -21,7 +21,7 @@
 | 41 | 46 | August 29, 2025 | Confirmed played; missing journal (next batch candidate) |
 | 42 | 47 | September 5, 2025 | We Invent Consent; IMG_8063/8065 (next batch candidate) |
 
-July 3 and August 8 exclusions confirmed through planning chat. June 12 remains probable, not verified; retain provisional numbering. Six known exclusions through legacy 92 including two one-shots; later numbering mapped in [[Reconstruction/Phase 2/SOD_Phase_2_Master_Session_Evidence_Crosswalk|evidence crosswalk]], not globally applied. Start Batch 12 at canonical 37 using fresh SOD-Migration snapshot.
+July 3 and August 8 exclusions confirmed through planning chat. June 12 remains probable, not verified; retain provisional numbering. Six known exclusions through legacy 92 including two one-shots; later numbering mapped in [[SOD_Phase_2_Master_Session_Evidence_Crosswalk|evidence crosswalk]], not globally applied. Start Batch 12 at canonical 37 using fresh SOD-Migration snapshot.
 
 ## Non-blocking follow-ups
 

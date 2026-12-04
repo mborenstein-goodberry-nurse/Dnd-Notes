@@ -90,14 +90,14 @@ A practical local organization (adapt to the available material):
 
 ```text
 Reconstruction/
-  Sources/                     # permitted historical sources; private if necessary
-    Session Transcripts/
-      <Campaign>/
+  <Campaign>/
+    Sources/                   # permitted historical sources; private if necessary
+      Session Transcripts/
         <Original source batch>/
-    Legacy Notes/
-    Photographs/
-  Phase 2/                     # evidence inventories and crosswalk
-  Phase 3/                     # session reviews, decisions and closeouts
+      Legacy Notes/
+      Photographs/
+    Phase 2/                   # evidence inventories and crosswalk
+    Phase 3/                   # session reviews, decisions and closeouts
 ```
 
 These are ordinary folders and Markdown records, not required framework note types. The phase names reflect the original project's organization: preparation and preservation first, evidence mapping second, reconstruction third. A smaller project may use one folder and a single ledger instead. Keep private media outside the shareable vault where appropriate. The campaign-neutral handbook does not include the original project's private evidence.

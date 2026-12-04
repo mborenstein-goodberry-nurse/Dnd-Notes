@@ -2,7 +2,7 @@
 
 - Original: legacy 41, Duality of Mason, July 25, 2025; empty session template.
 - Proposed canonical session: 37 (provisional numbering retained from Batch 11).
-- Direct sources: `Reconstruction/Sources/Zach’s notes/IMG_8056.HEIC` and `IMG_8057.HEIC`. Both are dated July 25, 2025; second is headed “Party Back Together.”
+- Direct sources: `Reconstruction/Sands of Desolation/Sources/Zach’s notes/IMG_8056.HEIC` and `IMG_8057.HEIC`. Both are dated July 25, 2025; second is headed “Party Back Together.”
 - Scope: journal and this review only. Fresh Batch 12 snapshot is the baseline; no party/world metadata changes.
 
 ## Evidence and decisions
@@ -39,4 +39,4 @@ Session 38 records Order’s Demand, supporting possible Order Domain Cleric lev
 
 ## Supplemental clarification
 
-[[Reconstruction/Phase 3/SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|Arcana Unleashed supplemental evidence]] supersedes earlier provisional spelling: Karnet. Other outstanding questions remain open.
+[[SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|Arcana Unleashed supplemental evidence]] supersedes earlier provisional spelling: Karnet. Other outstanding questions remain open.

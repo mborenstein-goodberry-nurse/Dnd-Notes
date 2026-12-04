@@ -32,4 +32,4 @@ Mechanical Wonders ban; Thrax/Diane recognition and knowledge boundaries; Thornw
 
 ## Supplemental clarification
 
-[[Reconstruction/Phase 3/SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|Arcana Unleashed supplemental evidence]] supersedes earlier provisional spelling: Karnet. Other outstanding questions remain open.
+[[SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|Arcana Unleashed supplemental evidence]] supersedes earlier provisional spelling: Karnet. Other outstanding questions remain open.

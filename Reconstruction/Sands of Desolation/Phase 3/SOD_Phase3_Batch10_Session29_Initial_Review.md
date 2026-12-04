@@ -6,7 +6,7 @@
 
 ## Evidence inspected
 
-1. Primary: `Reconstruction/Sources/Zach's notes/IMG_8041.HEIC` (in vault, the source folder uses a curly apostrophe). The 5/2 page headed "infini dungeon explorers" is the only identified direct account of Session 29.
+1. Primary: `Reconstruction/Sands of Desolation/Sources/Zach’s notes/IMG_8041.HEIC` (in vault, the source folder uses a curly apostrophe). The 5/2 page headed "infini dungeon explorers" is the only identified direct account of Session 29.
 2. Prior continuity: the corrected Session 28 journal, `To the Infinidungeon!.md`, and its supporting Zach page `IMG_8040.HEIC`.
 3. Follow-on boundary: first May 9 page, `IMG_8042.HEIC`. Read only to verify that the hydra combat and hostile Owlbear counterpart continue; events exclusive to Session 30 have not been imported into Session 29.
 4. Existing player character notes for Grayson, Jingles and Mirage, and the Infinite Mausoleum note for existing status and link targets.

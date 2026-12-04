@@ -1,6 +1,6 @@
 # Batch 10 — Clarification ledger (restricted retrospective evidence)
 
-Sources: Zach IMG_8041–8050; player review and Wiley’s Discord replies November 27, 2026; voice interviews with Wiley and Emily `2026-11-27 22-35-03` and `2026-11-27 23-05-18` (TXT/SRT supplied separately). The original voice transcripts are retained under `Reconstruction/Sources/DM Clarifications/` with unchanged filenames. The interviews contain unrelated conversation and later knowledge; keep them private and consult only relevant portions. Do not treat this ledger as character knowledge.
+Sources: Zach IMG_8041–8050; player review and Wiley’s Discord replies November 27, 2026; voice interviews with Wiley and Emily `2026-11-27 22-35-03` and `2026-11-27 23-05-18` (TXT/SRT supplied separately). The original voice transcripts are retained under `Reconstruction/Sands of Desolation/Sources/DM Clarifications/` with unchanged filenames. The interviews contain unrelated conversation and later knowledge; keep them private and consult only relevant portions. Do not treat this ledger as character knowledge.
 
 ## Session 29
 - Wiley confirmed Noisy Owlbear changed the orb and landscape/dungeon selection. Zach’s second Grayson attribution is probably Owlbear but not confirmed independently. The boundary with Session 28 remains uncertain.

@@ -403,4 +403,4 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 > ![[z_Assets/Sands of Desolation/Diane and Weary.jpg|360]]
 
 > [!note]- OOC later progression evidence
-> See [[Reconstruction/Phase 3/SOD_Phase3_Batch12_Supplemental_Evidence|Batch 12 supplemental evidence]] for player-confirmed later multiclass/patron information. Exact timing remains unverified; the historical checkpoint is unchanged.
+> See [[SOD_Phase3_Batch12_Supplemental_Evidence|Batch 12 supplemental evidence]] for player-confirmed later multiclass/patron information. Exact timing remains unverified; the historical checkpoint is unchanged.

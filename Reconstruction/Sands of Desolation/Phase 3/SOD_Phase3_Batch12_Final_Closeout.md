@@ -1,6 +1,6 @@
 # Sands of Desolation — Phase 3 / Batch 12 Final Closeout
 
-**Scope:** Sessions 37–42 (legacy 41, 42, 44, 45, 46, 47); four surviving journals player-reviewed, two documented evidence gaps. Worldbuilding reviewed and approved. Static audit December 3, 2026; final import, duplicate deletion and Git synchronization remain local actions. See [[Reconstruction/Phase 3/SOD_Phase3_Batch12_Final_Checks_Audit|final audit]] and [[Reconstruction/Phase 3/SOD_Phase3_Batch12_Clarification_Ledger|clarification ledger]].
+**Scope:** Sessions 37–42 (legacy 41, 42, 44, 45, 46, 47); four surviving journals player-reviewed, two documented evidence gaps. Worldbuilding reviewed and approved. Static audit December 3, 2026; final import, duplicate deletion and Git synchronization remain local actions. See [[SOD_Phase3_Batch12_Final_Checks_Audit|final audit]] and [[SOD_Phase3_Batch12_Clarification_Ledger|clarification ledger]].
 
 ## Results
 
@@ -17,7 +17,7 @@
 | 44 | 49 | September 19, 2025 | Touching Kona's Wood |
 | 45 | 50 | September 26, 2025 | The Meetings Keep Dragon On |
 
-Verify sources and batch size against evidence crosswalk and Zach notes before reconstruction. Investigate the possible level 14 milestone around September 26, without treating it as confirmed. Review [[Reconstruction/Deferred Evidence Ledger|Deferred Evidence Ledger]] at batch start. New dialogue collections are unreviewed for lore integration; do not introduce future information early.
+Verify sources and batch size against evidence crosswalk and Zach notes before reconstruction. Investigate the possible level 14 milestone around September 26, without treating it as confirmed. Review [[Deferred Evidence Ledger|Deferred Evidence Ledger]] at batch start. New dialogue collections are unreviewed for lore integration; do not introduce future information early.
 
 ## Non-blocking follow-ups
 

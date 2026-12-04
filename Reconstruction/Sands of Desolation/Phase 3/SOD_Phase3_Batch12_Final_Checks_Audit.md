@@ -28,4 +28,4 @@
 
 No local Obsidian rendering, Dataview execution, Git commit or merge tested. Unqualified links were inspected for the deleted names, not comprehensively resolved against all possible aliases. Historical uncertainties remain in the clarification ledger. Scope does not include unrelated documentation changes or exhaustive audit of legacy content.
 
-**Local action:** import correction overlay, manually delete Insurgence.md, inspect the quest and Deferred Evidence Ledger, then commit/synchronize locally. See [[Reconstruction/Phase 3/SOD_Phase3_Batch12_Final_Closeout|closeout]].
+**Local action:** import correction overlay, manually delete Insurgence.md, inspect the quest and Deferred Evidence Ledger, then commit/synchronize locally. See [[SOD_Phase3_Batch12_Final_Closeout|closeout]].

@@ -33,4 +33,4 @@ Kona and Kris relationship, missing brother mystery, portrait and possible Arcan
 
 ## Supplemental clarification
 
-[[Reconstruction/Phase 3/SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|Arcana Unleashed supplemental evidence]] supersedes earlier provisional spelling: Karnet. The five-member roster is confirmed retrospectively; Charles I remains unresolved and later knowledge is not imported into the session. Other outstanding questions remain open.
+[[SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|Arcana Unleashed supplemental evidence]] supersedes earlier provisional spelling: Karnet. The five-member roster is confirmed retrospectively; Charles I remains unresolved and later knowledge is not imported into the session. Other outstanding questions remain open.

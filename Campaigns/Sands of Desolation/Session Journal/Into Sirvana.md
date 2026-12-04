@@ -118,4 +118,4 @@ The session ended after the party agreed to investigate the vision.
 >
 > **Player review (Nov 29, 2026):** Ozzy joined after being chased from a shop for theft. Owlbear smokes peyote to trigger Wild Magic surges; the vision of the past was one such effect. Player recalls that smoking three times in a day may begin risking exhaustion, and Wiley confirmed this recollection and that each hit triggers random Wild Magic; exact exhaustion mechanics remain unspecified. The history shown in the vision is important, but no later revelations are imported. Wiley believes the passages were beneath the keep. He recalled no additional details of the vision. House history and rituals remain pending. Treat the Scooby-Doo wagon symbol as a table bit; no physical marking or persistent wagon change is established.
 >
-> See [[Reconstruction/Phase 3/SOD_Phase3_Batch11_Session35_Initial_Review|reconstruction review]].
+> See [[SOD_Phase3_Batch11_Session35_Initial_Review|reconstruction review]].

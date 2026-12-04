@@ -15,7 +15,7 @@
 
 ## Outstanding questions
 
-See [[Reconstruction/Phase 3/SOD_Phase3_Batch12_Clarification_Ledger|clarification ledger]]. Zach: missing dates, Kona class, vision, Kris, capture, Gork, Nocturne and handwritten uncertainties. Wiley/Emily: disputed portrait membership/Charles I, Karnet, axe and son, Sorcerer Kingdom, Equalizer War and Mausoleum, political geography and Pirate Kingdom exception. Later soul-split mechanism is deferred theory, not a request for spoilers.
+See [[SOD_Phase3_Batch12_Clarification_Ledger|clarification ledger]]. Zach: missing dates, Kona class, vision, Kris, capture, Gork, Nocturne and handwritten uncertainties. Wiley/Emily: disputed portrait membership/Charles I, Karnet, axe and son, Sorcerer Kingdom, Equalizer War and Mausoleum, political geography and Pirate Kingdom exception. Later soul-split mechanism is deferred theory, not a request for spoilers.
 
 ## Local checks before branch sync
 

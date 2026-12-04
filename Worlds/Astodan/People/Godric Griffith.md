@@ -293,6 +293,6 @@ if (mysteries.length) {
 ## Additional Details
 
 > [!warning]- ✧ Arcana Unleashed — retrospective artwork and lore
-> The historical portrait is assigned to Godric by elimination from the supplied set; the contributor confirms the roster, not the individual artwork assignment in words. The image shows a historical appearance, not necessarily his current form. Source: [[Reconstruction/Phase 3/SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|Arcana Unleashed supplemental evidence]].
+> The historical portrait is assigned to Godric by elimination from the supplied set; the contributor confirms the roster, not the individual artwork assignment in words. The image shows a historical appearance, not necessarily his current form. Source: [[SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|Arcana Unleashed supplemental evidence]].
 >
 > ![[z_Assets/Sands of Desolation/Godric Griffith (Arcana Unleashed).png|240]]

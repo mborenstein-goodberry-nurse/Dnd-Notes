@@ -301,4 +301,4 @@ if (mysteries.length) {
 ## Additional Details
 
 > [!warning]- ✧ Out-of-Character Knowledge
-> The December 1 conversation confirms the historical roster and spelling Karnet. His individual portrait was still unfinished. The nature of his patronage and the royal unveiling remain questions for the DM. Source: [[Reconstruction/Phase 3/SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|Arcana Unleashed supplemental evidence]].
+> The December 1 conversation confirms the historical roster and spelling Karnet. His individual portrait was still unfinished. The nature of his patronage and the royal unveiling remain questions for the DM. Source: [[SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|Arcana Unleashed supplemental evidence]].

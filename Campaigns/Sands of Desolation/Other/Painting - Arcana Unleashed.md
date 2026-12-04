@@ -18,4 +18,4 @@ summary: Historical portrait of Arcana Unleashed encountered at the royal ball.
 ![[z_Assets/Sands of Desolation/Incomplete Arcana Unleashed Portrait.jpg|500]]
 
 > [!warning]- ✧ Retrospective portrait evidence
-> [[Worlds/Astodan/People/Godric Griffith|Godric Griffith]], [[Worlds/Astodan/People/Zayn Elrash|Zayn Elrash]], Graves Hellborne and Karnet are corroborated. Drax versus Thrax remains disputed; Charles I is not assumed to be Godric. See [[Reconstruction/Phase 3/SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|supplemental evidence]].
+> [[Worlds/Astodan/People/Godric Griffith|Godric Griffith]], [[Worlds/Astodan/People/Zayn Elrash|Zayn Elrash]], Graves Hellborne and Karnet are corroborated. Drax versus Thrax remains disputed; Charles I is not assumed to be Godric. See [[SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|supplemental evidence]].

@@ -50,7 +50,7 @@ The original table and counts below are a frozen **legacy evidence inventory**, 
 | 91 | 85 | Existing later journal and transcript files; not reconstructed |
 | 92 | 86 | Latest labeled transcript; journal not yet present in this snapshot |
 
-August 15 and 29 are the two known remaining missing integer journals. June 12 is the only unresolved session-existence question among these identified gaps; later calendar breaks and date discrepancies are not exhaustively verified. Legacy 72's duplicate date and legacy 81's empty journal remain later review items. Current projected total through legacy 92: 86 main sessions, conditional on these assumptions. The source archive now includes both Sands of Desolation and What Lies Beneath under Reconstruction/Sources/Session Transcripts; retain original filenames and TXT/SRT pairs in Production and SOD-Migration, not template branches.
+August 15 and 29 are the two known remaining missing integer journals. June 12 is the only unresolved session-existence question among these identified gaps; later calendar breaks and date discrepancies are not exhaustively verified. Legacy 72's duplicate date and legacy 81's empty journal remain later review items. Current projected total through legacy 92: 86 main sessions, conditional on these assumptions. The source archive now includes both Sands of Desolation and What Lies Beneath under Reconstruction/Sands of Desolation/Sources/Session Transcripts; retain original filenames and TXT/SRT pairs in Production and SOD-Migration, not template branches.
 
 ## Complete numbered-session crosswalk (original legacy inventory)
 
