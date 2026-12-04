@@ -8,7 +8,7 @@ Bullets and Broncos: Tales from Baker's Gulch uses full v2 standards with propor
 
 ## Stage 3 – Modernization scope (verify against current branch)
 
-- Establish world folder and overview using provisional Andrew's World; make later rename straightforward.
+- Establish `Worlds/Ithredell/` and a separate continent Place note serving as the initial world overview. Ithredell is the agreed vault world identifier, not a confirmed planet name; preserve the ability to rename later.
 - Upgrade campaign homepage, banner, party directory, viewers and character reference to v2; review existing templates and calendar configuration.
 - Review placeholders and setup quest; preserve real quest content; check duplicate quest numbers and calendar metadata.
 - Modernize journal layouts without prematurely rewriting historical events; verify legacy mechanics/image links and map assets.

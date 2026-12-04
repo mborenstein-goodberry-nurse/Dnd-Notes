@@ -2,7 +2,7 @@
 type: Session Journal
 date: 11-21-2026
 campaign: Bullets and Broncos
-world: Andrew's World
+world: Ithredell
 sessionNum: 97
 fc-calendar: Bullets and Broncos
 fc-date:
@@ -13,6 +13,9 @@ gameDate: "1895-Eleasis-17"
 fc-category: Sessions
 summary:
 tags:
+banner: "z_Assets/Bullets and Broncos/Bullets and Broncos.png"
+banner-height: 380
+content-start-position: 380
 ---
 <div class="session-hero">
   <img class="session-hero-frame" src="z_Assets/System/Medieval-Banner.png" alt="">
