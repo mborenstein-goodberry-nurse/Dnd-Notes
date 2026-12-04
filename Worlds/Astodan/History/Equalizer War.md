@@ -43,3 +43,6 @@ A catastrophic spell ultimately destroyed the empire, reducing its heartland to 
 - Was the rejuvenation engine created by the empire, its rivals, or someone else?
 - How did the City of Brass acquire the name City of Rust, and when was the ancient name rediscovered?
 - Has Wiley subsequently revised any of this early setting account?
+
+> [!warning]- ✧ Session 42 — provisional historical lead
+> The original notes juxtapose Anuberath (written Enuberath), the Sorcerer Kingdom, the Equalizer War and “same people as the mausoleum.” The player tentatively interprets this as the kingdom of Anuberath and his brothers having participated in the war and a connection to the Infinite Mausoleum. Neither participation nor the connection’s nature is confirmed. See [[Reconstruction/Phase 3/SOD_Phase3_Batch12_Clarification_Ledger|clarification ledger]].

@@ -67,6 +67,8 @@ summary: A riddle-gated training dungeon guided by the Curator; the party comple
 
 The **Infinite Mausoleum** is a large, imposing structure whose entrance is marked by enormous iron-and-wood doors bearing a word riddle. A small market of traders and enchanters operates outside. In [[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] the party reaches the site after stopping in a nearby town; the site lies within [[Worlds/Astodan/Places/Foo Fighters|Foo Fighters]] territory, although its precise position, builders, and connection to rumored northern mausoleums remain unknown.
 
+After completing the mausoleum, the party emerged somewhere in the eastern outskirts of [[Worlds/Astodan/Places/Resurgence|the Resurgence]], according to retrospective player clarification. This identifies the exit region, not a relocation of the original entrance or proof of the dungeon’s physical extent.
+
 ## Notable Locations
 ```dataviewjs
 const current = dv.current();
@@ -687,3 +689,6 @@ if (results.length) {
 > Keep player-only information separate from what the party knows.
 > Link the original OOC source note here when applicable.
 > Retrospective clarification (November 27, 2026): the precise timing of earlier revelations remains uncertain; the test’s purpose was established by Session 33; see the [[Reconstruction/Phase 3/SOD_Phase3_Batch10_Clarification_Ledger|restricted reconstruction ledger]]. The first-room meeting with the Curator is confirmed but not dated to a specific session.
+
+> [!warning]- ✧ Session 42 — provisional historical lead
+> The surviving notes mention “same people as the mausoleum” alongside Anuberath, the Sorcerer Kingdom and the Equalizer War. The player’s interpretation is provisional; this does not identify the mausoleum’s builders, occupants or connection to the Scorpinox Empire. See [[Reconstruction/Phase 3/SOD_Phase3_Batch12_Clarification_Ledger|clarification ledger]].

@@ -1,0 +1,61 @@
+Batch 12 overlay file list
+
+NEW
+Campaigns/Sands of Desolation/Mysteries/Kris’s Missing Years.md
+Campaigns/Sands of Desolation/Mysteries/The Burning of Diane’s Home.md
+Campaigns/Sands of Desolation/Mysteries/Thornwick’s Capture.md
+Campaigns/Sands of Desolation/Quest Board/Reunite the Kingdom of Sirvana.md
+Campaigns/Sands of Desolation/The Party/Kona Threeman.md
+Reconstruction/Deferred Evidence Ledger.md
+Reconstruction/Sources/DM & Player Clarifications/Deferred Evidence/2026-12-03 Drax and Thrax - Soul Split.txt
+Worlds/Astodan/History/Fragmentation of Sirvana.md
+Worlds/Astodan/Organizations/Arcana Unleashed.md
+Worlds/Astodan/People/Anuberath.md
+Worlds/Astodan/People/Arnald.md
+Worlds/Astodan/People/Asriel.md
+Worlds/Astodan/People/Giles McCreedy.md
+Worlds/Astodan/People/Godric Griffith.md
+Worlds/Astodan/People/Gork.md
+Worlds/Astodan/People/Karnet.md
+Worlds/Astodan/People/Kris.md
+Worlds/Astodan/People/Skeletor.md
+Worlds/Astodan/People/Zayn Elrash.md
+Worlds/Astodan/Places/Arbiters of Reason.md
+Worlds/Astodan/Places/Goldsmare.md
+Worlds/Astodan/Places/Insurgence.md
+Worlds/Astodan/Places/Loins Tavern.md
+Worlds/Astodan/Places/Templars of Fate.md
+Worlds/Astodan/Places/The Dominion.md
+Reconstruction/Phase 3/SOD_Phase3_Batch12_Worldbuilding_Review.md
+Reconstruction/Phase 3/SOD_Phase3_Batch12_Worldbuilding_Manifest.txt
+
+MODIFIED
+Campaigns/Sands of Desolation/Mysteries/Where Is Thornwick's Son.md
+Campaigns/Sands of Desolation/Other/Painting - Arcana Unleashed.md
+Campaigns/Sands of Desolation/Other/Soren.md
+Campaigns/Sands of Desolation/Session Journal/Burn that shit.md
+Campaigns/Sands of Desolation/Session Journal/Duality of Mason.md
+Campaigns/Sands of Desolation/Session Journal/Highlander Rules.md
+Campaigns/Sands of Desolation/Session Journal/We Invent Consent.md
+Campaigns/Sands of Desolation/The Party/Arthur Morgan.md
+Campaigns/Sands of Desolation/The Party/Diane.md
+Campaigns/Sands of Desolation/The Party/Isabelle.md
+Campaigns/Sands of Desolation/The Party/Jonks.md
+Campaigns/Sands of Desolation/The Party/Noisy Owlbear.md
+Campaigns/Sands of Desolation/The Party/Ozzy.md
+Campaigns/Sands of Desolation/The Party/Thornwick.md
+Campaigns/Sands of Desolation/The Party/Weary.md
+Reconstruction/Phase 3/SOD_Phase3_Batch12_Arcana_Unleashed_Supplement.md
+Reconstruction/Phase 3/SOD_Phase3_Batch12_Clarification_Ledger.md
+Reconstruction/Phase 3/SOD_Phase3_Party_Level_Progression.md
+Reconstruction/Phase 3/SOD_Phase3_Reconstruction_Status.md
+Worlds/Astodan/History/Equalizer War.md
+Worlds/Astodan/Organizations/Mechanical Wonders.md
+Worlds/Astodan/People/Drax.md
+Worlds/Astodan/People/Graves Hellborne.md
+Worlds/Astodan/People/Queen Isabel.md
+Worlds/Astodan/People/Thrax.md
+Worlds/Astodan/Places/Infinite Mausoleum.md
+Worlds/Astodan/Places/New Phyrexia.md
+Worlds/Astodan/Places/Sirvanna.md
+Worlds/Astodan/Places/Sun Home.md

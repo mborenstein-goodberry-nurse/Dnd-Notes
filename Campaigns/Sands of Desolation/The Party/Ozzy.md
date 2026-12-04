@@ -4,22 +4,22 @@ subtype: PC
 date: 03-29-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: "White-and-blue-skinned tiefling played by Vanessa; joined after being chased from a shop for stealing. Rogue; subclass unknown."
+summary: White-and-blue-skinned tiefling played by Vanessa; joined after being chased from a shop for stealing. Rogue; subclass unknown.
 status: Active
 aliases:
 - Ozzy
 tags: []
 attitude: Mixed
 alignment: Unaligned
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]]"
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]]'
 player: Vanessa
-race: "[[The Wanderer's Guide to the Multiverse/Races/Tiefling|Tiefling]]"
-class: "[[The Wanderer's Guide to the Multiverse/Classes/Rogue/Rogue|Rogue]]"
+race: '[[The Wanderer''s Guide to the Multiverse/Races/Tiefling|Tiefling]]'
+class: '[[The Wanderer''s Guide to the Multiverse/Classes/Rogue/Rogue|Rogue]]'
 subclass: null
 level: 13
 startingLevel: 13
 home: null
-location: "[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]"
+location: '[[Worlds/Astodan/Places/Goldsmare|Goldsmare]]'
 affiliations: []
 relations: []
 image: null
@@ -287,6 +287,14 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]] (Session 35):** Joins the party after being chased from a shop for stealing. Drinks rat poison with [[Worlds/Astodan/Places/The Hellton|the Hellton]] tavern owner without apparent ill effect; discovers hidden passages likely beneath the keep.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** Pulls the [[Campaigns/Sands of Desolation/Mysteries/The Hemisphere of Gideon|joined orb]] away from [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Owlbear]] using a tarp, recovers unspecified belongings after his death, attempts to steal a library orb and kills a guard during the fire. Recovery of the library orb is unknown.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Duality of Mason|Duality of Mason]] (Session 37):** Encourages rioters to arm themselves, helps with the cart and steals tavern coins.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn that shit]] (Session 38):** Throws an incendiary flask at the gate and later gains control of a duplicate during Wild Magic.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Takes a priest’s token or amulet; confrontation with [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] escalates into a commotion.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Engages in unspecified covert activity with [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]].
 
 ## Additional Details
 

@@ -4,16 +4,17 @@ date: 11-05-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Unknown
-statusAsOf: null
+status: Active
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]]'
 attitude: Unknown
 locationType: Sub-Kingdom
 parentLocation: '[[Sirvanna]]'
 map: null
 location: null
-mapmarker: null
+mapmarker: Region/Nature
 aliases:
 - The Resurgence
+- Insurgence
 summary: Demon-summoning sub-kingdom of Sirvanna and location of the first campaign’s climax.
 image: null
 tags: []
@@ -73,6 +74,8 @@ In the original pre-session world notes, the Resurgence is led by **the Great Pr
 
 A sub-kingdom of [[Sirvanna]] known for recurrent demon-summoning rituals. Neighboring sub-kingdoms, including [[Sun Home]], have intervened against these activities.
 
+
+The Resurgence was identified as a former constituent of Sirvanna and a target for renewed recognition of Isabel in [[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]]. The party emerged from the [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]] somewhere in its eastern outskirts, according to retrospective player clarification; the precise exit site is unknown.
 
 ## Notable Locations
 ```dataviewjs

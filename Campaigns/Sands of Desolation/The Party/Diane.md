@@ -15,9 +15,9 @@ subclass:
 level: 13
 startingLevel: 9
 status: Active
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]"
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]'
 home: '[[Sun Home]]'
-location: "[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]"
+location: '[[Worlds/Astodan/Places/Goldsmare|Goldsmare]]'
 affiliations: []
 relations:
 - person: '[[Weary]]'
@@ -366,6 +366,12 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 - **[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]] (Session 35):** Meets [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] in the outer cities.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** Attempts unsuccessfully to revive [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Owlbear]] (likely [[The Wanderer's Guide to the Multiverse/Spells/Revivify|Revivify]]), casts [[The Wanderer's Guide to the Multiverse/Spells/Speak with Dead|Speak with Dead]] on him and learns [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] is the key to the [[Campaigns/Sands of Desolation/Mysteries/The Spirit Walk|Spirit Walk]]; researches Isabelle and [[Worlds/Astodan/Organizations/House Belladonna|House Belladonna]] in a library. Accompanies [[Worlds/Astodan/People/Thrax|Thrax]] to the [[Worlds/Astodan/Organizations/Mechanical Wonders|Mechanical Wonders]] guild hall.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn that shit]] (Session 38):** Recognizes [[Worlds/Astodan/People/Thrax|Thrax]]’s roar as the one she heard when her home burned; she tentatively recalls realizing his responsibility. Disclosure and definitive proof remain unknown.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** A priest requests help finding a missing token or amulet. [[The Wanderer's Guide to the Multiverse/Spells/Locate Object|Locate Object]] reveals [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] took it. Following a confrontation involving her dragon trauma, Diane summons the guards.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Present by established joint-player attendance convention; the company seeks allies in Goldsmare.
 
 ## Additional Details
 

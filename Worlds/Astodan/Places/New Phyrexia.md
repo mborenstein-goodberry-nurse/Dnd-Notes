@@ -5,17 +5,17 @@ world: Astodan
 tags: []
 attitude: Mixed
 campaigns:
-  - Sands of Desolation
+- Sands of Desolation
 locationType: Kingdom
 status: Active
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/The Session of Surge|The Session of Surge]]"
-parentLocation: "[[The Wastes]]"
-map:
-location:
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Session of Surge|The Session of Surge]]'
+parentLocation: '[[The Wastes]]'
+map: null
+location: null
 mapmarker: Region/Nature
 aliases:
-  - Pirate Kingdom
-image:
+- Pirate Kingdom
+image: null
 summary: Pirate Kingdom ruled by Graves Hellborne, reached by the party in Session 14; five guilds operate under the Pirate King.
 ---
 # New Phyrexia
@@ -72,7 +72,7 @@ The party visited the **Voluptuous Breasts** tavern, the market, a fountain and 
 
 **New Phyrexia** is the name the party associated with the **Pirate Kingdom**, according to the original [[We Meet the Fox|Session 12]] journal and the player's Batch 4 clarification. The adventurers considered reaching its ports on their journey toward the [[Luciferian Caldera]] to avoid treacherous mountain crossings.
 
-The same Session 12 note describes **an outpost in the Wastes**. It is not yet clear whether that description applies to the kingdom itself, one of its outposts, or a settlement connected to it. Do not assign a parent region or exact map location without further evidence.
+The same Session 12 note describes **an outpost in the Wastes**. It is not yet clear whether that description applies to the kingdom itself, one of its outposts, or a settlement connected to it. The association with the Wastes is retained as geographic evidence, not a verified exact location. The previous Wastes parent association is retained provisionally. New Phyrexia is geographically and politically distinct from [[Worlds/Astodan/Places/Sirvanna|Sirvanna]] and is classified as an independent kingdom despite its historical relationship to the former united realm; whether it is included in the reunification effort remains open.
 
 
 ## Notable Locations
@@ -683,6 +683,8 @@ if (results.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/A Nice Chat with the Pirate King|A Nice Chat with the Pirate King]]:** Weary held a private audience with Graves, who described the Necrotic Spires and their aftermath while Weary observed concealed life-support equipment. Their conversation took place in the Pirate King’s domain; it was not shared with the whole party.
 - **[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]]:** Pleasure arrived to meet Graves at his court and personally delivered a mysterious note to Diane; the party also met the kobold necromancy wizard Jonks at a potion shop before leaving the city. The party set out across the Wastes for Foo Fighter territory.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Named among former constituent kingdoms; the player recalls it as a potential reunification target but also recalls a possible Pirate Kingdom exception. Existing alias identifies New Phyrexia as the Pirate Kingdom; resolve this before treating recognition as mandatory.
 
 ## Additional Details
 

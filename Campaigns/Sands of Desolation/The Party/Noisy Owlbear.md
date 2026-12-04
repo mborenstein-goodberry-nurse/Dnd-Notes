@@ -5,22 +5,26 @@ date: 11-15-2026
 campaign: Sands of Desolation
 world: Astodan
 player: Zach Glass
-race: "[[Satyr]]"
-class: "[[Druid]]"
+race: '[[Satyr]]'
+class:
+- '[[The Wanderer''s Guide to the Multiverse/Classes/Druid/Druid|Druid]]'
+- '[[The Wanderer''s Guide to the Multiverse/Classes/Barbarian/Barbarian|Barbarian]]'
 subclass:
+- null
+- '[[The Wanderer''s Guide to the Multiverse/Classes/Barbarian/Path of the Totem Warrior|Path of the Totem Warrior]]'
 level: 13
 startingLevel: 12
 status: Dead
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]]"
-home:
-location: "[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]"
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]]'
+home: null
+location: '[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]'
 affiliations: []
 relations:
 - person: '[[Worlds/Astodan/People/Evil Noisy Owlbear|Evil Noisy Owlbear]]'
   type: Original of hostile counterpart
   certainty: DM confirmed origin (Session 29)
 aliases: []
-summary: "Satyr druid played by Zach Glass; returned after his Session 16 death, then died in Session 36 after touching the joined hemispheres."
+summary: Satyr adventurer; first incarnation Barbarian, second Druid/Barbarian; died in Session 36 and was cremated in Session 38.
 image: '[[z_Assets/Sands of Desolation/Noisy Owlbear.png]]'
 tags: []
 ---
@@ -311,6 +315,8 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** Touches the [[Campaigns/Sands of Desolation/Mysteries/The Hemisphere of Gideon|joined hemispheres]] and suffers fatal damage; [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] pulls the artifact away, but [[Campaigns/Sands of Desolation/The Party/Diane|Diane]]’s revival attempt fails. His spirit is reported to have moved on to the bear spirit.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn that shit]] (Session 38):** The party lays his body to rest by cremation with peyote, without his axe. Several companions experience Wild Magic.
+
 ## Additional Details
 
 **Return explanation (Wiley retrospective, November 2026):** Owlbear **fought his way through Hell** during the temporary planar merger. This is the DM's recollection, not a confirmed portal spell, resurrection mechanic or proof that every companion learned the details in-character.
@@ -318,3 +324,6 @@ if (mysteries.length) {
 ### Unique Abilities — Peyote-induced Wild Magic
 
 Each hit triggers random Wild Magic. Smoking three times in a day introduces a risk of exhaustion (DM confirmed, November 30, 2026); exact roll and subsequent thresholds not established.
+
+> [!warning]- ✧ OOC Class Clarification
+> Player confirms both incarnations used Path of the Totem Warrior; first believed pure Barbarian, second Druid/Barbarian. Druid subclass and level split unknown.

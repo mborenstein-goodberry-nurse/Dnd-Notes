@@ -4,7 +4,7 @@ subtype: NPC
 date: 04-21-2026
 world: Astodan
 status: Alive
-summary: "Pirate King of New Phyrexia; rules a kingdom with five guilds and is recognized by Amorpha as her mysterious dream visitor."
+summary: Pirate King of New Phyrexia; rules a kingdom with five guilds and is recognized by Amorpha as her mysterious dream visitor.
 attitude: Indifferent
 alignment: Unaligned
 aliases:
@@ -12,11 +12,15 @@ aliases:
 tags: []
 campaigns:
 - Sands of Desolation
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]]"
-location: "[[Worlds/Astodan/Places/New Phyrexia]]"
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]]'
+location: '[[Worlds/Astodan/Places/New Phyrexia]]'
 home: null
 origin: null
-affiliations: []
+affiliations:
+- organization: '[[Worlds/Astodan/Organizations/Arcana Unleashed]]'
+  role: Historical member
+  status: Unknown (present day)
+  certainty: Confirmed (retrospective OOC)
 relations: []
 portrait: null
 ---
@@ -297,6 +301,8 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/A Nice Chat with the Pirate King|A Nice Chat with the Pirate King]] — Weary’s private audience:** [[Campaigns/Sands of Desolation/Session Journal/A Nice Chat with the Pirate King|A Nice Chat with the Pirate King]] records Graves recognizing Weary’s long-standing curse and describing the Necrotic Spires as the result of a warlock’s use of an **uncorrupted living soul**, which Graves said could no longer be undone. He also reported worsening seas, nocturnal undead, golems gathering bodies, and action by the Dominion and Sirvanna. These are **Graves’s claims**, not independently verified explanations. Weary, using Truesight, recognized Graves’s hidden apparatus as life support; Graves did not say so, and no purpose beyond that observed function is established.
 - **[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]]:** Asked the company to leave his meeting room to make way for [[Worlds/Astodan/People/Pleasure]], with whom he reportedly had prior arrangements. Separate written sources report that Grayson **won his freedom** from Graves in a dice contest; the terms and exact chronology are not established.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Identified in the historical [[Campaigns/Sands of Desolation/Other/Painting - Arcana Unleashed|portrait]] at the royal ball; not physically present.
+
 ## Additional Details
 
 
@@ -305,3 +311,10 @@ if (mysteries.length) {
 
 > [!warning]- ✧ Private observation — Session 15
 > A temporary 60-foot [[The Wanderer's Guide to the Multiverse/Dictionary/Truesight|Truesight]] effect allows [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] to see beyond Graves' outward illusion: scars, tubing containing reddish liquid, mechanical apparatus, and concealed weapons. Graves notices the reaction and gives a subtle acknowledgment. **Only Weary is confirmed to have seen these details; the apparatus' purpose is unknown.**
+
+> [!warning]- ✧ Arcana Unleashed — retrospective artwork and lore
+> The Pirate King is named in the Session 40 portrait. Later OOC dialogue describes an illusion concealing his cybernetic appearance; extent and timing of changes remain uncertain. Earlier private observations remain separately sourced.
+> Source: [[Reconstruction/Phase 3/SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|supplemental evidence]].
+>
+> ![[z_Assets/Sands of Desolation/Graves Hellborne (Arcana Unleashed).png|240]]
+> ![[z_Assets/Sands of Desolation/Graves Hellborne (Cybernetic Form).png|240]]

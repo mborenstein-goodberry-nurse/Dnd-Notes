@@ -20,6 +20,8 @@
 
 | 11 - Mausoleum conclusion & Sirvana | Sessions 33–36 (legacy 35, 37, 39, 40) | **Player-reviewed; final scoped static QA passed after corrective overlay; import/commit pending** | [[Reconstruction/Phase 3/SOD_Phase3_Batch11_Final_Closeout|Batch 11 Closeout]] · [[Reconstruction/Phase 3/SOD_Phase3_Batch11_Clarification_Ledger|Clarification ledger]] |
 
+| 12 - Sirvana unrest & reunification | Sessions 37–42 (39 and 41 documented gaps) | **Player-reviewed; final scoped static audit passed after corrective overlay and duplicate removal; local import/commit pending** | [[Reconstruction/Phase 3/SOD_Phase3_Batch12_Final_Closeout|Batch 12 Closeout]] · [[Reconstruction/Phase 3/SOD_Phase3_Batch12_Clarification_Ledger|Clarification ledger]] |
+
 ## Supplemental historical clarifications — Batches 0–9 (November 2026)
 
 DM Wiley's and player Emily's spoiler-limited retrospective clarifications for Sessions 0–28 have been collected in [[Reconstruction/Phase 3/SOD_Phase3_Historical_DM_Clarifications_Nov2026|Historical DM Clarifications]]. The associated patch updates affected journals, character biographies, worldbuilding and mysteries, while marking tentative memories and direct-source conflicts. **Session 18 remains unreconstructed**; Wiley's Warrick recollection likely concerns Session 19. **Patch import and Git commit are not verified here**. This is a supplemental pass and does not change the review state of Batches 0–9; Batch 10 is tracked separately above.

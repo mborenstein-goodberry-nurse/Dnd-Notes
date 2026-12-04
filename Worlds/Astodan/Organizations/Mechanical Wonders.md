@@ -2,21 +2,21 @@
 type: Organization
 date: 04-30-2026
 world: Astodan
-summary: A renowned specialist crafting guild led by Founders Drax and Thrax, conditionally helping the party while duergar raids threaten its work.
+summary: Specialist crafting guild led by Founders Drax and Thrax; the party was banned in Session 38.
 status: Active
-attitude: Friendly
+attitude: Complicated
 alignment: Unaligned
 tags: []
 campaigns:
 - Sands of Desolation
 organizationType: Guild
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/We Meet the Fox|We Meet the Fox]]"
-parentOrganization:
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn that shit]]'
+parentOrganization: null
 relations: []
-headquarters: "[[Anvil's Flame]]"
-leader: "[[Drax]] and [[Thrax]]"
+headquarters: '[[Anvil''s Flame]]'
+leader: '[[Drax]] and [[Thrax]]'
 aliases: []
-image:
+image: null
 ---
 > [!fas-infobox] ✧ Organization Overview
 >
@@ -164,6 +164,8 @@ if (members.length) {
 
 ## Associated Places
 
+- [[Worlds/Astodan/Places/Anvil's Flame|Anvil's Flame]] — headquarters.
+- [[Worlds/Astodan/Places/Sirvanna|Sirvanna]] — a local headquarters and large workshop visited in Sessions 36–38, apparently intended primarily for Drax and Thrax rather than a large guild membership; exact settlement within the kingdom remains unconfirmed.
 
 ## Organization Relationships
 ```dataviewjs
@@ -307,6 +309,10 @@ if (quests.length) {
 - **[[We Meet the Fox|Session 12]]:** The founders investigated **five missing rings**. Three were recovered and two remained missing. An earlier source attributes their taking to Arthur/Damien without independent confirmation in the available recordings; do not treat that attribution as fact. Guild relations continued after the incident.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** Thrax escorts the party to a guild hall in Sirvana following the library fire. No change to headquarters established.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Duality of Mason|Duality of Mason]] (Session 37):** The Sirvana guild hall incorporates magic-dampening materials. Thrax requests a delivery and receives necromancy-associated alloy; intended use unknown.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn that shit]] (Session 38):** Thrax bans the company from the guild after the riot and reports a theft.
 
 ## Additional Details
 

@@ -5,26 +5,29 @@ date: 03-29-2026
 campaign: Sands of Desolation
 world: Astodan
 summary: Exiled fairy king seeking his son; he attributes his ruined kingdom and skull curse to Baba Eris Whitewood.
-status: Away
+status: Missing
 aliases:
 - Thornwick Nightshade
 tags: []
 attitude: Helpful
 alignment: Chaotic Good
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]]"
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]]'
 player: Dalton
 race: '[[Fairy]]'
 class: '[[Fighter]]'
-subclass:
+subclass: null
 level: 13
 startingLevel: 9
 home: '[[Feywild]]'
-location: '[[Worlds/Astodan/Places/Foo Fighters|Foo Fighters]]'
+location: null
 affiliations: []
 relations:
 - person: '[[Worlds/Astodan/People/Baba Eris Whitewood]]'
   type: Enemy; Thornwick attributes his exile and skull curse to her
   certainty: Confirmed
+- person: '[[Worlds/Astodan/People/Gork|Gork]]'
+  type: Has personal assistant
+  certainty: Reported (Session 37 notes)
 image: '[[z_Assets/Sands of Desolation/Thornwick.jpg]]'
 ---
 # Thornwick
@@ -323,6 +326,14 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** Temporarily steps away from the main company on a sidequest while the others enter the [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]. Dalton plays [[Campaigns/Sands of Desolation/The Party/Jingles|Jingles]] during the separation. The precise destination and activities are not established. Status: **Away**.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** In a separate scene, [[Worlds/Astodan/People/Evil Noisy Owlbear|Evil Owlbear]] attempts unsuccessfully to turn Thornwick and [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] against the party. Main party did not witness this; Thornwick remains Away.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Duality of Mason|Duality of Mason]] (Session 37):** Returns to the party with [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]]; [[Worlds/Astodan/People/Gork|Gork]] is identified as his assistant.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn that shit]] (Session 38):** [[Worlds/Astodan/People/Thrax|Thrax]] temporarily takes his axe, claims to know where his son is and who holds him. The axe returns by an unclear mechanism.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Involved in the commotion at the royal ball.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Reported captured by Greymont; exact capture date and location unknown.
 
 ## Additional Details
 

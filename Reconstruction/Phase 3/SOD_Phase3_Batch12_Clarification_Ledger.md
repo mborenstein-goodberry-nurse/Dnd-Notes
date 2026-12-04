@@ -10,10 +10,24 @@ Source: player reviews December 1 and 3, 2026; Zach’s dated handwritten notes.
 | 40 | August 22, 2025 (legacy 45); IMG_8062 documents ball, portrait, Kris as Kona’s brother, and extraction into cart. Isabelle and Jonks join. | Wiley/Emily: Charles I identification, organization history and historical knowledge; Kris likely missing brother, condition unknown; ball in Sirvana proper; missing-token confrontation clarified; Arthur/Soren present by shared body; Nocturne unverified. |
 
 | 41 | August 29, 2025 (legacy 46), confirmed played; no narrative or original journal identified. | Await Zach’s notes or attributable recollections. |
-| 42 | September 5, 2025 (legacy 47); overlapping IMG_8063/8065 and original journal. Kris reports nine years taken, Thornwick captured, party seeks allies, Isabelle recognized. | Await player review; capture timing, names, loyal guardsman, groups and lore. IMG_8064 undated, held as supplemental evidence only. |
+| 42 | September 5, 2025 (legacy 47); overlapping IMG_8063/8065 and original journal. Kris reports nine years taken, Thornwick captured, party seeks allies, Isabelle recognized. | Player review completed: capture supported; timing unknown. Giles likely loyal guardsman. Isabel’s former title becomes basis of reunification quest. Goldsmare and Loins Tavern confirmed; Gill Bates provisional. IMG_8064 undated, held as supplemental evidence only. |
 
-No worldbuilding changes in this overlay. Carry open questions forward; do not assign unconfirmed class/subclass or future lore to historical notes.
+Worldbuilding overlay prepared for review. Carry open questions forward; do not assign unconfirmed class/subclass or future lore to historical notes.
 
 ## Arcana Unleashed — supplemental clarification
 
-[[Reconstruction/Phase 3/SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|Arcana Unleashed supplemental evidence]] records the confirmed five-member roster (Graves Hellborne, Godric Griffith, Drax, Zayn, Karnet), portrait inventory, and later OOC lore. Charles I, Elrash reference, group history, and historical knowledge boundaries remain open. No worldbuilding changes made.
+[[Reconstruction/Phase 3/SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|Arcana Unleashed supplemental evidence]] records the four corroborated members (Graves Hellborne, Godric Griffith, Zayn Elrash, Karnet) and disputed fifth (Drax/Thrax), portrait inventory, and later OOC lore. Charles I, Drax/Thrax, group history, and historical knowledge boundaries remain open. Surname Elrash confirmed; later soul-split hints deferred.
+
+## Session 42 supplemental player review
+
+- Fragmentation of Sirvana is a working term. New Phyrexia, Arbiters of Reason, Sun Home, Insurgence, The Dominion and Templars of Fate were former constituents; likely reunification objectives. Pirate Kingdom possible exception conflicts with existing New Phyrexia alias; clarify. Subsequent player clarification identifies Insurgence with Resurgence (canonical name); retain original source spelling for provenance.
+- Anuberath (likely correction of Enuberath) is eldest brother of Skeletor and Asriel. Lore contributor calls him “wise and can be reasoned with”. Sorcerer Kingdom likely their kingdom; possible participation in Equalizer War and connection to Infinite Mausoleum are retrospective interpretations, not confirmed history. Potential antagonist is theory only.
+- No definitive answer for Kris’s nine years, capture timing, Weary’s expulsion, covert activity or direction to Goldsmare. Zach/Wiley questions remain open.
+- No new level milestone. No future OOC information backdated. See [[Reconstruction/Deferred Evidence Ledger|Deferred Evidence Ledger]].
+
+## Geographical follow-up
+
+- Sirvanna Proper is a sub-kingdom in its own right, with the gilded and elitist characteristics observed earlier. Goldsmare is probably within it (provisional parent assignment).
+- New Phyrexia is geographically and politically independent despite its historical ties to Sirvanna; its prior Wastes parent association is restored provisionally.
+- Insurgence refers to Resurgence; merge the duplicate note, preserving the original spelling as an alias. The party emerged from the Infinite Mausoleum somewhere in the eastern outskirts of the Resurgence; entrance parent remains Foo Fighters.
+- Mechanical Wonders’ Sirvanna facility was a local headquarters or large workshop apparently intended mainly for Drax and Thrax; exact settlement still unknown.

@@ -680,6 +680,7 @@ Diane grew up relatively sheltered in Sun Home, preparing to serve as a cleric. 
 
 These points are drawn from the player's retrospective account (2026-11-05); the attacked village is not yet identified beyond being part of her home area.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Named by player recollection among former constituents of Sirvana and potential reunification objectives.
 
 ## Additional Details
 

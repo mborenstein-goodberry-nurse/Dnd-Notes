@@ -11,9 +11,9 @@ subclass: '[[Wild Magic - Revised]]'
 level: 13
 startingLevel: 9
 status: Active
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]"
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]'
 home: '[[Tangambalanga]]'
-location: "[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]"
+location: '[[Worlds/Astodan/Places/Goldsmare|Goldsmare]]'
 affiliations: []
 relations:
 - person: '[[Worlds/Astodan/People/Ernon Quest|Ernon Quest]]'
@@ -383,6 +383,12 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 - **[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]] (Session 35):** Travels through [[Worlds/Astodan/Places/The Hellton|the Hellton]] and agrees to investigate [[Campaigns/Sands of Desolation/Mysteries/Owlbear’s Vision of the Past|Owlbear’s vision]].
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** Finds a book of old lineages in the restricted library section; dispels its magic and a Wild Magic surge starts a fire. Recovery of the book is unconfirmed.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Duality of Mason|Duality of Mason]] (Session 37):** Discusses dwarven runecraft with [[Worlds/Astodan/People/Thrax|Thrax]] and examines the magic-dampening hall.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn that shit]] (Session 38):** Experiences Wild Magic during the riot aftermath and Owlbear’s cremation.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Expelled from a bar; reason unknown.
 
 ## Additional Details
 

@@ -7,13 +7,13 @@ world: Astodan
 player: Ben
 race: '[[Human]]'
 class: '[[Druid]]'
-subclass:
+subclass: null
 level: 13
 startingLevel: 11
 status: Active
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]]"
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]]'
 home: null
-location: "[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]"
+location: '[[Worlds/Astodan/Places/Goldsmare|Goldsmare]]'
 affiliations: []
 relations:
 - person: '[[Falatir]]'
@@ -57,7 +57,7 @@ Isabelle had a life with Falatir before the campaign's events. She died under ci
 
 Falatir gave up his own life in connection with Isabelle's return, after which she joined the adventuring company. **The exact mechanism and completeness of her restoration remain uncertain.** A powerful, unnamed dark visitor later *claimed* that only two of five soul fragments had been collected and that Falatir had entered servitude through his bargain. That account is testimony from the visitor, not independently established fact.
 
-Isabelle may have ties to the older kingdom of [[Worlds/Astodan/Places/Sirvanna|Sirvanna]], possibly even to its former monarchy; this was raised as a question in the early journal, not verified. She found the technology of [[Worlds/Astodan/Places/Anvil's Flame|Anvil's Flame]] strikingly unfamiliar and researched Sirvanna's past to understand her place in the present world.
+Isabelle’s possible ties to the former monarchy of [[Worlds/Astodan/Places/Sirvanna|Sirvana]] were raised early and not established then. Session 42 establishes her former royal title through the tavern encounter. She found the technology of [[Worlds/Astodan/Places/Anvil's Flame|Anvil's Flame]] strikingly unfamiliar and researched Sirvanna's past to understand her place in the present world.
 
 
 ## Personality & Motivations
@@ -316,10 +316,14 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** Identified by [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Owlbear]]’s corpse as the key to the [[Campaigns/Sands of Desolation/Mysteries/The Spirit Walk|Spirit Walk]]. This is information learned by [[Campaigns/Sands of Desolation/The Party/Diane|Diane]]; Isabelle’s attendance is not established.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Returns to the company and reportedly identifies Charles I in the Arcana Unleashed portrait; identity unverified.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** [[Worlds/Astodan/People/Giles McCreedy|Giles McCreedy]] recognizes Isabelle as the former Queen of Sirvana. The party learns that her title can be used to seek reunification after the kingdom fragmented.
+
 ## Additional Details
 
 > [!warning]- ✧ Out-of-Character / Reconstruction Provenance
 > - **Source scope:** Reconstructed Sessions 9–12 and Batch 4 review. Session 10 has only its original short journal; Session 11–12 details were reconstructed from recordings and reviewed notes.
-> - **Not independently established:** Isabelle's physical appearance, exact death circumstances or killer, a former royal title in Sirvanna, her exact druid subclass, and whether the dark visitor's claim of five soul fragments is accurate.
+> - **Not independently established:** Isabelle's physical appearance, exact death circumstances or killer, her exact druid subclass, and whether the dark visitor's claim of five soul fragments is accurate.
 > - **Identity boundary:** The dark visitor was later identified as [[Worlds/Astodan/People/The Fox|the Fox]] out of character, but did not introduce itself to Isabelle by that name during Session 12. Keep the visitor's claims attributed.
 > - **Chronology:** The specific words exchanged when Isabelle joined in Session 10 are unrecorded. Do not project later explanations back into Sessions 9–10.

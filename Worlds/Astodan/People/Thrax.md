@@ -4,24 +4,27 @@ subtype: NPC
 date: 04-30-2026
 world: Astodan
 status: Alive
-attitude: Friendly
+attitude: Mixed
 alignment: Unaligned
 aliases: []
 tags: []
 summary: Dark-scaled dragonborn Founder of the Mechanical Wonders and brother of Drax; cooperated conditionally with the party against the duergar.
 campaigns:
 - Sands of Desolation
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]]"
-location: "[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]"
-home:
-origin:
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn that shit]]'
+location: '[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]'
+home: null
+origin: null
 affiliations:
-- organization: "[[Mechanical Wonders]]"
+- organization: '[[Mechanical Wonders]]'
   role: Founder
   status: Active
   certainty: Confirmed
-relations: []
-portrait:
+relations:
+- person: '[[Worlds/Astodan/People/Karnet|Karnet]]'
+  type: Reported patron is
+  certainty: Reported (Session 37; nature unknown)
+portrait: null
 ---
 # Thrax
 
@@ -297,8 +300,15 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** Meets the party outside the library in Sirvana and takes them to the Mechanical Wonders guild hall; purpose of visit not established.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Duality of Mason|Duality of Mason]] (Session 37):** Requests a container from the industrial center, discusses old dwarven runecraft, receives necromancy-associated alloy and declines to explain its use.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn that shit]] (Session 38):** Disperses the crowd with a roar recognized by Diane, temporarily takes Thornwick’s axe, bans the company from the guild and claims knowledge of his missing son.
+
 ## Additional Details
 
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
+
+> [!warning]- ✧ Disputed historical portrait
+> The notes name Drax, but a later lore-contributor follow-up tentatively favors Thrax. [[Worlds/Astodan/Organizations/Arcana Unleashed|Arcana Unleashed]] membership and the identity of the corresponding portrait remain unresolved. See [[Reconstruction/Phase 3/SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|source review]].

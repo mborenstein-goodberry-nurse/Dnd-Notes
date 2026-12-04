@@ -3,19 +3,19 @@ type: Place
 date: 11-05-2026
 world: Astodan
 campaigns:
-  - Sands of Desolation
+- Sands of Desolation
 status: Active
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]]"
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]]'
 attitude: Unknown
 locationType: Kingdom
-parentLocation: "[[The Grand Eye]]"
-map:
-location:
+parentLocation: '[[The Grand Eye]]'
+map: null
+location: null
 mapmarker: Region/Nature
 aliases:
-  - Sirvana
-summary: "Kingdom containing Sun Home and the Resurgence; central gilded city and affiliated outer city-states or vassals."
-image:
+- Sirvana
+summary: Northern kingdom and historical united realm; fragmented into successor entities, including a distinct central sub-kingdom.
+image: null
 tags: []
 ---
 
@@ -67,7 +67,7 @@ tags: []
 
 ## Description
 
-A northern kingdom composed of multiple sub-kingdoms or domains, including [[Sun Home]] and [[Resurgence|the Resurgence]]. The recovered pre-session world overview describes civil conflict leading to divisions among its domains, wealthy political leadership, and an oligarchic or plutocratic arrangement under **Archduke Franswa** and **Queen Hagatha Aza**. These are original campaign-world notes, not confirmation of later political conditions.
+A northern kingdom composed of multiple sub-kingdoms or domains, including [[Sun Home]] and [[Resurgence|the Resurgence]]. Its central sub-kingdom is [[Worlds/Astodan/Places/Sirvanna Proper|Sirvanna Proper]]. This note records the broader historical realm; the sub-kingdom note records encounters specifically in Sirvanna Proper. [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]] is historically associated with the realm but is geographically and politically independent. The recovered pre-session world overview describes civil conflict leading to divisions among its domains, wealthy political leadership, and an oligarchic or plutocratic arrangement under **Archduke Franswa** and **Queen Hagatha Aza**. These are original campaign-world notes, not confirmation of later political conditions.
 
 The Sun Religion of Apollo is particularly important in Sun Home; [[Meridian]] is listed as a settlement within Sirvanna (its exact sub-kingdom is not specified).
 
@@ -686,6 +686,12 @@ Before Sands of Desolation, the surrounding sub-kingdoms repeatedly intervened a
 - **[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]] (Session 35):** The party travels into the western outer cities and visits [[Worlds/Astodan/Places/The Hellton|The Hellton]]. Learns [[Worlds/Astodan/Organizations/House Greymont|House Greymont]] currently rules and [[Worlds/Astodan/Organizations/House Belladonna|House Belladonna]] formerly ruled; reported status-based rituals await clarification.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** The party visits a library and subsequently a Mechanical Wonders guild hall; exact settlement/location of library unconfirmed.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Duality of Mason|Duality of Mason]] (Session 37):** Unrest in the industrial center over poor living conditions; party delivers alloy to Mechanical Wonders.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** The company attends the royal ball in Sirvana proper.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** The party learns that the former united kingdom fractured into successor entities and that Isabelle’s old royal title may enable reunification. See [[Worlds/Astodan/History/Fragmentation of Sirvana|Fragmentation of Sirvana]].
 
 ## Additional Details
 

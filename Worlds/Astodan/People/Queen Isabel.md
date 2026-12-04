@@ -299,3 +299,6 @@ if (mysteries.length) {
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
+
+> [!note]- ✧ Name distinction
+> Session 42 recognition concerns the party member [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], former queen of the united Kingdom of Sirvana. This note tracks Queen Isabel of the Griffin Empire; do not merge identities or change this NPC’s status based on the tavern scene.

@@ -7,16 +7,15 @@ class: '[[Paladin]]'
 subclass: '[[Oathbreaker]]'
 summary: A distinct person who shares the body recorded under Arthur Morgan; separate personal history is still being reconstructed.
 aliases:
-  - Soren Hellborne
-  # Existing legacy alias; whether Hellborne is the character's definitive surname remains unverified.
+- Soren Hellborne
 affiliations: []
 relations:
-  - person: "[[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]]"
-    type: Shares physical body
-    certainty: Confirmed
-  - person: "[[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]]"
-    type: Shares physical body
-    certainty: Confirmed
+- person: '[[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]]'
+  type: Shares physical body
+  certainty: Confirmed
+- person: '[[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]]'
+  type: Shares physical body
+  certainty: Confirmed
 tags: []
 ---
 # Soren
@@ -91,6 +90,10 @@ Arthur's [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Party Member no
 > Sources: original [[Session of Nat 20s|Session 17]] journal, Zach's two handwritten pages dated January 31, 2025, and the note-taker's Batch 6 clarification. The session's vision of a scarred, red-eyed, red-haired fist fighter describes what the party perceived, **not a confirmed baseline description of Soren**. The legacy name “Soren Hellborne” needs confirmation before treating Hellborne as an established surname.
 
 **OOC character-build confirmation (Emily, November 2026):** Soren is an **Oathbreaker paladin**. This identifies his subclass, not the controller or motive in any particular earlier scene.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn that shit]] (Session 38):** Approaches the riot, picks up Diane following Thrax’s roar and experiences inability to lie during Wild Magic.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Shared-body presence supported by player recollection; control of individual scenes not established.
 
 ## Additional Details
 > [!warning]- ✧ Session 21 possible appearance — unconfirmed

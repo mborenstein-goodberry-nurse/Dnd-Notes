@@ -4,8 +4,8 @@ subtype: PC
 date: 03-29-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Adventurer from Sparrow sharing a body with Damien and Soren; temporarily away on a sidequest while the company explores the Infinite Mausoleum.
-status: Away
+summary: Adventurer from Sparrow sharing a body with Damien and Soren; returned to the company in Session 37.
+status: Active
 aliases:
 - Arthur
 - Arthur Morgan
@@ -14,7 +14,7 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Unaligned
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]]"
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Duality of Mason|Duality of Mason]]'
 player: Emily
 race: '[[Human]]'
 class: '[[Paladin]]'
@@ -22,16 +22,16 @@ subclass: '[[Oath of Redemption]]'
 level: 13
 startingLevel: 9
 home: '[[Sparrow]]'
-location: '[[Worlds/Astodan/Places/Foo Fighters|Foo Fighters]]'
+location: '[[Worlds/Astodan/Places/Goldsmare|Goldsmare]]'
 affiliations: []
 relations:
-- person: "[[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]]"
-  type: "Shares physical body"
-  certainty: "Confirmed"
-- person: "[[Campaigns/Sands of Desolation/Other/Soren|Soren]]"
-  type: "Shares physical body"
-  certainty: "Confirmed"
-- person: "[[Worlds/Astodan/People/Sprout|Sprout]]"
+- person: '[[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]]'
+  type: Shares physical body
+  certainty: Confirmed
+- person: '[[Campaigns/Sands of Desolation/Other/Soren|Soren]]'
+  type: Shares physical body
+  certainty: Confirmed
+- person: '[[Worlds/Astodan/People/Sprout|Sprout]]'
   type: Has warlock familiar
   certainty: Confirmed by player review (Session 34)
 image: '[[z_Assets/Sands of Desolation/Arthur Morgan (2).jpg]]'
@@ -327,6 +327,12 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]] (Session 34):** [[Worlds/Astodan/People/Sprout|Sprout]], his carrot golem warlock familiar, is rediscovered by [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Owlbear]] in the cart.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** In a separate scene, [[Worlds/Astodan/People/Evil Noisy Owlbear|Evil Owlbear]] attempts unsuccessfully to turn Arthur and [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] against the party. Main party did not witness this; Arthur remains Away.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Duality of Mason|Duality of Mason]] (Session 37):** Reunites with the company in Sirvana alongside [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]].
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Present at the royal ball; shared-body presence does not establish who controlled every scene.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Engages in unspecified covert activity with [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]].
 
 ## Additional Details
 

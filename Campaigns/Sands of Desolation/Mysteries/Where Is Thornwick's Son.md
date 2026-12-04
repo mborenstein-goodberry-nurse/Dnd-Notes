@@ -6,12 +6,13 @@ world: Astodan
 status: Partially Answered
 summary: Where is Thornwick's son now, and why does he appear to serve an intelligent winged undead in an unidentified castle?
 people:
-- "[[Thornwick]]"
-- "[[Baba Eris Whitewood]]"
+- '[[Thornwick]]'
+- '[[Baba Eris Whitewood]]'
+- '[[Worlds/Astodan/People/Thrax|Thrax]]'
 organizations: []
 places: []
-firstSeen: "[[Falatir's Sacrifice|Session 9]]"
-lastSeen: "[[We find Thornwick's Son|Session 13]]"
+firstSeen: '[[Falatir''s Sacrifice|Session 9]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn that shit]]'
 tags: []
 ---
 # [[Where Is Thornwick's Son]]
@@ -172,6 +173,8 @@ if (!hasAssociations) {
 ```
 
 ## Related Notes
+
+- [[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn that shit]] — Thrax claims to know where the son is and who has him; no location or captor established.
 
 - [[Campaigns/Sands of Desolation/Session Journal/Falatir's Sacrifice|Session 9]] — first report of his son, corroborated by next session's opening recap.
 - [[Campaigns/Sands of Desolation/Session Journal/Amorphous Dreams|Session 11]] — recovered memories.

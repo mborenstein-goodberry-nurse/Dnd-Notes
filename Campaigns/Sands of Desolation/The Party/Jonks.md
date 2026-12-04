@@ -11,7 +11,7 @@ aliases:
 tags: []
 attitude: Friendly
 alignment: Neutral Good
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]"
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]'
 player: Daniel
 race: '[[The Wanderer''s Guide to the Multiverse/Races/Kobold|Kobold]]'
 class: '[[Wizard]]'
@@ -19,18 +19,18 @@ subclass: '[[School of Necromancy]]'
 level: 13
 startingLevel: 12
 home: null
-location: '[[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]'
+location: '[[Worlds/Astodan/Places/Sirvanna|Sirvana]]'
 affiliations: []
 relations:
-- person: "[[Worlds/Astodan/People/Ursula|Ursula]]"
-  type: "Wife; killed in Cinderfang's lair"
-  certainty: "Confirmed (Jonks testimony)"
-- person: "[[Worlds/Astodan/People/Cinderfang|Cinderfang]]"
-  type: "Former enslaving master; killed Ursula"
-  certainty: "Confirmed (Session 22)"
-- person: "[[Worlds/Astodan/People/Jonks Jr|Jonks Jr.]]"
-  type: "Creator/former master and continuing loyal companion"
-  certainty: "DM confirmed (Session 24)"
+- person: '[[Worlds/Astodan/People/Ursula|Ursula]]'
+  type: Wife; killed in Cinderfang's lair
+  certainty: Confirmed (Jonks testimony)
+- person: '[[Worlds/Astodan/People/Cinderfang|Cinderfang]]'
+  type: Former enslaving master; killed Ursula
+  certainty: Confirmed (Session 22)
+- person: '[[Worlds/Astodan/People/Jonks Jr|Jonks Jr.]]'
+  type: Creator/former master and continuing loyal companion
+  certainty: DM confirmed (Session 24)
 image: '[[z_Assets/Sands of Desolation/Jonks.jpg]]'
 ---
 # Jonks
@@ -307,6 +307,8 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...|A Fucking Hydra of all Things...]] (Session 30):** Deceived by Evil Noisy Owlbear, attacked the original, and was swallowed by Mirage. Drew Vizier, Void, Knight, Rogue and Key from the genuine deck; actual effects pending Wiley’s notebook.
 - **[[Campaigns/Sands of Desolation/Session Journal/We Be Fishing|We Be Fishing]] (Session 31):** Participated in the voyage and fought the Mummy Lord. Jonks Jr. attempted to rescue him from the water.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Returns to the company at the royal ball; later attendance not established.
 
 ## Additional Details
 
