@@ -9,7 +9,7 @@
 | Source | Session attribution | Contribution |
 |---|---|---|
 | `Campaigns/Sands of Desolation/Session Journal/Blueberry Weary.md` | Original Session 14 | Chronology; victory and two necrotic bones; Nightwalkers/spires; New Phyrexia; guilds; Pirate King and Phantom Blades; Arthur's necklace |
-| `Reconstruction/Sources/Zach’s notes/IMG_8024.heic` | Hand-dated `1/3/25 — Blue Berry Weary` | Independent near-identical event list; spells **Calum**, **Unseen Hand**; notes possible end-of-session navigational confusion |
+| `Reconstruction/Sands of Desolation/Sources/Zach’s notes/IMG_8024.heic` | Hand-dated `1/3/25 — Blue Berry Weary` | Independent near-identical event list; spells **Calum**, **Unseen Hand**; notes possible end-of-session navigational confusion |
 | `Session 15 - Recording 1` (first recap) | Spoken retrospective account of Session 14 | Names **Graves Hellborn** as Pirate King, **Damascus** as Phantom Blades leader, says Grayson took **Creed**, and describes Arthur as **dark-haired** and friendly with the King |
 | `Session 15 - Recording 1` (immediate play after recap) | Session 15, not Session 14 | Weary is **already a blueberry**; the state is a carryover; no Session 14 transformation mechanism preserved |
 | `Recording 25` (B25) | Ending of Session 13 | Starts ambush, **does not** contain defeat, loot or city; establishes boundary only |

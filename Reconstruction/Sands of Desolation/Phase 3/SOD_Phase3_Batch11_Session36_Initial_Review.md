@@ -2,7 +2,7 @@
 
 - Original: legacy 40, Death of a Wanderer, 07-18-2025; blank journal.
 - Corrected number: 36 (June 12 remains probable; July 3 confirmed no session).
-- Sources: Reconstruction/Sources/Zach’s notes/IMG_8054.HEIC and IMG_8055.HEIC, both dated July 18, 2025. Prior Session 35 player-reviewed journal for sequence only.
+- Sources: Reconstruction/Sands of Desolation/Sources/Zach’s notes/IMG_8054.HEIC and IMG_8055.HEIC, both dated July 18, 2025. Prior Session 35 player-reviewed journal for sequence only.
 
 ## Evidence and decisions
 

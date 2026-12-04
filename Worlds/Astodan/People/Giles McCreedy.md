@@ -291,4 +291,4 @@ if (mysteries.length) {
 ## Additional Details
 
 > [!warning]- ✧ Reconstruction Notes
-> The spelling Giles McCreedy comes from the Session 42 handwritten account; the next original journal uses Gyles McCreedy. The alias Gyles is retained as a likely spelling variant. A later reference to Dallas McCreedy is not assumed to identify the same person. See [[Reconstruction/Deferred Evidence Ledger|the deferred evidence ledger]].
+> The spelling Giles McCreedy comes from the Session 42 handwritten account; the next original journal uses Gyles McCreedy. The alias Gyles is retained as a likely spelling variant. A later reference to Dallas McCreedy is not assumed to identify the same person. See [[Deferred Evidence Ledger|the deferred evidence ledger]].

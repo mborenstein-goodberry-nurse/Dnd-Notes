@@ -4,9 +4,9 @@
 
 ## Evidence and results
 
-- Zach's IMG_8041–8050 notes, Session 28 continuity, player review, Wiley's spoiler-limited Discord answers, and two November 27 interviews with Wiley and Emily. See [[Reconstruction/Phase 3/SOD_Phase3_Batch10_Clarification_Ledger|Clarification ledger]]. Interviews retained in private evidence archive; retrospective revelations are not automatically in-character facts.
+- Zach's IMG_8041–8050 notes, Session 28 continuity, player review, Wiley's spoiler-limited Discord answers, and two November 27 interviews with Wiley and Emily. See [[SOD_Phase3_Batch10_Clarification_Ledger|Clarification ledger]]. Interviews retained in private evidence archive; retrospective revelations are not automatically in-character facts.
 - Dracohydra and Evil Noisy Owlbear established; hostile double originated from a Wild Magic surge. Genuine Deck of Many Things drawn; Weary's Throne claim tracked, Mirage changed to Chaotic Neutral, Jonks outcomes unresolved. Aboleth (nickname Dave), Mummy Lord, Bag of Beans and Buster recorded; Buster is a normal imp acquired via surge. Isabelle retained six beans after one planting. Vigor's appearance and Lunitari's instructions recorded, Diane's memory recovery partial, and Curator's apparent corruption unresolved at checkpoint. Core quest stays Active.
-- Away introduced permanently for temporary party separation; Arthur/shared body and Thornwick Away. Party subclass displays, last-known locations, and place metadata reviewed. Lunitari filename canonical, Wonder/Warrick reunion added to Session 27. Imp and Dracohydra inline statblocks, Aboleth and Mummy Lord library lookups. Final QA: [[Reconstruction/Phase 3/SOD_Phase3_Batch10_Final_Checks_Audit|Batch 10 Final Checks Audit]].
+- Away introduced permanently for temporary party separation; Arthur/shared body and Thornwick Away. Party subclass displays, last-known locations, and place metadata reviewed. Lunitari filename canonical, Wonder/Warrick reunion added to Session 27. Imp and Dracohydra inline statblocks, Aboleth and Mummy Lord library lookups. Final QA: [[SOD_Phase3_Batch10_Final_Checks_Audit|Batch 10 Final Checks Audit]].
 
 ## Batch 11 handoff — chronology first
 

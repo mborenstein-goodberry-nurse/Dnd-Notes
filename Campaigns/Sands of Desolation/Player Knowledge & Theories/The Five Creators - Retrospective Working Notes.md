@@ -78,7 +78,7 @@ The player recalls encountering **Guile, Dread, Iferit and Withengar** in a prev
 
 ## Source provenance
 
-- **DM-confirmed:** Wiley's November 18, 2026 PEAK discussion, recording `2026-11-18 21-18-24`, TXT and SRT supplied by the player; see [[Reconstruction/Phase 3/SOD_Divine_Lore_Source_2026-11-18|interview source register]].
+- **DM-confirmed:** Wiley's November 18, 2026 PEAK discussion, recording `2026-11-18 21-18-24`, TXT and SRT supplied by the player; see [[SOD_Divine_Lore_Source_2026-11-18|interview source register]].
 - **Player/fellow-player recollections:** November 17-18, 2026 post-Batch 7 conversations.
 - **Legacy independent list:** [[Campaigns/Sands of Desolation/Other/Arch Demon Notes|Arch Demon Notes]] (valuable as original evidence, not a final taxonomy).
 - **Sands evidence cutoff:** Reconstructed journals through Session 21; later lore is not injected into those narratives.

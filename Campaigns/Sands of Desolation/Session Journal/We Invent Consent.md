@@ -103,4 +103,4 @@ The party identifies former constituents of Sirvana as potential targets for rec
 >
 > **Evidence boundaries:** Kris’s suspicion is not proof of royal responsibility. “Greymond” normalized provisionally to Greymont from player review; no assumption of identity with House Greymont. Goldsmare and Loins Tavern confirmed by player recollection; Gill Bates and Giles McCreedy remain provisional readings. The shorthand about Isabelle becoming Jesus is not interpreted as a literal event. Giles is likely the loyal guardsman based on the player’s recollection, not definitively established. Queen Isabel’s title in this scene refers to PC Isabelle, not automatically the separate Griffin Empire NPC. Diane’s presence is inferred from Weary by established player convention; other attendance remains unverified. No level progression inferred.
 >
-> **Review:** [[Reconstruction/Phase 3/SOD_Phase3_Batch12_Session42_Initial_Review|Session 42 initial review]].
+> **Review:** [[SOD_Phase3_Batch12_Session42_Initial_Review|Session 42 initial review]].

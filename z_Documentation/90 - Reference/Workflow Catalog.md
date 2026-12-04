@@ -92,12 +92,12 @@ The original maintainers have used Discord recordings and **Buzz/Whisper**, expo
 
 **Reference files from Reconstruction archive:**
 
-- `Reconstruction/Phase 2/SOD_Phase_2_Master_Session_Evidence_Crosswalk.md` — overall evidence assignment and uncertainty.
-- `Reconstruction/Phase 2/SOD_Phase_2_Batch_50_Ledger_Phone_Verified.md` — one source batch and source integrity.
-- `Reconstruction/Phase 2/SOD_Phase_2_Batch_B_Recording_Evidence_Ledger.md` and `SOD_Phase_2_Batch_C_Recording_Evidence_Index.md` — independently sourced batches.
-- `Reconstruction/Phase 2/SOD_Phase_2_Zach_Notes_Evidence_Index.md` — independent written evidence.
-- `Reconstruction/Phase 3/SOD_Phase3_Batch1_Final_Closeout.md` and `SOD_Phase3_Batch2_Final_Closeout.md` — reviewed change/quality-control examples.
-- `Reconstruction/Phase 3/SOD_Phase3_Reconstruction_Status.md` — historical checkpoint; **does not prove later commits or merges**.
+- `Reconstruction/Sands of Desolation/Phase 2/SOD_Phase_2_Master_Session_Evidence_Crosswalk.md` — overall evidence assignment and uncertainty.
+- `Reconstruction/Sands of Desolation/Phase 2/SOD_Phase_2_Batch_50_Ledger_Phone_Verified.md` — one source batch and source integrity.
+- `Reconstruction/Sands of Desolation/Phase 2/SOD_Phase_2_Batch_B_Recording_Evidence_Ledger.md` and `SOD_Phase_2_Batch_C_Recording_Evidence_Index.md` — independently sourced batches.
+- `Reconstruction/Sands of Desolation/Phase 2/SOD_Phase_2_Zach_Notes_Evidence_Index.md` — independent written evidence.
+- `Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch1_Final_Closeout.md` and `SOD_Phase3_Batch2_Final_Closeout.md` — reviewed change/quality-control examples.
+- `Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Reconstruction_Status.md` — historical checkpoint; **does not prove later commits or merges**.
 
 Later examples in the Migration snapshot include `SOD_Phase3_Batch10_Clarification_Ledger.md`, `SOD_Phase3_Batch11_Party_History_Link_Review.md`, `SOD_Phase3_Batch11_Final_Checks_Audit.md`, and `SOD_Phase3_Batch11_Final_Closeout.md`. These demonstrate attributed clarifications, title-display journal links, scoped reciprocal relationship review, and provisional date/number mappings without globally renumbering unreconstructed records. Ask for only information known at the historical checkpoint; accept spoiler boundaries and retain unresolved uncertainty.
 

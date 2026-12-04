@@ -99,7 +99,7 @@ Jingles then apparently used [[The Wanderer's Guide to the Multiverse/Spells/Has
 - **Combat details:** The stab wound attributed to Grayson likely concerns Owlbear; the recipient, other foes, critical hit and precise Haste effect remain uncertain.
 
 > [!warning]- ✧ OOC Reconstruction Provenance - Source Limits
-> **Primary evidence:** Zach's dated handwritten page `Reconstruction/Sources/Zach's notes/IMG_8041.HEIC` (original folder uses a curly apostrophe), titled "infini dungeon explorers" and dated **5/2/2025**. This is the principal direct source for Session 29; no session-specific recording was identified in the current reconstruction crosswalk.
+> **Primary evidence:** Zach's dated handwritten page `Reconstruction/Sands of Desolation/Sources/Zach’s notes/IMG_8041.HEIC` (original folder uses a curly apostrophe), titled "infini dungeon explorers" and dated **5/2/2025**. This is the principal direct source for Session 29; no session-specific recording was identified in the current reconstruction crosswalk.
 >
 > **Continuity:** [[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|Session 28]] establishes entry through the entrance riddle and records a possible orb/map event. Session 30's contemporaneous notes (IMG_8042) confirm that a hydra encounter and hostile Owlbear counterpart continued to matter afterward, but events from Session 30 have **not** been moved backward into this journal.
 >

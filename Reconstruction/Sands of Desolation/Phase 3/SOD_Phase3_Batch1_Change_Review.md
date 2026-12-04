@@ -1,13 +1,13 @@
 # Sands of Desolation — Phase 3 / Batch 1 Reconstruction Review
 
-> **ARCHIVAL NOTE (added after final review):** This is the **initial Batch 1 reconstruction/import review**, not the final as-built record. Later player review changed quest statuses, NPC metadata, item/creature references, six-mystery coverage, related-quest filters and chronology details. See [[Reconstruction/Phase 3/SOD_Phase3_Batch1_Final_Closeout|Batch 1 Final Closeout]] for the reviewed state and Batch 2 handoff. Original descriptions below remain as an audit of the initial package, not current instructions to reimport it.
+> **ARCHIVAL NOTE (added after final review):** This is the **initial Batch 1 reconstruction/import review**, not the final as-built record. Later player review changed quest statuses, NPC metadata, item/creature references, six-mystery coverage, related-quest filters and chronology details. See [[SOD_Phase3_Batch1_Final_Closeout|Batch 1 Final Closeout]] for the reviewed state and Batch 2 handoff. Original descriptions below remain as an audit of the initial package, not current instructions to reimport it.
 
 **Working scope:** Session 1 (2024-09-21), Session 2 (2024-09-28), Session 2.5 (tentative 2024-09-30), Session 3 (2024-10-05). Prepared from the three archives supplied November 5, 2026.
 
 ## Sources actually used
 
 - Historical Obsidian journals: `It Begins....md`, `On Death's Door.md`, `Prison Scheming.md`, `Happy Hunger Games!.md`.
-- `Reconstruction/Sources/Old Original Notes - Diane and Weary Quest - Google Docs.pdf`, especially physical PDF pp. **26–30**; those pages run *backward* through sessions and have text that straddles page boundaries.
+- `Reconstruction/Sands of Desolation/Sources/Old Original Notes - Diane and Weary Quest - Google Docs.pdf`, especially physical PDF pp. **26–30**; those pages run *backward* through sessions and have text that straddles page boundaries.
 - B01 `Recording (transcribed on 04-Nov-2026 18-03-37).txt` and `.srt` (~3:41:13): **Session 2**, opening with a firsthand **DM recap of Session 1**. Earlier transcriptions from October 20 and 28 are alternate outputs of the same recording, **not other recordings**.
 - B02 `Recording 2 (transcribed on 04-Nov-2026 13-07-59).txt` and `.srt` (~36:57): Session 3, part 1.
 - B03 `Recording 3 (transcribed on 04-Nov-2026 13-27-14).txt` and `.srt` (~1:32:31): Session 3, part 2.

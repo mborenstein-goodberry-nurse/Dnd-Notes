@@ -16,7 +16,7 @@
 | Quest | Secure and Free the Core, Active, assigned Session 32; provisional quest number 7, following existing reconstructed quests. |
 | Mysteries | Diane’s Altered Memories; The Curator’s Corruption, both unresolved as of Session 32. |
 | Histories | All seven participating party profiles, Jonks Jr, Vigor, Lunitari, Infinite Mausoleum updated. No future deaths or departure statuses. |
-| Provenance | Consolidated clarification ledger; two voice interviews retained in original TXT/SRT files under `Reconstruction/Sources/DM Clarifications/`. These include unrelated conversation; omit from shared/public copies if appropriate. |
+| Provenance | Consolidated clarification ledger; two voice interviews retained in original TXT/SRT files under `Reconstruction/Sands of Desolation/Sources/DM Clarifications/`. These include unrelated conversation; omit from shared/public copies if appropriate. |
 
 ## Review decisions and limitations
 

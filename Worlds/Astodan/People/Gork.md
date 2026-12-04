@@ -292,4 +292,4 @@ if (mysteries.length) {
 ## Additional Details
 
 > [!warning]- ✧ Out-of-Character Knowledge
-> The player recalls that [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] later became particularly attached to Gork. The timing, reason and nature of the attachment are unconfirmed. Later journal references are queued in [[Reconstruction/Deferred Evidence Ledger|the deferred evidence ledger]] rather than incorporated into his Session 37 history.
+> The player recalls that [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] later became particularly attached to Gork. The timing, reason and nature of the attachment are unconfirmed. Later journal references are queued in [[Deferred Evidence Ledger|the deferred evidence ledger]] rather than incorporated into his Session 37 history.

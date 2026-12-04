@@ -33,8 +33,8 @@ Emily states that the first four portraits represent appearances at the time of 
 - Emily connects the changed appearances to Soren's appearance, but does not explain the precise mechanism.
 
 ## Sanitized source
-- [[Reconstruction/Sources/DM & Player Clarifications/2026-12-01 Arcana Unleashed Clarification.txt]]
-- [[Reconstruction/Sources/DM & Player Clarifications/Deferred Evidence/2026-12-03 Drax and Thrax - Soul Split.txt]]
+- [[2026-12-01 Arcana Unleashed Clarification.txt]]
+- [[2026-12-03 Drax and Thrax - Soul Split.txt]]
 
 ## Worldbuilding queue
 

@@ -314,7 +314,7 @@ if (mysteries.length) {
 
 > [!warning]- ✧ Arcana Unleashed — retrospective artwork and lore
 > The Pirate King is named in the Session 40 portrait. Later OOC dialogue describes an illusion concealing his cybernetic appearance; extent and timing of changes remain uncertain. Earlier private observations remain separately sourced.
-> Source: [[Reconstruction/Phase 3/SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|supplemental evidence]].
+> Source: [[SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|supplemental evidence]].
 >
 > ![[z_Assets/Sands of Desolation/Graves Hellborne (Arcana Unleashed).png|240]]
 > ![[z_Assets/Sands of Desolation/Graves Hellborne (Cybernetic Form).png|240]]

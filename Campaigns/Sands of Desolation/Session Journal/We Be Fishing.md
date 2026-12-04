@@ -118,7 +118,7 @@ The party entered the pyramid. [[Campaigns/Sands of Desolation/The Party/Mirage|
 - **The pyramid:** What, if anything, was recovered after the Mummy Lord’s defeat?
 
 > [!warning]- ✧ OOC Reconstruction Provenance - Source Limits
-> **Primary evidence:** Zach's `Reconstruction/Sources/Zach’s notes/IMG_8044.HEIC` through `IMG_8047.HEIC`. The notebook pair (8044–8045) and loose-page pair (8046–8047) are overlapping accounts of the same May 23 session, not separate sessions. The latter pair explicitly gives 2025. The legacy Phase 2 crosswalk maps these photos to former Session 32. No matching recording is identified there.
+> **Primary evidence:** Zach's `Reconstruction/Sands of Desolation/Sources/Zach’s notes/IMG_8044.HEIC` through `IMG_8047.HEIC`. The notebook pair (8044–8045) and loose-page pair (8046–8047) are overlapping accounts of the same May 23 session, not separate sessions. The latter pair explicitly gives 2025. The legacy Phase 2 crosswalk maps these photos to former Session 32. No matching recording is identified there.
 >
 > **Numbering correction:** Player calendar review (November 27, 2026) established that the intervening week was a separate SpongeBob one-shot rather than a missing Sands of Desolation session. We Be Fishing is therefore corrected from sessionNum 32 to 31. The dated eyewitness notes and existing journal agree on May 23; the calendar screenshot displays a one-day discrepancy, so the journal date is preserved pending separate verification. No other journal numbers or evidence index rows have been changed in this review patch. A dedicated downstream numbering migration is still needed (avoid subtracting twice from this journal).
 >
