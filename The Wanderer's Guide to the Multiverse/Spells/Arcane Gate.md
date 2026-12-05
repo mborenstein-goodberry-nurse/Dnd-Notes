@@ -15,7 +15,7 @@ aliases:
 
 Source: Player's Handbook
 
-*6th-level [[Conjuration]]
+*6th-level [[Conjuration]]*
 
 **Casting Time**: 1 action
 **Range**: 500 feet
