@@ -390,6 +390,9 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 
 - **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Expelled from a bar; reason unknown.
 
+- **Separate Wastes expedition:** A Wild Magic surge accidentally granted Thornwick a Wish, enabling him to escape a dangerous encounter and causing a lasting inability to undress. See [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]].
+- **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Escapes the escalating combat alongside Diane, using Dimension Door to evacuate Arthur’s shared-body companions unwillingly.
+
 ## Additional Details
 
 [[Aceso Aid]] — Weary and Diane's shared caravan, drawn in and described by the original character notes (p. 9). The player tentatively dates receiving it to after their marriage.

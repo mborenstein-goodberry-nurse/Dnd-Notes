@@ -676,6 +676,9 @@ if (results.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]]:** While traveling away from New Phyrexia, the party observed at least one Necrotic Spire and reported distant Nightwalkers. A massive skeletal pursuer with devastating **necrotic breath** appeared amid a violent supernatural storm. No species, origin, or causal explanation for the storm is confirmed. During the escape **Noisy Owlbear was killed**; a Wild Magic surge accidentally deafened the party, and Thornwick’s **Immovable Rod** helped delay the pursuer. At the boundary of Foo Fighter territory, the storm did **not** cross. Why the boundary stopped it remains unknown.
 
+- **Separate expedition after the Infinite Mausoleum split:** [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] and [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] encountered floating islands and observed Nightwalkers apparently patrolling the Wastes, possibly near [[Worlds/Astodan/Places/City of Rust|City of Rust]]. They recruited Gork as a guide. See [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]].
+- **Session 42 historical clarification:** Scorpinox (Scorpionox) is also the Sorcerer Kingdom; its colony is associated with the Wastes-option chamber of the Infinite Mausoleum.
+
 ## Additional Details
 
 

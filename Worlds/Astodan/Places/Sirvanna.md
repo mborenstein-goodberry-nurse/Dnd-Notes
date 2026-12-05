@@ -691,7 +691,7 @@ Before Sands of Desolation, the surrounding sub-kingdoms repeatedly intervened a
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** The company attends the royal ball in Sirvana proper.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** The party learns that the former united kingdom fractured into successor entities and that Isabelle’s old royal title may enable reunification. See [[Worlds/Astodan/History/Fragmentation of Sirvana|Fragmentation of Sirvana]].
+- **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** The party learns that the former united kingdom fractured into successor entities after Isabel’s death and that Isabelle’s old royal title may enable reunification. See [[Worlds/Astodan/History/Fragmentation of Sirvana|Fragmentation of Sirvana]].
 
 ## Additional Details
 

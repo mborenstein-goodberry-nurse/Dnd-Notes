@@ -316,9 +316,9 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** Identified by [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Owlbear]]’s corpse as the key to the [[Campaigns/Sands of Desolation/Mysteries/The Spirit Walk|Spirit Walk]]. This is information learned by [[Campaigns/Sands of Desolation/The Party/Diane|Diane]]; Isabelle’s attendance is not established.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Returns to the company and reportedly identifies Charles I in the Arcana Unleashed portrait; identity unverified.
+- **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Returns to the company and identifies [[Worlds/Astodan/People/Godric Griffith|Godric Griffith]] in the Arcana Unleashed portrait (corrected identification).
 
-- **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** [[Worlds/Astodan/People/Giles McCreedy|Giles McCreedy]] recognizes Isabelle as the former Queen of Sirvana. The party learns that her title can be used to seek reunification after the kingdom fragmented.
+- **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** [[Worlds/Astodan/People/Giles McCreedy|Giles McCreedy]] recognizes Isabelle as the former Queen of Sirvana. The party learns that her title can be used to seek reunification after the kingdom fragmented following her death. Giles formerly served as her royal guard; the Pirate Kingdom is excluded from reunification.
 
 ## Additional Details
 

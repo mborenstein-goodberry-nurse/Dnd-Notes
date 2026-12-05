@@ -682,6 +682,8 @@ if (results.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]] (Session 34):** The party likely departs at the beginning of this session.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** The historical notes connect the Sorcerer Kingdom (Scorpinox/Scorpionox) to the people of the mausoleum. Wiley confirms the Wastes-option chamber was associated with a colony established by that kingdom. The player recalls that this is where Diane received her vision of the past. Whether the chamber was the original colony or a recreation remains unresolved.
+
 ## Additional Details
 
 

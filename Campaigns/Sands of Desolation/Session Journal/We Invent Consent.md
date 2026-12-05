@@ -10,7 +10,7 @@ fc-date:
   month: 0
   day: 0
 fc-category: Sessions
-summary: "Kris reports years taken from him, Thornwick is captured, and the party seeks allies in Goldsmare, where Isabelle is recognized as queen and the reunification of Sirvana becomes the next quest."
+summary: "Kris reports years taken from him, Thornwick’s capture is reported, and the party seeks allies in Goldsmare, where Isabelle is recognized as queen and the reunification of Sirvana becomes the next quest."
 tags: []
 gameDate: Unknown (historical date not verified)
 ---
@@ -50,7 +50,7 @@ gameDate: Unknown (historical date not verified)
 > > >
 > > > > [!todo|purple no-title no-icon]
 > > > > ### Gains & Conditions
-> > > > - [[Worlds/Astodan/People/Kris|Kris]]: nine years taken (mechanism unresolved)
+> > > > - [[Worlds/Astodan/People/Kris|Kris]]: nine years taken by a Banshee’s Wail
 > > > > - Thornwick: reported captured
 > > > > - [[Campaigns/Sands of Desolation/Quest Board/Reunite the Kingdom of Sirvana|Reunite the Kingdom of Sirvana]] (new quest)
 >
@@ -71,9 +71,9 @@ gameDate: Unknown (historical date not verified)
 
 ### [[Worlds/Astodan/People/Kris|Kris]] and Thornwick
 
-[[Worlds/Astodan/People/Kris|Kris]] reports that nine years were taken from him. He believes the king is responsible and says he was forced to play for the king. The method by which those years were taken is unknown.
+[[Worlds/Astodan/People/Kris|Kris]] reports that nine years were taken from him. He believes the king is responsible and says he was forced to play for the king. A Banshee’s Wail caused [[Campaigns/Sands of Desolation/Mysteries/Kris’s Missing Years|the loss of nine years]]; Kona identified the physical effects with a Medicine check but failed to identify the magic with Arcana. The cause was known to the party, as clarified by Wiley; the king’s responsibility remains unproved.
 
-The party learns that [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] was captured by Greymont. The possibility that the party itself is being hunted is raised.
+The notes report that [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] was captured by Greymont during the earlier royal ball. Whether this report was a recap or preceded the rescue remains uncertain. The possibility that the party itself is being hunted is raised.
 
 ### Seeking allies
 
@@ -81,19 +81,17 @@ The original journal briefly records a fight, without identifying the opponents 
 
 ### Recognition at the tavern
 
-The original journal records that [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] was kicked out of a bar, without specifying why. At [[Worlds/Astodan/Places/Loins Tavern|Loins Tavern]], [[Worlds/Astodan/People/Giles McCreedy|Giles McCreedy]] <span class="new-tag">new</span>, a firbolg bartender, recognizes [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] as queen and kneels before her. The original journal also describes a loyal guardsman, probably Giles. The party learns that Isabelle was Queen Isabel of the former united Kingdom of Sirvana and that her old title can be used to seek reunification. The identification of the guardsman as Giles is probable. The notes report that the central kingdom became richer after Isabelle’s death. The party takes up the quest to [[Campaigns/Sands of Desolation/Quest Board/Reunite the Kingdom of Sirvana|reunite the Kingdom of Sirvana]].
+The original journal records that [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] was kicked out of a bar, without specifying why. At [[Worlds/Astodan/Places/Loins Tavern|Loins Tavern]], [[Worlds/Astodan/People/Giles McCreedy|Giles McCreedy]] <span class="new-tag">new</span>, a firbolg bartender, recognizes [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] as queen and kneels before her. Giles formerly served as Isabel’s royal guard. The party learns that Isabelle was Queen Isabel of the former united Kingdom of Sirvana and that her old title can be used to seek reunification. The kingdom fragmented after Isabel’s death; the original notes report that the central kingdom subsequently became richer. The party takes up the quest to [[Campaigns/Sands of Desolation/Quest Board/Reunite the Kingdom of Sirvana|reunite the Kingdom of Sirvana]].
 
 ### Additional recorded leads
 
-The party identifies former constituents of Sirvana as potential targets for recognition: [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]], [[Worlds/Astodan/Places/Arbiters of Reason|Arbiters of Reason]], [[Worlds/Astodan/Places/Sun Home|Sun Home]], [[Worlds/Astodan/Places/Resurgence|Resurgence]], [[Worlds/Astodan/Places/The Dominion|The Dominion]], [[Worlds/Astodan/Places/Templars of Fate|Templars of Fate]]. The exact inclusion of the Pirate Kingdom remains uncertain. The original journal also lists “Enuberath”, the sorcerer kingdom, the [[Worlds/Astodan/History/Equalizer War|Equalizer War]] and “same people as the mausoleum”. The first name is provisionally read as [[Worlds/Astodan/People/Anuberath|Anuberath]]; the precise historical relationship to the [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]] remains unclear.
+The party identifies former constituents of Sirvana as potential targets for recognition: [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]], [[Worlds/Astodan/Places/Arbiters of Reason|Arbiters of Reason]], [[Worlds/Astodan/Places/Sun Home|Sun Home]], [[Worlds/Astodan/Places/Resurgence|Resurgence]], [[Worlds/Astodan/Places/The Dominion|The Dominion]], [[Worlds/Astodan/Places/Templars of Fate|Templars of Fate]]. The main cluster must recognize Isabel; New Phyrexia, the Pirate Kingdom, is excluded from this objective. The original journal also lists “Enuberath”, the sorcerer kingdom, the [[Worlds/Astodan/History/Equalizer War|Equalizer War]] and “same people as the mausoleum”. The first name is provisionally read as [[Worlds/Astodan/People/Anuberath|Anuberath]]; The Sorcerer Kingdom is also known as the Scorpinox (Scorpionox) Kingdom and was attacked by the other kingdoms during the Equalizer War. The people encountered after selecting the Wastes option in the [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]] were associated with a colony established by that kingdom; whether the chamber was the original colony or a recreation remains unknown.
 
 ## ✧ Questions & Mysteries
 
-- [[Campaigns/Sands of Desolation/Mysteries/Thornwick’s Capture|Where is Thornwick held?]]
+- [[Campaigns/Sands of Desolation/Mysteries/Thornwick’s Capture|When was Thornwick rescued?]]
 
-- [[Campaigns/Sands of Desolation/Mysteries/Kris’s Missing Years|How were nine years taken from Kris?]]
-
-- How were nine years taken from [[Worlds/Astodan/People/Kris|Kris]], and what role did the king play?
+- Who caused the Banshee’s Wail that took nine years from [[Worlds/Astodan/People/Kris|Kris]], and what role did the king play?
 - Who is Greymont, and what happened to Thornwick?
 - Who directed the party to [[Worlds/Astodan/Places/Goldsmare|Goldsmare]], and which allies might be found there?
 - What connects Anuberath, the Sorcerer Kingdom, the Equalizer War and the mausoleum?
@@ -101,6 +99,7 @@ The party identifies former constituents of Sirvana as potential targets for rec
 > [!warning]- ✧ OOC Reconstruction Provenance
 > **Chronology:** September 5, 2025; legacy Session 47 → canonical Session 42. Sources: original journal and IMG_8063.HEIC / IMG_8065.HEIC. The latter is a fuller version of the same dated page; overlapping lines are counted once. IMG_8064.HEIC shows an undated character-sheet margin with additional names, not securely attributable to this session. August 29 is a documented gap; do not date Thornwick’s capture to September 5 without clarification.
 >
-> **Evidence boundaries:** Kris’s suspicion is not proof of royal responsibility. “Greymond” normalized provisionally to Greymont from player review; no assumption of identity with House Greymont. Goldsmare and Loins Tavern confirmed by player recollection; Gill Bates and Giles McCreedy remain provisional readings. The shorthand about Isabelle becoming Jesus is not interpreted as a literal event. Giles is likely the loyal guardsman based on the player’s recollection, not definitively established. Queen Isabel’s title in this scene refers to PC Isabelle, not automatically the separate Griffin Empire NPC. Diane’s presence is inferred from Weary by established player convention; other attendance remains unverified. No level progression inferred.
+> **Evidence boundaries:** Wiley confirms the Banshee’s Wail and party knowledge, Giles’s name and royal-guard role, the kingdom’s fragmentation after Isabel’s death, the exclusion of the Pirate Kingdom, the Scorpionox/Sorcerer Kingdom identity and its colony connection. Kris’s suspicion does not prove royal responsibility. Capture occurred at the ball; rescue occurred in a later session, probably Session 41, but the September 5 report prevents firm placement. Gill Bates and remaining attendance are unverified. No level progression inferred. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]].
 >
+
 > **Review:** [[SOD_Phase3_Batch12_Session42_Initial_Review|Session 42 initial review]].

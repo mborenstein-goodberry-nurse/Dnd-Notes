@@ -4,7 +4,7 @@ subtype: PC
 date: 12-03-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Kobold adventurer who joins in Session 37 amid Sirvana unrest; seeks a missing brother and later rescues Kris.
+summary: Kobold adventurer who joins in Session 37 amid Sirvana unrest; seeks a missing brother and later rescues his brothers Kris and Kaleb.
 status: Active
 aliases: []
 tags: []
@@ -13,8 +13,12 @@ alignment: Unaligned
 statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Duality of Mason|Duality of Mason]]'
 player: Zach
 race: '[[The Wanderer''s Guide to the Multiverse/Races/Kobold|Kobold]]'
-class: null
-subclass: null
+class:
+- '[[The Wanderer''s Guide to the Multiverse/Classes/Bard/Bard|Bard]]'
+- '[[The Wanderer''s Guide to the Multiverse/Classes/Cleric/Cleric|Cleric]]'
+subclass:
+- '[[The Wanderer''s Guide to the Multiverse/Classes/Bard/College of Glamour|College of Glamour]]'
+- '[[The Wanderer''s Guide to the Multiverse/Classes/Cleric/Order Domain|Order Domain]]'
 level: 13
 startingLevel: 13
 home: null
@@ -24,6 +28,9 @@ relations:
 - person: '[[Worlds/Astodan/People/Kris|Kris]]'
   type: Brother
   certainty: Confirmed (Session 40 notes)
+- person: '[[Worlds/Astodan/People/Kaleb|Kaleb]]'
+  type: Brother
+  certainty: Confirmed (December 4–5 clarification)
 image: null
 ---
 # Kona Threeman
@@ -46,7 +53,7 @@ image: null
 ## Description
 
 
-A kobold with French mannerisms and a habit of smoking (player recollection). He investigates the disappearance of a brother and is concerned about living conditions in Sirvana. Class and subclass remain unconfirmed.
+A kobold with French mannerisms and a habit of smoking (player recollection). He investigates the disappearance of a brother and is concerned about living conditions in Sirvana. He is a College of Glamour Bard and Order Domain Cleric; the class-level split is unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -286,7 +293,9 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Recognizes his brother [[Worlds/Astodan/People/Kris|Kris]] performing at the ball, takes over the performance and extracts Kris to the cart with [[The Wanderer's Guide to the Multiverse/Spells/Dimension Door|Dimension Door]].
 
-- **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Kris reports nine years taken from him and forced performances for the king.
+- **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Kris reports nine years taken from him and forced performances for the king. Kona examines him with Medicine but fails the Arcana check. Wiley confirms the cause was a Banshee’s Wail and known to the party.
+
+- **Session 40 supplemental clarification:** Both [[Worlds/Astodan/People/Kris|Kris]] and [[Worlds/Astodan/People/Kaleb|Kaleb]] were captive at the ball and rescued together. Kris was probably the primary focus of Kona’s search.
 
 ## Additional Details
 
@@ -295,4 +304,4 @@ if (mysteries.length) {
 ### Inventory
 
 > [!warning]- ✧ Out-of-Character Knowledge
-> Bard / College of Eloquence is a tentative player recollection. Order’s Demand (Session 38) is consistent with Order Domain Cleric 2+ if standard rules apply; possible multiclass or homebrew. Confirm with Zach. Level 13 is inferred from shared progression.
+> Zach and the player confirm College of Glamour Bard / Order Domain Cleric. Class levels remain unknown; level 13 is inferred from shared progression. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]].

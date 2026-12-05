@@ -16,6 +16,9 @@ relations:
 - person: '[[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona Threeman]]'
   type: Brother
   certainty: Confirmed (Session 40 notes)
+- person: '[[Worlds/Astodan/People/Kaleb|Kaleb]]'
+  type: Brother
+  certainty: Confirmed (December 4–5 clarification)
 aliases: []
 summary: Musician and Kona’s likely missing brother; rescued from the royal ball and reports nine years taken from him.
 portrait: null
@@ -55,7 +58,7 @@ tags: []
 
 ## Description
 
-A musician and brother of [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona Threeman]]. Kris is likely the missing brother whose disappearance prompted Kona to investigate [[Worlds/Astodan/Organizations/Mechanical Wonders|Mechanical Wonders]], although the connection to the guild has not been established. At the royal ball, he asks Kona to get him out. He later reports being compelled to perform for the king and having nine years taken from him. Whether those were years of lifespan, how they were taken, and who was responsible remain unknown.
+A musician and brother of [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona Threeman]]. Kris is likely the missing brother whose disappearance prompted Kona to investigate [[Worlds/Astodan/Organizations/Mechanical Wonders|Mechanical Wonders]], although the connection to the guild has not been established. At the royal ball, he asks Kona to get him out. He later reports being compelled to perform for the king and having nine years taken from him. Wiley confirms that a Banshee’s Wail caused the loss of nine years. The person responsible and exact circumstances remain unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -293,6 +296,8 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Kona recognizes his brother’s playing at the royal ball in [[Worlds/Astodan/Places/Sirvanna Proper|Sirvanna Proper]]. Kris asks to leave; the notes raise the possibility that his life is being drained. Kona takes over the music, then uses Dimension Door during the commotion to bring Kris into the cart.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Kris says nine years were taken from him, suspects the king, and says he was forced to perform for him. The method, motive and responsibility remain unresolved; see [[Campaigns/Sands of Desolation/Mysteries/Kris’s Missing Years|Kris’s Missing Years]].
+- **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Kris says nine years were taken from him, suspects the king, and says he was forced to perform for him. The cause was a Banshee’s Wail; motive and responsibility remain unresolved; see [[Campaigns/Sands of Desolation/Mysteries/Kris’s Missing Years|Kris’s Missing Years]].
+
+- **Session 40 supplemental clarification:** [[Worlds/Astodan/People/Kaleb|Kaleb]] was also captive and rescued alongside Kris.
 
 ## Additional Details

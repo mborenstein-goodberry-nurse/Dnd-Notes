@@ -1,6 +1,6 @@
 # Sands of Desolation - Party Level Progression
 
-**Checkpoint:** Session 42, September 5, 2025 (Batch 12 final review).
+**Checkpoint:** Session 42, September 5, 2025 (Batch 12 supplemental final review, December 5, 2026).
 
 This is an out-of-character reconstruction ledger, not a record of in-world knowledge. Numeric character `level` fields are working values for the historical checkpoint, not necessarily verified individual sheet values.
 
@@ -13,9 +13,9 @@ This is an out-of-character reconstruction ledger, not a record of in-world know
 | 11 | Session 6, *A Second Session has Hit the Towers*, Batch B Recording 10 (04-Nov-2026 14-37-58): explicit discussion of leveling up to 11 | Confirmed party milestone |
 | 12 | By Session 11, *Amorphous Dreams*, Batch B Recording 14 (04-Nov-2026 15-47-12): explicit correction to 12; reconstructed journal also records level 12 | Confirmed party milestone |
 | 13 | Discord reminder by Skeletor, February 28, 2025, 10:32 PM: party to level up to 13; Session 21 date matches | Confirmed by this date; likely Sessions 20–21, exact award session unknown |
-| 14 | Weary character sheet dated October 17, 2025, reported by player in Batch 12; party shared level per player | Confirmed by player report; not applied to the September 5 checkpoint |
+| 14 | Weary character sheet dated October 17, 2025, and Wiley’s Discord level-14 reminder dated October 17, 2025, both reported by player in Batch 12 | Confirmed by October 17 by player report; exact award session unverified; not applied to September 5 |
 
-The original October 10, 2025 journal *Zach Dies Again* says the party leveled up two sessions earlier. The snapshot lists that earlier session as September 26, 2025 (*The Meetings Keep Dragon On*, currently numbered 50 in the unreconstructed portion). This is a possible level 14 milestone, not a verified level number for that date. Later session numbering remains subject to reconstruction.
+The original October 10, 2025 journal *Zach Dies Again* says the party leveled up two sessions earlier. The snapshot lists that earlier session as September 26, 2025 (*The Meetings Keep Dragon On*, currently numbered 50 in the unreconstructed portion). This is direct journal evidence of an earlier advancement, but does not specify the level. In the December 5, 2026 clarification, the player reported Wiley’s October 17 reminder and suggested the level was awarded at the end of the preceding session (October 10). Retain both September 26 and October 10 as candidate dates; October 10 is the player’s latest working hypothesis, not a confirmed award date. The original journal recap conflicts with that hypothesis if it refers to level 14; reconcile during Batches 13–14. Level 14 is established by October 17. Later session numbering remains subject to reconstruction.
 
 ## Working roster
 

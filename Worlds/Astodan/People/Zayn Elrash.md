@@ -23,7 +23,7 @@ aliases:
 - Zayne
 - Zaiyne
 summary: Historical Arcana Unleashed member identified in the existing portrait record; later history retained separately as OOC lore.
-portrait: null
+portrait: '[[z_Assets/Sands of Desolation/Zayn Elrash (Arcana Unleashed).png]]'
 tags: []
 ---
 # Zayn Elrash
@@ -46,6 +46,8 @@ tags: []
 >   }
 > }
 > ```
+> *Historical portrait — Arcana Unleashed era; not a verified current appearance.*
+>
 > *`=this.summary`*
 >
 > **Status:** `INPUT[inlineSelect(option(Unknown), option(Alive), option(Undead), option(Dead), option(Missing), option(Presumed Dead)):status]`
@@ -300,8 +302,7 @@ if (mysteries.length) {
 > The player confirms that Elrash is his surname and that he was the major antagonist of the previous campaign. The lore contributor describes a fight that severely injured him; he was kept in stasis until [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]] stabilized him and then rebuilt himself with mechanical parts. The contributor attributes both his own and [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]’s cybernetic alterations to Zayn’s work. The suggestion that Heat Metal would affect him is OOC commentary, not a demonstrated or adjudicated result. His return, the fight, stabilization and later appearance are not dated to Session 40.
 > Source: [[SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|Arcana Unleashed supplemental evidence]].
 >
-> **Historical appearance**
-> ![[z_Assets/Sands of Desolation/Zayn Elrash (Arcana Unleashed).png|240]]
+> The historical artwork is displayed in the overview.
 >
 > **Later cybernetic appearance**
 > ![[z_Assets/Sands of Desolation/Zayn Elrash (Cybernetic Form).png|240]]

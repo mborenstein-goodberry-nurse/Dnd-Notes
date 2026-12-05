@@ -20,11 +20,15 @@ affiliations:
   role: Founder
   status: Active
   certainty: Confirmed
+- organization: '[[Worlds/Astodan/Organizations/Arcana Unleashed]]'
+  role: Historical member
+  status: Unknown (present day)
+  certainty: Confirmed (retrospective OOC; Wiley)
 relations:
 - person: '[[Worlds/Astodan/People/Karnet|Karnet]]'
   type: Reported patron is
   certainty: Reported (Session 37; nature unknown)
-portrait: null
+portrait: '[[z_Assets/Sands of Desolation/Thrax (Arcana Unleashed).png]]'
 ---
 # Thrax
 
@@ -46,6 +50,8 @@ portrait: null
 >   }
 > }
 > ```
+> *Historical portrait — Arcana Unleashed era; not a verified current appearance.*
+>
 > *`=this.summary`*
 >
 > **Status:** `INPUT[inlineSelect(option(Unknown), option(Alive), option(Undead), option(Dead), option(Missing), option(Presumed Dead)):status]`
@@ -304,11 +310,13 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn that shit]] (Session 38):** Disperses the crowd with a roar recognized by Diane, temporarily takes Thornwick’s axe, bans the company from the guild and claims knowledge of his missing son.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Depicted in the historical Arcana Unleashed portrait (retrospective DM identification).
+
 ## Additional Details
 
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
 
-> [!warning]- ✧ Disputed historical portrait
-> The notes name Drax, but a later lore-contributor follow-up tentatively favors Thrax. [[Worlds/Astodan/Organizations/Arcana Unleashed|Arcana Unleashed]] membership and the identity of the corresponding portrait remain unresolved. See [[SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|source review]].
+> [!warning]- ✧ Historical portrait
+> Wiley confirms that Thrax was the original Arcana Unleashed member. The historical artwork shown in the overview was previously misnamed Drax; it has been reassigned to Thrax. It is not a verified current portrait. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]]. The nature of the relationship with Drax is deferred.

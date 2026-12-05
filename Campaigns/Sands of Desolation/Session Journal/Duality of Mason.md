@@ -103,6 +103,8 @@ At a tavern run by Arnald <span class="new-tag">new</span>, a human, [[Campaigns
 
 After discussing the town, the group remains near the tavern. [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] slips out into the riots around the [[Worlds/Astodan/Organizations/Mechanical Wonders|Mechanical Wonders]] guild hall, where guards hold the crowd back with pikes. The session ends amid the unrest.
 
+The returning companions had been on a separately played expedition through the Wastes to seek Thornwick’s son. They acquired Gork as a sidekick and guide; see [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]] for the undated account.
+
 ## ✧ Questions & Mysteries
 
 - What is the significance of the long-forgotten dwarven runecraft?
