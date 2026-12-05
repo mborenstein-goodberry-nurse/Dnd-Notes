@@ -10,7 +10,7 @@ fc-date:
   month: 0
   day: 0
 fc-category: Sessions
-summary: "The party attends the ball, sees a curious portrait, and helps Kona extract his brother Kris from the gathering."
+summary: "The party attends the ball, sees a curious portrait, and Kona rescues Kris and Kaleb, and Thornwick is captured during the ensuing conflict."
 tags: []
 gameDate: Unknown (historical date not verified)
 ---
@@ -45,19 +45,21 @@ gameDate: Unknown (historical date not verified)
 > > > > [!todo|green no-title no-icon]
 > > > > ### People & Encounters
 > > > > - [[Worlds/Astodan/People/Kris|Kris]] (first documented direct encounter)
+> > > > - [[Worlds/Astodan/People/Kaleb|Kaleb]] <span class="new-tag">new</span>
 > > > > - Unnamed priest <span class="new-tag">new</span>
-> > > > - [[Worlds/Astodan/People/Drax|Drax]] (portrait)
+> > > > - [[Worlds/Astodan/People/Thrax|Thrax]] (portrait)
 > > > > - [[Worlds/Astodan/People/Graves Hellborne|Pirate King]] (portrait)
 > > > > - [[Worlds/Astodan/People/Karnet|Karnet]] (portrait)
-> > > > - Charles I <span class="new-tag">new</span> (portrait; provisional identification)
+> > > > - [[Worlds/Astodan/People/Godric Griffith|Godric Griffith]] <span class="new-tag">new</span> (portrait)
 > > >
 > > > > [!todo|purple no-title no-icon]
 > > > > ### Gains & Conditions
-> > > > - [[Worlds/Astodan/People/Kris|Kris]] extracted from the ball into the cart; condition unresolved
+> > > > - [[Worlds/Astodan/People/Kris|Kris]] and [[Worlds/Astodan/People/Kaleb|Kaleb]] rescued; Kris’s condition unresolved
+> > > > - Thornwick captured by the Greymonts
 >
 > > [!tip|session-scenes]- Detailed scene overview (expand)
 > > **The royal ball**
-> > - [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] and [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] join the party. At the ball in [[Worlds/Astodan/Places/Sirvanna Proper|Sirvana proper]], the group notices the [[Campaigns/Sands of Desolation/Other/Painting - Arcana Unleashed|Arcana Unleashed portrait]] above the hearth. The notes identify [[Worlds/Astodan/People/Karnet|Karnet]], the Pirate King and Drax in the portrait; Isabelle identifies another figure as Charles I.
+> > - [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] and [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] join the party. At the ball in [[Worlds/Astodan/Places/Sirvanna Proper|Sirvana proper]], the group notices the [[Campaigns/Sands of Desolation/Other/Painting - Arcana Unleashed|Arcana Unleashed portrait]] above the hearth. The portrait depicts [[Worlds/Astodan/People/Karnet|Karnet]], the Pirate King and [[Worlds/Astodan/People/Thrax|Thrax]]; Isabelle identifies [[Worlds/Astodan/People/Godric Griffith|Godric Griffith]].
 > > ---
 > > **[[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] finds [[Worlds/Astodan/People/Kris|Kris]]**
 > > - [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] recognizes [[Worlds/Astodan/People/Kris|Kris]]’s playing and approaches his brother, who asks to be taken out of the gathering. Kona takes over the performance and moves the band onto the dance floor.
@@ -67,6 +69,9 @@ gameDate: Unknown (historical date not verified)
 > > ---
 > > **An extraction**
 > > - Amid a commotion involving Diane, Ozzy and Thornwick, [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] casts [[The Wanderer's Guide to the Multiverse/Spells/Dimension Door|Dimension Door]] to get [[Worlds/Astodan/People/Kris|Kris]] into the cart.
+> > ---
+> > **Combat and capture**
+> > - [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] casts [[The Wanderer's Guide to the Multiverse/Spells/Reverse Gravity|Reverse Gravity]] amid the escalating conflict. [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] is left behind and captured; Diane and Weary evacuate the shared-body companions with [[The Wanderer's Guide to the Multiverse/Spells/Dimension Door|Dimension Door]].
 >
 > > [!footer]
 > > **Previous Session:** [[Campaigns/Sands of Desolation/Session Journal/Session 39 - Missing Journal|Session 39 - Missing Journal]]
@@ -75,7 +80,7 @@ gameDate: Unknown (historical date not verified)
 
 ### The royal ball
 
-[[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] and [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] join the party, and the group enters the ball in [[Worlds/Astodan/Places/Sirvanna Proper|Sirvana proper]]. Above the hearth hangs a [[Campaigns/Sands of Desolation/Other/Painting - Arcana Unleashed|portrait associated with Arcana Unleashed]] <span class="new-tag">new</span>. [[Worlds/Astodan/People/Karnet|Karnet]], the [[Worlds/Astodan/People/Graves Hellborne|Pirate King]] and [[Worlds/Astodan/People/Drax|Drax]] are depicted in the painting. Isabelle tells the party that Charles I <span class="new-tag">new</span> is also in the portrait. The significance of the grouping is unclear.
+[[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] and [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] join the party, and the group enters the ball in [[Worlds/Astodan/Places/Sirvanna Proper|Sirvana proper]]. Above the hearth hangs a [[Campaigns/Sands of Desolation/Other/Painting - Arcana Unleashed|portrait associated with Arcana Unleashed]] <span class="new-tag">new</span>. [[Worlds/Astodan/People/Karnet|Karnet]], the [[Worlds/Astodan/People/Graves Hellborne|Pirate King]] and [[Worlds/Astodan/People/Thrax|Thrax]] are depicted in the painting. Isabelle identifies [[Worlds/Astodan/People/Godric Griffith|Godric Griffith]] <span class="new-tag">new</span> in the portrait. The significance of the grouping is unclear.
 
 ### [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]]’s brother
 
@@ -87,21 +92,24 @@ An unnamed priest <span class="new-tag">new</span> approaches [[Campaigns/Sands 
 
 ### [[Worlds/Astodan/People/Kris|Kris]]’s extraction
 
-Amid the commotion, which the handwritten notes also associate with [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]], [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] casts [[The Wanderer's Guide to the Multiverse/Spells/Dimension Door|Dimension Door]] to extract [[Worlds/Astodan/People/Kris|Kris]] into the [[Campaigns/Sands of Desolation/Other/Aceso Aid|cart]]. What happens afterward is not documented on the surviving page.
+Amid the commotion, which the handwritten notes also associate with [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]], [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] casts [[The Wanderer's Guide to the Multiverse/Spells/Dimension Door|Dimension Door]] to extract [[Worlds/Astodan/People/Kris|Kris]] into the [[Campaigns/Sands of Desolation/Other/Aceso Aid|cart]]. Kona also rescues his brother [[Worlds/Astodan/People/Kaleb|Kaleb]] <span class="new-tag">new</span>; both brothers had been held captive at the ball. Their precise extraction sequence is not established.
+
+### Combat and capture
+
+The dispute escalates into combat. [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] casts [[The Wanderer's Guide to the Multiverse/Spells/Reverse Gravity|Reverse Gravity]]; [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] apparently attacks the Greymonts and goes down. [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] and [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] escape, using [[The Wanderer's Guide to the Multiverse/Spells/Dimension Door|Dimension Door]] to remove [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] and his shared-body companions [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] and [[Campaigns/Sands of Desolation/Other/Soren|Soren]] unwillingly after a failed save. Thornwick is left behind and captured by the Greymonts.
 
 ## ✧ Questions & Mysteries
 
 - [[Campaigns/Sands of Desolation/Mysteries/Kris’s Missing Years|What happened to Kris at the ball?]]
 
-- Why are [[Worlds/Astodan/People/Karnet|Karnet]], the Pirate King, Drax and the figure identified as Charles I depicted together in the Arcana Unleashed portrait?
-- Who was holding [[Worlds/Astodan/People/Kris|Kris]], and what was happening to him?
+- Why are [[Worlds/Astodan/People/Karnet|Karnet]], the Pirate King, Thrax and Godric Griffith depicted together in the Arcana Unleashed portrait?
+- What was happening to [[Worlds/Astodan/People/Kris|Kris]], and who was responsible?
 - Is [[Worlds/Astodan/People/Kris|Kris]] now safe, and is he the brother whose disappearance [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] was investigating?
 
 > [!warning]- ✧ OOC Reconstruction Provenance
 > **Chronology:** August 22, 2025, legacy Session 45 → canonical Session 40. IMG_8062.HEIC is dated August 22 and headed Highlander Rules. Original journal is an empty template. The preceding August 15 session is confirmed played but lacks a narrative; do not infer intervening events.
 >
-> **Evidence boundaries:** “Jonks & Isobell join finally” supports their attendance and arrival here, not definitive absence in every preceding session. Weary attendance inferred from Diane per player convention. Player confirms Arthur’s attendance and Soren’s presence by shared-body circumstances; independent participation by Soren is not established. Nocturne remains unverified. Kris is called Kona’s brother; no proof yet that he is the specific missing brother from Session 37. The note about his life being drained and captivity is written with question marks. “Charles 1st” is retained as Isabelle’s reported identification; the later painting note lists Godric Griffith, Graves Hellborne, Drax, Karnet and Zayine. That later list is not imported into the historical scene, and Charles/Godric identification needs verification; Karnet spelling is now confirmed. Player review confirms the ball was in Sirvana proper and supplies the missing-token confrontation; the exact object, priest identity, Thornwick’s role and aftermath remain unknown. Kris is probably the brother sought, but not definitively confirmed. Later OOC clarification corroborates four members and canonical spellings; Drax versus Thrax and Charles I remain unresolved. Do not import later roster knowledge into the historical scene.
+> **Evidence boundaries:** December 4 group discussion and December 5 Wiley answers correct the handwritten Charles I identification to Godric; Thrax was the original Arcana Unleashed member. The full later roster and soul-split mechanism are not assumed to have been known here. Both brothers were captive; Kaleb’s rescue and combat details come from retrospective player recollection. Wiley confirms capture at the ball. The next-session rescue is recalled but its precise date remains uncertain. Nocturne attendance remains unverified. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]].
 >
-> **Later evidence:** [[SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|Arcana Unleashed supplemental evidence]]. Karnet is the confirmed spelling; other historical questions remain open.
->
+
 > **Review:** [[SOD_Phase3_Batch12_Session40_Initial_Review|Session 40 initial review]].

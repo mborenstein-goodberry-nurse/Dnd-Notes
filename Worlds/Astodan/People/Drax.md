@@ -303,7 +303,6 @@ if (mysteries.length) {
 - **By [[We Meet the Fox|Session 12]] — commissioned enchantments:** The player later confirmed Drax had completed Diane’s +1 scale mail and Weary’s +1 / Hex-enhanced bloodwell vial. **No exact pickup or handoff scene survives in the recordings**; the statement that completion was unverified in Session 7 remains true as of that earlier point.
 - **[[We Meet the Fox|Session 12]]:** With Thrax, investigated the theft of five guild rings. Three were recovered, and the identity of whoever retained the other two was not independently established. The guild prepared supplies for the party's journey.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Named in the historical [[Campaigns/Sands of Desolation/Other/Painting - Arcana Unleashed|portrait]] in the contemporary notes. Later OOC identification is disputed; no new physical appearance established.
 
 ## Additional Details
 
@@ -311,5 +310,5 @@ if (mysteries.length) {
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
 
-> [!warning]- ✧ Disputed historical portrait
-> The notes name Drax, but a later lore-contributor follow-up tentatively favors Thrax. [[Worlds/Astodan/Organizations/Arcana Unleashed|Arcana Unleashed]] membership and the identity of the corresponding portrait remain unresolved. See [[SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|source review]].
+> [!warning]- ✧ Historical portrait correction
+> The handwritten name Drax was corrected by Wiley: Thrax was the original Arcana Unleashed member. Do not assign Drax a historical affiliation on this evidence. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]].

@@ -31,3 +31,11 @@ Worldbuilding overlay prepared for review. Carry open questions forward; do not 
 - New Phyrexia is geographically and politically independent despite its historical ties to Sirvanna; its prior Wastes parent association is restored provisionally.
 - Insurgence refers to Resurgence; merge the duplicate note, preserving the original spelling as an alias. The party emerged from the Infinite Mausoleum somewhere in the eastern outskirts of the Resurgence; entrance parent remains Foo Fighters.
 - Mechanical Wonders’ Sirvanna facility was a local headquarters or large workshop apparently intended mainly for Drax and Thrax; exact settlement still unknown.
+
+## December 5 supplemental decision
+
+The initial audit is historical. Latest findings and remaining uncertainties are tracked in [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Supplemental_Closeout|Supplemental closeout]] and [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]]. Pending Zach evidence is non-blocking; Session 39 remains a documented gap and Session 41 has a provisional retrospective rescue account.
+
+## Final supplemental review — December 5, 2026
+
+The earlier rows record the original review state, not current unresolved questions. See [[SOD_Phase3_Batch12_Supplemental_Closeout|supplemental closeout]] for current findings and remaining questions. Level 14 confirmed by October 17 via player-reported Wiley reminder and character sheet; October 10 is the latest player hypothesis, but the October 10 original journal mentions a level-up two sessions earlier. Reconcile these in Batches 13–14; retain level 13 through Session 42. Zach’s outstanding evidence is non-blocking.

@@ -19,7 +19,7 @@ affiliations:
 relations: []
 aliases: []
 summary: Identified in the existing portrait record as King of the Griffin Empire and a historical Arcana Unleashed member.
-portrait: null
+portrait: '[[z_Assets/Sands of Desolation/Godric Griffith (Arcana Unleashed).png]]'
 tags: []
 ---
 # Godric Griffith
@@ -42,6 +42,8 @@ tags: []
 >   }
 > }
 > ```
+> *Historical portrait — Arcana Unleashed era; not a verified current appearance.*
+>
 > *`=this.summary`*
 >
 > **Status:** `INPUT[inlineSelect(option(Unknown), option(Alive), option(Undead), option(Dead), option(Missing), option(Presumed Dead)):status]`
@@ -288,11 +290,11 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** The party encounters the Arcana Unleashed portrait. The existing painting note identifies Godric, but Zach’s contemporary account records Isabelle identifying Charles I instead. It is not established that Godric was recognized during this encounter, or that Charles I is another name for him.
+- **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Identified by Isabelle in the historical portrait; December 4–5 clarification corrects the erroneous Charles I entry.
 
 ## Additional Details
 
 > [!warning]- ✧ Arcana Unleashed — retrospective artwork and lore
 > The historical portrait is assigned to Godric by elimination from the supplied set; the contributor confirms the roster, not the individual artwork assignment in words. The image shows a historical appearance, not necessarily his current form. Source: [[SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|Arcana Unleashed supplemental evidence]].
->
-> ![[z_Assets/Sands of Desolation/Godric Griffith (Arcana Unleashed).png|240]]
+
+> The historical artwork is displayed in the overview.

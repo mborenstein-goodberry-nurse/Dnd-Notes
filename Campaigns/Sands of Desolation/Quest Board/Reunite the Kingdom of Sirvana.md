@@ -16,7 +16,7 @@ fc-category: Quests
 status: Active
 summary: Seek recognition of Isabel as queen from the successor kingdoms of Sirvana.
 tags: []
-questGiver: null
+questGiver: '[[Worlds/Astodan/People/Giles McCreedy|Giles McCreedy]]'
 assigned: '[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]]'
 people:
 - '[[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]]'
@@ -29,7 +29,6 @@ places:
 - '[[Worlds/Astodan/Places/Resurgence|Resurgence]]'
 - '[[Worlds/Astodan/Places/The Dominion|The Dominion]]'
 - '[[Worlds/Astodan/Places/Templars of Fate|Templars of Fate]]'
-- '[[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]]'
 organizations: []
 mysteries: []
 ---
@@ -66,7 +65,9 @@ mysteries: []
 - [ ] Seek recognition from [[Worlds/Astodan/Places/Resurgence|Resurgence]]
 - [ ] Seek recognition from [[Worlds/Astodan/Places/The Dominion|The Dominion]]
 - [ ] Seek recognition from [[Worlds/Astodan/Places/Templars of Fate|Templars of Fate]]
-- [ ] Clarify whether [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]] (Pirate Kingdom) is included or exempt.
+- [ ] Seek recognition from the main cluster, including [[Worlds/Astodan/Places/Sirvanna Proper|Sirvanna Proper]] (individual target inferred from the cluster; verify in play).
+
+[[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]] (Pirate Kingdom) is excluded, as confirmed by Wiley.
 
 #### Developments
 
@@ -163,4 +164,4 @@ for (const [heading, values] of categories) {
 #### Additional Details
 
 > [!info]- Reconstruction provenance (OOC)
-> The September 5 handwritten account and original journal, together with the player’s retrospective clarification, establish the reunification quest in Session 42. The successor kingdoms are likely diplomatic objectives, not confirmed pledges. New Phyrexia’s participation remains unresolved.
+> The September 5 handwritten account and original journal, together with the player’s retrospective clarification, establish the reunification quest in Session 42. The successor kingdoms are likely diplomatic objectives, not confirmed pledges. Wiley confirms the main cluster is required and the Pirate Kingdom is excluded. Individual targets derive from the existing notes. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]].

@@ -7,13 +7,13 @@ campaigns:
 status: Unknown
 statusAsOf: null
 attitude: Unknown
-organizationType: Other
+organizationType: Adventuring Party
 parentOrganization: null
 relations: []
 headquarters: null
 leader: null
 aliases: []
-summary: Historical group represented in a portrait at the royal ball; purpose, era and current status unknown.
+summary: Pre-war adventuring party depicted in a historical portrait; purpose and present status unknown.
 image: '[[z_Assets/Sands of Desolation/Incomplete Arcana Unleashed Portrait.jpg]]'
 tags: []
 ---
@@ -88,11 +88,11 @@ tags: []
 ## Description
 
 
-A group represented in a historical painting encountered at the royal ball.
+An adventuring party that existed before the Equalizer War, represented in a historical painting encountered at the royal ball.
 
 ## Purpose & Activities
 
-Purpose, founding date and activities remain unknown.
+Wiley confirms the group was an adventuring party before the war. Its purpose, founding date, activities and subsequent fate remain unknown.
 
 ## Members & Leadership
 ```dataviewjs
@@ -302,9 +302,26 @@ if (quests.length) {
 ## Campaign History & Knowledge
 
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** The company sees the [[Campaigns/Sands of Desolation/Other/Painting - Arcana Unleashed|portrait]]. The notes name Drax, Karnet, the Pirate King and Charles I; identification and membership are not identical.
+- **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** The company sees the [[Campaigns/Sands of Desolation/Other/Painting - Arcana Unleashed|portrait]]. The portrait depicts Thrax, Karnet, the Pirate King and Godric Griffith, correcting the handwritten misidentifications.
 
 ## Additional Details
 
+> [!info]- ✧ Historical member portraits
+> Individual artwork depicts the members at the time of the historical painting, not necessarily their present-day appearances. The roster and artwork assignments draw on retrospective evidence.
+>
+> **[[Worlds/Astodan/People/Godric Griffith|Godric Griffith]]**
+> ![[z_Assets/Sands of Desolation/Godric Griffith (Arcana Unleashed).png|240]]
+>
+> **[[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]**
+> ![[z_Assets/Sands of Desolation/Graves Hellborne (Arcana Unleashed).png|240]]
+>
+> **[[Worlds/Astodan/People/Thrax|Thrax]]**
+> ![[z_Assets/Sands of Desolation/Thrax (Arcana Unleashed).png|240]]
+>
+> **[[Worlds/Astodan/People/Zayn Elrash|Zayn Elrash]]**
+> ![[z_Assets/Sands of Desolation/Zayn Elrash (Arcana Unleashed).png|240]]
+>
+> **[[Worlds/Astodan/People/Karnet|Karnet]]** — individual portrait not yet available.
+
 > [!warning]- ✧ Out-of-Character Knowledge
-> Retrospective roster: [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]], [[Worlds/Astodan/People/Godric Griffith|Godric Griffith]], [[Worlds/Astodan/People/Zayn Elrash|Zayn Elrash]], [[Worlds/Astodan/People/Karnet|Karnet]]; the fifth member is disputed between [[Worlds/Astodan/People/Drax|Drax]] and [[Worlds/Astodan/People/Thrax|Thrax]]. See [[SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|supplemental evidence]]. The four corroborated historical affiliations populate the member table; this does not establish present-day membership or what the party recognized in Session 40.
+> Retrospective roster: [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]], [[Worlds/Astodan/People/Godric Griffith|Godric Griffith]], [[Worlds/Astodan/People/Zayn Elrash|Zayn Elrash]], [[Worlds/Astodan/People/Karnet|Karnet]]; [[Worlds/Astodan/People/Thrax|Thrax]] was the original fifth member (Wiley). See [[SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|supplemental evidence]]. The five corroborated historical affiliations populate the member table; this does not establish present-day membership or what the party recognized in Session 40.

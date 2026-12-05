@@ -29,26 +29,27 @@ Counts exclude fractional sessions, worldbuilding work, and newer sessions not i
 
 | Session | Title | Evidence / status |
 |---:|---|---|
-| 37 | Duality of Mason | Initial reconstruction prepared; review and clarifications pending |
-| 38 | Burn that shit | Four photographs of Zach's notes |
+| 37 | Duality of Mason | Reconstructed and reviewed |
+| 38 | Burn that shit | Reconstructed and reviewed; three photographs after July 25 page reassignment |
 | 39 | Unknown | August 15; awaiting possible additional notes from Zach |
 | 40 | Highlander Rules | One photograph of Zach's notes |
-| 41 | Unknown | August 29; awaiting possible additional notes from Zach |
+| 41 | Unknown | August 29; partial retrospective rescue account, date provisional; original notes sought |
 | 42 | We Invent Consent | Two photographs and partial original journal |
 
-Continue reconstructing documented sessions while Zach searches for additional notes. Hold formal batch closeout until his search is resolved. If no further evidence is found, document the missing sessions without inventing events.
+Batch 12 player review and supplemental static audit completed December 5, 2026; local final commit and branch synchronization pending. Session 39 remains a documented gap; Session 41 has a provisional retrospective rescue narrative. Zach’s additional notes and answers are non-blocking and may be incorporated later. See [[SOD_Phase3_Batch12_Supplemental_Closeout|Supplemental closeout]].
 
 ### Batch 12 worldbuilding and closeout
 
-- [ ] Finish session reconstruction and clarification review.
-- [ ] Incorporate additional handwritten evidence if recovered.
-- [ ] Complete artwork-based character and NPC description pass; distinguish visual evidence from inferred lore and uncertain chronology.
-- [ ] Incorporate Noisy Owlbear's class history: first incarnation Barbarian (tentative player recollection); second Barbarian/Druid; Path of the Totem Warrior in both; Druid subclass unknown.
-- [ ] Incorporate Weary's confirmed Trickery Cleric multiclass and Lunitari patron relationship without assigning an unsupported start date or class level.
-- [ ] Reconcile party progression ledger with confirmed milestones and future checkpoints; retain level 13 at the current reconstruction checkpoint.
-- [ ] Update character histories, statuses, relationships, quests, and mysteries supported by this batch.
-- [ ] Audit modified/new notes, including YAML, wikilinks, reciprocal relationships, knowledge boundaries, and campaign independence of Wanderer's Guide references.
-- [ ] Complete final checks and close out Batch 12.
+- [x] Finish available session reconstruction and clarification review.
+- [ ] Incorporate additional handwritten evidence if recovered (non-blocking).
+- [x] Complete artwork-based character and NPC description pass; distinguish visual evidence from inferred lore and uncertain chronology.
+- [x] Incorporate Noisy Owlbear's class history: first incarnation Barbarian (tentative player recollection); second Barbarian/Druid; Path of the Totem Warrior in both; Druid subclass unknown.
+- [x] Incorporate Weary's confirmed Trickery Cleric multiclass and Lunitari patron relationship without assigning an unsupported start date or class level.
+- [x] Reconcile party progression ledger with confirmed milestones and future checkpoints; retain level 13 at the current reconstruction checkpoint.
+- [x] Update character histories, statuses, relationships, quests, and mysteries supported by this batch.
+- [x] Audit modified/new notes, including YAML, wikilinks, reciprocal relationships, knowledge boundaries, and campaign independence of Wanderer's Guide references.
+- [x] Complete final scoped static checks.
+- [ ] Import closeout documentation and complete final local commit/branch synchronization.
 
 This batch concludes Zach's currently archived handwritten session notes.
 
@@ -68,7 +69,7 @@ No known recordings or handwritten pages are assigned to these sessions, but ori
 | 48 | When you mess with the Bean | Brief |
 | 49 | The Whole Burrito | Substantial |
 
-Proposed division: Batch 13 covers 43–46; Batch 14 covers 47–49. Use original journals as primary evidence, supplemented by recollections, later recaps, and player/DM clarification. Apply the level 14 milestone when its placement is sufficiently supported (probable September 26, 2025; confirmed by October 17).
+Proposed division: Batch 13 covers 43–46; Batch 14 covers 47–49. Use original journals as primary evidence, supplemented by recollections, later recaps, and player/DM clarification. Apply the level 14 milestone when its placement is sufficiently supported (confirmed by October 17, 2025; October 10 is the latest player hypothesis, September 26 is a competing journal-based candidate).
 
 ## Batches 15–16 — Recordings return
 
@@ -120,7 +121,7 @@ Future progression checkpoints include level 16 (January 16, 2026, Recording 16)
 |---:|---|---|
 | 18 | The Lost Session | Existing unresolved historical gap; seek recollections or indirect evidence if available |
 | 39 | August 15, 2025 | Await possible additional notes from Zach |
-| 41 | August 29, 2025 | Await possible additional notes from Zach |
+| 41 | August 29, 2025 | Partial retrospective rescue account; original notes and exact rescue date unresolved |
 | 56 | January 9, 2026 | Check surrounding recordings, journals, and DM/player recollections |
 | 75 | July 17, 2026 | Seek notes, recaps, and clarification from participants |
 

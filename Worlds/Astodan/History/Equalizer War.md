@@ -44,5 +44,5 @@ A catastrophic spell ultimately destroyed the empire, reducing its heartland to 
 - How did the City of Brass acquire the name City of Rust, and when was the ancient name rediscovered?
 - Has Wiley subsequently revised any of this early setting account?
 
-> [!warning]- ✧ Session 42 — provisional historical lead
-> The original notes juxtapose Anuberath (written Enuberath), the Sorcerer Kingdom, the Equalizer War and “same people as the mausoleum.” The player tentatively interprets this as the kingdom of Anuberath and his brothers having participated in the war and a connection to the Infinite Mausoleum. Neither participation nor the connection’s nature is confirmed. See [[SOD_Phase3_Batch12_Clarification_Ledger|clarification ledger]].
+> [!warning]- ✧ Session 42 — supplemental historical clarification
+> Wiley confirms the Sorcerer Kingdom is also called the Scorpionox Kingdom (Scorpinox/Scorpinosis variants in earlier sources). It was attacked by the other kingdoms during the Equalizer War. The Wastes-selected chamber of the Infinite Mausoleum contained people from a colony established by that kingdom. This does not establish the initial instigator, the brothers’ precise roles or whether the chamber is a recreation. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]].

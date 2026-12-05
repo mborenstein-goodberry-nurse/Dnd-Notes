@@ -22,7 +22,7 @@ affiliations:
   status: Unknown (present day)
   certainty: Confirmed (retrospective OOC)
 relations: []
-portrait: null
+portrait: '[[z_Assets/Sands of Desolation/Graves Hellborne (Arcana Unleashed).png]]'
 ---
 # Graves Hellborne
 
@@ -44,6 +44,8 @@ portrait: null
 >   }
 > }
 > ```
+> *Historical portrait — Arcana Unleashed era; not a verified current appearance.*
+>
 > *`=this.summary`*
 >
 > **Status:** `INPUT[inlineSelect(option(Unknown), option(Alive), option(Undead), option(Dead), option(Missing), option(Presumed Dead)):status]`
@@ -316,5 +318,7 @@ if (mysteries.length) {
 > The Pirate King is named in the Session 40 portrait. Later OOC dialogue describes an illusion concealing his cybernetic appearance; extent and timing of changes remain uncertain. Earlier private observations remain separately sourced.
 > Source: [[SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|supplemental evidence]].
 >
-> ![[z_Assets/Sands of Desolation/Graves Hellborne (Arcana Unleashed).png|240]]
+> The historical artwork is displayed in the overview.
+>
+> **Later cybernetic appearance (OOC)**
 > ![[z_Assets/Sands of Desolation/Graves Hellborne (Cybernetic Form).png|240]]

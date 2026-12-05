@@ -26,8 +26,8 @@ relations:
   type: Enemy; Thornwick attributes his exile and skull curse to her
   certainty: Confirmed
 - person: '[[Worlds/Astodan/People/Gork|Gork]]'
-  type: Has personal assistant
-  certainty: Reported (Session 37 notes)
+  type: Has sidekick
+  certainty: Confirmed (December 4–5 clarification)
 image: '[[z_Assets/Sands of Desolation/Thornwick.jpg]]'
 ---
 # Thornwick
@@ -323,7 +323,7 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]]:** Joined the group investigating the lightning-wreathed obelisk and was later reported flying around the [[Worlds/Astodan/Places/Luciferian Caldera|Caldera]] while enormously enlarged. The spell or ability involved is not firmly established.
 - **[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]:** Rejoined the others at the crater rim and continued toward the descent into the [[Worlds/Astodan/Places/Luciferian Caldera|Caldera]].
 
-- **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** Temporarily steps away from the main company on a sidequest while the others enter the [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]. Dalton plays [[Campaigns/Sands of Desolation/The Party/Jingles|Jingles]] during the separation. The precise destination and activities are not established. Status: **Away**.
+- **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** Temporarily steps away from the main company on a sidequest while the others enter the [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]. Dalton plays [[Campaigns/Sands of Desolation/The Party/Jingles|Jingles]] during the separation. See [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]] for the separately played search for his son through the Wastes. Status: **Away**.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** In a separate scene, [[Worlds/Astodan/People/Evil Noisy Owlbear|Evil Owlbear]] attempts unsuccessfully to turn Thornwick and [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] against the party. Main party did not witness this; Thornwick remains Away.
 
@@ -331,14 +331,16 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn that shit]] (Session 38):** [[Worlds/Astodan/People/Thrax|Thrax]] temporarily takes his axe, claims to know where his son is and who holds him. The axe returns by an unclear mechanism.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Involved in the commotion at the royal ball.
+- **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Apparently attacks the Greymonts during the ball, goes down and is captured after the party escapes.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Reported captured by Greymont; exact capture date and location unknown.
+- **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Capture reported in the notes; Wiley places it at the ball. The player recalls a successful covert rescue the following session, probably Session 41, but exact placement is unresolved. Missing status is retained provisionally pending chronology.
 
 ## Additional Details
 
 
 ### Unique Abilities
+
+- **Inability to Undress:** A lasting magical effect from a Wish accidentally granted by Weary’s Wild Magic surge. Clothing reappears, repairs or reasserts itself if he tries to remove or destroy it. See [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]].
 
 ### Inventory
 

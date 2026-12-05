@@ -373,6 +373,8 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 
 - **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Present by established joint-player attendance convention; the company seeks allies in Goldsmare.
 
+- **Session 40 supplemental clarification:** Escapes the ball combat with Weary; the pair evacuate Arthur’s shared-body companions using Dimension Door. They later learn Evil Owlbear attempted to turn Thornwick and Damien against them; the attempt fails.
+
 ## Additional Details
 
 > [!warning]- ✧ Out-of-Character Knowledge

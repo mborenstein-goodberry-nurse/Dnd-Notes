@@ -11,7 +11,7 @@ tags:
 
 ## Priority search checklist
 
-> [!important] High priority — No narrative evidence
+> [!important] High priority — Missing original accounts
 > - [ ] August 15, 2025 — Session 39, title unknown
 > - [ ] August 29, 2025 — Session 41, title unknown
 
@@ -37,7 +37,7 @@ tags:
 | August 8 | — | Canceled | No session |
 | August 15 | 39 | Unknown | Missing |
 | August 22 | 40 | Highlander Rules | 1 photograph |
-| August 29 | 41 | Unknown | Missing |
+| August 29 | 41 | Unknown | Partial retrospective account; original notes missing |
 | September 5 | 42 | We Invent Consent | 2 photographs and original journal |
 | September 12 | 43 | We Forget Consent | Extensive original journal |
 | September 19 | 44 | Touching Kona's Wood | Substantial original journal |
@@ -58,12 +58,12 @@ tags:
 ## Useful clarification targets
 
 - [ ] Confirm whether a session occurred October 31, 2025.
-- [ ] Confirm the precise level 14 advancement date (September 26 is a working hypothesis; level 14 confirmed by October 17).
+- [ ] Confirm the precise level 14 advancement date (October 10 is the latest player hypothesis; September 26 remains a competing journal-based candidate; confirmed by October 17).
 - [ ] Identify undated notes by events, attendance, or surrounding pages before assigning them to a session.
 - [ ] Preserve original photographs and any date or page-order information when adding new evidence.
 
 > [!note] Reconstruction handling
-> Continue reviewing the documented Batch 12 sessions while awaiting additional notes. Incorporate newly recovered material before batch closeout where possible. Do not invent events for unrecovered sessions.
+> Continue reviewing the documented Batch 12 sessions while awaiting additional notes. Batch 12 supplemental review is complete; incorporate newly recovered material retrospectively or in the appropriate future batch. Outstanding evidence does not block Batch 13. Do not invent events for unrecovered sessions.
 
 Related: [[SOD_Phase3_Remaining_Migration_Roadmap|Remaining Migration Roadmap]]
 

@@ -165,7 +165,7 @@ if (members.length) {
 ## Associated Places
 
 - [[Worlds/Astodan/Places/Anvil's Flame|Anvil's Flame]] — headquarters.
-- [[Worlds/Astodan/Places/Sirvanna|Sirvanna]] — a local headquarters and large workshop visited in Sessions 36–38, apparently intended primarily for Drax and Thrax rather than a large guild membership; exact settlement within the kingdom remains unconfirmed.
+- [[Worlds/Astodan/Places/Sirvanna|Sirvanna]] — a local headquarters and large workshop visited in Sessions 36–38, apparently intended primarily for Drax and Thrax rather than a large guild membership; Wiley confirms the guild hall was in one of the southern settlements of the main empire; exact settlement remains unconfirmed.
 
 ## Organization Relationships
 ```dataviewjs

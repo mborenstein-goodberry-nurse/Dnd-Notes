@@ -82,7 +82,7 @@ Damien's individual goals, affiliations, and further relationships remain unconf
 - **[[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]]:** Present with the group that investigated the Caldera obelisk; the figure of light was recovered after the structure was broken.
 - **[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]:** Scouted the crater rim while the companions planned a way down. Found a descent structure and communicated his observations.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** The shared body temporarily leaves the main company on a sidequest during the Infinite Mausoleum expedition. The individual in control and the details of the sidequest are unknown. Roster status is tracked on [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]].
+- **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** The shared body temporarily leaves the main company on a sidequest during the Infinite Mausoleum expedition. The player recalls Damien traveling with Thornwick through the Wastes to search for his son; see [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]]. Roster status is tracked on [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]].
 
 ## Shared Body
 

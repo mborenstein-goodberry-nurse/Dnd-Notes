@@ -14,10 +14,10 @@ origin: null
 affiliations: []
 relations:
 - person: '[[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]'
-  type: Personal assistant to
-  certainty: Reported (Session 37 notes)
+  type: Sidekick to
+  certainty: Confirmed (December 4–5 clarification)
 aliases: []
-summary: Identified as Thornwick’s personal assistant; later attachment from Ozzy noted retrospectively.
+summary: Gnome sidekick to Thornwick; navigational familiarity with the Wastes helped the pair return to the party.
 portrait: null
 tags: []
 ---
@@ -55,7 +55,7 @@ tags: []
 
 ## Description
 
-Personal assistant to [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]], as identified in the handwritten notes when Thornwick and Arthur rejoin the party in Sirvanna. The source does not describe his appearance, origins, duties or the circumstances under which he became Thornwick’s assistant.
+Personal assistant to [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]], as identified in the handwritten notes when Thornwick and Arthur rejoin the party in Sirvanna. A gnome recruited during Thornwick and Damien’s separate expedition through the Wastes. He served as a guide with knowledge of the region, comparable to Noisy Owlbear’s role. The precise circumstances of recruitment are disputed. See [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]].
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -292,4 +292,4 @@ if (mysteries.length) {
 ## Additional Details
 
 > [!warning]- ✧ Out-of-Character Knowledge
-> The player recalls that [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] later became particularly attached to Gork. The timing, reason and nature of the attachment are unconfirmed. Later journal references are queued in [[Deferred Evidence Ledger|the deferred evidence ledger]] rather than incorporated into his Session 37 history.
+> The player recalls that [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] later became particularly attached to Gork. Vanessa clarifies that the attachment was partly Ozzy teasing Thornwick. A later soul transaction is deferred; Warrick was not involved in the recruitment account. Later journal references are queued in [[Deferred Evidence Ledger|the deferred evidence ledger]] rather than incorporated into his Session 37 history.

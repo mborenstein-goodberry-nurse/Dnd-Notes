@@ -3,8 +3,8 @@ type: Mystery
 date: 12-03-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Unresolved
-summary: How were nine years taken from Kris, and who was responsible?
+status: Resolved
+summary: What caused Kris to lose nine years?
 people:
 - '[[Worlds/Astodan/People/Kris|Kris]]'
 - '[[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona Threeman]]'
@@ -32,6 +32,8 @@ tags: []
 
 
 - Kris asks to leave the ball in Session 40 and reports nine years taken in Session 42. His suspicion of the king is not proof.
+
+- Wiley confirmed the Banshee’s Wail as the cause. Kona’s Medicine check revealed the physical effects; the Arcana check failed, but the party was aware of the cause. This resolves the mystery of what caused the loss of nine years. Who caused the Wail, and whether the king was responsible, remain separate unanswered questions. Source: [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]].
 
 ## Discoveries
 

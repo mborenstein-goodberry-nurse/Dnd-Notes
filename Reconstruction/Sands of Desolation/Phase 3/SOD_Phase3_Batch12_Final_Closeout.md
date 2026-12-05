@@ -33,3 +33,7 @@ Verify sources and batch size against evidence crosswalk and Zach notes before r
 - [ ] Begin Batch 13 from fresh committed snapshot.
 
 **Closeout:** Player-reviewed; static QA passes after corrective overlay and duplicate removal. Sessions 39 and 41 remain documented gaps. Final import and Git operations not verified.
+
+## December 5 supplemental decision
+
+The initial audit is historical. Latest findings and remaining uncertainties are tracked in [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Supplemental_Closeout|Supplemental closeout]] and [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]]. Pending Zach evidence is non-blocking; Session 39 remains a documented gap and Session 41 has a provisional retrospective rescue account.

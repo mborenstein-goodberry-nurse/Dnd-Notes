@@ -16,7 +16,7 @@ relations: []
 aliases:
 - Gyles
 - Gyles McCreedy
-summary: Firbolg bartender and probable loyal guardsman whose recognition of Isabelle opens the Sirvanna reunification quest.
+summary: Firbolg bartender and former royal guard whose recognition of Isabelle opens the Sirvanna reunification quest.
 portrait: null
 tags: []
 ---
@@ -54,7 +54,7 @@ tags: []
 
 ## Description
 
-A firbolg bartender at [[Worlds/Astodan/Places/Loins Tavern|Loins Tavern]] in [[Worlds/Astodan/Places/Goldsmare|Goldsmare]], recalled as having a cow-like appearance. He recognizes [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] as Queen Isabel and kneels before her. The original journal also describes a guardsman loyal to the queen, likely Giles; his exact former rank and duties remain unverified. His recognition helps the party discover that Isabelle can seek the reunification of the former Kingdom of Sirvanna.
+A firbolg bartender at [[Worlds/Astodan/Places/Loins Tavern|Loins Tavern]] in [[Worlds/Astodan/Places/Goldsmare|Goldsmare]], recalled as having a cow-like appearance. He recognizes [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] as Queen Isabel and kneels before her. Wiley confirms Giles formerly served as Isabel’s royal guard; his exact rank and duties remain unverified. His recognition helps the party discover that Isabelle can seek the reunification of the former Kingdom of Sirvanna.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -286,7 +286,7 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** At Loins Tavern, Giles recognizes Isabelle and kneels. During this encounter, the party learns that her former royal title can be used to seek recognition from the successor kingdoms. The party takes up [[Campaigns/Sands of Desolation/Quest Board/Reunite the Kingdom of Sirvana|Reunite the Kingdom of Sirvana]]. The original account also notes that the central kingdom became richer after Isabelle’s death; the exact speaker is not established.
+- **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** At Loins Tavern, Giles, her former royal guard, recognizes Isabelle and kneels. During this encounter, the party learns that her former royal title can be used to seek recognition from the successor kingdoms. The party takes up [[Campaigns/Sands of Desolation/Quest Board/Reunite the Kingdom of Sirvana|Reunite the Kingdom of Sirvana]]. The original account also notes that the central kingdom became richer after Isabelle’s death; the exact speaker is not established.
 
 ## Additional Details
 

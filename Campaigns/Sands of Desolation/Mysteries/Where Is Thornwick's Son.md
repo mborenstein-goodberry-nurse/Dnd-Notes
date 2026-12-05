@@ -37,6 +37,8 @@ tags: []
 - **[[We find Thornwick's Son|Session 13]]:** Diane successfully scried on Thornwick's son and saw him **alive, apparently healthy and well cared for**, in engraved armor in an **unidentified castle** with an intelligent white-boned, angelic-winged undead. He seemed to be serving as a squire or trainee, but his role, allegiance, and freedom of choice remain uncertain. The undead detected and destroyed the scrying sensor. **Johnwick Nightshade** is the provisional name from the original journal, pending verification. His geographical whereabouts and prospects for reunion are still unknown; this is why the mystery is **Partially Answered**, not Resolved.
 - [[Baba Eris Whitewood]] is central to Thornwick's account of his kingdom's destruction and exile, but her defeat in Session 10 did not resolve the whereabouts of his child.
 
+- During the separately played [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]], Thornwick encounters a false version of his son that decays into an undead figure and taunts him. It does not establish the real son’s location or involvement of the Fox.
+
 ## Discoveries
 
 ### Sessions Referencing This Mystery

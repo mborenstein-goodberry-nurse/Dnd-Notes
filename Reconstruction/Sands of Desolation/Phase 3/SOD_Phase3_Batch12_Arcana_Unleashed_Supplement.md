@@ -19,7 +19,7 @@ Emily states that the first four portraits represent appearances at the time of 
 |---|---|---|
 | Graves Hellborne | Historical | [[z_Assets/Sands of Desolation/Graves Hellborne (Arcana Unleashed).png]] |
 | Godric Griffith | Historical (by elimination from roster and image set) | [[z_Assets/Sands of Desolation/Godric Griffith (Arcana Unleashed).png]] |
-| Drax | Historical (filename retained; identity disputed) | [[z_Assets/Sands of Desolation/Drax (Arcana Unleashed).png]] |
+| Thrax | Historical (reassigned following Wiley’s confirmation; originally named Drax) | [[z_Assets/Sands of Desolation/Thrax (Arcana Unleashed).png]] |
 | Zayn | Historical | [[z_Assets/Sands of Desolation/Zayn Elrash (Arcana Unleashed).png]] |
 | Graves Hellborne | Later, cybernetic form | [[z_Assets/Sands of Desolation/Graves Hellborne (Cybernetic Form).png]] |
 | Zayn Elrash | Later, cybernetic form | [[z_Assets/Sands of Desolation/Zayn Elrash (Cybernetic Form).png]] |
@@ -43,3 +43,11 @@ The organization and four corroborated historical member affiliations are now re
 ## December 3 follow-up
 
 The lore contributor tentatively favors Thrax (black dragonborn), advises checking with the DM, and corroborates a similar phenomenon to the proposed soul split. This supersedes certainty, not the historical Session 40 transcription. The surname Elrash is confirmed. Keep exact mechanism and chronology deferred.
+
+## December 5 DM clarification — supersedes disputed identifications
+
+Wiley: “Thrax was the original”; Arcana Unleashed was an adventuring party before the war. Godric replaces the erroneous Charles I identification; Charles belongs to a story on another continent. The filename of the historical Thrax portrait still says Drax; rename locally through Obsidian after review. The mechanism behind Drax and Thrax remains deferred. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]].
+
+## December 5 resolution and portrait application
+
+Wiley confirms that Thrax was the original member and that Arcana Unleashed was an adventuring party before the war. Charles I was an erroneous identification, unrelated to this portrait. The historical artwork formerly labeled Drax is assigned to Thrax following the DM clarification and player approval; the historical portraits of Thrax, Godric Griffith, Graves Hellborne and Zayn Elrash are displayed in their NPC overviews and in the organization’s historical gallery. The later cybernetic images remain separate OOC artwork. Karnet has no individual portrait yet. Earlier disputed roster statements above are retained as evidence history, not the current conclusion. Godric’s individual artwork assignment remains based on elimination. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]].

@@ -26,3 +26,7 @@ Artwork is a visual reference, not evidence of when a character appeared or acqu
 ## Verification
 
 All new image link targets checked against the supplied asset archive, YAML of modified notes parsed, no existing relationship or chronology fields changed. Obsidian rendering and local import/Git commit not verified.
+
+## December 5 supplemental decision
+
+The initial audit is historical. Latest findings and remaining uncertainties are tracked in [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Supplemental_Closeout|Supplemental closeout]] and [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]]. Pending Zach evidence is non-blocking; Session 39 remains a documented gap and Session 41 has a provisional retrospective rescue account.

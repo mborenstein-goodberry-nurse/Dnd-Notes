@@ -1,6 +1,6 @@
 # Sands of Desolation - Phase 3 Reconstruction Status
 
-> **Reconstruction progress tracker.** This lists **reviewed historical checkpoints**, not the campaign's actual current Session 90 position. The Git commit/merge states must be updated only after those actions are confirmed locally.
+> **Reconstruction progress tracker.** This lists **reviewed historical checkpoints**, not the campaign's actual current Session 93 position. The Git commit/merge states must be updated only after those actions are confirmed locally.
 
 | Batch | Sessions included | Review state | Evidence and handoff |
 |---|---|---|---|
@@ -20,7 +20,7 @@
 
 | 11 - Mausoleum conclusion & Sirvana | Sessions 33–36 (legacy 35, 37, 39, 40) | **Player-reviewed; final scoped static QA passed after corrective overlay; import/commit pending** | [[SOD_Phase3_Batch11_Final_Closeout|Batch 11 Closeout]] · [[SOD_Phase3_Batch11_Clarification_Ledger|Clarification ledger]] |
 
-| 12 - Sirvana unrest & reunification | Sessions 37–42 (39 and 41 documented gaps) | **Player-reviewed; final scoped static audit passed after corrective overlay and duplicate removal; local import/commit pending** | [[SOD_Phase3_Batch12_Final_Closeout|Batch 12 Closeout]] · [[SOD_Phase3_Batch12_Clarification_Ledger|Clarification ledger]] |
+| 12 - Sirvana unrest & reunification | Sessions 37–42 (39 gap; 41 partial/date provisional) | **Supplemental player-reviewed; scoped static audit passed December 5; final documentation import, commit and sync pending; Zach follow-ups non-blocking** | [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Supplemental_Closeout|Supplemental closeout]] |
 
 ## Supplemental historical clarifications — Batches 0–9 (November 2026)
 

@@ -292,7 +292,7 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Infinidungeon Explorers|Infinidungeon Explorers]] (Session 29):** Appears following a bad Wild Magic surge after Owlbear snorts an unidentified substance.
 - **[[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...|A Fucking Hydra of all Things...]] (Session 30):** Deceives Jonks into believing the original Owlbear is evil; player tentatively recalls the double fleeing, but destination is unknown.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** In a separate scene known to the players, tries unsuccessfully to turn Arthur and Thornwick against the party. Location unknown; main party did not witness this.
+- **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** In a separate scene known to the players, tries unsuccessfully to turn Arthur and Thornwick against the party. Occurs during the separate Wastes expedition; exact location unknown. The main party did not witness this but Diane and Weary later learn of the accusations. See [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]].
 
 ## Additional Details
 
