@@ -1,39 +1,39 @@
 # Preliminary Chronology
 
-Baseline 2026-12-04. Rows are original source-number slots, not reconciled canonical sessions. A numbered entry may be extremely brief or mechanical only. 68/97 whole-numbered slots have a populated source heading; 29 are unmatched. Two fractional headings (58.5 and 78.5) and seven unassigned early entries are additional, not counted as confirmed unique games. No global renumbering.
+Baseline 2026-12-04. Rows are original source-number slots, not reconciled canonical sessions. A numbered entry may be extremely brief or mechanical only. 88/97 whole-numbered slots have a populated or tentatively numbered source heading after the recovered VE export; 9 are unmatched. Two fractional headings (58.5 and 78.5) and seven unassigned early entries are additional, not counted as confirmed unique games. No global renumbering.
 
 Related: [[Source Inventory]] · [[Reconstruction Ledger]] · [[Reconstruction Status Tracker]]
 
 ## Numbered source coverage
 
-A = Austin early; K = Keera; C = Charm; V = Valerie; J = vault journals. Dates below are recorded in J and corroborated by the calendar, not independently verified attendance. Canonical numbering remains pending local reconciliation.
+A = Austin early; VE = recovered original Valerie journal; K = Keera; C = Charm; V = returned Valerie; J = baseline vault journals. Dates below are recorded in J and corroborated by the calendar, not independently verified attendance. Canonical numbering remains pending local reconciliation.
 
 | Source number | Populated sources | Recorded played date (J) | Notes |
 |---:|---|---|---|
-| 1 | — | — |  |
+| 1 | A, VE | — | Flamerule 13 |
 | 2 | — | — |  |
-| 3 | — | — |  |
-| 4 | — | — |  |
-| 5 | — | — |  |
-| 6 | — | — |  |
+| 3 | A, VE | — |  |
+| 4 | VE | — |  |
+| 5 | VE | — |  |
+| 6 | VE | — | Second block may belong to 7 |
 | 7 | — | — |  |
-| 8 | — | — |  |
+| 8 | VE | — |  |
 | 9 | — | — |  |
-| 10 | — | — |  |
-| 11 | — | — |  |
-| 12 | — | — |  |
-| 13 | — | — |  |
-| 14 | — | — |  |
-| 15 | — | — |  |
-| 16 | — | — |  |
-| 17 | — | — |  |
-| 18 | — | — |  |
-| 19 | — | — |  |
-| 20 | A | — | Uktar 13 |
-| 21 | — | — |  |
-| 22 | — | — |  |
-| 23 | — | — |  |
-| 24 | — | — |  |
+| 10 | VE | — |  |
+| 11 | VE | — |  |
+| 12 | VE | — |  |
+| 13 | VE | — |  |
+| 14 | VE | — | Tentative source heading |
+| 15 | VE | — |  |
+| 16 | VE | — |  |
+| 17 | VE | — |  |
+| 18 | VE | — |  |
+| 19 | VE | — |  |
+| 20 | A, VE | — | Uktar 13 |
+| 21 | VE | — |  |
+| 22 | VE | — |  |
+| 23 | VE | — |  |
+| 24 | VE | — | Uktar 20 |
 | 25 | K | — |  |
 | 26 | K | — |  |
 | 27 | K | — |  |
@@ -114,15 +114,15 @@ A = Austin early; K = Keera; C = Charm; V = Valerie; J = vault journals. Dates b
 
 | Heading | Placement |
 |---|---|
-| Day 1 (Flamerule 13) | Probable opening session, number unconfirmed |
-| Day 12 | After Day 1; exact session unknown |
-| Day 23 | After Day 12; exact session unknown |
+| Day 1 (Flamerule 13) | Session 1 confirmed by VE date and CL roster |
+| Day 12 | Possibly Session 2; unconfirmed; Clubfoot cursed Wrongo |
+| Day 23 | Strong Session 3 match (goblins and mine timing) |
 | Day 33 | After Day 23; exact session unknown |
-| Day 42 | After Day 33; exact session unknown |
+| Day 42 | Possible overlap with Session 8; not assigned |
 | Flamerule 18 | Placement/year uncertain |
-| Uktar 5 | Possibly before Session 20 |
+| Uktar 5 | Possible overlap with Sessions 18–19; not assigned |
 
-The 11/11/10/9-day intervals suggest tenday downtime, but the user does not recall whether this was a regular convention. Do not assign Sessions 1–5 as fact.
+The elapsed-day intervals suggest downtime; VE Session 6 records a tenday, but regularity is unverified. Do not convert other elapsed days into numbered sessions by arithmetic.
 
 ## Scheduling calendar (sanitized transcription)
 
@@ -160,3 +160,9 @@ The 11/11/10/9-day intervals suggest tenday downtime, but the user does not reca
 - May 23, June 6, June 20, and October 10 are unassigned scheduled events between known journal dates. Cancellations, unnumbered games, or numbering differences are possible.
 - Aug 15 and Sep 12 fall between J92 and J95; do not assign K93–94 by arithmetic alone.
 - Keep scheduled date, actual played date, source number, canonical number and in-game date distinct. In-game calendar normalization deferred.
+
+## Batch 1 journal import (2026-12-05)
+
+21 journals prepared for slots 1, 3–6, 8, 10–24; Session 14 tentative. No journals for 2, 7 or 9. Real-world dates unknown; no `fc-date` values fabricated. Early 1940 DR is provisionally recalled but conflicts with later 1895 metadata. December 5 session is numbered 98 per player clarification; its TXT/SRT transcript pair is now present in `Sources/Transcripts/`. No attendance or event content yet assessed.
+
+**2026-12-06 supplement:** Session 98 transcript received; the 88/97 coverage figure above is retained as the historical source baseline, not current transcript coverage.

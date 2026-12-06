@@ -1,6 +1,6 @@
 # Reconstruction Status Tracker
 
-Last updated: 2026-12-04. Stage 3 static modernization and imported-snapshot audit complete; closeout package ready to import. Homepage and sample maps visually confirmed; banner-height 650 preserved. Calendar registration, date, Leaflet configuration and legacy cleanup verified. Remaining live smoke tests and one obsolete map placeholder deletion are nonblocking follow-up. Stage 4 Batch 1 next.
+Last updated: 2026-12-06. Batch 1 post-import static audit complete; final corrections and closeout prepared. Stage 3 obsolete map removal verified; remaining live smoke tests are nonblocking. Batch 2 may begin after closeout import.
 
 Related: [[Reconstruction Roadmap]] · [[Source Inventory]] · [[Preliminary Chronology]] · [[Reconstruction Ledger]]
 
@@ -31,26 +31,26 @@ Related: [[Reconstruction Roadmap]] · [[Source Inventory]] · [[Preliminary Chr
 
 | Metric | Count |
 |---|---:|
-| Historical vault journals | 8 |
-| Whole-numbered source slots populated | 68 / 97 |
-| Unmatched source slots | 29 |
+| Historical vault journals | 29 (8 baseline + 21 imported) |
+| Whole-numbered source slots populated | 88 / 97 (including tentative 14) |
+| Unmatched source slots | 9 |
 | Unassigned early journal entries | 7 |
 | Fractional source entries | 2 |
 | Vault dates corroborated by schedule | 8 |
 
-Counts are source slots, not confirmed distinct played games. No historical batches started. Stage 3 static closeout complete; see the Stage 3.7 report for pending import, live verification and deferred historical issues.
+Counts are source slots, not confirmed distinct played games. Batch 1 journals, worldbuilding and both supplemental correction packages verified against the post-import snapshot. Historical coverage baseline remains unchanged; Session 98 transcript received, not yet processed.
 
 ## Stage 4 batch tracker
 
 | Batch | Source scope | Status | Worldbuilding | Journals |
 |---|---|---|---|---|
-| 1 | 1–24 + unassigned | Not started | — | — |
+| 1 | 1–24 + unassigned | Static closeout complete; final import pending | Imported and audited; last-mile corrections prepared | 21 imported; crosslinks updated (14 tentative); gaps 2, 7, 9 |
 | 2 | 25–39 | Not started | — | — |
 | 3 | 40–47 | Not started | — | — |
 | 4 | 48–63 + 58.5 | Not started | — | — |
 | 5 | 64–77 | Not started | — | — |
 | 6 | 78–87 + 78.5 | Not started | — | — |
-| 7 | 88–97 | Not started | — | — |
+| 7 | 88–98 (98 transcript received) | Not started | — | — |
 
 Record substantive worldbuilding and supported journal outputs separately at closeout; no numeric target for journals or entities. Ranges are provisional source slots, not canonical played-game counts. Add new sessions or split batches as needed.
 
@@ -63,3 +63,17 @@ Record substantive worldbuilding and supported journal outputs separately at clo
 - [ ] Check metadata, wikilinks, reciprocal YAML relationships, and knowledge boundaries within batch scope
 - [ ] Record unresolved uncertainties and update tracker
 - [ ] User imports and verifies changes as appropriate
+
+## Batch 1 milestones
+
+- [x] 1.1 Readiness and source inventory
+- [x] 1.2 Source reconciliation (VE recovered)
+- [x] 1.3 Initial player clarifications
+- [x] 1.4 Session Journals (21; user confirmed imported)
+- [x] 1.5 Worldbuilding and relationship integration (imported; user representative review completed)
+- [x] 1.6 Supplemental reconciliation (both correction packages verified imported)
+- [x] 1.7 Final checks and closeout (static audit complete; last-mile import pending)
+
+See [[Batch 1 - Journal Reconstruction]] for the unassigned evidence and handoff.
+
+See [[Batch 1 - Final Checks and Closeout]] for the audit, remaining gaps, and Batch 2 handoff.

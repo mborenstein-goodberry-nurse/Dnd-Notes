@@ -5,23 +5,39 @@ date: 12-04-2026
 campaign: Bullets and Broncos
 world: Ithredell
 player: Lily
-race: null
+race: Dhampir
 class: '[[The Wanderer''s Guide to the Multiverse/Classes/Rogue/Rogue|Rogue]]'
-subclass: null
+subclass: '[[Campaigns/Bullets and Broncos/Other/Homebrew/Gambler Rogue|Gambler]]'
 level: null
-status: Unknown
-statusAsOf: null
-home: null
+status: Active
+statusAsOf: '[[Campaigns/Bullets and Broncos/Session Journal/Session 24 - A Tournament and an Ominous Prophecy|Session 24]]'
+home: '[[Worlds/Ithredell/Places/Splinterwood|Splinterwood]]'
 location: null
-affiliations: []
-relations: []
+affiliations:
+- organization: '[[Worlds/Ithredell/Organizations/Splinterwood Six|Splinterwood Six]]'
+  role: Founding party member
+  status: Active
+  certainty: Confirmed
+relations:
+- person: '[[Worlds/Ithredell/People/Camilla Paget|Camilla Paget]]'
+  type: Mother
+  certainty: Confirmed
+- person: '[[Worlds/Ithredell/People/Lance Paget|Lance Paget]]'
+  type: Father
+  certainty: Confirmed
+- person: '[[Worlds/Ithredell/People/Blythe|Blythe]]'
+  type: Former traveling partner; betrayed her
+  certainty: Confirmed
 aliases:
 - Valerie
 - Valerie Leroux, Returned
-summary: A gambler and rogue. Austin’s notes describe her as a dhampir who died and became a vampire; the returned character has a separate source record.
+- Verene Paget
+- Violet
+summary: Gambler and original party member, initially a dhampir and later a vampire spawn.
 image: null
 tags: []
 ---
+
 # Valerie Leroux
 
 > [!fas-infobox] ✧ Party Member Overview
@@ -46,9 +62,11 @@ A gambler and rogue. Austin’s notes describe her as a dhampir who died and bec
 
 ## Background & History
 
+Born Verene Paget in [[Worlds/Ithredell/Places/Flairzthen|Flairzthen]] to [[Worlds/Ithredell/People/Camilla Paget|Camilla Paget]], a tailor who had been unwillingly turned into a vampire, and [[Worlds/Ithredell/People/Lance Paget|Lance Paget]], the mayor’s son. At 19 she met [[Worlds/Ithredell/People/Blythe|Blythe]], a wood elf bard, and left home. Under the name Violet she spent seven years traveling with [[Worlds/Ithredell/People/Blythe|Blythe]], gambling while their music distracted patrons. After a failed scheme against a noble family, [[Worlds/Ithredell/People/Blythe|Blythe]] blamed her and exposed her dhampir heritage. She fled to [[Worlds/Ithredell/Places/Baker's Gulch|Baker’s Gulch]] and settled in [[Worlds/Ithredell/Places/Splinterwood|Splinterwood]] as Valerie Leroux.
 
 ## Personality & Motivations
 
+A skilled card player with a history of schemes and a complicated emotional attachment to [[Worlds/Ithredell/People/Blythe|Blythe]]. Her personal plans and prepared speeches are not treated as events.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -279,9 +297,27 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
+Original member of the five-person party from which the [[Worlds/Ithredell/Organizations/Splinterwood Six|Splinterwood Six]] later emerged. Membership at the time that name was adopted is not established.
+
+**Session 1 — [[Campaigns/Bullets and Broncos/Session Journal/Session 1 - A New Sheriff in Splinterwood|A New Sheriff in Splinterwood]].** Original party member.
+
+**Session 6 — [[Campaigns/Bullets and Broncos/Session Journal/Session 6 - Wind and Downtime|Wind and Downtime]].** Recorded tailoring progress and piano lessons with Austin.
+
+**Session 15 — [[Campaigns/Bullets and Broncos/Session Journal/Session 15 - A Letter to Violet|A Letter to Violet]].** Received [[Worlds/Ithredell/People/Blythe|Blythe]]’s letter asking to make amends; noted a promise to [[Campaigns/Bullets and Broncos/The Party/Rinaldo|Rinaldo]] concerning Pablo.
+
+**Session 18 — [[Campaigns/Bullets and Broncos/Session Journal/Session 18 - Akiko’s Arrival|Akiko’s Arrival]].** Recorded a reply to [[Worlds/Ithredell/People/Blythe|Blythe]] asking to be called Valerie.
+
+**Session 20 — [[Campaigns/Bullets and Broncos/Session Journal/Session 20 - Vampire Ingredients|Vampire Ingredients]].** Vampire abilities and a temporary Barbarian class change recorded. Austin confirms she died and became a vampire; [[Worlds/Ithredell/People/Montgomery Bones|Montgomery Bones]]’s role remains tentative.
+
+**Session 21 — [[Campaigns/Bullets and Broncos/Session Journal/Session 21 - Blythe’s Betrayal|Blythe’s Betrayal]].** Recorded [[Worlds/Ithredell/People/Blythe|Blythe]]’s betrayal of the party.
+
+**Session 22 — [[Campaigns/Bullets and Broncos/Session Journal/Session 22 - Captivity and Bloodlust|Captivity and Bloodlust]].** Returned to [[Campaigns/Bullets and Broncos/Other/Homebrew/Gambler Rogue|Gambler Rogue]]; revised vampire spawn rules recorded.
+
+**Session 23 — [[Campaigns/Bullets and Broncos/Session Journal/Session 23 - Satan’s Pilgrims|Satan’s Pilgrims]].** Akiko apprenticed as a tailor and owed Valerie 55 gp.
+
+**Session 24 — [[Campaigns/Bullets and Broncos/Session Journal/Session 24 - A Tournament and an Ominous Prophecy|A Tournament and an Ominous Prophecy]].** Recorded poker tournament arrangements for Hammer 5.
 
 ## Additional Details
 
-> [!note]- OOC source and reconstruction scope
-> Austin the Kid, Notes and Backstory.md — People, Valerie Leroux; Valerie's Notes — Valerie Leroux, Returned. Do not infer present status or current multiclass from earlier notes.
-> Starter record only; history and status reconciliation deferred to Stage 4. Blank metadata is intentional.
+> [!note]- OOC — Source and reconstruction scope
+> Valerie First 25 Sessions.zip (original Valerie journal) Sessions 1–24; Valerie First 25 Sessions.zip (Backstory); Austin the Kid, Notes and Backstory.md People; Player clarification, 2026-12-05. Later return deferred.

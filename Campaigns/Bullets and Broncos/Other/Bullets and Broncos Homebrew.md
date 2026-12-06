@@ -61,6 +61,20 @@ The Rusty Spigot's records include a quality/worth score, staffing bonuses, peri
 - **Hunting and foraging:** Andrew required hunting and foraging during the trek in Session 97. The journal references screenshots of additional rules. Their targets are not reliably resolved; request the original GroupMe images or text rather than inventing the procedure. [[Campaigns/Bullets and Broncos/Session Journal/Session 97|Session 97]].
 - **Character- and encounter-specific mechanics:** Valerie's vampirism and hunger, Keera's regeneration, Wildfire's traits, and other creature-specific abilities remain for Stage 4. Do not make them general rules or assume published statblocks match Andrew's versions.
 
+
+## Batch 1 — Early campaign mechanics
+
+| Note | Scope |
+|---|---|
+| [[Campaigns/Bullets and Broncos/Other/Homebrew/Spirit Ranger|Spirit Ranger]] | Historical character-specific evidence; see note for limits. |
+| [[Campaigns/Bullets and Broncos/Other/Homebrew/Gambler Rogue|Gambler Rogue]] | Historical character-specific evidence; see note for limits. |
+| [[Campaigns/Bullets and Broncos/Other/Homebrew/Vampire Spawn (Player Rules)|Vampire Spawn (Player Rules)]] | Historical character-specific evidence; see note for limits. |
+| [[Campaigns/Bullets and Broncos/Other/Homebrew/Murder of Crows|Murder of Crows]] | Historical character-specific evidence; see note for limits. |
+| [[Campaigns/Bullets and Broncos/Other/Homebrew/Enchanted Dentures|Enchanted Dentures]] | Historical character-specific evidence; see note for limits. |
+| [[Campaigns/Bullets and Broncos/Other/Homebrew/Dragon Fire Bullets|Dragon Fire Bullets]] | Historical character-specific evidence; see note for limits. |
+
+| [[Campaigns/Bullets and Broncos/Other/Homebrew/Gauntlets of Crushing|Gauntlets of Crushing]] | Recorded Session 22 item effects; acquisition and rarity unconfirmed. |
+
 ## Source library
 
 | Reference | Scope |
@@ -70,8 +84,8 @@ The Rusty Spigot's records include a quality/worth score, staffing bonuses, peri
 | [[Reconstruction/Bullets and Broncos/Bnb Resources/810199-Six-Shooter_part3_v13.pdf|Six-Shooter Part Three]] | Setting suggestions, starsigns, downtime and advancement |
 | [[Reconstruction/Bullets and Broncos/Bnb Resources/810199-Six-Shooter_CheatSheet_v13.pdf|Six-Shooter cheat sheet]] | Published quick reference |
 | [[Reconstruction/Bullets and Broncos/Bnb Resources/810199-Six-Shooter_CharacterSheet_v13.pdf|Six-Shooter character sheet]] | Published blank character sheet |
-| [[Reconstruction/Bullets and Broncos/Alyths_Blueprints_for_Home__Business..pdf|Alyth’s Blueprints]] | Property and business |
-| [[Reconstruction/Bullets and Broncos/Dnd Tavern Module.pdf|Durnan’s Guide]] | Tavern management and other optional tavern material |
+| [[Reconstruction/Bullets and Broncos/Bnb Resources/Alyths_Blueprints_for_Home__Business..pdf|Alyth’s Blueprints]] | Property and business |
+| [[Reconstruction/Bullets and Broncos/Bnb Resources/Dnd Tavern Module.pdf|Durnan’s Guide]] | Tavern management and other optional tavern material |
 
 Six-Shooter Part Four is mentioned in the introduction but is not among the retained files. Its rules are not assumed. The default setting in Part Three is not Ithredell canon.
 

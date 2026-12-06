@@ -4,15 +4,15 @@ date: 12-04-2026
 world: Ithredell
 campaigns:
 - Bullets and Broncos
-status: Unknown
+status: Active
 statusAsOf: null
 attitude: Unknown
-locationType: Unknown
-parentLocation: "[[Worlds/Ithredell/Places/Ithredell|Ithredell]]"
-map: null
-mapmarker: null
+locationType: Other
+parentLocation: '[[Worlds/Ithredell/Places/Baker''s Gulch|Baker''s Gulch]]'
+map: '[[Worlds/Ithredell/Maps/Baker''s Gulch Map|Baker''s Gulch Map]]'
+mapmarker: Settlement
 aliases: []
-summary: A settlement recorded in the campaign notes.
+summary: Settlement recorded in the campaign notes.
 image: null
 tags: []
 ---
@@ -65,8 +65,7 @@ tags: []
 
 ## Description
 
-A settlement recorded in the campaign notes.
-
+A settlement in Ithredell. Austin records 800 gp for bail being wired from Cliffspring, in an entry headed Flamerule 18. The session and circumstances are unknown.
 
 ## Notable Locations
 ```dataviewjs
@@ -677,3 +676,6 @@ if (results.length) {
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > Stage 3.6 foundation: Keera’s notes name a butcher in Cliffspring and Charm’s notes record a bounty there. More specific geographic placement and settlement size deferred. Historical reconciliation is deferred to Stage 4.
+
+> [!note]- OOC — Source and reconstruction scope
+> Austin the Kid, Notes and Backstory.md (Flamerule 18); existing place record.

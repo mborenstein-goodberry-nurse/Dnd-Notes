@@ -4,15 +4,15 @@ date: 12-04-2026
 world: Ithredell
 campaigns:
 - Bullets and Broncos
-status: Unknown
-statusAsOf: null
-attitude: Unknown
-locationType: Unknown
-parentLocation: "[[Worlds/Ithredell/Places/Baker's Gulch|Baker's Gulch]]"
-map: "[[Worlds/Ithredell/Maps/Baker's Gulch Map|Baker's Gulch Map]]"
-mapmarker: null
+status: Active
+statusAsOf: '[[Campaigns/Bullets and Broncos/Session Journal/Session 19 - Raggedy Anne’s Reconciliation|Raggedy Anne’s Reconciliation]]'
+attitude: Friendly
+locationType: Small Town
+parentLocation: '[[Worlds/Ithredell/Places/Baker''s Gulch|Baker''s Gulch]]'
+map: '[[Worlds/Ithredell/Maps/Baker''s Gulch Map|Baker''s Gulch Map]]'
+mapmarker: Settlement
 aliases: []
-summary: A settlement within Baker’s Gulch and the location of the Rusty Spigot.
+summary: The party’s original home base and a struggling frontier settlement.
 image: null
 tags: []
 ---
@@ -65,8 +65,7 @@ tags: []
 
 ## Description
 
-A settlement within Baker’s Gulch and the location of the Rusty Spigot.
-
+A desert settlement within [[Worlds/Ithredell/Places/Baker's Gulch|Baker’s Gulch]], repeatedly threatened by gangs and monsters. The town contains the [[Worlds/Ithredell/Places/The Rusty Spigot|Rusty Spigot]], a chapel, general store, gunsmith and blacksmith. Austin describes scarce rainfall, limited resources and a high turnover of residents before the campaign. The town later acquires automated guards built by [[Worlds/Ithredell/People/Raggedy Anne|Raggedy Anne]] and [[Worlds/Ithredell/People/Raggedy Andy|Raggedy Andy]].
 
 ## Notable Locations
 ```dataviewjs
@@ -669,6 +668,11 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
+**Session 1 — [[Campaigns/Bullets and Broncos/Session Journal/Session 1 - A New Sheriff in Splinterwood|A New Sheriff in Splinterwood]].** [[Campaigns/Bullets and Broncos/The Party/Wrongo|Wrongo]] arrives as sheriff after [[Worlds/Ithredell/People/Sheriff Patt|Sheriff Patt]]’s murder; [[Worlds/Ithredell/People/Steely Dan|Steely Dan]] is defeated.
+
+**Session 3 — [[Campaigns/Bullets and Broncos/Session Journal/Session 3 - The Goblin Mines|The Goblin Mines]].** The gunsmith offers a reward for clearing goblins from the mines.
+
+**Session 19 — [[Campaigns/Bullets and Broncos/Session Journal/Session 19 - Raggedy Anne’s Reconciliation|Raggedy Anne’s Reconciliation]].** [[Worlds/Ithredell/People/Raggedy Anne|Raggedy Anne]] relocates to town after the party helps her ill brother.
 
 ## Additional Details
 
@@ -677,3 +681,6 @@ if (results.length) {
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > Stage 3.6 foundation: Austin’s backstory explicitly places Splinterwood in the Gulch. Town size and present status not yet reconciled. Historical reconciliation is deferred to Stage 4.
+
+> [!note]- OOC — Source and reconstruction scope
+> Austin the Kid, Notes and Backstory.md (Setting, Backstory, People); Valerie First 25 Sessions.zip (original Valerie journal) Sessions 1, 3, 19; Player clarification, 2026-12-05

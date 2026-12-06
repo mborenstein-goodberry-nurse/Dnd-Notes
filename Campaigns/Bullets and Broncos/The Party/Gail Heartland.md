@@ -5,22 +5,27 @@ date: 12-04-2026
 campaign: Bullets and Broncos
 world: Ithredell
 player: William
-race: null
-class: null
+race: '[[The Wanderer''s Guide to the Multiverse/Races/Human|Human]]'
+class: '[[The Wanderer''s Guide to the Multiverse/Classes/Warlock/Warlock|Warlock]]'
 subclass: null
 level: null
 status: Unknown
 statusAsOf: null
 home: null
 location: null
-affiliations: []
+affiliations:
+- organization: '[[Worlds/Ithredell/Organizations/Splinterwood Six|Splinterwood Six]]'
+  role: Party member (timing unassigned)
+  status: Unknown
+  certainty: Confirmed
 relations: []
 aliases:
 - Gail
-summary: Described in Austin’s notes as gaining powers from a special gun and seeking magical bullets.
+summary: Human Warlock whose powers are associated with a special firearm.
 image: null
 tags: []
 ---
+
 # Gail Heartland
 
 > [!fas-infobox] ✧ Party Member Overview
@@ -40,8 +45,7 @@ tags: []
 
 ## Description
 
-Described in Austin’s notes as gaining powers from a special gun and seeking magical bullets.
-
+Gail’s powers are associated with a special gun, and he seeks magical ammunition. The exact patron and timing of his introduction remain unknown.
 
 ## Background & History
 
@@ -281,6 +285,5 @@ if (mysteries.length) {
 
 ## Additional Details
 
-> [!note]- OOC source and reconstruction scope
-> Austin the Kid, Notes and Backstory.md — People, Gail Heartland (William).
-> Starter record only; history and status reconciliation deferred to Stage 4. Blank metadata is intentional.
+> [!note]- OOC — Source and reconstruction scope
+> Austin the Kid, Notes and Backstory.md People; Player clarification, 2026-12-05

@@ -4,15 +4,15 @@ date: 12-04-2026
 world: Ithredell
 campaigns:
 - Bullets and Broncos
-status: Unknown
-statusAsOf: null
+status: Active
+statusAsOf: '[[Campaigns/Bullets and Broncos/Session Journal/Session 18 - Akiko’s Arrival|Akiko’s Arrival]]'
 attitude: Unknown
 locationType: Unknown
-parentLocation: "[[Worlds/Ithredell/Places/Ithredell|Ithredell]]"
-map: null
-mapmarker: null
+parentLocation: '[[Worlds/Ithredell/Places/Baker''s Gulch|Baker''s Gulch]]'
+map: '[[Worlds/Ithredell/Maps/Baker''s Gulch Map|Baker''s Gulch Map]]'
+mapmarker: Settlement
 aliases: []
-summary: A settlement associated with Keera Miller’s backstory.
+summary: Settlement near Dragonsclaw Lake and Morgan’s Hole.
 image: null
 tags: []
 ---
@@ -65,8 +65,7 @@ tags: []
 
 ## Description
 
-A settlement associated with Keera Miller’s backstory.
-
+A settlement associated with Keera Miller’s backstory. Austin records an alcohol ban, and the party hears that [[Worlds/Ithredell/People/Black Dog Johnson|Black Dog Johnson]] frequents the area. [[Worlds/Ithredell/Places/Morgan's Hole|Morgan’s Hole]] is an adjacent site; [[Worlds/Ithredell/Places/Dragonsclaw Lake|Dragonsclaw Lake]] is a separate geographical feature.
 
 ## Notable Locations
 ```dataviewjs
@@ -669,6 +668,9 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
+**Session 14 — [[Campaigns/Bullets and Broncos/Session Journal/Session 14 - The Splinterwood Six|The Splinterwood Six]].** [[Worlds/Ithredell/People/Black Dog Johnson|Black Dog Johnson]] is reported to frequent the area; numbering tentative.
+
+**Session 18 — [[Campaigns/Bullets and Broncos/Session Journal/Session 18 - Akiko’s Arrival|Akiko’s Arrival]].** A newspaper reports Badluck Chuck and Tombstone Kim in Dragonsclaw.
 
 ## Additional Details
 
@@ -677,3 +679,6 @@ if (results.length) {
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > Stage 3.6 foundation: Keera’s backstory names Dragonsclaw as her birthplace and describes its mayors. More specific geographic placement and settlement size deferred. Historical reconciliation is deferred to Stage 4.
+
+> [!note]- OOC — Source and reconstruction scope
+> VE and/or A; player clarifications 2026-12-05.

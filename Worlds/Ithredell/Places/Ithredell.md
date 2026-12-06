@@ -3,17 +3,17 @@ type: Place
 date: 12-04-2026
 world: Ithredell
 campaigns:
-  - Bullets and Broncos
+- Bullets and Broncos
 status: Unknown
-statusAsOf:
+statusAsOf: null
 attitude: Unknown
 locationType: Continent
-parentLocation:
-map:
-mapmarker:
+parentLocation: null
+map: null
+mapmarker: Region/Nature
 aliases: []
 summary: Ithredell is the continent on which all of Andrew's campaigns take place.
-image:
+image: null
 tags: []
 ---
 
@@ -679,3 +679,5 @@ if (results.length) {
 > DM clarification, December 4, 2026: “Ithredell is the continent all my games take place on”.
 >
 > The vault uses Ithredell as its world identifier by agreement with the player. This is an organizational convention, not confirmation that Ithredell is the name of the planet. The canonical planet name remains unknown.
+
+- Local map: [[Worlds/Ithredell/Maps/Ithredell Map|Ithredell Map]].

@@ -6,23 +6,52 @@ campaign: Bullets and Broncos
 world: Ithredell
 player: Mason
 race: '[[The Wanderer''s Guide to the Multiverse/Races/Half-Elf|Half-Elf]]'
-class: null
-subclass: null
+class: '[[The Wanderer''s Guide to the Multiverse/Classes/Bard/Bard|Bard]]'
+subclass: '[[The Wanderer''s Guide to the Multiverse/Classes/Bard/College of Lore|College of Lore]]'
 level: null
 status: Active
-statusAsOf: null
-home: null
+statusAsOf: '[[Campaigns/Bullets and Broncos/Session Journal/Session 20 - Vampire Ingredients|Session 20]]'
+home: '[[Worlds/Ithredell/Places/The Rusty Spigot|The Rusty Spigot]]'
 location: null
-affiliations: []
-relations: []
+affiliations:
+- organization: '[[Worlds/Ithredell/Organizations/Splinterwood Six|Splinterwood Six]]'
+  role: Founding party member
+  status: Active
+  certainty: Confirmed
+relations:
+- person: '[[Worlds/Ithredell/People/George Frothingslosh|George Frothingslosh]]'
+  type: Father
+  certainty: Confirmed
+- person: '[[Worlds/Ithredell/People/Winnifred Frothingslosh|Winnifred Frothingslosh]]'
+  type: Mother
+  certainty: Confirmed
+- person: '[[Worlds/Ithredell/People/Pablo Frothingslosh|Pablo Frothingslosh]]'
+  type: Brother
+  certainty: Confirmed
+- person: '[[Worlds/Ithredell/People/Tyra Frothingslosh|Tyra Frothingslosh]]'
+  type: Sister
+  certainty: Confirmed
+- person: '[[Worlds/Ithredell/People/Sheriff Patt|Sheriff Patt]]'
+  type: Benefactor and romantic interest
+  certainty: Confirmed
+- person: '[[Worlds/Ithredell/People/Uniqua Nash|Uniqua Nash]]'
+  type: General manager
+  certainty: Confirmed
+- person: '[[Worlds/Ithredell/People/Tasha Rae|Tasha Rae]]'
+  type: Former early employee (current role unknown)
+  certainty: Confirmed
+- person: '[[Worlds/Ithredell/People/Sunbelle|Sunbelle]]'
+  type: Employee
+  certainty: Confirmed
 aliases:
 - Austin
 - Austin Frothingslosh
 - Austin (the Kid) Frothingslosh
-summary: Austin (the Kid) Frothingslosh is a half-elven man described in his personal notes as professionally dressed, meticulously groomed and poised.
+summary: Half-elven Lore Bard and proprietor of the Rusty Spigot.
 image: null
 tags: []
 ---
+
 # Austin the Kid
 
 > [!fas-infobox] ✧ Party Member Overview
@@ -42,14 +71,17 @@ tags: []
 
 ## Description
 
-Austin (the Kid) Frothingslosh is a half-elven man described in his personal notes as professionally dressed, meticulously groomed and poised.
-
+Austin Frothingslosh is a half-elven man with neatly groomed brown hair, a handlebar mustache, short beard and blue eyes. He favors a formal vest, tie and clean clothing, carrying a rapier, firearm and pocket watch. His manner is meticulously professional.
 
 ## Background & History
 
+The youngest child of George and [[Worlds/Ithredell/People/Winnifred Frothingslosh|Winnifred Frothingslosh]], Austin struggled with his father’s expectations of engineering excellence despite his talent for music and storytelling. His siblings [[Worlds/Ithredell/People/Pablo Frothingslosh|Pablo Frothingslosh]] and [[Worlds/Ithredell/People/Tyra Frothingslosh|Tyra Frothingslosh]] supported him. Pablo arranged work at the Seven Stars, and after Winnifred’s death George apologized for his pressure and supported Austin’s decision to pursue bartending.
+
+Accepted into engineering college at 16, he received an early Storm Typhoon from his father. He later left the academic path to pursue bartending. Austin left for a western frontier town, but bandits attacked his train. He escaped into the desert and reached [[Worlds/Ithredell/Places/Splinterwood|Splinterwood]], where [[Worlds/Ithredell/People/Sheriff Patt|Sheriff Patt]] helped him recover, provided a horse named Dusty and challenged him to restore the abandoned [[Worlds/Ithredell/Places/The Rusty Spigot|Rusty Spigot]]. He rebuilt it, eventually hiring [[Worlds/Ithredell/People/Uniqua Nash|Uniqua Nash]] and [[Worlds/Ithredell/People/Tasha Rae|Tasha Rae]]. Patt’s murder by the [[Worlds/Ithredell/Organizations/Mad Dog Gang|Mad Dog Gang]] devastated him before the campaign began.
 
 ## Personality & Motivations
 
+He takes pride in hospitality, cleanliness, music and building a sustainable business. His father’s discipline left him reserved beneath his professional presentation; the tavern and the people of [[Worlds/Ithredell/Places/Splinterwood|Splinterwood]] became central to his ambitions.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -280,9 +312,19 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
+Original member of the five-person party from which the [[Worlds/Ithredell/Organizations/Splinterwood Six|Splinterwood Six]] later emerged. Membership at the time that name was adopted is not established.
+
+**Session 1 — [[Campaigns/Bullets and Broncos/Session Journal/Session 1 - A New Sheriff in Splinterwood|A New Sheriff in Splinterwood]].** Joined the original party to pursue [[Worlds/Ithredell/People/Steely Dan|Steely Dan]] after the robbery of the general store; received 60 gp.
+
+**Session 3 — [[Campaigns/Bullets and Broncos/Session Journal/Session 3 - The Goblin Mines|The Goblin Mines]].** Accepted [[Worlds/Ithredell/People/Atticus Dren|Atticus Dren]]’s delivery for [[Worlds/Ithredell/People/Joseph Smith|Joseph Smith]].
+
+**Session 6 — [[Campaigns/Bullets and Broncos/Session Journal/Session 6 - Wind and Downtime|Wind and Downtime]].** Valerie records learning piano with Austin.
+
+**Session 20 — [[Campaigns/Bullets and Broncos/Session Journal/Session 20 - Vampire Ingredients|Vampire Ingredients]].** Recorded the ingredient list and vampire-related investigation.
+
+**Unassigned:** Received Nelly’s treasure map, a commission for ankheg chitin, and described a runaway train and petrification incident. See the reconstruction ledger for boundaries.
 
 ## Additional Details
 
-> [!note]- OOC source and reconstruction scope
-> Austin the Kid, Notes and Backstory.md — opening character profile; player identity established during project planning.
-> Starter record only; history and status reconciliation deferred to Stage 4. Blank metadata is intentional.
+> [!note]- OOC — Source and reconstruction scope
+> Austin the Kid, Notes and Backstory.md (character profile, rewritten backstory text and journal; Austin The Kid Rewritten Backstory.pdf (text cross-check)); Player clarification, 2026-12-05

@@ -5,22 +5,30 @@ date: 12-04-2026
 campaign: Bullets and Broncos
 world: Ithredell
 player: Daniel
-race: null
+race: '[[The Wanderer''s Guide to the Multiverse/Races/Human|Human]]'
 class: '[[The Wanderer''s Guide to the Multiverse/Classes/Fighter/Fighter|Fighter]]'
 subclass: null
 level: null
-status: Unknown
-statusAsOf: null
+status: Active
+statusAsOf: '[[Campaigns/Bullets and Broncos/Session Journal/Session 23 - Satan’s Pilgrims|Session 23]]'
 home: null
 location: null
-affiliations: []
-relations: []
+affiliations:
+- organization: '[[Worlds/Ithredell/Organizations/Splinterwood Six|Splinterwood Six]]'
+  role: Party member (introduced Session 18)
+  status: Active
+  certainty: Confirmed
+relations:
+- person: '[[Campaigns/Bullets and Broncos/The Party/Tallahassee Tex|Tallahassee Tex]]'
+  type: Former criminal dealings
+  certainty: Confirmed
 aliases:
 - Akiko
-summary: A fighter described in Austin’s notes as a reformed criminal with former dealings with Tallahassee Tex.
+summary: Human fighter and former criminal with connections to Tex.
 image: null
 tags: []
 ---
+
 # Akiko Streep
 
 > [!fas-infobox] ✧ Party Member Overview
@@ -40,11 +48,12 @@ tags: []
 
 ## Description
 
-A fighter described in Austin’s notes as a reformed criminal with former dealings with Tallahassee Tex.
+A fighter described in Austin’s notes as a reformed criminal with former dealings with [[Campaigns/Bullets and Broncos/The Party/Tallahassee Tex|Tallahassee Tex]].
 
 
 ## Background & History
 
+Austin describes Akiko as a reformed criminal formerly working in dealings associated with [[Campaigns/Bullets and Broncos/The Party/Tallahassee Tex|Tallahassee Tex]]. The exact nature of the former organization and her subclass remain unconfirmed.
 
 ## Personality & Motivations
 
@@ -278,9 +287,14 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
+**Session 18 — [[Campaigns/Bullets and Broncos/Session Journal/Session 18 - Akiko’s Arrival|Akiko’s Arrival]].** Introduced as Daniel’s new character.
+
+**Session 23 — [[Campaigns/Bullets and Broncos/Session Journal/Session 23 - Satan’s Pilgrims|Satan’s Pilgrims]].** Valerie’s notes connect Akiko’s spouse with [[Worlds/Ithredell/Organizations/Satan’s Pilgrims|Satan’s Pilgrims]] and the name Madam Akai; precise identity/role unclear. Akiko apprenticed as a tailor.
 
 ## Additional Details
 
-> [!note]- OOC source and reconstruction scope
-> Austin the Kid, Notes and Backstory.md — People, Akiko Streep (Fighter) (Daniel). Subclass not explicitly confirmed.
-> Starter record only; history and status reconciliation deferred to Stage 4. Blank metadata is intentional.
+> [!note]- OOC — Source and reconstruction scope
+> Austin the Kid, Notes and Backstory.md People and Uktar 5; Valerie First 25 Sessions.zip (original Valerie journal) Sessions 18, 23; Player clarification, 2026-12-05
+
+> [!note]- Deferred evidence
+> Austin’s letter to Akiko’s father contains an account of later events. Retain for the batch in which those events can be placed; no later fate imported here.

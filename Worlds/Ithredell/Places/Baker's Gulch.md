@@ -4,15 +4,15 @@ date: 12-04-2026
 world: Ithredell
 campaigns:
 - Bullets and Broncos
-status: Unknown
-statusAsOf: null
-attitude: Unknown
+status: Active
+statusAsOf: '[[Campaigns/Bullets and Broncos/Session Journal/Session 19 - Raggedy Anne’s Reconciliation|Raggedy Anne’s Reconciliation]]'
+attitude: Mixed
 locationType: Other
-parentLocation: "[[Worlds/Ithredell/Places/Ithredell|Ithredell]]"
-map: "[[Worlds/Ithredell/Maps/Ithredell Map|Ithredell Map]]"
-mapmarker: null
+parentLocation: '[[Worlds/Ithredell/Places/Ithredell|Ithredell]]'
+map: '[[Worlds/Ithredell/Maps/Ithredell Map|Ithredell Map]]'
+mapmarker: Region/Nature
 aliases: []
-summary: A region of Ithredell and the setting of the campaign’s early adventures.
+summary: A harsh frontier region of Ithredell.
 image: null
 tags: []
 ---
@@ -65,8 +65,7 @@ tags: []
 
 ## Description
 
-A region of Ithredell and the setting of the campaign’s early adventures.
-
+A lawless frontier where settlements struggle with bandits, dangerous creatures and scarce resources. The setting introduction describes an attempted royal expedition of 200 people, of whom only about 15 reached the Gulch; it also recalls the demise of the Baker family and the absence of a bakery for a century. [[Worlds/Ithredell/Places/Baker's Field|Baker’s Field]] is its largest city, and [[Worlds/Ithredell/Places/Splinterwood|Splinterwood]] the party’s original home base.
 
 ## Notable Locations
 ```dataviewjs
@@ -669,6 +668,11 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
+**Session 1 — [[Campaigns/Bullets and Broncos/Session Journal/Session 1 - A New Sheriff in Splinterwood|A New Sheriff in Splinterwood]].** Early bounties and reports of the [[Campaigns/Bullets and Broncos/Mysteries/Phantom Moon|Phantom Moon]] and a roaming wild man.
+
+**Session 5 — [[Campaigns/Bullets and Broncos/Session Journal/Session 5 - Coins and Ancient Powers|Coins and Ancient Powers]].** Reports of ancient elemental and divine powers.
+
+**Session 14 — [[Campaigns/Bullets and Broncos/Session Journal/Session 14 - The Splinterwood Six|The Splinterwood Six]].** [[Worlds/Ithredell/People/Fredericho Mombazzge|Fredericho]] discusses the [[Worlds/Ithredell/Organizations/Mad Dog Gang|Mad Dog Gang]] and the Ungatawa tribe; session number tentative.
 
 ## Additional Details
 
@@ -677,3 +681,6 @@ if (results.length) {
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > Stage 3.6 foundation: Austin’s notes describe settlements within the Gulch; the hand-drawn regional map is labeled Baker’s Gulch. Andrew confirms Ithredell as the shared continent. Historical reconciliation is deferred to Stage 4.
+
+> [!note]- OOC — Source and reconstruction scope
+> Austin the Kid, Notes and Backstory.md (Setting); Player clarification, 2026-12-05

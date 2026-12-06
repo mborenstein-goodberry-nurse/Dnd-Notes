@@ -4,15 +4,15 @@ date: 12-04-2026
 world: Ithredell
 campaigns:
 - Bullets and Broncos
-status: Unknown
+status: Active
 statusAsOf: null
-attitude: Unknown
-locationType: Other
-parentLocation: "[[Worlds/Ithredell/Places/Splinterwood|Splinterwood]]"
-map: "[[Worlds/Ithredell/Maps/Splinterwood Map|Splinterwood Map]]"
-mapmarker: null
+attitude: Helpful
+locationType: Shop
+parentLocation: '[[Worlds/Ithredell/Places/Splinterwood|Splinterwood]]'
+map: '[[Worlds/Ithredell/Maps/Splinterwood Map|Splinterwood Map]]'
+mapmarker: Landmark
 aliases: []
-summary: A two-story tavern in Splinterwood restored by Austin the Kid.
+summary: Austin’s restored tavern and business in Splinterwood.
 image: null
 tags: []
 ---
@@ -65,8 +65,30 @@ tags: []
 
 ## Description
 
-A two-story tavern in Splinterwood restored by Austin the Kid.
+A two-story tavern restored by Austin before the campaign. Its weathered dark hickory and oak interior is clean and well maintained despite creaking floors and visible wear. It was previously abandoned; restoration took months and included a functional kitchen, rescued distiller and restored upright piano.
 
+### Facilities and grounds
+
+| Area | Description |
+|---|---|
+| Taproom | Eastern dining area with an open ceiling, six-spoke oil-lamp chandelier, northern wraparound bar, west seating and upright piano. |
+| Rusty Oasis | 50 × 70 ft beer garden, corrugated eaves, lime trees, herbs, hops, lavender, cacti and a koa acacia bearing a “Don't shoot the tree” sign. |
+| Dusty Stable | Adobe walls, ventilation, shaded tack area and twelve stalls. |
+| Lavatories | Cut stone and wood, red floor tiles, green wall tiles, wood and tin stalls, enchanted seashells for sanitation. |
+| Cellar | Labeled barrels and purple dancing lights; barrel bed and a closed door with yeast odor and mycelium. |
+| Distillery | Reinforced stone walls and ceiling, metal tanks, piping, barrels and testing desk. |
+| Brewery | Steel cylindroconical tanks and interconnected piping. |
+| Upper floor | Six small guest bedrooms. |
+| Other recorded rooms | Beer engine, coach houses (3), dance floor, feasting hall, kitchen, larder, office, saloon bar, snug and stage. |
+
+### People and operations
+Austin is owner and executive manager; [[Worlds/Ithredell/People/Uniqua Nash|Uniqua Nash]] is general manager. [[Worlds/Ithredell/People/Sunbelle|Sunbelle]], [[Campaigns/Bullets and Broncos/The Party/Akiko Streep|Akiko Streep]] and [[Campaigns/Bullets and Broncos/The Party/Valerie Leroux|Valerie Leroux]] are listed in the current staffing record. [[Worlds/Ithredell/People/Tasha Rae|Tasha Rae]] was an early employee, but her current role is not documented. See [[Campaigns/Bullets and Broncos/Other/Rusty Spigot Business Management|Business Management]] for upkeep, room worth, planned improvements, downtime and menu.
+
+### Memorabilia and animals
+The current records list a stuffed bison head, art objects, dragon-associated painting and battle standard, tribute to [[Campaigns/Bullets and Broncos/The Party/Wrongo|Wrongo]], wanted posters for Pablo and [[Campaigns/Bullets and Broncos/The Party/Rinaldo|Rinaldo]], a picture of the [[Worlds/Ithredell/Organizations/Splinterwood Six|Splinterwood Six]] overlooking the Pillow Fort, and a bench dedicated to [[Campaigns/Bullets and Broncos/The Party/Rinaldo|Rinaldo]]. The establishment also houses rock geckos Shale, Marble, Flint and Tuff, and a fey bird named Charlie. The memorials are not evidence of exact dates or of a particular cause of death.
+
+### In-world review
+Tallahassee Tex wrote a harsh one-star review despite describing Austin as a friend. He criticized the decor, menu, service and house rules prohibiting carrying/firing guns in the tavern; he acknowledged that the beer tasted good. His account mentions a night-shift vampire barmaid and myconids in the cellar. These are Tex’s claims and perceptions, not an independently verified inspection or a dated construction record. See [[Reconstruction/Bullets and Broncos/Tex's Review of the Rusty Spigot.pdf|Tex’s Review of the Rusty Spigot]].
 
 ## Notable Locations
 ```dataviewjs
@@ -669,6 +691,9 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
+**Before the campaign:** [[Worlds/Ithredell/People/Sheriff Patt|Sheriff Patt]] encouraged Austin to restore the tavern. [[Worlds/Ithredell/People/Uniqua Nash|Uniqua Nash]] and [[Worlds/Ithredell/People/Tasha Rae|Tasha Rae]] were early hires. Patt was killed before Session 1.
+
+**Current property snapshot (player confirmed 2026-12-05):** The accounts and facilities below are current, not the original configuration. Exact construction dates are unknown.
 
 ## Additional Details
 
@@ -677,3 +702,6 @@ if (results.length) {
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > Stage 3.6 foundation: Austin’s notes explicitly describe the tavern’s restoration and location; current ownership and condition deferred. Historical reconciliation is deferred to Stage 4.
+
+> [!note]- OOC — Source and reconstruction scope
+> Austin the Kid, Notes and Backstory.md Rusty Spigot, Backstory; Player clarification, 2026-12-05 current build confirmed.
