@@ -32,13 +32,10 @@ gameDate: Unknown (historical date not verified)
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Amorpha|Amorpha]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Amorpha|Amorpha]], [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] <span class="new-tag">new</span>, [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
 > > > > - [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]] (dies during the pursuit)
-> > > > - [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] <span class="new-tag">new</span>
 > > > > - [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] (regains freedom and rejoins by this session; exact timing uncertain)
 > > >
 > > > > [!todo|brown no-title no-icon]

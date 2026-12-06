@@ -28,8 +28,7 @@ gameDate: Unknown
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Diane]]
-> > > > - [[Weary]]
+> > > > - [[Diane]], [[Weary]]
 > > >
 > > > > [!todo|brown no-title no-icon]
 > > > > ### Locations

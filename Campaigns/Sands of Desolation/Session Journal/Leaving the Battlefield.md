@@ -32,10 +32,9 @@ gameDate: Unknown (historical date not verified)
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] and [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]], [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
 > > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] / [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] / [[Campaigns/Sands of Desolation/Other/Soren|Soren]] — distinct people sharing one body; control varies
-> > > > - [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] and [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] and [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]]
 > > > > - **Nocturne Stormclaw** <span class="new-tag">new</span> — newly summoned centaur guide; name transcription provisional
 > > >
 > > > > [!todo|brown no-title no-icon]

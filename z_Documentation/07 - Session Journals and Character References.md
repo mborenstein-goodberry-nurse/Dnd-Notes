@@ -171,6 +171,29 @@ The first three cards should usually contain names or links only. If a name is u
 
 The marker is a presentation convention, not a YAML field, discovery date, or automatic relationship. It identifies a first established introduction in the adventure, not the date you happen to create a note. Do not mark every subsequent mention. If someone was introduced in an earlier session and you only now create their note, link the appropriate earlier introduction without treating the current session as their first meeting.
 
+### Party card grouping and ordering
+
+Use the following standard to keep attendance readable and the Party and Locations cards reasonably balanced. Establish the participating characters and any attendance uncertainty before formatting the list.
+
+1. **Group characters by player.** Keep characters controlled by the same player together in a single comma-separated entry when they participate without distinct qualifications. Do not infer attendance or player ownership merely to create a group.
+2. **Separate contextual entries.** Give a character requiring additional explanatory text (such as an uncertain presence, capture or shared-body qualification) a separate bullet. Place these entries below the unqualified participants. If a shared-player group contains a character requiring distinct context, preserve the qualification even if the group must be separated.
+3. **Alphabetize unqualified entries.** Sort the characters within a same-player group alphabetically by displayed name, and sort the unqualified groups and individual entries by their first displayed character name. Contextual entries are exempt from alphabetical ordering.
+4. **Balance against Locations.** Count the bullets in both cards, including contextual and general attendance entries. When Party has more than one additional bullet compared with Locations, merge adjacent unqualified entries using commas until Party has at most one additional bullet, where possible. Prefer merging otherwise ungrouped characters before merging an established same-player group with other entries. Keep same-player characters together and preserve alphabetical sequence; never merge qualified entries merely to meet the target.
+5. **Put general attendance qualifications last.** A statement such as `Remaining attendance unverified` belongs on its own final bullet. If attendance is entirely undocumented, use `Not documented` rather than guessing a roster.
+
+The bullet target is a layout guideline, not an evidence requirement. If protected entries alone prevent the target from being met, retain the extra bullets. Wrapped text may still make the Party card taller; do not remove useful information or calculate visual line lengths to force equal height.
+
+For example, with three Locations bullets and six established participants (Alden and Rowan share a player), an additional qualified participant can be listed as follows:
+
+```markdown
+- [[Alden]], [[Rowan]]
+- [[Briar]]
+- [[Cora]], [[Dara]], [[Elin]]
+- [[Finn]] (presence unverified)
+```
+
+This produces four Party bullets, keeps the shared-player pair together, groups adjacent unqualified entries, and places the attendance qualification last. A general attendance note, if needed, follows the qualified character entries. Keep verified wikilinks and short display aliases; the grouping does not alter character records or session metadata.
+
 ### Editing the callouts without breaking their layout
 
 Use the existing card placeholders where possible. The `>` characters define the level of each nested callout. In the template's two-column grid, the individual card headers and contents use four `>` characters; the blank separator between cards uses three. Preserve this structure when adding list entries. Here is a short fragment to show the indentation, not an entire replacement dashboard:

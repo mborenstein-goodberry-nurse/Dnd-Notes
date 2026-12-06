@@ -33,8 +33,7 @@ gameDate: Unknown (historical date not verified)
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
 > > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Falatir|Falatir]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Falatir|Falatir]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
 > > >
 > > > > [!todo|brown no-title no-icon]
 > > > > ### Locations

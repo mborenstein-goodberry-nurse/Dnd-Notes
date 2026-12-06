@@ -32,9 +32,9 @@ gameDate: Unknown (historical date not verified)
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]], [[Campaigns/Sands of Desolation/The Party/Mirage|Mirage]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], [[Campaigns/Sands of Desolation/The Party/Jingles|Jingles]] (probable)
+> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]], [[Campaigns/Sands of Desolation/The Party/Mirage|Mirage]], [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] (probable)
+> > > > - [[Campaigns/Sands of Desolation/The Party/Jingles|Jingles]] (probable)
 > > >
 > > > > [!todo|brown no-title no-icon]
 > > > > ### Locations

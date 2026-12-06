@@ -34,11 +34,9 @@ gameDate: Unknown (historical date not verified)
 > > > > ### Party
 > > > > - [[Campaigns/Sands of Desolation/The Party/Amorpha|Amorpha]]
 > > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
 > > > > - [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
 > > >
 > > > > [!todo|brown no-title no-icon]
 > > > > ### Locations

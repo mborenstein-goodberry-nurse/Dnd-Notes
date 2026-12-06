@@ -28,10 +28,8 @@ gameDate: Unknown
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Diane]]
-> > > > - [[Weary]]
-> > > > - [[Thornwick]]
 > > > > - Charles’s minotaur
+> > > > - [[Diane]], [[Weary]], [[Thornwick]]
 > > > > - [[Falatir]] (appears in the campaign, but not clearly present for the arena combat)
 > > > > - [[Arthur Morgan|Arthur]] (whereabouts uncertain)
 > > >

@@ -34,11 +34,12 @@ gameDate: Unknown (historical date not verified)
 > > > > ### Party
 > > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] — credited with ending the Wastes battle; later appears dark-haired and has a notable rapport with the Pirate King (possibly [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]], unconfirmed)
 > > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] — accompanies the group into the pirate kingdom
-> > > > - [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] — separates from the company, taking **Creed** with him
 > > > > - [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] — inflated into a ball by a Wild Magic surge; nicknamed a blueberry because of his usual purple coloring
+> > > > - [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] — separates from the company, taking **Creed** with him
 > > > > - [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]] <span class="new-tag">new</span> — joins as a new party character and leads the search for the Phantom Blades
 > > > > - [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] — continues with the company; no distinct action preserved
-> > > > - [[Campaigns/Sands of Desolation/The Party/Amorpha|Amorpha]] and [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] — carried forward from the prior party roster; no distinct action securely documented for this session
+> > > > - [[Campaigns/Sands of Desolation/The Party/Amorpha|Amorpha]] — carried forward from the prior party roster; no distinct action securely documented for this session
+> > > > - [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] — carried forward from the prior party roster; no distinct action securely documented for this session
 > > >
 > > > > [!todo|brown no-title no-icon]
 > > > > ### Locations

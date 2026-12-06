@@ -167,7 +167,7 @@ The session dashboard, scene overview and Log have different jobs. The following
 | Section | Recommended content |
 |---|---|
 | Summary | Short account of the session's most important events and outcomes. |
-| Party | Participating characters; distinguish attendance from ongoing roster status. |
+| Party | Participating characters; distinguish attendance from ongoing roster status. Apply the [[z_Documentation/07 - Session Journals and Character References#Party card grouping and ordering|Party card grouping and ordering standard]]. |
 | Locations | Meaningful locations visited or encountered; names and links with NEW markers when appropriate. |
 | People & Encounters | Relevant people or encounters; concise names/links and first-introduction markers, not biographies. |
 | Gains | Meaningful acquired items, rewards or lasting changes that are worth carrying forward. |

@@ -27,7 +27,7 @@ gameDate: Unknown (historical date not verified)
 >
 > *`=this.summary`*
 >
-> > [!note|session-cards no-icon]+ Session details — Party · Locations · People · Gains & Conditions
+> > [!note|session-cards no-icon]+ Session details — Party · Locations · People · Gains · Conditions
 > >
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
@@ -40,12 +40,16 @@ gameDate: Unknown (historical date not verified)
 > >
 > > > [!grid|col-2]
 > > > > [!todo|green no-title no-icon]
-> > > > ### People
+> > > > ### People & Encounters
 > > > > - Not documented
 > > >
 > > > > [!todo|purple no-title no-icon]
-> > > > ### Gains & Conditions
+> > > > ### Gains
 > > > > - Unknown
+> >
+> > > [!todo|red no-title no-icon]
+> > > ### Conditions
+> > > - Unknown
 >
 > > [!tip|session-scenes]- Detailed scene overview (expand)
 > > No session-specific scenes can currently be reconstructed.

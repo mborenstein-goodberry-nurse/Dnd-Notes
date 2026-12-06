@@ -28,8 +28,7 @@ tags: []
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Diane]] <span class="new-tag">new</span>
-> > > > - [[Weary]] <span class="new-tag">new</span>
+> > > > - [[Diane]] <span class="new-tag">new</span>, [[Weary]] <span class="new-tag">new</span>
 > > >
 > > > > [!todo|brown no-title no-icon]
 > > > > ### Locations

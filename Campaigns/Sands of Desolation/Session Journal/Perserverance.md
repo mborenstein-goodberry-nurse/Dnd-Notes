@@ -1,157 +1,110 @@
 ---
-sessionNum: 51
 type: Session Journal
 date: 10-03-2025
 campaign: Sands of Desolation
 world: Astodan
+sessionNum: 46
 fc-calendar: Sands of Desolation
 fc-date:
   year: 0
   month: 0
   day: 0
 fc-category: Sessions
-summary: null
+summary: "The twin-headed dragon attacks the summit in Helm, killing the assembled leaders. During the battle, Graves kills Arthur within the shared body and ultimately escapes with the dragon; the political contract reportedly survives."
 tags: []
 gameDate: Unknown (historical date not verified)
 ---
 <div class="session-hero">
   <img class="session-hero-frame" src="z_Assets/System/Medieval-Banner.png" alt="">
-</div> 
-
+</div>
 
 ## ✧ Session Notes
-> [!fas-infobox|right no-title] Session Overview
-> ## Session Overview
-> > [!blank]
-> > |   |   | 
-> > | --- | --- |
-> > | ✦ Session | *Session `=this.sessionNum`* |
-> > | ✦ Date| *`=this.date`* |
-> > | ✦ Game | *`=this.gameDate`* |
-> 
-> > *`=this.summary`*
-> 
-> > [!blank]
-> > ### Party 
-> > - Me
+> [!fas-infobox|full-width no-title session-dashboard] Session Overview
+> ## ✧ Session Overview ✧
+> | ✦ Session | ✦ Date | ✦ In-game date |
+> |:---|:---|:---|
+> | *Session `=this.sessionNum`* | *`=this.date`* | *`=this.gameDate`* |
 >
-> > [!todo|cyan no-title no-icon]
-> > - Gains scene 1
+> *`=this.summary`*
+>
+> > [!note|session-cards no-icon]+ Session details — Party · Locations · People · Gains · Conditions
+> >
+> > > [!grid|col-2]
+> > > > [!todo|cyan no-title no-icon]
+> > > > ### Party
+> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]], [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur / Damien / Soren]] (Arthur killed during battle)
+> > > > - [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] (presence tentatively recalled)
+> > >
+> > > > [!todo|brown no-title no-icon]
+> > > > ### Locations
+> > > > - Helm
+> > > > - Meeting venue and surroundings
+> >
+> > > [!grid|col-2]
+> > > > [!todo|green no-title no-icon]
+> > > > ### People & Encounters
+> > > > - Twin-headed dragon
+> > > > - [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]
+> > > > - Assembled leaders
+> > >
+> > > > [!todo|purple no-title no-icon]
+> > > > ### Gains
+> > > > - Political contract reportedly survived; signatures tentatively recalled
+> >
+> > > [!todo|red no-title no-icon]
+> > > ### Conditions
+> > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]]: killed within the shared body
+> > > - All assembled leaders killed by the dragon
+>
+> > [!tip|session-scenes]- Detailed scene overview (expand)
+> > **Attack on the summit**
+> > - The twin-headed dragon declares its opposition to the gathering and kills the assembled leaders with its breath attack.
 > > ---
-> > - Gains scene 2
+> > **Battle and escape**
+> > - The party fights to survive and escape while Helm's defenses reportedly begin activating. Outside the meeting venue, Graves confronts and shoots Arthur, killing him as a distinct consciousness within the shared body.
+> > ---
+> > **Retreat and aftermath**
+> > - Graves is temporarily paralyzed at an uncertain point in the battle, but ultimately leaves with the dragon. The political contract reportedly survives and may have received all intended signatures. The session ends after the fight.
 >
-> > [!todo|brown no-title no-icon]
-> > ## Locations
-> > - Places <span class="new-tag">new</span>
-> 
-> > [!todo|green no-title no-icon] 
-> > ## People 
-> > - Person 
-> 
-> > [!footer] 
-> > ## Previous Session 
-> > [[The Meetings Keep Dragon On]]
+> > [!footer]
+> > **Previous Session:** [[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]]
 
-### Log
-We begin with [[Diane]] hugging her father 
-Shrine in the middle of the manor, and the side. Whole manor is modest and cozy
-Gavin believes that [[Isabelle]] is who we say she is 
-Some of the delegates will be bringing records of [[Isabelle]]'s rule as evidence
-They have some border friction with the Heralds of Draconia 
-Largely comprised of [[Dragonborn]], [[Kobold|Kobolds]] , [[Lizardfolk]] 
-The Templars and the Sun Home often join forces against the Resurgence
-[[Isabelle]] is correcting the pamphlets to be more reflective of her political stance 
-[[Thornwick]] feels like he owes [[Ozzy]] for saving her with 2 wish spells 
-[[Arthur Morgan|Damien]] is summoning the pirate king to the meeting
-[[Weary]] is bringing Joseph to the meeting 
-Gavin locks the door for no interruptions
-He did seal my memories away through [[Modify Memory]] 
-	It was a normal day when the dragon attacked
-	The Templars attacked the Heralds afterwards, causing the modern day tensions
-	He has dedicated his life towards protecting Helm since that day 
-	No spells or attacks could subdue it, he lost many friends 
-	An angel came and aided us during the fight 
-	Then he saw [[Diane]] as the angel was swallowed by the dragon 
-	He took care of her since 
-	It spewed both fire and acid, my house was on fire 
-	[[Diane]]'s original Father is missing, not sure what happened to him
-	Started with a J
-	All that's known about he Angel is that she was a greater angel of Apollo
-He's not resealing her memories, he's helping her repair them through an unknown spell
-	the beast seems hostile, corrupted. 
-	It seems to be confused and in pain itself, this is before its strike 
-	The angel is about to strike, the dragon spews a ray of necrotic energy and ichor
-	The wound is sealed in a purple color
-	The life of the angel is extinguished, as the red head of this twin headed dragon rises out of the smoke 
-	Spews fire down as it leaves 
-	It seems to be much younger than she remembered
-	The angel is a [[Solar (Angel)]] , a woman with flowing radiant hair and a sword, badly wounded all over
-	She says something in her final breath, but [[Diane]] cannot hear it
-	Says something towards the house that [[Diane]] is being dragged out of
-	The house looks like a log cabin, mother playing with [[Diane]] 
-	A small metal pendant she is scratching with her fingers as she carves it
-	Paintings on the wall of the family and Olympia, modest and humble life 
-	Radiant hair, golden (flashy), obviously not human, Golden-ish eyes with a touch of blue, well built
-	She looks like the angel that fought the dragon 
-	Auriel, my mom 
-	*Scene plays*
-	Thunder in the distance, mom looks to the window, then rushes to me as armor materializes around her body 
-	Roof is torn open, [[Diane]] is shielded from a bust of acid 
-	She fights it, dies, Gavin rushes in and saves her 
-	It doesn't seem like a targeted attack, like it was confused and got a splinter 
-	Proceeded after to attack the rest of Helm 
-	Gavin continues to repair her memories as [[Diane]] relives them 
-	[[Diane]] is CURED 
-Walls, ballista, Templar has granted more paladins 
-New aura, very new, clerics maintain an aura of [[Sanctuary]] , a process soon to be replicated with the other cities
-Wiley adds this: [[Diane]] now has immunity to being feared/[[Frightened]] by Dragons 
-[[Weary]], [[Thornwick]], and [[Arthur Morgan|Damien]] are 3 drinks down
-[[Thornwick]] mimes sex as Ratatouille
-> [!alert] [[Omnomicon/Gameplay/Long Rest|Long Rest]] 
+## Log
 
-[[Arthur Morgan|Arthur/Damien/Soren]] is [[Arthur Morgan|Damien]] again today
-We don't just have delegates from the Templars of Fate, everyone was alerted to the meeting 
-The pirate King is standing around, Joseph Caldwells there, introducing himself to Gavin 
-All of the sub kingdoms are here 
-Sylas isn't around anywhere 
-No representatives from New Phyrexia
-Resurgence is here. All delegates are welcome
-No delegate from Goldsmare, since they already have fealty
-> [!tldr] Our Goals
-> - Unseat Sylas 
-> - Not to reinstitute the unified rule that once was
-> - Maintain CIty-State organization with checks and balances
+### The attack on the meeting
 
-Pirate King makes his presence to [[Arthur Morgan|Damien]] alone, beckoning him to come over 
-[[Arthur Morgan|Damien]] isn't convinced to go to the Pirate King 
-Doesn't reveal his prescence either 
-We go to mingle with the Delegates 
-- [[Thornwick]] is passing out pamphlets 
-- Templars are hesitant but willing to listen
-[[Thornwick]] and [[Weary]] perform the song, 27 [[Performance]]! 
-- The delegates are listening
-[[Isabelle]] sits at the head of the table, we sit near her 
-Auto-Dog is on duty for [[Isabelle]]'s protection 
-> [!caution] Vibe Check 
-> Resurgence believe her 
-> Aribitors are skeptical 
-> Dominion is dismissive 
-> Templars are decent 
-> Sun Home is decent 
+The session resumes as the twin-headed dragon attacks the gathering in Helm. It indicates that it knew the leaders would be gathered under one roof and that it cannot permit their gathering to succeed. Its breath attack kills all of the assembled leaders. Their individual identities and any subsequent events affecting them are not fully recovered.
 
-[[Isabelle]] doesn't sense any magical items from an [[Arcana]] check 
-None are old enough to have been present for [[Isabelle]]'s rule 
-[[Isabelle]] gives her speech, and rolled a 29 [[Persuasion]]!!!
-The Resurgence and the Arbiters of Reason support too!
-The Dominion stands, asking for proof. "Do you have a name to swear by it?"
-The Dominion are the bankrollers of the kingdom 
-[[Isabelle]] reveals [[Arthur Morgan|Damien]] was there, The Dominion agrees
+The party enters combat, dividing its efforts between fighting the dragon and surviving or escaping the damaged meeting venue. Helm's defenses are recalled as beginning to activate. The city had built defensive infrastructure following the earlier dragon attack, as described by Gavin in the previous session, but these measures do not prevent the destruction at the gathering. The exact operation of the defenses and the course of the combat are not recovered.
 
-> [!success] Everyone has signed on!
+### The Pirate King confronts Arthur
 
-The twin headed dragons tear the roof open and that's where we end the session 
-There is a black head and red headed ancient dragon with a purple right eye
+As [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] and other members of the party escape the building, the [[Worlds/Astodan/People/Graves Hellborne|Pirate King]] is waiting. Graves addresses Arthur as something resembling a virus and demands the return of his son. He shoots Arthur with a modified firearm.
+
+Arthur dies as a distinct individual within the body shared with [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] and [[Campaigns/Sands of Desolation/Other/Soren|Soren]]; he is no longer part of their shared system. This is not an established death of the physical body or of its other occupants. The weapon's exact operation and the identity of the son Graves demands are unknown.
+
+### Retreat and aftermath
+
+The party continues the battle. [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]] is recalled as being [[The Wanderer's Guide to the Multiverse/Gameplay/Conditions/Paralyzed|paralyzed]] at some point, but the cause, duration, and order of events are not known. By the end of the encounter, Graves mounts the twin-headed dragon or is picked up by it, and they fly away together.
+
+The political contract associated with [[Campaigns/Sands of Desolation/Quest Board/Reunite the Kingdom of Sirvana|reunification of Sirvana]] reportedly survives the attack. The player tentatively recalls that all intended signatories had signed it by the end of the fight. How and when the signatures were obtained remains unclear, particularly given the deaths of the assembled leaders. The session ends immediately after the battle; no further aftermath is recovered.
 
 ## ✧ Questions & Mysteries
 
-<!-- Add confirmed unanswered questions after reviewing session evidence; keep theories in separate notes. -->
+- Why did the dragon seek to prevent the political gathering? Who, if anyone, directed its attack?
+- What relationship exists between Graves and the twin-headed dragon, retrospectively identified as [[Worlds/Astodan/People/Thrax|Thrax]] and [[Worlds/Astodan/People/Drax|Drax]]? How does this relate to their past activities?
+- Why did Graves characterize Arthur as a virus? How did his firearm remove Arthur from the shared system, and who exactly did he mean by his son?
+- How did the contract survive the attack, and when and by whom was it signed given the deaths of the assembled leaders?
+- Did Joseph Caldwell or Gavin participate in the battle, and did any further developments concerning Diane's family or pendant occur? No such events are recovered for this session.
+
+> [!warning]- ✧ OOC Reconstruction Provenance
+> **Chronology and source:** October 3, 2025; legacy Session 51 → canonical Session 46. The original journal duplicates Session 45 and is not evidence for this battle. Its exact original contents are retained separately in `SOD_Phase3_Batch13_Session46_Legacy_Duplicate.txt`. The master evidence crosswalk lists only a journal for this date, without a recording or handwritten notes. The narrative here is reconstructed from the player's December 6, 2026 account, with Session 45 providing immediate context.
+>
+> **Attendance:** Arthur and Jonks are confirmed by the player; Diane, Weary, Isabelle and Thornwick are carried forward provisionally from the immediately preceding cliffhanger, not independently confirmed for this date. Kona is tentatively recalled; Ozzy and other attendance are unresolved. The Party card groups Diane and Weary, compresses the ordinary entries for layout, and places qualified entries at the bottom. Arthur's death is recorded separately from the shared body's roster status.
+>
+> **Evidence distinctions:** The dragon's statement and Graves's virus description are approximate recollections, not exact dialogue. The dual identity of Thrax and Drax comes from the Session 45 retrospective clarification; the point of in-character discovery remains unknown. The player subsequently confirms that all assembled leaders died in the breath attack, while tentatively recalling that the contract was signed by all by the end. The signing chronology and identities of signatories remain unresolved; do not infer resurrection or replacement signatories. The player and Emily initially assumed Graves meant Damien by his son, but later revelations have made them unsure. No identity is established; later revelations are not imported into this historical narrative. Defense activation, paralysis sequence, and mode of Graves's departure are qualified as uncertain. No permanent condition is inferred from paralysis.
+>
+> **Following journal and progression:** The original October 10 journal, [[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]], independently records Arthur dying to the Pirate King's gun and mentions Dallas McCreedy coming to secure the contract. The player was absent October 10; authorship of the recap is not established and it is not identified as Zach's handwritten notes. Do not place Dallas's arrival or Kona's death in Session 46 from this recap alone. The October 10 note says the party leveled up two sessions earlier (literally September 26), without giving the level. The player suspects advancement after the October 3 battle but doubts the recap's timing; October 10 was also a previous candidate. Level 14 is established by October 17; exact award date remains unresolved. Retain level 13 provisionally and review the ledger during worldbuilding.
+>
+> **Review:** [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch13_Session46_Player_Reconstruction|Session 46 player reconstruction]].

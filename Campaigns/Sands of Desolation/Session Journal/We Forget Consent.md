@@ -1,149 +1,152 @@
 ---
-sessionNum: 48
 type: Session Journal
 date: 09-12-2025
 campaign: Sands of Desolation
 world: Astodan
+sessionNum: 43
 fc-calendar: Sands of Desolation
 fc-date:
   year: 0
   month: 0
   day: 0
 fc-category: Sessions
-summary: null
+summary: "While Isabelle gathers support in Goldsmare, Ozzy and Damien rescue Thornwick. Revelations about their pasts and dream encounters with Lunitari and Iferit point toward the impending meeting in Helm."
 tags: []
 gameDate: Unknown (historical date not verified)
 ---
 <div class="session-hero">
   <img class="session-hero-frame" src="z_Assets/System/Medieval-Banner.png" alt="">
-</div> 
-
+</div>
 
 ## ✧ Session Notes
-> [!fas-infobox|right no-title] Session Overview
-> ## Session Overview
-> > [!blank]
-> > |   |   | 
-> > | --- | --- |
-> > | ✦ Session | *Session `=this.sessionNum`* |
-> > | ✦ Date| *`=this.date`* |
-> > | ✦ Game | *`=this.gameDate`* |
-> 
-> > *`=this.summary`*
-> 
-> > [!blank]
-> > ### Party 
-> > - Me
+> [!fas-infobox|full-width no-title session-dashboard] Session Overview
+> ## ✧ Session Overview ✧
+> | ✦ Session | ✦ Date | ✦ In-game date |
+> |:---|:---|:---|
+> | *Session `=this.sessionNum`* | *`=this.date`* | *`=this.gameDate`* |
 >
-> > [!todo|cyan no-title no-icon]
-> > - Gains scene 1
+> *`=this.summary`*
+>
+> > [!note|session-cards no-icon]+ Session details — Party · Locations · People · Gains · Conditions
+> >
+> > > [!grid|col-2]
+> > > > [!todo|cyan no-title no-icon]
+> > > > ### Party
+> > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Damien / Soren]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
+> > >
+> > > > [!todo|brown no-title no-icon]
+> > > > ### Locations
+> > > > - [[Worlds/Astodan/Places/Goldsmare|Goldsmare]]
+> > > > - [[Worlds/Astodan/Places/Loins Tavern|Loins Tavern]]
+> > > > - Prison (location unverified)
+> > > > - Helm (mentioned) <span class="new-tag">new</span>
+> >
+> > > [!grid|col-2]
+> > > > [!todo|green no-title no-icon]
+> > > > ### People & Encounters
+> > > > - [[Worlds/Astodan/People/Giles McCreedy|Giles McCreedy]]
+> > > > - [[Worlds/Astodan/People/Guile|Guile]] (apparent communication)
+> > > > - Sylas <span class="new-tag">new</span>
+> > > > - Zorth <span class="new-tag">new</span>
+> > > > - [[Worlds/Astodan/People/Gork|Gork]]
+> > > > - [[Worlds/Astodan/People/Lunitari|Lunitari]]
+> > > > - [[Worlds/Astodan/People/Iferit|Iferit]]
+> > > > - [[Worlds/Astodan/People/Graves Hellborne|Pirate King]] (mentioned)
+> > > > - Joseph Caldwell (mentioned) <span class="new-tag">new</span>
+> > > > - [[Worlds/Astodan/People/Gavin Aceso|Gavin]] (contacted)
+> > >
+> > > > [!todo|purple no-title no-icon]
+> > > > ### Gains
+> > > > - Goldsmare's public supports Isabelle
+> >
+> > > [!todo|red no-title no-icon]
+> > > ### Conditions
+> > > - Thornwick: freed from captivity
+> > > - Gork: madness described as permanent (later persistence unverified)
+>
+> > [!tip|session-scenes]- Detailed scene overview (expand)
+> > **Planning in Goldsmare**
+> > - [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] seeks public support and sends word of her intended visit to Sun Home; Kona apparently receives communication from Guile.
 > > ---
-> > - Gains scene 2
+> > **Interrogation and rescue**
+> > - [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] refuses to cooperate. [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] and [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Damien]] infiltrate the prison, evade Sylas and a crab-like observer, release Thornwick and escape with Wish after their concealment is defeated.
+> > ---
+> > **Reunion and pasts revealed**
+> > - Giles is surprised to hear of Sylas's Oni form. Damien's connection to the Pirate King and former enslavement emerge. Zorth recognizes Ozzy, and a memory orb is destroyed.
+> > ---
+> > **Preparations and wild magic**
+> > - The group distributes peyote-laced candy and induces surges. Thornwick's Intelligence and Wisdom swap; Diane contacts Gavin. Goldsmare's public supports Isabelle.
+> > ---
+> > **Lunitari's warning**
+> > - [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] sees Lunitari in a dream; she warns of a coming crossroads and suggests Joseph may change the outcome of the threatened dragon attack.
+> > ---
+> > **Iferit's visitation**
+> > - [[Worlds/Astodan/People/Iferit|Iferit]] appears before Thornwick, Ozzy and Arthur/Damien/Soren. He describes the latter as a weapon unaware of its purpose and offers to bring the Pirate King to Helm. Gork suffers a madness described as permanent; Arthur cures Thornwick's madness.
 >
-> > [!todo|brown no-title no-icon]
-> > ## Locations
-> > - Places <span class="new-tag">new</span>
-> 
-> > [!todo|green no-title no-icon] 
-> > ## People 
-> > - Person 
-> 
-> > [!footer] 
-> > ## Previous Session 
-> > [[We Invent Consent]]
+> > [!footer]
+> > **Previous Session:** [[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]]
 
-### Log
-## Summary 
+## Log
 
-The party, including [[Isabelle]], Koda, Gyles McCreedy, Zach, [[Ozzy]], [[Thornwick]], [[Arthur Morgan|Damien]], and others, is navigating political intrigue and supernatural threats in the region of Sirvana and nearby cities like Helm and Goldsmare. [[Isabelle]] seeks public support to reclaim her rule, with tensions involving powerful factions such as the king’s Templars and the Sun Home. The group performs stealthy rescues, evades surveillance with magical and physical skills, and contends with illusions, mind control, and wild magic surges that alter their abilities. Several party members experience prophetic or disturbing dream states involving divine warnings, arch demons (notably Iferit), and visions hinting at an impending dragon attack and a pivotal meeting with the enigmatic Pirate King. Relationships, mysterious artifacts like pendants, and shadowy allies all play critical roles as they prepare for upcoming events that could shift the balance of power.
+### Planning at Loins Tavern
 
-## Notes
-Zach called a Nat 20 roll. Koda is the chosen one.........
-Start with Me, [[Isabelle]], Koda, and Gyles McCreedy, at the Loins Tavern
-We need to get the support of the people to reinstate [[Isabelle]]'s rule 
-Zach does not have [[Legend Lore]]
-Most wealth and luxuries in Sirvana have been given to the king
-Templars are the big brothers of Sun Home 
-Staff of charming hanging on the wall
-GUILE is speaking to Koda?!?!
-[[Isabelle|Isabelle Veldrama]] is sending a raven to the Arbitors of Reason, specifying that she will be in the Sun Home in a day and a half, same for the Sun Home 
-Nearest city is Helm
+At [[Worlds/Astodan/Places/Loins Tavern|Loins Tavern]] in [[Worlds/Astodan/Places/Goldsmare|Goldsmare]], [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]], [[Worlds/Astodan/People/Giles McCreedy|Giles McCreedy]] and the player-controlled characters discuss how to gain public support for Isabelle's restoration. They learn that much of Sirvana's wealth and luxuries have been given to the king and that the [[Worlds/Astodan/Places/Templars of Fate|Templars of Fate]] have a senior relationship to [[Worlds/Astodan/Places/Sun Home|Sun Home]]. A [[The Wanderer's Guide to the Multiverse/Treasure/Staff of Charming|Staff of Charming]] hangs on the wall. The notes record an apparent communication from [[Worlds/Astodan/People/Guile|Guile]] to Kona, but do not specify its content.
 
-### Back to [[Thornwick]]
-Chained up
-Speaking doesn't work, internal thoughts sorta thing
-Interviewed by the cleric, but he doesn't give them anything
-Had video tablet of the cart leaving, they know we're in Goldsmare
+[[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] sends ravens to the [[Worlds/Astodan/Places/Arbiters of Reason|Arbiters of Reason]] and Sun Home, stating that she expects to reach Sun Home in a day and a half. The nearest city is identified as Helm <span class="new-tag">new</span>. The party continues its efforts to [[Campaigns/Sands of Desolation/Quest Board/Reunite the Kingdom of Sirvana|reunite Sirvana]].
 
-### To [[Ozzy]] and [[Arthur Morgan|Damien]]
-Oni form of Sylas is strolling/hovering around the prison 
-He stops, almost making it to his equipment.... locks eyes on [[Thornwick]]'s axe, and starts approaching
-They're behind the table with axe 
-They [[Stealth|stealth]] away, rechains the axe 
-There's a crab eye in the room
-Another [[Stealth]] check, [[Ozzy]] 31, [[Arthur Morgan|Damien]] 26
-[[Arthur Morgan|Damien]]: 13, 20, 14, 14, 14, 20, hp 130, [[Paladin]], some [[Warlock]], ac 20, 
-Sylas speaks Giant 
-Crab on the ceiling detaches and started roomba-ing around 
-They sneak out of that room without [[Thornwick]]'s stuff
-32 on [[Stealth]] from [[Ozzy]]
-[[Thornwick]]: +5, +4, +5, +0, +2, +3, 21 ac, 
-[[Ozzy]] gets into [[Thornwick]]'s cell, and with a Nat 20 undoes his chains
-Unable to open leg cast, but the chains are off
-Thronwick's speed is reduced by 15 feet 
-[[Ozzy]] is carrying [[Thornwick]] away, but he is visible
-Some of them may see them
-Crab embeds on the ceiling glows blue, beams light on them in a cone, and [[Ozzy]] and [[Arthur Morgan|Damien]] are visible because of a **Cone of True Seeing** 
-[[Ozzy]] can't make the wish spell while in the [[Silence]] zone 
-[[Ozzy]] wishes everyone and [[Thornwick]]'s stuff are transported to us
-Then she wishes herself away
+### Thornwick's interrogation
 
-### We're back together Again!
-Gyles seems very perplexed, didn't know Sylas was an [[Oni]]
-The pendant was of [[Diane]]'s mom possibly
-The pendant is of the cleric's wife?!?!
-[[Arthur Morgan|Damien]] was a victim of a slave trade 
-Pirate King took him in and raised him, kinda. Programmed with Mind Control 
-Gyles is going to the Arbitors of Reason 
-[[Arthur Morgan|Damien]], [[Ozzy]], and [[Thornwick]] are going out to celebrate
-Legless goblin shop appears again 
-Knows [[Ozzy]], from 3 years ago. [[Ozzy]] used to be an employee
-Name was Zorth 
-Ooh, a memory orb!
-[[Ozzy]] pick pocketed merchants, a large bank, small schemes, big schemes, stole money from the Griffin Empire
-[[Ozzy]] killed goblin 3 with the memory orb, destroying the orb in the process
-They begin selling candy laced with peyote from a white hooded cart to children
-[[Ozzy]] blends in with the shadows with a 32 [[Stealth]] 
-Using the bag of infinite peyote, they "pocket sand" some children's parents and they have a wild magic surge
-[[Thornwick]] also tries a wild magic surge, and his [[Intelligence]] and [[Wisdom]] scores swap, From a 10 [[Intelligence]] and a 15 [[Wisdom]] to vice versa 
-[[Diane]] casts sending to her dad about joining them tomorrow
-The pubic in Goldsmare is in full support of [[Isabelle]]
-Zach feels lighter of mind, clearer, after a good religion check 
+[[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] remains chained in prison. Speech does not function normally, and the notes describe communication resembling internal thought. A cleric interrogates him, but he reveals nothing. His captors possess a tablet showing the cart leaving and know that the party is in Goldsmare.
 
-### [[Weary]]'s dream state
-[[Weary]] wakes in a dream state, and sees his god [[Worlds/Astodan/People/Lunitari|Lunitari]] in the cuck chair. 
-She warns of the crossroads that shows the event coming in 2 days time. 
-Warns that certain words or actions can still ward off the event. 
-Summoning a member of the court, such as Joseph, the cleric with the stolen charm, could tip the scales in their favor. 
-Otherwise [[Diane]] and the party could face the dragon attack
+### The covert rescue
 
-### [[Thornwick]], [[Ozzy]], and [[Arthur Morgan|Arthur/Damien/Soren's]] dreamstate
-Multi armed multi eyed angel/fey/fiend in front of them. 
-[[Ozzy]] is speaking gibberish, unable to form words 
-[[Thornwick]] is seeing numerous hallucinations 
-Their minds are shocked by the fiendish... thing before them 
-It's Iferit, the arch demon from the previous campaign, one of Guile's 2 arch demons 
-They wake Gork, and he suffers a permanent madness 
-"I don't like the way people judge me all the time" Gork always thinks
-[[Arthur Morgan|Soren]] is familiar with them and the arch demons, since Iferit is their patron it makes sense 
-We'll be seeing the arch demons soon 
-"Weapon that doesn't know what it is..." Iferit describes [[Arthur Morgan|Arthur/Damien/Soren]] 
-Pirate King is who can give info about their purpose
-Iferit can facilitate them seeing the Pirate King 
-He'll bring the **Pirate King** to **Helm**(!!!!!) for them 
-[[Thornwick]]'s madness will last for 2 more days 
-Thankfully, [[Arthur Morgan|Arthur]] cures his madness
+[[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] and [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Damien]] infiltrate the prison. Sylas <span class="new-tag">new</span>, in an Oni form, moves through the prison and approaches Thornwick's axe. The infiltrators conceal themselves and withdraw from the equipment room without retrieving the gear. A crab-like observer detaches from the ceiling and moves about the room. They evade detection long enough for Ozzy to reach [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]'s cell and undo his chains, although she cannot remove the restraint on his leg, which reduces his movement speed by 15 feet.
+
+Ozzy carries Thornwick away. The crab embeds itself in the ceiling, emits a blue cone described as a cone of true seeing, and reveals Ozzy and Damien. Ozzy initially cannot cast [[The Wanderer's Guide to the Multiverse/Spells/Wish|Wish]] in the [[The Wanderer's Guide to the Multiverse/Spells/Silence|Silence]] zone. The notes then record her wishing for everyone and Thornwick's possessions to be transported to the rest of the party, followed by a second wish to transport herself away. The first wish transports Thornwick, Damien and Thornwick’s possessions to the party; the second transports Ozzy. The leg restraint is eventually removed; its removal is not dated. The operation succeeds, and Thornwick is reunited with the party, providing direct evidence for the resolution of [[Campaigns/Sands of Desolation/Mysteries/Thornwick’s Capture|his captivity]].
+
+### Reunion and revelations
+
+[[Worlds/Astodan/People/Giles McCreedy|Giles McCreedy]] is surprised to learn that Sylas is an Oni, a revelation new to the party. Sylas is believed to be the king associated with [[Worlds/Astodan/Organizations/House Greymont|House Greymont]]. A discussion of the pendant raises a possible connection to [[Campaigns/Sands of Desolation/The Party/Diane|Diane]]'s mother and a possible association with the wife of the cleric Joseph Caldwell <span class="new-tag">new</span>. Neither connection nor the pendant’s ownership is established. [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Damien]]'s past emerges: he was a victim of a slave trade, and the [[Worlds/Astodan/People/Graves Hellborne|Pirate King]] took him in and raised him in some capacity. The notes also describe Damien as having been programmed through mind control. The Pirate King is believed to have been responsible for the programming, but the precise method and responsibility are not independently established.
+
+Giles plans to travel to the Arbiters of Reason. Damien, Ozzy and Thornwick go out to celebrate.
+
+### Ozzy's past
+
+The party encounters the legless goblin shop again. Zorth <span class="new-tag">new</span>, the legless goblin shopkeeper, recognizes [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] from three years earlier, when she worked for him. A memory orb is involved in revelations about her former activities: pickpocketing merchants, a large bank, schemes of varying scale, and theft of money from the [[Worlds/Astodan/Places/Griffin Empire|Griffin Empire]]. The notes record Ozzy killing a goblin identified only as “goblin 3” with the memory orb, destroying the orb in the process. The goblin was one of Zorth’s employees; the circumstances and mechanics of the orb’s destruction remain unclear.
+
+### Wild magic and preparations
+
+[[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]], [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Damien]] and [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] sell peyote-laced candy to children from a white-hooded cart and use the bag of infinite peyote to induce wild magic surges in some parents. Thornwick also induces a surge in himself, which exchanges his Intelligence and Wisdom scores: Intelligence 10 becomes 15, while Wisdom 15 becomes 10. The duration is not recorded.
+
+[[Campaigns/Sands of Desolation/The Party/Diane|Diane]] casts [[The Wanderer's Guide to the Multiverse/Spells/Sending|Sending]] to her father, [[Worlds/Astodan/People/Gavin Aceso|Gavin]], about joining him the next day. The public of [[Worlds/Astodan/Places/Goldsmare|Goldsmare]] is described as fully supportive of Isabelle. Following a Religion check, [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] feels mentally lighter and clearer.
+
+### Weary's dream
+
+[[Campaigns/Sands of Desolation/The Party/Weary|Weary]] experiences a dream in which [[Worlds/Astodan/People/Lunitari|Lunitari]] appears. She warns him of a crossroads concerning an event expected in two days' time. Certain words or actions might still avert the event. She suggests summoning someone from the court, such as Joseph Caldwell, the cleric associated with the stolen charm, as his presence might tip the scales in their favor. Otherwise, Diane and the party could face a dragon attack.
+
+### Iferit's visitation
+
+[[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]], [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] and [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur / Damien / Soren]] experience a dream state in which a multi-armed, multi-eyed being appears. Ozzy cannot form coherent words, while Thornwick experiences numerous hallucinations. The being is identified as [[Worlds/Astodan/People/Iferit|Iferit]], one of [[Worlds/Astodan/People/Guile|Guile]]'s two arch demons. When the group wakes [[Worlds/Astodan/People/Gork|Gork]], he develops a madness described as permanent, expressed in the belief that others judge him constantly.
+
+[[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Soren]] is familiar with Iferit and the arch demons; the journal identifies Iferit as his patron. The notes suggest that the arch demons will be encountered soon. Iferit describes Arthur/Damien/Soren as a “Weapon that doesn't know what it is...” and identifies the [[Worlds/Astodan/People/Graves Hellborne|Pirate King]] as a source of information about their purpose. Iferit offers to facilitate the meeting by bringing the Pirate King to Helm. Thornwick's madness is expected to last two more days, but Arthur cures it.
 
 ## ✧ Questions & Mysteries
 
-<!-- Add confirmed unanswered questions after reviewing session evidence; keep theories in separate notes. -->
+- What did Guile communicate to Kona, and what caused Kona's later sense of mental clarity?
+- What is the significance of Sylas’s Oni nature, and what was the crab-like observer in the prison?
+- Whose pendant was discussed, and is there any connection to Diane’s mother or Joseph Caldwell’s wife?
+- Who enslaved Damien, what did the Pirate King’s apparent programming involve, and what is the shared body's purpose? What does Iferit mean by a weapon unaware of its nature?
+- What was the nature of Ozzy’s former work for Zorth, and what happened with the memory orb and Zorth’s employee?
+- What event does Lunitari foresee, and how might Joseph's presence change the outcome?
+- Why is Iferit arranging a meeting with the Pirate King, and what is the nature of Soren's connection to Iferit?
+
+> [!warning]- ✧ OOC Reconstruction Provenance
+> **Chronology:** September 12, 2025; legacy Session 48 → canonical Session 43. Original journal only; no audio or photographs identified in the Phase 2 crosswalk. The dated prison rescue closely matches the retrospective account provisionally placed in Session 41; Session 43 is the stronger evidence. Player review accepts Session 43 as the rescue date. Reconcile the earlier placeholder, mystery and Thornwick’s status in worldbuilding. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]].
+>
+> **Evidence boundaries:** Koda and Zach in the notes are read provisionally as Kona. “Me” is treated as Diane and Weary under the established attendance convention, supported by their separate actions. Other attendees are not inferred. The journal distinguishes Damien during the rescue and Soren during the dream; the three names are not treated as three separate attending PCs. Joseph Caldwell, Sylas, Zorth and Helm lack verified note targets at this checkpoint and are left in plain text pending worldbuilding. The original record also contains combat statistics, roll totals and table commentary omitted from the narrative; the original snapshot retains them. Player review confirms the leg restraint was removed; timing is unknown. The persistence of the ability-score swap and Gork’s madness remains unverified. The original pendant lines are “The pendant was of [[Diane]]'s mom possibly” and “The pendant is of the cleric's wife?!?!”. The player confirms Joseph Caldwell was the cleric but doubts the wife association; retain it as uncertain evidence only. The Pirate King’s responsibility for mind control, Sylas’s royal identity, and Iferit’s patronage are tentative player recollections. No level advancement inferred.
+>
+> **Player review completed:** [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch13_Session43_Initial_Review|Session 43 initial review]].

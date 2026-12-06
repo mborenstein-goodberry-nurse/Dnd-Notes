@@ -303,9 +303,15 @@ SESSION JOURNAL STANDARD
 12. Use the full-width Session Overview with Session details expanded
     and Detailed Scene Overview collapsed, unless the actual current
     framework or archivist specifies otherwise. Party lists participating
-    characters, not merely the active roster. Locations and People &
-    Encounters contain concise names/links, not biographies. Gains and
-    Conditions capture meaningful lasting acquisitions or effects; keep
+    characters, not merely the active roster. Group same-player characters,
+    alphabetize unqualified entries by displayed name, place separate
+    contextual entries at the bottom and general attendance qualifications
+    last. If Party exceeds Locations by more than one bullet, merge adjacent
+    unqualified entries where possible, without breaking same-player groups
+    or obscuring qualifications (Chapter 7). Locations and People &
+    Encounters contain concise names/links, not biographies. Keep all five
+    cards, with Gains and a separate full-width Conditions card. They
+    capture meaningful lasting acquisitions or effects; keep
     momentary effects and scene-specific detail in the Log or scenes.
     Avoid duplicating the whole narrative in every layer. For nested
     two-column callouts preserve exact quote depths and separators (the

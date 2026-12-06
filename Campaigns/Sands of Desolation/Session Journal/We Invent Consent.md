@@ -27,12 +27,14 @@ gameDate: Unknown (historical date not verified)
 >
 > *`=this.summary`*
 >
-> > [!note|session-cards no-icon]+ Session details — Party · Locations · People · Gains & Conditions
+> > [!note|session-cards no-icon]+ Session details — Party · Locations · People · Gains · Conditions
 > >
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona Threeman]], [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]], [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]], [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]], [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona Threeman]], [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]]
 > > > > - [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] (reported captured; presence unverified)
 > > >
 > > > > [!todo|brown no-title no-icon]
@@ -43,16 +45,19 @@ gameDate: Unknown (historical date not verified)
 > >
 > > > [!grid|col-2]
 > > > > [!todo|green no-title no-icon]
-> > > > ### People
+> > > > ### People & Encounters
 > > > > - [[Worlds/Astodan/People/Kris|Kris]]
 > > > > - Greymont (reported)
 > > > > - [[Worlds/Astodan/People/Giles McCreedy|Giles McCreedy]] <span class="new-tag">new</span>
 > > >
 > > > > [!todo|purple no-title no-icon]
-> > > > ### Gains & Conditions
-> > > > - [[Worlds/Astodan/People/Kris|Kris]]: nine years taken by a Banshee’s Wail
-> > > > - Thornwick: reported captured
+> > > > ### Gains
 > > > > - [[Campaigns/Sands of Desolation/Quest Board/Reunite the Kingdom of Sirvana|Reunite the Kingdom of Sirvana]] (new quest)
+> >
+> > > [!todo|red no-title no-icon]
+> > > ### Conditions
+> > > - [[Worlds/Astodan/People/Kris|Kris]]: nine years taken by a Banshee’s Wail
+> > > - Thornwick: reported captured
 >
 > > [!tip|session-scenes]- Detailed scene overview (expand)
 > > **[[Worlds/Astodan/People/Kris|Kris]] and Thornwick**

@@ -32,7 +32,10 @@ gameDate: Unknown (historical date not verified)
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]], [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]], [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]] / [[Campaigns/Sands of Desolation/Other/Soren|Soren]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]], [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona Threeman]], Nocturne
+> > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]] / [[Campaigns/Sands of Desolation/Other/Soren|Soren]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona Threeman]], Nocturne
+> > > > - [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
 > > > > - Remaining attendance unverified
 > > >
 > > > > [!todo|brown no-title no-icon]

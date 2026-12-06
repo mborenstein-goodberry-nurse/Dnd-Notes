@@ -27,12 +27,12 @@ gameDate: Unknown (historical date not verified)
 >
 > *`=this.summary`*
 >
-> > [!note|session-cards no-icon]+ Session details — Party · Locations · People · Gains & Conditions
+> > [!note|session-cards no-icon]+ Session details — Party · Locations · People · Gains · Conditions
 > >
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona Threeman]], [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]], [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]], [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]], [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]], [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]], [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona Threeman]], [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
 > > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] (shared body with [[Campaigns/Sands of Desolation/Other/Soren|Soren]])
 > > > > - Remaining attendance unverified
 > > >
@@ -53,9 +53,13 @@ gameDate: Unknown (historical date not verified)
 > > > > - [[Worlds/Astodan/People/Godric Griffith|Godric Griffith]] <span class="new-tag">new</span> (portrait)
 > > >
 > > > > [!todo|purple no-title no-icon]
-> > > > ### Gains & Conditions
-> > > > - [[Worlds/Astodan/People/Kris|Kris]] and [[Worlds/Astodan/People/Kaleb|Kaleb]] rescued; Kris’s condition unresolved
-> > > > - Thornwick captured by the Greymonts
+> > > > ### Gains
+> > > > - [[Worlds/Astodan/People/Kris|Kris]] and [[Worlds/Astodan/People/Kaleb|Kaleb]] rescued
+> >
+> > > [!todo|red no-title no-icon]
+> > > ### Conditions
+> > > - Kris’s condition unresolved
+> > > - Thornwick captured by the Greymonts
 >
 > > [!tip|session-scenes]- Detailed scene overview (expand)
 > > **The royal ball**
