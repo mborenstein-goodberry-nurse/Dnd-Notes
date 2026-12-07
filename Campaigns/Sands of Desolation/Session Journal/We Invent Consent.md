@@ -78,7 +78,7 @@ gameDate: Unknown (historical date not verified)
 
 [[Worlds/Astodan/People/Kris|Kris]] reports that nine years were taken from him. He believes the king is responsible and says he was forced to play for the king. A Banshee’s Wail caused [[Campaigns/Sands of Desolation/Mysteries/Kris’s Missing Years|the loss of nine years]]; Kona identified the physical effects with a Medicine check but failed to identify the magic with Arcana. The cause was known to the party, as clarified by Wiley; the king’s responsibility remains unproved.
 
-The notes report that [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] was captured by Greymont during the earlier royal ball. Whether this report was a recap or preceded the rescue remains uncertain. The possibility that the party itself is being hunted is raised.
+The notes report that [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] was captured by Greymont during the earlier royal ball. The rescue had not yet been documented; it occurs in the following journal. The possibility that the party itself is being hunted is raised.
 
 ### Seeking allies
 
@@ -104,7 +104,7 @@ The party identifies former constituents of Sirvana as potential targets for rec
 > [!warning]- ✧ OOC Reconstruction Provenance
 > **Chronology:** September 5, 2025; legacy Session 47 → canonical Session 42. Sources: original journal and IMG_8063.HEIC / IMG_8065.HEIC. The latter is a fuller version of the same dated page; overlapping lines are counted once. IMG_8064.HEIC shows an undated character-sheet margin with additional names, not securely attributable to this session. August 29 is a documented gap; do not date Thornwick’s capture to September 5 without clarification.
 >
-> **Evidence boundaries:** Wiley confirms the Banshee’s Wail and party knowledge, Giles’s name and royal-guard role, the kingdom’s fragmentation after Isabel’s death, the exclusion of the Pirate Kingdom, the Scorpionox/Sorcerer Kingdom identity and its colony connection. Kris’s suspicion does not prove royal responsibility. Capture occurred at the ball; rescue occurred in a later session, probably Session 41, but the September 5 report prevents firm placement. Gill Bates and remaining attendance are unverified. No level progression inferred. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]].
+> **Evidence boundaries:** Wiley confirms the Banshee’s Wail and party knowledge, Giles’s name and royal-guard role, the kingdom’s fragmentation after Isabel’s death, the exclusion of the Pirate Kingdom, the Scorpionox/Sorcerer Kingdom identity and its colony connection. Kris’s suspicion does not prove royal responsibility. Capture occurred at the ball; the subsequent Session 43 journal establishes the rescue date, superseding the provisional Session 41 attribution. Gill Bates and remaining attendance are unverified. No level progression inferred. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]].
 >
 
 > **Review:** [[SOD_Phase3_Batch12_Session42_Initial_Review|Session 42 initial review]].

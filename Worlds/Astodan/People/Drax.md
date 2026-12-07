@@ -4,15 +4,16 @@ subtype: NPC
 date: 04-30-2026
 world: Astodan
 status: Alive
-attitude: Helpful
+attitude: Hostile
 alignment: Unaligned
 aliases: []
 tags: []
-summary: Helpful red dragonborn Founder of the Mechanical Wonders; assisted with the hemisphere and completed the party’s 300 gp equipment enchantment commissions.
+summary: Drax, Founder of Mechanical Wonders and brother of Thrax; retrospectively identified as part of the twin-headed
+  dragon that attacked the summit.
 campaigns:
 - Sands of Desolation
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/We Meet the Fox|We Meet the Fox]]'
-location: '[[Anvil''s Flame]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]]'
+location: '[[Worlds/Astodan/Places/Helm|Helm]]'
 home: null
 origin: null
 affiliations:
@@ -20,9 +21,13 @@ affiliations:
   role: Founder
   status: Active
   certainty: Confirmed
-relations: []
+relations:
+- person: '[[Worlds/Astodan/People/Thrax|Thrax]]'
+  type: Brother; shared draconic form
+  certainty: Brotherhood confirmed in earlier sessions; shared form confirmed retrospectively
 portrait: null
 ---
+
 # Drax
 
 > [!fas-infobox|right] ✧ NPC Overview
@@ -303,6 +308,9 @@ if (mysteries.length) {
 - **By [[We Meet the Fox|Session 12]] — commissioned enchantments:** The player later confirmed Drax had completed Diane’s +1 scale mail and Weary’s +1 / Hex-enhanced bloodwell vial. **No exact pickup or handoff scene survives in the recordings**; the statement that completion was unverified in Session 7 remains true as of that earlier point.
 - **[[We Meet the Fox|Session 12]]:** With Thrax, investigated the theft of five guild rings. Three were recovered, and the identity of whoever retained the other two was not independently established. The guild prepared supplies for the party's journey.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** **OOC player clarification:** [[Worlds/Astodan/People/Thrax|Thrax]] and Drax together constitute the twin-headed dragon; exact in-character discovery date is unknown. The purple right eye is a recurring Thrax feature. The dragon is believed to be the one from Diane’s childhood; mechanical age category is unresolved.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Session 46):** The twin-headed dragon deliberately kills the summit leaders and departs with Graves. Identity attribution is retrospective, and the brothers’ precise transformation and corruption are unknown.
 
 ## Additional Details
 

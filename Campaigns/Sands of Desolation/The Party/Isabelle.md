@@ -11,10 +11,15 @@ subclass: null
 level: 13
 startingLevel: 11
 status: Active
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon
+  On]]'
 home: null
-location: '[[Worlds/Astodan/Places/Goldsmare|Goldsmare]]'
-affiliations: []
+location: '[[Worlds/Astodan/Places/Helm|Helm]]'
+affiliations:
+- organization: '[[Worlds/Astodan/Organizations/House Veldrama|House Veldrama]]'
+  status: Unknown
+  certainty: Confirmed
+  role: House member
 relations:
 - person: '[[Falatir]]'
   type: Husband
@@ -25,6 +30,7 @@ summary: Falatir's wife and Ben's replacement PC, who joined the party in Sessio
 image: '[[z_Assets/Sands of Desolation/Isabelle.jpg]]'
 tags: []
 ---
+
 # Isabelle
 
 > [!fas-infobox] ✧ Party Member Overview
@@ -319,6 +325,16 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Returns to the company and identifies [[Worlds/Astodan/People/Godric Griffith|Godric Griffith]] in the Arcana Unleashed portrait (corrected identification).
 
 - **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** [[Worlds/Astodan/People/Giles McCreedy|Giles McCreedy]] recognizes Isabelle as the former Queen of Sirvana. The party learns that her title can be used to seek reunification after the kingdom fragmented following her death. Giles formerly served as her royal guard; the Pirate Kingdom is excluded from reunification.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Goldsmare public supports her restoration; sends ravens toward Sun Home and Arbiters of Reason.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood|Touching Kona's Wood]] (Session 44):** Objects to delaying travel for pamphlet distribution.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** Revises pamphlets, states political objectives and wins the assembled delegations’ support; Damien’s historical testimony persuades the Dominion; all assembled leaders sign the treaty before the attack.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Session 46):** The summit leaders die in the attack. All assembled leaders signed before the attack; treaty reportedly survives. Quest remains active.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Emily’s clarification):** Must find a way to drag the unconscious Damien/Soren and their injured shared body to safety after Arthur’s extraction.
 
 ## Additional Details
 

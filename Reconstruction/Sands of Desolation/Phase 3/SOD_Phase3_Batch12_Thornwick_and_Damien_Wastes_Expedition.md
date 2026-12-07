@@ -13,3 +13,6 @@ They encounter [[Worlds/Astodan/People/Evil Noisy Owlbear|Evil Owlbear]], who tr
 ## Provenance
 
 Retrospective player recollection, December 5, 2026; separately played with Wiley, not a scene witnessed by the main party. The original surge was reportedly misread mechanically, but the outcome stands in campaign canon. Recruitment details, exact island, creature and timing remain unresolved. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]].
+
+> [!warning]- December 5, 2026 — Dalton’s clarification
+> His uncertain recollection of a statement about Thornwick’s son refers to the cave encounter, not Thrax. The speaker is unidentified. He recalls: “Not specifically. I feel like it was something about his skin being peeled off or something lol. Or that he was beyond saving.” Neither literal skinning nor the son’s fate is established.

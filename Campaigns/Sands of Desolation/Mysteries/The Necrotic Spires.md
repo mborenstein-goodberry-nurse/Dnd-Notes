@@ -43,6 +43,8 @@ tags: []
 - **[[Campaigns/Sands of Desolation/Session Journal/Into the Fiery Butthole|Into the Fiery Butthole]]:** Depictions of the necrotic spires appear among the Blood War carvings in a volcanic chamber inside the Caldera. The reason for this association is unknown.
 
 
+- [[Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood|Touching Kona's Wood]]: Damien observes distant, faintly moving metallic platforms or floating isles near a Necrotic Spire. Their relationship to the spire is not established.
+
 ## Discoveries
 
 ### Sessions Referencing This Mystery

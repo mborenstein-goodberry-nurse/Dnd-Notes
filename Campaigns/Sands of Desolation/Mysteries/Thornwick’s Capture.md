@@ -3,14 +3,14 @@ type: Mystery
 date: 12-03-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Partially Answered
-summary: When was Thornwick rescued after his capture by the Greymonts at the royal ball?
+status: Resolved
+summary: Thornwick was captured at the royal ball and rescued in Session 43.
 people:
 - '[[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]'
 organizations: []
 places: []
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]]'
 tags: []
 ---
 
@@ -30,7 +30,9 @@ tags: []
 ## What We Know
 
 
-- Wiley confirms capture during the royal ball. Thornwick went down after apparently attacking the Greymonts and was left behind. The player recalls a covert rescue in the following session, with Wish possibly enabling escape; the rescue succeeded but its date remains uncertain. The September 5 account still reports the capture. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]].
+- Wiley confirms capture during the royal ball. Thornwick went down after apparently attacking the Greymonts and was left behind. The player originally recalled a covert rescue in the following session, with Wish possibly enabling escape; Session 43 subsequently establishes the rescue date. The September 5 account still reports the capture. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]].
+
+- **Resolution (Session 43):** [[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] documents Ozzy and Damien freeing Thornwick with two Wish spells. Player confirms this supersedes the provisional Session 41 placement; the prison is identified by Wiley as [[Worlds/Astodan/Places/The Pit|The Pit]], a laboratory of unknown geographic location.
 
 ## Discoveries
 

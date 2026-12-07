@@ -6,7 +6,7 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Unknown
-statusAsOf: null
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]]'
 attitude: Unknown
 location: null
 home: null
@@ -32,8 +32,7 @@ relations:
   type: Associated arch-being
   certainty: Player account (retrospective)
 aliases: []
-summary: Ancient Astodan divinity known from retrospective world lore; no direct encounter in the reconstructed
-  Sands sessions through 21.
+summary: Ancient Astodan divinity; Kona apparently receives communication in Session 43, content unknown.
 portrait: null
 tags: []
 ---
@@ -305,9 +304,11 @@ if (mysteries.length) {
 
 No Guile encounter is documented in reconstructed Sands of Desolation Sessions 0-21. The player recalls meeting Guile in an earlier Astodan-series campaign; its precise date and circumstances have not been recovered.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Kona apparently receives communication; content unknown. Intrix is identified as the dream visitor and one of Guile’s associated arch-beings; exact subtype remains uncertain.
+
 ## Additional Details
 
-**Scope:** No confirmed physical appearance, residence, character status, or direct contact with the Sands party.
+**Scope:** No confirmed physical appearance, residence or character status. Kona apparently receives communication in Session 43; direct contact is not established.
 
 **Knowledge boundary:** Guile's role within the Five and the identities of his Chosen and arch-beings are retrospective knowledge, not an in-character discovery by Session 21.
 

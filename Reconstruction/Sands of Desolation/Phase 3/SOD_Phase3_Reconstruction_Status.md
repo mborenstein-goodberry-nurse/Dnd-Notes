@@ -20,7 +20,9 @@
 
 | 11 - Mausoleum conclusion & Sirvana | Sessions 33–36 (legacy 35, 37, 39, 40) | **Player-reviewed; final scoped static QA passed after corrective overlay; import/commit pending** | [[SOD_Phase3_Batch11_Final_Closeout|Batch 11 Closeout]] · [[SOD_Phase3_Batch11_Clarification_Ledger|Clarification ledger]] |
 
-| 12 - Sirvana unrest & reunification | Sessions 37–42 (39 gap; 41 partial/date provisional) | **Supplemental player-reviewed; scoped static audit passed December 5; final documentation import, commit and sync pending; Zach follow-ups non-blocking** | [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Supplemental_Closeout|Supplemental closeout]] |
+| 12 - Sirvana unrest & reunification | Sessions 37–42 (39 and 41 gaps; rescue moved to 43) | **Supplemental player-reviewed; scoped static audit passed December 5; final documentation import, commit and sync pending; Zach follow-ups non-blocking** | [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Supplemental_Closeout|Supplemental closeout]] |
+
+| 13 - Helm summit & Arthur’s death | Sessions 43–46 | **Player/DM reviewed; supplemental integration and scoped static QA passed; actual final export verified; live rendering/commit/sync unverified** | [[SOD_Phase3_Batch13_Final_Closeout|Batch 13 closeout]] |
 
 ## Supplemental historical clarifications — Batches 0–9 (November 2026)
 

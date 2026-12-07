@@ -5,13 +5,13 @@ date: 03-29-2026
 campaign: Sands of Desolation
 world: Astodan
 summary: Exiled fairy king seeking his son; he attributes his ruined kingdom and skull curse to Baba Eris Whitewood.
-status: Missing
+status: Active
 aliases:
 - Thornwick Nightshade
 tags: []
 attitude: Helpful
 alignment: Chaotic Good
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]]'
 player: Dalton
 race: '[[Fairy]]'
 class: '[[Fighter]]'
@@ -19,7 +19,7 @@ subclass: null
 level: 13
 startingLevel: 9
 home: '[[Feywild]]'
-location: null
+location: '[[Worlds/Astodan/Places/Helm|Helm]]'
 affiliations: []
 relations:
 - person: '[[Worlds/Astodan/People/Baba Eris Whitewood]]'
@@ -30,6 +30,7 @@ relations:
   certainty: Confirmed (December 4–5 clarification)
 image: '[[z_Assets/Sands of Desolation/Thornwick.jpg]]'
 ---
+
 # Thornwick
 
 > [!fas-infobox] ✧ Party Member Overview
@@ -333,7 +334,13 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Apparently attacks the Greymonts during the ball, goes down and is captured after the party escapes.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Capture reported in the notes; Wiley places it at the ball. The player recalls a successful covert rescue the following session, probably Session 41, but exact placement is unresolved. Missing status is retained provisionally pending chronology.
+- **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Capture reported in the notes; Wiley places it at the ball. The later Session 43 journal establishes the rescue date; Missing status applies through Session 42 only.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Freed from captivity by [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] and [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]] using two Wish spells. His leg restraint was eventually removed. A wild magic surge exchanges Intelligence and Wisdom; duration is unknown.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** Expresses obligation to Ozzy for the rescue and helps distribute revised pamphlets at the summit.
+
+- **Batch 13 clarification:** Wiley identifies the facility from which Thornwick was rescued in Session 43 as [[Worlds/Astodan/Places/The Pit|The Pit]]; geographical location unknown.
 
 ## Additional Details
 

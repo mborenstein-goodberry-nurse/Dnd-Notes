@@ -4,14 +4,15 @@ subtype: PC
 date: 03-29-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: White-and-blue-skinned tiefling played by Vanessa; joined after being chased from a shop for stealing. Rogue; subclass unknown.
+summary: White-and-blue-skinned tiefling played by Vanessa; joined after being chased from a shop for stealing.
+  Rogue; subclass unknown.
 status: Active
 aliases:
 - Ozzy
 tags: []
 attitude: Mixed
 alignment: Unaligned
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]]'
 player: Vanessa
 race: '[[The Wanderer''s Guide to the Multiverse/Races/Tiefling|Tiefling]]'
 class: '[[The Wanderer''s Guide to the Multiverse/Classes/Rogue/Rogue|Rogue]]'
@@ -21,9 +22,13 @@ startingLevel: 13
 home: null
 location: '[[Worlds/Astodan/Places/Goldsmare|Goldsmare]]'
 affiliations: []
-relations: []
+relations:
+- person: '[[Worlds/Astodan/People/Zorth|Zorth]]'
+  type: Former employer
+  certainty: Confirmed
 image: null
 ---
+
 # Ozzy
 
 > [!fas-infobox] ✧ Party Member Overview
@@ -295,6 +300,10 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Takes a priest’s token or amulet; confrontation with [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] escalates into a commotion.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Engages in unspecified covert activity with [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]].
+
+- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Infiltrates the prison with Damien and frees Thornwick with two Wish spells. Zorth recognizes her as a former employee; the memory orb reveals prior thefts, including from the Griffin Empire. Zorth’s employee dies and the orb is destroyed; mechanism unclear.
+
+- **Batch 13 clarification:** The Session 43 rescue took place at [[Worlds/Astodan/Places/The Pit|The Pit]], a laboratory. Emily’s further account remains pending.
 
 ## Additional Details
 

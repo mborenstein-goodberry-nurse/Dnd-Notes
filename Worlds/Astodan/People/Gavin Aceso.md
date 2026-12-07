@@ -5,11 +5,11 @@ date: 11-05-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Unknown
-statusAsOf: null
-attitude: Unknown
-location: "[[Meridian]]"
-home: '[[Meridian]]'
+status: Alive
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]]'
+attitude: Helpful
+location: '[[Worlds/Astodan/Places/Helm|Helm]]'
+home: '[[Worlds/Astodan/Places/Gavin’s Manor|Gavin’s Manor]]'
 origin: null
 affiliations: []
 relations:
@@ -18,7 +18,7 @@ relations:
   certainty: Confirmed
 aliases:
 - Gavin
-summary: Diane's adoptive father, a Knight of Justice who lives in Meridian.
+summary: Mayor of Helm, member of the theocracy’s council, Knight of Justice and Diane’s adoptive father.
 portrait: null
 tags: []
 ---
@@ -57,10 +57,11 @@ tags: []
 
 ## Description
 
-[[Diane]]'s adoptive father, who raised her from an early age. The original character notes describe him as a **human Knight of Justice**, stoic, bearded, and physically powerful, living in **[[Meridian]]** in [[Sirvanna]]. He was initially wary of [[Weary]] but eventually trusted him. His relationship to Diane's Apollo faith is part of her childhood context; his own faith is not stated.
+A human Knight of Justice and the adoptive father of [[Campaigns/Sands of Desolation/The Party/Diane|Diane]]. Stoic, bearded and physically powerful, he lives in [[Worlds/Astodan/Places/Gavin’s Manor|Gavin’s Manor]] in [[Worlds/Astodan/Places/Helm|Helm]], within [[Worlds/Astodan/Places/Sun Home|Sun Home]]. Initially wary of [[Campaigns/Sands of Desolation/The Party/Weary|Weary]], he eventually came to trust him. He rescued Diane when her mother [[Worlds/Astodan/People/Auriel Tabbris|Auriel Tabbris]] died during the dragon attack on Helm, and has devoted his life to protecting the city since then.
 
-*Source: original Google Docs information sheets, p. 38.*
+Gavin used Modify Memory to seal Diane’s traumatic childhood memories and later repaired them with an unidentified spell. He recalls that her biological father was missing and that his name began with J. He supports Isabelle’s claim and welcomes the party to his home. Wiley confirms he is mayor of Helm and sits on the theocracy’s council. His Templars affiliation and participation in the second dragon attack remain unconfirmed.
 
+*Sources: original character information sheet, p. 38; [[Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood|Touching Kona's Wood]]; [[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]]. Meridian was the original background name for Helm (DM naming clarification).*
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -295,6 +296,7 @@ if (mysteries.length) {
 
 Before the original Astodan-series campaign, Gavin adopted and raised Diane. The adoption is from the player's retrospective account (2026-11-05); his description and residence are in the original notes (p. 38). His later appearances and activities should be recorded as their sessions are reconstructed.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** Reunites with Diane, recounts the dragon attack, identifies her missing biological father’s initial as J, and helps repair her memories. Joseph introduces himself at the summit; recognition is unverified.
 
 ## Additional Details
 

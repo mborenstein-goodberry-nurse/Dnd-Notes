@@ -1,6 +1,6 @@
 # Sands of Desolation - Party Level Progression
 
-**Checkpoint:** Session 42, September 5, 2025 (Batch 12 supplemental final review, December 5, 2026).
+**Checkpoint:** Session 46, October 3, 2025 (Batch 13 worldbuilding review, December 6, 2026).
 
 This is an out-of-character reconstruction ledger, not a record of in-world knowledge. Numeric character `level` fields are working values for the historical checkpoint, not necessarily verified individual sheet values.
 
@@ -15,7 +15,7 @@ This is an out-of-character reconstruction ledger, not a record of in-world know
 | 13 | Discord reminder by Skeletor, February 28, 2025, 10:32 PM: party to level up to 13; Session 21 date matches | Confirmed by this date; likely Sessions 20–21, exact award session unknown |
 | 14 | Weary character sheet dated October 17, 2025, and Wiley’s Discord level-14 reminder dated October 17, 2025, both reported by player in Batch 12 | Confirmed by October 17 by player report; exact award session unverified; not applied to September 5 |
 
-The original October 10, 2025 journal *Zach Dies Again* says the party leveled up two sessions earlier. The snapshot lists that earlier session as September 26, 2025 (*The Meetings Keep Dragon On*, currently numbered 50 in the unreconstructed portion). This is direct journal evidence of an earlier advancement, but does not specify the level. In the December 5, 2026 clarification, the player reported Wiley’s October 17 reminder and suggested the level was awarded at the end of the preceding session (October 10). Retain both September 26 and October 10 as candidate dates; October 10 is the player’s latest working hypothesis, not a confirmed award date. The original journal recap conflicts with that hypothesis if it refers to level 14; reconcile during Batches 13–14. Level 14 is established by October 17. Later session numbering remains subject to reconstruction.
+The original October 10, 2025 journal *Zach Dies Again* says the party leveled up two sessions earlier. The snapshot lists that earlier session as September 26, 2025 (*The Meetings Keep Dragon On*, currently numbered 50 in the unreconstructed portion). This is direct journal evidence of an earlier advancement, but does not specify the level. In the December 5, 2026 clarification, the player reported Wiley’s October 17 reminder and suggested the level was awarded at the end of the preceding session (October 10). Retain both September 26 and October 10 as candidate dates; October 10 was the earlier working hypothesis; Batch 13 supersedes it with October 3 as the preferred, unconfirmed date. The original journal recap conflicts with that hypothesis if it refers to level 14; retain as historical uncertainty; use the approved Batch 14 working-level convention. Level 14 is established by October 17. Later session numbering remains subject to reconstruction.
 
 ## Working roster
 
@@ -24,7 +24,7 @@ The original October 10, 2025 journal *Zach Dies Again* says the party leveled u
 | Character | Joined (session) | Starting level | Current / final level | Basis and uncertainty |
 |---|---|---:|---:|---|
 | Amorpha | 11 | 12 | 13 | Level 12 is documented by Session 11; exact timing relative to her introduction is not known. Continued participation at Session 37 is not independently verified; existing Active status retained. |
-| Arthur Morgan | 1 | 9 | 13 | Returned in Session 37; Active.  |
+| Arthur Morgan | 1 | 9 | 13 | Returned in Session 37; Arthur individually dead in Session 46; shared-body roster remains Active.  |
 | Cain | 4 | 9 | 9 | Last confirmed attendance Session 4; no later advancement assigned. |
 | Diane | 0–1 | 9 | 13 | Original character plan establishes level 9. |
 | Falatir | 1 | 9 | 11 | Last supported party level at disappearance in Session 9; level 12 timing remains uncertain. |
@@ -38,7 +38,7 @@ The original October 10, 2025 journal *Zach Dies Again* says the party leveled u
 | Noisy Owlbear | 14 | 12 | 13 | First incarnation joined at level 12 and died in Session 16; second returned at party level 13 in Session 25 and died in Session 36. Displayed level refers to the second incarnation. |
 | Kona Threeman | 37 | 13 | 13 | Confirmed replacement PC; inferred shared level. |
 | Ozzy | 35 | 13 | 13 | Joined in Session 35, after the level 13 milestone. |
-| Thornwick | 1 | 9 | 13 | Returned in Session 37; reported captured by Session 42 (Missing). |
+| Thornwick | 1 | 9 | 13 | Returned in Session 37; captured in Session 40 and rescued in Session 43 (Active). |
 | Weary | 0–1 | 9 | 13 | Original character plan establishes level 9. Level 14 by October 17, 2025, not applied to the September 5 checkpoint. |
 
 ## Advancement policy
@@ -55,3 +55,5 @@ The original October 10, 2025 journal *Zach Dies Again* says the party leveled u
 Player-provided Discord screenshot (shared during Batch 12): Skeletor, February 28, 2025, 10:32 PM, reminds the Adventurer group to level up to 13. Session 21 (*A Mound of Flesh*) is dated February 28; Session 20 (*Into the Fiery Butthole*) is dated February 21. The reminder establishes the level by that date, but does not identify the exact session in which the milestone was awarded.
 
 **Later split convention:** Keep one shared timeline until the campaign splits into two parties; after that track party-specific milestones rather than assuming simultaneous advancement.
+
+**Batch 13 advancement review:** The player now favors advancement after the October 3 battle. The October 10 recap literally points to September 26, but does not give the level; October 10 remains another earlier candidate. Level 14 is established by October 17. Keep numeric fields at 13 through the Batch 13 checkpoint. **Player-approved convention (December 6, 2026):** apply working level 14 to the eligible active party in Batch 14, without asserting a specific historical award session. Arthur’s final individual working level remains 13; only the surviving shared-body mechanical record may advance. Previously departed/dead PCs are not advanced.

@@ -4,15 +4,16 @@ subtype: NPC
 date: 04-30-2026
 world: Astodan
 status: Alive
-attitude: Mixed
+attitude: Hostile
 alignment: Unaligned
 aliases: []
 tags: []
-summary: Dark-scaled dragonborn Founder of the Mechanical Wonders and brother of Drax; cooperated conditionally with the party against the duergar.
+summary: Thrax, Founder of Mechanical Wonders and brother of Drax; retrospectively identified as part of the twin-headed
+  dragon that attacked the summit.
 campaigns:
 - Sands of Desolation
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn that shit]]'
-location: '[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]]'
+location: '[[Worlds/Astodan/Places/Helm|Helm]]'
 home: null
 origin: null
 affiliations:
@@ -28,8 +29,12 @@ relations:
 - person: '[[Worlds/Astodan/People/Karnet|Karnet]]'
   type: Reported patron is
   certainty: Reported (Session 37; nature unknown)
+- person: '[[Worlds/Astodan/People/Drax|Drax]]'
+  type: Brother; shared draconic form
+  certainty: Brotherhood confirmed in earlier sessions; shared form confirmed retrospectively
 portrait: '[[z_Assets/Sands of Desolation/Thrax (Arcana Unleashed).png]]'
 ---
+
 # Thrax
 
 > [!fas-infobox|right] ✧ NPC Overview
@@ -311,6 +316,10 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn that shit]] (Session 38):** Disperses the crowd with a roar recognized by Diane, temporarily takes Thornwick’s axe, bans the company from the guild and claims knowledge of his missing son.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Depicted in the historical Arcana Unleashed portrait (retrospective DM identification).
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** **OOC player clarification:** [[Worlds/Astodan/People/Drax|Drax]] and Thrax together constitute the twin-headed dragon; exact in-character discovery date is unknown. The purple right eye is a recurring Thrax feature. The dragon is believed to be the one from Diane’s childhood; mechanical age category is unresolved.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Session 46):** The twin-headed dragon deliberately kills the summit leaders and departs with Graves. Identity attribution is retrospective, and the brothers’ precise transformation and corruption are unknown.
 
 ## Additional Details
 

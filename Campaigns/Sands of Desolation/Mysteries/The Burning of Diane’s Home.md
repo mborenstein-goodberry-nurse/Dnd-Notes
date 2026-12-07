@@ -3,7 +3,7 @@ type: Mystery
 date: 12-03-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Unresolved
+status: Partially Answered
 summary: What was Thrax’s role in the attack on Diane’s childhood home?
 people:
 - '[[Campaigns/Sands of Desolation/The Party/Diane|Diane]]'
@@ -11,7 +11,7 @@ people:
 organizations: []
 places: []
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn that shit]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn that shit]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]]'
 tags: []
 ---
 
@@ -32,6 +32,8 @@ tags: []
 
 
 - Diane recognizes Thrax’s roar in Session 38. Her tentative retrospective recollection of recognizing his responsibility is not definitive proof; disclosure is unknown.
+
+- [[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]]: Diane’s recovered memories show a twin-headed dragon, corruption, a purple right eye and her mother Auriel’s death. Gavin describes fire and acid and rescues Diane. The player retrospectively identifies Thrax and Drax as the combined dragon and believes it was the same creature; the actual cause of its corruption and motive for the earlier attack remain unresolved. The Session 46 summit attack is deliberate, but does not establish the childhood attack’s motive.
 
 ## Discoveries
 

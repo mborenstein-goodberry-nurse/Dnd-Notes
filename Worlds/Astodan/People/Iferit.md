@@ -20,11 +20,11 @@ relations:
   type: Fellow arch-being of Guile
   certainty: Player account (retrospective)
 aliases: []
-summary: Arch Fiend associated with Guile in older campaign lore; no Sands-party encounter established through Session
-  21.
+summary: Arch fiend associated with Guile; earlier-campaign encounter and release reported, exact current status unknown.
 portrait: '[[z_Assets/Sands of Desolation/Iferit.jpg]]'
 tags: []
 ---
+
 # Iferit
 
 > [!fas-infobox|right] ✧ NPC Overview
@@ -59,7 +59,7 @@ tags: []
 
 ## Description
 
-Iferit is a powerful being named in the earlier-campaign arch-being notes as one of [[Worlds/Astodan/People/Guile|Guile]]'s two associated arch-beings. Its physical appearance, temperament, and present location have not been established in the reconstructed Sands sessions.
+Iferit is a powerful being named in the earlier-campaign arch-being notes as one of [[Worlds/Astodan/People/Guile|Guile]]’s two arch-beings. The Session 43 dream encounter was with [[Worlds/Astodan/People/Intrix|Intrix]], not Iferit, according to Emily. Soren’s patron identity remains unverified. The extent of Iferit’s powers, current physical location and exact nature remain unresolved.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -293,11 +293,13 @@ if (mysteries.length) {
 
 No Iferit encounter is documented in Sands of Desolation Sessions 0-21. The player remembers meeting Iferit in a previous campaign and **definitely freeing Iferit** from confinement or another restraint; the exact circumstances and source session have not been identified.
 
+- **Batch 13 correction:** The Session 43 encounter belongs to [[Worlds/Astodan/People/Intrix|Intrix]]; no new Iferit encounter is established.
+
 ## Additional Details
 
 **Classification boundary:** Iferit is described as an **Arch Fiend** in the older reference. Do not replace that name with Arch Demon or Arch Devil, or invent statistics and abilities.
 
-**Unresolved:** Nature of earlier imprisonment, release circumstances, current status and physical description.
+**Unresolved:** Nature of earlier imprisonment, release circumstances, current status and physical appearance.
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Retrospective world lore and earlier-campaign testimony. Not established as knowledge of the Sands party through Session 21.*

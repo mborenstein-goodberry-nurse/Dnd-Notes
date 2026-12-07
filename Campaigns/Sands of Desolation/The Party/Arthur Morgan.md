@@ -4,7 +4,8 @@ subtype: PC
 date: 03-29-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Adventurer from Sparrow sharing a body with Damien and Soren; returned to the company in Session 37.
+summary: 'Shared-body roster anchor: Arthur Morgan died in Session 46; Damien and Soren survive in the body. Individual
+  histories are tracked separately.'
 status: Active
 aliases:
 - Arthur
@@ -14,7 +15,7 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Unaligned
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Duality of Mason|Duality of Mason]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]]'
 player: Emily
 race: '[[Human]]'
 class: '[[Paladin]]'
@@ -22,20 +23,21 @@ subclass: '[[Oath of Redemption]]'
 level: 13
 startingLevel: 9
 home: '[[Sparrow]]'
-location: '[[Worlds/Astodan/Places/Goldsmare|Goldsmare]]'
+location: '[[Worlds/Astodan/Places/Helm|Helm]]'
 affiliations: []
 relations:
 - person: '[[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]]'
-  type: Shares physical body
+  type: Formerly shared physical body (Arthur died Session 46)
   certainty: Confirmed
 - person: '[[Campaigns/Sands of Desolation/Other/Soren|Soren]]'
-  type: Shares physical body
+  type: Formerly shared physical body (Arthur died Session 46)
   certainty: Confirmed
 - person: '[[Worlds/Astodan/People/Sprout|Sprout]]'
   type: Has warlock familiar
   certainty: Confirmed by player review (Session 34)
 image: '[[z_Assets/Sands of Desolation/Arthur Morgan (2).jpg]]'
 ---
+
 # Arthur Morgan
 
 > [!fas-infobox] ✧ Party Member Overview
@@ -60,6 +62,8 @@ image: '[[z_Assets/Sands of Desolation/Arthur Morgan (2).jpg]]'
 **Level history (OOC):** Starting level 9 (Session 1); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Returned to Active status in Session 37.
 
 Arthur Morgan is a **human paladin in the party's roster**, originally from [[Sparrow]]. He has deliberately presented a **disguised appearance** to others; in a private conversation with [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]], he explained that people perceived as different had been mistreated. The appearance underneath that disguise has not been securely documented. Arthur and [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]] are distinct people sharing the same body, a secret first explicitly discussed with only selected companions. [[Campaigns/Sands of Desolation/Other/Soren|Soren]] is documented separately; do not assign a particular scene to him without evidence.
+
+**Individual status as of Session 46: Dead.** Graves shoots off the shared body’s leg, then extracts Arthur with a device driven into its chest, removing him from the shared system; the body and its other occupants survive. The metadata `status: Active` describes the shared-body roster only, not Arthur’s survival. Retain the historical filename and existing links pending review of a longer-term roster arrangement. No class or level changes are inferred.
 
 ## Background & History
 
@@ -333,6 +337,8 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Present at the royal ball; shared-body presence does not establish who controlled every scene.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Engages in unspecified covert activity with [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]].
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Session 46):** [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]] describes Arthur as something resembling a virus and demands his son back before shooting off the shared body’s leg and extracting Arthur with a device. Arthur dies as a separate consciousness; Damien and Soren are knocked unconscious and Isabelle gets them toward safety. The identity of Graves’s son and operation of the device remain unknown.
 
 ## Additional Details
 

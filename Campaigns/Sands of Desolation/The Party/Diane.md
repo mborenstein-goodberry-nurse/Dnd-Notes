@@ -15,9 +15,9 @@ subclass:
 level: 13
 startingLevel: 9
 status: Active
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]'
-home: '[[Sun Home]]'
-location: '[[Worlds/Astodan/Places/Goldsmare|Goldsmare]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]]'
+home: '[[Worlds/Astodan/Places/Helm|Helm]]'
+location: '[[Worlds/Astodan/Places/Helm|Helm]]'
 affiliations: []
 relations:
 - person: '[[Weary]]'
@@ -26,6 +26,12 @@ relations:
 - person: '[[Gavin Aceso]]'
   type: Adoptive father
   certainty: Confirmed
+- person: '[[Worlds/Astodan/People/Auriel Tabbris|Auriel Tabbris]]'
+  type: Biological mother
+  certainty: Confirmed
+- person: '[[Worlds/Astodan/People/Joseph Caldwell|Joseph Caldwell]]'
+  type: Biological father
+  certainty: Confirmed
 aliases:
 - Diane Aceso Quest
 - Diane Quest
@@ -33,6 +39,7 @@ summary: Devotee of Apollo and Life Domain cleric with two Circle of Stars druid
 image: '[[z_Assets/Sands of Desolation/Diane Quest.png]]'
 tags: []
 ---
+
 # Diane
 
 > [!fas-infobox] ✧ Party Member Overview
@@ -71,7 +78,7 @@ Her recorded hobbies include historical/non-fiction reading, board games, puzzle
 
 ## Background & History
 
-Diane's original notes list **[[Meridian]]** as her hometown. They place Meridian in [[Sirvanna]], but do not establish whether the dragon-damaged village is Meridian itself.
+Diane's original notes list **[[Worlds/Astodan/Places/Helm|Meridian]]** as her hometown. They place Meridian in [[Sirvanna]], but do not establish whether the dragon-damaged village is Meridian itself.
 
 Diane was adopted at a young age by [[Gavin Aceso]] and grew up relatively sheltered. She aspired to serve as a cleric, strengthened by her connection to the sun and Apollo.
 
@@ -374,6 +381,16 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 - **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Present by established joint-player attendance convention; the company seeks allies in Goldsmare.
 
 - **Session 40 supplemental clarification:** Escapes the ball combat with Weary; the pair evacuate Arthur’s shared-body companions using Dimension Door. They later learn Evil Owlbear attempted to turn Thornwick and Damien against them; the attempt fails.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Contacts Gavin; discussion of a stolen pendant raises an uncertain connection to her mother.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood|Touching Kona's Wood]] (Session 44):** Learns Auriel Tabbris is her biological mother and reaches [[Worlds/Astodan/Places/Helm|Helm]].
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** Gavin acknowledges sealing traumatic memories with Modify Memory and restores them. She remembers Auriel, a Solar, carving a pendant and dying while defending her against a corrupted twin-headed dragon. Gavin recalls her missing biological father’s name began with J. Diane gains immunity to being frightened by dragons; see [[Campaigns/Sands of Desolation/Mysteries/Diane’s Altered Memories|Diane’s Altered Memories]].
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Session 46):** The summit is attacked by the twin-headed dragon; the player believes it is the same creature as the one from her childhood. Individual actions and further family revelations are not recovered.
+
+- **Batch 13 supplemental confirmation:** [[Worlds/Astodan/People/Joseph Caldwell|Joseph Caldwell]] is Diane’s biological father; the connection was learned by this historical period, but the precise scene is not recovered. See [[Campaigns/Sands of Desolation/Mysteries/Diane’s Biological Father|Diane’s Biological Father]]. The pendant, possible marriage and Lunitari’s reasons remain unresolved.
 
 ## Additional Details
 

@@ -4,13 +4,14 @@ subtype: PC
 date: 12-03-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Kobold adventurer who joins in Session 37 amid Sirvana unrest; seeks a missing brother and later rescues his brothers Kris and Kaleb.
+summary: Kobold adventurer who joins in Session 37 amid Sirvana unrest; seeks a missing brother and later rescues
+  his brothers Kris and Kaleb.
 status: Active
 aliases: []
 tags: []
 attitude: Unknown
 alignment: Unaligned
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Duality of Mason|Duality of Mason]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Touching Kona''s Wood|Touching Kona''s Wood]]'
 player: Zach
 race: '[[The Wanderer''s Guide to the Multiverse/Races/Kobold|Kobold]]'
 class:
@@ -22,7 +23,7 @@ subclass:
 level: 13
 startingLevel: 13
 home: null
-location: '[[Worlds/Astodan/Places/Goldsmare|Goldsmare]]'
+location: '[[Worlds/Astodan/Places/Helm|Helm]]'
 affiliations: []
 relations:
 - person: '[[Worlds/Astodan/People/Kris|Kris]]'
@@ -31,8 +32,12 @@ relations:
 - person: '[[Worlds/Astodan/People/Kaleb|Kaleb]]'
   type: Brother
   certainty: Confirmed (December 4–5 clarification)
+- person: '[[Worlds/Astodan/People/Bahamut|Bahamut]]'
+  type: Deity
+  certainty: Confirmed Session 44
 image: null
 ---
+
 # Kona Threeman
 
 > [!fas-infobox] ✧ Party Member Overview
@@ -296,6 +301,12 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Kris reports nine years taken from him and forced performances for the king. Kona examines him with Medicine but fails the Arcana check. Wiley confirms the cause was a Banshee’s Wail and known to the party.
 
 - **Session 40 supplemental clarification:** Both [[Worlds/Astodan/People/Kris|Kris]] and [[Worlds/Astodan/People/Kaleb|Kaleb]] were captive at the ball and rescued together. Kris was probably the primary focus of Kona’s search.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Apparent communication from [[Worlds/Astodan/People/Guile|Guile]]; content unrecovered. Later feels mentally lighter and clearer, with no established causal connection.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood|Touching Kona's Wood]] (Session 44):** Extracts strange [[Campaigns/Sands of Desolation/Other/Pink Resin|Pink Resin]] and identifies a higher-level Message effect. Creates 200 [[Worlds/Astodan/Organizations/House Veldrama|House Veldrama]] pamphlets; delays distribution at Isabelle’s request. Spends the Omnomicon’s five charges on Waveland. His Order Domain and devotion to [[Worlds/Astodan/People/Bahamut|Bahamut]] are confirmed.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Session 46):** Attendance tentatively recalled only; no further individual actions established.
 
 ## Additional Details
 

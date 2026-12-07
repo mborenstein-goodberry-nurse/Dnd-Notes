@@ -5,15 +5,21 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Active
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]]'
-attitude: Unknown
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]]'
+attitude: Hostile
 organizationType: Noble House
 parentOrganization: null
-relations: []
+relations:
+- organization: '[[Worlds/Astodan/Organizations/House Waveland|House Waveland]]'
+  type: Funded city charter
+  certainty: Reported by Omnomicon
+- organization: '[[Worlds/Astodan/Organizations/House Veldrama|House Veldrama]]'
+  type: Political rivals
+  certainty: Confirmed opposition; succession claims unresolved
 headquarters: null
-leader: null
+leader: '[[Worlds/Astodan/People/Sylas|Sylas]]'
 aliases: []
-summary: Current ruling house of Sirvana; reported status-based rituals remain unexplained.
+summary: Current ruling noble house of Sirvana; opposed by Isabelle’s restoration effort and responsible for Thornwick’s captivity.
 image: null
 tags: []
 ---
@@ -48,7 +54,7 @@ tags: []
 > **Status**
 > `INPUT[inlineSelect(option(Unknown), option(Active), option(Disbanded), option(Destroyed), option(Inactive)):status]`
 >
-> **Status As Of:** `VIEW[{statusAsOf}]`
+> **Status As Of:** `=this.statusAsOf`
 >
 > **Attitude**
 > `INPUT[inlineSelect(option(Unknown), option(Friendly), option(Neutral), option(Hostile), option(Complicated)):attitude]`
@@ -87,19 +93,87 @@ tags: []
 
 ## Description
 
-Current ruling house of Sirvana; reported status-based rituals remain unexplained. Associated kingdom: [[Worlds/Astodan/Places/Sirvanna|Sirvana]].
+The ruling noble house of [[Worlds/Astodan/Places/Sirvanna Proper|Sirvanna Proper]], reported as the current rulers of Sirvana in the party’s earlier accounts, succeeding [[Worlds/Astodan/Organizations/House Belladonna|House Belladonna]]. The Greymonts reportedly practice unusual rituals based on status. Their precise nature and the circumstances of the change in rule are unresolved.
+
+The party’s conflict with the Greymonts escalates at the royal ball, where [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] is captured. [[Worlds/Astodan/People/Sylas|Sylas]] is believed to be the king associated with the house; the leadership field reflects that tentative identification, not independently confirmed title. The party explicitly proposes unseating him at the Helm summit. [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] and her supporters challenge the Greymonts’ rule; the pamphlets accuse them of taking her throne wrongfully, a political claim rather than independently verified history.
 
 ## Purpose & Activities
 
-Not yet established.
+Exercises ruling authority over the central kingdom; its reported status-based rituals are not understood. Greymont forces capture Thornwick following the royal ball. The house funded the charter of [[Worlds/Astodan/Organizations/House Waveland|House Waveland]], according to the Omnomicon, without a known alliance or obligation of fealty. Opposition to the Greymont rule is central to [[Campaigns/Sands of Desolation/Quest Board/Reunite the Kingdom of Sirvana|Reunite the Kingdom of Sirvana]].
 
 ## Members & Leadership
 
-Not yet established.
+- [[Worlds/Astodan/People/Sylas|Sylas]] — confirmed head of house and reigning king of Sirvana Proper. His Oni form is witnessed during the rescue at [[Worlds/Astodan/Places/The Pit|The Pit]] in Session 43.
+- Other members, command structure and headquarters are not identified.
+
+```dataviewjs
+const current = dv.current();
+
+// Collect people from the world and associated campaigns.
+const folders = [
+    `Worlds/${current.world}/People`
+];
+
+for (const campaign of current.campaigns ?? []) {
+    folders.push(`Campaigns/${campaign}/The Party`);
+}
+
+// Search all relevant folders, avoiding duplicate notes.
+const people = new Map();
+
+for (const folder of folders) {
+    for (const person of dv.pages(`"${folder}"`)) {
+        people.set(person.file.path, person);
+    }
+}
+
+// Find people affiliated with this organization.
+const members = [];
+
+for (const person of people.values()) {
+    for (const affiliation of person.affiliations ?? []) {
+        const target = affiliation.organization;
+
+        if (!target) continue;
+
+        const matches =
+            target.path === current.file.path ||
+            String(target) === current.file.name ||
+            String(target) === `[[${current.file.name}]]`;
+
+        if (matches) {
+            members.push({
+                person: person.file.link,
+                role: affiliation.role || "-",
+                status: affiliation.status || "Unknown",
+                certainty: affiliation.certainty || "Unknown"
+            });
+        }
+    }
+}
+
+if (members.length) {
+    members.sort((a, b) =>
+        a.person.path.localeCompare(b.person.path)
+    );
+
+    dv.table(
+        ["Person", "Role", "Status", "Certainty"],
+        members.map(m => [
+            m.person,
+            m.role,
+            m.status,
+            m.certainty
+        ])
+    );
+}
+```
 
 ## Associated Places
 
-- [[Worlds/Astodan/Places/Sirvanna|Sirvana]]
+- [[Worlds/Astodan/Places/Sirvanna Proper|Sirvanna Proper]] — central seat of ruling authority; exact headquarters unknown.
+- [[Worlds/Astodan/Places/Sirvanna|Sirvanna]] — broader historical realm.
+- [[Worlds/Astodan/Places/Waveland|Waveland]] — charter funded by the house; no established vassal relationship.
 
 ## Organization Relationships
 ```dataviewjs
@@ -238,6 +312,12 @@ if (quests.length) {
 ## Campaign History & Knowledge
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]]:** The party learns the Greymonts currently rule Sirvana, succeeding the Belladonnas. Their alleged status-based rituals are reported in Zach’s notes; nature and historical circumstances remain unknown.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Thornwick attacks the Greymonts during the royal ball conflict and is captured.
+- **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Thornwick’s captivity is reported; Kris suspects the king in the loss of nine years, without confirmation.
+- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Thornwick is rescued; Sylas’s Oni form is revealed to the party.
+- **[[Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood|Touching Kona's Wood]] (Session 44):** The Omnomicon reports funding of Waveland’s charter but no fealty or known alliance. Kona’s pamphlets accuse the Greymonts of wrongfully taking Isabelle’s throne.
+- **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** The party proposes unseating Sylas at the summit. The house’s status after the dragon attack is not independently established.
 
 ## Additional Details
 

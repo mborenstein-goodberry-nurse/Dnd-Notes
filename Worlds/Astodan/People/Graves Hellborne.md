@@ -4,16 +4,16 @@ subtype: NPC
 date: 04-21-2026
 world: Astodan
 status: Alive
-summary: Pirate King of New Phyrexia; rules a kingdom with five guilds and is recognized by Amorpha as her mysterious dream visitor.
-attitude: Indifferent
+summary: Pirate King of New Phyrexia; reportedly raised Damien, extracted and killed Arthur in Session 46, and departed with the twin-headed dragon.
+attitude: Hostile
 alignment: Unaligned
 aliases:
 - Pirate King
 tags: []
 campaigns:
 - Sands of Desolation
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]]'
-location: '[[Worlds/Astodan/Places/New Phyrexia]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]]'
+location: '[[Worlds/Astodan/Places/Helm|Helm]]'
 home: null
 origin: null
 affiliations:
@@ -21,9 +21,13 @@ affiliations:
   role: Historical member
   status: Unknown (present day)
   certainty: Confirmed (retrospective OOC)
-relations: []
+relations:
+- person: '[[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]]'
+  type: Reported upbringing of Damien
+  certainty: Historical character account; unverified
 portrait: '[[z_Assets/Sands of Desolation/Graves Hellborne (Arcana Unleashed).png]]'
 ---
+
 # Graves Hellborne
 
 > [!fas-infobox|right] ✧ NPC Overview
@@ -304,6 +308,12 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]]:** Asked the company to leave his meeting room to make way for [[Worlds/Astodan/People/Pleasure]], with whom he reportedly had prior arrangements. Separate written sources report that Grayson **won his freedom** from Graves in a dice contest; the terms and exact chronology are not established.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Identified in the historical [[Campaigns/Sands of Desolation/Other/Painting - Arcana Unleashed|portrait]] at the royal ball; not physically present.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Damien recounts being raised by Graves after enslavement; Graves is believed responsible for mind-control programming.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** Attends the summit physically while concealing himself among the crowd; privately beckons Damien.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Session 46):** Demands his son back, calls Arthur something resembling a virus, and shoots off the shared body’s leg and extracts Arthur with a device driven into its chest, killing Arthur as an individual. Temporarily paralyzed at an uncertain point, he departs with the twin-headed dragon. Last observed at Helm; destination unknown.
 
 ## Additional Details
 

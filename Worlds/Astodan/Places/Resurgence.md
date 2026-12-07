@@ -5,8 +5,8 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Active
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]]'
-attitude: Unknown
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]]'
+attitude: Friendly
 locationType: Sub-Kingdom
 parentLocation: '[[Sirvanna]]'
 map: null
@@ -683,6 +683,9 @@ During the original Astodan-series campaign, the party entered the Resurgence to
 
 The original pre-session world overview explicitly mentions its **valuable tradable resources** as an explanation for toleration. This supports the player's recollection, without proving the actual motivations of Sirvanna's political leaders.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** Delegation supports Isabelle; Gavin describes recurrent conflict with Sun Home and Templars of Fate.
+
+*Attitude note (Session 45):* The delegation believes Isabelle and agrees to support her. The metadata reflects the recorded diplomatic reception, not the attitude of every inhabitant or the post-attack position of the kingdom.
 
 ## Additional Details
 

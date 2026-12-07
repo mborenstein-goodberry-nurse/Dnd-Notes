@@ -5,8 +5,8 @@ date: 12-03-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Unknown
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Duality of Mason|Duality of Mason]]'
+status: Alive
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]]'
 attitude: Unknown
 location: '[[Worlds/Astodan/Places/Sirvanna|Sirvana]]'
 home: null
@@ -288,6 +288,8 @@ if (mysteries.length) {
 ## Campaign History & Knowledge
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Duality of Mason|Duality of Mason]] (Session 37):** Introduced as Thornwick’s personal assistant during the party’s reunion, following the delivery of the alloy to the Mechanical Wonders workshop.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Develops madness described as permanent, believing others judge him constantly. Persistence is unverified.
 
 ## Additional Details
 

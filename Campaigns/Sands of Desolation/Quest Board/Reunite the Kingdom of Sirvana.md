@@ -29,7 +29,9 @@ places:
 - '[[Worlds/Astodan/Places/Resurgence|Resurgence]]'
 - '[[Worlds/Astodan/Places/The Dominion|The Dominion]]'
 - '[[Worlds/Astodan/Places/Templars of Fate|Templars of Fate]]'
-organizations: []
+organizations:
+- '[[Worlds/Astodan/Organizations/House Greymont|House Greymont]]'
+- '[[Worlds/Astodan/Organizations/House Veldrama|House Veldrama]]'
 mysteries: []
 ---
 ### Reunite the Kingdom of Sirvana
@@ -60,11 +62,11 @@ mysteries: []
 #### Progression
 
 - [x] Learn that reunification is possible.
-- [ ] Seek recognition from [[Worlds/Astodan/Places/Arbiters of Reason|Arbiters of Reason]]
-- [ ] Seek recognition from [[Worlds/Astodan/Places/Sun Home|Sun Home]]
-- [ ] Seek recognition from [[Worlds/Astodan/Places/Resurgence|Resurgence]]
-- [ ] Seek recognition from [[Worlds/Astodan/Places/The Dominion|The Dominion]]
-- [ ] Seek recognition from [[Worlds/Astodan/Places/Templars of Fate|Templars of Fate]]
+- [x] Obtain support of the attending Arbiters of Reason delegation (Session 45; formal ratification unresolved after attack)
+- [x] Obtain support of the attending Sun Home delegation (Session 45; formal ratification unresolved after attack)
+- [x] Obtain support of the attending Resurgence delegation (Session 45; formal ratification unresolved after attack)
+- [x] Obtain support of the attending The Dominion delegation (Session 45; formal ratification unresolved after attack)
+- [x] Obtain support of the attending Templars of Fate delegation (Session 45; formal ratification unresolved after attack)
 - [ ] Seek recognition from the main cluster, including [[Worlds/Astodan/Places/Sirvanna Proper|Sirvanna Proper]] (individual target inferred from the cluster; verify in play).
 
 [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]] (Pirate Kingdom) is excluded, as confirmed by Wiley.
@@ -72,6 +74,12 @@ mysteries: []
 #### Developments
 
 - **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Quest originates at Loins Tavern; no recognition from successor kingdoms confirmed yet.
+
+
+- **Session 43:** [[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]]: Goldsmare’s public supports Isabelle; ravens sent to Sun Home and Arbiters of Reason.
+- **Session 44:** [[Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood|Touching Kona's Wood]]: Kona prepares 200 pamphlets; Isabelle postpones distribution.
+- **Session 45:** [[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]]: Isabelle wins support of assembled delegations (Resurgence, Arbiters of Reason, Dominion, Templars of Fate and Sun Home). Stated objectives: unseat Sylas, avoid restoring the former centralized system, maintain city-states with checks and balances. Wiley confirms the aim was unification under Isabelle; final governmental structure remains unconfirmed.
+- **Session 46:** [[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]]: All assembled leaders killed by the dragon. All assembled vassal-state leaders signed the treaty before the attack; the document reportedly survives. Subsequent custody and implementation remain unresolved. Keep quest Active; no completion inferred.
 
 #### Rewards
 
@@ -165,3 +173,6 @@ for (const [heading, values] of categories) {
 
 > [!info]- Reconstruction provenance (OOC)
 > The September 5 handwritten account and original journal, together with the player’s retrospective clarification, establish the reunification quest in Session 42. The successor kingdoms are likely diplomatic objectives, not confirmed pledges. Wiley confirms the main cluster is required and the Pirate Kingdom is excluded. Individual targets derive from the existing notes. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]].
+
+
+

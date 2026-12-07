@@ -6,19 +6,21 @@ world: Astodan
 status: Alive
 attitude: Mixed
 alignment: Chaotic Good
-aliases: [Lunatir, Lunatari]
+aliases:
+- Lunatir
+- Lunatari
 tags: []
-summary: Goddess of magic and illusions who answered Weary’s wild magic as a neutral patron.
+summary: Goddess of magic and illusions who acts as Weary’s patron; warned him of a coming crossroads and potential dragon attack.
 campaigns:
 - Sands of Desolation
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]]'
 location: null
 home: null
 origin: null
 affiliations: []
 relations:
-- person: "[[Weary]]"
-  type: "Appeared privately following his wild-magic surge"
+- person: '[[Weary]]'
+  type: Appeared privately following his wild-magic surge
   certainty: Confirmed
 portrait: null
 ---
@@ -297,6 +299,8 @@ if (mysteries.length) {
 - **Name provenance:** The DM spelled the name **Lunitari** in recording segment B10 (Session 6). The canonical filename is now `Lunitari.md`; the former spelling `Lunatir` and variant `Lunatari` are retained as aliases.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]] (Session 32):** Reprimanded Weary for neglecting devotion, granted a second chance, instructed him to cultivate magic and demonstrate his best spell at their next meeting.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Warns Weary of a crossroads and potential dragon attack, suggesting Joseph Caldwell’s presence may alter the outcome. No guarantee or exact instruction beyond this is established.
 
 ## Additional Details
 

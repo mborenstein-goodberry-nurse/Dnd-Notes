@@ -3,15 +3,18 @@ type: Mystery
 date: 11-27-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Unresolved
+status: Resolved
 summary: What memories were altered, and what did Diane recover?
 people:
 - '[[Campaigns/Sands of Desolation/The Party/Diane|Diane]]'
+- '[[Worlds/Astodan/People/Gavin Aceso|Gavin Aceso]]'
+- '[[Worlds/Astodan/People/Auriel Tabbris|Auriel Tabbris]]'
 organizations: []
 places:
 - '[[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon
+  On]]'
 tags: []
 ---
 
@@ -31,6 +34,8 @@ tags: []
 ## What We Know
 
 - [[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]]: Diane experienced flashes of childhood and a vision of her village burning; she pushed past a Modify Memory effect. Exact recovered content and whether the spell fully ended remain unknown. Earlier private memories are documented in Diane’s history; no later revelations are imported.
+
+- **Session 45:** [[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] confirms Gavin sealed Diane’s traumatic memories with Modify Memory and helped restore them. She remembers Auriel’s death and the attack. The exact restoring spell remains unknown; the father and pendant questions are separate mysteries.
 
 ## Discoveries
 

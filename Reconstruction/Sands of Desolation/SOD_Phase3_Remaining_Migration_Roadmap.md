@@ -5,23 +5,25 @@ tags:
 ---
 # Sands of Desolation — Remaining Migration Roadmap
 
-> [!info] Planning snapshot — December 1, 2026
-> Phase 3, Batch 12 in progress. This roadmap reflects the current reconstruction plan and evidence inventory, not a final chronology. Session numbers, source assignments, and batch boundaries may change as additional evidence is recovered.
+> [!info] Planning snapshot — December 6, 2026
+> Phase 3, Batch 13 complete through Session 46; actual final export checked. Batch 14 is next. This roadmap reflects reviewed checkpoints and provisional future numbering, not a final chronology or proof of Git synchronization.
 
 ## Progress at a glance
 
 | Milestone | Status |
 |---|---|
-| Last fully reviewed main session | 36 — Death of a Wanderer (July 18, 2025) |
-| Current batch | 12 — Sessions 37–42 |
-| Latest archived session (projected numbering) | 86 (legacy Session 92) |
-| Main sessions fully reviewed | 36 of 86 (~42%) |
-| Projected completion after Batch 12 | 42 of 86 (~49%) |
-| Sessions remaining before recordings resume | 13 (37–49); 7 after Batch 12 |
+| Last reviewed main session | 46 — Perserverance (October 3, 2025) |
+| Completed batch | 13 — Sessions 43–46 |
+| Next batch | 14 — Sessions 47–49 |
+| Original archived target (projected numbering) | 86 (legacy Session 92) |
+| Main sessions reviewed against original scope | 46 of 86 (53.5%); 40 remaining |
+| Latest tracked session label | 93 (provisional; later labels not yet normalized) |
+| Progress against latest tracked target | 46 of 93 (49.5%), illustrative only |
+| Sessions remaining before recordings resume | 3 (47–49) |
 | Assigned recording coverage, Sessions 50–86 | 32 of 37 (~86%) |
 | Assigned recording coverage, Sessions 57–86 | 28 of 30 (~93%) |
 
-Counts exclude fractional sessions, worldbuilding work, and newer sessions not included in the archived snapshot. The projected numbering remains provisional, particularly pending the June 12/13, 2025 chronology question.
+Counts exclude fractional sessions and include documented evidence-gap checkpoints, not only fully recoverable narratives. The actual Batch 13 Final export contains 49 unique reviewed checkpoint journals (0–46 including 2.5 and 15.5). The original target of 86 and the later tracked label 93 are planning figures: seven additional main sessions is a provisional catch-up estimate, not a verified count of post-archive sessions. Later journals still use legacy numbering; normalize the backlog before comparing totals. Worldbuilding and final consolidation are separate from session-count progress.
 
 ## Batch 12 — Finish the handwritten evidence
 
@@ -33,10 +35,10 @@ Counts exclude fractional sessions, worldbuilding work, and newer sessions not i
 | 38 | Burn that shit | Reconstructed and reviewed; three photographs after July 25 page reassignment |
 | 39 | Unknown | August 15; awaiting possible additional notes from Zach |
 | 40 | Highlander Rules | One photograph of Zach's notes |
-| 41 | Unknown | August 29; partial retrospective rescue account, date provisional; original notes sought |
+| 41 | Unknown | August 29; documented evidence gap; original notes sought |
 | 42 | We Invent Consent | Two photographs and partial original journal |
 
-Batch 12 player review and supplemental static audit completed December 5, 2026; local final commit and branch synchronization pending. Session 39 remains a documented gap; Session 41 has a provisional retrospective rescue narrative. Zach’s additional notes and answers are non-blocking and may be incorporated later. See [[SOD_Phase3_Batch12_Supplemental_Closeout|Supplemental closeout]].
+Batch 12 player review and supplemental static audit completed December 5, 2026. Session 39 remains a documented gap; Session 41 is also a gap after Batch 13 established that Thornwick’s rescue occurred in Session 43. Local commit and branch synchronization are unverified. Zach’s additional notes and answers are non-blocking and may be incorporated later. See [[SOD_Phase3_Batch12_Supplemental_Closeout|Supplemental closeout]].
 
 ### Batch 12 worldbuilding and closeout
 
@@ -49,27 +51,42 @@ Batch 12 player review and supplemental static audit completed December 5, 2026;
 - [x] Update character histories, statuses, relationships, quests, and mysteries supported by this batch.
 - [x] Audit modified/new notes, including YAML, wikilinks, reciprocal relationships, knowledge boundaries, and campaign independence of Wanderer's Guide references.
 - [x] Complete final scoped static checks.
-- [ ] Import closeout documentation and complete final local commit/branch synchronization.
+- [x] Closeout documentation present in the Batch 13 Final export.
+- [ ] Confirm local commit/branch synchronization.
 
 This batch concludes Zach's currently archived handwritten session notes.
 
-## Batches 13–14 — The journal-only era
+## Batch 13 — The Helm summit (complete)
 
-**Sessions 43–49 | September 12–October 24, 2025**
+**Sessions 43–46 | September 12–October 3, 2025**
 
-No known recordings or handwritten pages are assigned to these sessions, but original journals are available. Several are extensive, making this stretch more recoverable than originally anticipated.
+No known recordings or handwritten pages are assigned to these sessions. Sessions 43–45 had useful original journals; Session 46’s duplicate legacy journal was preserved separately and replaced with a player/DM-supported reconstruction.
 
-| Session | Title | Original journal detail |
+| Session | Title | Evidence / status |
 |---:|---|---|
-| 43 | We Forget Consent | Extensive |
-| 44 | Touching Kona's Wood | Substantial |
-| 45 | The Meetings Keep Dragon On | Extensive |
-| 46 | Perserverance | Extensive |
-| 47 | Zach Dies Again | Brief |
-| 48 | When you mess with the Bean | Brief |
-| 49 | The Whole Burrito | Substantial |
+| 43 | We Forget Consent | Reviewed; Thornwick rescued from the Pit; Intrix encounter corrected |
+| 44 | Touching Kona's Wood | Reviewed; Omnomicon, Waveland and travel evidence |
+| 45 | The Meetings Keep Dragon On | Reviewed; Diane's memories, recovered parentage revelation, signed treaty |
+| 46 | Perserverance | Player-reconstructed; Emily and Wiley confirmed key events, Arthur’s extraction and deaths of assembled leaders |
 
-Proposed division: Batch 13 covers 43–46; Batch 14 covers 47–49. Use original journals as primary evidence, supplemented by recollections, later recaps, and player/DM clarification. Apply the level 14 milestone when its placement is sufficiently supported (confirmed by October 17, 2025; October 10 is the latest player hypothesis, September 26 is a competing journal-based candidate).
+- [x] Journal reconstruction, player review and worldbuilding.
+- [x] Five-card dashboard correction, approved Party card standard and Handbook documentation; retrospective Party card pass through Session 38.
+- [x] Supplemental evidence integration; Diane’s biological father confirmed as Joseph Caldwell; unresolved pendant and other family details retained.
+- [x] Correct treaty chronology, Intrix attribution, Helm rename, Waveland classification and the Pit location.
+- [x] Scoped static QA and actual final export verification (see [[SOD_Phase3_Batch13_Final_Checks_Audit|Batch 13 audit]] and [[SOD_Phase3_Batch13_Final_Closeout|closeout]]).
+- [ ] Verify live rendering and local Git commit/branch synchronization; outstanding clarification questions are non-blocking.
+
+## Batch 14 — Finish the journal-only era (next)
+
+**Sessions 47–49 | October 10–24, 2025**
+
+| Session | Title | Evidence / action |
+|---:|---|---|
+| 47 | Zach Dies Again | Brief original journal; Mason absent; review prosthetic leg and treaty custody |
+| 48 | When you mess with the Bean | Brief original journal; level 14 established by October 17 |
+| 49 | The Whole Burrito | Substantial original journal |
+
+Use original journals, recollections and later recaps. Apply working level 14 to eligible active PCs in this batch by approved reconstruction convention; Arthur's individual final working level stays 13. The exact award date is unresolved (September 26, October 3 and October 10 are candidates). Track Damien/Soren's injury, grief, and lost access to Arthur's abilities without introducing later Xander revelations prematurely. Carry outstanding evidence forward via the [[Reconstruction/Sands of Desolation/Deferred Evidence Ledger|Deferred Evidence Ledger]].
 
 ## Batches 15–16 — Recordings return
 
@@ -121,7 +138,7 @@ Future progression checkpoints include level 16 (January 16, 2026, Recording 16)
 |---:|---|---|
 | 18 | The Lost Session | Existing unresolved historical gap; seek recollections or indirect evidence if available |
 | 39 | August 15, 2025 | Await possible additional notes from Zach |
-| 41 | August 29, 2025 | Partial retrospective rescue account; original notes and exact rescue date unresolved |
+| 41 | August 29, 2025 | Documented gap; seek original notes; rescue established in Session 43 |
 | 56 | January 9, 2026 | Check surrounding recordings, journals, and DM/player recollections |
 | 75 | July 17, 2026 | Seek notes, recaps, and clarification from participants |
 
@@ -147,9 +164,9 @@ Distinguish direct evidence, player recollection, DM confirmation, inference, an
 
 | Batch | Sessions | Focus |
 |---:|---|---|
-| 12 | 37–42 | Finish handwritten evidence; resolve potential missing notes |
-| 13 | 43–46 | Detailed original journals |
-| 14 | 47–49 | Finish journal-only stretch |
+| 12 | 37–42 | Complete; handwritten evidence, outstanding gaps deferred |
+| 13 | 43–46 | Complete; Helm summit and supplemental integration |
+| 14 | 47–49 | Next: finish journal-only stretch |
 | 15 | 50–52 | Recordings return |
 | 16 | 53–56 | Battle and major campaign transition |
 | 17 | 57–59 | Recording-based reconstruction |
@@ -162,27 +179,32 @@ Distinguish direct evidence, player recollection, DM confirmation, inference, an
 | 24 | 78–80 | Recording-based reconstruction |
 | 25 | 81–83 | Recording-based reconstruction |
 | 26 | 84–86 | Catch up to archived sources |
-| 27+ | Newer sessions | Catch up to live campaign |
+| 27 | 87–90 (provisional) | Continue normal catch-up batches |
+| 28 | 91–93 (provisional) | Smaller catch-up batch; verify canonical numbering first |
+| 29+ | Newly accumulated sessions | Flexible catch-up until backlog is empty |
 
 These boundaries are planning proposals, not fixed commitments. Batch size should reflect available evidence and story continuity rather than an arbitrary session count.
 
 ## Final campaign-wide consolidation
 
-Once historical reconstruction catches up to the live campaign:
+Session 86 is the original archive milestone, not the end of the migration. Continue batching the newer backlog; reserve comprehensive consolidation for the actual live checkpoint. Once historical reconstruction catches up to the live campaign:
 
 - [ ] Reconcile unresolved mysteries and quests across the campaign.
 - [ ] Review character histories, statuses, relationships, and party-specific progression.
 - [ ] Verify overall chronology, session numbering, and recording assignments.
 - [ ] Integrate relevant private character sessions with explicit knowledge boundaries.
-- [ ] Perform a final campaign-wide integrity audit.
+- [ ] Perform a final campaign-wide integrity audit, including metadata completeness, description quality, reciprocal relationships, dashboards and Party card consistency.
+- [ ] Review narrative arcs and deferred evidence together; distinguish documentation gaps, lost historical evidence and genuine unresolved mysteries.
+- [ ] Consolidate Omnomicon questions and answers, evidence links and research priorities; prepare well-phrased in-character questions for worldbuilding, investigation and story preparation.
+- [ ] Explore competing theories using the complete record, including Mermaid evidence diagrams where useful.
 - [ ] Record remaining unresolved historical gaps without fabricating events.
-- [ ] Transition to ongoing session documentation, collaborative lore analysis, and theorizing.
+- [ ] Transition to ongoing single-session documentation, collaborative lore analysis, theorizing and pre-session preparation; use catch-up batches if a backlog accumulates.
 
 Maintain distinct categories for shared party knowledge, private character knowledge, OOC knowledge, and speculative theories. Continue improving the vault without conflating vault development with campaign reconstruction.
 
 > [!note] Current assessment
-> Nearly halfway through the archived main sessions by count, and considerably closer to the end of the most fragmented evidence-recovery period. After Batch 12, only seven journal-only sessions remain before recordings return. Five significant narrative gaps are currently identified across the reconstructed and remaining campaign; two may be resolved by Zach's additional notes.
+> Batch 13 is complete in the checked export. We are past halfway through the original projected archive (53.5%); three journal-only sessions remain before recordings return. Five significant narrative gaps remain identified across the reconstructed and remaining campaign, including Sessions 39 and 41. The later backlog count and numbering remain provisional.
 
 ---
 
-*Basis: December 1, 2026 migration roadmap discussion, drawing on the previously reported Batch 12 Initial Modified snapshot, Phase 2 crosswalk, Batch 11 closeout, and reconstruction status tracker. This planning note does not constitute a fresh audit of those underlying files. Later evidence assignments and sessions beyond the archived snapshot remain subject to verification.*
+*Basis: December 1 roadmap, December 6 Batch 13 Final export, Phase 2 evidence crosswalk, Batch 13 closeout, and agreed catch-up/consolidation plan. The actual export was checked for patch parity and scoped static integrity; live rendering, branch status, and future source assignments remain unverified.*

@@ -6,7 +6,7 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Alive
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Touching Kona''s Wood|Touching Kona''s Wood]]'
 attitude: Helpful
 location: '[[Worlds/Astodan/Places/Loins Tavern|Loins Tavern]]'
 home: null
@@ -287,6 +287,12 @@ if (mysteries.length) {
 ## Campaign History & Knowledge
 
 - **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** At Loins Tavern, Giles, her former royal guard, recognizes Isabelle and kneels. During this encounter, the party learns that her former royal title can be used to seek recognition from the successor kingdoms. The party takes up [[Campaigns/Sands of Desolation/Quest Board/Reunite the Kingdom of Sirvana|Reunite the Kingdom of Sirvana]]. The original account also notes that the central kingdom became richer after Isabelle’s death; the exact speaker is not established.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Helps plan Isabelle’s outreach; surprised by Sylas’s Oni form.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood|Touching Kona's Wood]] (Session 44):** One sending stone is paired with the party’s stone; party holder uncertain, possibly Isabelle.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood|Touching Kona's Wood]] (Session 44):** Paired sending stones establish a means of contact with the party; plans to travel to the Arbiters of Reason do not establish his arrival.
 
 ## Additional Details
 

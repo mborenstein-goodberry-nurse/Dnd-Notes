@@ -27,3 +27,21 @@ New conversations gathered later can be added with date, source, entities, knowl
 - [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]] — Gork’s soul was traded, not sold; Wish was discussed. Later event, exact date unknown. Do not backdate.
 - Sorcerer Kingdom/Scorpinox identity confirmed by Wiley; preserve prior player theory as historical reasoning, not a separate unresolved identity. Chamber nature, war causation and brothers’ political roles remain open.
 - Zach’s missing notes and unanswered medium/low questions: integrate when received; not a prerequisite for Batch 13.
+
+
+## Batch 13 follow-up — December 6, 2026
+
+- Rescue chronology resolved: Session 43; Session 41 remains a documented gap.
+- Dalton cave recollection: see [[Campaigns/Sands of Desolation/Mysteries/Where Is Thornwick's Son|Where Is Thornwick's Son]]; unidentified speaker, uncertain wording and fate.
+- Level 14 award date unresolved; October 3 preferred by player, September 26 literal recap, confirmed by October 17. Player approved applying working level 14 in Batch 14 without assigning a precise award session.
+- Joseph’s parentage and treaty signing chronology are resolved. Pendant identity, Graves’s son, transformation/corruption of Thrax and Drax, pink resin source and duration of surges remain open.
+- Shared-body roster naming/mechanics require review; no duplicate roster entry created.
+
+## Batch 13 supplemental evidence — December 6, 2026
+
+- **Resolved:** Wiley confirms Joseph Caldwell is Diane’s biological father; the connection was learned by this historical period, exact scene unknown. All assembled vassal leaders signed the treaty before dying. Sylas heads House Greymont and rules Sirvana Proper; the Pit is a laboratory; Gavin is mayor and theocracy council member; Janus is guard captain; Waveland is a house with a fiefdom, founders probable.
+- **Emily:** Graves shot off the shared body’s leg, extracted Arthur with a chest device; survivors unconscious, Isabelle sought safety, Arthur’s abilities inaccessible. Intrix, not Iferit, addressed the collective. Damien’s guilt over killing Isabelle and destroying her empire motivated testimony (public disclosure uncertain).
+- **Later-knowledge restriction — do not import as Session 43–46 knowledge:** Emily says Damien’s remembered enslavement/upbringing was implanted, his soul was inserted into Xander’s body, prior identity unknown; Graves hoped Arthur had emerged with Xander’s soul; Arthur blocked his mind control. Establish reveal checkpoints from later sources. Do not resolve Graves’s son by inference.
+- **Pending/non-blocking:** Emily’s rescue elaboration; prosthesis acquisition date (possibly Session 47); Intrix/Soren patronage; Olympia; pendant ownership and marriage; Joseph’s awareness; Lunitari’s purpose; exact dual-dragon reveal (Wiley’s wording refers ambiguously to a guild in Sirvana; player interprets Helm as confirmation); Pit geography, surveillance and ownership; treaty custody and implementation; outstanding Zach/Vanessa/Ben questions.
+- **Progression convention:** level 14 at Batch 14 working checkpoint only; exact award date unknown. Arthur individually ends at working level 13; active shared-body record can advance.
+

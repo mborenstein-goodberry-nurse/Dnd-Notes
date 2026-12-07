@@ -3,12 +3,12 @@ type: Place
 date: 12-03-2026
 world: Astodan
 tags: []
-attitude: Unknown
+attitude: Friendly
 campaigns:
 - Sands of Desolation
 locationType: Sub-Kingdom
 status: Active
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]]'
 parentLocation: '[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]'
 map: null
 location: null
@@ -65,7 +65,7 @@ summary: Former constituent of Sirvana, named as a reunification objective.
 
 ## Description
 
-A successor sub-kingdom of [[Worlds/Astodan/Places/Sirvanna|Sirvanna]], named by the party as a potential target for recognition of Isabel in Session 42. Current leadership, boundaries and attitude remain unverified.
+A successor sub-kingdom of [[Worlds/Astodan/Places/Sirvanna|Sirvanna]], named by the party as a potential target for recognition of Isabel in Session 42. Current leadership and boundaries remain unverified.
 
 ## Notable Locations
 ```dataviewjs
@@ -671,5 +671,9 @@ if (results.length) {
 
 
 - **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Former constituent of Sirvana, named as a reunification objective.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** Gavin recounts their attack on Heralds of Draconia after the childhood dragon attack; they frequently cooperate with Sun Home against Resurgence. Delegation agrees to support Isabelle.
+
+*Attitude note (Session 45):* Delegates are receptive and agree to support Isabelle; Templars provide protection to Helm. The metadata reflects the recorded diplomatic reception, not the attitude of every inhabitant or the post-attack position of the kingdom.
 
 ## Additional Details

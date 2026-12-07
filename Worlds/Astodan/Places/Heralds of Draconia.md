@@ -1,24 +1,24 @@
 ---
 type: Place
-date: 11-05-2026
+date: 12-06-2026
 world: Astodan
+tags: []
+attitude: Unknown
 campaigns:
 - Sands of Desolation
-status: Unknown
-statusAsOf: null
-attitude: Unknown
-locationType: Unknown
-parentLocation: '[[Sirvanna]]'
+locationType: Kingdom
+status: Active
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]]'
+parentLocation: null
 map: null
 location: null
-mapmarker: null
+mapmarker: Region/Nature
 aliases: []
-summary: Diane's hometown and Gavin Aceso's residence, within Sirvanna.
 image: null
-tags: []
+summary: Independent kingdom east of Sun Home, predominantly dragonborn, kobolds and lizardfolk; longstanding border tensions.
 ---
 
-# Meridian
+# Heralds of Draconia
 
 > [!fas-infobox] ✧ Place Overview
 > ```dataviewjs
@@ -66,9 +66,7 @@ tags: []
 
 ## Description
 
-**Meridian** is listed in the original Google Docs notes as [[Diane]]'s hometown and the residence of her adoptive father [[Gavin Aceso]], a Knight of Justice. The source places Meridian in the **[[Sirvanna|Kingdom of Sirvanna]]**, but does not explicitly identify which sub-kingdom it belongs to, whether it is the site of the dragon attack, or even its settlement size. Those details are intentionally left open.
-
-*Source: original Google Docs information sheets, pp. 38 and 43.*
+An independent kingdom to the east, with a population described as predominantly dragonborn, kobolds and lizardfolk. [[Worlds/Astodan/People/Gavin Aceso|Gavin Aceso]] recounts that the [[Worlds/Astodan/Places/Templars of Fate|Templars of Fate]] attacked the kingdom after the dragon attack on [[Worlds/Astodan/Places/Helm|Helm]], contributing to present friction with [[Worlds/Astodan/Places/Sun Home|Sun Home]]. This account does not establish that the Heralds were responsible for the dragon’s attack. The kingdom’s current leadership, precise borders and attitude toward the party are unknown.
 
 ## Notable Locations
 ```dataviewjs
@@ -672,11 +670,8 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
-At the beginning of Sands of Desolation, Meridian is part of Diane's established personal history. Her upbringing also connects her to [[Sun Home]], but the geographic relationship between Meridian and Sun Home is not confirmed by the surviving notes.
+- **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** Independent kingdom to the east; border tensions with Sun Home.
 
 ## Additional Details
 
-
-> [!warning]- ✧ Out-of-Character Knowledge
-> Keep player-only information separate from what the party knows.
-> Link the original OOC source note here when applicable.
+*Source: [[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] and Batch 13 player review.*

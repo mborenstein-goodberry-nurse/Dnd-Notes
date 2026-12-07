@@ -3,19 +3,19 @@ type: Place
 date: 12-03-2026
 world: Astodan
 tags: []
-attitude: Unknown
+attitude: Friendly
 campaigns:
 - Sands of Desolation
 locationType: City
 status: Active
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]]'
 parentLocation: '[[Worlds/Astodan/Places/Sirvanna Proper|Sirvanna Proper]]'
 map: null
 location: null
 mapmarker: Settlement
 aliases: []
 image: null
-summary: City visited seeking allies; less lavish than the central kingdom.
+summary: Less lavish city than Sirvanna’s center; its public supports Isabelle’s restoration.
 ---
 # Goldsmare
 
@@ -65,8 +65,7 @@ summary: City visited seeking allies; less lavish than the central kingdom.
 
 ## Description
 
-
-City visited seeking allies; less lavish than the central kingdom.
+A city visited while seeking allies for [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], provisionally located within [[Worlds/Astodan/Places/Sirvanna Proper|Sirvanna Proper]]. It is less lavish than the central kingdom. At the [[Worlds/Astodan/Places/Loins Tavern|Loins Tavern]], former royal guard [[Worlds/Astodan/People/Giles McCreedy|Giles McCreedy]] recognizes Isabelle as queen. By Session 43 the public is described as fully supportive of her; formal recognition by its rulers is not established.
 
 ## Notable Locations
 ```dataviewjs
@@ -672,6 +671,8 @@ if (results.length) {
 
 
 - **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** City visited seeking allies; less lavish than the central kingdom.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Public supports Isabelle; this does not establish formal royal recognition.
 
 ## Additional Details
 

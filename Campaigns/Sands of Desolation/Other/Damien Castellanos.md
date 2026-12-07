@@ -4,21 +4,25 @@ date: 11-14-2026
 campaign: Sands of Desolation
 world: Astodan
 class: '[[Paladin]]'
-subclass: 'Modified Oath of Treachery (Unearthed Arcana; homebrew)'
+subclass: Modified Oath of Treachery (Unearthed Arcana; homebrew)
 summary: Distinct person sharing a body with Arthur Morgan; privately introduced in Session 12.
 aliases:
-  - Damien
-  - Damian
+- Damien
+- Damian
 affiliations: []
 relations:
-  - person: "[[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]]"
-    type: Shares physical body
-    certainty: Confirmed
-  - person: "[[Campaigns/Sands of Desolation/Other/Soren|Soren]]"
-    type: Shares physical body
-    certainty: Confirmed
+- person: '[[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]]'
+  type: Formerly shared physical body (Arthur died Session 46)
+  certainty: Confirmed
+- person: '[[Campaigns/Sands of Desolation/Other/Soren|Soren]]'
+  type: Shares physical body
+  certainty: Confirmed
+- person: '[[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]'
+  type: Reported upbringing by Graves
+  certainty: Historical character account; unverified
 tags: []
 ---
+
 # Damien Castellanos
 
 > [!note] ✧ Supplemental Character Biography
@@ -84,6 +88,16 @@ Damien's individual goals, affiliations, and further relationships remain unconf
 
 - **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** The shared body temporarily leaves the main company on a sidequest during the Infinite Mausoleum expedition. The player recalls Damien traveling with Thornwick through the Wastes to search for his son; see [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]]. Roster status is tracked on [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]].
 
+- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Rescues Thornwick with Ozzy. Recounts remembered enslavement, being raised by [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]], and mind-control programming likely attributable to Graves.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** Arranges Graves’s attendance and vouches for Isabelle through his historical connection to her reign. Exact nature of that connection is unknown.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Session 46):** Arthur is killed within the shared body by Graves. Damien is not established dead. The initial player assumption that Graves demanded Damien as his son remains uncertain (OOC).
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (supplemental player evidence):** Graves shoots off the shared body’s leg, extracts Arthur with a chest device and knocks the survivors unconscious through pain. Isabelle must drag them to safety. They lose access to Arthur’s abilities. Emily recalls subsequent grief and reckless disregard for their own lives; specific later actions await reconstruction. A prosthesis is obtained later, possibly Session 47; timing unverified.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (retrospective player insight):** Emily says Damien supported Isabelle out of guilt for killing her and destroying her empire. What he publicly disclosed at the summit is unverified; do not treat this as established party knowledge.
+
 ## Shared Body
 
 The body and its party mechanics are tracked through [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur's Party note]]. Personal history, agency, and relationships should be attributed to Damien here **only when supported by the evidence**, rather than duplicated automatically from Arthur.
@@ -94,3 +108,6 @@ The body and its party mechanics are tracked through [[Campaigns/Sands of Desola
 > Evidence: reconstructed [[We Meet the Fox|Session 12]] and its B22–B23 recording continuation, the original [[Blueberry Weary|Session 14]] note and subsequent recap, and the player's Batch 5 worldbuilding clarifications. The Session 14 Damien identification remains a hypothesis, not a fact.
 
 **OOC character-build confirmation (Emily, November 2026):** Damien is a paladin using a **homebrewed modification of Unearthed Arcana's Oath of Treachery**. Emily corrected her initial recollection of “Trickery” to **Treachery**. The exact homebrew features have not been provided, and this does not identify the controller of the Session 14 New Phyrexia scene or the Session 26 Owlbear attack. Keep all three shared-body identities distinct.
+
+After Session 46 the roster anchor continues to represent the surviving body; Arthur himself is dead. Do not attribute the other occupants’ histories to Arthur.
+

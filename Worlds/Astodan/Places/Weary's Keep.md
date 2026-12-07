@@ -3,19 +3,19 @@ type: Place
 date: 04-09-2026
 world: Astodan
 tags: []
-status: Restored
+status: Other
 attitude: Helpful
-summary: "[[Weary]]'s Keep that he earned from a [[Deck of Many Things]"
+summary: Keep earned by Weary through the Deck of Many Things; land identified in the northeast Griffin Empire, likely at Tangambalanga.
 campaigns:
-  - Sands of Desolation
+- Sands of Desolation
 locationType: Manor/Castle
-statusAsOf:
-parentLocation: "[[Tangambalanga]]"
-map:
-location:
-mapmarker:
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Touching Kona''s Wood|Touching Kona''s Wood]]'
+parentLocation: '[[Tangambalanga]]'
+map: null
+location: null
+mapmarker: null
 aliases: []
-image:
+image: null
 ---
 # Weary's Keep
 
@@ -65,6 +65,7 @@ image:
 
 ## Description
 
+A keep earned by [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] through the Deck of Many Things. Session 44 establishes the land in the northeastern Griffin Empire; the player recalls that Wiley chose [[Worlds/Astodan/Places/Tangambalanga|Tangambalanga]] around this point. The older note recorded its status as Restored, but no recovered account establishes its condition at this historical checkpoint. Other is used because Restored is not an available Place status; the previous wording is retained here for provenance.
 
 ## Notable Locations
 ```dataviewjs
@@ -668,6 +669,8 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood|Touching Kona's Wood]] (Session 44):** The land is identified as in the northeast of the Griffin Empire. Player retrospectively recalls Wiley chose Tangambalanga at about this point; existing parent location is retained.
 
 ## Additional Details
 

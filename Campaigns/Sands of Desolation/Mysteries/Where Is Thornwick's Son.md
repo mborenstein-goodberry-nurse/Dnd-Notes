@@ -39,6 +39,9 @@ tags: []
 
 - During the separately played [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]], Thornwick encounters a false version of his son that decays into an undead figure and taunts him. It does not establish the real son’s location or involvement of the Fox.
 
+> [!warning]- Supplemental player recollection (Dalton, December 5, 2026)
+> Dalton clarifies the disturbing statement was during the cave encounter, not Thrax’s conversation. The speaker is unidentified. He recalls, uncertainly, “something about his skin being peeled off or something lol. Or that he was beyond saving.” This is not exact dialogue, confirmation of the son’s fate, or evidence of literal skinning.
+
 ## Discoveries
 
 ### Sessions Referencing This Mystery

@@ -310,6 +310,8 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Returns to the company at the royal ball; later attendance not established.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Session 46):** Player confirms Jonks attended the battle in Helm; individual combat actions are not recovered.
+
 ## Additional Details
 
 

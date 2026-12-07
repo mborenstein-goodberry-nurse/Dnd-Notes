@@ -11,13 +11,14 @@ aliases:
 affiliations: []
 relations:
 - person: '[[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]]'
-  type: Shares physical body
+  type: Formerly shared physical body (Arthur died Session 46)
   certainty: Confirmed
 - person: '[[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]]'
   type: Shares physical body
   certainty: Confirmed
 tags: []
 ---
+
 # Soren
 
 > [!note] ✧ Supplemental Character Biography
@@ -78,6 +79,12 @@ Soren's individual relationships, allegiances, and long-term goals remain unveri
 
 - **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** The shared body temporarily leaves the main company on a sidequest during the Infinite Mausoleum expedition. The individual in control and the details of the sidequest are unknown. Roster status is tracked on [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]].
 
+- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Encounters [[Worlds/Astodan/People/Intrix|Intrix]], who addresses the collective as a weapon unaware of its nature. Exact patron identity is not established.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Session 46):** Arthur dies within the shared body. Soren is not established dead.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (supplemental player evidence):** Graves shoots off the shared body’s leg, extracts Arthur with a chest device and knocks the survivors unconscious through pain. Isabelle must drag them to safety. They lose access to Arthur’s abilities. Emily recalls subsequent grief and reckless disregard for their own lives; specific later actions await reconstruction. A prosthesis is obtained later, possibly Session 47; timing unverified.
+
 ## Shared Body
 
 Arthur's [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Party Member note]] carries the shared body's status, class, level, equipment, and other roster details. Soren's distinct agency and personal experiences belong in this supplemental biography when supported by evidence. Soren does not receive a separate party roster entry.
@@ -94,6 +101,8 @@ Arthur's [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Party Member no
 - **[[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn that shit]] (Session 38):** Approaches the riot, picks up Diane following Thrax’s roar and experiences inability to lie during Wild Magic.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Shared-body presence supported by player recollection; control of individual scenes not established.
+
+Arthur is individually dead as of Session 46; the shared-body anchor remains active for surviving occupants.
 
 ## Additional Details
 > [!warning]- ✧ Session 21 possible appearance — unconfirmed

@@ -6,7 +6,7 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Unknown
-statusAsOf: null
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]]'
 attitude: Unknown
 location: null
 home: null
@@ -20,7 +20,7 @@ relations:
   type: Fellow arch-being of Guile
   certainty: Player account (retrospective)
 aliases: []
-summary: Named as Guile's second arch-being in player lore; specific subtype and encounter history remain uncertain.
+summary: Arch-being associated with Guile; appeared in a dream in Session 43 and described the shared system as a weapon unaware of its purpose.
 portrait: null
 tags: []
 ---
@@ -58,7 +58,7 @@ tags: []
 
 ## Description
 
-Intrix is a named entity associated with [[Worlds/Astodan/People/Guile|Guile]] in the surviving arch-being notes. The exact classification, powers, appearance, and present whereabouts have not been established from the available sources.
+Intrix is a named entity associated with [[Worlds/Astodan/People/Guile|Guile]] in the surviving arch-being notes. In Session 43 Intrix appears in a dream as a multi-armed, multi-eyed being, addresses the Arthur/Damien/Soren collective as a weapon unaware of its nature, and offers to bring Graves to Helm. Exact subtype, powers and physical whereabouts remain unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -290,7 +290,7 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-No encounter with Intrix has been documented in Sands of Desolation Sessions 0-21. A fellow player reports an Intrix encounter in a more recent adventure, but its campaign and timing have not been established within this reconstruction.
+- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Dream encounter, corrected from Iferit by Emily. Addresses the collective and offers to arrange the meeting with Graves. Patronage remains unverified.
 
 ## Additional Details
 
@@ -305,6 +305,6 @@ No encounter with Intrix has been documented in Sands of Desolation Sessions 0-2
 >
 > **DM interview limits:** At 10:45-11:45 of the November 18 recording, the group mentions Intrix, Iferit, demons and devils amid overlapping dialogue, but the specific name-to-type pairing is unclear. Keep the classification unknown instead of extracting a confident answer from that exchange.
 >
-> **Category origin:** Wiley said arch-beings were made by the Five and were the eldest members of their kinds (05:51-06:45). No information establishes Intrix's personality, location, or relationship with the Sands party.
+> **Category origin:** Wiley said arch-beings were made by the Five and were the eldest members of their kinds (05:51-06:45). The dream encounter establishes contact with the Sands party, not physical whereabouts or patronage.
 >
 > **Source:** [[Campaigns/Sands of Desolation/Other/Arch Demon Notes|Arch Demon Notes]]; [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Five Creators - Retrospective Working Notes|The Five Creators - Retrospective Working Notes]].

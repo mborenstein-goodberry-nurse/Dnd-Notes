@@ -69,7 +69,7 @@ tags: []
 
 A northern kingdom composed of multiple sub-kingdoms or domains, including [[Sun Home]] and [[Resurgence|the Resurgence]]. Its central sub-kingdom is [[Worlds/Astodan/Places/Sirvanna Proper|Sirvanna Proper]]. This note records the broader historical realm; the sub-kingdom note records encounters specifically in Sirvanna Proper. [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]] is historically associated with the realm but is geographically and politically independent. The recovered pre-session world overview describes civil conflict leading to divisions among its domains, wealthy political leadership, and an oligarchic or plutocratic arrangement under **Archduke Franswa** and **Queen Hagatha Aza**. These are original campaign-world notes, not confirmation of later political conditions.
 
-The Sun Religion of Apollo is particularly important in Sun Home; [[Meridian]] is listed as a settlement within Sirvanna (its exact sub-kingdom is not specified).
+The Sun Religion of Apollo is particularly important in Sun Home; [[Worlds/Astodan/Places/Helm|Helm]] (called Meridian in the original character background) is a settlement in Sun Home.
 
 *Source: original Google Docs notes, pp. 40 and 46.*
 
