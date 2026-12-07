@@ -108,6 +108,7 @@ The following are selected changes from the v2 documentation effort. They are a 
 | Dec 2, 2026 | Section-level Back to top navigation | Chapters 1–17 | 133 additional links across major sections; owner accepted the revised navigation. |
 | Dec 2, 2026 | Independent AI handoff (Stage 6.6) | Chapters 13, 17; Metadata Reference; representative templates | Passed for the file-based recorded single-session workflow; see validation record below. |
 | Dec 2, 2026 | v2 documentation release preparation (Stage 6.7) | Handbook, roadmap, change log and Chapter 14 verification status | Prepared for scoped branch integration; new-user walkthrough and current runtime/configuration checks deferred or pending. |
+| Dec 6, 2026 | Party card grouping and ordering standard; reaffirm separate Gains and Conditions cards | Chapters 7, 11, 13, 14, 16 and 17 | Documentation updated; owner approved live screenshots of trial journals in Sands of Desolation Sessions 40, 42–44. Sessions 39 and 41 required no grouping changes. Earlier journals not migrated in this update; no template or CSS change. |
 
 ### Independent AI handoff — Stage 6.6 validation record
 

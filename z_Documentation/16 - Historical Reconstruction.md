@@ -90,14 +90,14 @@ A practical local organization (adapt to the available material):
 
 ```text
 Reconstruction/
-  Sources/                     # permitted historical sources; private if necessary
-    Session Transcripts/
-      <Campaign>/
+  <Campaign>/
+    Sources/                   # permitted historical sources; private if necessary
+      Session Transcripts/
         <Original source batch>/
-    Legacy Notes/
-    Photographs/
-  Phase 2/                     # evidence inventories and crosswalk
-  Phase 3/                     # session reviews, decisions and closeouts
+      Legacy Notes/
+      Photographs/
+    Phase 2/                   # evidence inventories and crosswalk
+    Phase 3/                   # session reviews, decisions and closeouts
 ```
 
 These are ordinary folders and Markdown records, not required framework note types. The phase names reflect the original project's organization: preparation and preservation first, evidence mapping second, reconstruction third. A smaller project may use one folder and a single ledger instead. Keep private media outside the shareable vault where appropriate. The campaign-neutral handbook does not include the original project's private evidence.
@@ -304,7 +304,7 @@ Use [[z_Documentation/07 - Session Journals and Character References|Chapter 7]]
 For the current v2 dashboard:
 
 - Keep a concise summary and the journal metadata at the top.
-- Keep the Party card to the session's established participants (not the entire campaign roster).
+- Keep the Party card to the session's established participants (not the entire campaign roster). Apply the [[z_Documentation/07 - Session Journals and Character References#Party card grouping and ordering|Party card grouping and ordering standard]]; preserve attendance qualifications and check the Party-to-Locations bullet target. Never combine Gains and Conditions into one card.
 - Use names and meaningful links for Locations and People, adding NEW only at the first established meaningful introduction and the corresponding overview entry.
 - Keep Gains and Conditions concise and focused on lasting, useful changes; do not turn temporary combat effects into ongoing conditions.
 - Use the detailed scene overview and chronological Log for the supported narrative. Put outstanding questions at the end. Preserve OOC reconstruction information separately in a collapsed callout when appropriate for the note's audience.
