@@ -1,5 +1,5 @@
 ---
-sessionNum: 55
+sessionNum: 49.5
 type: Session Journal
 date: 10-31-2025
 campaign: Sands of Desolation
