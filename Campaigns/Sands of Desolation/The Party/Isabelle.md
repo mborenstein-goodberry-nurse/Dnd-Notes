@@ -8,13 +8,12 @@ player: Ben
 race: '[[Human]]'
 class: '[[Druid]]'
 subclass: null
-level: 13
+level: 14
 startingLevel: 11
 status: Active
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon
-  On]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]]'
 home: null
-location: '[[Worlds/Astodan/Places/Helm|Helm]]'
+location: '[[Worlds/Astodan/Places/Renline|Renline]]'
 affiliations:
 - organization: '[[Worlds/Astodan/Organizations/House Veldrama|House Veldrama]]'
   status: Unknown
@@ -52,7 +51,7 @@ tags: []
 
 ## Description
 
-**Level history (OOC):** Starting level 11 (Session 10); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Level 11 is the last confirmed party milestone before her introduction; level 12 is possible if awarded before Session 11.
+**Level history (OOC):** Starting level 11 (Session 10); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Level 11 is the last confirmed party milestone before her introduction; level 12 is possible if awarded before Session 11. Working level 14 at Batch 14 (exact award session unverified).
 
 Isabelle Veldrama is a [[The Wanderer's Guide to the Multiverse/Races/Human|human]] druid, [[Campaigns/Sands of Desolation/The Party/Falatir|Falatir]]'s wife, and Ben's replacement party character. Her physical appearance, age, and distinctive clothing are **not reliably described** by the surviving reconstructed sources. Her abilities involve animal companions and at least one primordial or wildfire-associated companion; the exact subclass is not confirmed.
 
@@ -335,6 +334,12 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Session 46):** The summit leaders die in the attack. All assembled leaders signed before the attack; treaty reportedly survives. Quest remains active.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Emily’s clarification):** Must find a way to drag the unconscious Damien/Soren and their injured shared body to safety after Arthur’s extraction.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]] (Session 47):** Repairs the damaged cart with [[The Wanderer's Guide to the Multiverse/Spells/Mending|Mending]]; discusses lore with [[Worlds/Astodan/People/Joseph Caldwell|Joseph Caldwell]] (Wiley tentatively recalls a discussion of heritage; exact content unknown). Draws from the [[Campaigns/Sands of Desolation/Other/Deck of Many Things|Deck of Many Things]] and gains one question to ask the universe (likely Vizier; use not established).
+
+- **[[Campaigns/Sands of Desolation/Session Journal/When you mess with the Bean|When you mess with the Bean]] (Session 48):** Attendance is tentatively recalled; no specific combat action recovered.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** Visits a temple in [[Worlds/Astodan/Places/Renline|Renline]]; meets a Tortle and finds records written in Draconic.
 
 ## Additional Details
 

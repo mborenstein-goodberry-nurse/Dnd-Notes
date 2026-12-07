@@ -6,8 +6,8 @@ campaign: Sands of Desolation
 world: Astodan
 player: Emily
 race: "[[The Wanderer's Guide to the Multiverse/Races/Autognome|Autognome]]"
-class:
-subclass:
+class: "[[The Wanderer's Guide to the Multiverse/Classes/Rogue/Rogue|Rogue]]"
+subclass: "[[The Wanderer's Guide to the Multiverse/Classes/Rogue/Thief|Thief]]"
 level: 13
 startingLevel: 13
 status: Presumed Dead
@@ -43,7 +43,7 @@ alignment: Chaotic Neutral
 
 **Level history (OOC):** Starting level 13 (Session 28); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Presumed dead in Session 34; no later advancement assigned.
 
-An unusually small, one-eyed metallic being encountered at [[Worlds/Astodan/People/Zoff|Zoff]]'s shop in a settlement near [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]. It can alter its size and says a soul is bound within its body. Its race is **Autognome**, confirmed out of character by Emily. Its actual class, subclass, individual sheet level, origin and soul-binding mechanics remain unconfirmed.
+An unusually small, one-eyed metallic being encountered at [[Worlds/Astodan/People/Zorth|Zorth]]'s shop in a settlement near [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]. It can alter its size and says a soul is bound within its body. Its race is **Autognome**, confirmed out of character by Emily. Emily also confirms that Mirage is a **[[The Wanderer's Guide to the Multiverse/Classes/Rogue/Rogue|Rogue]] ([[The Wanderer's Guide to the Multiverse/Classes/Rogue/Thief|Thief]])**. Individual sheet level, origin and soul-binding mechanics remain unconfirmed.
 
 ## Background & History
 
@@ -297,4 +297,4 @@ if (mysteries.length) {
 > [!warning]- OOC / source boundaries
 > Confirmed PC played by Emily while temporarily stepping away from Arthur/Damien/Soren; **not** a replacement due to Arthur's death or retirement. Soul-binding is described in the recording but the underlying magical mechanics are unknown. First observed in [[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]].
 > Emily’s November 27, 2026 clarification: Mirage was not a Modron, but worked for them. The circumstances of separation and possible pursuit remain mysteries to the party; do not backdate this player-only fact.
-> Emily confirmed Mirage is an Autognome (November 30, 2026). Wiley described her class as “you think a rogue”; Rogue is a tentative impression, not a confirmed class or subclass. The observed Sneak Attack is consistent with that impression but does not establish her actual build. These retrospective clarifications do not establish when the party learned her race or class.
+> Emily confirmed Mirage is an Autognome (November 30, 2026). Wiley previously described her class as “you think a rogue”; Emily subsequently confirmed Rogue (Thief) on December 7, 2026. The earlier tentative identification is superseded by her player’s confirmation. These retrospective clarifications do not establish when the party learned her race or class.

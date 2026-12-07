@@ -4,21 +4,22 @@ subtype: NPC
 date: 12-06-2026
 world: Astodan
 campaigns:
-- Sands of Desolation
+  - Sands of Desolation
 status: Alive
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]]'
-attitude: Unknown
-location: '[[Worlds/Astodan/Places/Goldsmare|Goldsmare]]'
-home: null
-origin: null
+statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]]"
+attitude: Friendly
+location: "[[Worlds/Astodan/Places/Renline|Renline]]"
+home:
+origin:
 affiliations: []
 relations:
-- person: '[[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]]'
-  type: Former employee
-  certainty: Confirmed
-aliases: []
-summary: Legless goblin shopkeeper in Goldsmare; former employer of Ozzy, whom he recognizes after three years.
-portrait: null
+  - person: "[[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]]"
+    type: Former employee
+    certainty: Confirmed
+aliases:
+  - Zarth
+summary: Legless goblin merchant encountered in several settlements; former employer of Ozzy and seller of a counterfeit Deck of Many Things to Grayson.
+portrait:
 tags: []
 ---
 
@@ -56,7 +57,11 @@ tags: []
 
 ## Description
 
-A legless goblin shopkeeper encountered in [[Worlds/Astodan/Places/Goldsmare|Goldsmare]]. Zorth recognizes [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] as a former employee from three years earlier. Their encounter involves a memory orb and revelations of Ozzy’s past activities, including pickpocketing merchants, schemes involving a large bank and theft from the Griffin Empire. Another goblin employed by Zorth is killed in the encounter and the orb is destroyed. The precise mechanics of the incident, the nature of Zorth’s business beyond the shop, and his subsequent attitude toward the party are unclear.
+Zorth is an elderly-looking, legless goblin merchant who moves using his arms and a wheeled stool. The party first encounters him in [[Worlds/Astodan/Places/Foo Fighters|Foo Fighters]] territory and later meets him in other settlements. He claims an expedition into the [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]] cost him his legs. He sells [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] a deck later revealed to be a nonmagical counterfeit, but whether he knowingly deceived Grayson is unclear.
+
+At a shop in [[Worlds/Astodan/Places/Goldsmare|Goldsmare]], Zorth recognizes [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] as a former employee from three years earlier. Their encounter involves a memory orb and revelations of Ozzy’s past activities, including pickpocketing merchants, schemes involving a large bank and theft from the Griffin Empire. Another goblin employed by Zorth is killed in the encounter and the orb is destroyed. The precise mechanics of the incident, the nature of Zorth’s business beyond the shop, and his subsequent attitude toward the party are unclear.
+
+In [[Worlds/Astodan/Places/Renline|Renline]], he offers [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] a Fire Elemental Gem in exchange for information about Ozzy’s whereabouts. Whether the bargain was completed is unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -289,8 +294,20 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Legless goblin shopkeeper and Ozzy’s former employer.
+- **[[Campaigns/Sands of Desolation/Session Journal/Travel & Lore for Weary|Travel & Lore for Weary]] (Session 19):** Grayson visited Zorth's shop and asked about magical wares. Zorth displayed a purported [[The Wanderer's Guide to the Multiverse/Treasure/Deck of Many Things|Deck of Many Things]] and a magical hand axe. He sold the **two objects together for 75 gp** and claimed the axe came from a northern mausoleum. He could not identify or duplicate a small metal ball Grayson showed him. The authenticity of the deck and the axe's properties were not established during the purchase.
+- **[[Campaigns/Sands of Desolation/Session Journal/Into the Fiery Butthole|Into the Fiery Butthole]] (Session 20 — discovery elsewhere; Zorth not present):** Grayson drew from the purchased deck and found it to be a **nonmagical counterfeit** with crude illustrations; no real Deck of Many Things effect occurred. This is a later discovery about **Zorth's prior sale**, not a second encounter with him. The hand axe remains unidentified.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28 — second encounter):** The party meets the same legless goblin merchant again in a goblinoid settlement tentatively called **Machaimia**. He offers rare magical wares and presents another purported [[The Wanderer's Guide to the Multiverse/Treasure/Deck of Many Things|Deck of Many Things]]; **this particular deck is not acquired or proven to be the same counterfeit** sold to Grayson in Session 19. He discusses an enchanter's caravan near [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]] and claims an earlier expedition into the mausoleum cost him his legs. A Ring of Spelling, glass cube, and dubious goggles feature in the purchases; their exact ownership and some item identities are unconfirmed.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36 — possible encounter):** Ozzy visits a shop with a legless goblin, likely Zorth; the original notes do not name the merchant or establish what happens there.
+- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Legless goblin shopkeeper and [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]]’s former employer. He recognizes her after three years; a memory orb reveals prior thefts, another goblin employee dies, and the orb is destroyed. The mechanics remain unclear.
+- **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** In Renline, Zorth offers [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] a fire [[The Wanderer's Guide to the Multiverse/Treasure/Elemental Gem|Elemental Gem]] in exchange for Ozzy’s whereabouts. Jonks likely does not disclose them; no transfer of the gem is established.
 
 ## Additional Details
 
-*Source: [[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] and Batch 13 player review.*
+**Business and merchandise:** His shop names, home settlement and wider trading connections are unknown. The counterfeit sold to Grayson is tracked separately as [[Campaigns/Sands of Desolation/Other/Counterfeit Deck of Many Things|Counterfeit Deck of Many Things]]. The second displayed deck was not acquired and its authenticity remains unknown.
+
+**Unresolved:** Whether the earlier sale was deliberate deception, the provenance and properties of Grayson's hand axe, and Zorth's reasons for seeking Ozzy in Renline.
+
+> [!warning]- ✧ Out-of-Character Knowledge
+> *Player-only information.* In December 2026, Wiley confirmed both Zarth and Zorth are accepted spellings. Mason selected Zorth and explicitly confirmed the earlier merchant recorded as Zoff and the later merchant are the same NPC. Zoff is a superseded transcription, not an established in-world alias. The original sources retain their historical spelling. This consolidation does not imply the party knew all of his history at earlier encounters.

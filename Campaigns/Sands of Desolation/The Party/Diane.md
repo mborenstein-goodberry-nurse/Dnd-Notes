@@ -12,12 +12,12 @@ class:
 subclass:
 - '[[Life Domain]]'
 - '[[Circle of Stars]]'
-level: 13
+level: 14
 startingLevel: 9
 status: Active
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]]'
 home: '[[Worlds/Astodan/Places/Helm|Helm]]'
-location: '[[Worlds/Astodan/Places/Helm|Helm]]'
+location: '[[Worlds/Astodan/Places/Renline|Renline]]'
 affiliations: []
 relations:
 - person: '[[Weary]]'
@@ -61,7 +61,7 @@ tags: []
 
 ## Description
 
-**Level history (OOC):** Starting level 9 (Session 0–1); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Original character plan establishes level 9.
+**Level history (OOC):** Starting level 9 (Session 0–1); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Original character plan establishes level 9. Working level 14 at Batch 14 (exact award session unverified).
 
 At the start of Sands of Desolation, Diane was a **level 9 character (Life cleric 7 / Stars druid 2)**, according to the original character plan.
 
@@ -391,6 +391,10 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 - **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Session 46):** The summit is attacked by the twin-headed dragon; the player believes it is the same creature as the one from her childhood. Individual actions and further family revelations are not recovered.
 
 - **Batch 13 supplemental confirmation:** [[Worlds/Astodan/People/Joseph Caldwell|Joseph Caldwell]] is Diane’s biological father; the connection was learned by this historical period, but the precise scene is not recovered. See [[Campaigns/Sands of Desolation/Mysteries/Diane’s Biological Father|Diane’s Biological Father]]. The pendant, possible marriage and Lunitari’s reasons remain unresolved.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/When you mess with the Bean|When you mess with the Bean]] (Session 48):** Returns to active participation at Helm during the Avatar of Death encounter.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** Visits [[Worlds/Astodan/Places/Drinkie Pad|Drinkie Pad]] with [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] and [[Campaigns/Sands of Desolation/The Party/Wynn|Wynn Vozen]]; meets [[Worlds/Astodan/People/Pong Lenis|Pong Lenis]] and hears of [[Worlds/Astodan/People/Cascade|Cascade]].
 
 ## Additional Details
 

@@ -1,24 +1,25 @@
 ---
 type: Creature
 subtype: NPC
-date: 11-18-2026
+date: 12-07-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
 status: Alive
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]]"
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]]'
 attitude: Friendly
-location: '[[Worlds/Astodan/Places/Foo Fighters|Foo Fighters]]'
+location: '[[Worlds/Astodan/Places/Drinkie Pad|Drinkie Pad]]'
 home: null
 origin: null
 affiliations: []
 relations: []
 aliases: []
-summary: Goblin merchant who sold Grayson a counterfeit Deck of Many Things and an unidentified magical hand axe.
+summary: Yellow Grung with black spots who serves drinks at the Drinkie Pad in Renline.
 portrait: null
 tags: []
 ---
-# Zoff
+
+# Pong Lenis
 
 > [!fas-infobox|right] ✧ NPC Overview
 > ```dataviewjs
@@ -52,9 +53,7 @@ tags: []
 
 ## Description
 
-Zoff is a **goblin merchant** encountered in a shop in [[Worlds/Astodan/Places/Foo Fighters|Foo Fighter]] territory. The party described him as **elderly-looking and without legs**, moving himself by his arms and using a wheeled stool. No shop name, precise home settlement, or further personal background is documented.
-
-He offered apparently rare goods and negotiated readily with [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]]. His sales patter presented a card deck as the legendary *Deck of Many Things*; the party later found it was an ordinary imitation. The evidence demonstrates a misleading sale but does not establish whether Zoff knowingly perpetrated a fraud or himself misunderstood the merchandise.
+A Grung serving drinks at the [[Worlds/Astodan/Places/Drinkie Pad|Drinkie Pad]] in [[Worlds/Astodan/Places/Renline|Renline]]. He is yellow with black spots and wears mesh mittens; his name is translated as “Great Warrior.”
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -158,6 +157,7 @@ const current = dv.current();
 const quests = dv.pages('"Campaigns"')
     .where(q =>
         q.type === "Quest" &&
+        String(q.status ?? "").trim().toLowerCase() !== "undiscovered" &&
         q.world === current.world
     );
 
@@ -286,16 +286,10 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Travel & Lore for Weary|Travel & Lore for Weary]] (Session 19):** Grayson visited Zoff's shop and asked about magical wares. Zoff displayed a purported [[The Wanderer's Guide to the Multiverse/Treasure/Deck of Many Things|Deck of Many Things]] and a magical hand axe. He sold the **two objects together for 75 gp** and claimed the axe came from a northern mausoleum. He could not identify or duplicate a small metal ball Grayson showed him. The authenticity of the deck and the axe's properties were not established during the purchase.
-- **[[Campaigns/Sands of Desolation/Session Journal/Into the Fiery Butthole|Into the Fiery Butthole]] (Session 20 — discovery elsewhere; Zoff not present):** Grayson drew from the purchased deck and found it to be a **nonmagical counterfeit** with crude illustrations; no real Deck of Many Things effect occurred. This is a later discovery about **Zoff's prior sale**, not a second encounter with him. The hand axe remains unidentified.
-
-- **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28 — second encounter):** The party meets the same legless goblin merchant again in a goblinoid settlement tentatively called **Machaimia**. He offers rare magical wares and presents another purported [[The Wanderer's Guide to the Multiverse/Treasure/Deck of Many Things|Deck of Many Things]]; **this particular deck is not acquired or proven to be the same counterfeit** sold to Grayson in Session 19. He discusses an enchanter's caravan near [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]] and claims an earlier expedition into the mausoleum cost him his legs. A Ring of Spelling, glass cube, and dubious goggles feature in the purchases; their exact ownership and some item identities are unconfirmed.
+- **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] and [[Campaigns/Sands of Desolation/The Party/Wynn|Wynn]] meet him at the Drinkie Pad.
 
 ## Additional Details
 
-**Business and merchandise:** Known only as a local merchant; the shop's name and his wider trading connections are unknown. The supposed deck is tracked separately as [[Campaigns/Sands of Desolation/Other/Counterfeit Deck of Many Things|Counterfeit Deck of Many Things]] rather than treated as possession of a genuine legendary artifact.
-
-**Unresolved:** Whether Zoff deliberately deceived Grayson, whether his claim about the axe's origin was accurate, and what magic (if any) the hand axe actually possesses. His attitude toward the party beyond this transaction is unestablished.
-
 > [!warning]- ✧ Out-of-Character Knowledge
-> *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
+> The excitement at his introduction reflects a longstanding player joke, not a prior in-world meeting. Mason tentatively recalls poisonous skin like a dart frog; mechanics and reason for the mittens are unverified. Friendly is a provisional attitude based on the tavern encounter and approved review scope.
+

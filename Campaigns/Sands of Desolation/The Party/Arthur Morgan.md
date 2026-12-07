@@ -15,15 +15,15 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Unaligned
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]]'
 player: Emily
 race: '[[Human]]'
 class: '[[Paladin]]'
 subclass: '[[Oath of Redemption]]'
-level: 13
+level: 14
 startingLevel: 9
 home: '[[Sparrow]]'
-location: '[[Worlds/Astodan/Places/Helm|Helm]]'
+location: '[[Worlds/Astodan/Places/Renline|Renline]]'
 affiliations: []
 relations:
 - person: '[[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]]'
@@ -63,7 +63,7 @@ image: '[[z_Assets/Sands of Desolation/Arthur Morgan (2).jpg]]'
 
 Arthur Morgan is a **human paladin in the party's roster**, originally from [[Sparrow]]. He has deliberately presented a **disguised appearance** to others; in a private conversation with [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]], he explained that people perceived as different had been mistreated. The appearance underneath that disguise has not been securely documented. Arthur and [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]] are distinct people sharing the same body, a secret first explicitly discussed with only selected companions. [[Campaigns/Sands of Desolation/Other/Soren|Soren]] is documented separately; do not assign a particular scene to him without evidence.
 
-**Individual status as of Session 46: Dead.** Graves shoots off the shared body’s leg, then extracts Arthur with a device driven into its chest, removing him from the shared system; the body and its other occupants survive. The metadata `status: Active` describes the shared-body roster only, not Arthur’s survival. Retain the historical filename and existing links pending review of a longer-term roster arrangement. No class or level changes are inferred.
+**Individual status as of Session 46: Dead.** Graves shoots off the shared body’s leg, then extracts Arthur with a device driven into its chest, removing him from the shared system; the body and its other occupants survive. The metadata `status: Active` describes the shared-body roster only, not Arthur’s survival. Retain the historical filename and existing links pending review of a longer-term roster arrangement. Arthur’s individual final working level remains 13. At Batch 14 the numeric level field advances to 14 solely for the surviving shared-body roster anchor; it does not describe Arthur’s individual advancement. No class change inferred.
 
 ## Background & History
 
@@ -339,6 +339,10 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Engages in unspecified covert activity with [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]].
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Session 46):** [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]] describes Arthur as something resembling a virus and demands his son back before shooting off the shared body’s leg and extracting Arthur with a device. Arthur dies as a separate consciousness; Damien and Soren are knocked unconscious and Isabelle gets them toward safety. The identity of Graves’s son and operation of the device remain unknown.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]] (Session 47):** **Shared-body record only:** Damien and Soren receive a peg leg seared onto the stump; Arthur remains individually dead.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** **Shared-body record only:** Soren is recorded exploring Renline; independent Damien activity is not established.
 
 ## Additional Details
 

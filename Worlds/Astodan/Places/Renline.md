@@ -7,14 +7,15 @@ attitude: Indifferent
 campaigns:
 - Sands of Desolation
 locationType: Large Village
-status: Unknown
-statusAsOf: null
-parentLocation: null
+status: Active
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]]'
+parentLocation: '[[Worlds/Astodan/Places/Heralds of Draconia|Heralds of Draconia]]'
 map: null
 location: null
-mapmarker: null
+mapmarker: Settlement
 aliases: []
 image: null
+summary: Draconian village with many dragon-descended inhabitants; home to the Drinkie Pad.
 ---
 # Renline
 
@@ -64,6 +65,7 @@ image: null
 
 ## Description
 
+A large village in the [[Worlds/Astodan/Places/Heralds of Draconia|Heralds of Draconia]] with many dragon-descended inhabitants. The party learns that local society is caste-based and emphasizes being oneself; changelings are regarded as offensive. People without dragon blood occupy lower castes. Changelings are hunted because their ability to impersonate people of any social status allows them to circumvent the hierarchy for their own purposes. The village has a magic shop, a temple with records in Draconic, and the frog-themed [[Worlds/Astodan/Places/Drinkie Pad|Drinkie Pad]]. [[Worlds/Astodan/People/Zorth|Zorth]] is encountered here; [[Worlds/Astodan/People/Pong Lenis|Pong Lenis]] serves drinks at the tavern. An ancient Dragon Turtle, [[Worlds/Astodan/People/Cascade|Cascade]], is reported to inhabit the ocean between the Grand Bridge and Renline.
 
 ## Notable Locations
 ```dataviewjs
@@ -667,10 +669,10 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
+- **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** The party reaches Renline after crossing the border, explores local establishments, encounters [[Worlds/Astodan/People/Zorth|Zorth]] and meets [[Worlds/Astodan/People/Pong Lenis|Pong Lenis]] at the [[Worlds/Astodan/Places/Drinkie Pad|Drinkie Pad]]. The caste system and local attitudes toward changelings are noted.
 
 ## Additional Details
 
 
-> [!warning]- ✧ Out-of-Character Knowledge
-> Keep player-only information separate from what the party knows.
-> Link the original OOC source note here when applicable.
+*The existing Large Village classification is retained; exact size, leadership and detailed caste ranks are not established. Indifferent attitude is retained from the existing note.*
+

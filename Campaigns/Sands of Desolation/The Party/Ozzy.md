@@ -12,15 +12,15 @@ aliases:
 tags: []
 attitude: Mixed
 alignment: Unaligned
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]]'
 player: Vanessa
 race: '[[The Wanderer''s Guide to the Multiverse/Races/Tiefling|Tiefling]]'
 class: '[[The Wanderer''s Guide to the Multiverse/Classes/Rogue/Rogue|Rogue]]'
 subclass: null
-level: 13
+level: 14
 startingLevel: 13
 home: null
-location: '[[Worlds/Astodan/Places/Goldsmare|Goldsmare]]'
+location: '[[Worlds/Astodan/Places/Renline|Renline]]'
 affiliations: []
 relations:
 - person: '[[Worlds/Astodan/People/Zorth|Zorth]]'
@@ -40,7 +40,7 @@ image: null
 >
 > **Level:** `VIEW[{level}]`
 >
-> **Status:** `VIEW[{status}]`
+> **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
 >
 > **Home:** `=this.home`
 >
@@ -48,7 +48,7 @@ image: null
 
 ## Description
 
-**Level history (OOC):** Starting level 13 (Session 35); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Joined in Session 35, after the level 13 milestone.
+**Level history (OOC):** Starting level 13 (Session 35); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Joined in Session 35, after the level 13 milestone. Working level 14 at Batch 14 (exact award session unverified).
 
 A mostly white- and blue-skinned tiefling. Played by Vanessa, a new player. A [[The Wanderer's Guide to the Multiverse/Classes/Rogue/Rogue|Rogue]] (confirmed by Emily via the player, November 30, 2026); subclass remains unknown.
 
@@ -304,6 +304,12 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Infiltrates the prison with Damien and frees Thornwick with two Wish spells. Zorth recognizes her as a former employee; the memory orb reveals prior thefts, including from the Griffin Empire. Zorth’s employee dies and the orb is destroyed; mechanism unclear.
 
 - **Batch 13 clarification:** The Session 43 rescue took place at [[Worlds/Astodan/Places/The Pit|The Pit]], a laboratory. Emily’s further account remains pending.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]] (Session 47):** Draws Void from the [[Campaigns/Sands of Desolation/Other/Deck of Many Things|Deck of Many Things]] and returns at the cost of [[Worlds/Astodan/People/Gork|Gork]]’s soul; the counterparty and exchange mechanics remain unknown.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/When you mess with the Bean|When you mess with the Bean]] (Session 48):** Recorded in initiative during the Avatar of Death encounter.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** Explores [[Worlds/Astodan/Places/Renline|Renline]] with Soren, intending to pickpocket. [[Worlds/Astodan/People/Zorth|Zorth]] seeks information about her whereabouts from Jonks; disclosure unlikely.
 
 ## Additional Details
 

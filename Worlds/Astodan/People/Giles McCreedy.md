@@ -6,9 +6,9 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Alive
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Touching Kona''s Wood|Touching Kona''s Wood]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]]'
 attitude: Helpful
-location: '[[Worlds/Astodan/Places/Loins Tavern|Loins Tavern]]'
+location: '[[Worlds/Astodan/Places/Helm|Helm]]'
 home: null
 origin: null
 affiliations: []
@@ -290,11 +290,11 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Helps plan Isabelle’s outreach; surprised by Sylas’s Oni form.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood|Touching Kona's Wood]] (Session 44):** One sending stone is paired with the party’s stone; party holder uncertain, possibly Isabelle.
+- **[[Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood|Touching Kona's Wood]] (Session 44):** Paired sending stones establish a means of contact with the party; the party holder is uncertain, possibly Isabelle. Plans to travel to the Arbiters of Reason do not establish his arrival.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood|Touching Kona's Wood]] (Session 44):** Paired sending stones establish a means of contact with the party; plans to travel to the Arbiters of Reason do not establish his arrival.
+- **[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]] (Session 47):** Secures the signed Helm contract for the reunification effort; implementation remains unresolved.
 
 ## Additional Details
 
 > [!warning]- ✧ Reconstruction Notes
-> The spelling Giles McCreedy comes from the Session 42 handwritten account; the next original journal uses Gyles McCreedy. The alias Gyles is retained as a likely spelling variant. A later reference to Dallas McCreedy is not assumed to identify the same person. See [[Deferred Evidence Ledger|the deferred evidence ledger]].
+> The spelling Giles McCreedy comes from the Session 42 handwritten account; the next original journal uses Gyles McCreedy. The alias Gyles is retained as a likely spelling variant. Wiley corrects the historical name Dallas to Giles and confirms he took the contract. Earlier player recollections of separate people and a possible sibling relationship are superseded; Dallas is a source-name error, not an established alias. Helm is the contextual last known location of the handoff. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-07 Batch 14 Supplemental Clarifications|December 7 supplemental clarifications]].

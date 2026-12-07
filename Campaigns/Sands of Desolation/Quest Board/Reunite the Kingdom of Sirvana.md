@@ -79,7 +79,9 @@ mysteries: []
 - **Session 43:** [[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]]: Goldsmare’s public supports Isabelle; ravens sent to Sun Home and Arbiters of Reason.
 - **Session 44:** [[Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood|Touching Kona's Wood]]: Kona prepares 200 pamphlets; Isabelle postpones distribution.
 - **Session 45:** [[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]]: Isabelle wins support of assembled delegations (Resurgence, Arbiters of Reason, Dominion, Templars of Fate and Sun Home). Stated objectives: unseat Sylas, avoid restoring the former centralized system, maintain city-states with checks and balances. Wiley confirms the aim was unification under Isabelle; final governmental structure remains unconfirmed.
-- **Session 46:** [[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]]: All assembled leaders killed by the dragon. All assembled vassal-state leaders signed the treaty before the attack; the document reportedly survives. Subsequent custody and implementation remain unresolved. Keep quest Active; no completion inferred.
+- **Session 46:** [[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]]: All assembled leaders killed by the dragon. All assembled vassal-state leaders signed the treaty before the attack; the document reportedly survives. Custody is established in Session 47; implementation remains unresolved. Keep quest Active; no completion inferred.
+
+- **Session 47:** [[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]]: [[Worlds/Astodan/People/Giles McCreedy|Giles McCreedy]] takes custody of the signed contract, confirmed by Wiley. Implementation remains unresolved. Quest remains Active.
 
 #### Rewards
 

@@ -8,13 +8,12 @@ player: Mason
 race: '[[Tiefling]]'
 class: '[[Sorcerer]]'
 subclass: '[[Wild Magic - Revised]]'
-level: 13
+level: 14
 startingLevel: 9
 status: Active
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon
-  On]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]]'
 home: '[[Tangambalanga]]'
-location: '[[Worlds/Astodan/Places/Helm|Helm]]'
+location: '[[Worlds/Astodan/Places/Renline|Renline]]'
 affiliations: []
 relations:
 - person: '[[Worlds/Astodan/People/Ernon Quest|Ernon Quest]]'
@@ -71,7 +70,7 @@ tags: []
 
 ## Description
 
-**Level history (OOC):** Starting level 9 (Session 0–1); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Original character plan establishes level 9. Level 14 by October 17, 2025, not applied to July checkpoint.
+**Level history (OOC):** Starting level 9 (Session 0–1); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Original character plan establishes level 9. Level 14 by October 17, 2025, not applied to July checkpoint. Working level 14 at Batch 14 (exact award session unverified).
 
 The original character plan lists Weary as **Sorcerer 9 at the beginning of Sands of Desolation**.
 
@@ -401,6 +400,10 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 - **[[Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood|Touching Kona's Wood]] (Session 44):** Invites Joseph to Helm; likely reveals the Omnomicon to Kona. His keep is placed in the northeastern Griffin Empire (player recalls Tangambalanga).
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** Arranges Joseph’s attendance and performs with Thornwick to draw the delegates’ attention.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/When you mess with the Bean|When you mess with the Bean]] (Session 48):** Participates in the Helm encounter; level 14 is supported by the October 17 sheet and reminder.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** Recalls his land; visits [[Worlds/Astodan/Places/Drinkie Pad|Drinkie Pad]] with [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] and [[Campaigns/Sands of Desolation/The Party/Wynn|Wynn Vozen]]. The original journal places his land in Draconia, but the player confirms [[Worlds/Astodan/Places/Weary's Keep|Weary's Keep]] is in [[Worlds/Astodan/Places/Tangambalanga|Tangambalanga]]; historical discrepancy retained in the session provenance.
 
 ## Additional Details
 

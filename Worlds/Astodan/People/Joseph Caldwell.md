@@ -4,25 +4,25 @@ subtype: NPC
 date: 12-06-2026
 world: Astodan
 campaigns:
-- Sands of Desolation
+  - Sands of Desolation
 status: Alive
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]]'
-attitude: Unknown
-location: '[[Worlds/Astodan/Places/Helm|Helm]]'
-home: null
-origin: null
+statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]]"
+attitude: Mixed
+location: "[[Worlds/Astodan/Places/Helm|Helm]]"
+home:
+origin:
 affiliations: []
 relations:
-- person: '[[Campaigns/Sands of Desolation/The Party/Diane|Diane]]'
-  type: Biological daughter
-  certainty: Confirmed
-- person: '[[Worlds/Astodan/People/Auriel Tabbris|Auriel Tabbris]]'
-  type: Other parent of Diane
-  certainty: Confirmed
+  - person: "[[Campaigns/Sands of Desolation/The Party/Diane|Diane]]"
+    type: Biological daughter
+    certainty: Confirmed
+  - person: "[[Worlds/Astodan/People/Auriel Tabbris|Auriel Tabbris]]"
+    type: Other parent of Diane
+    certainty: Confirmed
 aliases:
-- Joseph
-summary: Cleric associated with the stolen charm; Diane’s biological father, confirmed by Wiley; last seen at the Helm summit.
-portrait: null
+  - Joseph
+summary: Cleric associated with the stolen charm; Diane’s biological father; survived the attack on the Helm summit.
+portrait:
 tags: []
 ---
 
@@ -60,7 +60,7 @@ tags: []
 
 ## Description
 
-A cleric associated with the stolen charm previously found on [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]]. [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] invites him to Helm after [[Worlds/Astodan/People/Lunitari|Lunitari]] warns that his presence could influence the outcome of the threatened attack. Joseph attends the summit and introduces himself to [[Worlds/Astodan/People/Gavin Aceso|Gavin Aceso]]. He was last seen alive before the dragon attack; his fate afterward is unverified, and he is not established as one of the slain leaders.
+A cleric associated with the stolen charm previously found on [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]]. [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] invites him to Helm after [[Worlds/Astodan/People/Lunitari|Lunitari]] warns that his presence could influence the outcome of the threatened attack. Joseph attends the summit and introduces himself to [[Worlds/Astodan/People/Gavin Aceso|Gavin Aceso]]. He survives the attack on the summit and later discusses lore with Isabelle in Helm; the details of the conversation are unknown.
 
 The pendant may be connected to [[Worlds/Astodan/People/Auriel Tabbris|Auriel Tabbris]] and [[Campaigns/Sands of Desolation/The Party/Diane|Diane]]. Joseph is Diane’s biological father, confirmed by Wiley. Marriage to Auriel, the pendant’s identity and the exact revelation scene are not established. See [[Campaigns/Sands of Desolation/Mysteries/Diane’s Biological Father|Diane’s Biological Father]].
 
@@ -301,7 +301,11 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** Arrives at the summit and introduces himself to Gavin. Recognition is unverified; Wiley confirms parentage was learned by this period.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Session 46):** Joseph’s participation in or survival of the battle is not documented; last confirmed alive at the preceding summit.
+- **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Session 46):** Joseph’s actions during the battle are not documented; Session 47 establishes his survival.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]] (Session 47):** Discusses lore with [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] after the summit attack. Wiley tentatively recalls a discussion of heritage (likely Diane’s); exact content is not recovered.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/When you mess with the Bean|When you mess with the Bean]] (Session 48):** Ehud, a War Domain cleric described as being associated with Joseph, joins the party. Their precise relationship is unknown; Joseph is not independently attested in this session.
 
 ## Additional Details
 

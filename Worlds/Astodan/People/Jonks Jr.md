@@ -6,9 +6,9 @@ world: Astodan
 campaigns:
   - Sands of Desolation
 status: Alive
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/We Be Fishing|We Be Fishing]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]]'
 attitude: Helpful
-location: '[[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]'
+location: '[[Worlds/Astodan/Places/Yomen''s Rest|Yomen''s Rest]]'
 home: null
 origin: null
 affiliations: []
@@ -299,6 +299,8 @@ if (mysteries.length) {
 
 
 - **[[Campaigns/Sands of Desolation/Session Journal/We Be Fishing|We Be Fishing]] (Session 31):** Boarded the makeshift boat and attempted to rescue Jonks from the water.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** JJ remains in the party cart at [[Worlds/Astodan/Places/Yomen's Rest|Yomen's Rest]], alongside JK (Kona’s reanimated corpse) and Isabelle. No later location or change of form is established in this session.
 
 ## Additional Details
 

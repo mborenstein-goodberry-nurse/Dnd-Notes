@@ -5,7 +5,7 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Active
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/When you mess with the Bean|When you mess with the Bean]]'
 attitude: Helpful
 locationType: City
 parentLocation: '[[Worlds/Astodan/Places/Sun Home|Sun Home]]'
@@ -682,6 +682,10 @@ At the beginning of Sands of Desolation, the settlement is part of Diane's estab
 - **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** Gavin recounts the childhood dragon attack and protection of the town; the political summit is interrupted by a twin-headed dragon.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Session 46):** The dragon kills the assembled leaders. The city’s defenses reportedly activate; their effectiveness and the extent of damage remain uncertain.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]] (Session 47):** While the party remains in Helm after the summit, guards mistakenly blame [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona Threeman]] for a demon summoned by [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]]; a paladin kills Kona. [[Worlds/Astodan/People/Giles McCreedy|Giles McCreedy]] takes custody of the signed contract; its implementation remains unresolved.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/When you mess with the Bean|When you mess with the Bean]] (Session 48):** The adventurers defeat the Avatars of Death and depart for the [[Worlds/Astodan/Places/Heralds of Draconia|Heralds of Draconia]]. The settlement remains inhabited and functioning to the extent observed; the full damage from the summit attack is not established.
 
 ## Additional Details
 

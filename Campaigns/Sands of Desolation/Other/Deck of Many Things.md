@@ -21,6 +21,30 @@ attunement: false
 **Status**: `INPUT[text:status]`
 **Summary**: `INPUT[text:summary]`
 
+## Card Draw Ledger
+
+*Campaign record through Session 49. Recorded means the card name is documented, not necessarily that its standard effect applied. Inferred cards are based on reported outcomes; possible draws are not confirmed.*
+
+| Session | Drawer | Card | Evidence | Campaign outcome / follow-up |
+|---|---|---|---|---|
+| 30 — [[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...\|A Fucking Hydra of all Things...]] | [[Campaigns/Sands of Desolation/The Party/Weary\|Weary]] | Throne | Recorded | Enhanced Persuasion; claim to a keep, later identified in Tangambalanga. |
+| 30 — [[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...\|A Fucking Hydra of all Things...]] | [[Campaigns/Sands of Desolation/The Party/Jingles\|Jingles]] | Star | Recorded | Ability score chosen unknown. |
+| 30 — [[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...\|A Fucking Hydra of all Things...]] | [[Campaigns/Sands of Desolation/The Party/Jingles\|Jingles]] | Fates | Recorded | One event may be averted or erased; use unknown. |
+| 30 — [[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...\|A Fucking Hydra of all Things...]] | [[Campaigns/Sands of Desolation/The Party/Jonks\|Jonks]] | Vizier | Recorded | Question and use unknown. |
+| 30 — [[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...\|A Fucking Hydra of all Things...]] | [[Campaigns/Sands of Desolation/The Party/Jonks\|Jonks]] | Void | Recorded | Actual effect unresolved; possible table exception. |
+| 30 — [[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...\|A Fucking Hydra of all Things...]] | [[Campaigns/Sands of Desolation/The Party/Jonks\|Jonks]] | Knight | Recorded | Fighter appearance and identity unverified. |
+| 30 — [[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...\|A Fucking Hydra of all Things...]] | [[Campaigns/Sands of Desolation/The Party/Jonks\|Jonks]] | Rogue | Recorded | Whether effect applied and enemy identity unresolved. |
+| 30 — [[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...\|A Fucking Hydra of all Things...]] | [[Campaigns/Sands of Desolation/The Party/Jonks\|Jonks]] | Key | Recorded | Draw after reported “foresight”; weapon and actual effect unknown. |
+| 30 — [[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...\|A Fucking Hydra of all Things...]] | [[Campaigns/Sands of Desolation/The Party/Mirage\|Mirage]] | Balance | Recorded | Lawful Neutral → Chaotic Neutral, DM-confirmed. |
+| 34 — [[Campaigns/Sands of Desolation/Session Journal/A Whole Thang\|A Whole Thang]] | [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear\|Noisy Owlbear]] | Comet | Recorded | Modified effect; exact mechanics and outcome unknown. |
+| 47 — [[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again\|Zach Dies Again]] | [[Campaigns/Sands of Desolation/The Party/Ozzy\|Ozzy]] | Void | DM-confirmed | Returned at the cost of [[Worlds/Astodan/People/Gork\|Gork]]’s soul; recipient and recovery unresolved. |
+| 47 — [[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again\|Zach Dies Again]] | Leora | Skull | Recorded | Avatar of Death summoned; encounter resolved in [[Campaigns/Sands of Desolation/Session Journal/When you mess with the Bean\|Session 48]]. |
+| 47 — [[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again\|Zach Dies Again]] | [[Campaigns/Sands of Desolation/The Party/Thornwick\|Thornwick]] | Talons | Strong inference | Lost magic items; artifact axe displaced (DM-confirmed); Wish-protected belt retained. |
+| 47 — [[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again\|Zach Dies Again]] | [[Campaigns/Sands of Desolation/The Party/Isabelle\|Isabelle]] | Vizier | Strong inference | Granted one question; no use documented through Session 49. |
+| 47 — [[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again\|Zach Dies Again]] | [[Campaigns/Sands of Desolation/The Party/Jonks\|Jonks]] | Sun | Possible | Received [[The Wanderer's Guide to the Multiverse/Treasure/Efreeti Bottle\|Efreeti Bottle]]; Wiley tentatively recalls deck origin, but card and acquisition timing remain unconfirmed. |
+
+**Current accounting:** 12 recorded or DM-confirmed named draws, 2 strongly inferred card identities, and 1 possible draw. Four Session 47 participants are now identified (Ozzy, Leora, Thornwick, Isabelle); Jonks is a possible additional draw, with timing unconfirmed. These are historical draws, not cards removed from the deck: the item rules specify that cards other than Fool and Jester reappear. The counterfeit deck is excluded. The additional Avatars in Session 48 are not counted as card draws. Actual effects of Jonks’s earlier cards remain pending Wiley’s notebook.
+
 #### Features/Abilities
 Usually found in a box or pouch, this deck contains a number of cards made of ivory or vellum. Most (75 percent) of these decks have only thirteen cards, but the rest have twenty-two.
 
@@ -156,3 +180,6 @@ You can grant the following additional magical properties to the cards of the De
 - **[[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...|A Fucking Hydra of all Things...]]:** Genuine deck found on a pedestal, distinct from the [[Campaigns/Sands of Desolation/Other/Counterfeit Deck of Many Things|counterfeit deck]]. See the journal’s card table for all nine recorded draws and standard effects. Weary drew Throne, Jingles Star and Fates, Jonks Vizier, Void, Knight, Rogue and Key, and Mirage Balance. Mirage changed from Lawful Neutral to Chaotic Neutral. The chosen Star score, Jonks’s actual applied effects and weapon/fighter remain unknown; Wiley has the results in his notebook. A table exception is likely according to the player. Do not assume every recorded card took effect or identify the Rogue enemy. Current custody of deck not established.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]] (Session 34):** Noisy Owlbear draws Comet. The table used a modified effect; exact mechanics and outcome remain pending Wiley’s notebook.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]] (Session 47):** Same genuine Mausoleum deck confirmed by Mason. Four reported drawers; Ozzy drew Void (DM-confirmed), Leora explicitly drew Skull, Thornwick likely Talons (Bag of Holding lost, artifact axe displaced, Wish-protected belt retained), Isabelle likely Vizier (one question), Jonks possible Sun ([[The Wanderer's Guide to the Multiverse/Treasure/Efreeti Bottle|Efreeti Bottle]] acquired; origin tentatively recalled by Wiley; timing and exact card unconfirmed). Do not infer XP, other rewards, exact draws, or custody.
+- **[[Campaigns/Sands of Desolation/Session Journal/When you mess with the Bean|When you mess with the Bean]] (Session 48):** Up to five Avatars of Death fought at once and defeated. Additional summons plausibly follow Skull's helper rule, but actual trigger sequence unknown. Isabelle's question is not documented as spent.

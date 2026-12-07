@@ -3,12 +3,12 @@ type: Place
 date: 12-06-2026
 world: Astodan
 tags: []
-attitude: Unknown
+attitude: Indifferent
 campaigns:
 - Sands of Desolation
 locationType: Kingdom
 status: Active
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]]'
 parentLocation: null
 map: null
 location: null
@@ -67,6 +67,8 @@ summary: Independent kingdom east of Sun Home, predominantly dragonborn, kobolds
 ## Description
 
 An independent kingdom to the east, with a population described as predominantly dragonborn, kobolds and lizardfolk. [[Worlds/Astodan/People/Gavin Aceso|Gavin Aceso]] recounts that the [[Worlds/Astodan/Places/Templars of Fate|Templars of Fate]] attacked the kingdom after the dragon attack on [[Worlds/Astodan/Places/Helm|Helm]], contributing to present friction with [[Worlds/Astodan/Places/Sun Home|Sun Home]]. This account does not establish that the Heralds were responsible for the dragon’s attack. The kingdom’s current leadership, precise borders and attitude toward the party are unknown.
+
+In [[Worlds/Astodan/Places/Renline|Renline]], the party observes many dragon-descended inhabitants and learns that Draconian society uses a caste system, emphasizing being oneself; changelings are regarded as offensive. People without dragon blood occupy lower castes. Changelings are hunted because their ability to impersonate people of any social status allows them to circumvent the hierarchy for their own purposes. Exact caste ranks and other rules remain unknown.
 
 ## Notable Locations
 ```dataviewjs
@@ -672,6 +674,12 @@ if (results.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** Independent kingdom to the east; border tensions with Sun Home.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** The party enters the kingdom following its stop at [[Worlds/Astodan/Places/Yomen's Rest|Yomen's Rest]] and reaches [[Worlds/Astodan/Places/Renline|Renline]]. Two Dragonborn were overheard gathering information about the Templars before the border crossing; their employer is unknown.
+
 ## Additional Details
 
 *Source: [[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] and Batch 13 player review.*
+
+> [!warning]- ✧ Out-of-Character Knowledge
+> Wiley confirms the dragon-blood caste distinction and changeling persecution; no additional caste ranks are established. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-07 Batch 14 Supplemental Clarifications|December 7 supplemental clarifications]].
+

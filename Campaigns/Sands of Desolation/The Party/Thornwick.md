@@ -11,15 +11,15 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Chaotic Good
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]]'
 player: Dalton
 race: '[[Fairy]]'
 class: '[[Fighter]]'
 subclass: null
-level: 13
+level: 14
 startingLevel: 9
 home: '[[Feywild]]'
-location: '[[Worlds/Astodan/Places/Helm|Helm]]'
+location: '[[Worlds/Astodan/Places/Renline|Renline]]'
 affiliations: []
 relations:
 - person: '[[Worlds/Astodan/People/Baba Eris Whitewood]]'
@@ -52,7 +52,7 @@ image: '[[z_Assets/Sands of Desolation/Thornwick.jpg]]'
 
 ## Description
 
-**Level history (OOC):** Starting level 9 (Session 1); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Returned in Session 37; existing Away status retained pending worldbuilding.
+**Level history (OOC):** Starting level 9 (Session 1); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Returned in Session 37; existing Away status retained pending worldbuilding. Working level 14 at Batch 14 (exact award session unverified).
 
 Thornwick Nightshade is a **fairy and exiled king** whose face bears a **skull fused to it by a curse**. He wields an extraordinary ancient axe that was later enchanted to hover at his side. His family's signet ring is a powerful personal reminder of the kingdom and son taken from him; the fused skull-mask was **not** removed when a separate axe-related transformation was dispelled. His exact clothing, stature, and other physical features beyond his fairy nature and curse are not firmly documented.
 
@@ -341,6 +341,12 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** Expresses obligation to Ozzy for the rescue and helps distribute revised pamphlets at the summit.
 
 - **Batch 13 clarification:** Wiley identifies the facility from which Thornwick was rescued in Session 43 as [[Worlds/Astodan/Places/The Pit|The Pit]]; geographical location unknown.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]] (Session 47):** Grieves the exchange of [[Worlds/Astodan/People/Gork|Gork]]’s soul for [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]]’s return, damages the cart, then redirects his anger toward a building after persuasion. A deck draw (likely Talons) destroys magical possessions including his Bag of Holding; his artifact axe vanishes to an unknown location rather than being destroyed (Wiley confirms the identity). His [[The Wanderer's Guide to the Multiverse/Treasure/Belt of Giant Strength|Belt of Giant Strength]] remains because of a prior Wish preventing removal.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/When you mess with the Bean|When you mess with the Bean]] (Session 48):** Attendance tentatively recalled; no specific combat action recovered.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** Sharpens an axe at [[Worlds/Astodan/Places/Renline|Renline]]; its relationship to the displaced artifact is unknown.
 
 ## Additional Details
 

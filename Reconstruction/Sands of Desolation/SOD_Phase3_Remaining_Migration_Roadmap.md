@@ -5,25 +5,25 @@ tags:
 ---
 # Sands of Desolation — Remaining Migration Roadmap
 
-> [!info] Planning snapshot — December 6, 2026
-> Phase 3, Batch 13 complete through Session 46; actual final export checked. Batch 14 is next. This roadmap reflects reviewed checkpoints and provisional future numbering, not a final chronology or proof of Git synchronization.
+> [!info] Planning snapshot — December 7, 2026
+> Phase 3, Batch 14 complete through Session 49; actual final export checked. Batch 15 is next. This roadmap reflects reviewed checkpoints and provisional future numbering, not a final chronology or proof of Git synchronization.
 
 ## Progress at a glance
 
 | Milestone | Status |
 |---|---|
-| Last reviewed main session | 46 — Perserverance (October 3, 2025) |
-| Completed batch | 13 — Sessions 43–46 |
-| Next batch | 14 — Sessions 47–49 |
+| Last reviewed main session | 49 — The Whole Burrito (October 24, 2025) |
+| Completed batch | 14 — Sessions 47–49 |
+| Next batch | 15 — Sessions 50–52 |
 | Original archived target (projected numbering) | 86 (legacy Session 92) |
-| Main sessions reviewed against original scope | 46 of 86 (53.5%); 40 remaining |
+| Main sessions reviewed against original scope | 49 of 86 (57.0%); 37 remaining |
 | Latest tracked session label | 93 (provisional; later labels not yet normalized) |
-| Progress against latest tracked target | 46 of 93 (49.5%), illustrative only |
-| Sessions remaining before recordings resume | 3 (47–49) |
+| Progress against latest tracked target | 49 of 93 (52.7%), illustrative only |
+| Sessions remaining before recordings resume | 0 — recordings resume in Batch 15 |
 | Assigned recording coverage, Sessions 50–86 | 32 of 37 (~86%) |
 | Assigned recording coverage, Sessions 57–86 | 28 of 30 (~93%) |
 
-Counts exclude fractional sessions and include documented evidence-gap checkpoints, not only fully recoverable narratives. The actual Batch 13 Final export contains 49 unique reviewed checkpoint journals (0–46 including 2.5 and 15.5). The original target of 86 and the later tracked label 93 are planning figures: seven additional main sessions is a provisional catch-up estimate, not a verified count of post-archive sessions. Later journals still use legacy numbering; normalize the backlog before comparing totals. Worldbuilding and final consolidation are separate from session-count progress.
+Counts exclude fractional sessions and include documented evidence-gap checkpoints, not only fully recoverable narratives. The actual Batch 14 Final export contains 52 unique reviewed checkpoint journals (0–49 including 2.5 and 15.5). The original target of 86 and the later tracked label 93 are planning figures: seven additional main sessions is a provisional catch-up estimate, not a verified count of post-archive sessions. Later journals still use legacy numbering; normalize the backlog before comparing totals. Worldbuilding and final consolidation are separate from session-count progress.
 
 ## Batch 12 — Finish the handwritten evidence
 
@@ -76,17 +76,19 @@ No known recordings or handwritten pages are assigned to these sessions. Session
 - [x] Scoped static QA and actual final export verification (see [[SOD_Phase3_Batch13_Final_Checks_Audit|Batch 13 audit]] and [[SOD_Phase3_Batch13_Final_Closeout|closeout]]).
 - [ ] Verify live rendering and local Git commit/branch synchronization; outstanding clarification questions are non-blocking.
 
-## Batch 14 — Finish the journal-only era (next)
+## Batch 14 — Finish the journal-only era (complete)
 
 **Sessions 47–49 | October 10–24, 2025**
 
 | Session | Title | Evidence / action |
 |---:|---|---|
-| 47 | Zach Dies Again | Brief original journal; Mason absent; review prosthetic leg and treaty custody |
-| 48 | When you mess with the Bean | Brief original journal; level 14 established by October 17 |
-| 49 | The Whole Burrito | Substantial original journal |
+| 47 | Zach Dies Again | Original journal and Emily’s contemporary recap; DM/player reviewed |
+| 48 | When you mess with the Bean | Original journal and player review; level 14 established by October 17 |
+| 49 | The Whole Burrito | Original journal and DM/player review |
 
-Use original journals, recollections and later recaps. Apply working level 14 to eligible active PCs in this batch by approved reconstruction convention; Arthur's individual final working level stays 13. The exact award date is unresolved (September 26, October 3 and October 10 are candidates). Track Damien/Soren's injury, grief, and lost access to Arthur's abilities without introducing later Xander revelations prematurely. Carry outstanding evidence forward via the [[Reconstruction/Sands of Desolation/Deferred Evidence Ledger|Deferred Evidence Ledger]].
+Reviewed original journals, recollections and later recaps. Applied working level 14 to eligible active PCs in this batch by approved reconstruction convention; Arthur's individual final working level stays 13. The exact award date is unresolved (September 26, October 3 and October 10 are candidates). Track Damien/Soren's injury, grief, and lost access to Arthur's abilities without introducing later Xander revelations prematurely. Carry outstanding evidence forward via the [[Reconstruction/Sands of Desolation/Deferred Evidence Ledger|Deferred Evidence Ledger]].
+
+Batch 14 player/DM review and actual-export verification complete; see [[SOD_Phase3_Batch14_Final_Closeout|Batch 14 closeout]]. Zorth and Giles duplicate identities resolved; remaining evidence non-blocking. Closeout import and local commit/sync remain pending.
 
 ## Batches 15–16 — Recordings return
 
@@ -166,7 +168,7 @@ Distinguish direct evidence, player recollection, DM confirmation, inference, an
 |---:|---|---|
 | 12 | 37–42 | Complete; handwritten evidence, outstanding gaps deferred |
 | 13 | 43–46 | Complete; Helm summit and supplemental integration |
-| 14 | 47–49 | Next: finish journal-only stretch |
+| 14 | 47–49 | Complete; journal-only stretch finished |
 | 15 | 50–52 | Recordings return |
 | 16 | 53–56 | Battle and major campaign transition |
 | 17 | 57–59 | Recording-based reconstruction |
@@ -190,6 +192,7 @@ These boundaries are planning proposals, not fixed commitments. Batch size shoul
 Session 86 is the original archive milestone, not the end of the migration. Continue batching the newer backlog; reserve comprehensive consolidation for the actual live checkpoint. Once historical reconstruction catches up to the live campaign:
 
 - [ ] Reconcile unresolved mysteries and quests across the campaign.
+- [ ] Audit visited Place attitudes and evidence-supported entity statuses; formalize the approved convention in Handbook Chapters 5 and 12 during Handbook maintenance. Unknown is reserved for genuine uncertainty.
 - [ ] Review character histories, statuses, relationships, and party-specific progression.
 - [ ] Verify overall chronology, session numbering, and recording assignments.
 - [ ] Integrate relevant private character sessions with explicit knowledge boundaries.
@@ -203,8 +206,8 @@ Session 86 is the original archive milestone, not the end of the migration. Cont
 Maintain distinct categories for shared party knowledge, private character knowledge, OOC knowledge, and speculative theories. Continue improving the vault without conflating vault development with campaign reconstruction.
 
 > [!note] Current assessment
-> Batch 13 is complete in the checked export. We are past halfway through the original projected archive (53.5%); three journal-only sessions remain before recordings return. Five significant narrative gaps remain identified across the reconstructed and remaining campaign, including Sessions 39 and 41. The later backlog count and numbering remain provisional.
+> Batch 14 is complete after the checked export and scoped closeout corrections. We have reviewed 57.0% of the original projected archive; recordings return in Batch 15. Five significant narrative gaps remain identified across the reconstructed and remaining campaign, including Sessions 39 and 41. The later backlog count and numbering remain provisional.
 
 ---
 
-*Basis: December 1 roadmap, December 6 Batch 13 Final export, Phase 2 evidence crosswalk, Batch 13 closeout, and agreed catch-up/consolidation plan. The actual export was checked for patch parity and scoped static integrity; live rendering, branch status, and future source assignments remain unverified.*
+*Basis: December 1 roadmap, December 7 Batch 14 Final export, Phase 2 evidence crosswalk, Batch 14 closeout, and agreed catch-up/consolidation plan. The actual export was checked for patch parity and scoped static integrity; live rendering, branch status, and future source assignments remain unverified.*

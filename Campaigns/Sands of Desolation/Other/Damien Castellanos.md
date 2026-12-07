@@ -98,6 +98,10 @@ Damien's individual goals, affiliations, and further relationships remain unconf
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (retrospective player insight):** Emily says Damien supported Isabelle out of guilt for killing her and destroying her empire. What he publicly disclosed at the summit is unverified; do not treat this as established party knowledge.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]] (Session 47):** The surviving shared-body occupants persuade Thornwick to redirect his destructive outburst toward a building. A replacement peg leg is seared onto the stump; provider unknown. Arthur remains dead.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/When you mess with the Bean|When you mess with the Bean]] (Session 48):** Shared-body combat presence is supported by initiative and player recollection; independent actions not recovered.
+
 ## Shared Body
 
 The body and its party mechanics are tracked through [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur's Party note]]. Personal history, agency, and relationships should be attributed to Damien here **only when supported by the evidence**, rather than duplicated automatically from Arthur.

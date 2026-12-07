@@ -4,24 +4,26 @@ subtype: PC
 date: 03-31-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Banished Shadar-Kai putting the pieces back together
-status: Alive
+summary: 'Shadar-Kai realm wanderer introduced in Session 49; Divine Soul sorcerer with unusual green healing magic and an unresolved curse.'
+status: Active
 aliases:
 - Wynn
+- Wynn Vozen
 tags: []
 alignment: Neutral
 attitude: Friendly
-statusAsOf: null
-player: null
-race: null
-class: null
-subclass:
-level: null
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]]'
+player: Zach
+race: '[[The Wanderer''s Guide to the Multiverse/Races/Shadar-Kai|Shadar-Kai]]'
+class: '[[The Wanderer''s Guide to the Multiverse/Classes/Sorcerer/Sorcerer|Sorcerer]]'
+subclass: '[[The Wanderer''s Guide to the Multiverse/Classes/Sorcerer/Divine Soul|Divine Soul]]'
+level: 14
 home: null
-location: null
+location: '[[Worlds/Astodan/Places/Renline|Renline]]'
 affiliations: []
 relations: []
 image: null
+startingLevel: 14
 ---
 # Wynn
 
@@ -34,13 +36,15 @@ image: null
 >
 > **Level:** `VIEW[{level}]`
 >
-> **Status:** `VIEW[{status}]`
+> **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
 >
 > **Home:** `=this.home`
 >
 > **Last Known Location:** `=this.location`
 
 ## Description
+
+Pale skin, fair mid-length hair, vest over a white shirt, loose tie and cane. His arm tattoo reads “never bend nor break”; fox ears are described near the left side of his neck at the collar. Their nature is unknown. His healing magic appears green and necrotic-like. He is described as cursed; details remain unknown.
 
 
 ## Background & History
@@ -279,6 +283,7 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
+- **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** Joins the party at [[Worlds/Astodan/Places/Yomen's Rest|Yomen's Rest]] as a wanderer between realms. Visits Renline, seeks an apothecary and goes to [[Worlds/Astodan/Places/Drinkie Pad|Drinkie Pad]] with [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] and [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]. Meets [[Worlds/Astodan/People/Pong Lenis|Pong Lenis]] and hears of [[Worlds/Astodan/People/Cascade|Cascade]].
 
 ## Additional Details
 
@@ -286,3 +291,6 @@ if (mysteries.length) {
 ### Unique Abilities
 
 ### Inventory
+
+> [!warning]- Reconstruction provenance (OOC)
+> Class/subclass explicitly recorded in the later original journal *Pong Lenis* (November 14, 2025; canonical Session 51); metadata only, not earlier in-character knowledge. Working starting level 14 inferred from party progression. The placeholder’s earlier “banished” summary is not established at introduction; defer background and curse revelations until evidence supports them.

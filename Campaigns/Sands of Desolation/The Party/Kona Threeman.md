@@ -4,14 +4,13 @@ subtype: PC
 date: 12-03-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Kobold adventurer who joins in Session 37 amid Sirvana unrest; seeks a missing brother and later rescues
-  his brothers Kris and Kaleb.
-status: Active
+summary: 'Kobold Bard / Cleric; rescues his brothers Kris and Kaleb, then dies in Helm in Session 47. Corpse reanimated by Jonks; PC remains dead.'
+status: Dead
 aliases: []
 tags: []
 attitude: Unknown
 alignment: Unaligned
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Touching Kona''s Wood|Touching Kona''s Wood]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]]'
 player: Zach
 race: '[[The Wanderer''s Guide to the Multiverse/Races/Kobold|Kobold]]'
 class:
@@ -20,7 +19,7 @@ class:
 subclass:
 - '[[The Wanderer''s Guide to the Multiverse/Classes/Bard/College of Glamour|College of Glamour]]'
 - '[[The Wanderer''s Guide to the Multiverse/Classes/Cleric/Order Domain|Order Domain]]'
-level: 13
+level: 14
 startingLevel: 13
 home: null
 location: '[[Worlds/Astodan/Places/Helm|Helm]]'
@@ -49,7 +48,7 @@ image: null
 >
 > **Level:** `VIEW[{level}]`
 >
-> **Status:** `VIEW[{status}]`
+> **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
 >
 > **Home:** `=this.home`
 >
@@ -308,6 +307,10 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Session 46):** Attendance tentatively recalled only; no further individual actions established.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]] (Session 47):** Guards mistakenly blame him for a demon summoned by [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]]. A paladin kills him with a single smite while he has four exhaustion levels. Jonks reanimates the corpse as a zombie; Kona remains dead as a PC.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** The zombie made from his corpse is referred to as JK and is in the cart at [[Worlds/Astodan/Places/Yomen's Rest|Yomen's Rest]]; this is not a return of Kona as a living character.
+
 ## Additional Details
 
 ### Unique Abilities
@@ -315,4 +318,4 @@ if (mysteries.length) {
 ### Inventory
 
 > [!warning]- ✧ Out-of-Character Knowledge
-> Zach and the player confirm College of Glamour Bard / Order Domain Cleric. Class levels remain unknown; level 13 is inferred from shared progression. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]].
+> Zach and the player confirm College of Glamour Bard / Order Domain Cleric. Class levels remain unknown; final working level 14 is inferred from the approved Batch 14 shared progression. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]].

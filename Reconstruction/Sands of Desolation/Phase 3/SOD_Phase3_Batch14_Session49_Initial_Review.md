@@ -200,3 +200,8 @@ Player-review patch QA: YAML parsed, journal wikilinks checked against initial v
 Dashboard follow-up QA: YAML unchanged and parsed; nine Party entries and five Locations entries, all journal wikilinks resolve, callout separators unchanged, original source block byte-identical. ZIP integrity verified. Live rendering of this follow-up not tested.
 
 Party standard follow-up QA: journal changes limited to Party bullets; YAML and wikilink multiset unchanged; five Locations bullets and six Party bullets; original source block unchanged; ZIP integrity verified. Live Obsidian rendering not tested.
+
+
+## Supplemental identity confirmation — December 2026
+
+Wiley: “Zarth / Or Zorth / Either one works.” Mason selects Zorth and explicitly confirms that the merchant formerly recorded as Zoff and the merchant Zorth are the same NPC. This supersedes the provisional identification and pending identity question above. Zarth is an accepted alias; the obsolete transcription Zoff is preserved only in historical evidence. Session 49 now identifies Zorth without qualification. The canonical NPC consolidation is documented separately.

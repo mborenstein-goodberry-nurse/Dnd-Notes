@@ -11,15 +11,15 @@ aliases:
 tags: []
 attitude: Friendly
 alignment: Neutral Good
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]]'
 player: Daniel
 race: '[[The Wanderer''s Guide to the Multiverse/Races/Kobold|Kobold]]'
 class: '[[Wizard]]'
 subclass: '[[School of Necromancy]]'
-level: 13
+level: 14
 startingLevel: 12
 home: null
-location: '[[Worlds/Astodan/Places/Sirvanna|Sirvana]]'
+location: '[[Worlds/Astodan/Places/Renline|Renline]]'
 affiliations: []
 relations:
 - person: '[[Worlds/Astodan/People/Ursula|Ursula]]'
@@ -54,7 +54,7 @@ image: '[[z_Assets/Sands of Desolation/Jonks.jpg]]'
 
 ## Description
 
-**Level history (OOC):** Starting level 12 (Session 16); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Joined after level 12 was established and before the confirmed level 13 reminder.
+**Level history (OOC):** Starting level 12 (Session 16); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Joined after level 12 was established and before the confirmed level 13 reminder. Working level 14 at Batch 14 (exact award session unverified).
 
 Jonks is a **kobold wizard who practices necromancy**. He introduced himself to the company in a New Phyrexia potion shop and joined the expedition while avoiding an unnamed wealthy necromancer. The historical record does not reliably establish his physical features beyond being a kobold, his age, or where he was born.
 
@@ -311,6 +311,12 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Returns to the company at the royal ball; later attendance not established.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Session 46):** Player confirms Jonks attended the battle in Helm; individual combat actions are not recovered.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]] (Session 47):** Summons a demon; guards mistakenly blame [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona Threeman]] and kill him. Reanimates Kona’s corpse as a zombie. Acquires an [[The Wanderer's Guide to the Multiverse/Treasure/Efreeti Bottle|Efreeti Bottle]]; Wiley tentatively recalls it coming from the deck, but the exact card and acquisition timing remain unconfirmed.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/When you mess with the Bean|When you mess with the Bean]] (Session 48):** Summons an efreeti from the bottle to aid the party against the Avatars of Death; wishes and remaining uses unknown.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** Investigates [[Worlds/Astodan/People/Windell|Windell]] and a silver Dragonborn gathering intelligence on the Templars of Fate. Steals a magical ruby and 20 gp; retains a [[Campaigns/Sands of Desolation/Other/Necrotic Focusing Stone|necrotic focusing stone]] (probably the ruby). [[Worlds/Astodan/People/Zorth|Zorth]] offers a Fire Elemental Gem for [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]]’s whereabouts; disclosure unlikely and transfer unconfirmed. JJ and JK remain in the cart at Yomen’s Rest.
 
 ## Additional Details
 

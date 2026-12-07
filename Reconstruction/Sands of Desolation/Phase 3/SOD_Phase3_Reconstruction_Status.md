@@ -24,6 +24,8 @@
 
 | 13 - Helm summit & Arthur’s death | Sessions 43–46 | **Player/DM reviewed; supplemental integration and scoped static QA passed; actual final export verified; live rendering/commit/sync unverified** | [[SOD_Phase3_Batch13_Final_Closeout|Batch 13 closeout]] |
 
+| 14 - Helm aftermath & Draconia | Sessions 47–49 | **Player/DM reviewed; actual final export verified; scoped static QA passed after closeout corrections; closeout import/commit/sync pending** | [[SOD_Phase3_Batch14_Final_Closeout|Batch 14 closeout]] · [[SOD_Phase3_Batch14_Final_Checks_Audit|Final audit]] |
+
 ## Supplemental historical clarifications — Batches 0–9 (November 2026)
 
 DM Wiley's and player Emily's spoiler-limited retrospective clarifications for Sessions 0–28 have been collected in [[SOD_Phase3_Historical_DM_Clarifications_Nov2026|Historical DM Clarifications]]. The associated patch updates affected journals, character biographies, worldbuilding and mysteries, while marking tentative memories and direct-source conflicts. **Session 18 remains unreconstructed**; Wiley's Warrick recollection likely concerns Session 19. **Patch import and Git commit are not verified here**. This is a supplemental pass and does not change the review state of Batches 0–9; Batch 10 is tracked separately above.

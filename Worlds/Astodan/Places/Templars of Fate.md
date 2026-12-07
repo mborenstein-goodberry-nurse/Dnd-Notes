@@ -8,7 +8,7 @@ campaigns:
 - Sands of Desolation
 locationType: Sub-Kingdom
 status: Active
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]]'
 parentLocation: '[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]'
 map: null
 location: null
@@ -669,11 +669,12 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
-
 - **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Former constituent of Sirvana, named as a reunification objective.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** Gavin recounts their attack on Heralds of Draconia after the childhood dragon attack; they frequently cooperate with Sun Home against Resurgence. Delegation agrees to support Isabelle.
 
 *Attitude note (Session 45):* Delegates are receptive and agree to support Isabelle; Templars provide protection to Helm. The metadata reflects the recorded diplomatic reception, not the attitude of every inhabitant or the post-attack position of the kingdom.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** The party travels through the territory and stops at [[Worlds/Astodan/Places/Yomen's Rest|Yomen's Rest]] outside the Heralds of Draconia. [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] overhears two Dragonborn collecting information on Templar positions. Their employer and objectives are unknown; no official Draconian involvement is established.
 
 ## Additional Details

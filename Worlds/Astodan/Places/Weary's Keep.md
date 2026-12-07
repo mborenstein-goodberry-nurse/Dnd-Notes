@@ -5,12 +5,12 @@ world: Astodan
 tags: []
 status: Other
 attitude: Helpful
-summary: Keep earned by Weary through the Deck of Many Things; land identified in the northeast Griffin Empire, likely at Tangambalanga.
+summary: Keep earned by Weary through the Deck of Many Things; located in Tangambalanga in the northeastern Griffin Empire.
 campaigns:
 - Sands of Desolation
 locationType: Manor/Castle
 statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Touching Kona''s Wood|Touching Kona''s Wood]]'
-parentLocation: '[[Tangambalanga]]'
+parentLocation: '[[Worlds/Astodan/Places/Tangambalanga|Tangambalanga]]'
 map: null
 location: null
 mapmarker: null
@@ -65,7 +65,7 @@ image: null
 
 ## Description
 
-A keep earned by [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] through the Deck of Many Things. Session 44 establishes the land in the northeastern Griffin Empire; the player recalls that Wiley chose [[Worlds/Astodan/Places/Tangambalanga|Tangambalanga]] around this point. The older note recorded its status as Restored, but no recovered account establishes its condition at this historical checkpoint. Other is used because Restored is not an available Place status; the previous wording is retained here for provenance.
+A keep earned by [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] through the Deck of Many Things. Session 44 establishes the land in the northeastern Griffin Empire; the keep is located in [[Worlds/Astodan/Places/Tangambalanga|Tangambalanga]], confirmed retrospectively by the player. The older note recorded its status as Restored, but no recovered account establishes its condition at this historical checkpoint. Other is used because Restored is not an available Place status; the previous wording is retained here for provenance.
 
 ## Notable Locations
 ```dataviewjs
@@ -669,12 +669,16 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
-
 - **[[Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood|Touching Kona's Wood]] (Session 44):** The land is identified as in the northeast of the Griffin Empire. Player retrospectively recalls Wiley chose Tangambalanga at about this point; existing parent location is retained.
 
-## Additional Details
+- **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** Weary recalls his land while traveling toward the Griffin Empire; the original journal places it in the Heralds of Draconia, conflicting with Session 44.
 
+## Additional Details
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > Keep player-only information separate from what the party knows.
 > Link the original OOC source note here when applicable.
+
+> [!warning]- ✧ Out-of-Character Knowledge
+> Mason confirms the location as Tangambalanga using later knowledge; the Session 49 account may reflect a misunderstanding or changing information. Retain Session 44 as the historical location evidence and do not treat the later clarification as an in-world revelation here. The condition of the keep remains unverified at this checkpoint.
+

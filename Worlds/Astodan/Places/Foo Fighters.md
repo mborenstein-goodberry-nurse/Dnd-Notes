@@ -76,7 +76,7 @@ The party reached this territory after escaping a skeletal pursuer and a superna
 
 The setting's broad **orc political identity** should not obscure the **goblin inhabitants** and clans encountered in Session 17. Kenneth's local chieftainship does not prove that he is the kingdom's rumored overarching chieftain.
 
-**[[Campaigns/Sands of Desolation/Session Journal/Travel & Lore for Weary|Travel & Lore for Weary]] — Grand chieftain and western passage.** The group met [[Worlds/Astodan/People/Grimgor|Grimgor]], who introduced himself as a Grand Chieftain, acknowledged earlier fighting with guards, and allowed westward travel toward the [[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]. Grimgor spoke of ongoing conflict with demons and devils and of a northern mausoleum. His broader political jurisdiction is not proved by this meeting alone. The merchant [[Worlds/Astodan/People/Zoff|Zoff]] sold Grayson alleged magical goods.
+**[[Campaigns/Sands of Desolation/Session Journal/Travel & Lore for Weary|Travel & Lore for Weary]] — Grand chieftain and western passage.** The group met [[Worlds/Astodan/People/Grimgor|Grimgor]], who introduced himself as a Grand Chieftain, acknowledged earlier fighting with guards, and allowed westward travel toward the [[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]. Grimgor spoke of ongoing conflict with demons and devils and of a northern mausoleum. His broader political jurisdiction is not proved by this meeting alone. The merchant [[Worlds/Astodan/People/Zorth|Zorth]] sold Grayson alleged magical goods.
 
 
 ## Notable Locations
@@ -688,11 +688,11 @@ if (results.length) {
 > [!warning]- ✧ Out-of-character provenance
 > The player confirms that **Soren** (a distinct person sharing Arthur Morgan’s body) was responsible for the settlement massacre. A possible bullying incident that preceded Soren’s violence is tentative recollection. This is **not in-character knowledge**, and no faction/quest should count the perpetrator as identified at the end of Session 17.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Travel & Lore for Weary|Travel & Lore for Weary]] (Session 19):** Grimgor grants passage and offers an escort toward the west after meeting the party in a tavern. Zoff sells Grayson a dubious deck and enchanted axe; the travelers later reach the wooded approach to Narci's retreat.
+- **[[Campaigns/Sands of Desolation/Session Journal/Travel & Lore for Weary|Travel & Lore for Weary]] (Session 19):** Grimgor grants passage and offers an escort toward the west after meeting the party in a tavern. Zorth sells Grayson a dubious deck and enchanted axe; the travelers later reach the wooded approach to Narci's retreat.
 - **[[Campaigns/Sands of Desolation/Session Journal/Into the Fiery Butthole|Into the Fiery Butthole]] (Session 20):** The party reaches the dangerous mountain tunnel into the Caldera, leaving Warrick with the cart. The tunnel opens into a fiend-occupied, volcanically active region.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27):** The party returns to Foo Fighters territory after the trek out of the Caldera with the engine hemispheres. [[Worlds/Astodan/People/Wonder|Wonder]] reunites with [[Worlds/Astodan/People/Warrick|Warrick]] after their departure.
-- **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** The company travels northeast through a goblinoid town tentatively heard as **Machaimia** (the older name **Globby Glore** appears crossed out on signage); its people call themselves **Meshites**. The player recognizes [[Worlds/Astodan/People/Zoff|Zoff]] as the legless merchant at a magic shop. The town's official spelling and precise political relationship to Foo Fighters remain unverified; no separate Place note is created yet.
+- **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** The company travels northeast through a goblinoid town tentatively heard as **Machaimia** (the older name **Globby Glore** appears crossed out on signage); its people call themselves **Meshites**. The player recognizes [[Worlds/Astodan/People/Zorth|Zorth]] as the legless merchant at a magic shop. The town's official spelling and precise political relationship to Foo Fighters remain unverified; no separate Place note is created yet.
 
 ## Additional Details
 

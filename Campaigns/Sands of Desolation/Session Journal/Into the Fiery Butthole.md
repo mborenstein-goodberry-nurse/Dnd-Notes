@@ -63,7 +63,7 @@ gameDate: Unknown (historical date not verified)
 > > [!tip|session-scenes]- Detailed scene overview (expand)
 > > **A new traveling companion—and a fraudulent deck**
 > > - [[Worlds/Astodan/People/Warrick|Warrick]] brings **Linus Lightfoot**, a troublesome aasimar bard sent away from the Foo Fighter area, to accompany the company into the Caldera.
-> > - Grayson draws a card from Zoff's purported Deck of Many Things. It is a crude, nonmagical imitation; **no real deck effect** occurs.
+> > - Grayson draws a card from Zorth's purported Deck of Many Things. It is a crude, nonmagical imitation; **no real deck effect** occurs.
 > > ---
 > > **Into the mountain**
 > > - The cart cannot fit. Warrick stays with it, and Weary carries the hemisphere. The party advances through a narrow, lightless tunnel and avoids a hidden pit trap spotted before Jonks's undead scout steps onto it.
@@ -91,7 +91,7 @@ gameDate: Unknown (historical date not verified)
 
 The company gathered outside the mountain tunnel that [[Worlds/Astodan/People/Warrick|Warrick]] and [[Worlds/Astodan/People/Narci|Narci]] had identified as a possible approach to the [[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]. The party had heard that others had gone through the tunnel and never returned. It was described as the last stable passage of its kind. A new traveler joined them: [[Campaigns/Sands of Desolation/The Party/Linus Lightfoot|Linus Lightfoot]], an aasimar bard who had accompanied Warrick. Linus had been causing trouble among the orcs of [[Worlds/Astodan/Places/Foo Fighters|Foo Fighter territory]], and was sent along with the expedition instead of remaining there. The group made its introductions before entering the mountain.
 
-Before setting off, [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] investigated the deck purchased from the goblin merchant [[Worlds/Astodan/People/Zoff|Zoff]]. When he finally drew a card, the supposed [[The Wanderer's Guide to the Multiverse/Treasure/Deck of Many Things|Deck of Many Things]] proved to be an ordinary, crudely illustrated imitation. It carried **no detectable magic**, and the draw triggered none of the feared effects. Grayson was furious at the deception. The purchase of the deck and magical axe for **75 gp together** had occurred during the previous session; no second purchase took place here.
+Before setting off, [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] investigated the deck purchased from the goblin merchant [[Worlds/Astodan/People/Zorth|Zorth]]. When he finally drew a card, the supposed [[The Wanderer's Guide to the Multiverse/Treasure/Deck of Many Things|Deck of Many Things]] proved to be an ordinary, crudely illustrated imitation. It carried **no detectable magic**, and the draw triggered none of the feared effects. Grayson was furious at the deception. The purchase of the deck and magical axe for **75 gp together** had occurred during the previous session; no second purchase took place here.
 
 The cart was too large to enter the narrow tunnel. Warrick agreed to **stay behind with the caravan**, while [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] undertook the burden of the recovered **hemisphere** rather than leave it with the cart. The group arranged a marching order, keeping its less protected companions near the middle. [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] sent his undead scout, known as **JJ / Jonks Junior**, ahead.
 

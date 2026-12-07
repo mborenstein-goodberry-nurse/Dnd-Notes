@@ -5,10 +5,10 @@ date: 12-03-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Alive
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]]'
-attitude: Unknown
-location: '[[Worlds/Astodan/Places/Sirvanna|Sirvana]]'
+status: Unknown
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]]'
+attitude: Helpful
+location: '[[Worlds/Astodan/Places/Helm|Helm]]'
 home: null
 origin: null
 affiliations: []
@@ -17,7 +17,7 @@ relations:
   type: Sidekick to
   certainty: Confirmed (December 4–5 clarification)
 aliases: []
-summary: Gnome sidekick to Thornwick; navigational familiarity with the Wastes helped the pair return to the party.
+summary: Gnome sidekick to Thornwick; his soul was exchanged to bring Ozzy back, and his fate is unknown.
 portrait: null
 tags: []
 ---
@@ -56,6 +56,8 @@ tags: []
 ## Description
 
 Personal assistant to [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]], as identified in the handwritten notes when Thornwick and Arthur rejoin the party in Sirvanna. A gnome recruited during Thornwick and Damien’s separate expedition through the Wastes. He served as a guide with knowledge of the region, comparable to Noisy Owlbear’s role. The precise circumstances of recruitment are disputed. See [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]].
+
+In Helm, Gork’s soul is exchanged to facilitate [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]]’s return. [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] reacts with grief and anger. The recipient of the soul, precise transaction and Gork’s subsequent condition remain unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -291,7 +293,9 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Develops madness described as permanent, believing others judge him constantly. Persistence is unverified.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]] (Session 47):** His soul is exchanged to bring [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] back after she draws Void from the [[Campaigns/Sands of Desolation/Other/Deck of Many Things|Deck of Many Things]]. Thornwick damages the party cart in distress; Damien and Soren redirect him. Gork’s fate remains unresolved.
+
 ## Additional Details
 
 > [!warning]- ✧ Out-of-Character Knowledge
-> The player recalls that [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] later became particularly attached to Gork. Vanessa clarifies that the attachment was partly Ozzy teasing Thornwick. A later soul transaction is deferred; Warrick was not involved in the recruitment account. Later journal references are queued in [[Deferred Evidence Ledger|the deferred evidence ledger]] rather than incorporated into his Session 37 history.
+> The player recalls that [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] later became particularly attached to Gork. Vanessa clarifies that the attachment was partly Ozzy teasing Thornwick. The soul exchange is now anchored to Session 47 by Emily’s contemporary recap. Mason recalls proposing resurrection and being told it would not work; timing, reason and whether recovery is permanently impossible remain unconfirmed. Warrick was not involved in the recruitment account. Later journal references remain deferred.
