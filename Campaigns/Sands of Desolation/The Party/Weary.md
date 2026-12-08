@@ -11,7 +11,7 @@ subclass: '[[Wild Magic - Revised]]'
 level: 15
 startingLevel: 9
 status: Active
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]]'
 home: '[[Tangambalanga]]'
 location: '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
 affiliations: []
@@ -410,6 +410,14 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 - **[[Campaigns/Sands of Desolation/Session Journal/Pong Lenis|Pong Lenis]] (Session 51):** Feeds raw chaotic magic to the [[Campaigns/Sands of Desolation/Other/Rejuvenation Engine|Rejuvenation Engine]], restoring its motion and drawing it into orbit. Closes his magical vent after sensing that prolonged feeding might drain his life force or soul. A voluntary surge produces a second, draconic tail; duration unknown. Attempts to contact Damien and Warrick without reply.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Acquires five [[Campaigns/Sands of Desolation/Other/The Fox's Cursed Coins|The Fox's Cursed Coins]] from [[Worlds/Astodan/People/Zorth|Zorth]]; becomes unwilling to relinquish them. Eventually removes all five and suffers **15 damage** (subsequently healed). Helps move the engine to [[Worlds/Astodan/People/Narci|Narci]]; it is transferred to an elemental attendant, not confirmed delivered to the tree. Recalls Havoc while learning the greater forces’ lore. Personal objective: [[Campaigns/Sands of Desolation/Quest Board/Find Weary's Family|Find Weary's Family]].
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Let us Battle!|Let us Battle!]] (Session 53):** Uses transmuted acid Fireball against the northern siege force.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Battle Rages On|The Battle Rages On]] (Session 54):** Experiences a Wild Magic vision of [[Worlds/Astodan/People/Bastion|Bastion]] falling and [[Worlds/Astodan/People/Bane|Bane]] before a necrotic rift in the [[Worlds/Astodan/Places/Tree of Life|Tree of Life]]. Good, bad or natural surge classification unknown. See [[Campaigns/Sands of Desolation/Mysteries/Weary's Vision of the Tree of Life|Weary's Vision of the Tree of Life]].
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Bring Back Bang!|Bring Back Bang!]] (Session 55):** Attempts to free [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] from domination using acid; summons a draconic spirit.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Present at the final battle according to the original attendance field and established player convention; individual actions unknown.
 
 ## Additional Details
 

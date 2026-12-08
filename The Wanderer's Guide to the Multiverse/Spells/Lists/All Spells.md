@@ -61,7 +61,7 @@ aliases:
 | [[Animal Friendship]]                                                     | _Enchantment_      | 1 Action       | 30 feet               | 24 hours                        | V, S, M    |
 | [[Armor of Agathys]]                                                      | _Abjuration_       | 1 Action       | Self                  | 1 hour                          | V, S, M    |
 | [[Arms of Hadar]]                                                         | _Conjuration_      | 1 Action       | Self (10-foot radius) | Instantaneous                   | V, S       |
-| [[Bane]]                                                                  | _Enchantment_      | 1 Action       | 30 feet               | Concentration, up to 1 minute   | V, S, M    |
+| [[The Wanderer's Guide to the Multiverse/Spells/Bane\|Bane]]                                                                  | _Enchantment_      | 1 Action       | 30 feet               | Concentration, up to 1 minute   | V, S, M    |
 | [[Beast Bond]]                                                            | _Divination_       | 1 Action       | Touch                 | Concentration, up to 1 minute   | V, S, M    |
 | [[Bless]]                                                                 | _Enchantment_      | 1 Action       | 30 feet               | Concentration, up to 1 minute   | V, S, M    |
 | [[Burning Hands]]                                                         | _Evocation_        | 1 Action       | Self (15-foot cone)   | Instantaneous                   | V, S       |

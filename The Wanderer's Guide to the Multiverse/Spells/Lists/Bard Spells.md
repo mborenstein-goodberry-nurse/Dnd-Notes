@@ -22,7 +22,7 @@ aliases:
 | Spell Name                                                                | School          | Casting Time   | Range                 | Duration                        | Components |
 | ------------------------------------------------------------------------- | --------------- | -------------- | --------------------- | ------------------------------- | ---------- |
 | [[Animal Friendship]]                                                     | _Enchantment_   | 1 Action       | 30 feet               | 24 hours                        | V, S, M    |
-| [[Bane]]                                                                  | _Enchantment_   | 1 Action       | 30 feet               | Concentration, up to 1 minute   | V, S, M    |
+| [[The Wanderer's Guide to the Multiverse/Spells/Bane\|Bane]]                                                                  | _Enchantment_   | 1 Action       | 30 feet               | Concentration, up to 1 minute   | V, S, M    |
 | [[Charm Person]]                                                          | _Enchantment_   | 1 Action       | 30 feet               | 1 hour                          | V, S       |
 | [[Color Spray]]                                                           | _Illusion_      | 1 Action       | Self (15-foot cone)   | 1 round                         | V, S, M    |
 | [[Command]]                                                               | _Enchantment_   | 1 Action       | 60 feet               | 1 round                         | V          |

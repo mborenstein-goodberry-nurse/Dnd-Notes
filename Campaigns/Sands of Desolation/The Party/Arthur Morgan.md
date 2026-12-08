@@ -15,7 +15,7 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Unaligned
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Bring Back Bang!|Bring Back Bang!]]'
 player: Emily
 race: '[[Human]]'
 class: '[[Paladin]]'
@@ -345,6 +345,12 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** **Shared-body record only:** Soren is recorded exploring Renline; independent Damien activity is not established.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** **Shared-body roster anchor only:** Damien and Soren survive Arthur; the body advances with the party to **Level 15**. Damien recommends the Woods of Wonder and reports that Sylas made him. Do not assign these actions, the patron encounter or the new level to Arthur individually. See [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]] and [[Campaigns/Sands of Desolation/Other/Soren|Soren]].
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Let us Battle!|Let us Battle!]] (Session 53):** The surviving shared-body occupants participate in the northern wall defense; [[Campaigns/Sands of Desolation/Other/Soren|Soren]] acts. Arthur remains dead.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Battle Rages On|The Battle Rages On]] (Session 54):** Both [[Campaigns/Sands of Desolation/Other/Soren|Soren]] and [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]] are named during the battle; Damien banishes eleven creatures.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Bring Back Bang!|Bring Back Bang!]] (Session 55):** Soren pours a cauldron’s contents onto two Radiant Idols. Arthur remains dead; later attendance unverified.
 
 ## Additional Details
 

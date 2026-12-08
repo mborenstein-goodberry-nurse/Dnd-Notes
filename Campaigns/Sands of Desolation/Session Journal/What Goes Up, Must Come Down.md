@@ -80,7 +80,7 @@ Everyone realizes that [[Weary]] is about to lose [[Concentration]]
 [[Phoebe]] uses ranged force healing to heal the [[Weary|Wearies]] almost all the way to full 
 [[BearCrest]] wildshapes from [[Owlbear]] to [[Ice Spider Queen]] 
 [[Biara]] attempts big kiss on [[Isabelle]], saves against it, takes half damage, **42 [[Psychic]]** damage, and reduce max hp by that much, and [[Biara]] heals.... what a kiss
-[[Diane]] is no longer [[Charmed]], duplicate [[Weary]] is under the effects of [[Bane]] 
+[[Diane]] is no longer [[Charmed]], duplicate [[Weary]] is under the effects of [[The Wanderer's Guide to the Multiverse/Spells/Bane|Bane]] 
 That was the **Lair Action**
 [[Weary]] loses [[Concentration]] 
 Diane's held action [[Divine Word]] banishes 4 black guard permanently, the erines and [[Biara]] remain 

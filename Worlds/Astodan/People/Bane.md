@@ -294,6 +294,8 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** A smaller golem-like figure is seen near the city in the original journal. Narci identifies Bane and his protective role (A12 01:51–01:52). The unnamed elemental attendant carrying the orb is not identified as Bane.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/The Battle Rages On|The Battle Rages On]] (Session 54):** Appears in [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]'s uncertain Wild Magic vision: stands before the great tree as necrotic energy pours from a rift. This is a vision, not a witnessed event or evidence of a status or allegiance change. See [[Campaigns/Sands of Desolation/Mysteries/Weary's Vision of the Tree of Life|Weary's Vision of the Tree of Life]].
+
 ## Additional Details
 
 *Helpful is a provisional attitude based on his protective role at Gaia’s Cradle; no direct individual interaction establishes a stronger relationship.*

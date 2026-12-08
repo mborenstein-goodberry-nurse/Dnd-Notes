@@ -13,7 +13,7 @@
 | Spell Name                   | Casting Time   | Range   | Duration                      | Components |
 | ---------------------------- | -------------- | ------- | ----------------------------- | ---------- |
 | [[Animal Friendship]]        | 1 Action       | 30 feet | 24 hours                      | V, S, M    |
-| [[Bane]]                     | 1 Action       | 30 feet | Concentration, up to 1 minute | V, S, M    |
+| [[The Wanderer's Guide to the Multiverse/Spells/Bane\|Bane]]                     | 1 Action       | 30 feet | Concentration, up to 1 minute | V, S, M    |
 | [[Bless]]                    | 1 Action       | 30 feet | Concentration, up to 1 minute | V, S, M    |
 | [[Charm Person]]             | 1 Action       | 30 feet | 1 hour                        | V, S       |
 | [[Command]]                  | 1 Action       | 60 feet | 1 round                       | V          |

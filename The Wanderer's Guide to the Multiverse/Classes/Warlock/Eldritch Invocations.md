@@ -389,7 +389,7 @@ You can cast _[[Bestow Curse]]_ once using a warlock spell slot. You can't do 
 
 Source: Player's Handbook
 
-You can cast _[[Bane]]_ once using a warlock spell slot. You can't do so again until you finish a [[Long Rest]]. [[#Table of Contents|^]] 
+You can cast _[[The Wanderer's Guide to the Multiverse/Spells/Bane|Bane]]_ once using a warlock spell slot. You can't do so again until you finish a [[Long Rest]]. [[#Table of Contents|^]] 
 
 ## Thirsting Blade
 

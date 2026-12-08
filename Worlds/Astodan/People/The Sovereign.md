@@ -5,8 +5,8 @@ date: 11-19-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Alive
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
+status: Presumed Dead
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]]'
 attitude: Hostile
 location: '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
 home: null
@@ -23,7 +23,7 @@ aliases:
 - Sovereign
 - The Unifier
 - The Infernal Champion
-summary: Fiend defeated in the Caldera; returned alongside Gideon at Gaia’s Cradle.
+summary: Fiend formerly guarding the life-associated hemisphere; defeated again at Gaia’s Cradle in Session 56; precise death timing unconfirmed.
 portrait: null
 tags: []
 ---
@@ -308,6 +308,10 @@ if (mysteries.length) {
 
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Appears alive outside the city with [[Worlds/Astodan/People/Gideon|Gideon]] and combined angelic and demonic armies. A12 02:04–02:09; visible lashes/wounds remain. His witnessed defeat and apparent corpse in Sessions 26–27 remain historical observations.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Let us Battle!|Let us Battle!]] (Session 53):** Remains behind the advancing army with [[Worlds/Astodan/People/Gideon|Gideon]], bearing earlier injuries. The attackers demand the return of something they claim to have safeguarded for millennia; the journal identifies them as guardians of the orb halves. Motives and means of return remain unknown.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Emerges from the ground inside [[Worlds/Astodan/Places/Gaia's Cradle|Gaia's Cradle]] with [[Worlds/Astodan/People/Gideon|Gideon]]. Brought down in the final battle. Finishing blow and precise point of death unconfirmed at this checkpoint; later player recollection confirms ultimate death, but subsequent heart destruction is outside this session.
 
 ## Additional Details
 

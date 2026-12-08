@@ -11,7 +11,7 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Chaotic Good
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]]'
 player: Dalton
 race: '[[Fairy]]'
 class: '[[Fighter]]'
@@ -19,7 +19,7 @@ subclass: null
 level: 15
 startingLevel: 9
 home: '[[Feywild]]'
-location: '[[Worlds/Astodan/Places/Renline|Renline]]'
+location: '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
 affiliations: []
 relations:
 - person: '[[Worlds/Astodan/People/Baba Eris Whitewood]]'
@@ -349,6 +349,12 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** Sharpens an axe at [[Worlds/Astodan/Places/Renline|Renline]]; its relationship to the displaced artifact is unknown.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** Charms the Efreeti with his Stone Rune. Three wishes change his son’s heart, transport the party and cart outside Renline, and secure a promised item against the darkness. The request to restore Arthur fails; the reddish note and promised weapon remain unresolved. See [[Campaigns/Sands of Desolation/Quest Board/Reunite Thornwick with His Son|Reunite Thornwick with His Son]] and [[Campaigns/Sands of Desolation/Mysteries/Where Is Thornwick's Son|Where Is Thornwick's Son]]. Player recalls likely absence in Sessions 51–52; location after Renline unconfirmed.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Let us Battle!|Let us Battle!]] (Session 53):** Receives the [[Campaigns/Sands of Desolation/Other/Fairy Avenger|Fairy Avenger]] from the Efreeti’s final wish and destroys a siege tower.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Battle Rages On|The Battle Rages On]] (Session 54):** Participates in the east-gate initiative.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Kills [[Worlds/Astodan/People/Gideon|Gideon]], likely with Finger of Death; exact spell unconfirmed.
 
 ## Additional Details
 

@@ -11,7 +11,7 @@ subclass: null
 level: 15
 startingLevel: 11
 status: Active
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Bring Back Bang!|Bring Back Bang!]]'
 home: null
 location: '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
 affiliations:
@@ -346,6 +346,12 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Pong Lenis|Pong Lenis]] (Session 51):** Accepts custody of Jingles’s intact nose jar and takes living armor for the night; further attunement unconfirmed.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Commissions transformation of her Instrument of the Bards from a bandore into a lyre at [[Worlds/Astodan/Places/Terry's Tabernacle|Terry's Tabernacle]]: **25 GP** paid, **25 GP** outstanding; delivery and lyre subtype unconfirmed. States her objective of restoring her soul; **three of four fragments recovered** (initial card, Xerac, Sovereign). See [[Campaigns/Sands of Desolation/Quest Board/Restore Isabelle's Soul|Restore Isabelle's Soul]]. Recounts the Fox’s claim about Falatir and hears [[Worlds/Astodan/People/Narci|Narci]]’s mentor-derived account of her death and Sirvana’s fragmentation. The claim about Falatir remains unverified; see [[Campaigns/Sands of Desolation/Mysteries/What Became of Falatir|What Became of Falatir]].
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Let us Battle!|Let us Battle!]] (Session 53):** Identifies the northern wall as likely first target; directs her companion to watch the other gates and casts Entangle.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Battle Rages On|The Battle Rages On]] (Session 54):** Present in the northern and east-gate fighting.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Bring Back Bang!|Bring Back Bang!]] (Session 55):** Uses Dispel Magic on an opponent’s weapons during the gate defense.
 
 ## Additional Details
 

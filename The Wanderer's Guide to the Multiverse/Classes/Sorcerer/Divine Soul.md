@@ -22,7 +22,7 @@ In addition, choose an affinity for the source of your divine power: good, evil,
 | Good       | [[Cure Wounds]]                   |
 | Evil       | [[Inflict Wounds]]                |
 | Law        | [[Bless]]                         |
-| Chaos      | [[Bane]]                          |
+| Chaos      | [[The Wanderer's Guide to the Multiverse/Spells/Bane\|Bane]]                          |
 | Neutrality | [[Protection from Evil and Good]] |
 
 ### Favored by the Gods

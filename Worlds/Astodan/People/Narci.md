@@ -6,7 +6,7 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Alive
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Let us Battle!|Let us Battle!]]'
 attitude: Helpful
 location: '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
 home: null
@@ -303,6 +303,8 @@ if (mysteries.length) {
 
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Identifies [[Worlds/Astodan/People/Bane|Bane]] as a guardian alongside Bastion. A12 01:51–01:52.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Let us Battle!|Let us Battle!]] (Session 53):** Uses Tree Stride to transport the party to the northern wall of [[Worlds/Astodan/Places/Gaia's Cradle|Gaia's Cradle]], then returns to coordinate the east and west gate defenses.
 
 ## Additional Details
 

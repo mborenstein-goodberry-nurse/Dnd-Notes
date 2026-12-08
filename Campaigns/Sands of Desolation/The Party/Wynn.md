@@ -12,7 +12,7 @@ aliases:
 tags: []
 alignment: Neutral
 attitude: Friendly
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Bring Back Bang!|Bring Back Bang!]]'
 player: Zach
 race: '[[The Wanderer''s Guide to the Multiverse/Races/Shadar-Kai|Shadar-Kai]]'
 class: '[[The Wanderer''s Guide to the Multiverse/Classes/Sorcerer/Sorcerer|Sorcerer]]'
@@ -290,6 +290,12 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Pong Lenis|Pong Lenis]] (Session 51):** Identifies himself as a Divine Soul sorcerer and recognizes that the [[Campaigns/Sands of Desolation/Other/Rejuvenation Engine|Rejuvenation Engine]] appears hungry; helps the party investigate its feeding behavior.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Feels discomfort upon inspecting the [[Campaigns/Sands of Desolation/Other/The Fox's Cursed Coins|The Fox's Cursed Coins]] in Zorth’s shop and tries unsuccessfully to persuade Weary to relinquish them. Draws the fox-head symbol for [[Worlds/Astodan/People/Narci|Narci]] and identifies [[Worlds/Astodan/People/The Fox|The Fox]] as the entity that banished him here. Its reasons and the means of returning home remain unknown. Learns of [[Worlds/Astodan/People/Sylas|Sylas]]’s historical work as an armorer and mechanic for [[Worlds/Astodan/Organizations/Arcana Unleashed|Arcana Unleashed]]; the next session’s recap explicitly distinguishes this as new information for Wynn rather than for the entire party.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Let us Battle!|Let us Battle!]] (Session 53):** Casts Sunburst against enemy forces and siege towers.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Battle Rages On|The Battle Rages On]] (Session 54):** Heals [[Campaigns/Sands of Desolation/Other/Soren|Soren]], briefly turns into a rabbit, then participates in the east-gate defense.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Bring Back Bang!|Bring Back Bang!]] (Session 55):** Receives Godrick’s Blessing; source, effects and duration unverified. Player attendance is uncertain, but character involvement is recorded.
 
 ## Additional Details
 

@@ -96,6 +96,12 @@ Soren's individual relationships, allegiances, and long-term goals remain unveri
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** Explores [[Worlds/Astodan/Places/Renline|Renline]] with [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]].
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Let us Battle!|Let us Battle!]] (Session 53):** Uses Create Bonfire to ignite a siege engine. Spell-effect discussion concerns the shared body; no new permanent rule established.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Battle Rages On|The Battle Rages On]] (Session 54):** Receives healing from [[Campaigns/Sands of Desolation/The Party/Wynn|Wynn]].
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Bring Back Bang!|Bring Back Bang!]] (Session 55):** Pours a cauldron’s contents onto two Radiant Idols.
+
 ## Shared Body
 
 Arthur's [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Party Member note]] carries the shared body's status, class, level, equipment, and other roster details. Soren's distinct agency and personal experiences belong in this supplemental biography when supported by evidence. Soren does not receive a separate party roster entry.

@@ -8,7 +8,7 @@ campaigns:
 - Sands of Desolation
 locationType: Site/Monument
 status: Active
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Let us Battle!|Let us Battle!]]'
 parentLocation: '[[Worlds/Astodan/Places/The Bauble|The Bauble]]'
 map: null
 location: null
@@ -673,6 +673,9 @@ if (results.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci explains the great tree’s nature and proposes storing the orb there.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Let us Battle!|Let us Battle!]] (Session 53):** The orb is taken from the war room toward the tree, guarded by two gigantic stone elementals. Arrival and installation are not witnessed.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Battle Rages On|The Battle Rages On]] (Session 54):** [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] experiences an uncertain Wild Magic vision of a necrotic rift in the tree. See [[Campaigns/Sands of Desolation/Mysteries/Weary's Vision of the Tree of Life|Weary's Vision of the Tree of Life]]. The vision does not establish physical damage.
 
 ## Additional Details
 

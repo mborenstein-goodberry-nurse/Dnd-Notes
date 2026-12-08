@@ -32,6 +32,8 @@ The assembled orb is the core of an ancient rejuvenation engine. [[Worlds/Astoda
 - **[[Campaigns/Sands of Desolation/Session Journal/Pong Lenis|Pong Lenis]] (Session 51):** Weary reactivates it with raw magic; the risk to his soul is recognized.
 - **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci explains its origins and arranges transfer toward the [[Worlds/Astodan/Places/Tree of Life|Tree of Life]]. A smaller elemental takes control of it; arrival at the tree is not witnessed before the siege.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Let us Battle!|Let us Battle!]] (Session 53):** The defenders understand that the orb has been moved from the war room toward the [[Worlds/Astodan/Places/Tree of Life|Tree of Life]]. The attackers apparently believe the party still possesses it. Arrival at the tree and any installation remain unverified.
+
 **Last confirmed custody:** Narci's unnamed elemental attendant at [[Worlds/Astodan/Places/Gaia's Cradle|Gaia's Cradle]], Session 52. No completed installation or transfer to Queen Isabel is established.
 
 *Sources: A09 00:38–01:24; A10 00:25–00:38; A12 01:20–01:31 and 01:49–02:03; earlier hemisphere mystery. No complete homebrew statblock is known.*

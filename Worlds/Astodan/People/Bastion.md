@@ -303,6 +303,8 @@ There is no verified encounter with Bastion in reconstructed Sands of Desolation
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci identifies [[Worlds/Astodan/People/Bane|Bane]] as Bastion’s fellow guardian of the great tree. A12 01:51–01:52.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/The Battle Rages On|The Battle Rages On]] (Session 54):** Appears in [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]'s uncertain Wild Magic vision: falls amid widespread devastation. This is a vision, not a witnessed event or evidence of a status or allegiance change. See [[Campaigns/Sands of Desolation/Mysteries/Weary's Vision of the Tree of Life|Weary's Vision of the Tree of Life]].
+
 ## Additional Details
 
 **Confirmed:** Bastion = Vigor's Arch Elemental (DM Wiley, November 18, 2026, 08:39-08:50).

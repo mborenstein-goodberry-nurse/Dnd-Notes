@@ -23,4 +23,6 @@ tags: []
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] steals a magical ruby and 20 gp, then learns about the focusing stone at Renline. Mason believes the ruby and stone are the same and that Jonks retained it. Do not count two separate acquisitions.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Let us Battle!|Let us Battle!]] (Session 53):** A player references a focusing stone affecting necrotic damage during combat discussion (A13). This corroborates the damage association but not the modifier, wielder, or exact mechanics.
+
 *Source: Session 49 original journal and December 7 player review; not a verified published magic item or complete homebrew stat block.*

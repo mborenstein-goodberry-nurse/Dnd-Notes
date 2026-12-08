@@ -27,7 +27,7 @@ You gain oath spells at the paladin levels listed.
 | Oath of Vengeance Spells |                                       |
 | ------------------------ | ------------------------------------- |
 | Paladin Level            | Spells                                |
-| 3rd                      | [[Bane]], [[Hunter's Mark]]           |
+| 3rd                      | [[The Wanderer's Guide to the Multiverse/Spells/Bane\|Bane]], [[Hunter's Mark]]           |
 | 5th                      | [[Hold Person]], [[Misty Step]]       |
 | 9th                      | [[Haste]], [[Protection from Energy]] |
 | 13th                     | [[Banishment]], [[Dimension Door]]    |

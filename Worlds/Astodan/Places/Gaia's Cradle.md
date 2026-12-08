@@ -8,15 +8,14 @@ campaigns:
 - Sands of Desolation
 locationType: City
 status: Active
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]]'
 parentLocation: '[[Worlds/Astodan/Places/The Bauble|The Bauble]]'
 map: null
 location: null
 mapmarker: Settlement
 aliases: []
 image: null
-summary: Walled elemental city within the Bauble; threatened by Gideon and the Sovereign
-  at Session 52.
+summary: Walled elemental city within the Bauble; siege repelled in Session 56, extent of damage unknown.
 ---
 # Gaia's Cradle
 
@@ -674,6 +673,13 @@ if (results.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** The party arrives with Bastion, learns ancient lore from Narci and witnesses Gideon and the Sovereign preparing to besiege the city.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Let us Battle!|Let us Battle!]] (Session 53):** Defenders hold three objectives: west gate, east gate and northern wall. Approx. 60-foot walls, cannons and barbed difficult terrain protect the city; a rocky, tree-covered mountain lies south. Dryads, elves, elementals and a second adventuring group assist the defense. [[Worlds/Astodan/People/Narci|Narci]] coordinates the gates while the party holds the north.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Battle Rages On|The Battle Rages On]] (Session 54):** Northern assault repelled; the party moves to the east gate, encountering Boiler Drakes, a Hound Battering Ram, fiery Hezrou and Radiant Idols.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Bring Back Bang!|Bring Back Bang!]] (Session 55):** Both gates are breached; defenders converge on the intruders.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** After the party withdraws inside the walls, [[Worlds/Astodan/People/Gideon|Gideon]] and [[Worlds/Astodan/People/The Sovereign|The Sovereign]] emerge from the ground and are defeated. Surviving invaders flee. Extent of damage and repairs unknown.
 
 ## Additional Details
 

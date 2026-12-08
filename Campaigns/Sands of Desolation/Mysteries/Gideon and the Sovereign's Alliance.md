@@ -14,7 +14,7 @@ places:
 - '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
 - '[[Worlds/Astodan/Places/The Bauble|The Bauble]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]]'
 tags: []
 ---
 
@@ -34,7 +34,10 @@ tags: []
 ## What We Know
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]:** The party sees Gideon (identified as an Empyrean) and the Sovereign (a fiend) together outside Gaia’s Cradle, accompanied by celestial and demonic forces. Both bear marks of their earlier encounters with the party.
-- The Bauble suffers a breach and elementals fight invading forces. Their cooperation is directly observed, but how either returned, who commands them, the reason for cooperation and the means of the breach remain unknown. No outcome of the siege is established.
+- The Bauble suffers a breach and elementals fight invading forces. Their cooperation is directly observed, but how either returned, who commands them, the reason for cooperation and the means of the breach remain unknown. The siege outcome is now established, but the reasons for the alliance and the breach remain unresolved.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Let us Battle!|Let us Battle!]]:** The attackers demand the return of something they claim to have safeguarded for millennia; the journal identifies them as the guardians of the orb halves. Their demand does not explain their alliance.
+- **[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]]:** Both guardians are defeated inside [[Worlds/Astodan/Places/Gaia's Cradle|Gaia's Cradle]]; Gideon is killed and surviving invaders flee. The alliance mystery remains unresolved.
 
 ## Discoveries
 

@@ -3,16 +3,15 @@ type: Creature
 subtype: NPC
 date: 04-30-2026
 world: Astodan
-status: Alive
+status: Dead
 attitude: Hostile
 alignment: Lawful Evil
 aliases: []
 tags: []
-summary: Celestial Empyrean formerly guarding the destructive hemisphere; returned with the Sovereign at Gaia’s
-  Cradle.
+summary: Celestial Empyrean formerly guarding the destructive hemisphere; killed by Thornwick at Gaia’s Cradle in Session 56.
 campaigns:
 - Sands of Desolation
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]]'
 location: '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
 home: null
 origin: null
@@ -308,6 +307,10 @@ if (mysteries.length) {
 
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Appears alive outside the city alongside [[Worlds/Astodan/People/The Sovereign|The Sovereign]]. A12 02:04–02:09 confirms his celestial Empyrean identity and persistent chest wound. Earlier presumed death is superseded, not erased.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Let us Battle!|Let us Battle!]] (Session 53):** Remains behind the advancing army with [[Worlds/Astodan/People/The Sovereign|The Sovereign]], bearing earlier injuries. The attackers demand the return of something they claim to have safeguarded for millennia; the journal identifies them as guardians of the orb halves. Motives and means of return remain unknown.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Emerges from the ground inside [[Worlds/Astodan/Places/Gaia's Cradle|Gaia's Cradle]] with [[Worlds/Astodan/People/The Sovereign|The Sovereign]]. [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] kills him, likely using Finger of Death (spell tentatively recalled). His death is recorded in the original journal.
 
 ## Additional Details
 

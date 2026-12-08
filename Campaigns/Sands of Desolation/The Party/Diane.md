@@ -15,7 +15,7 @@ subclass:
 level: 15
 startingLevel: 9
 status: Active
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]]'
 home: '[[Worlds/Astodan/Places/Helm|Helm]]'
 location: '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
 affiliations: []
@@ -401,6 +401,14 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 - **[[Campaigns/Sands of Desolation/Session Journal/Pong Lenis|Pong Lenis]] (Session 51):** Locates the horses nearby, helps arrange repairs and examines [[Campaigns/Sands of Desolation/Other/Pink Resin|Pink Resin]]; touches the affected wood without an immediate observable effect. Purchases a grounding anchor for **2 GP**.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Explains her wish to support [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] in finding his family (see [[Campaigns/Sands of Desolation/Quest Board/Find Weary's Family|Find Weary's Family]]). Helps persuade him to relinquish the cursed coins, recalls the Fox’s earlier interference and asks [[Worlds/Astodan/People/Narci|Narci]] about the delivery obligation to [[Worlds/Astodan/People/Queen Isabel|Queen Isabel]]. Learns the reported history of the engine, greater forces and Fox; witnesses the siege preparations at [[Worlds/Astodan/Places/Gaia's Cradle|Gaia's Cradle]].
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Let us Battle!|Let us Battle!]] (Session 53):** Restrains a siege tower with Entangle.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Battle Rages On|The Battle Rages On]] (Session 54):** Falls during the northern assault and subsequently returns to her feet.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Bring Back Bang!|Bring Back Bang!]] (Session 55):** Dominated by a Radiant Idol; later casts Heal on [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]. No lasting condition confirmed.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Present at the final battle under the established player attendance convention; individual actions unknown.
 
 ## Additional Details
 

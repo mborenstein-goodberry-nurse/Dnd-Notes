@@ -20,7 +20,7 @@ tags: []
 - Three wishes were granted by the Efreeti after Thornwick charmed it with his Stone Rune. A request to restore Arthur failed because his soul was not here; no additional successful wish is recorded.
 - First wish: unable to reverse the distant abduction, the Efreeti instead changed Thornwick's son's heart to accept him as his father. Location, freedom and reunion remain unresolved.
 - Second wish: transported the party and damaged cart outside Renline, scattering several companions.
-- Third wish: promised an item associated with defeating the darkness and leading people; departed leaving an unreadable reddish note. Delivery and identity are unknown.
+- Third wish: promised an item associated with defeating the darkness and leading people; departed leaving an unreadable reddish note. Delivered as the [[Campaigns/Sands of Desolation/Other/Fairy Avenger|Fairy Avenger]] in Session 53.
 
 **Remaining uses:** None; player confirms the bottle was unusable afterward. Whether the mundane container was retained is unknown.
 
@@ -28,5 +28,7 @@ tags: []
 
 - Possible origin in the [[Campaigns/Sands of Desolation/Other/Deck of Many Things|campaign Deck of Many Things]]; DM tentatively recalled a deck origin, but card and timing are unconfirmed.
 - **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] opens the bottle; the Efreeti summons a Fire Elemental and the cart burns. Thornwick obtains the wishes above.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Let us Battle!|Let us Battle!]] (Session 53):** [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] awakens with the [[Campaigns/Sands of Desolation/Other/Fairy Avenger|Fairy Avenger]] replacing the axe he held before; the DM confirms fulfillment of the third wish. Fate of the replaced axe unknown.
 
 *Sources: Batch 14 supplemental clarification; A09 00:00–00:37 and 00:59–01:51; Session 50 player clarification. Published rarity is Very Rare; exact campaign instance otherwise follows observed rulings.*

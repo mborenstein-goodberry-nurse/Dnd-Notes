@@ -19,7 +19,7 @@ aliases:
 ## 1st Level
 | Spell Name                                                           | School          | Casting Time   | Range    | Duration                        | Components |
 | -------------------------------------------------------------------- | --------------- | -------------- | -------- | ------------------------------- | ---------- |
-| [[Bane]]                                                             | _Enchantment_   | 1 Action       | 30 feet  | Concentration, up to 1 minute   | V, S, M    |
+| [[The Wanderer's Guide to the Multiverse/Spells/Bane\|Bane]]                                                             | _Enchantment_   | 1 Action       | 30 feet  | Concentration, up to 1 minute   | V, S, M    |
 | [[Bless]]                                                            | _Enchantment_   | 1 Action       | 30 feet  | Concentration, up to 1 minute   | V, S, M    |
 | [[Ceremony]]                                                         | _Evocation_     | 1 Action _R_   | Touch    | Instantaneous                   | V, S, M    |
 | [[Command]]                                                          | _Enchantment_   | 1 Action       | 60 feet  | 1 round                         | V          |
