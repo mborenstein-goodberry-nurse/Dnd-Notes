@@ -15,7 +15,7 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Unaligned
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Bring Back Bang!|Bring Back Bang!]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]]'
 player: Emily
 race: '[[Human]]'
 class: '[[Paladin]]'
@@ -350,7 +350,9 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Battle Rages On|The Battle Rages On]] (Session 54):** Both [[Campaigns/Sands of Desolation/Other/Soren|Soren]] and [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]] are named during the battle; Damien banishes eleven creatures.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Bring Back Bang!|Bring Back Bang!]] (Session 55):** Soren pours a cauldron’s contents onto two Radiant Idols. Arthur remains dead; later attendance unverified.
+- **[[Campaigns/Sands of Desolation/Session Journal/Bring Back Bang!|Bring Back Bang!]] (Session 55):** Soren pours a cauldron’s contents onto two Radiant Idols. Arthur remains dead.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** The surviving shared-body occupants were likely present at the final battle (DM recollection); controller and individual actions unknown. Arthur remains dead.
 
 ## Additional Details
 

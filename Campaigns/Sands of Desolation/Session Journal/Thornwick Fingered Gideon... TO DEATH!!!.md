@@ -10,7 +10,7 @@ fc-date:
   month: 0
   day: 0
 fc-category: Sessions
-summary: "Gideon and the Sovereign emerge from the ground inside Gaia's Cradle and engage the defenders. Thornwick kills Gideon, the Sovereign is defeated, and the surviving invaders flee."
+summary: "Gideon and the Sovereign emerge from the ground inside Gaia's Cradle and engage the defenders. Thornwick kills Gideon, the Sovereign is killed, and the surviving invaders flee."
 tags: []
 gameDate: Unknown (historical date not verified)
 ---
@@ -34,7 +34,9 @@ gameDate: Unknown (historical date not verified)
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
 > > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]], [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]], [[Campaigns/Sands of Desolation/The Party/Wynn|Wynn]]
+> > > > - [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] / [[Campaigns/Sands of Desolation/Other/Soren|Soren]]
 > > >
 > > > > [!todo|brown no-title no-icon]
 > > > > ### Locations
@@ -53,7 +55,7 @@ gameDate: Unknown (historical date not verified)
 > >
 > > > [!todo|red no-title no-icon]
 > > > ### Conditions
-> > > - Gideon killed; the Sovereign defeated
+> > > - Gideon killed; the Sovereign killed
 > > > - Surviving invading forces flee; siege ends
 >
 > > [!tip|session-scenes]- Detailed scene overview (expand)
@@ -61,7 +63,7 @@ gameDate: Unknown (historical date not verified)
 > > - The party withdraws a short distance behind the walls; Gideon and the Sovereign burst from the ground, beginning a new battle.
 > > ---
 > > **The fall of the guardians**
-> > - Thornwick kills Gideon, likely with Finger of Death. The Sovereign is defeated and surviving invaders flee.
+> > - Thornwick kills Gideon. The Sovereign is also killed and surviving invaders flee.
 >
 > > [!footer]
 > > **Previous Session:** [[Campaigns/Sands of Desolation/Session Journal/Bring Back Bang!|Bring Back Bang!]]
@@ -74,11 +76,11 @@ Following the breaches of both gates, the party retreats a short distance behind
 
 ### The fall of the guardians
 
-[[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] kills Gideon, apparently using **[[The Wanderer's Guide to the Multiverse/Spells/Finger of Death|Finger of Death]]**. The Sovereign is also brought down, although the sequence of the defeats and the Sovereign's finishing blow are not documented. The surviving members of the invading army flee. The siege ends, but the extent of damage to the city's defenses is not established.
+[[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] kills Gideon. The Sovereign is also killed, although the exact methods, sequence and the Sovereign's finishing blow are not documented. The surviving members of the invading army flee. The siege ends, but the extent of damage to the city's defenses is not established.
 
 ## ✧ Questions & Mysteries
 
 - [[Campaigns/Sands of Desolation/Mysteries/Gideon and the Sovereign's Alliance|Gideon and the Sovereign's Alliance]]: Why did the two guardians join forces, and how did they breach the Bauble?
 
 > [!note]- Reconstruction provenance (OOC)
-> Sources: original legacy Session 62 journal (January 9, 2026), player recollection supplied December 8, 2026, and retrospective context from the opening of A16 (legacy Session 63 / canonical Session 57). The player recalls the withdrawal behind the walls, the guardians emerging from the ground and the surviving invaders fleeing. Finger of Death is tentatively supported by the player and the original title, not independently confirmed. The player confirms the Sovereign ultimately died and his remaining hearts were destroyed; A16 directly records destruction of a still-beating heart in Session 57, so the final heart destruction is not backdated. Whether the Sovereign was definitively dead before that action remains unresolved. No later investigation, loot, lore, level-up or party split is imported. The Party card is a minimum reconstruction: the original Party field says “Me” (Diane and Weary under the established attendance convention), and Thornwick explicitly acts. Other attendance and initiative order remain unknown. The player believes acquisitions occurred in Session 57; no lasting gains are established here. Exact finishing blows, sequence and city damage remain undocumented.
+> Sources: original legacy Session 62 journal (January 9, 2026), player recollection supplied December 8, 2026, and retrospective context from the opening of A16 (legacy Session 63 / canonical Session 57). The player recalls the withdrawal behind the walls, the guardians emerging from the ground and the surviving invaders fleeing. Wiley explicitly rules out Finger of Death (Thornwick does not have the spell); the exact method is not remembered. The title and original log remain unchanged. The player confirms the Sovereign ultimately died and his remaining hearts were destroyed; A16 directly records destruction of a still-beating heart in Session 57, so the final heart destruction is not backdated. Wiley confirms that the Sovereign had already died before the final heart was destroyed; the finishing blow remains unknown. No later investigation, loot, lore, level-up or party split is imported. The original Party field says “Me” (Diane and Weary under the established attendance convention), and Thornwick explicitly acts. Wiley recalls that everyone was probably present, specifically Daniel (Jonks); the Party card therefore reconstructs the likely full then-current siege roster. Individual actions and initiative order remain unknown. Wiley recalls no other significant event during the fight itself; post-battle developments remain for Session 57. The player believes acquisitions occurred in Session 57; no lasting gains are established here. Exact finishing blows, sequence and city damage remain undocumented.

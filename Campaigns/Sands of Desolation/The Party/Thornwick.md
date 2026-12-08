@@ -354,7 +354,7 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Battle Rages On|The Battle Rages On]] (Session 54):** Participates in the east-gate initiative.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Kills [[Worlds/Astodan/People/Gideon|Gideon]], likely with Finger of Death; exact spell unconfirmed.
+- **[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Kills [[Worlds/Astodan/People/Gideon|Gideon]], by an undocumented method.
 
 ## Additional Details
 

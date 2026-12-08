@@ -11,7 +11,7 @@ subclass: null
 level: 15
 startingLevel: 11
 status: Active
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Bring Back Bang!|Bring Back Bang!]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]]'
 home: null
 location: '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
 affiliations:
@@ -352,6 +352,8 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/The Battle Rages On|The Battle Rages On]] (Session 54):** Present in the northern and east-gate fighting.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Bring Back Bang!|Bring Back Bang!]] (Session 55):** Uses Dispel Magic on an opponent’s weapons during the gate defense.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Likely present at the final battle (DM recollection); individual actions unknown.
 
 ## Additional Details
 

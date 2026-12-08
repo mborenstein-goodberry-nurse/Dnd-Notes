@@ -673,7 +673,7 @@ if (results.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** [[Worlds/Astodan/People/Bastion|Bastion]] transports the party and cart through the threshold; [[Worlds/Astodan/People/Narci|Narci]] explains the protective space. A subsequent explosion and visible shattering reveal a breach. Complete destruction is not established.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Following the siege of [[Worlds/Astodan/Places/Gaia's Cradle|Gaia's Cradle]] (Sessions 53–56), the attacking guardians are defeated and surviving invaders flee. The condition of the breached protective space is unverified.
+- **[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Following the siege of [[Worlds/Astodan/Places/Gaia's Cradle|Gaia's Cradle]] (Sessions 53–56), the attacking guardians are killed and surviving invaders flee. The condition of the breached protective space is unverified.
 
 ## Additional Details
 

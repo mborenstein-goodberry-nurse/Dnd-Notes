@@ -12,7 +12,7 @@ aliases:
 tags: []
 alignment: Neutral
 attitude: Friendly
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Bring Back Bang!|Bring Back Bang!]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]]'
 player: Zach
 race: '[[The Wanderer''s Guide to the Multiverse/Races/Shadar-Kai|Shadar-Kai]]'
 class: '[[The Wanderer''s Guide to the Multiverse/Classes/Sorcerer/Sorcerer|Sorcerer]]'
@@ -295,7 +295,9 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Battle Rages On|The Battle Rages On]] (Session 54):** Heals [[Campaigns/Sands of Desolation/Other/Soren|Soren]], briefly turns into a rabbit, then participates in the east-gate defense.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Bring Back Bang!|Bring Back Bang!]] (Session 55):** Receives Godrick’s Blessing; source, effects and duration unverified. Player attendance is uncertain, but character involvement is recorded.
+- **[[Campaigns/Sands of Desolation/Session Journal/Bring Back Bang!|Bring Back Bang!]] (Session 55):** Receives Godric’s Blessing; effects and duration unknown to the party. Player attendance is uncertain, but character involvement is recorded.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Likely present at the final battle (DM recollection); individual actions unknown.
 
 ## Additional Details
 

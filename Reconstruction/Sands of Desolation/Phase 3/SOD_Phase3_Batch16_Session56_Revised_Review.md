@@ -30,6 +30,10 @@ Canonical 56; legacy 62; January 9, 2026. The original journal contains one log 
 - Integration: Gideon killed; Sovereign defeated here and ultimately confirmed dead; preserve uncertainty about the precise death checkpoint. Surviving attackers fled. Update siege and alliance mystery only with established outcomes. No later revelations or gains imported. No worldbuilding files modified yet.
 - Formatting follows player-edited Session 53: expanded details, standalone Conditions, collapsed scene overview, full paths, no empty initiative callout. Live Obsidian rendering not verified.
 
+## DM clarification — December 8, 2026 (supersedes earlier assessments)
+
+Wiley confirms the Sovereign was dead before the final heart was destroyed; the finishing blow is not remembered. Wiley explicitly rules out Finger of Death and cannot recall how Thornwick killed Gideon. He recalls nothing else significant during the battle, but significant events immediately afterward. He thinks everyone attended, Daniel included; likely full then-current roster reconstructed, no actions inferred. These answers supersede the earlier tentative spell, death timing and minimum attendance decisions above.
+
 ## Original journal (verbatim)
 
 ---

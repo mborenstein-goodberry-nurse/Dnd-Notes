@@ -106,6 +106,8 @@ Damien's individual goals, affiliations, and further relationships remain unconf
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Battle Rages On|The Battle Rages On]] (Session 54):** Banishes eleven creatures during the east-gate defense. The player believes this was a one-time occurrence; no permanent feature or spell mechanics established.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Shared body likely present at the final battle (DM recollection); individual actions and control unknown.
+
 ## Shared Body
 
 The body and its party mechanics are tracked through [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur's Party note]]. Personal history, agency, and relationships should be attributed to Damien here **only when supported by the evidence**, rather than duplicated automatically from Arthur.

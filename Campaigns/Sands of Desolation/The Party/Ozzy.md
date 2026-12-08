@@ -12,7 +12,7 @@ aliases:
 tags: []
 attitude: Mixed
 alignment: Unaligned
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Battle Rages On|The Battle Rages On]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]]'
 player: Vanessa
 race: '[[The Wanderer''s Guide to the Multiverse/Races/Tiefling|Tiefling]]'
 class: '[[The Wanderer''s Guide to the Multiverse/Classes/Rogue/Rogue|Rogue]]'
@@ -314,6 +314,8 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Asks [[Worlds/Astodan/People/Frank Hardwell|Frank Hardwell]] about custom daggers; declines a favor-based commission for now. Applies burn cream to [[Worlds/Astodan/People/Gork|Gork]] and later removes the cloth after the recommended duration has been exceeded; the effect on his body remains unknown. See [[Campaigns/Sands of Desolation/Quest Board/Restore Gork|Restore Gork]]. Travels with the party into [[Worlds/Astodan/Places/The Bauble|The Bauble]].
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Battle Rages On|The Battle Rages On]] (Session 54):** Destroys a siege tower in the northern assault, then joins the east-gate defense.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Likely present at the final battle (DM recollection); individual actions unknown.
 
 ## Additional Details
 

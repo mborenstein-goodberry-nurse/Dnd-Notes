@@ -679,7 +679,7 @@ if (results.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Bring Back Bang!|Bring Back Bang!]] (Session 55):** Both gates are breached; defenders converge on the intruders.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** After the party withdraws inside the walls, [[Worlds/Astodan/People/Gideon|Gideon]] and [[Worlds/Astodan/People/The Sovereign|The Sovereign]] emerge from the ground and are defeated. Surviving invaders flee. Extent of damage and repairs unknown.
+- **[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** After the party withdraws inside the walls, [[Worlds/Astodan/People/Gideon|Gideon]] and [[Worlds/Astodan/People/The Sovereign|The Sovereign]] emerge from the ground and are killed. Surviving invaders flee. Extent of damage and repairs unknown.
 
 ## Additional Details
 

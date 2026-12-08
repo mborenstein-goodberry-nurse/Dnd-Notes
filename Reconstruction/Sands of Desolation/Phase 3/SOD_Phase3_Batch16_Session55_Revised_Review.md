@@ -28,6 +28,10 @@ Canonical 55; legacy 61; December 19, 2025. Sole assigned source: original journ
 - Wynn: possibly controlled by another player or Zach arrived later; player does not remember which.
 - Title: almost certainly a table joke.
 
+## DM clarification — December 8, 2026 (supersedes earlier assessments)
+
+Wiley corrects Godrick to Godric, says the party has not talked to Wynn about it, and later responds ‘Yes it was’ (apparently to the connection with Godric Griffith, referent not explicit). Effects and duration remain unknown; ask Wynn in character if appropriate. No lasting gain or historical party knowledge inferred.
+
 ## Original journal (verbatim)
 
 ---
