@@ -2,16 +2,16 @@
 type: Session Journal
 date: 04-25-2026
 campaign: Bullets and Broncos
-world: Andrew's World
+world: Ithredell
 sessionNum: 88
 fc-calendar: Bullets and Broncos
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary:
 tags:
+gameDate: "Not set"
+banner: "z_Assets/Bullets and Broncos/Bullets and Broncos.png"
+banner-height: 380
+content-start-position: 380
 ---
 <div class="session-hero">
   <img class="session-hero-frame" src="z_Assets/System/Medieval-Banner.png" alt="">
@@ -19,37 +19,44 @@ tags:
 
 
 ## ✧ Session Notes
-> [!fas-infobox|right no-title] Session Overview
+> [!fas-infobox|full-width no-title session-dashboard] Session Overview
 > ## ✧ Session Overview ✧
-> > [!blank]
-> > |   |   | 
-> > | --- | --- |
-> > | ✦ Session | *Session `=this.sessionNum`* |
-> > | ✦ Date| *`=this.date`* |
-> > | ✦ Game | *`=this.fc-date`* |`*
-> 
-> > *`=this.summary`*
-> 
-> > [!blank]
-> > ### Party 
-> > - Me
+> | ✦ Session | ✦ Date | ✦ In-game date |
+> |:---|:---|:---|
+> | *Session `=this.sessionNum`* | *`=this.date`* | *`=this.gameDate`* |
 >
-> > [!todo|cyan no-title no-icon]
-> > - Gains scene 1
-> > ---
-> > - Gains scene 2
+> *`=this.summary`*
 >
-> > [!todo|brown no-title no-icon]
-> > ## Locations
-> > - Places <span class="new-tag">new</span>
-> 
-> > [!todo|green no-title no-icon] 
-> > ## People 
-> > - Person 
-> 
-> > [!footer] 
-> > ## Previous Session 
-> > [[Campaigns/Bullets and Broncos/Session Journal/Session 0]]
+> > [!note|session-cards no-icon]+ Session details — Party · Locations · People · Gains · Conditions
+> >
+> > > [!grid|col-2]
+> > > > [!todo|cyan no-title no-icon]
+> > > > ### Party
+> > > > -
+> > >
+> > > > [!todo|brown no-title no-icon]
+> > > > ### Locations
+> > > > -
+> >
+> > > [!grid|col-2]
+> > > > [!todo|green no-title no-icon]
+> > > > ### People & Encounters
+> > > > -
+> > >
+> > > > [!todo|purple no-title no-icon]
+> > > > ### Gains
+> > > > -
+> >
+> > > [!todo|red no-title no-icon]
+> > > ### Conditions
+> > > -
+>
+> > [!tip|session-scenes]- Detailed scene overview (expand)
+> > -
+>
+>
+> > [!footer]
+> > **Previous recorded journal:** [[Campaigns/Bullets and Broncos/Session Journal/Session 0]]
 
 ### Log
 The Party will be getting 77 gp worth of silver, also known as 7.5 lbs of raw silver, 7 silver, and 8 cp from the Silver Mines 
@@ -63,7 +70,7 @@ After getting a broad profile of smells from the scrap and brain matter, we foll
 North east goes to a cave and below the old wizard tower... interesting....
 It's our favorite map! Our river map! 
 There is a disturbance in the water, a bubbling in the murky water 
-Oh no, it's 2 [[Catoblepas]] 
+Oh no, it's 2 [[The Wanderer's Guide to the Multiverse/Bestiary/Catoblepas|Catoblepas]] 
 We bully them for a while. Austin Fears them, Theseus and Duane fuck with them 
 >[!note] Watches! 
 >1. Duane 
@@ -74,9 +81,9 @@ We bully them for a while. Austin Fears them, Theseus and Duane fuck with them
 >	- Sees a man moaning in the middle of the night 
 >	- Black Tears 
 >	- He feels pity and lets it inside the hut smh...
->	- It's a creature called [[The Lonely]] 
+>	- It's a creature called [[The Wanderer's Guide to the Multiverse/Bestiary/The Lonely|The Lonely]] 
 
-> [!danger] [[Omnomicon/Gameplay/Initiative|Initiative]]!
+> [!danger] [[The Wanderer's Guide to the Multiverse/Gameplay/Initiative|Initiative]]!
 
 And then we killed it 
 > [!success] Long Rest!
@@ -96,7 +103,7 @@ Duane tries to [[Arcane Eye]] inside, and the dogs see it
 We use it to lure them upstairs, and we [[Wall of Stone]] them upstairs 
 We go downstairs to check stuff out 
 Oops, laboratory with 3 of the things, called [[Bandersnatch|Bandersnatches]] 
-> [!summary] [[Omnomicon/Gameplay/Initiative|Initiative]] 
+> [!summary] [[The Wanderer's Guide to the Multiverse/Gameplay/Initiative|Initiative]] 
 > 1. Bandersnatch 
 > 2. Austin 
 > 3. Duane 
@@ -109,7 +116,7 @@ Resistance to p/b/s, fire, force, radiant, psychic
 Immune to poison, necrotic 
 Condition immune to petrified, poisoned, incapacitated, exhaustion 
 Another wave of them (2 of them)
-> [!summary] [[Omnomicon/Gameplay/Initiative|Initiative]] 
+> [!summary] [[The Wanderer's Guide to the Multiverse/Gameplay/Initiative|Initiative]] 
 > 1. Duane 
 > 2. Austin 
 > 3. Bandersnatch 
@@ -121,3 +128,7 @@ If it moves in a 20 ft straight line it pounces. Make a dc 13 strength save or f
 Master of the Tower is trying to figure out immortality, name is Lim Duul 
 The Monkey is Experiment 2054 
 The Helmet is a Helmet fo Intellect, raising the monkey's intelligence to 19 
+
+## ✧ Questions & Mysteries
+
+<!-- Record unanswered questions raised during play. Link recurring mysteries to dedicated notes; keep theories elsewhere. -->

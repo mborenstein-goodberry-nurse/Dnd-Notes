@@ -2,16 +2,16 @@
 type: Session Journal
 date: 07-04-2026
 campaign: Bullets and Broncos
-world: Andrew's World
+world: Ithredell
 sessionNum: 90
 fc-calendar: Bullets and Broncos
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary:
 tags:
+gameDate: "Not set"
+banner: "z_Assets/Bullets and Broncos/Bullets and Broncos.png"
+banner-height: 380
+content-start-position: 380
 ---
 <div class="session-hero">
   <img class="session-hero-frame" src="z_Assets/System/Medieval-Banner.png" alt="">
@@ -19,37 +19,46 @@ tags:
 
 
 ## ✧ Session Notes
-> [!fas-infobox|right no-title] Session Overview
+> [!fas-infobox|full-width no-title session-dashboard] Session Overview
 > ## ✧ Session Overview ✧
-> > [!blank]
-> > |   |   | 
-> > | --- | --- |
-> > | ✦ Session | *Session `=this.sessionNum`* |
-> > | ✦ Date| *`=this.date`* |
-> > | ✦ Game | *`=this.fc-date`* |`*
-> 
-> > *`=this.summary`*
-> 
-> > [!blank]
-> > ### Party 
-> > - Me
+> | ✦ Session | ✦ Date | ✦ In-game date |
+> |:---|:---|:---|
+> | *Session `=this.sessionNum`* | *`=this.date`* | *`=this.gameDate`* |
 >
-> > [!todo|cyan no-title no-icon]
-> > - Gains scene 1
-> > ---
-> > - Gains scene 2
+> *`=this.summary`*
 >
-> > [!todo|brown no-title no-icon]
-> > ## Locations
-> > - Places <span class="new-tag">new</span>
-> 
-> > [!todo|green no-title no-icon] 
-> > ## People 
-> > - Person 
-> 
-> > [!footer] 
-> > ## Previous Session 
-> > [[Campaigns/Bullets and Broncos/Session Journal/Too Many Jars of Life Essence|Too Many Jars of Life Essence]]
+> > [!note|session-cards no-icon]+ Session details — Party · Locations · People · Gains · Conditions
+> >
+> > > [!grid|col-2]
+> > > > [!todo|cyan no-title no-icon]
+> > > > ### Party
+> > > > -
+> > >
+> > > > [!todo|brown no-title no-icon]
+> > > > ### Locations
+> > > > -
+> >
+> > > [!grid|col-2]
+> > > > [!todo|green no-title no-icon]
+> > > > ### People & Encounters
+> > > > -
+> > >
+> > > > [!todo|purple no-title no-icon]
+> > > > ### Gains
+> > > > -
+> >
+> > > [!todo|red no-title no-icon]
+> > > ### Conditions
+> > > -
+>
+> > [!tip|session-scenes]- Detailed scene overview (expand)
+> > -
+>
+>
+> > [!footer]
+> > **Previous recorded journal:** [[Campaigns/Bullets and Broncos/Session Journal/Too Many Jars of Life Essence|Too Many Jars of Life Essence]]
+
+## Log
 
 ### Recovering in Ayahuasca
 We spend 2 days recovering in Ayahuasca 
@@ -88,3 +97,7 @@ Footsteps coming out of the river to the boat and back into the river, no where 
 There's a pair of jeans floating in the river, that suddenly turn against the river flow towards the last bison staggering through the river 
 We fight a pollution serpent 
 We win, and cross the river 
+
+## ✧ Questions & Mysteries
+
+<!-- Record unanswered questions raised during play. Link recurring mysteries to dedicated notes; keep theories elsewhere. -->

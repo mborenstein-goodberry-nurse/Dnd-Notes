@@ -2,7 +2,7 @@
 type: Session Journal
 date: 11-07-2026
 campaign: Bullets and Broncos
-world: Andrew's World
+world: Ithredell
 sessionNum: 96
 fc-calendar: Bullets and Broncos
 fc-date:
@@ -13,6 +13,9 @@ gameDate: 1895-Eleasis-16
 fc-category: Sessions
 summary:
 tags:
+banner: "z_Assets/Bullets and Broncos/Bullets and Broncos.png"
+banner-height: 380
+content-start-position: 380
 ---
 <div class="session-hero">
   <img class="session-hero-frame" src="z_Assets/System/Medieval-Banner.png" alt="">
@@ -20,35 +23,44 @@ tags:
 
 
 ## ✧ Session Notes
-> [!fas-infobox|right no-title] Session Overview
+> [!fas-infobox|full-width no-title session-dashboard] Session Overview
 > ## ✧ Session Overview ✧
-> > [!blank]
-> > |   |   | 
-> > | --- | --- |
-> > | ✦ Session | *Session `=this.sessionNum`* |
-> > | ✦ Date| *`=this.date`* |
-> > | ✦ Game | *`=this.gameDate`* |
-> 
-> > *`=this.summary`*
-> 
-> > [!blank]
-> > ### Party 
+> | ✦ Session | ✦ Date | ✦ In-game date |
+> |:---|:---|:---|
+> | *Session `=this.sessionNum`* | *`=this.date`* | *`=this.gameDate`* |
+>
+> *`=this.summary`*
+>
+> > [!note|session-cards no-icon]+ Session details — Party · Locations · People · Gains · Conditions
+> >
+> > > [!grid|col-2]
+> > > > [!todo|cyan no-title no-icon]
+> > > > ### Party
+> > > > -
+> > >
+> > > > [!todo|brown no-title no-icon]
+> > > > ### Locations
+> > > > -
+> >
+> > > [!grid|col-2]
+> > > > [!todo|green no-title no-icon]
+> > > > ### People & Encounters
+> > > > -
+> > >
+> > > > [!todo|purple no-title no-icon]
+> > > > ### Gains
+> > > > -
+> >
+> > > [!todo|red no-title no-icon]
+> > > ### Conditions
+> > > -
+>
+> > [!tip|session-scenes]- Detailed scene overview (expand)
 > > -
 >
-> > [!todo|cyan no-title no-icon]
-> > -
 >
-> > [!todo|brown no-title no-icon]
-> > ## Locations
-> > -
-> 
-> > [!todo|green no-title no-icon] 
-> > ## People 
-> > -
-> 
-> > [!footer] 
-> > ## Previous Session 
-> > [[Campaigns/Bullets and Broncos/Session Journal/Backstreet's Back|Backstreet's Back]]
+> > [!footer]
+> > **Previous recorded journal:** [[Campaigns/Bullets and Broncos/Session Journal/Backstreet's Back|Backstreet's Back]]
 
 ## Log
 We continue our journey to the earth cult 
