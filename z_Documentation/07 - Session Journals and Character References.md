@@ -178,21 +178,23 @@ Use the following standard to keep attendance readable and the Party and Locatio
 1. **Group characters by player.** Keep characters controlled by the same player together in a single comma-separated entry when they participate without distinct qualifications. Do not infer attendance or player ownership merely to create a group.
 2. **Separate contextual entries.** Give a character requiring additional explanatory text (such as an uncertain presence, capture or shared-body qualification) a separate bullet. Place these entries below the unqualified participants. If a shared-player group contains a character requiring distinct context, preserve the qualification even if the group must be separated.
 3. **Alphabetize unqualified entries.** Sort the characters within a same-player group alphabetically by displayed name, and sort the unqualified groups and individual entries by their first displayed character name. Contextual entries are exempt from alphabetical ordering.
-4. **Balance against Locations.** Count the bullets in both cards, including contextual and general attendance entries. When Party has more than one additional bullet compared with Locations, merge adjacent unqualified entries using commas until Party has at most one additional bullet, where possible. Prefer merging otherwise ungrouped characters before merging an established same-player group with other entries. Keep same-player characters together and preserve alphabetical sequence; never merge qualified entries merely to meet the target.
+4. **Preserve meaningful groups.** Group same-player characters or established shared-body entries only where the shared context is accurate. Keep unrelated players on separate bullets. Visual balance against Locations is secondary; do not combine unrelated characters just to meet a bullet target.
 5. **Put general attendance qualifications last.** A statement such as `Remaining attendance unverified` belongs on its own final bullet. If attendance is entirely undocumented, use `Not documented` rather than guessing a roster.
 
-The bullet target is a layout guideline, not an evidence requirement. If protected entries alone prevent the target from being met, retain the extra bullets. Wrapped text may still make the Party card taller; do not remove useful information or calculate visual line lengths to force equal height.
+The cards may have unequal heights. Retain separate entries and useful qualifications rather than forcing equal height.
 
 For example, with three Locations bullets and six established participants (Alden and Rowan share a player), an additional qualified participant can be listed as follows:
 
 ```markdown
 - [[Alden]], [[Rowan]]
 - [[Briar]]
-- [[Cora]], [[Dara]], [[Elin]]
+- [[Cora]]
+- [[Dara]]
+- [[Elin]]
 - [[Finn]] (presence unverified)
 ```
 
-This produces four Party bullets, keeps the shared-player pair together, groups adjacent unqualified entries, and places the attendance qualification last. A general attendance note, if needed, follows the qualified character entries. Keep verified wikilinks and short display aliases; the grouping does not alter character records or session metadata.
+This produces six Party bullets, keeps the shared-player pair together, separates unrelated players, and places the attendance qualification last. A general attendance note, if needed, follows the qualified character entries. Keep verified wikilinks and short display aliases; the grouping does not alter character records or session metadata.
 
 ### Editing the callouts without breaking their layout
 
@@ -234,6 +236,8 @@ Record out-of-character observations or speculation separately if useful, such a
 ### Use links where they provide context
 
 Link meaningful mentions of people, locations, organizations, quests, mysteries, artifacts and spells to existing notes. Check that the intended link exists; do not create unnecessary duplicate records just to make every name clickable. Link party members when they first appear in a passage, at significant actions, and when a new mention occurs after more than one intervening paragraph. Avoid linking every repeated occurrence within the same paragraph. These are recommended readability conventions, not query requirements.
+
+Use the emphasis and table-link conventions in [[z_Documentation/13 - Recordkeeping Conventions|Chapter 13]]: bold meaningful terms without a verified note, whole significant mechanical phrases (including verified links), and monetary amounts. Keep these selective and evidence-supported.
 
 When referring to another session, use a specific path with its short journal title as the displayed text if names could be ambiguous:
 

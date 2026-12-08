@@ -273,6 +273,8 @@ EVIDENCE AND KNOWLEDGE
    for missing attendance, transcript ambiguity or a file-maintenance
    question. Closing a review question is not resolving an in-world
    mystery, and resolving a mystery need not answer every review question.
+   Use the handling classifications in Section 4B: Session Questions,
+   Campaign Mysteries, Low Priority, and (historical only) Await Evidence.
 
 SESSION JOURNAL STANDARD
 10. Preserve the generated journal structure and its existing metadata.
@@ -306,9 +308,9 @@ SESSION JOURNAL STANDARD
     characters, not merely the active roster. Group same-player characters,
     alphabetize unqualified entries by displayed name, place separate
     contextual entries at the bottom and general attendance qualifications
-    last. If Party exceeds Locations by more than one bullet, merge adjacent
-    unqualified entries where possible, without breaking same-player groups
-    or obscuring qualifications (Chapter 7). Locations and People &
+    last. Group established shared-body entries where appropriate; never
+    merge unrelated players merely to balance card heights (Chapter 7).
+    Locations and People &
     Encounters contain concise names/links, not biographies. Keep all five
     cards, with Gains and a separate full-width Conditions card. They
     capture meaningful lasting acquisitions or effects; keep
@@ -324,6 +326,10 @@ SESSION JOURNAL STANDARD
     in Party Member Campaign History & Knowledge too; avoid self-links.
     Link relevant people, places, organizations, spells, artifacts,
     quests and mysteries where useful. Do not link to a made-up note.
+    Bold meaningful unlinked terms, complete significant mechanical
+    phrases (including verified links), and monetary amounts. Distinguish
+    DCs from roll totals and scores from modifiers; never invent values.
+    Escape wikilink alias pipes inside Markdown tables and validate columns.
 14. NEW marker format: <span class="new-tag">new</span>. Place it
     immediately after the first meaningful name/wikilink and before
     punctuation. Use it in the relevant dashboard card and first
@@ -370,8 +376,12 @@ WORLDBUILDING STANDARD
 19. Keep quests and mysteries independent: completing a quest need not
     resolve a mystery. Verify status, priorities, first/last discovery
     references and relevant progression from the evidence. Preserve
-    existing numbering and links. Do not mark a mystery resolved unless
-    the actual question has been answered.
+    existing numbering and links. Resolve a mystery when its investigative
+    purpose is fulfilled. Keep coherent related follow-up questions within
+    it when useful; create a distinct successor only when warranted.
+    Create linked quests for actual adopted objectives beyond gaining
+    knowledge, not hypothetical actions. For a paused objective, retain
+    Active and adjust priority/developments within the current schema.
 
 APPROVAL AND OUTPUT
 20. Work in reviewable stages: intake, journal draft/review, approved
@@ -454,6 +464,8 @@ Not every unanswered question belongs in the campaign's Mystery Viewer. The assi
 | Maintenance decision | Does the keeper already have a note under another name? | Worldbuilding review; inspect the vault and ask if necessary. |
 
 For a normal session, a short grouped review is sufficient. The historical route may record these categories in its existing clarification ledger. An administrative question can be closed because the archivist confirms an answer is unavailable or a proposed change is deferred, while the narrative mystery remains open. Conversely, a mystery may be resolved even if the transcript leaves a minor detail of the discovery unclear. Apply the actual Mystery status to the in-world question, not the completeness of the review.
+
+These evidence kinds are distinct from the **supplemental handling classifications**. In live-session processing use Session Questions (ask now), Campaign Mysteries (track through play, no deadline), and Low Priority (surface for archivist discretion). Historical reconstruction adds Await Evidence: review the next available session recap before asking, stop at new gameplay, and record a two-batch escalation deadline for unresolved documentation questions. Review each batch; escalate by the second subsequent batch unless explicitly resolved or reclassified. Preserve timestamped retrospective evidence and knowledge boundaries. When caught up, disposition outstanding Await Evidence entries and retire that historical-only category. See Chapters 15 and 16 for the detailed procedure.
 
 ↑ [[#Chapter 17 — The AI Collaboration Guide|Back to top]]
 
@@ -540,7 +552,9 @@ standard: retain significant dialogue substance, clues, decisions and
 turning points, but do not transcribe every table comment. Do not
 assign speakers, motives, facts or game mechanics that are unsupported.
 Provide a concise clarification list, grouped by scene or subject and
-classified by purpose, with source locators and why each answer matters. Mark non-blocking unknowns.
+classified by purpose and live-session handling (Session Questions, Campaign
+Mysteries, Low Priority), with source locators and why each answer matters.
+Surface low-priority gaps for my decision. Mark non-blocking unknowns.
 Wait for my review. Incorporate corrections only as established by my
 answers; distinguish OOC clarification from in-character knowledge.
 
@@ -638,6 +652,13 @@ sessions chronologically; split the batch if evidence density warrants it.
 
 Keep a decision/clarification ledger with the question, source, response,
 certainty, applicable session, knowledge boundary and affected notes.
+Before the supplemental questionnaire, check the next available recording's
+opening recap only, stopping at new gameplay. Record source/timestamps and
+classify remaining questions per Chapter 16. Track originating batch, reason,
+next review and two-batch deadline for Await Evidence; escalate if still
+unanswered unless explicitly reclassified. Track Campaign Mysteries without
+a deadline and surface Low Priority gaps for my decision. On catching up,
+disposition remaining Await Evidence entries and retire that category.
 Distinguish missing historical evidence from actual in-world mysteries.
 If a later recollection contradicts an earlier mapping, present the change
 and its downstream implications. Preserve earlier raw sources; record
@@ -722,7 +743,10 @@ progression evidence; do not extrapolate missing levels or later fates.
 For NPCs, places and organizations, update the relevant current state and
 append chronological history rather than replacing earlier discoveries.
 For quests and mysteries, evaluate their own completion/resolution
-criteria and maintain the relevant references. Link rules or Bestiary
+criteria and maintain the relevant references. Review investigative
+boundaries and actual actionable objectives separately; retain related
+follow-up questions when coherent, and reassess quest priority/status.
+Link rules or Bestiary
 notes where applicable. Propose missing reference notes separately;
 research or create them only when I authorize the relevant scope. Use
 verified sources and the correct edition, or confirmed campaign rules;
@@ -838,11 +862,15 @@ Deferred items: [list]
    NEW placement, chronological history and knowledge boundaries.
    Confirm that newly approved record targets have been reconciled in
    the affected journals, without broken provisional links or invented
-   introductions. Inspect callout quote depths and code fences where
-   relevant.
+   introductions. Inspect callout quote depths, code fences, table column
+   counts and escaped aliases, and complete mechanical/currency emphasis
+   where relevant. Check newly introduced basename ambiguities against
+   existing references across the supplied vault.
 6. Check quest/mystery status, chronology and linked evidence, party
    metadata/progression and applicable as-of properties against the
-   approved decisions. Report any newly introduced spoiler or unverified
+   approved decisions. Check mystery purpose and linked actionable goals,
+   and review outstanding clarification dispositions/deadlines. Report any
+   newly introduced spoiler or unverified
    assumption. Verify earlier history was not accidentally rewritten.
 7. Report the tests actually performed, exact scoped counts where
    measured, findings by severity, expected manual changes, limitations,

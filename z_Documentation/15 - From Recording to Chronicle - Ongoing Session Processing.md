@@ -375,6 +375,8 @@ After the initial review, resolve significant transcription issues before drafti
 | Later recollection that cannot be confirmed | Label it tentative rather than revising the chronicle as fact |
 | Private or OOC revelation | Exclude from shared character knowledge unless explicitly authorized and appropriate |
 
+For normal ongoing session processing, group supplemental questions into **Session Questions** (material documentation or mechanics questions to ask now), **Campaign Mysteries** (track for discovery through play, with no mandatory escalation), and **Low Priority** (surface the gap to the archivist for a decision about asking). Review available evidence before asking; accept uncertainty. The historical-only Await Evidence category and two-batch deadline in [[z_Documentation/16 - Historical Reconstruction|Chapter 16]] do not apply when future recordings do not yet exist.
+
 The objective is a usable Session Journal, not a polished transcript. Follow [[z_Documentation/07 - Session Journals and Character References|Chapter 7]] for the note's layout, [[z_Documentation/11 - Chronicling a Session|Chapter 11]] for the ordinary writing process, and [[z_Documentation/13 - Recordkeeping Conventions|Chapter 13]] for the writing and linking standards.
 
 A lengthy recording may contain long combat turns, rules discussions and repeated jokes. Preserve their meaningful outcomes and any important details, rather than copying every exchange. A short quote can be appropriate when its precise wording matters, but verify it against the recording first. If the evidence is insufficient to reproduce the exact words, paraphrase and attribute the claim appropriately.
