@@ -7,14 +7,16 @@ attitude: Indifferent
 campaigns:
 - Sands of Desolation
 locationType: Small Town
-status: Unknown
-statusAsOf: null
-parentLocation: null
+status: Active
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
+parentLocation: '[[Worlds/Astodan/Places/Heralds of Draconia|Heralds of Draconia]]'
 map: null
 location: null
-mapmarker: null
+mapmarker: Settlement
 aliases: []
 image: null
+summary: Artisan town on the route toward the Griffin Empire, beside the Woods of
+  Wonder.
 ---
 # Gilbert's Guild Gate
 
@@ -63,6 +65,8 @@ image: null
 
 
 ## Description
+
+An artisan settlement within [[Worlds/Astodan/Places/Heralds of Draconia|Heralds of Draconia]], on the route toward the [[Worlds/Astodan/Places/Griffin Empire|Griffin Empire]]. A statue of Gilbert, described as a large Grung, stands in the town. Its artisans include metalworkers, stonemasons and woodworkers. Local carpenters take wood from the nearby [[Worlds/Astodan/Places/Woods of Wonder|Woods of Wonder]], a practice frowned upon by the forest's dryads. The party encounters [[Worlds/Astodan/People/Zorth|Zorth]] here, visits Frank Hardwell's forge and commissions instrument work at [[Worlds/Astodan/Places/Terry's Tabernacle|Terry's Tabernacle]]. No Mechanical Wonders are observed during the visit.
 
 
 ## Notable Locations
@@ -668,9 +672,9 @@ if (results.length) {
 ## Campaign History & Knowledge
 
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** The party arrives after leaving Renline, visits the artisans and investigates the nearby magical forest before departing.
+
+
 ## Additional Details
 
-
-> [!warning]- ✧ Out-of-Character Knowledge
-> Keep player-only information separate from what the party knows.
-> Link the original OOC source note here when applicable.
+Sources: original legacy Session 58 journal (arrival and statue); A11 00:19–00:23 (blacksmith); A12 00:35–00:38 (forest and town). Existing Small Town classification retained. The exact kingdom and coordinates are not established; the map discussion is ambiguous.

@@ -23,7 +23,7 @@ attunement: false
 
 ## Card Draw Ledger
 
-*Campaign record through Session 49. Recorded means the card name is documented, not necessarily that its standard effect applied. Inferred cards are based on reported outcomes; possible draws are not confirmed.*
+*Campaign record through Session 52. Recorded means the card name is documented, not necessarily that its standard effect applied. Inferred cards are based on reported outcomes; possible draws are not confirmed.*
 
 | Session | Drawer | Card | Evidence | Campaign outcome / follow-up |
 |---|---|---|---|---|
@@ -41,9 +41,11 @@ attunement: false
 | 47 — [[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again\|Zach Dies Again]] | Leora | Skull | Recorded | Avatar of Death summoned; encounter resolved in [[Campaigns/Sands of Desolation/Session Journal/When you mess with the Bean\|Session 48]]. |
 | 47 — [[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again\|Zach Dies Again]] | [[Campaigns/Sands of Desolation/The Party/Thornwick\|Thornwick]] | Talons | Strong inference | Lost magic items; artifact axe displaced (DM-confirmed); Wish-protected belt retained. |
 | 47 — [[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again\|Zach Dies Again]] | [[Campaigns/Sands of Desolation/The Party/Isabelle\|Isabelle]] | Vizier | Strong inference | Granted one question; no use documented through Session 49. |
-| 47 — [[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again\|Zach Dies Again]] | [[Campaigns/Sands of Desolation/The Party/Jonks\|Jonks]] | Sun | Possible | Received [[The Wanderer's Guide to the Multiverse/Treasure/Efreeti Bottle\|Efreeti Bottle]]; Wiley tentatively recalls deck origin, but card and acquisition timing remain unconfirmed. |
+| 47 — [[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again\|Zach Dies Again]] | [[Campaigns/Sands of Desolation/The Party/Jonks\|Jonks]] | Sun | Possible | Received [[The Wanderer's Guide to the Multiverse/Treasure/Efreeti Bottle\|Efreeti Bottle]]; Wiley tentatively recalls deck origin, but card and acquisition timing remain unconfirmed. Session 50 wishes expended; bottle unusable afterward (player-confirmed). |
 
 **Current accounting:** 12 recorded or DM-confirmed named draws, 2 strongly inferred card identities, and 1 possible draw. Four Session 47 participants are now identified (Ozzy, Leora, Thornwick, Isabelle); Jonks is a possible additional draw, with timing unconfirmed. These are historical draws, not cards removed from the deck: the item rules specify that cards other than Fool and Jester reappear. The counterfeit deck is excluded. The additional Avatars in Session 48 are not counted as card draws. Actual effects of Jonks’s earlier cards remain pending Wiley’s notebook.
+
+**Session 50 follow-up:** [[Campaigns/Sands of Desolation/Other/Jonks's Efreeti Bottle|Jonks's Efreeti Bottle]] records the actual wishes and exhausted instance. No new card draw is established; totals remain unchanged.
 
 #### Features/Abilities
 Usually found in a box or pouch, this deck contains a number of cards made of ivory or vellum. Most (75 percent) of these decks have only thirteen cards, but the rest have twenty-two.

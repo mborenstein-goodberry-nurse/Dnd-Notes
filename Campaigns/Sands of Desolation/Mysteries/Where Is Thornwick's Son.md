@@ -12,7 +12,7 @@ people:
 organizations: []
 places: []
 firstSeen: '[[Falatir''s Sacrifice|Session 9]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn that shit]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]]'
 tags: []
 ---
 # [[Where Is Thornwick's Son]]
@@ -41,6 +41,11 @@ tags: []
 
 > [!warning]- Supplemental player recollection (Dalton, December 5, 2026)
 > Dalton clarifies the disturbing statement was during the cave encounter, not Thrax’s conversation. The speaker is unidentified. He recalls, uncertainly, “something about his skin being peeled off or something lol. Or that he was beyond saving.” This is not exact dialogue, confirmation of the son’s fate, or evidence of literal skinning.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** Thornwick asks the Efreeti to undo his son’s abduction. Unable to alter the distant past, it instead changes his son’s heart to accept Thornwick as his father. The wish supplies no location, proof of safety, release from captivity or reunion. See [[Campaigns/Sands of Desolation/Other/Jonks's Efreeti Bottle|Jonks's Efreeti Bottle]].
+
+
+- **Scope:** The knowledge question concerns his location and circumstances. The reunion objective is tracked separately in [[Campaigns/Sands of Desolation/Quest Board/Reunite Thornwick with His Son|Reunite Thornwick with His Son]].
 
 ## Discoveries
 

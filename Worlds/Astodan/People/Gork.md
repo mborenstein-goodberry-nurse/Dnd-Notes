@@ -8,7 +8,7 @@ campaigns:
 status: Unknown
 statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]]'
 attitude: Helpful
-location: '[[Worlds/Astodan/Places/Helm|Helm]]'
+location: '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
 home: null
 origin: null
 affiliations: []
@@ -294,6 +294,10 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Develops madness described as permanent, believing others judge him constantly. Persistence is unverified.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]] (Session 47):** His soul is exchanged to bring [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] back after she draws Void from the [[Campaigns/Sands of Desolation/Other/Deck of Many Things|Deck of Many Things]]. Thornwick damages the party cart in distress; Damien and Soren redirect him. Gork’s fate remains unresolved.
+
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** His body survives the cart fire but is burned; no evidence that his soul has returned.
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Burn cream is applied to his body before the expedition to Gaia’s Cradle. Final effects and soul status remain unknown. Location reflects transport of the body, not evidence that he is alive or conscious.
 
 ## Additional Details
 

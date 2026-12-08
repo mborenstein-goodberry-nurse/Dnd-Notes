@@ -27,10 +27,9 @@ relations:
   certainty: Confirmed (retrospective cosmology)
 - person: '[[Worlds/Astodan/People/Havoc|Havoc]]'
   type: Associated arch-being
-  certainty: High confidence (retrospective)
+  certainty: Corroborated (Session 52; earlier title established by Session 23)
 aliases: []
-summary: One of Astodan's primordial divine figures, known through retrospective lore rather than a Sands party
-  encounter.
+summary: One of the Five Creators, associated with the Archdemon Havoc; Narci reports that Hostility is feeding off the crisis.
 portrait: null
 tags: []
 ---
@@ -68,7 +67,7 @@ tags: []
 
 ## Description
 
-Hostility is an ancient divine figure of Astodan. The being's direct appearance, physical characteristics, and residence have not been established by reconstructed Sands of Desolation Sessions 0-21. Its connection with Havoc is significant retrospective lore, not an identification made during the sword encounter.
+One of the Five Creators, associated with the Archdemon Havoc; Narci reports that Hostility is feeding off the crisis. No direct encounter is established by this account.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -302,14 +301,18 @@ if (mysteries.length) {
 
 No documented personal encounter with Hostility occurs in the reconstructed Sands sessions through Session 21. [[Worlds/Astodan/People/Havoc|Havoc]] and [[Campaigns/Sands of Desolation/Other/Havoc's Sword|Hero's Bane]] appear in the party history, but the divine hierarchy relating them to Hostility was learned outside those sessions.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci reports that Hostility is feeding off the crisis. Weary recognizes the name from his sword; the exchange reinforces the association with [[Worlds/Astodan/People/Havoc|Havoc]] (A12, 01:34:00-01:34:40). No new direct encounter or physical whereabouts established.
+
 ## Additional Details
 
 **Knowledge boundary:** Do not imply that Weary or the party knew the identity of Hostility's arch-being when Hero's Bane was recovered.
 
 **Unresolved:** Name and identity of Hostility's Chosen; Hostility's appearance and relationships to mortals.
 
+**Session 52 knowledge:** Narci describes each of the greater forces as having an associated greater entity and Chosen. The forces cannot ordinarily intervene unless the fabric of existence is severely threatened (A12, 01:32-01:35). The specific earlier-campaign associations and creation chronology below retain their original retrospective provenance.
+
 > [!warning]- ✧ Out-of-Character Knowledge
-> *Retrospective world lore and earlier-campaign testimony. Not established as knowledge of the Sands party through Session 21.*
+> *Retrospective world lore and earlier-campaign testimony. Earlier retrospective evidence; only the specific facts documented in the Session 52 history are now shared in-character knowledge.*
 >
 > **Domain (DM Wiley, 04:14-04:45):** Hostility embodies hostility and related concepts, including violence, war, and murder. Wiley specifically cautioned that this does not automatically mean the god is personally evil; these are concepts rather than a conventional moral alignment. Hostility is male by player correction.
 >

@@ -4,22 +4,23 @@ subtype: NPC
 date: 12-06-2026
 world: Astodan
 campaigns:
-  - Sands of Desolation
+- Sands of Desolation
 status: Alive
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]]"
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
 attitude: Friendly
-location: "[[Worlds/Astodan/Places/Renline|Renline]]"
-home:
-origin:
+location: '[[Worlds/Astodan/Places/Gilbert''s Guild Gate|Gilbert''s Guild Gate]]'
+home: null
+origin: null
 affiliations: []
 relations:
-  - person: "[[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]]"
-    type: Former employee
-    certainty: Confirmed
+- person: '[[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]]'
+  type: Former employee
+  certainty: Confirmed
 aliases:
-  - Zarth
-summary: Legless goblin merchant encountered in several settlements; former employer of Ozzy and seller of a counterfeit Deck of Many Things to Grayson.
-portrait:
+- Zarth
+summary: Legless goblin merchant encountered in several settlements; former employer of Ozzy and seller of a counterfeit
+  Deck of Many Things to Grayson.
+portrait: null
 tags: []
 ---
 
@@ -56,6 +57,8 @@ tags: []
 > **Aliases:** `INPUT[inlineList:aliases]`
 
 ## Description
+
+At Gilbert’s Guild Gate he sells the party supplies and passes five dark-metal coins to Weary despite the party’s objections. He claims a visitor traded ancient knowledge and the coins to him with instructions to distribute them, including one for Ozzy. His knowledge of their curse and motive for passing them on are not established.
 
 Zorth is an elderly-looking, legless goblin merchant who moves using his arms and a wheeled stool. The party first encounters him in [[Worlds/Astodan/Places/Foo Fighters|Foo Fighters]] territory and later meets him in other settlements. He claims an expedition into the [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]] cost him his legs. He sells [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] a deck later revealed to be a nonmagical counterfeit, but whether he knowingly deceived Grayson is unclear.
 
@@ -302,6 +305,9 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36 — possible encounter):** Ozzy visits a shop with a legless goblin, likely Zorth; the original notes do not name the merchant or establish what happens there.
 - **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Legless goblin shopkeeper and [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]]’s former employer. He recognizes her after three years; a memory orb reveals prior thefts, another goblin employee dies, and the orb is destroyed. The mechanics remain unclear.
 - **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** In Renline, Zorth offers [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] a fire [[The Wanderer's Guide to the Multiverse/Treasure/Elemental Gem|Elemental Gem]] in exchange for Ozzy’s whereabouts. Jonks likely does not disclose them; no transfer of the gem is established.
+
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Wynn and Weary inspect the coins at Zorth’s shop (A11 00:00–00:19). Wynn experiences discomfort; Weary receives them and later struggles to relinquish them. Narci identifies their connection to the Fox. Friendly attitude retained from the approved prior checkpoint pending review; the coin incident raises concern but is not proof of deliberate malice.
 
 ## Additional Details
 

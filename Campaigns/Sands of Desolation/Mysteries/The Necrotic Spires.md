@@ -3,17 +3,20 @@ type: Mystery
 date: 11-05-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Unresolved
+status: Partially Answered
 summary: What are the necrotic spires created by Warrick’s failed summoning ritual?
 people:
 - '[[Warrick]]'
 - '[[Wonder]]'
+- '[[Worlds/Astodan/People/Narci|Narci]]'
+- '[[Worlds/Astodan/People/Vigor|Vigor]]'
 organizations: []
 places:
 - '[[Resurgence]]'
 - '[[Worlds/Astodan/Places/The Wastes]]'
+- '[[Worlds/Astodan/Places/The Bauble|The Bauble]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Into the Fiery Butthole|Into the Fiery Butthole]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
 tags: []
 ---
 # [[The Necrotic Spires]]
@@ -44,6 +47,8 @@ tags: []
 
 
 - [[Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood|Touching Kona's Wood]]: Damien observes distant, faintly moving metallic platforms or floating isles near a Necrotic Spire. Their relationship to the spire is not established.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** The party sees a spire infecting the mountainside within [[Worlds/Astodan/Places/The Bauble|The Bauble]]. Narci says the spires appeared roughly a year earlier and that [[Worlds/Astodan/People/Warrick|Warrick]] admitted raising them while attempting to summon an army of demons against the party. She describes him as repentant. Weary recalls witnessing the ritual. Narci suggests the sickness is caused by something attempting to ascend to [[Worlds/Astodan/People/Vigor|Vigor]]’s power. These are her explanations; the entity, full ritual mechanism, soul involved, relationship to older Wastes, and reversibility remain unresolved. The spires are distinct from the ancient war’s devastation.
 
 ## Discoveries
 

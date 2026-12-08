@@ -7,14 +7,15 @@ attitude: Friendly
 campaigns:
 - Sands of Desolation
 locationType: Site/Monument
-status: Unknown
-statusAsOf: null
-parentLocation: null
+status: Active
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
+parentLocation: '[[Worlds/Astodan/Places/The Bauble|The Bauble]]'
 map: null
 location: null
-mapmarker: null
+mapmarker: Landmark
 aliases: []
 image: null
+summary: Primal great tree within the Bauble, connected to trees throughout the world.
 ---
 # Tree of Life
 
@@ -63,6 +64,8 @@ image: null
 
 
 ## Description
+
+A great tree near [[Worlds/Astodan/Places/Gaia's Cradle|Gaia's Cradle]] within [[Worlds/Astodan/Places/The Bauble|The Bauble]]. [[Worlds/Astodan/People/Narci|Narci]] describes it as a primal connection to the world's crust and to trees everywhere, seeding new life and remaining unaffected by disease or death even when other trees die. It has protective magical properties and is guarded by [[Worlds/Astodan/People/Bastion|Bastion]] and Bane. Narci proposes transferring the orb into the tree for safekeeping; an elemental takes the orb for transport, but arrival at the tree is not shown.
 
 
 ## Notable Locations
@@ -668,9 +671,9 @@ if (results.length) {
 ## Campaign History & Knowledge
 
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci explains the great tree’s nature and proposes storing the orb there.
+
+
 ## Additional Details
 
-
-> [!warning]- ✧ Out-of-Character Knowledge
-> Keep player-only information separate from what the party knows.
-> Link the original OOC source note here when applicable.
+Source: A12 01:51–01:53, original journal. The opening player recap in A13 (01:06–01:11) explicitly refers to the Great Tree as the Tree of Life, corroborating the existing note title; a separate formal naming confirmation is unnecessary. The DM scene reorientation (04:00–04:50) confirms the elemental was taking the orb toward the tree, not that it arrived. Parent is the Bauble rather than the city because the tree is nearby and its position within the city walls is not established.

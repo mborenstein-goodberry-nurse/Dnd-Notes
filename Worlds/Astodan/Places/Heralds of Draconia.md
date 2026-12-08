@@ -15,7 +15,8 @@ location: null
 mapmarker: Region/Nature
 aliases: []
 image: null
-summary: Independent kingdom east of Sun Home, predominantly dragonborn, kobolds and lizardfolk; longstanding border tensions.
+summary: Independent kingdom east of Sun Home, predominantly dragonborn, kobolds and lizardfolk; longstanding border
+  tensions.
 ---
 
 # Heralds of Draconia
@@ -65,6 +66,8 @@ summary: Independent kingdom east of Sun Home, predominantly dragonborn, kobolds
 
 
 ## Description
+
+In Session 50 a Renline guard states that esteemed dragonborn and half-dragons should not perform menial work (A09 02:25). Session 51 confirms disguising oneself is a crime already known to the party (A10 00:02). The exact law, penalties and caste ranks remain unknown. The Woods of Wonder and Gilbert’s Guild Gate are within this kingdom, as confirmed by the player in Pass 2.
 
 An independent kingdom to the east, with a population described as predominantly dragonborn, kobolds and lizardfolk. [[Worlds/Astodan/People/Gavin Aceso|Gavin Aceso]] recounts that the [[Worlds/Astodan/Places/Templars of Fate|Templars of Fate]] attacked the kingdom after the dragon attack on [[Worlds/Astodan/Places/Helm|Helm]], contributing to present friction with [[Worlds/Astodan/Places/Sun Home|Sun Home]]. This account does not establish that the Heralds were responsible for the dragon’s attack. The kingdom’s current leadership, precise borders and attitude toward the party are unknown.
 

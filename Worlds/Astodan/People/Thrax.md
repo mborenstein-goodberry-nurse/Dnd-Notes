@@ -32,6 +32,9 @@ relations:
 - person: '[[Worlds/Astodan/People/Drax|Drax]]'
   type: Brother; shared draconic form
   certainty: Brotherhood confirmed in earlier sessions; shared form confirmed retrospectively
+- person: '[[Worlds/Astodan/People/Cerax|Cerax]]'
+  type: Constituent of shared draconic form
+  certainty: Confirmed retrospective; name provisional
 portrait: '[[z_Assets/Sands of Desolation/Thrax (Arcana Unleashed).png]]'
 ---
 
@@ -71,8 +74,9 @@ portrait: '[[z_Assets/Sands of Desolation/Thrax (Arcana Unleashed).png]]'
 
 ## Description
 
-- **Session 7:** Thrax met the companions at the Mechanical Wonders' forge alongside his brother [[Worlds/Astodan/People/Drax|Drax]]. He tested an enhanced [[The Wanderer's Guide to the Multiverse/Treasure/Sun Blade|Sun Blade]] belonging to the founders; the sword **was not given to the party**. The brothers offered assistance in exchange for recovering stolen guild tools and opposing duergar raiders ([[Campaigns/Sands of Desolation/Session Journal/Cave Divers be Like|Session 7]]).
-- The legacy `Hostile` attitude is not supported by this encounter. Thrax was **Friendly** toward the party, though the guild's assistance remained conditional on helping with the duergar raids.
+Thrax is a founder of the [[Worlds/Astodan/Organizations/Mechanical Wonders|Mechanical Wonders]] alongside his brother [[Worlds/Astodan/People/Drax|Drax]]. He is knowledgeable in magical smithing, enchantment and ancient dwarven runecraft. A recurring distinguishing feature is his purple right eye.
+
+Initially cooperative with the party, Thrax later became hostile and barred them from the guild. Retrospective player evidence identifies the brothers as the constituents of the two-headed dragon [[Worlds/Astodan/People/Cerax|Cerax]]; the mechanism and precise in-character discovery date remain unresolved.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -305,6 +309,8 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Cave Divers be Like|Cave Divers be Like]] (Session 7):** Meets the companions at the Mechanical Wonders' forge alongside his brother [[Worlds/Astodan/People/Drax|Drax]]. Tests an enhanced [[The Wanderer's Guide to the Multiverse/Treasure/Sun Blade|Sun Blade]] belonging to the founders; the sword **was not given to the party**. The brothers offer assistance in exchange for recovering stolen guild tools and opposing duergar raiders. Thrax is friendly toward the party at this encounter, although their assistance is conditional. This historical attitude does not supersede his later Hostile status.
+
 
 - **[[Amorphous Dreams|Session 11]]:** In a **private** exchange, he told [[Diane]] that the rose-masked woman was called [[Pleasure]] and attempted to help retrieve Diane's blocked childhood memory. Diane recalled a red-and-black two-headed dragon and [[Gavin Aceso]] rescuing her; this does not establish who sealed the memory or identify the dragon.
 - **[[We Meet the Fox|Session 12]]:** Joined Drax in investigating the theft of five rings, of which three were recovered. The other two remained missing; the culprit was not proved on the supplied recordings.
@@ -320,6 +326,9 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** **OOC player clarification:** [[Worlds/Astodan/People/Drax|Drax]] and Thrax together constitute the twin-headed dragon; exact in-character discovery date is unknown. The purple right eye is a recurring Thrax feature. The dragon is believed to be the one from Diane’s childhood; mechanical age category is unresolved.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Session 46):** The twin-headed dragon deliberately kills the summit leaders and departs with Graves. Identity attribution is retrospective, and the brothers’ precise transformation and corruption are unknown.
+
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci recognizes the two-headed dragon, identified in the original journal as Serrax (now provisionally standardized to [[Worlds/Astodan/People/Cerax|Cerax]] per Wiley); she does not know its intentions. No new sighting. Exact spelling and mechanism of the combined form remain unresolved. A12 01:56.
 
 ## Additional Details
 

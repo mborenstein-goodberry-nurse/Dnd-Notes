@@ -4,21 +4,21 @@ Collect sanitized source dialogue now; integrate only when the historical knowle
 
 | Source | Topics | Earliest relevance | Status |
 |---|---|---|---|
-| [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/Deferred Evidence/2026-12-03 Drax and Thrax - Soul Split.txt|Drax and Thrax — Dec 3]] | Membership conflict; soul-split theory | Membership: Session 40; mechanism: unknown | Thrax historical membership confirmed; theory deferred |
-| [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-01 Arcana Unleashed Clarification.txt|Arcana Unleashed — Dec 1]] | Portraits, Zayn and Graves cybernetics, Soren | Portrait: Session 40; later lore undated | Historical portrait reference integrated; later lore deferred |
-| [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Clarification_Ledger|Batch 12 player clarifications]] | Anuberath, Skeletor, Asriel; Sorcerer Kingdom and Mausoleum | Session 42 notes; later OOC clarification | Kingdom identity and colony connection confirmed; brothers’ precise roles and chamber nature unresolved |
-| [[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (2025-09-12; legacy 48) | Gyles McCreedy; Gork | When this session is reconstructed | Review original journal; likely Giles spelling variant; later developments deferred |
-| [[Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood|Touching Kona's Wood]] (2025-09-19; legacy 49) and [[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (2025-09-26; legacy 50) | Gyles | When each session is reconstructed | Review original journals; do not backdate |
-| [[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]] (2025-10-10; legacy 52) | Dallas McCreedy | When this session is reconstructed | Resolved by Wiley: Dallas is a historical name error for Giles McCreedy; Giles took custody of the contract. Duplicate NPC absent in the actual Batch 14 Final export. |
-| [[Campaigns/Sands of Desolation/Session Journal/The Gay Clicker|The Gay Clicker]] (2026-01-16; legacy 63) | Godric Griffith | When this session is reconstructed | Review original journal; later lore deferred |
-| [[Campaigns/Sands of Desolation/Session Journal/Hit the Ground Running|Hit the Ground Running]] (2026-04-03; legacy 74) | Gork | When this session is reconstructed | Review original journal; later developments deferred |
-| [[Campaigns/Sands of Desolation/Session Journal/Halloween One-Shot|Halloween One-Shot]] and [[Campaigns/Sands of Desolation/Session Journal/Session 84|Session 84]] | Skeletor | When these records are evaluated | Verify chronology and canon before integrating |
+| [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/Deferred Evidence/2026-12-03 Drax and Thrax - Soul Split.txt\|Drax and Thrax — Dec 3]] | Membership conflict; soul-split theory | Membership: Session 40; mechanism: unknown | Thrax historical membership confirmed; theory deferred |
+| [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-01 Arcana Unleashed Clarification.txt\|Arcana Unleashed — Dec 1]] | Portraits, Zayn and Graves cybernetics, Soren | Portrait: Session 40; later lore undated | Historical portrait reference integrated; later lore deferred |
+| [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Clarification_Ledger\|Batch 12 player clarifications]] | Anuberath, Skeletor, Asriel; Sorcerer Kingdom and Mausoleum | Session 42 notes; later OOC clarification | Kingdom identity and colony connection confirmed; brothers’ precise roles and chamber nature unresolved |
+| [[Campaigns/Sands of Desolation/Session Journal/We Forget Consent\|We Forget Consent]] (2025-09-12; legacy 48) | Gyles McCreedy; Gork | When this session is reconstructed | Review original journal; likely Giles spelling variant; later developments deferred |
+| [[Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood\|Touching Kona's Wood]] (2025-09-19; legacy 49) and [[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On\|The Meetings Keep Dragon On]] (2025-09-26; legacy 50) | Gyles | When each session is reconstructed | Review original journals; do not backdate |
+| [[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again\|Zach Dies Again]] (2025-10-10; legacy 52) | Dallas McCreedy | When this session is reconstructed | Resolved by Wiley: Dallas is a historical name error for Giles McCreedy; Giles took custody of the contract. Duplicate NPC absent in the actual Batch 14 Final export. |
+| [[Campaigns/Sands of Desolation/Session Journal/The Gay Clicker\|The Gay Clicker]] (2026-01-16; legacy 63) | Godric Griffith | When this session is reconstructed | Review original journal; later lore deferred |
+| [[Campaigns/Sands of Desolation/Session Journal/Hit the Ground Running\|Hit the Ground Running]] (2026-04-03; legacy 74) | Gork | When this session is reconstructed | Review original journal; later developments deferred |
+| [[Campaigns/Sands of Desolation/Session Journal/Halloween One-Shot\|Halloween One-Shot]] and [[Campaigns/Sands of Desolation/Session Journal/Session 84\|Session 84]] | Skeletor | When these records are evaluated | Verify chronology and canon before integrating |
 
-| [[Emily's Discord Hints 2024.txt|Emily's Discord Hints 2024]] | Source collection; contents not yet classified | Undetermined; assess against relevant session | Deferred — unreviewed for lore integration |
-| [[Emily's Hints 2026 Q2.txt|Emily's Hints 2026 Q2]] | Source collection; contents not yet classified | Undetermined; assess against relevant session | Deferred — unreviewed for lore integration |
-| [[Emily's Hints 2026 Q3|Emily's Hints 2026 Q3]] | Source collection; contents not yet classified | Undetermined; assess against relevant session | Deferred — unreviewed for lore integration |
-| [[Emily's Trio Flashback 2026 Sep to Nov.txt|Emily's Trio Flashback 2026 Sep to Nov]] | Source collection; contents not yet classified | Undetermined; assess against relevant session | Deferred — unreviewed for lore integration |
-| [[Emily's VM 5.12.2026 (transcribed on 03-Dec-2026 18-12-43).txt|Emily's VM 5.12.2026 (transcribed on 03-Dec-2026 18-12-43)]] and [[Emily's VM 5.12.2026 (transcribed on 03-Dec-2026 18-12-43).srt|timestamped SRT]] | Voice message; TXT and SRT are paired formats of one source | Undetermined; assess against relevant session | Deferred — unreviewed for lore integration |
+| [[Emily's Discord Hints 2024.txt\|Emily's Discord Hints 2024]] | Source collection; contents not yet classified | Undetermined; assess against relevant session | Deferred — unreviewed for lore integration |
+| [[Emily's Hints 2026 Q2.txt\|Emily's Hints 2026 Q2]] | Source collection; contents not yet classified | Undetermined; assess against relevant session | Deferred — unreviewed for lore integration |
+| [[Emily's Hints 2026 Q3\|Emily's Hints 2026 Q3]] | Source collection; contents not yet classified | Undetermined; assess against relevant session | Deferred — unreviewed for lore integration |
+| [[Emily's Trio Flashback 2026 Sep to Nov.txt\|Emily's Trio Flashback 2026 Sep to Nov]] | Source collection; contents not yet classified | Undetermined; assess against relevant session | Deferred — unreviewed for lore integration |
+| [[Emily's VM 5.12.2026 (transcribed on 03-Dec-2026 18-12-43).txt\|Emily's VM 5.12.2026 (transcribed on 03-Dec-2026 18-12-43)]] and [[Emily's VM 5.12.2026 (transcribed on 03-Dec-2026 18-12-43).srt\|timestamped SRT]] | Voice message; TXT and SRT are paired formats of one source | Undetermined; assess against relevant session | Deferred — unreviewed for lore integration |
 
 New conversations gathered later can be added with date, source, entities, knowledge boundary and integration status.
 
@@ -53,3 +53,67 @@ New conversations gathered later can be added with date, source, entities, knowl
 - Future quests Find Wynn’s Home and Unite the Griffin Empire remain Undiscovered; no later lore imported.
 
 - **Batch 14 supplemental (December 7):** [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-07 Batch 14 Supplemental Clarifications|December 7 supplemental clarifications]] — Ozzy Void, Giles contract custody and name correction, Thornwick axe artifact, Draconian caste distinction and changeling persecution confirmed; Mirage Thief Rogue confirmed by Emily.
+
+
+## Batch 15 — Pass 1: Cosmology (Session 52 checkpoint)
+
+- **Resolved in-character:** Narci identifies herself as a Chosen; the existing Vigor association is corroborated. Bastion is encountered as an ancient Arch Elemental; the original journal associates him with Vigor. General Chosen and Creator intervention constraints are explained by Narci.
+- **Corroborated:** Hostility/Havoc association; Dread among the older forces; Guile operates in the shadows without an established age rank.
+- **Still deferred:** Guile's reported two Chosen and two arch-beings versus Narci's general singular wording; identity of Purity's arch-being; Intrix's subtype; exact remaining associations and Chosen identities. Do not request spoiler answers merely for completeness.
+- **Private evidence, not resolved:** Soren's patron (A09 02:04-02:13) mentions Havoc, Withengar and Solaris; no confirmed patron identity or relation to Intrix/Iferit. Preserve the knowledge boundary.
+
+## Batch 15 — Pass 2: Geography (Session 52 checkpoint)
+
+- **Integrated:** Gilbert's Guild Gate, Woods of Wonder, The Bauble, Gaia's Cradle, Tree of Life, Terry's Tabernacle, Renline and Drinkie Pad. The Bauble is parented to the forest; the city and tree are sibling locations within it. Player subsequently confirmed that both Gilbert's Guild Gate and Woods of Wonder are within the Heralds of Draconia; parentLocation corrected.
+- **Unresolved:** Designated Bauble manifestation area; formal name of the great tree (subsequently corroborated by A13 recap); unnamed southern branch town; outcome of the siege. No coordinates inferred.
+- **Deferred:** Schlitterfrog and related joke geography; Pong's family origin as transcribed; conflicting Weary's Keep location remains unchanged.
+- **Formatting:** Escaped aliased wikilinks in Markdown table rows; original source references preserved.
+
+## Batch 15 — Pass 3: People & Organizations
+
+- **Resolved:** Gideon and the Sovereign are alive at Session 52; Gideon explicitly identified as an Empyrean and the Sovereign as a fiend. Cause of return and alliance unknown. Bane is a fellow guardian of the great tree. Sylas historically supplied Arcana Unleashed; formal membership not established.
+- **Superseded by December 8 supplemental:** Cerax is Wiley’s provisional spelling for the combined form of Drax and Thrax (original Serrax, A12 Zarax); distinct from Xerac. Alaric is the Red Bishop’s confirmed spelling, but Wiley explicitly rejects identifying him with the rumor source. See the supplemental review below.
+- **Deferred:** Zorth's intent and coin provider identity; Gork’s soul and burn treatment results; exact guise and caste law; Bane subtype; Frank's future involvement.
+- **Geography correction:** Player confirmed the town and forest are in the Heralds of Draconia; earlier unresolved jurisdiction retired.
+
+## Batch 15 — Pass 4: Artifacts & Possessions
+
+- **Resolved:** Efreeti Bottle unusable after three granted wishes; KJ consumed; cart repaired and collected in Session 52; Jingles nose jar found intact and given to Isabelle.
+- **Advanced:** Rejuvenation engine ancient utility purpose and postwar recovery; raw magic feeding and soul risk; last held by Narci’s elemental attendant. Fox coin curse evidence and five-coin removal; extraplanar pink resin actively spreading through wood.
+- **Deferred:** Exact engine mechanics, arrival at tree, coin final custody, precise resin plane and sample delivery, promised weapon and note, Thornwick axe name, focusing stone mechanics, deck origin of bottle, instrument subtype/delivery, Bag of Holding contents, cream effects and final purchase price. No additional deck draw inferred.
+
+## Batch 15 — Pass 5: History & Mysteries
+
+- **Resolved/advanced:** Narci identifies the ancient kingdom and utility purpose of the engine, explicitly denies it was a point of contention in the Equalizer War, and attributes postwar recovery to her mentor’s account. Isabelle’s fragment count is three of four; preserve the Fox’s earlier claim as testimony. Narci’s mentor links Isabelle’s death during peace talks to the kingdom’s fragmentation.
+- **Advanced:** Thornwick’s son’s heart changed, location and safety unknown; Gork’s body treated, soul unresolved; resin extraplanar, exact origin and missing characters’ fates unknown; Narci corroborates Warrick’s recent ritual and suggests an entity seeking Vigor’s power.
+- **New mystery trackers:** [[Campaigns/Sands of Desolation/Mysteries/The Fox's Rise to Power|The Fox's Rise to Power]] and [[Campaigns/Sands of Desolation/Mysteries/Gideon and the Sovereign's Alliance|Gideon and the Sovereign's Alliance]]. Keep separate from earlier token mystery and do not infer a common master.
+- **Still pending:** Cerax final spelling (pending Wiley’s notes), unidentified rumor source (campaign mystery), Fox benefactor, assassination responsibility, return of Gideon and Sovereign, and ultimate siege outcome. Delivery and reunification quests remain Active. Future quests remain Undiscovered.
+- **Pass 6/final integration:** Link new mysteries and item/location/NPC notes from approved journals; correct Falatir fate question link from Concealed Coin to What Became of Falatir. Preserve private Soren encounter and historical knowledge boundaries.
+
+## Batch 15 — Mystery and Quest Scope Review (approved December 8, 2026)
+
+- Mysteries seek knowledge and answer their primary questions. Keep meaningful related questions within the same note when they form one coherent investigation; do not split or close mechanically. Quests track established actions and objectives. Preserve historical evidence and private knowledge.
+- Six identity/original-purpose mysteries resolved; three existing mysteries advanced to Partially Answered. Two focused successor mysteries preserve distinct outstanding investigations: Falatir’s fate and the engine’s capabilities. No new mysteries solely for residual motives of Billy, Amorpha’s visitor or Soren.
+- Four self-directed quests added: Restore Isabelle’s Soul, Reunite Thornwick with His Son, Restore Gork (Side Quest), Find Weary’s Family. No Restore Falatir quest: Isabelle primarily seeks her own soul restoration. Exact formal assignments unknown; no NPC giver inferred.
+- Reunite the Kingdom of Sirvana stays Active with priority 5 (Neutral). Future undiscovered quests unchanged.
+- v3 consideration: independent pursuit status (including On Hold) versus quest importance; no schema change in v2.
+
+## Batch 15 — Pass 6: Party & Progression
+
+- Session 52 A12 confirms party advancement to **Level 15**. Shared-party convention remains in force; Jonks and Thornwick probably absent, last confirmed Renline. Arthur’s individual death and final working level 13 unchanged; only surviving shared-body anchor advances. Kona remains dead, final 14; KJ consumed Session 50.
+- Private Session 50 patron encounter preserved for Soren; Damien’s later recommendation and creation testimony separately attributed. Sprout adoption reported; later reunion unknown. Wynn identifies Fox as banisher, exact circumstances and probable Strength modifier loss unresolved.
+- Personal objectives linked to approved quest notes; no Restore Falatir quest. Journal corrections incorporate new references, the intact nose jar and revised mystery scope. No party split or later evidence imported.
+- Documentation patch for mystery/quest purpose and review workflow will be separate from migration overlays, suitable for Developments and SOD-Migration.
+
+## Batch 15 — Supplemental clarification and recap review (December 8, 2026)
+
+- **Resolved:** Alaric is the confirmed spelling of the Red Bishop; he is not the person associated with the rumors in Session 52. Remove the incorrect in-character attribution. Wiley says no one admitted responsibility; the party does not know the source. His contemporaneous support for the Red Queen is DM-supplied retrospective context, not established party knowledge.
+- **Provisional / Ask Now follow-up already pending:** Cerax is Wiley’s supplied spelling for the combined dragon, pending his own notes check. Rename the reference note and live links; preserve original source spellings. Distinct from Xerac.
+- **Recap corroboration:** A13 (Session 53) opening recap calls the great tree Tree of Life; confirms the elemental was taking the engine toward the tree, not arrival; indicates Sylas’s armorer connection was already known to some party members but new to Wynn. Knowledge attribution reconciled in final audit; Tree of Life title corroborated, remove immediate naming question. Exact earlier knowledge holders remain unverified. Do not import new gameplay.
+- **Await Evidence (Batch 15; review Batch 16; escalate Batch 17 if still unanswered):** Thornwick’s replacement axe and the Efreeti’s promised weapon. Both addressed near the start of A13 new gameplay; defer integration to Batch 16.
+- **Campaign Mystery (no escalation deadline):** remaining arch-being identities and associations; Guile’s reported two Chosen; source of the queen rumors. Preserve investigative boundaries and do not seek spoilers.
+- **Low-Value Gap (surface for player decision):** Pong Lenis’s family origins.
+- **Later-knowledge restriction:** Wiley volunteered a subsequent revelation about the queen. Retain only in restricted reconstruction source; do not import into Session 52 journal, NPC history, quest or mystery resolution before the actual reveal.
+- Source: [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-08 Batch 15 Supplemental Clarifications|December 8 supplemental clarifications]].
+
+**Final export review:** Cerax exists; obsolete Serrax note absent. Two-batch deadline applies to Await Evidence only (Batch 15 origin, Batch 16 review, Batch 17 escalation if still unresolved). Campaign Mysteries have no deadline; Low-Value Gaps are surfaced to the player, not automatically escalated. At transition to live processing, review and explicitly disposition any remaining historical Await Evidence entries. Handbook changes are deferred to a separate patch.

@@ -8,14 +8,15 @@ campaigns:
 - Sands of Desolation
 locationType: Shop
 status: Active
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
 parentLocation: '[[Worlds/Astodan/Places/Renline|Renline]]'
 map: null
 location: null
 mapmarker: null
 aliases: []
 image: null
-summary: Frog-themed tavern in Renline with lily-pad-shaped tables and a Grung server.
+summary: Frog-themed tavern in Renline offering food, lodging, provisions and coach
+  repair services.
 ---
 # Drinkie Pad
 
@@ -66,6 +67,8 @@ summary: Frog-themed tavern in Renline with lily-pad-shaped tables and a Grung s
 ## Description
 
 A frog-themed tavern in [[Worlds/Astodan/Places/Renline|Renline]], with lily-pad-shaped tables. [[Worlds/Astodan/People/Pong Lenis|Pong Lenis]], a yellow Grung with black spots, serves drinks wearing mesh mittens.
+
+[[Worlds/Astodan/People/Pong Lenis|Pong Lenis]] also offers lodging and coach renovations, using a repair shed behind the establishment. The Lenis family provides breakfast before the party departs.
 
 ## Notable Locations
 ```dataviewjs
@@ -671,7 +674,14 @@ if (results.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] and [[Campaigns/Sands of Desolation/The Party/Wynn|Wynn]] visit the tavern and meet Pong Lenis. They learn of [[Worlds/Astodan/People/Cascade|Cascade]], an ancient Dragon Turtle reportedly living in the nearby ocean.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** The party returns to the establishment after the coach fire; Pong assists with information about Weary’s land.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Pong Lenis|Pong Lenis]] (Session 51):** Pong arranges rooms, repairs, furnishings and supplies, and the coach is moved into the repair shed.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** The Lenis family serves breakfast and the party retrieves its restored and upgraded coach.
+
 ## Additional Details
 
 *Spelling follows the original Session 49 journal. No later details imported.*
 
+Sources: A09 closing scene, A10, and the original Session 52 journal. Existing Shop classification retained. No separate repair-shed note is needed at this stage.

@@ -14,18 +14,21 @@ fc-date:
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
-summary: "Bring the two recovered hemispheres to [[Worlds/Astodan/People/Queen Isabel|Queen Isabel]] at [[Worlds/Astodan/Places/Isabel's Castle|Isabel's Castle]] in the [[Worlds/Astodan/Places/Griffin Empire|Griffin Empire]]."
+summary: Bring the two recovered hemispheres to [[Worlds/Astodan/People/Queen Isabel|Queen Isabel]] at [[Worlds/Astodan/Places/Isabel's Castle|Isabel's Castle]] in the [[Worlds/Astodan/Places/Griffin Empire|Griffin Empire]].
 tags: []
 questGiver: '[[Worlds/Astodan/People/Queen Isabel|Queen Isabel]]'
 assigned: null
-people: []
+people:
+- '[[Worlds/Astodan/People/Narci|Narci]]'
 places:
-  - "[[Worlds/Astodan/Places/Isabel's Castle|Isabel's Castle]]"
-  - '[[Worlds/Astodan/Places/Griffin Empire|Griffin Empire]]'
-  - '[[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]'
+- '[[Worlds/Astodan/Places/Isabel''s Castle|Isabel''s Castle]]'
+- '[[Worlds/Astodan/Places/Griffin Empire|Griffin Empire]]'
+- '[[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]'
+- '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
 organizations: []
 mysteries:
-  - '[[Campaigns/Sands of Desolation/Mysteries/The Hemisphere of Gideon|The Hemisphere of Gideon]]'
+- '[[Campaigns/Sands of Desolation/Mysteries/The Hemisphere of Gideon|The Hemisphere of Gideon]]'
+- '[[Campaigns/Sands of Desolation/Mysteries/The Rejuvenation Engine''s Potential|The Rejuvenation Engine''s Potential]]'
 ---
 ### [[Deliver the Hemispheres to Queen Isabel]]
 
@@ -72,6 +75,8 @@ The new objective is to **bring the recovered hemispheres back to Queen Isabel a
 - **[[Campaigns/Sands of Desolation/Session Journal/Sovereign Fight Part 2|Sovereign Fight Part 2]] (Session 26):** The life-associated hemisphere is recovered after the Sovereign's defeat; both halves are in party custody.
 - **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27):** The company escapes with the hemispheres **still separate** after an unsuccessful, dangerous attempt by Jonks to join them.
 - **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** The hemispheres are now joined. Who assembled them, the permanence of the joining, and their power remain unconfirmed. The party **has not returned them to Queen Isabel** by the end of Session 28.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci says she has communicated with Queen Isabel and that a group is traveling toward Gaia’s Cradle. The joined [[Campaigns/Sands of Desolation/Other/Rejuvenation Engine|Rejuvenation Engine]] is transferred to an elemental attendant for intended safekeeping at the Tree of Life. The delivery to the queen is not completed, and no release from the original assignment is established. Keep Active.
 
 #### Rewards
 

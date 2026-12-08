@@ -12,12 +12,12 @@ class:
 subclass:
 - '[[Life Domain]]'
 - '[[Circle of Stars]]'
-level: 14
+level: 15
 startingLevel: 9
 status: Active
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
 home: '[[Worlds/Astodan/Places/Helm|Helm]]'
-location: '[[Worlds/Astodan/Places/Renline|Renline]]'
+location: '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
 affiliations: []
 relations:
 - person: '[[Weary]]'
@@ -395,6 +395,12 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 - **[[Campaigns/Sands of Desolation/Session Journal/When you mess with the Bean|When you mess with the Bean]] (Session 48):** Returns to active participation at Helm during the Avatar of Death encounter.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** Visits [[Worlds/Astodan/Places/Drinkie Pad|Drinkie Pad]] with [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] and [[Campaigns/Sands of Desolation/The Party/Wynn|Wynn Vozen]]; meets [[Worlds/Astodan/People/Pong Lenis|Pong Lenis]] and hears of [[Worlds/Astodan/People/Cascade|Cascade]].
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** Frees Dawn and Dusk from the burning [[Campaigns/Sands of Desolation/Other/Aceso Aid|Aceso Aid]], extinguishes the interior, heals companions and confronts [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] and [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] about the damage and the wishes.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Pong Lenis|Pong Lenis]] (Session 51):** Locates the horses nearby, helps arrange repairs and examines [[Campaigns/Sands of Desolation/Other/Pink Resin|Pink Resin]]; touches the affected wood without an immediate observable effect. Purchases a grounding anchor for **2 GP**.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Explains her wish to support [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] in finding his family (see [[Campaigns/Sands of Desolation/Quest Board/Find Weary's Family|Find Weary's Family]]). Helps persuade him to relinquish the cursed coins, recalls the Fox’s earlier interference and asks [[Worlds/Astodan/People/Narci|Narci]] about the delivery obligation to [[Worlds/Astodan/People/Queen Isabel|Queen Isabel]]. Learns the reported history of the engine, greater forces and Fox; witnesses the siege preparations at [[Worlds/Astodan/Places/Gaia's Cradle|Gaia's Cradle]].
 
 ## Additional Details
 

@@ -4,7 +4,8 @@ subtype: NPC
 date: 04-21-2026
 world: Astodan
 status: Alive
-summary: Pirate King of New Phyrexia; reportedly raised Damien, extracted and killed Arthur in Session 46, and departed with the twin-headed dragon.
+summary: Pirate King of New Phyrexia; reportedly raised Damien, extracted and killed Arthur in Session 46, and departed
+  with the twin-headed dragon.
 attitude: Hostile
 alignment: Unaligned
 aliases:
@@ -314,6 +315,9 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** Attends the summit physically while concealing himself among the crowd; privately beckons Damien.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Session 46):** Demands his son back, calls Arthur something resembling a virus, and shoots off the shared body’s leg and extracts Arthur with a device driven into its chest, killing Arthur as an individual. Temporarily paralyzed at an uncertain point, he departs with the twin-headed dragon. Last observed at Helm; destination unknown.
+
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci recognizes the Pirate King’s name as Graves Hellborne when asked about him and the two-headed dragon (A12 01:56–01:57). She offers no confirmed motive or whereabouts.
 
 ## Additional Details
 

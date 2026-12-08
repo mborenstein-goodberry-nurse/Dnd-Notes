@@ -11,12 +11,12 @@ aliases:
 tags: []
 attitude: Friendly
 alignment: Neutral Good
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]]'
 player: Daniel
 race: '[[The Wanderer''s Guide to the Multiverse/Races/Kobold|Kobold]]'
 class: '[[Wizard]]'
 subclass: '[[School of Necromancy]]'
-level: 14
+level: 15
 startingLevel: 12
 home: null
 location: '[[Worlds/Astodan/Places/Renline|Renline]]'
@@ -317,6 +317,8 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/When you mess with the Bean|When you mess with the Bean]] (Session 48):** Summons an efreeti from the bottle to aid the party against the Avatars of Death; wishes and remaining uses unknown.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** Investigates [[Worlds/Astodan/People/Windell|Windell]] and a silver Dragonborn gathering intelligence on the Templars of Fate. Steals a magical ruby and 20 gp; retains a [[Campaigns/Sands of Desolation/Other/Necrotic Focusing Stone|necrotic focusing stone]] (probably the ruby). [[Worlds/Astodan/People/Zorth|Zorth]] offers a Fire Elemental Gem for [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]]’s whereabouts; disclosure unlikely and transfer unconfirmed. JJ and JK remain in the cart at Yomen’s Rest.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** Releases the Efreeti from [[Campaigns/Sands of Desolation/Other/Jonks's Efreeti Bottle|Jonks's Efreeti Bottle]], attempts to weaponize the engine using JJ and KJ, and casts Fireball in the coach. KJ is consumed and the reanimated Dragonborn is killed by defenders. Jonks is wanted by Renline authorities and evades detection by removing his mask; disguises JJ to help transport the cart. The bottle is expended after Thornwick’s wishes. Player recalls likely absence in Sessions 51–52; no individual subsequent location verified.
 
 ## Additional Details
 

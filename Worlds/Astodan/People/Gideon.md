@@ -3,24 +3,28 @@ type: Creature
 subtype: NPC
 date: 04-30-2026
 world: Astodan
-status: Presumed Dead
+status: Alive
 attitude: Hostile
 alignment: Lawful Evil
 aliases: []
 tags: []
-summary: Gideon the Judge, a corrupted celestial guarding a hemisphere in his chest.
+summary: Celestial Empyrean formerly guarding the destructive hemisphere; returned with the Sovereign at Gaia’s
+  Cradle.
 campaigns:
-  - Sands of Desolation
-statusAsOf: "[[Battle for the Bulge]]"
-location: "[[Tower of Icarus]]"
-home:
-origin:
+- Sands of Desolation
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
+location: '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
+home: null
+origin: null
 affiliations: []
 relations:
-- person: "[[Worlds/Astodan/People/Wonder|Wonder]]"
-  type: "Named as patron by Wonder; attempted to restore her body"
-  certainty: "Wonder testimony (Session 27); not independently corroborated"
-portrait:
+- person: '[[Worlds/Astodan/People/Wonder|Wonder]]'
+  type: Named as patron by Wonder; attempted to restore her body
+  certainty: Wonder testimony (Session 27); not independently corroborated
+- person: '[[Worlds/Astodan/People/The Sovereign|The Sovereign]]'
+  type: Observed cooperating in siege; motives unknown
+  certainty: Confirmed (Session 52)
+portrait: null
 ---
 # Gideon
 
@@ -56,9 +60,11 @@ portrait:
 
 ## Description
 
+Gideon returns alive in Session 52. Wiley explicitly identifies him as an **Empyrean** and celestial. He stands alongside [[Worlds/Astodan/People/The Sovereign|The Sovereign]] beyond the walls of [[Worlds/Astodan/Places/Gaia's Cradle|Gaia's Cradle]] with angelic and demonic forces. His chest retains a healed-over wound and cracks; how he returned and why they cooperate are unknown.
 
 
-**Gideon the Judge** occupied an ivory throne in the central chamber of the [[Tower of Icarus|Tower of Icarus]]. The original Session 5 journal portrays him as a massive, once-radiant celestial figure wreathed in purple necrotic energy, with a mysterious **hemisphere embedded in his chest**. He condemned the intruding party and fought them. In the battle's final stretch, [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] passed a Strength check and physically tore the hemisphere from his chest (player-confirmed retrospective recollection; combat audio not preserved). The Session 6 recording begins with Gideon absent and the artifact recovered. His exact creature type was not confirmed; the original table compared him to an Empyrean. His epithet, *the Judge*, does not on its own establish who appointed him or his authority over the captive celestials.
+
+**Gideon the Judge** occupied an ivory throne in the central chamber of the [[Tower of Icarus|Tower of Icarus]]. The original Session 5 journal portrays him as a massive, once-radiant celestial figure wreathed in purple necrotic energy, with a mysterious **hemisphere embedded in his chest**. He condemned the intruding party and fought them. In the battle's final stretch, [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] passed a Strength check and physically tore the hemisphere from his chest (player-confirmed retrospective recollection; combat audio not preserved). The Session 6 recording begins with Gideon absent and the artifact recovered. His creature type was not confirmed at that earlier encounter; Wiley explicitly identifies him as an Empyrean in Session 52. His epithet, *the Judge*, does not on its own establish who appointed him or his authority over the captive celestials.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -294,11 +300,14 @@ if (mysteries.length) {
 
 
 - **Session 5 — [[Campaigns/Sands of Desolation/Session Journal/Battle for the Bulge|Battle for the Bulge]]:** The party reached Gideon's chamber after encountering two imprisoned [[The Wanderer's Guide to the Multiverse/Bestiary/Radiant Idol|Radiant Idols]] and a [[Campaigns/Sands of Desolation/Mysteries/The Golden Eye of Icarus|golden eye]] visible only to Diane. Gideon condemned the party and fought them, apparently protecting the hemisphere in his chest. The written journal records **AC 22** and **magic resistance**; the missing combat recording cannot independently verify those values. Thornwick's player later confirmed that he succeeded on a Strength check and tore the hemisphere free during the final stretch of this fight.
-- **Session 6 — [[Campaigns/Sands of Desolation/Session Journal/A Second Session has Hit the Towers|A Second Session has Hit the Towers]] (aftermath only):** Recording B09 starts after the fight, with Gideon absent, the hemisphere recovered, and the surrounding land beginning to regenerate. Gideon does **not** reappear in this session. The status **Dead** is retained from the legacy note, but the supplied audio does not independently establish his final fate or the exact mechanism of death.
+- **Session 6 — [[Campaigns/Sands of Desolation/Session Journal/A Second Session has Hit the Towers|A Second Session has Hit the Towers]] (aftermath only):** Recording B09 starts after the fight, with Gideon absent, the hemisphere recovered, and the surrounding land beginning to regenerate. Gideon does **not** reappear in this session. The legacy note marked him Dead; the supplied audio does not independently establish his fate at that historical checkpoint. Session 52 confirms his return.
 
 **Related open questions:** [[Campaigns/Sands of Desolation/Mysteries/The Hemisphere of Gideon|What is the hemisphere?]] Why were the idols imprisoned, and what authority did Gideon possess? Diane's [[Campaigns/Sands of Desolation/Mysteries/The Golden Eye of Icarus|golden-eye mystery]] has a separate [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Gideons Golden Eye Theory|player theory]] implicating Gideon, but the link is **unconfirmed**, not established lore.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27 — testimony, not physical appearance):** [[Worlds/Astodan/People/Wonder|Wonder]] names Gideon as her patron and says he helped attempt to restore her body. Gideon does not appear and his **Presumed Dead** status remains unchanged.
+- **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27 — testimony, not physical appearance):** [[Worlds/Astodan/People/Wonder|Wonder]] names Gideon as her patron and says he helped attempt to restore her body. Gideon does not appear and his **Presumed Dead** status remained unchanged at that checkpoint.
+
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Appears alive outside the city alongside [[Worlds/Astodan/People/The Sovereign|The Sovereign]]. A12 02:04–02:09 confirms his celestial Empyrean identity and persistent chest wound. Earlier presumed death is superseded, not erased.
 
 ## Additional Details
 

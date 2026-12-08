@@ -11,12 +11,12 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Chaotic Good
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]]'
 player: Dalton
 race: '[[Fairy]]'
 class: '[[Fighter]]'
 subclass: null
-level: 14
+level: 15
 startingLevel: 9
 home: '[[Feywild]]'
 location: '[[Worlds/Astodan/Places/Renline|Renline]]'
@@ -347,6 +347,8 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/When you mess with the Bean|When you mess with the Bean]] (Session 48):** Attendance tentatively recalled; no specific combat action recovered.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** Sharpens an axe at [[Worlds/Astodan/Places/Renline|Renline]]; its relationship to the displaced artifact is unknown.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** Charms the Efreeti with his Stone Rune. Three wishes change his son’s heart, transport the party and cart outside Renline, and secure a promised item against the darkness. The request to restore Arthur fails; the reddish note and promised weapon remain unresolved. See [[Campaigns/Sands of Desolation/Quest Board/Reunite Thornwick with His Son|Reunite Thornwick with His Son]] and [[Campaigns/Sands of Desolation/Mysteries/Where Is Thornwick's Son|Where Is Thornwick's Son]]. Player recalls likely absence in Sessions 51–52; location after Renline unconfirmed.
 
 ## Additional Details
 

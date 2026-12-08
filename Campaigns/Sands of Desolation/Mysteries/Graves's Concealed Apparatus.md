@@ -3,7 +3,7 @@ type: Mystery
 date: 11-16-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Unresolved
+status: Partially Answered
 summary: "Why does Graves Hellborne need his concealed life-support apparatus, and does it have other functions?"
 people:
   - "[[Worlds/Astodan/People/Graves Hellborne]]"
@@ -34,6 +34,9 @@ tags: []
 - During Weary’s private [[Campaigns/Sands of Desolation/Session Journal/A Nice Chat with the Pirate King|A Nice Chat with the Pirate King]] conversation, temporary Truesight revealed machinery hidden by Graves’s appearance. Weary could **clearly recognize life support** as one of its functions.
 - Graves **did not verbally confirm** its nature or purpose. The cause of his dependence, its concealment, and any **additional abilities or benefits** remain unknown.
 - The fact of life-support equipment should not be promoted to a party-wide revelation unless Weary later shares it.
+
+
+- **Scope:** Weary privately recognized life support as one function. This is a partial answer; why Graves requires it and any other functions remain unknown.
 
 ## Discoveries
 
@@ -174,4 +177,3 @@ if (!hasAssociations) {
 ## Related Notes
 
 - **[[Campaigns/Sands of Desolation/Session Journal/A Nice Chat with the Pirate King|A Nice Chat with the Pirate King]]:** First recognized by Weary. Compare [[Worlds/Astodan/People/Graves Hellborne]] and [[Campaigns/Sands of Desolation/The Party/Weary|Weary]].
-

@@ -24,10 +24,12 @@ A catastrophic spell ultimately destroyed the empire, reducing its heartland to 
 
 ## Later events and artifacts
 - In [[Campaigns/Sands of Desolation/Session Journal/Cave Divers be Like|Session 7]], Drax tentatively dated [[Campaigns/Sands of Desolation/Mysteries/The Hemisphere of Gideon|Gideon's hemisphere]] to the Equalizer era.
-- In [[Campaigns/Sands of Desolation/Session Journal/Amorphous Dreams|Session 11]], Drax identified it as one half of a rejuvenation engine. **There is no evidence yet that the engine was created for, or used in, the Equalizer War.**
+- In [[Campaigns/Sands of Desolation/Session Journal/Amorphous Dreams|Session 11]], Drax identified it as one half of a rejuvenation engine. Its wartime role was not established at that point.
 - The more recent ritual associated with [[Worlds/Astodan/People/Warrick|Warrick]] and the necrotic spires described in [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] is a **separate, later event**. It should not be confused with the original devastation of the ancient empire.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]]:** An ancient Abyssal inscription in Cinderfang's old lair mentioned the Sovereign and the **Equalizer War**. The text was fragmentary and **does not prove** the Sovereign participated in the war, or that the rejuvenation engine originated during it.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** [[Worlds/Astodan/People/Narci|Narci]] identifies the ancient kingdom now represented by [[Worlds/Astodan/Places/The Wastes|The Wastes]] as the creator of the [[Campaigns/Sands of Desolation/Other/Rejuvenation Engine|Rejuvenation Engine]], intended to fuel its utilities. She explicitly says it was not a point of contention during the war. Her mentor told her that it was recovered by expeditions into the Wastes **after** the war. Exact manufacturing location, date, reason for division and any wartime use remain unknown. This is later in-character testimony, not a replacement for the original briefing.
 
 ## Source provenance and knowledge boundaries
 > [!warning]- Historical briefing, revisions, and in-character knowledge
@@ -40,7 +42,7 @@ A catastrophic spell ultimately destroyed the empire, reducing its heartland to 
 ## Open historical questions
 - Who cast the cataclysmic spell, and what were its intended effects?
 - What were the identities and fates of the three Scorpinox emperors?
-- Was the rejuvenation engine created by the empire, its rivals, or someone else?
+- Where exactly was the rejuvenation engine manufactured, and why was it divided after its creation?
 - How did the City of Brass acquire the name City of Rust, and when was the ancient name rediscovered?
 - Has Wiley subsequently revised any of this early setting account?
 

@@ -16,6 +16,9 @@ relations:
 - person: '[[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]]'
   type: Shares physical body
   certainty: Confirmed
+- person: '[[Worlds/Astodan/People/Sprout|Sprout]]'
+  type: Adopted companion
+  certainty: Soren testimony (Session 50)
 tags: []
 ---
 
@@ -32,7 +35,9 @@ Soren's first **significant identified involvement** in the reconstructed campai
 
 ## Description & Personality
 
-The source material available through Session 17 does not establish a reliable, independent description of Soren's usual appearance, manner, or personality. Do not equate the appearance of the attacker described in the party's vision with Soren's permanent appearance without confirmation.
+Soren is a paladin and a distinct individual who inhabits the same shapeshifting body as [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]], formerly shared with [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]]. His usual individual appearance is not securely established. The shared body currently has a prosthetic leg; the scarred, red-haired, red-eyed fighter seen in the vision of the devastated settlement is not confirmed to represent his usual form.
+
+Soren has a **direct, irreverent, and forceful** manner. He is willing to resort to extreme violence, and his confession regarding the devastated Outskirts settlement demonstrates the severity of which he is capable. Yet he also displays attachment and concern for others: he has aided companions in danger and regards [[Worlds/Astodan/People/Sprout|Sprout]] as his adopted child following Arthur's death. His fierce attachment to those he cares about exists alongside his capacity for destructive behavior. The full nature of his personal allegiances and motivations remains incompletely understood by the party.
 
 ## Background & History
 
@@ -109,6 +114,12 @@ Arthur's [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Party Member no
 - **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Shared-body presence supported by player recollection; control of individual scenes not established.
 
 Arthur is individually dead as of Session 46; the shared-body anchor remains active for surviving occupants.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** Helps dislodge the engine from the burning coach, then leaves with [[Worlds/Astodan/People/Sprout|Sprout]], whom he says he adopted after Arthur’s death. **Private encounter:** his unnamed patron calls him a child of change, warns of a force approaching along Dragon Pass and directs him via Guildscape toward [[Worlds/Astodan/Places/Woods of Wonder|Woods of Wonder]]. Mentions Havoc, Withengar (transcription matches existing name) and Solaris (unverified). Soren seeks Arthur’s return and the Pirate King’s death. The patron asks him not to reveal the source of the information; party does not know its identity.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Pong Lenis|Pong Lenis]] (Session 51):** Probably the companion hunting near the forest (player recollection); speaker attribution uncertain. No connection established between the observed ordinary fox and the Fox entity.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Surviving shared-body roster advances with the party; Damien is the identified speaker in the discussion with Narci. Do not attribute all shared-body actions or knowledge to Soren independently.
 
 ## Additional Details
 > [!warning]- ✧ Session 21 possible appearance — unconfirmed

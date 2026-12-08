@@ -34,9 +34,9 @@ Damien is a **distinct person** who shares a single physical body with [[Campaig
 
 ## Description & Personality
 
-Damien briefly appeared and introduced himself during Session 12, but the surviving material does not establish a dependable full description or distinct personality profile **as of Session 15**.
+Damien is a paladin and a distinct individual who inhabits the same shapeshifting body as [[Campaigns/Sands of Desolation/Other/Soren|Soren]], formerly shared with [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]]. He has a recognizable form of his own, though its precise features remain poorly documented. A dark-haired, intimidating appearance has tentatively been associated with him, but that identification is unconfirmed. The shared body currently has a prosthetic leg.
 
-The original [[Blueberry Weary|Session 14]] journal describes Arthur as dark and frightening, and notably friendly with [[Graves Hellborne]]; its author wondered whether this was Damien's form. A later recap describes Arthur as dark-haired. **This identification is not confirmed.**
+Damien tends to be **resourceful, observant, and guarded**. He is willing to scout dangerous areas, infiltrate hostile locations, and assist companions in difficult circumstances. He can also be selective about the information he shares, particularly regarding his past and his connections to [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]. His accounts of enslavement and his creation by [[Worlds/Astodan/People/Sylas|Sylas]] reveal a troubled personal history. His support for [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] demonstrates a willingness to draw upon that history to help her cause, though the full extent of his motives is not common party knowledge.
 
 ## Background & History
 
@@ -101,6 +101,8 @@ Damien's individual goals, affiliations, and further relationships remain unconf
 - **[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]] (Session 47):** The surviving shared-body occupants persuade Thornwick to redirect his destructive outburst toward a building. A replacement peg leg is seared onto the stump; provider unknown. Arthur remains dead.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/When you mess with the Bean|When you mess with the Bean]] (Session 48):** Shared-body combat presence is supported by initiative and player recollection; independent actions not recovered.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Suggests [[Worlds/Astodan/Places/Woods of Wonder|Woods of Wonder]] as the party’s destination without disclosing the reason. Tells [[Worlds/Astodan/People/Narci|Narci]] that [[Worlds/Astodan/People/Sylas|Sylas]] made him after learning of Sylas’s historical association with [[Worlds/Astodan/Organizations/Arcana Unleashed|Arcana Unleashed]]. The details of his creation remain unresolved.
 
 ## Shared Body
 

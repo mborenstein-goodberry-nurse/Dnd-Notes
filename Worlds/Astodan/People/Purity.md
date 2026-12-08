@@ -26,8 +26,7 @@ relations:
   type: Fellow Creator
   certainty: Confirmed (retrospective cosmology)
 aliases: []
-summary: A primordial Astodan divinity from retrospective cosmology; current party knowledge and direct contact
-  are unestablished.
+summary: One of the Five Creators; Narci reports that Purity is working to address the current crisis.
 portrait: null
 tags: []
 ---
@@ -65,7 +64,7 @@ tags: []
 
 ## Description
 
-Purity is one of Astodan's five primordial divine figures. Through Session 21, the Sands party has no verified direct encounter with Purity. Specifics about the god's appearance, conceptual domain, and servants belong to retrospective accounts and are separated below.
+One of the Five Creators; Narci reports that Purity is working to address the current crisis. No direct encounter is established by this account.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -299,14 +298,18 @@ if (mysteries.length) {
 
 The player tentatively recalls a brief meeting with Purity during a previous Astodan campaign. No reconstructed Sands of Desolation Session 0-21 directly features Purity.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci names Purity among the greater forces and reports that she is working to address the crisis (A12, 01:33:50-01:34:05). This is a report, not a direct encounter.
+
 ## Additional Details
 
 **Knowledge boundary:** No verified introduction to Purity in the current campaign through Session 21. Do not equate the concept of purity with moral goodness or invent a divine philosophy.
 
 **Unresolved:** Details of the earlier encounter, the arch-being's identity and type, and the specific meaning of Purity's domain.
 
+**Session 52 knowledge:** Narci describes each of the greater forces as having an associated greater entity and Chosen. The forces cannot ordinarily intervene unless the fabric of existence is severely threatened (A12, 01:32-01:35). The specific earlier-campaign associations and creation chronology below retain their original retrospective provenance.
+
 > [!warning]- ✧ Out-of-Character Knowledge
-> *Retrospective world lore and earlier-campaign testimony. Not established as knowledge of the Sands party through Session 21.*
+> *Retrospective world lore and earlier-campaign testimony. Earlier retrospective evidence; only the specific facts documented in the Session 52 history are now shared in-character knowledge.*
 >
 > **Identity:** Purity is one of the Five; **the only female among the Five**, according to corrected fellow-player testimony (not spoken by Wiley in the recording). The Five embody the concepts of their names, but Wiley did not define the full extent of Purity's domain. No fixed good alignment is supported.
 >

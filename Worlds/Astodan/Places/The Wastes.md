@@ -679,6 +679,8 @@ if (results.length) {
 - **Separate expedition after the Infinite Mausoleum split:** [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] and [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] encountered floating islands and observed Nightwalkers apparently patrolling the Wastes, possibly near [[Worlds/Astodan/Places/City of Rust|City of Rust]]. They recruited Gork as a guide. See [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]].
 - **Session 42 historical clarification:** Scorpinox (Scorpionox) is also the Sorcerer Kingdom; its colony is associated with the Wastes-option chamber of the Infinite Mausoleum.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci describes the older kingdom as the maker of the [[Campaigns/Sands of Desolation/Other/Rejuvenation Engine|Rejuvenation Engine]], recovered in postwar expeditions. She reports that the Wastes are expanding and identifies the more recent spires as the result of Warrick’s failed ritual; the ancient catastrophe and recent expansion must not be conflated. See [[Worlds/Astodan/History/Equalizer War|Equalizer War]] and [[Campaigns/Sands of Desolation/Mysteries/The Necrotic Spires|The Necrotic Spires]].
+
 ## Additional Details
 
 

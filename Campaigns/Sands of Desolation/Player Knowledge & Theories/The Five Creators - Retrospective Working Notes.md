@@ -4,8 +4,8 @@ date: 11-18-2026
 campaign: Sands of Desolation
 world: Astodan
 knowledgeType: Retrospective Setting Lore
-status: DM-confirmed foundations; mixed player testimony for individuals
-characterKnowledge: Not established for Sands party through Session 21
+status: DM-confirmed foundations; Session 52 corroboration; mixed player testimony for individuals
+characterKnowledge: Partial in-character corroboration in Session 52; earlier-campaign identities remain retrospective
 summary: Working cross-reference for the Five Creators, Chosen and arch-beings; separates Wiley's recorded answers from earlier-campaign accounts.
 people:
 - '[[Worlds/Astodan/People/Guile|Guile]]'
@@ -28,12 +28,13 @@ sessions:
 - '[[Campaigns/Sands of Desolation/Session Journal/Travel & Lore for Weary|Travel & Lore for Weary]]'
 - '[[Campaigns/Sands of Desolation/Session Journal/Into the Fiery Butthole|Into the Fiery Butthole]]'
 - '[[Campaigns/Sands of Desolation/Session Journal/A Mound of Flesh|A Mound of Flesh]]'
+- '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
 tags: []
 ---
 # The Five Creators - Retrospective Working Notes
 
 > [!warning] ✧ Knowledge boundary
-> This page records **retrospective player lore and a November 18, 2026 interview with DM Wiley**, not blanket knowledge held by Sands of Desolation characters through Session 21. See individual linked notes for what the traveling party actually encountered.
+> This page records **retrospective player lore and a November 18, 2026 interview with DM Wiley**, not blanket knowledge held by Sands of Desolation characters. Session 52 provides partial in-character corroboration, recorded separately below. See individual linked notes for historical encounters.
 
 ## Five Creators
 
@@ -49,11 +50,11 @@ Wiley confirmed in the November 18 recording that the gods **embody the concepts
 
 | Creator | Chosen (retrospective knowledge) | Associated arch-being(s) | Evidence |
 | --- | --- | --- | --- |
-| [[Worlds/Astodan/People/Guile|Guile]] | Two; identities unverified (Jordi only suggested) | [[Worlds/Astodan/People/Iferit|Iferit]] (Arch Fiend); [[Worlds/Astodan/People/Intrix|Intrix]] (type unknown) | Old player reference + fellow-player account |
-| [[Worlds/Astodan/People/Dread|Dread]] | Jodie, a previous-campaign party member | [[Worlds/Astodan/People/Withengar|Withengar]] (Arch Devil) | Previous-campaign testimony / old reference |
-| [[Worlds/Astodan/People/Hostility|Hostility]] | Unknown / not encountered | [[Worlds/Astodan/People/Havoc|Havoc]] (Arch Demon; relationship high-confidence player account; Wiley confirms demon) | Old reference + DM type confirmation |
-| [[Worlds/Astodan/People/Vigor|Vigor]] | [[Worlds/Astodan/People/Narci|Narci]], blind monk | **[[Worlds/Astodan/People/Bastion|Bastion]] (Arch Elemental)** | **Wiley confirmed Bastion** 08:39-08:50; Narci from player |
-| [[Worlds/Astodan/People/Purity|Purity]] | Ghidorah, dragon reportedly in Islands of Moorne | **Unidentified**; not met in the player recollections | Fellow-player account; Aureal remains an unresolved old name |
+| [[Worlds/Astodan/People/Guile\|Guile]] | Two; identities unverified (Jordi only suggested) | [[Worlds/Astodan/People/Iferit\|Iferit]] (Arch Fiend); [[Worlds/Astodan/People/Intrix\|Intrix]] (type unknown) | Old player reference + fellow-player account |
+| [[Worlds/Astodan/People/Dread\|Dread]] | Jodie, a previous-campaign party member | [[Worlds/Astodan/People/Withengar\|Withengar]] (Arch Devil) | Previous-campaign testimony / old reference |
+| [[Worlds/Astodan/People/Hostility\|Hostility]] | Unknown / not encountered | [[Worlds/Astodan/People/Havoc\|Havoc]] (Arch Demon; relationship high-confidence player account; Wiley confirms demon) | Old reference + DM type confirmation |
+| [[Worlds/Astodan/People/Vigor\|Vigor]] | [[Worlds/Astodan/People/Narci\|Narci]], blind monk | **[[Worlds/Astodan/People/Bastion\|Bastion]] (Arch Elemental)** | **Wiley confirmed Bastion** 08:39-08:50; Narci from player |
+| [[Worlds/Astodan/People/Purity\|Purity]] | Ghidorah, dragon reportedly in Islands of Moorne | **Unidentified**; not met in the player recollections | Fellow-player account; Aureal remains an unresolved old name |
 
 **Important correction:** The name **Solas does not refer to Vigor's arch-being**; Wiley said it was intended for someone else. The older [[Campaigns/Sands of Desolation/Other/Arch Demon Notes|Arch Demon Notes]] still contain that superseded assignment as source evidence; do not silently rewrite the original document. Likewise, the notes' "Aureal" and "Arch Angel" reference do not securely identify Purity's arch-being or its category.
 
@@ -69,6 +70,34 @@ The player recalls encountering **Guile, Dread, Iferit and Withengar** in a prev
 - **Session 20:** The party found [[Campaigns/Sands of Desolation/Other/Havoc's Sword|Havoc's Sword (Hero's Bane)]] in the Caldera; the arch-being association was not established then.
 - **Session 21:** Weary recovered the sword and an unspecified bargain was reported; do not treat the world hierarchy or the bargain's exact terms as known in-character.
 
+## In-character checkpoint — Session 52
+
+**Source:** [[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] — A12, 01:18-01:37; original legacy Session 58 journal. Narci explains the greater forces to the party. Her statements are in-character testimony, not omniscient confirmation of every earlier account.
+
+| Creator | Session 52 revelation | Still retrospective / unresolved |
+| --- | --- | --- |
+| [[Worlds/Astodan/People/Purity\|Purity]] | Working to address the crisis | Ghidorah, arch-being identity |
+| [[Worlds/Astodan/People/Hostility\|Hostility]] | Feeding off the crisis; Havoc association corroborated | Chosen identity |
+| [[Worlds/Astodan/People/Dread\|Dread]] | One of the older forces | Exact age; Jodie and Withengar association |
+| [[Worlds/Astodan/People/Guile\|Guile]] | Works in the shadows; relative age uncertain | Two reported Chosen, names, Iferit and Intrix associations/types |
+| [[Worlds/Astodan/People/Vigor\|Vigor]] | Ancient force; survives discorporation until a new vessel is created; Narci is his Chosen; Bastion encountered | Exact nature and full domain |
+
+### Chosen and intervention
+
+- Narci was trained to succeed her deceased mentor (01:27:30-01:28:15).
+- A greater force can grant power to a prepared individual. Chosen are protectors and guides; ordinarily they should not intervene physically (01:31:50-01:33:35).
+- The forces themselves cannot ordinarily intervene unless the fabric of existence is severely threatened (01:32:45-01:33:15).
+- Each has a Chosen and a greater entity, according to Narci (01:35:10-01:35:35). Her general singular wording does not independently settle the retrospective report of two Chosen and two arch-beings for Guile.
+- Narci is tethered to the continent; some other Chosen have greater freedom of movement, and she worries about suitable replacements (01:36:30-01:37:15).
+
+### Arch-being evidence
+
+Bastion is explicitly introduced as an ancient Arch Elemental (01:07:30-01:08:10), and the original journal associates him with Vigor. The original journal also lists Withengar (Arch Devil), Iferit (Arch Fiend), Havoc (Arch Demon), Intrix and an unnamed Arch Angel. The recording does not clearly assign the remaining entities to individual Creators or settle Intrix's type. Preserve the prior source qualifications.
+
+### Private Session 50 encounter
+
+A09, 02:04-02:13: Soren's unnamed patron calls him a child of change, directs him to the Woods of Wonder, and mentions Havoc, Withengar (transcribed), and Solaris (transcribed). Soren is explicitly asked not to reveal the source. The identity of the patron remains unresolved; neither Intrix nor Iferit is assigned. Solaris is not equated with Solas or any other known entity. The party does not know the patron's identity (player clarification).
+
 ## Follow-up questions (for Wiley, preferably in writing)
 
 - Confirm Guile's two Chosen and Intrix's correct name/type, if non-spoiler.
@@ -81,4 +110,4 @@ The player recalls encountering **Guile, Dread, Iferit and Withengar** in a prev
 - **DM-confirmed:** Wiley's November 18, 2026 PEAK discussion, recording `2026-11-18 21-18-24`, TXT and SRT supplied by the player; see [[SOD_Divine_Lore_Source_2026-11-18|interview source register]].
 - **Player/fellow-player recollections:** November 17-18, 2026 post-Batch 7 conversations.
 - **Legacy independent list:** [[Campaigns/Sands of Desolation/Other/Arch Demon Notes|Arch Demon Notes]] (valuable as original evidence, not a final taxonomy).
-- **Sands evidence cutoff:** Reconstructed journals through Session 21; later lore is not injected into those narratives.
+- **Sands evidence cutoff:** Session 52 checkpoint; earlier journals retain only the knowledge available at their historical dates. Session 50 private testimony is not promoted to shared knowledge.

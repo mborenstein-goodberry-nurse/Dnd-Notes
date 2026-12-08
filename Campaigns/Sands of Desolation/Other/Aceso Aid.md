@@ -5,7 +5,7 @@ campaign: Sands of Desolation
 world: Astodan
 transport: Land
 transportType: Cart
-status: Unknown
+status: Active
 aliases:
 - Aceso Aide
 - AA
@@ -37,7 +37,7 @@ tags: []
 
 #### Stats
 
-The source provides **no mechanical vehicle statistics**, carrying capacity, speed, armor class, hit points, or confirmed magical properties. Check the character sheets or the DM's records before assigning them. The cart's status or ownership later in the campaign should be updated only as corresponding sessions are reconstructed.
+The source provides **no mechanical vehicle statistics**, carrying capacity, speed, armor class, hit points, or confirmed magical properties. Check the character sheets or the DM's records before assigning them. No mechanical vehicle statistics have been established through Session 52.
 
 ### Notes
 
@@ -51,14 +51,19 @@ The source provides **no mechanical vehicle statistics**, carrying capacity, spe
 - **[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]]:** Jingles’s clown nose coated in an unexplained substance is placed in a jar and retained in the cart. Sprout is rediscovered hiding inside.
 - **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]]:** The joined hemispheres are kept in the cart. Contact with the orb kills Owlbear; Ozzy pulls it away with a tarp.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** Fire and Fireball damage the cart; the orb consumes part of a wall and KJ. Diane frees Dawn and Dusk. A wish transports the damaged cart outside Renline; it is later returned to the Drinkie Pad.
+- **[[Campaigns/Sands of Desolation/Session Journal/Pong Lenis|Pong Lenis]] (Session 51):** Pong Lenis is commissioned to repair the cart, replace wheels and rims, add a metal roof, extend it by five feet and fit a fireplace and chimney for **10 GP**. Additional grounding anchor (**2 GP**), bedding/couch refurbishment (**7 SP**) and provisions are ordered. Resin-contaminated flooring is to be removed; a glass-covered sample case is commissioned for **3 GP, 5 SP**. Dawn and Dusk are located nearby but retrieval is not explicitly shown in this session.
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Original journal confirms the repaired/upgraded cart is collected and travels to Gilbert's Guild Gate and then the Woods of Wonder. Bastion carries it into the Bauble. Last confirmed location: [[Worlds/Astodan/Places/Gaia's Cradle|Gaia's Cradle]]. Individual completion of each commissioned extra is not independently verified.
+
 ## Inventory & Shelf of Oddities
 
-This is a partial inventory reconstructed through Session 46, not a complete count of current possessions. Historical storage is recorded separately from confirmed present custody.
+Partial inventory through Session 52; historical storage does not establish current custody.
 
 | Item | Quantity | Last documented storage / status | Evidence |
 |---|---:|---|---|
-| Jingles's jarred clown nose | 1 | Retained in cart at Session 34; later custody unverified | [[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]] |
-| [[Campaigns/Sands of Desolation/Mysteries/The Hemisphere of Gideon|Joined hemispheres / orb]] | 1 assembled object | Kept in cart at Session 36; dangerous contact; later custody unverified | [[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] |
-| [[Campaigns/Sands of Desolation/Other/Pink Resin|Pink Resin]] | 1 vial | Probably on the shelf of oddities; player recollection, not verified | [[Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood|Touching Kona's Wood]] |
+| Jingles's jarred clown nose | 1 | Jar intact; entrusted to Isabelle in Session 51 | [[Campaigns/Sands of Desolation/Session Journal/Pong Lenis\|Pong Lenis]] |
+| [[Campaigns/Sands of Desolation/Other/Rejuvenation Engine\|Rejuvenation Engine]] | 1 assembled object | Removed from cart; elemental attendant takes control at Gaia's Cradle in Session 52 | [[Campaigns/Sands of Desolation/Session Journal/Lore Galore\|Lore Galore]] |
+| [[Campaigns/Sands of Desolation/Other/Pink Resin\|Pink Resin]] | One vial originally; wood sample commissioned | Vial spilled; contaminated wood removal and sample case commissioned, delivery unverified | [[Campaigns/Sands of Desolation/Session Journal/Pong Lenis\|Pong Lenis]] |
+| Pickles and beholder urine | Unknown | Lost in fire; gallon jug of substance called beholder piss purchased in Session 52, storage unconfirmed | [[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex\|Code Names for Gay Sex]]; [[Campaigns/Sands of Desolation/Session Journal/Lore Galore\|Lore Galore]] |
 
-*Ordinary caravan furnishings and supplies are described above. Additional items, quantities and removals await player inventory review. Do not treat recovered belongings or personal items as cart stock without evidence.*
+*Wiley mentions additional destroyed items without a complete inventory. Leeches were a joke; player recalls no major additional losses. Do not infer that every commissioned furnishing was delivered or that all old supplies survived.*

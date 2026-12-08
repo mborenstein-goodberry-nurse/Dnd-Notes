@@ -7,18 +7,18 @@ summary: Queen of the Griffin Empire
 attitude: Helpful
 alignment: Unaligned
 aliases:
-  - Isabel
+- Isabel
 tags: []
 campaigns:
-  - Sands of Desolation
+- Sands of Desolation
 subtype: NPC
-statusAsOf: "[[It Begins...]]"
-location: "[[Isabel's Castle]]"
-home:
-origin:
+statusAsOf: '[[It Begins...]]'
+location: '[[Isabel''s Castle]]'
+home: null
+origin: null
 affiliations: []
 relations: []
-portrait:
+portrait: null
 ---
 # Queen Isabel
 
@@ -293,6 +293,9 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Falatir's Sacrifice|Session 9]] — Remote mission report:** The party sent a brief update concerning the altered [[Worlds/Astodan/Places/Tower of Icarus|Tower of Icarus]], the strange hemisphere, and their investigation of the duergar threat. The surviving wording suggests *[[The Wanderer's Guide to the Multiverse/Spells/Sending|Sending]]*. No reply is recorded. **Queen Isabel was not seen in person**, so her last-appearance `statusAsOf` is unchanged.
 
 
+
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci says she has been communicating with the queen and that a group of hers is traveling toward Gaia’s Cradle. Rumors of her replacement by a devil are described as lies to sow dissent; a name sounding like Alarak is mentioned, but the source of the rumors remains unidentified. A12 01:54–01:55.
 
 ## Additional Details
 

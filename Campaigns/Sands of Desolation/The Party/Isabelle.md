@@ -8,12 +8,12 @@ player: Ben
 race: '[[Human]]'
 class: '[[Druid]]'
 subclass: null
-level: 14
+level: 15
 startingLevel: 11
 status: Active
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
 home: null
-location: '[[Worlds/Astodan/Places/Renline|Renline]]'
+location: '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
 affiliations:
 - organization: '[[Worlds/Astodan/Organizations/House Veldrama|House Veldrama]]'
   status: Unknown
@@ -341,10 +341,16 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** Visits a temple in [[Worlds/Astodan/Places/Renline|Renline]]; meets a Tortle and finds records written in Draconic.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** Researches historical connections at the Renline temple and retains a manuscript of unknown contents. Retrieves Weary on her steed after the wish scatters the party.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Pong Lenis|Pong Lenis]] (Session 51):** Accepts custody of Jingles’s intact nose jar and takes living armor for the night; further attunement unconfirmed.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Commissions transformation of her Instrument of the Bards from a bandore into a lyre at [[Worlds/Astodan/Places/Terry's Tabernacle|Terry's Tabernacle]]: **25 GP** paid, **25 GP** outstanding; delivery and lyre subtype unconfirmed. States her objective of restoring her soul; **three of four fragments recovered** (initial card, Xerac, Sovereign). See [[Campaigns/Sands of Desolation/Quest Board/Restore Isabelle's Soul|Restore Isabelle's Soul]]. Recounts the Fox’s claim about Falatir and hears [[Worlds/Astodan/People/Narci|Narci]]’s mentor-derived account of her death and Sirvana’s fragmentation. The claim about Falatir remains unverified; see [[Campaigns/Sands of Desolation/Mysteries/What Became of Falatir|What Became of Falatir]].
+
 ## Additional Details
 
 > [!warning]- ✧ Out-of-Character / Reconstruction Provenance
 > - **Source scope:** Reconstructed Sessions 9–12 and Batch 4 review. Session 10 has only its original short journal; Session 11–12 details were reconstructed from recordings and reviewed notes.
-> - **Not independently established:** Isabelle's physical appearance, exact death circumstances or killer, her exact druid subclass, and whether the dark visitor's claim of five soul fragments is accurate.
+> - **Not independently established:** Isabelle's physical appearance, exact death circumstances or killer, her exact druid subclass, and the exact fate of Falatir. The Session 52 clarification establishes four fragments, three recovered; the older five-fragment claim is preserved as attributed testimony.
 > - **Identity boundary:** The dark visitor was later identified as [[Worlds/Astodan/People/The Fox|the Fox]] out of character, but did not introduce itself to Isabelle by that name during Session 12. Keep the visitor's claims attributed.
 > - **Chronology:** The specific words exchanged when Isabelle joined in Session 10 are unrecorded. Do not project later explanations back into Sessions 9–10.

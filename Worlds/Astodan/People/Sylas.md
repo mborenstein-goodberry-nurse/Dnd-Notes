@@ -16,6 +16,10 @@ affiliations:
   role: Head of house / reigning king
   status: Active
   certainty: Confirmed
+- organization: '[[Worlds/Astodan/Organizations/Arcana Unleashed|Arcana Unleashed]]'
+  role: Historical armorer, mechanic and supplier
+  status: Former / present association unknown
+  certainty: Narci testimony (Session 52)
 relations: []
 aliases: []
 summary: Reigning king of Sirvana Proper and head of House Greymont; observed in Oni form at the Pit.
@@ -56,6 +60,8 @@ tags: []
 > **Aliases:** `INPUT[inlineList:aliases]`
 
 ## Description
+
+According to [[Worlds/Astodan/People/Narci|Narci]], Sylas was an armorer, mechanic and supplier for [[Worlds/Astodan/Organizations/Arcana Unleashed|Arcana Unleashed]] in the past. The next session’s recap clarifies that this association was already known to some party members but new to Wynn; the original discovery date and precise earlier knowledge holders remain unverified. Damien tells her that Sylas made him; the exact nature of his creation is not explained in this exchange. Narci begins an account of Sylas obtaining power through an assassination but does not finish it; victim and circumstances remain unverified.
 
 The reigning king of Sirvana Proper and head of [[Worlds/Astodan/Organizations/House Greymont|House Greymont]]. During the rescue of [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]], [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] and Damien observe Sylas in Oni form approaching Thornwick’s axe in the prison equipment room. [[Worlds/Astodan/People/Giles McCreedy|Giles McCreedy]] is surprised by the revelation. At the Helm summit, the party explicitly proposes unseating Sylas. Wiley confirms his title and identifies the prison as [[Worlds/Astodan/Places/The Pit|The Pit]], a laboratory. Its geographic location and Sylas’s exact nature remain uncertain.
 
@@ -293,6 +299,9 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Believed to be the king associated with House Greymont; observed in Oni form during the rescue.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** The party’s stated summit objectives include unseating Sylas; his presence at the summit is not established.
+
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci describes his historical support of Arcana Unleashed (A12 01:55–01:56). Damien states that Sylas made him. This historical association provides a plausible explanation for the [[Campaigns/Sands of Desolation/Other/Painting - Arcana Unleashed|Arcana Unleashed portrait]] seen at the Session 40 royal ball (player clarification: Sylas’s ballroom). His precise reason for displaying it remains unconfirmed. No physical appearance or new location confirmed.
 
 ## Additional Details
 

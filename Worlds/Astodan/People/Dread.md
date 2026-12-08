@@ -29,8 +29,7 @@ relations:
   type: Associated arch-being
   certainty: Player account (retrospective)
 aliases: []
-summary: Primordial Astodan divinity known from earlier-campaign accounts; no direct Sands party encounter documented
-  through Session 21.
+summary: One of the Five Creators; described by Narci as one of the older greater forces.
 portrait: null
 tags: []
 ---
@@ -68,7 +67,7 @@ tags: []
 
 ## Description
 
-Dread belongs to the five primordial divinities described in Astodan's retrospective world lore. No direct appearance to the Sands of Desolation party has been established through Session 21. Descriptions of Dread's nature and past interactions below reflect player recollections and later setting explanations.
+One of the Five Creators; described by Narci as one of the older greater forces. No direct encounter is established by this account.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -302,14 +301,18 @@ if (mysteries.length) {
 
 The Sands of Desolation journals through Session 21 do not document an audience with Dread. The player recalls meeting Dread in an earlier campaign in the same setting; specifics of that encounter have not been reconstructed.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci names Dread as one of the older greater forces (A12, 01:34:45-01:35:00). No exact age ranking or direct encounter is established.
+
 ## Additional Details
 
 **Knowledge boundary:** The names of Dread's Chosen and arch-being derive from previous-campaign testimony, not from evidence the current party acquired by Session 21.
 
 **Unverified:** Physical appearance, exact personality and location.
 
+**Session 52 knowledge:** Narci describes each of the greater forces as having an associated greater entity and Chosen. The forces cannot ordinarily intervene unless the fabric of existence is severely threatened (A12, 01:32-01:35). The specific earlier-campaign associations and creation chronology below retain their original retrospective provenance.
+
 > [!warning]- ✧ Out-of-Character Knowledge
-> *Retrospective world lore and earlier-campaign testimony. Not established as knowledge of the Sands party through Session 21.*
+> *Retrospective world lore and earlier-campaign testimony. Earlier retrospective evidence; only the specific facts documented in the Session 52 history are now shared in-character knowledge.*
 >
 > **Divine nature:** One of the Five Creators. Fellow-player recollections describe Dread as embodying dread and fear, which may be experienced by people of different moral alignments; this should not be flattened to an intrinsically evil alignment. Dread is male by corrected player testimony. Wiley confirmed the Five embody the concepts of their names (04:01-04:45), without individually detailing Dread.
 >

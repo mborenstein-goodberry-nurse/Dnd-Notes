@@ -292,8 +292,13 @@ if (mysteries.length) {
 [[Hit the Ground Running#^e34f24|Hit the Ground Running]] 
 [[Omnomicon Question Session|Omnomicon Question Session]]
 
+
+
 ## Additional Details
 
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
+>
+> Wiley confirms the spelling Alaric and that the Red Bishop was **not** the person associated with the rumors in Session 52. At that time he followed the Red Queen, regarded the rumors as heresy, and was turning the queen into a religious figurehead. The party’s knowledge of this role at the Session 52 checkpoint is not established. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-08 Batch 15 Supplemental Clarifications|December 8 supplemental clarifications]].
+

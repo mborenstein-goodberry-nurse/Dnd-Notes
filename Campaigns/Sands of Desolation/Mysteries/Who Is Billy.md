@@ -3,14 +3,15 @@ type: Mystery
 date: 11-05-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Partially Answered
-summary: Arthur was the guard Billy in disguise; only Thornwick was told, and the timing and reason for helping Weary remain incompletely documented.
+status: Resolved
+summary: Who was the guard known as Billy? Arthur Morgan, as revealed privately to Thornwick.
 people:
 - '[[Arthur Morgan]]'
 - '[[Diane]]'
 - '[[Weary]]'
 - '[[Duke Ingrail]]'
 - '[[Joey]]'
+- '[[Thornwick]]'
 organizations: []
 places:
 - "[[Ingrail's Estate]]"
@@ -40,7 +41,7 @@ tags: []
 - Billy warned Diane and, in a separate encounter, slipped [[Weary]] a lockpick.
 - Billy continued to appear among Ingrail's guards in [[Happy Hunger Games!|Session 3]], while Arthur was not openly among the gladiators.
 - **Retrospective DM clarification (November 2026):** Wiley recalls Arthur revealed he had been Billy **only to Thornwick**, not to the whole original party. The exact scene and how he revealed it were not recalled. The user independently identifies Arthur as Billy. This does not imply Diane or Weary knew his identity during captivity.
-- These details support a suspicion of a disguise or infiltration, but the character's identity was not directly confirmed in the sources used for this batch.
+- The original scenes supported suspicion of a disguise. The later private disclosure establishes the answer; the precise disclosure session and Arthur’s motives remain uncertain.
 
 ## Discoveries
 
@@ -185,4 +186,4 @@ if (!hasAssociations) {
 - [[Happy Hunger Games!]] — guard at the estate and arena
 
 > [!warning]- ✧ Out-of-Character / Reconstruction Provenance
-> Original Session 2.5 notes and PDF p. 28; B02/B03 Session 3 recordings. On November 8, 2026, the player confirmed that Duke Ingrail was killed and **tentatively recalled Arthur as the killer, possibly disguised as Billy**. The player subsequently confirmed Arthur was Billy, and Wiley recalled a private disclosure to Thornwick only. Mark **Partially Answered** because other characters' historical knowledge and the precise disclosure moment remain uncertain.
+> Original Session 2.5 notes and PDF p. 28; B02/B03 Session 3 recordings. On November 8, 2026, the player confirmed that Duke Ingrail was killed and **tentatively recalled Arthur as the killer, possibly disguised as Billy**. The player subsequently confirmed Arthur was Billy, and Wiley recalled a private disclosure to Thornwick only. The identity question is **Resolved** on the strength of that private disclosure; the timing and other characters’ knowledge remain uncertain.

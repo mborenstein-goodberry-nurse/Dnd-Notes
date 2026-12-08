@@ -3,8 +3,8 @@ type: Mystery
 date: 11-13-2026
 campaign: Sands of Desolation
 world: Astodan
-status: "Partially Answered"
-summary: "Graves Hellborne is identified as Amorpha's dream visitor; why does he appear and what does he want?"
+status: Resolved
+summary: Who was Amorpha’s dream visitor? Graves Hellborne.
 people:
 - "[[Amorpha]]"
 - "[[Worlds/Astodan/People/Graves Hellborne]]"
@@ -35,6 +35,9 @@ tags: []
 - **[[We Meet the Fox|Session 12]]:** Amorpha experienced a further night-watch vision of a pirate-like figure. The resemblance raises a possible connection to the earlier dream, but does not yet prove both manifestations came from the same being.
 - **As of Session 12**, the figure’s identity, aims, and connection to Amorpha remained unknown.
 - **[[Campaigns/Sands of Desolation/Session Journal/The Session of Surge|Session 15]]:** The DM confirms Amorpha recognizes [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]] as her dream visitor. **His identity is known; his purpose and connection to Amorpha remain unresolved.**
+
+
+- **Resolution:** Amorpha recognizes Graves; his motives and the nature of the visits remain unknown, but the identity question is answered. Retain these uncertainties as context, without creating a separate investigation solely for completeness.
 
 ## Discoveries
 

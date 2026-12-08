@@ -87,6 +87,8 @@ tags: []
 
 ## Description
 
+In Session 52, [[Worlds/Astodan/People/Narci|Narci]] describes [[Worlds/Astodan/People/Sylas|Sylas]] as an armorer, mechanic and supplier for the old adventuring party. This establishes a historical association, not formal party membership.
+
 
 An adventuring party that existed before the Equalizer War, represented in a historical painting encountered at the royal ball.
 
@@ -303,6 +305,9 @@ if (quests.length) {
 
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** The company sees the [[Campaigns/Sands of Desolation/Other/Painting - Arcana Unleashed|portrait]]. The portrait depicts Thrax, Karnet, the Pirate King and Godric Griffith, correcting the handwritten misidentifications.
+
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci names the old party in connection with Sylas (A12 01:55–01:56). A **History check of 23** recalls the portrait in his home. Isabelle asks whether its members arranged her death; Narci recounts her mentor’s account of interrupted peace talks and fragmentation of the kingdom, but does not identify the assassin or confirm who commissioned the killing (A12 01:58–02:00).
 
 ## Additional Details
 

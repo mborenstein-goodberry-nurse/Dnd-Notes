@@ -6,7 +6,7 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Alive
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
 attitude: Friendly
 location: '[[Worlds/Astodan/Places/Drinkie Pad|Drinkie Pad]]'
 home: null
@@ -14,7 +14,7 @@ origin: null
 affiliations: []
 relations: []
 aliases: []
-summary: Yellow Grung with black spots who serves drinks at the Drinkie Pad in Renline.
+summary: Yellow Grung with black spots; tavernkeeper, supplier and cart repair provider at the Drinkie Pad.
 portrait: null
 tags: []
 ---
@@ -52,6 +52,8 @@ tags: []
 > **Aliases:** `INPUT[inlineList:aliases]`
 
 ## Description
+
+Pong has poisonous skin and a large family. He and his family provide lodging, repairs and provisions at the Drinkie Pad. He locates records relating to Weary’s keep and lands; the exact location is not changed on this evidence.
 
 A Grung serving drinks at the [[Worlds/Astodan/Places/Drinkie Pad|Drinkie Pad]] in [[Worlds/Astodan/Places/Renline|Renline]]. He is yellow with black spots and wears mesh mittens; his name is translated as “Great Warrior.”
 
@@ -288,8 +290,14 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] and [[Campaigns/Sands of Desolation/The Party/Wynn|Wynn]] meet him at the Drinkie Pad.
 
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** Poisonous skin is discussed and he reports finding records for Weary’s keep (A09 closing scenes).
+- **[[Campaigns/Sands of Desolation/Session Journal/Pong Lenis|Pong Lenis]] (Session 51):** Offers lodging and arranges cart repairs and improvements, including roof, wheels, extension and fireplace for **10 GP** (A10 00:15–00:25).
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** The original journal records breakfast with the Lenis family and retrieval of the restored cart before departure.
+
 ## Additional Details
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > The excitement at his introduction reflects a longstanding player joke, not a prior in-world meeting. Mason tentatively recalls poisonous skin like a dart frog; mechanics and reason for the mittens are unverified. Friendly is a provisional attitude based on the tavern encounter and approved review scope.
 
+*The Session 49 retrospective poison-skin recollection is corroborated by Session 50. The exact reason for the mittens and family origin remain uncertain.*

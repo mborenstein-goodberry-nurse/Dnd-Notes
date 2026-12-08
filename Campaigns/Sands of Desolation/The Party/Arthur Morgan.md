@@ -15,15 +15,15 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Unaligned
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
 player: Emily
 race: '[[Human]]'
 class: '[[Paladin]]'
 subclass: '[[Oath of Redemption]]'
-level: 14
+level: 15
 startingLevel: 9
 home: '[[Sparrow]]'
-location: '[[Worlds/Astodan/Places/Renline|Renline]]'
+location: '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
 affiliations: []
 relations:
 - person: '[[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]]'
@@ -33,7 +33,7 @@ relations:
   type: Formerly shared physical body (Arthur died Session 46)
   certainty: Confirmed
 - person: '[[Worlds/Astodan/People/Sprout|Sprout]]'
-  type: Has warlock familiar
+  type: Former warlock familiar (adopted by Soren after Arthur’s death)
   certainty: Confirmed by player review (Session 34)
 image: '[[z_Assets/Sands of Desolation/Arthur Morgan (2).jpg]]'
 ---
@@ -343,6 +343,8 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]] (Session 47):** **Shared-body record only:** Damien and Soren receive a peg leg seared onto the stump; Arthur remains individually dead.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** **Shared-body record only:** Soren is recorded exploring Renline; independent Damien activity is not established.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** **Shared-body roster anchor only:** Damien and Soren survive Arthur; the body advances with the party to **Level 15**. Damien recommends the Woods of Wonder and reports that Sylas made him. Do not assign these actions, the patron encounter or the new level to Arthur individually. See [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]] and [[Campaigns/Sands of Desolation/Other/Soren|Soren]].
 
 ## Additional Details
 

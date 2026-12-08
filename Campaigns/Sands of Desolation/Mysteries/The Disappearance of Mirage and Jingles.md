@@ -3,7 +3,7 @@ type: Mystery
 date: 11-30-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Unresolved
+status: Partially Answered
 summary: What happened to Mirage and Jingles, and what is the substance on Jingles’s nose?
 people:
 - '[[Campaigns/Sands of Desolation/The Party/Mirage|Mirage]]'
@@ -11,8 +11,9 @@ people:
 organizations: []
 places:
 - '[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]'
+- '[[Worlds/Astodan/Places/Renline|Renline]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Pong Lenis|Pong Lenis]]'
 tags: []
 ---
 
@@ -32,6 +33,8 @@ tags: []
 ## What We Know
 
 - [[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]]: Mirage is struck and dragged away by an unidentified attacker; Jingles vanishes, leaving a clown nose coated in a strange substance, which the party jars. Neither fate is confirmed.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Pong Lenis|Pong Lenis]] (Session 51):** The jar holding Jingles’s nose is intact and entrusted to Isabelle. Separately spilled [[Campaigns/Sands of Desolation/Other/Pink Resin|Pink Resin]] is magical, has no identified school, originates from an **Outer Plane**, and spreads through the cart’s wood. The exact plane is unknown; the Far Realm was suggested but not established. A sample display case is commissioned. Neither character’s fate is established, nor is a direct link between the resin and the Fox’s Shadowfell origins.
 
 ## Discoveries
 

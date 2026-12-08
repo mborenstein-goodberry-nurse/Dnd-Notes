@@ -311,6 +311,8 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** The zombie made from his corpse is referred to as JK and is in the cart at [[Worlds/Astodan/Places/Yomen's Rest|Yomen's Rest]]; this is not a return of Kona as a living character.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** KJ, the zombie made from Kona’s corpse, is completely consumed by the [[Campaigns/Sands of Desolation/Other/Rejuvenation Engine|Rejuvenation Engine]]. No body remains for reanimation. Kona’s death in Session 47 and final working level 14 remain unchanged.
+
 ## Additional Details
 
 ### Unique Abilities

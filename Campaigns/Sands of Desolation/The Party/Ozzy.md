@@ -12,15 +12,15 @@ aliases:
 tags: []
 attitude: Mixed
 alignment: Unaligned
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
 player: Vanessa
 race: '[[The Wanderer''s Guide to the Multiverse/Races/Tiefling|Tiefling]]'
 class: '[[The Wanderer''s Guide to the Multiverse/Classes/Rogue/Rogue|Rogue]]'
 subclass: null
-level: 14
+level: 15
 startingLevel: 13
 home: null
-location: '[[Worlds/Astodan/Places/Renline|Renline]]'
+location: '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
 affiliations: []
 relations:
 - person: '[[Worlds/Astodan/People/Zorth|Zorth]]'
@@ -310,6 +310,8 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/When you mess with the Bean|When you mess with the Bean]] (Session 48):** Recorded in initiative during the Avatar of Death encounter.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** Explores [[Worlds/Astodan/Places/Renline|Renline]] with Soren, intending to pickpocket. [[Worlds/Astodan/People/Zorth|Zorth]] seeks information about her whereabouts from Jonks; disclosure unlikely.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Asks [[Worlds/Astodan/People/Frank Hardwell|Frank Hardwell]] about custom daggers; declines a favor-based commission for now. Applies burn cream to [[Worlds/Astodan/People/Gork|Gork]] and later removes the cloth after the recommended duration has been exceeded; the effect on his body remains unknown. See [[Campaigns/Sands of Desolation/Quest Board/Restore Gork|Restore Gork]]. Travels with the party into [[Worlds/Astodan/Places/The Bauble|The Bauble]].
 
 ## Additional Details
 

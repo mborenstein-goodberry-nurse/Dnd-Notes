@@ -25,6 +25,9 @@ relations:
 - person: '[[Worlds/Astodan/People/Thrax|Thrax]]'
   type: Brother; shared draconic form
   certainty: Brotherhood confirmed in earlier sessions; shared form confirmed retrospectively
+- person: '[[Worlds/Astodan/People/Cerax|Cerax]]'
+  type: Constituent of shared draconic form
+  certainty: Confirmed retrospective; name provisional
 portrait: null
 ---
 
@@ -311,6 +314,9 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** **OOC player clarification:** [[Worlds/Astodan/People/Thrax|Thrax]] and Drax together constitute the twin-headed dragon; exact in-character discovery date is unknown. The purple right eye is a recurring Thrax feature. The dragon is believed to be the one from Diane’s childhood; mechanical age category is unresolved.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Session 46):** The twin-headed dragon deliberately kills the summit leaders and departs with Graves. Identity attribution is retrospective, and the brothers’ precise transformation and corruption are unknown.
+
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci recognizes the two-headed dragon, identified in the original journal as Serrax (now provisionally standardized to [[Worlds/Astodan/People/Cerax|Cerax]] per Wiley); she does not know its intentions. No new sighting. Exact spelling and mechanism of the combined form remain unresolved. A12 01:56.
 
 ## Additional Details
 

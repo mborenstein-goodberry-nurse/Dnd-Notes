@@ -19,3 +19,7 @@ summary: Historical portrait of Arcana Unleashed encountered at the royal ball.
 
 > [!warning]- ✧ Retrospective portrait evidence
 > [[Worlds/Astodan/People/Godric Griffith|Godric Griffith]], [[Worlds/Astodan/People/Zayn Elrash|Zayn Elrash]], Graves Hellborne and Karnet are corroborated. Wiley confirms Thrax was the original member; Charles I is an erroneous identification. The group was an adventuring party before the war. The party’s knowledge of the fifth portrait and full historical roster at Session 40 is not established. See [[SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|supplemental evidence]].
+
+## Later context
+
+In [[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52), Narci describes [[Worlds/Astodan/People/Sylas|Sylas]] as a historical armorer, mechanic and supplier to Arcana Unleashed. The player recalls that the portrait hung in Sylas’s ballroom. This association offers a plausible explanation for its presence, but neither the reason for displaying it nor Sylas’s formal membership is established. The revelation was not known during the Session 40 ball.

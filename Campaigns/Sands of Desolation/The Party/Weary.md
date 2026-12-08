@@ -8,12 +8,12 @@ player: Mason
 race: '[[Tiefling]]'
 class: '[[Sorcerer]]'
 subclass: '[[Wild Magic - Revised]]'
-level: 14
+level: 15
 startingLevel: 9
 status: Active
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
 home: '[[Tangambalanga]]'
-location: '[[Worlds/Astodan/Places/Renline|Renline]]'
+location: '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
 affiliations: []
 relations:
 - person: '[[Worlds/Astodan/People/Ernon Quest|Ernon Quest]]'
@@ -404,6 +404,12 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 - **[[Campaigns/Sands of Desolation/Session Journal/When you mess with the Bean|When you mess with the Bean]] (Session 48):** Participates in the Helm encounter; level 14 is supported by the October 17 sheet and reminder.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** Recalls his land; visits [[Worlds/Astodan/Places/Drinkie Pad|Drinkie Pad]] with [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] and [[Campaigns/Sands of Desolation/The Party/Wynn|Wynn Vozen]]. The original journal places his land in Draconia, but the player confirms [[Worlds/Astodan/Places/Weary's Keep|Weary's Keep]] is in [[Worlds/Astodan/Places/Tangambalanga|Tangambalanga]]; historical discrepancy retained in the session provenance.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** Learns from [[Worlds/Astodan/People/Pong Lenis|Pong Lenis]] that records of [[Worlds/Astodan/Places/Weary's Keep|Weary's Keep]] and its lands exist; becomes intoxicated and is retrieved by [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]]. Existing keep location retained.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Pong Lenis|Pong Lenis]] (Session 51):** Feeds raw chaotic magic to the [[Campaigns/Sands of Desolation/Other/Rejuvenation Engine|Rejuvenation Engine]], restoring its motion and drawing it into orbit. Closes his magical vent after sensing that prolonged feeding might drain his life force or soul. A voluntary surge produces a second, draconic tail; duration unknown. Attempts to contact Damien and Warrick without reply.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Acquires five [[Campaigns/Sands of Desolation/Other/The Fox's Cursed Coins|The Fox's Cursed Coins]] from [[Worlds/Astodan/People/Zorth|Zorth]]; becomes unwilling to relinquish them. Eventually removes all five and suffers **15 damage** (subsequently healed). Helps move the engine to [[Worlds/Astodan/People/Narci|Narci]]; it is transferred to an elemental attendant, not confirmed delivered to the tree. Recalls Havoc while learning the greater forces’ lore. Personal objective: [[Campaigns/Sands of Desolation/Quest Board/Find Weary's Family|Find Weary's Family]].
 
 ## Additional Details
 

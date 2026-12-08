@@ -6,15 +6,17 @@ tags: []
 attitude: Helpful
 campaigns:
 - Sands of Desolation
-locationType: Camp/Outpost
-status: Unknown
-statusAsOf: null
-parentLocation: null
+locationType: City
+status: Active
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
+parentLocation: '[[Worlds/Astodan/Places/The Bauble|The Bauble]]'
 map: null
 location: null
-mapmarker: null
+mapmarker: Settlement
 aliases: []
 image: null
+summary: Walled elemental city within the Bauble; threatened by Gideon and the Sovereign
+  at Session 52.
 ---
 # Gaia's Cradle
 
@@ -63,6 +65,8 @@ image: null
 
 
 ## Description
+
+The only city within [[Worlds/Astodan/Places/The Bauble|The Bauble]], described as a large walled settlement backed against an ancient mountain range near the [[Worlds/Astodan/Places/Tree of Life|Tree of Life]]. Elementals and primordials inhabit the surrounding landscape. [[Worlds/Astodan/People/Narci|Narci]] receives the party here, and [[Worlds/Astodan/People/Bastion|Bastion]] and Bane guard the great tree. One mountainside is affected by a Necrotic Spire. A chamber in the city serves as a meeting or war room. At the close of Session 52, a combined celestial and demonic army threatens the city following the breach of the Bauble.
 
 
 ## Notable Locations
@@ -668,9 +672,9 @@ if (results.length) {
 ## Campaign History & Knowledge
 
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** The party arrives with Bastion, learns ancient lore from Narci and witnesses Gideon and the Sovereign preparing to besiege the city.
+
+
 ## Additional Details
 
-
-> [!warning]- ✧ Out-of-Character Knowledge
-> Keep player-only information separate from what the party knows.
-> Link the original OOC source note here when applicable.
+Sources: A12 01:13–01:20, 01:51–01:53, 02:04–02:10. Reclassify from Camp/Outpost to City based on Narci’s explicit description. The DM does not establish the city as a kingdom. The siege outcome is outside this checkpoint.

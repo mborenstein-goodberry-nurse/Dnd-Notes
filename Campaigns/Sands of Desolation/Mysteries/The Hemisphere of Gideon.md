@@ -3,13 +3,14 @@ type: Mystery
 date: 11-05-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Partially Answered
-summary: "Both halves of an ancient rejuvenation engine were joined by Session 28. Contact with the assembled artifact killed Owlbear in Session 36; can it restore the Wastes, and how can it be handled safely?"
+status: Resolved
+summary: What was Gideon’s hemisphere? The destructive half of an ancient Rejuvenation Engine
+  created to power utilities.
 people: ["[[Gideon]]", "[[Thornwick]]"]
 organizations: ['[[Mechanical Wonders]]']
 places: ["[[Tower of Icarus]]", "[[Anvil's Flame]]"]
 firstSeen: "[[Battle for the Bulge]]"
-lastSeen: "[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]]"
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
 tags: []
 ---
 # [[The Hemisphere of Gideon]]
@@ -47,6 +48,11 @@ tags: []
 - **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** Zach's notes document the halves joined; the player confirms they **remained joined afterward**. The assembler and exact moment are unknown. An experiment briefly produces a sandwich-like shape from dirt; a voice linked to the device objects to such a trivial request. The player suspects the halves could no longer be separated but has **not confirmed an intrinsic magical constraint**. The engine's true capabilities and risks remain unresolved.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** The joined artifact in the cart inflicts severe damage on contact; Owlbear dies despite Ozzy pulling it away with a tarp and Diane attempting revival. Exact mechanism and safe handling remain unknown. The restricted library orb is not established as related.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** The orb consumes KJ, cloth and wood and draws in flames. It adheres to the cart wall until Soren dislodges it.
+- **[[Campaigns/Sands of Desolation/Session Journal/Pong Lenis|Pong Lenis]] (Session 51):** Raw magic reactivates the hungry orb. Weary senses the risk of it feeding on his soul and stops channeling magic.
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci identifies the ancient creators and utility purpose, recounts its postwar recovery, and does not know why it was divided or what happens to consumed matter. A smaller elemental maneuvers it using energy; transfer toward the Tree of Life is planned but not completed on record.
+- See [[Campaigns/Sands of Desolation/Other/Rejuvenation Engine|Rejuvenation Engine]] for the consolidated item properties and last confirmed custody. The original identification mystery is now Resolved. The remaining questions about its capabilities, division and risks are tracked in [[Campaigns/Sands of Desolation/Mysteries/The Rejuvenation Engine's Potential|The Rejuvenation Engine's Potential]].
 
 ## Discoveries
 

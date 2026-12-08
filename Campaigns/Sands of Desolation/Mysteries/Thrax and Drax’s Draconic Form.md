@@ -3,19 +3,20 @@ type: Mystery
 date: 12-06-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Unresolved
+status: Partially Answered
 summary: How do Thrax and Drax share a draconic form, and what caused its corruption and attack?
 people:
 - '[[Worlds/Astodan/People/Thrax|Thrax]]'
 - '[[Worlds/Astodan/People/Drax|Drax]]'
 - '[[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]'
 - '[[Campaigns/Sands of Desolation/The Party/Diane|Diane]]'
+- '[[Worlds/Astodan/People/Cerax|Cerax]]'
+- '[[Worlds/Astodan/People/Narci|Narci]]'
 organizations: []
 places:
 - '[[Worlds/Astodan/Places/Helm|Helm]]'
-firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon
-  On]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]]'
+firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
 tags: []
 ---
 
@@ -39,6 +40,11 @@ tags: []
 
 > [!warning]- OOC player evidence
 > Thrax and Drax are the two together in draconic form; the purple eye is characteristic of Thrax. When the party learned this, the transformation mechanism, cause of corruption, and purpose of their cooperation remain unknown. Dragon age is not mechanically established.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** The party asks Narci about the two-headed dragon. She recognizes it but cannot explain its intentions. The original journal identifies it as Serrax (Drax and Thrax); A12 renders the name Zarax. Wiley provisionally supplies [[Worlds/Astodan/People/Cerax|Cerax]], pending a check of his notes. The combined form is distinct from Xerac. The spelling is provisional, and the transformation mechanism, corruption, and motives remain unresolved.
+
+
+- **Scope:** The identity of the combined form is known; the mechanism, corruption and motives remain unanswered.
 
 ## Discoveries
 

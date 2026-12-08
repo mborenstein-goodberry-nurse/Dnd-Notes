@@ -4,23 +4,26 @@ subtype: NPC
 date: 11-19-2026
 world: Astodan
 campaigns:
-  - Sands of Desolation
-status: Dead
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Sovereign Fight Part 2|Sovereign Fight Part 2]]"
+- Sands of Desolation
+status: Alive
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
 attitude: Hostile
-location: "[[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]"
+location: '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
 home: null
 origin: null
 affiliations: []
 relations:
-- person: "[[Worlds/Astodan/People/Cinderfang|Cinderfang]]"
-  type: "Killed prior to party encounter; used skull as weapon"
-  certainty: "Confirmed (party discovery and player clarification, Session 25)"
+- person: '[[Worlds/Astodan/People/Cinderfang|Cinderfang]]'
+  type: Killed prior to party encounter; used skull as weapon
+  certainty: Confirmed (party discovery and player clarification, Session 25)
+- person: '[[Worlds/Astodan/People/Gideon|Gideon]]'
+  type: Observed cooperating in siege; motives unknown
+  certainty: Confirmed (Session 52)
 aliases:
-  - "Sovereign"
-  - "The Unifier"
-  - "The Infernal Champion"
-summary: "Hostile Caldera ruler defeated in Session 26; held the life-associated engine hemisphere and used Cinderfang's skull in battle."
+- Sovereign
+- The Unifier
+- The Infernal Champion
+summary: Fiend defeated in the Caldera; returned alongside Gideon at Gaia’s Cradle.
 portrait: null
 tags: []
 ---
@@ -58,9 +61,11 @@ tags: []
 
 ## Description
 
+The Sovereign returns alive in Session 52, identified as a fiend and standing with [[Worlds/Astodan/People/Gideon|Gideon]] outside [[Worlds/Astodan/Places/Gaia's Cradle|Gaia's Cradle]]. Wounds from earlier combat remain visible. The mechanism of his return is unknown.
+
 **The Sovereign** is the power that the party sought within [[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]], believed to control the **life-associated half of a powerful ancient rejuvenation engine**. In Session 22, [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] deciphered old Abyssal inscriptions mentioning titles including **the Unifier** and **the Infernal Champion** and a possible connection to the [[Worlds/Astodan/History/Equalizer War|Equalizer War]]. The exact reading and chronology remain uncertain.
 
-[[Worlds/Astodan/People/Cinderfang|Cinderfang]] declared he would kill the Sovereign if freed. [[Worlds/Astodan/People/Havoc|Havoc]] discussed killing the Sovereign as one route to his release from Hero's Bane, although Havoc was subsequently seen manifested after a different exchange. The party regarded the Sovereign as a **hostile enemy**, but had **not yet met him directly** by the end of [[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]. His `status: Unknown` describes his unverified condition at this historical checkpoint, not a neutral attitude. Descriptions of his strength and history may reflect others' reports or the party's interpretation.
+[[Worlds/Astodan/People/Cinderfang|Cinderfang]] declared he would kill the Sovereign if freed. [[Worlds/Astodan/People/Havoc|Havoc]] discussed killing the Sovereign as one route to his release from Hero's Bane, although Havoc was subsequently seen manifested after a different exchange. The party regarded the Sovereign as a **hostile enemy**, but had **not yet met him directly** by the end of [[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]. His Unknown status at that historical checkpoint described his unverified condition, not a neutral attitude. Descriptions of his strength and history may reflect others' reports or the party's interpretation.
 
 
 ## Relationships & Affiliations
@@ -301,10 +306,13 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Sovereign Fight Part 2|Sovereign Fight Part 2]] (Session 26):** After a brutal prolonged struggle, [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] deals the finishing blow. The body falls in the chamber and the life-associated engine hemisphere is recovered from a yellow sphere. The party worries that some of his nine hearts or pods may remain; do not conflate the witnessed defeat with proof that no future threat is possible.
 - **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27):** The party sees his corpse near a chamber opening; operating the throne's **expel** control sends it through an aperture beneath the floor. The Caldera's fiendish occupation has apparently vanished by the time the company departs.
 
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Appears alive outside the city with [[Worlds/Astodan/People/Gideon|Gideon]] and combined angelic and demonic armies. A12 02:04–02:09; visible lashes/wounds remain. His witnessed defeat and apparent corpse in Sessions 26–27 remain historical observations.
+
 ## Additional Details
 
 > [!warning]- Unverified claims
-> The pre-Session-25 cautions remain relevant to earlier chapters. In Session 26 his defeat and the recovered hemisphere are established, but the **exact creature type, divine hierarchy, relationship to the Five Creators, Equalizer War involvement, and the fate of any remaining hearts** are not established. `Dead` reflects the witnessed defeat at the Session-26 checkpoint, not definitive proof that resurrection or return is impossible.
+> The pre-Session-25 cautions remain relevant to earlier chapters. In Session 26 his defeat and the recovered hemisphere are established, but the **exact creature type, divine hierarchy, relationship to the Five Creators, Equalizer War involvement, and the fate of any remaining hearts** are not established. The earlier Dead status reflected the witnessed defeat at the Session-26 checkpoint; Session 52 confirms his return, but not its mechanism.
 
 
 > [!warning]- ✧ Out-of-Character Knowledge

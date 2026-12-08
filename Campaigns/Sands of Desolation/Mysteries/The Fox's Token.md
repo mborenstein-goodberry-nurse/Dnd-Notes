@@ -40,6 +40,8 @@ tags: []
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Session of Nat 20s|Session of Nat 20s]] — Additional coin, identity unproven:** The Fox gave Jonks a coin. The purpose and effect were not recorded. There is **no evidence** that this is the iron token from Session 6, Grayson’s coin, the hag-associated object, or Falatir’s concealed coin. This is tracked for possible later comparison without changing the original token’s `lastSeen`.
 
+- **Comparative evidence — [[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci identifies the Fox as a maker of cursed coins. Five newly encountered coins produce possessiveness and injury when relinquished; see [[Campaigns/Sands of Desolation/Other/The Fox's Cursed Coins|The Fox's Cursed Coins]]. No identification of this mystery’s original object is established, so its original lastSeen and status are retained. See also [[Campaigns/Sands of Desolation/Mysteries/The Fox's Rise to Power|The Fox's Rise to Power]].
+
 ## Discoveries
 
 ### Sessions Referencing This Mystery
@@ -187,4 +189,3 @@ if (!hasAssociations) {
 > Session 6 journal reconstructed from recordings B09/B10 and original notes. The Fox's earlier-campaign history (including Waffles) is retrospective/OOC and does **not** independently explain Thornwick's recognition or establish a new party-wide disclosure. Do not infer compulsion, shared pacts, or an identical token.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Session of Nat 20s|Session of Nat 20s]]:** The Fox gives Jonks another coin. The original token’s connection to that gift is entirely unconfirmed; see [[Worlds/Astodan/People/The Fox]] and [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]].
-

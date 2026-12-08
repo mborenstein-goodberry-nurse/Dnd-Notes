@@ -12,14 +12,14 @@ aliases:
 tags: []
 alignment: Neutral
 attitude: Friendly
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
 player: Zach
 race: '[[The Wanderer''s Guide to the Multiverse/Races/Shadar-Kai|Shadar-Kai]]'
 class: '[[The Wanderer''s Guide to the Multiverse/Classes/Sorcerer/Sorcerer|Sorcerer]]'
 subclass: '[[The Wanderer''s Guide to the Multiverse/Classes/Sorcerer/Divine Soul|Divine Soul]]'
-level: 14
+level: 15
 home: null
-location: '[[Worlds/Astodan/Places/Renline|Renline]]'
+location: '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
 affiliations: []
 relations: []
 image: null
@@ -285,6 +285,12 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** Joins the party at [[Worlds/Astodan/Places/Yomen's Rest|Yomen's Rest]] as a wanderer between realms. Visits Renline, seeks an apothecary and goes to [[Worlds/Astodan/Places/Drinkie Pad|Drinkie Pad]] with [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] and [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]. Meets [[Worlds/Astodan/People/Pong Lenis|Pong Lenis]] and hears of [[Worlds/Astodan/People/Cascade|Cascade]].
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** Helps Diane contain the burning cart, obtains a wanted poster depicting Jonks’s mask and heals Weary. A surge permanently reduces a Strength modifier by two; player considers Wynn the probable recipient, not confirmed.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Pong Lenis|Pong Lenis]] (Session 51):** Identifies himself as a Divine Soul sorcerer and recognizes that the [[Campaigns/Sands of Desolation/Other/Rejuvenation Engine|Rejuvenation Engine]] appears hungry; helps the party investigate its feeding behavior.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Feels discomfort upon inspecting the [[Campaigns/Sands of Desolation/Other/The Fox's Cursed Coins|The Fox's Cursed Coins]] in Zorth’s shop and tries unsuccessfully to persuade Weary to relinquish them. Draws the fox-head symbol for [[Worlds/Astodan/People/Narci|Narci]] and identifies [[Worlds/Astodan/People/The Fox|The Fox]] as the entity that banished him here. Its reasons and the means of returning home remain unknown. Learns of [[Worlds/Astodan/People/Sylas|Sylas]]’s historical work as an armorer and mechanic for [[Worlds/Astodan/Organizations/Arcana Unleashed|Arcana Unleashed]]; the next session’s recap explicitly distinguishes this as new information for Wynn rather than for the entire party.
+
 ## Additional Details
 
 
@@ -293,4 +299,4 @@ if (mysteries.length) {
 ### Inventory
 
 > [!warning]- Reconstruction provenance (OOC)
-> Class/subclass explicitly recorded in the later original journal *Pong Lenis* (November 14, 2025; canonical Session 51); metadata only, not earlier in-character knowledge. Working starting level 14 inferred from party progression. The placeholder’s earlier “banished” summary is not established at introduction; defer background and curse revelations until evidence supports them.
+> Class/subclass explicitly recorded in the later original journal *Pong Lenis* (November 14, 2025; canonical Session 51); metadata only, not earlier in-character knowledge. Working starting level 14 inferred from party progression. The placeholder’s earlier “banished” summary is not established at introduction; Wynn explicitly identifies the Fox as the entity that banished him in Session 52. Further circumstances remain unknown.

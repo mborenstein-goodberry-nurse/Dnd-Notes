@@ -12,10 +12,9 @@ people:
 organizations: []
 places:
 - '[[Worlds/Astodan/Places/Helm|Helm]]'
-firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies
-  Again]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies
-  Again]]'
+- '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
+firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
 tags: []
 ---
 
@@ -39,6 +38,12 @@ tags: []
 
 > [!warning]- Reconstruction provenance (OOC)
 > Mason retrospectively recalls being told resurrection would not work; timing and reason unknown. Do not infer permanent impossibility.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** Gork’s body survives the coach fire, badly burned.
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Ozzy applies burn cream to the body for longer than the recommended duration. The final physical effect is unknown. The party transports the body to Gaia’s Cradle; no return of Gork’s soul, resurrection or new evidence identifying its recipient is established.
+
+
+- **Scope:** The mystery concerns the exchange, recipient, location and recovery possibilities. The action of restoring Gork is tracked in [[Campaigns/Sands of Desolation/Quest Board/Restore Gork|Restore Gork]].
 
 ## Discoveries
 

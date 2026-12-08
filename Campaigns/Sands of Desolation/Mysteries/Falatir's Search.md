@@ -3,16 +3,19 @@ type: Mystery
 date: 11-05-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Partially Answered
-summary: Falatir was seeking restoration of his wife Isabelle; how complete is her return and what did the bargain cost?
+status: Resolved
+summary: Who was Falatir seeking, and why was he collecting shards? His wife Isabelle, whose
+  soul he sought to restore.
 people:
 - '[[Falatir]]'
 - '[[Xerac]]'
 - '[[The Fox]]'
+- '[[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]]'
+- '[[Worlds/Astodan/People/The Sovereign|The Sovereign]]'
 organizations: []
 places: []
 firstSeen: '[[It Begins...|Session 1]]'
-lastSeen: "[[Campaigns/Sands of Desolation/Session Journal/We Meet the Fox|We Meet the Fox]]"
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
 tags: []
 ---
 # [[Falatir's Search]]
@@ -43,6 +46,11 @@ tags: []
 
 - **[[Isabelle 2, Electric Boogaloo|Session 10]]:** [[Isabelle]], known to be Falatir's wife, joined the company after his sacrifice. Her arrival clarifies the woman Falatir sought, but not the full bargain or his fate.
 - **[[We Meet the Fox|Session 12]] (private to Isabelle and Thornwick):** A dark visitor identified as the Fox out of character claimed Falatir had assembled only **two of five** pieces of Isabelle's soul and traded himself into servitude so she could take partial form. This is **the visitor's account**, not independently verified. The mystery is **Partially Answered**: Isabelle's identity is known but Falatir's fate, remaining fragments, and bargain remain uncertain.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** The recorded table clarification establishes **three of four soul fragments recovered** (the original card, the fragment from [[Worlds/Astodan/People/Xerac|Xerac]] and the one from [[Worlds/Astodan/People/The Sovereign|The Sovereign]] in the Caldera). This supersedes the earlier two-of-five account for the present reconstruction, but that account remains preserved as the Fox’s historical claim. Isabelle recalls that the Fox said Falatir had been absorbed by the lich and offered his return if she submitted to its demands. That assertion is unverified. One fragment, Falatir’s fate and the bargain’s full consequences remain outstanding.
+
+
+- **Resolution at the Session 52 checkpoint:** Falatir’s search and the purpose of the shards are established. The earlier private testimony and uncertain bargain remain preserved. Further questions about Falatir’s fate belong in [[Campaigns/Sands of Desolation/Mysteries/What Became of Falatir|What Became of Falatir]]; completing Isabelle’s restoration is tracked as a separate quest.
 
 ## Discoveries
 

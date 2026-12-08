@@ -1,6 +1,6 @@
 # Sands of Desolation - Party Level Progression
 
-**Checkpoint:** Session 49, October 24, 2025 (Batch 14 worldbuilding review, December 7, 2026).
+**Checkpoint:** Session 52, November 21, 2025 (Batch 15 worldbuilding review, December 8, 2026).
 
 This is an out-of-character reconstruction ledger, not a record of in-world knowledge. Numeric character `level` fields are working values for the historical checkpoint, not necessarily verified individual sheet values.
 
@@ -14,6 +14,7 @@ This is an out-of-character reconstruction ledger, not a record of in-world know
 | 12 | By Session 11, *Amorphous Dreams*, Batch B Recording 14 (04-Nov-2026 15-47-12): explicit correction to 12; reconstructed journal also records level 12 | Confirmed party milestone |
 | 13 | Discord reminder by Skeletor, February 28, 2025, 10:32 PM: party to level up to 13; Session 21 date matches | Confirmed by this date; likely Sessions 20–21, exact award session unknown |
 | 14 | Weary character sheet dated October 17, 2025, and Wiley’s Discord level-14 reminder dated October 17, 2025, both reported by player in Batch 12 | Confirmed by October 17 by player report; exact award session unverified; not applied to September 5 |
+| 15 | Session 52, *Lore Galore*, A12 near 02:11–02:12; DM corrects prior level to 14 and says “Okay. Then level up to 15.” | Confirmed party milestone |
 
 The original October 10, 2025 journal *Zach Dies Again* says the party leveled up two sessions earlier. The snapshot lists that earlier session as September 26, 2025 (*The Meetings Keep Dragon On*, currently numbered 50 in the unreconstructed portion). This is direct journal evidence of an earlier advancement, but does not specify the level. In the December 5, 2026 clarification, the player reported Wiley’s October 17 reminder and suggested the level was awarded at the end of the preceding session (October 10). Retain both September 26 and October 10 as candidate dates; October 10 was the earlier working hypothesis; Batch 13 supersedes it with October 3 as the preferred, unconfirmed date. The original journal recap conflicts with that hypothesis if it refers to level 14; retain as historical uncertainty; use the approved Batch 14 working-level convention. Level 14 is established by October 17. Later session numbering remains subject to reconstruction.
 
@@ -24,23 +25,23 @@ The original October 10, 2025 journal *Zach Dies Again* says the party leveled u
 | Character | Joined (session) | Starting level | Current / final level | Basis and uncertainty |
 |---|---|---:|---:|---|
 | Amorpha | 11 | 12 | 13 | Level 12 is documented by Session 11; exact timing relative to her introduction is not known. Continued participation at Session 37 is not independently verified; existing Active status retained. |
-| Arthur Morgan / shared-body anchor | 1 | 9 | 14 (anchor); 13 (Arthur individually) | Arthur individually dead Session 46; surviving occupants remain active. |
+| Arthur Morgan / shared-body anchor | 1 | 9 | 15 (anchor); 13 (Arthur individually) | Arthur individually dead Session 46; surviving occupants remain active. |
 | Cain | 4 | 9 | 9 | Last confirmed attendance Session 4; no later advancement assigned. |
-| Diane | 0–1 | 9 | 14 | Original character plan establishes level 9. |
+| Diane | 0–1 | 9 | 15 | Original character plan establishes level 9. |
 | Falatir | 1 | 9 | 11 | Last supported party level at disappearance in Session 9; level 12 timing remains uncertain. |
 | Grayson | 4 | 9 | 13 | Present in Session 21; disappeared by Session 23. |
-| Isabelle | 10 | 11 | 14 | Level 11 is the last confirmed party milestone before her introduction; level 12 is possible if awarded before Session 11. |
+| Isabelle | 10 | 11 | 15 | Level 11 is the last confirmed party milestone before her introduction; level 12 is possible if awarded before Session 11. |
 | Jingles | 28 | 13 | 13 | Presumed dead in Session 34; no later advancement assigned. |
-| Jonks | 16 | 12 | 14 | Joined after level 12 was established and before the confirmed level 13 reminder. |
+| Jonks | 16 | 12 | 15 | Joined after level 12 was established and before the confirmed level 13 reminder. |
 | Krieg | 4 | 9 | 9 | Last definite individual appearance Session 4; Session 6 attendance only probable, retirement recapped in Session 10. Level 11 or 12 at retirement is possible; retain conservative 9 pending confirmation. |
 | Linus Lightfoot | 20 | 12 | 13 | Level 12 is the last supported level at introduction; level 13 may have been awarded around Sessions 20–21. Continued participation at Session 37 is not independently verified; existing Active status retained. |
 | Mirage | 28 | 13 | 13 | Presumed dead in Session 34; no later advancement assigned. |
 | Noisy Owlbear | 14 | 12 | 13 | First incarnation joined at level 12 and died in Session 16; second returned at party level 13 in Session 25 and died in Session 36. Displayed level refers to the second incarnation. |
 | Kona Threeman | 37 | 13 | 14 (final) | Confirmed replacement PC; dies Session 47. Inferred shared level under the approved Batch 14 convention. |
-| Ozzy | 35 | 13 | 14 | Joined in Session 35, after the level 13 milestone. |
-| Thornwick | 1 | 9 | 14 | Returned in Session 37; captured in Session 40 and rescued in Session 43 (Active). |
-| Weary | 0–1 | 9 | 14 | Original character plan establishes level 9. Level 14 by October 17, 2025, not applied to the September 5 checkpoint. |
-| Wynn Vozen | 49 | 14 | 14 | Starting level inferred from shared progression. |
+| Ozzy | 35 | 13 | 15 | Joined in Session 35, after the level 13 milestone. |
+| Thornwick | 1 | 9 | 15 | Returned in Session 37; captured in Session 40 and rescued in Session 43 (Active). |
+| Weary | 0–1 | 9 | 15 | Original character plan establishes level 9. Level 14 by October 17, 2025, not applied to the September 5 checkpoint. |
+| Wynn Vozen | 49 | 14 | 15 | Starting level inferred from shared progression. |
 
 ## Advancement policy
 
@@ -60,3 +61,5 @@ Player-provided Discord screenshot (shared during Batch 12): Skeletor, February 
 **Batch 13 advancement review:** The player now favors advancement after the October 3 battle. The October 10 recap literally points to September 26, but does not give the level; October 10 remains another earlier candidate. Level 14 is established by October 17. Keep numeric fields at 13 through the Batch 13 checkpoint. **Player-approved convention (December 6, 2026):** apply working level 14 to the eligible active party in Batch 14, without asserting a specific historical award session. Arthur’s final individual working level remains 13; only the surviving shared-body mechanical record may advance. Previously departed/dead PCs are not advanced.
 
 **Batch 14 application:** Diane, Weary, Isabelle, Jonks, Ozzy, Thornwick, Kona (final working level at death) and the surviving shared-body anchor advance to working level 14. Wynn starts at working 14. Amorpha and Linus retain last supported levels because participation is unverified; no status change inferred. No exact award session assigned.
+
+**Batch 15 application:** Level 15 is awarded at the end of Session 52. Diane, Weary, Isabelle, Ozzy, Wynn, Jonks, Thornwick and the surviving shared-body anchor advance under the existing shared-party convention. Jonks and Thornwick are probably absent in Sessions 51–52; advancement does not establish attendance or movement. Arthur individually retains working level 13; Kona retains final 14. Amorpha and Linus remain at last supported levels, with existing statuses retained. Starting levels and individual class splits unchanged. No second party timeline activated yet.

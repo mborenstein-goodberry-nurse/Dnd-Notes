@@ -179,3 +179,8 @@ Level up!!!
 ## ✧ Questions & Mysteries
 
 <!-- Add confirmed unanswered questions after reviewing session evidence; keep theories in separate notes. -->
+
+
+## December 8 supplemental correction
+
+The earlier analysis and original journal are preserved as historical evidence, not current conclusions. Wiley confirms Alaric is the Red Bishop and explicitly says he is not the person associated with the rumors. The source remains unidentified; do not create a new NPC from the uncertain transcription. Wiley supplies Cerax as the provisional spelling of the combined dragon, pending checking his notes. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-08 Batch 15 Supplemental Clarifications|December 8 supplemental clarifications]].

@@ -43,6 +43,9 @@ tags: []
 - **[[Campaigns/Sands of Desolation/Session Journal/Travel & Lore for Weary|Travel & Lore for Weary]]:** Weary and Warrick discuss the missing parents. Weary says the letters stopped and their belongings remained; neither can establish their fate. Warrick additionally reports that his wife **Wonder** is missing, a distinct but potentially connected disappearance. Nothing in this scene proves that Wonder and Weary's parents met the same fate.
 
 
+
+- **Scope:** The knowledge question remains unresolved; the ongoing personal objective is tracked in [[Campaigns/Sands of Desolation/Quest Board/Find Weary's Family|Find Weary's Family]].
+
 ## Discoveries
 
 ### Sessions Referencing This Mystery

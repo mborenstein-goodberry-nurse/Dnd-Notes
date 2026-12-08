@@ -1,0 +1,159 @@
+---
+type: Quest
+subtype: Other
+priority: 4
+questNum: 11
+date: 12-08-2026
+campaign: Sands of Desolation
+world: Astodan
+fc-calendar: Sands of Desolation
+fc-date:
+  year: 0
+  month: 0
+  day: 0
+pixel-banner-flag-color: blue
+fc-category: Quests
+status: Active
+summary: Recover Gork’s soul and return him to life, if possible.
+tags: []
+questGiver: []
+assigned: null
+people:
+- '[[Worlds/Astodan/People/Gork|Gork]]'
+- '[[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]]'
+- '[[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]'
+places:
+- '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
+organizations: []
+mysteries:
+- '[[Campaigns/Sands of Desolation/Mysteries/Gork’s Soul|Gork’s Soul]]'
+---
+
+### [[Restore Gork]]
+
+> [!fas-infobox|right no-title] Quest Overview
+> ## ✧ Quest Overview ✧
+>
+> *`=this.summary`*
+>
+> > [!blank]
+> > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
+> >
+> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> >
+> > **Priority:** `INPUT[inlineSelect(option(1, Urgent and Important), option(2, Important), option(3, Urgent/Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
+>
+> > [!blank|brown]
+> > **Quest Giver:** `=this.questGiver`
+> >
+> > **Assigned:** `=this.assigned`
+> >
+> > **Quest #:** `=this.questNum`
+
+#### Overview
+
+The party wants to restore Gork if possible, as a side quest. His body is being preserved and treated; the soul’s recipient, location and means of recovery remain unknown.
+
+#### Progression
+
+- [x] Retain Gork’s body
+- [ ] Determine a viable means of recovering his soul
+- [ ] Recover his soul
+- [ ] Restore Gork to life
+
+#### Developments
+
+- **Session 47 — [[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]]:** Gork’s soul is exchanged for Ozzy’s return.
+- **Sessions 50–52:** His body survives the fire and receives burn treatment. No soul recovery or resurrection is confirmed.
+
+#### Rewards
+
+No external reward established.
+
+#### Related Entities
+```dataviewjs
+const quest = dv.current();
+
+// Convert metadata values into clickable links.
+function resolveLink(value) {
+    if (!value) return null;
+
+    if (value.path) return value;
+
+    const parsed = dv.parse(String(value));
+
+    return parsed?.path ? parsed : null;
+}
+
+// Build the People table, including the quest giver.
+const people = new Map();
+
+if (quest.questGiver) {
+    const giver = resolveLink(quest.questGiver);
+
+    if (giver) {
+        people.set(giver.path, {
+            link: giver,
+            role: "Quest Giver"
+        });
+    }
+}
+
+for (const value of quest.people ?? []) {
+    const person = resolveLink(value);
+    if (!person) continue;
+
+    if (!people.has(person.path)) {
+        people.set(person.path, {
+            link: person,
+            role: "Involved"
+        });
+    }
+}
+
+if (people.size) {
+    dv.header(5, "People");
+
+    dv.table(
+        ["Person", "Involvement"],
+        [...people.values()].map(p => [
+            p.link,
+            p.role
+        ])
+    );
+}
+
+// Display other significantly involved entities.
+const categories = [
+    ["Places", quest.places],
+    ["Organizations", quest.organizations],
+    ["Mysteries", quest.mysteries]
+];
+
+for (const [heading, values] of categories) {
+
+    // Normalize Dataview arrays, regular arrays,
+    // and individual values into a standard array.
+    const items = values == null
+        ? []
+        : Array.isArray(values)
+            ? values
+            : typeof values.array === "function"
+                ? values.array()
+                : [values];
+
+    const links = items
+        .map(resolveLink)
+        .filter(Boolean);
+
+    if (links.length) {
+        dv.header(5, heading);
+        dv.list(links);
+    }
+}
+```
+
+#### Additional Details
+
+> [!info]- Reconstruction provenance (OOC)
+> Self-directed objective confirmed or approved by the player on December 8, 2026, at the Session 52 reconstruction checkpoint. Exact formal assignment not recorded; no NPC quest giver or assignment date inferred. Quest number reflects registration in the reconstructed board, not the original date of discovery.

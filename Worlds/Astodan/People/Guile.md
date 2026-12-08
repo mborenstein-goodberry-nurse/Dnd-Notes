@@ -32,7 +32,7 @@ relations:
   type: Associated arch-being
   certainty: Player account (retrospective)
 aliases: []
-summary: Ancient Astodan divinity; Kona apparently receives communication in Session 43, content unknown.
+summary: One of the Five Creators, described by Narci as operating in the shadows; Kona apparently received communication in Session 43.
 portrait: null
 tags: []
 ---
@@ -70,7 +70,7 @@ tags: []
 
 ## Description
 
-Guile is a divine figure among Astodan's primordial Five. The surviving Sands of Desolation evidence through Session 21 does not establish a direct meeting, physical description, or the party's understanding of Guile. The documented cosmology and previous-campaign experiences are recorded below as retrospective lore, not inserted into the current party's history.
+One of the Five Creators, described by Narci as operating in the shadows; Kona apparently received communication in Session 43. The earlier apparent communication to Kona is recorded below; no physical appearance or location is established.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -306,14 +306,20 @@ No Guile encounter is documented in reconstructed Sands of Desolation Sessions 0
 
 - **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Kona apparently receives communication; content unknown. Intrix is identified as the dream visitor and one of Guile’s associated arch-beings; exact subtype remains uncertain.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci describes Guile as operating in the shadows and says his relative age is uncertain (A12, 01:34:55-01:35:15). This does not establish that he is the oldest, youngest, or leader.
+
 ## Additional Details
 
 **Scope:** No confirmed physical appearance, residence or character status. Kona apparently receives communication in Session 43; direct contact is not established.
 
 **Knowledge boundary:** Guile's role within the Five and the identities of his Chosen and arch-beings are retrospective knowledge, not an in-character discovery by Session 21.
 
+**Session 52 knowledge:** Narci describes each of the greater forces as having an associated greater entity and Chosen. The forces cannot ordinarily intervene unless the fabric of existence is severely threatened (A12, 01:32-01:35). The specific earlier-campaign associations and creation chronology below retain their original retrospective provenance.
+
+**Chosen count unresolved:** Narci describes the normal grant of power to one prepared individual (A12, 01:32). The retrospective account of two Chosen for Guile remains attributed to players; neither an exception nor an error is established.
+
 > [!warning]- ✧ Out-of-Character Knowledge
-> *Retrospective world lore and earlier-campaign testimony. Not established as knowledge of the Sands party through Session 21.*
+> *Retrospective world lore and earlier-campaign testimony. Earlier retrospective evidence; only the specific facts documented in the Session 52 history are now shared in-character knowledge.*
 >
 > **Identity and domain (DM Wiley, 04:01-04:45):** Guile is one of the Five. Wiley specifically connected Guile with guile, cunning, and slyness. The Five embody concepts and feelings, not a tidy division into good and evil.
 >

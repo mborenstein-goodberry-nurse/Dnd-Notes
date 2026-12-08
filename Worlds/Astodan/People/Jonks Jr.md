@@ -6,9 +6,9 @@ world: Astodan
 campaigns:
   - Sands of Desolation
 status: Alive
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]]'
 attitude: Helpful
-location: '[[Worlds/Astodan/Places/Yomen''s Rest|Yomen''s Rest]]'
+location: '[[Worlds/Astodan/Places/Renline|Renline]]'
 home: null
 origin: null
 affiliations: []
@@ -301,6 +301,8 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/We Be Fishing|We Be Fishing]] (Session 31):** Boarded the makeshift boat and attempted to rescue Jonks from the water.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** JJ remains in the party cart at [[Worlds/Astodan/Places/Yomen's Rest|Yomen's Rest]], alongside JK (Kona’s reanimated corpse) and Isabelle. No later location or change of form is established in this session.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** Shatters the shelf while attempting to strike the engine at Jonks’s direction; later disguised as a Dragonborn to help pull the damaged [[Campaigns/Sands of Desolation/Other/Aceso Aid|Aceso Aid]] into Renline. His precise later location is not established.
 
 ## Additional Details
 

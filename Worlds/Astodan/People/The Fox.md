@@ -3,7 +3,7 @@ type: Creature
 date: 04-09-2026
 world: Astodan
 status: Alive
-summary: A talking fox linked to Falatir’s quest, who visited the party’s camp.
+summary: A speaking fox associated with cursed coins and bargains; Narci reports its recent rise to power in the Shadowfell.
 attitude: Unknown
 alignment: Unaligned
 aliases: []
@@ -11,16 +11,16 @@ tags: []
 campaigns:
 - Sands of Desolation
 subtype: NPC
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Session of Nat 20s|Session of Nat 20s]]"
-location:
-home:
-origin:
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Session of Nat 20s|Session of Nat 20s]]'
+location: null
+home: null
+origin: null
 affiliations: []
 relations:
-- person: "[[Campaigns/Sands of Desolation/The Party/Falatir|Falatir]]"
-  type: "Private acquaintance; extent of sponsorship uncertain"
+- person: '[[Campaigns/Sands of Desolation/The Party/Falatir|Falatir]]'
+  type: Private acquaintance; extent of sponsorship uncertain
   certainty: Confirmed private encounter; wider relationship uncertain
-portrait:
+portrait: null
 ---
 # The Fox
 
@@ -56,9 +56,7 @@ portrait:
 
 ## Description
 
-
-
-A speaking fox who approached [[Falatir]] at a protected camp near the Gilded Lands/Dwarven Forge border. He produced a familiar iron token and referred to himself as watching over allies and investments; Falatir recognized him. The Fox warned of difficult choices and referred to **two shards** already recovered. He returned in the direction of the Gilded Lands. His true nature and any other identity remain unproven.
+A speaking fox associated with supernatural bargains, curses and soul-related dealings. According to [[Worlds/Astodan/People/Narci|Narci]], the Fox appeared in the Shadowfell within roughly twenty years and beat back the Raven Queen, apparently with unidentified assistance. It manufactures cursed coins and makes deals with individuals on this plane. Its true nature, intentions and current whereabouts remain unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -305,6 +303,9 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Session of Nat 20s|Session of Nat 20s]] — Jonks’s coin:** The Fox gave [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] a coin. No effect, purpose, or later consequence is established in the recovered material. This coin must **not** be assumed identical to the Fox’s earlier iron token, Grayson’s coin, or other coins encountered in the campaign.
 
+- **Session 6 (private encounter, original description):** The Fox approached Falatir near the protected Gilded Lands/Dwarven Forge border camp, described itself as watching over allies and investments, and returned toward the Gilded Lands.
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci identifies the Fox from Wynn’s drawing, describes its rise in the Shadowfell and attributes the cursed coins to it. Wynn identifies it as the entity that banished him. Isabelle recalls its earlier claim about Falatir and the lich; the claim remains unverified. See [[Campaigns/Sands of Desolation/Mysteries/The Fox's Rise to Power|The Fox's Rise to Power]] and [[Campaigns/Sands of Desolation/Other/The Fox's Cursed Coins|The Fox's Cursed Coins]].
+
 ## Additional Details
 
 
@@ -325,4 +326,3 @@ if (mysteries.length) {
 > **Provenance and chronology**
 > - The rescue, bargains, nest, transformation and relationship originated in the player's previous-character backstory, which the DM was free to reinterpret. The setting claims above were understood by the player to have been confirmed in that earlier campaign. This recollection is **not** evidence that the SOD party knew these facts by Session 6.
 > - The previous-campaign Waffles account should not be injected into Waffles's later SOD character note or used to establish the Fox's intentions toward Falatir without evidence from an appropriately dated SOD session. Keep the current Session 6 history above as the party-facing chronological account.
-

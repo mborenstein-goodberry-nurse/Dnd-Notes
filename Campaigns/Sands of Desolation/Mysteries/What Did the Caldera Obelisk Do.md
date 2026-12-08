@@ -3,8 +3,9 @@ type: Mystery
 date: 11-19-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Unresolved
-summary: "Why was a radiant manifested soul confined in the Caldera obelisk, and who built or operated it?"
+status: Partially Answered
+summary: What was the obelisk’s function, why was Wonder’s soul confined there, and who built
+  or operated it?
 people:
   - "[[Worlds/Astodan/People/Luz|Luz]]"
   - "[[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]]"
@@ -12,7 +13,7 @@ organizations: []
 places:
   - "[[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]"
 firstSeen: "[[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]]"
-lastSeen: "[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]"
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]]'
 tags: []
 ---
 # [[Campaigns/Sands of Desolation/Mysteries/What Did the Caldera Obelisk Do|What Did the Caldera Obelisk Do]]
@@ -34,6 +35,9 @@ tags: []
 - In [[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]], [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] interpreted the obelisk as a **reverse lightning rod**, drawing beings from abyssal / infernal realms toward the material world. This is his knowledge-check conclusion, not the complete explanation of the site.
 - The figure proved to be a manifested soul, but the **reason for her confinement is unknown**. This question overlaps with [[Campaigns/Sands of Desolation/Mysteries/Who Is Luz|Who Is Luz]] without proving an identity or origin.
 
+
+
+- **Session 27:** The luminous soul reunited with the body released from the Sovereign’s sphere and identified herself as Wonder. See [[Campaigns/Sands of Desolation/Mysteries/Who Is Luz|Who Is Luz]]. The obelisk’s apparent function and the soul’s identity are known; the separation, imprisonment, patron’s role and restoration mechanism remain unexplained.
 
 ## Discoveries
 

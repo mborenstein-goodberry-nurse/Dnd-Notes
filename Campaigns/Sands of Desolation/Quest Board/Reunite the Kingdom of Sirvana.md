@@ -1,7 +1,7 @@
 ---
 type: Quest
 subtype: Lore
-priority: 2
+priority: 5
 questNum: 8
 date: 12-03-2026
 campaign: Sands of Desolation
@@ -82,6 +82,10 @@ mysteries: []
 - **Session 46:** [[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]]: All assembled leaders killed by the dragon. All assembled vassal-state leaders signed the treaty before the attack; the document reportedly survives. Custody is established in Session 47; implementation remains unresolved. Keep quest Active; no completion inferred.
 
 - **Session 47:** [[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]]: [[Worlds/Astodan/People/Giles McCreedy|Giles McCreedy]] takes custody of the signed contract, confirmed by Wiley. Implementation remains unresolved. Quest remains Active.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci relays her mentor’s account that Isabelle’s death interrupted peace talks with the Sorcerer Kingdom and dispersed power among the successor entities. See [[Worlds/Astodan/History/Fragmentation of Sirvana|Fragmentation of Sirvana]]. No change to the signed treaty’s implementation or the quest’s Active status is established.
+
+- **Current priority (Session 52 checkpoint):** Following the attack on Helm and departure from Sirvana, reunification efforts are on the backburner. The signed treaty remains with Giles McCreedy; implementation is unresolved. Retain Active status and existing progression, with Priority 5 — Neutral.
 
 #### Rewards
 
@@ -175,6 +179,3 @@ for (const [heading, values] of categories) {
 
 > [!info]- Reconstruction provenance (OOC)
 > The September 5 handwritten account and original journal, together with the player’s retrospective clarification, establish the reunification quest in Session 42. The successor kingdoms are likely diplomatic objectives, not confirmed pledges. Wiley confirms the main cluster is required and the Pirate Kingdom is excluded. Individual targets derive from the existing notes. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]].
-
-
-
