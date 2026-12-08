@@ -30,7 +30,7 @@ The two types of records serve different purposes, even when they concern the sa
 | Session Journal | Record what actually happened during a particular session | The party inspected the shipment's abandoned wagon | `Campaigns/<Campaign>/Session Journal/` |
 | General campaign note | Keep related material that does not belong in a more specific note, such as a theory | A possible connection between the lanterns and an old ward | Use the campaign's New Note control |
 
-A quest can be completed without answering a related mystery. A mystery can be answered without completing a related quest. Linking them makes the connection visible; it does not synchronize their statuses.
+A quest can be completed without answering a related mystery. A mystery can be answered without completing a related quest. Linking them makes the connection visible; it does not synchronize their statuses. A Mystery exists to gain knowledge and answer its primary questions. An action beyond answering those questions belongs in a related Quest when the party or a character actually adopts that objective. Self-directed and personal objectives are valid quests; do not invent a quest merely because a possible course of action exists.
 
 You do not need to create a Quest for every minor errand or a Mystery for every passing curiosity. Create a dedicated record when an objective or question is worth revisiting across sessions, when it involves several clues or steps, or when losing track of it would make the story harder to follow. A short entry in the Session Journal is sufficient for smaller matters.
 
@@ -107,6 +107,8 @@ Example progression:
 ```
 
 Checking a box in Progression records a step; it does **not** automatically complete the quest. Use the **Completed** toggle (or edit `status`) once the objective is actually complete. If an objective has changed substantially, consider completing the original objective only if its success criteria were met and creating a follow-up quest if needed. Record failure, abandonment, or cancellation honestly rather than marking it Completed solely to hide it. The normal interface does not provide distinct failure or cancellation categories; a custom non-active status removes the quest from both standard Quest Board lists, so retain the outcome in the note and find it via the file explorer or search. Do not use custom statuses unless you understand this limitation.
+
+If an objective is put on the backburner but still intended, keep it Active and adjust priority to reflect the present focus (for example, priority 5 — Neutral). Record the pause and outstanding progress in Developments. Do not mark it Completed or introduce an unsupported On Hold status. Priority describes present pursuit, not necessarily long-term narrative importance.
 
 ### How priority determines the Main Quest
 
@@ -202,6 +204,8 @@ A journal reference table includes Session Journal notes in the same campaign's 
 | Resolved | The recorded question has been answered to the level justified by the evidence. | The party confirms how and why the ward extinguishes the lights. |
 
 The status does not follow automatically from the number of clues, a quest completion, or a theory. You decide when the evidence supports a change. The template's exact label is **Partially Answered**; older notes using `Partially Resolved` are still recognized by the campaign viewers, but use the current label for new edits. Reopen a resolved mystery if later evidence genuinely undermines its answer; keep the earlier conclusion and its correction in the discoveries rather than silently rewriting history. If the new question is distinct, create a new linked Mystery instead.
+
+**Define the investigative boundary.** Resolve a mystery when its investigative purpose has been fulfilled, not merely when the first question is answered and not only when every conceivable detail is known. Important follow-up questions may remain in the same note if they serve the same investigation. Create a linked successor only when a question is sufficiently distinct and worth tracking; do not close and reopen notes just to divide closely related questions. Preserve previous clues, testimony and knowledge boundaries. For example, identifying a missing person's captor may answer an identity mystery while a rescue quest remains Active; if finding the person's location is central to that investigation, the mystery can remain Partially Answered.
 
 ### Dashboard versus Mystery Viewer
 
@@ -338,7 +342,9 @@ The result is a record of what the adventurers did, what they learned, and what 
 
 ## 6. Maintain objectives and questions during an ongoing campaign
 
-A short review after each session is usually enough. Start with the Session Journal and ask:
+A short review after each session is usually enough. For historical reconstruction, perform the same review on the affected quests and mysteries before batch closeout; there is no need to reassess the entire campaign every time. Check whether each investigation has fulfilled its purpose, whether remaining questions belong within that boundary, and whether the party has actually adopted a related actionable objective.
+
+Start with the Session Journal and ask:
 
 - Did the party accept a new objective, change an existing one, or complete one?
 - Has a deadline or new complication changed an active quest's priority?

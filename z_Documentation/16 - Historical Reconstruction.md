@@ -285,6 +285,23 @@ Prefer questions that can be answered individually and include the relevant cont
 
 A useful answer can be `I don't remember`, `probably`, or `I can't answer without spoilers`. Do not convert these to a definitive answer. Record the exact degree of certainty and, where necessary, keep the matter open. A question that does not block the supported journal can remain a non-blocking follow-up for later review.
 
+### Recap lookahead and clarification disposition
+
+Before preparing the supplemental questionnaire, inspect the next unprocessed session's opening recap if a recording exists. Stop at the transition to new gameplay; do not import future discoveries into the historical checkpoint. Record the source and timestamp for relevant retrospective clarification, distinguishing a player recap from GM confirmation. If the transition itself indicates a question will be addressed in upcoming play, defer the details to their proper session. Do not search ahead merely to obtain spoilers.
+
+Classify remaining questions by handling, separately from the kind of evidence involved:
+
+| Classification | Handling |
+|---|---|
+| Session Questions (Ask Now) | Material recordkeeping questions unlikely to be answered by the available upcoming evidence; ask the appropriate player or GM now. |
+| Await Evidence | Likely to be clarified by upcoming recordings; defer and review at each subsequent batch. |
+| Campaign Mysteries | Preserve in the relevant mystery or evidence record; discover through play, without a mandatory escalation deadline. |
+| Low Priority | Surface the gap in the supplemental review; let the archivist decide whether to ask, defer or leave it unresolved. |
+
+For Await Evidence, record the originating batch and an escalation deadline two batches later. For example, a question deferred in Batch 15 is reviewed in Batch 16 and escalated by Batch 17 if still unanswered. Do not silently renew the deadline. An explicit reclassification or decision that the question is no longer worth pursuing may replace escalation; genuine campaign mysteries are never escalated merely because time has passed.
+
+When reconstruction catches up to the present, review outstanding Await Evidence entries and resolve, ask or explicitly reclassify them. Retire Await Evidence, the two-batch deadline and the next-recording lookahead for normal live-session processing; use Session Questions, Campaign Mysteries and Low Priority instead (Chapter 15).
+
 ### D. Keep a clarification ledger
 
 For larger batches, consolidate decisions in one ledger instead of forcing future reviewers to reconstruct the discussion from scattered conversations. Preserve relevant evidence identifiers and the date of the clarification, without including unnecessary personal information. Use the minimal player identifiers allowed by Chapter 14.
@@ -297,6 +314,8 @@ For larger batches, consolidate decisions in one ledger instead of forcing futur
 
 If a later clarification supersedes an earlier interpretation, preserve the old review or mark the earlier decision as superseded with a dated explanation. Update the accepted journal and affected records rather than silently editing the raw source. Do not invent a response to a question that has not been answered.
 
+For deferred questions also retain classification, originating batch, reason, next review, escalation deadline (Await Evidence only), and final disposition with evidence locator. Carry open entries forward in each handoff; surface Low Priority gaps to the archivist and preserve Campaign Mysteries in their appropriate records. A resolved documentation question need not resolve an in-world mystery.
+
 ### E. Draft using the current journal conventions
 
 Use [[z_Documentation/07 - Session Journals and Character References|Chapter 7]], [[z_Documentation/11 - Chronicling a Session|Chapter 11]] and Chapter 13 for layout and writing conventions. Migrate legacy formatting to the current journal layout only within the agreed scope, preserving historical text, metadata and links that still matter. Historical note dates and game dates must not be replaced by today's dates simply because a new template is used.
@@ -304,7 +323,7 @@ Use [[z_Documentation/07 - Session Journals and Character References|Chapter 7]]
 For the current v2 dashboard:
 
 - Keep a concise summary and the journal metadata at the top.
-- Keep the Party card to the session's established participants (not the entire campaign roster). Apply the [[z_Documentation/07 - Session Journals and Character References#Party card grouping and ordering|Party card grouping and ordering standard]]; preserve attendance qualifications and check the Party-to-Locations bullet target. Never combine Gains and Conditions into one card.
+- Keep the Party card to the session's established participants (not the entire campaign roster). Apply the [[z_Documentation/07 - Session Journals and Character References#Party card grouping and ordering|Party card grouping and ordering standard]]; preserve attendance qualifications and keep unrelated players separate even if the cards differ in height. Never combine Gains and Conditions into one card.
 - Use names and meaningful links for Locations and People, adding NEW only at the first established meaningful introduction and the corresponding overview entry.
 - Keep Gains and Conditions concise and focused on lasting, useful changes; do not turn temporary combat effects into ongoing conditions.
 - Use the detailed scene overview and chronological Log for the supported narrative. Put outstanding questions at the end. Preserve OOC reconstruction information separately in a collapsed callout when appropriate for the note's audience.
@@ -376,9 +395,11 @@ Make a worldbuilding proposal before generating replacement notes. Categorize ea
 | Place | Verified name, type, geographic parent, relevant people and organizations, visits and discoveries; coordinates only when established |
 | Organization | Known leadership, affiliations, headquarters, relationships and activities at the checkpoint |
 | Quest | Established objective, status, progress, giver, priority and relevant discoveries |
-| Mystery | What question is actually being asked, supported clues, discovery and resolution state |
+| Mystery | Investigative purpose and boundaries, supported clues, discovery and resolution state; actionable objectives belong in related quests |
 | Other record | Significant items, vehicles, entities or concepts that merit their own reusable record |
 | Wanderer's Guide | Missing or incorrect general mechanical reference, kept independent of the individual campaign |
+
+Review affected mysteries and quests together before closeout using Chapter 6: resolve investigations whose purpose is fulfilled, retain coherent related follow-up questions, propose distinct mysteries only when useful, and create quests only for actually adopted objectives. Reassess quest status and priority independently. Do not require a campaign-wide review every batch.
 
 Not every named object, fleeting encounter or uncertain rumor needs its own note. Search for existing records and aliases before creating a new one. A character using a different name does not necessarily represent a second person; equally, similar names do not establish that two individuals are identical. If identity remains unresolved, defer the merge or preserve the uncertainty explicitly. Do not rename or merge entire groups of notes without planning the link and asset effects.
 
@@ -509,7 +530,7 @@ Focus on the records created, edited or modified by the batch. Existing unrelate
 | Wikilinks | Resolve each affected target using full paths or an unambiguous basename; verify aliases, asset targets and meaningful new references. Flag ambiguous targets instead of creating a guessed note. |
 | Relationships | Check affected entries, intended reciprocal or inverse roles, target existence, certainty, chronology and affiliations. Preserve valid pre-existing relationships. |
 | Journals | Check session number, date confidence, previous-session chain, summary, attendance, NEW tags, cards, scene order, OOC boundaries and questions. |
-| Layout | Verify nested callout quote depth and required separators against a known working journal; check code fences and headings. Static structure checks are not proof of rendering. |
+| Layout | Verify nested callout quote depth and required separators against a known working journal; check code fences, headings, escaped table aliases and column counts, and meaningful mechanical/currency emphasis. Static structure checks are not proof of rendering. |
 | Historical world state | Check status, status date, known location, class/level progression, quests and mysteries at the approved cutoff. Do not apply later discoveries prematurely. |
 | Provenance and open issues | Confirm source IDs, correction history, unsupported claims removed or qualified, unresolved questions retained and private information excluded from shared outputs. |
 | Live display | Open affected notes, campaign dashboard and relevant automatic viewers; check actual appearance, navigation and results. |
@@ -535,7 +556,7 @@ Include the following:
 - Chronology corrections, new mapping decisions and any unresolved session-existence questions.
 - Scope of static QA, corrections made and remaining live checks.
 - Current import and review status, explicitly distinguishing local actions not yet confirmed.
-- Non-blocking follow-ups, blocking issues and the recommended evidence packet for the next batch.
+- Non-blocking follow-ups, blocking issues, clarification classifications and Await Evidence deadlines, and the recommended evidence packet for the next batch.
 
 Example reusable closeout form:
 
@@ -589,7 +610,7 @@ The following records can be Markdown files, local tables or another suitable fo
 | Source-batch ledger | Stable ID, original locator, type, date evidence, candidate match, coverage | When evidence is collected or reattributed |
 | Master crosswalk | Legacy slot, journal, proposed/accepted canonical number, associated sources, confidence, existence | When matching or chronology changes |
 | Initial session review | Scope, sources inspected, sequence, uncertainty, questions | Before approving each journal |
-| Clarification ledger | Evidence issue, attributed response, date, decision, outstanding question | After human review or later clarification |
+| Clarification ledger | Evidence issue, attributed response, date, decision, classification, originating batch, reason, next review, Await Evidence deadline and final disposition/source | After human review or later clarification; review open entries each batch |
 | Worldbuilding review and manifest | Cutoff, proposed actions, supporting evidence, path list, deferred decisions | After journal review; before applying connected changes |
 | Final checks audit | Baseline comparison, scope, checks and results, corrections, limitations | After approved changes are prepared or imported |
 | Final closeout and progress tracker | Accepted checkpoint, review/import state, outstanding issues, next scope | At completion and after verified local actions |

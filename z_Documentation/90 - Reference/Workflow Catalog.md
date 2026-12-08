@@ -84,8 +84,8 @@ The original maintainers have used Discord recordings and **Buzz/Whisper**, expo
 1. Preserve originals and create **source-batch ledgers**; never confuse recording ordinal with session number.
 2. Create a **master session-to-evidence crosswalk** with candidate mappings, confidence and missing-evidence markers.
 3. Use batches of roughly **3–5 sessions**, drawing on source audio, written journals, original notes, photographs and the previous closeout.
-4. Separate historical timeline, DM recaps, original eyewitness records, later player memory and uncertain reconstruction.
-5. Review session notes first; then audit People, Places, Party, Quests, Mysteries and Theories **as-of the batch checkpoint**.
+4. Separate historical timeline, DM recaps, original eyewitness records, later player memory and uncertain reconstruction. Before supplemental questions, check the next recording's recap only; use Chapter 16's classifications and two-batch Await Evidence deadline. Retire that classification when caught up; ordinary session processing uses Session Questions, Campaign Mysteries and Low Priority.
+5. Review session notes first; then audit People, Places, Party, Quests, Mysteries and Theories **as-of the batch checkpoint**. Review affected mysteries for fulfilled investigative purpose and quests for actual adopted objectives, completion and priority; retain coherent follow-up questions without unnecessary new notes.
 6. Preserve the original evidence, intermediate decisions and OOC reconstruction provenance.
 7. Audit only the notes created or edited in the batch: parse YAML, resolve link targets, review reciprocal/inverse relationship entries and roles where appropriate, preserve existing manual edits, check journal layout and chronology, and flag unresolved evidence.
 8. Create a final **closeout** with evidence, changes, questions, QC, and explicit import/commit status. Verify branch merges separately.

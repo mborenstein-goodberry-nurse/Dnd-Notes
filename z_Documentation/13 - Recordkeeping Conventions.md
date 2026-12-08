@@ -142,6 +142,24 @@ Use aliases to preserve the language of the scene while targeting the establishe
 
 A broken or ambiguous link can be worse than an unlinked name. If the correct target is uncertain, preserve the text and resolve it when there is evidence. Do not create a duplicate rules note simply because the existing spell or creature was filed under a different name.
 
+### Emphasis and table links
+
+Use a verified wikilink for a meaningful gameplay or lore term when a corresponding note exists. Otherwise bold the meaningful term rather than inventing a target. In journals, bold the entire significant mechanical phrase, including any verified link, rather than just its number. Bold monetary amounts as well (costs, rewards, fees and debts). For example:
+
+```markdown
+The scout rolls an **[[Arcana]] check of 24**.
+The ward requires a **DC 18 [[Wisdom]] saving throw**.
+Her **[[Strength]] score decreases by 2**.
+He takes **35 fire damage**.
+The party advances to **Level 15**.
+The material originates from an **Outer Plane**.
+The commission costs **50 GP**, with **25 GP** paid in advance.
+```
+
+These are illustrative values and link names; verify actual targets in the current vault. If no corresponding note exists, use plain text within the bold phrase. Distinguish a roll total from a DC and an ability score from its modifier. Do not invent mechanical numbers, and avoid bolding incidental numbers that do not aid reading.
+
+Inside a Markdown table, escape the alias separator in a wikilink so it is not read as a column delimiter: `[[Worlds/Example World/People/Mira Vale\|Mira Vale]]`. Outside tables use the ordinary unescaped alias separator. Validate consistent table column counts using unescaped pipes, and inspect live rendering when possible. New note names can also make older short links ambiguous; check affected basenames across the vault and qualify the intended targets, rather than renaming unrelated notes automatically.
+
 ### The NEW marker
 
 The Session Journal uses a small inline marker for meaningful first introductions. The established format is:
@@ -231,7 +249,9 @@ Use this short version when reviewing a new journal and its affected world recor
 - [ ] Chronology and current state agree with the established events.
 - [ ] Claims, observations, theories and unknowns remain distinct.
 - [ ] Character and party knowledge boundaries are respected.
-- [ ] Meaningful links resolve; session references show their titles.
+- [ ] Meaningful links resolve; session references show their titles; table aliases are escaped.
+- [ ] Significant mechanical phrases and monetary amounts are bolded without inventing values.
+- [ ] Affected mysteries and quests retain their separate purpose, supported status and current priority.
 - [ ] NEW markers appear at first meaningful introductions only.
 - [ ] Overview cards are concise and agree with the scene overview and Log.
 - [ ] Affected properties, relationship directions and relevant automatic views checked.
