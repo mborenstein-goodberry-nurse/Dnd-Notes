@@ -41,3 +41,8 @@ Static overlay only; merge against the current vault after importing the reviewe
 - Dalton: Fairy Avenger properties and former axe disposition still pending. No other new DM questions required.
 
 Static supplemental overlay; no live merge or render verified.
+
+
+## Final disposition — December 8, 2026
+
+Player approved consolidated worldbuilding without changes. Wiley supplemental overlay verified against the actual Batch 16 Final export. Dalton’s item questions explicitly deferred by agreement; batch closure is not contingent on his reply. See [[SOD_Phase3_Batch16_Final_Checks_Audit|Final audit]], [[SOD_Phase3_Batch16_Final_Closeout|Closeout]] and [[Reconstruction/Sands of Desolation/Deferred Evidence Ledger|Deferred Evidence Ledger]]. No additional live campaign/world notes require modification. Player considers Session 56’s title likely table humor, possibly a Xavier Renegade Angel reference; exact origin not confirmed. The title is retained without assigning a killing method.

@@ -5,25 +5,25 @@ tags:
 ---
 # Sands of Desolation — Remaining Migration Roadmap
 
-> [!info] Planning snapshot — December 7, 2026
-> Phase 3, Batch 14 complete through Session 49; actual final export checked. Batch 15 is next. This roadmap reflects reviewed checkpoints and provisional future numbering, not a final chronology or proof of Git synchronization.
+> [!info] Planning snapshot — December 8, 2026
+> Phase 3, Batch 16 reviewed through Session 56; actual final export checked. Batch 17 is next. Dalton’s two item questions are explicitly deferred and non-blocking. This roadmap reflects reviewed checkpoints and provisional future numbering, not a final chronology or proof of Git synchronization.
 
 ## Progress at a glance
 
 | Milestone | Status |
 |---|---|
-| Last reviewed main session | 49 — The Whole Burrito (October 24, 2025) |
-| Completed batch | 14 — Sessions 47–49 |
-| Next batch | 15 — Sessions 50–52 |
+| Last reviewed main session | 56 — Thornwick Fingered Gideon... TO DEATH!!! (January 9, 2026) |
+| Completed batch | 16 — Sessions 53–56 |
+| Next batch | 17 — Sessions 57–59 |
 | Original archived target (projected numbering) | 86 (legacy Session 92) |
-| Main sessions reviewed against original scope | 49 of 86 (57.0%); 37 remaining |
+| Main sessions reviewed against original scope | 56 of 86 (65.1%); 30 remaining |
 | Latest tracked session label | 93 (provisional; later labels not yet normalized) |
-| Progress against latest tracked target | 49 of 93 (52.7%), illustrative only |
-| Sessions remaining before recordings resume | 0 — recordings resume in Batch 15 |
+| Progress against latest tracked target | 56 of 93 (60.2%), illustrative only |
+| Sessions remaining before recordings resume | 0 — recordings resume consistently in Batch 17 |
 | Assigned recording coverage, Sessions 50–86 | 32 of 37 (~86%) |
 | Assigned recording coverage, Sessions 57–86 | 28 of 30 (~93%) |
 
-Counts exclude fractional sessions and include documented evidence-gap checkpoints, not only fully recoverable narratives. The actual Batch 14 Final export contains 52 unique reviewed checkpoint journals (0–49 including 2.5 and 15.5). The original target of 86 and the later tracked label 93 are planning figures: seven additional main sessions is a provisional catch-up estimate, not a verified count of post-archive sessions. Later journals still use legacy numbering; normalize the backlog before comparing totals. Worldbuilding and final consolidation are separate from session-count progress.
+Counts exclude fractional sessions and include documented evidence-gap checkpoints, not only fully recoverable narratives. The actual Batch 16 Final export contains 60 unique reviewed checkpoint journals (0–56 including 2.5, 15.5 and 49.5). The original target of 86 and the later tracked label 93 are planning figures: seven additional main sessions is a provisional catch-up estimate, not a verified count of post-archive sessions. Later journals still use legacy numbering; normalize the backlog before comparing totals. Worldbuilding and final consolidation are separate from session-count progress.
 
 ## Batch 12 — Finish the handwritten evidence
 
@@ -90,7 +90,7 @@ Reviewed original journals, recollections and later recaps. Applied working leve
 
 Batch 14 player/DM review and actual-export verification complete; see [[SOD_Phase3_Batch14_Final_Closeout|Batch 14 closeout]]. Zorth and Giles duplicate identities resolved; remaining evidence non-blocking. Closeout import and local commit/sync remain pending.
 
-## Batches 15–16 — Recordings return
+## Batches 15–16 — Recordings return (complete)
 
 **Sessions 50–56 | November 7, 2025–January 9, 2026**
 
@@ -102,9 +102,9 @@ Batch 14 player/DM review and actual-export verification complete; see [[SOD_Pha
 | 53 | Let us Battle! | Recording A13 |
 | 54 | The Battle Rages On | Original journal |
 | 55 | Bring Back Bang! | Original journal |
-| 56 | Thornwick Fingered Gideon... TO DEATH!!! | Extremely brief original journal; major gap |
+| 56 | Thornwick Fingered Gideon... TO DEATH!!! | Original journal, player/DM recollections, A16 retrospective context; major outcomes recovered |
 
-Proposed division: Batch 15 covers 50–52; Batch 16 covers 53–56. Recover Session 56 where possible through surrounding sources and clarification. Apply the level 15 checkpoint during this stretch (November 21, 2025; Recording 12).
+Batch 15 covers Sessions 50–52; its final audit is present in this export ([[SOD_Phase3_Batch15_Final_Checks_Audit|Batch 15 audit]]). Batch 16 covers Sessions 53–56, with all four journals and consolidated worldbuilding reviewed and Wiley’s answers integrated. Level 15 was established in Session 52 and retained through Session 56. Both guardians died in Session 56; remaining heart destruction belongs to Session 57. Exact combat mechanics and city damage remain incompletely documented. See [[SOD_Phase3_Batch16_Final_Closeout|Batch 16 closeout]]. The standalone Batch 15 closeout is not present in this export; this roadmap catches up the reviewed checkpoint without claiming a separate closeout was imported.
 
 ### Transition to two adventuring parties
 
@@ -141,7 +141,7 @@ Future progression checkpoints include level 16 (January 16, 2026, Recording 16)
 | 18 | The Lost Session | Existing unresolved historical gap; seek recollections or indirect evidence if available |
 | 39 | August 15, 2025 | Await possible additional notes from Zach |
 | 41 | August 29, 2025 | Documented gap; seek original notes; rescue established in Session 43 |
-| 56 | January 9, 2026 | Check surrounding recordings, journals, and DM/player recollections |
+| 56 | January 9, 2026 | Major outcomes recovered through original journal, A16 context and player/DM recollection; exact blows and damage unknown (non-blocking) |
 | 75 | July 17, 2026 | Seek notes, recaps, and clarification from participants |
 
 ### Chronology and evidence assignment questions
@@ -169,9 +169,9 @@ Distinguish direct evidence, player recollection, DM confirmation, inference, an
 | 12 | 37–42 | Complete; handwritten evidence, outstanding gaps deferred |
 | 13 | 43–46 | Complete; Helm summit and supplemental integration |
 | 14 | 47–49 | Complete; journal-only stretch finished |
-| 15 | 50–52 | Recordings return |
-| 16 | 53–56 | Battle and major campaign transition |
-| 17 | 57–59 | Recording-based reconstruction |
+| 15 | 50–52 | Reviewed; final audit present |
+| 16 | 53–56 | Complete; Dalton item follow-up deferred |
+| 17 | 57–59 | Next — A16–19; party transition and level attribution |
 | 18 | 60–62 | Recording-based reconstruction |
 | 19 | 63–65 | Recording-based reconstruction |
 | 20 | 66–68.5 | Chronology and supplemental session |
@@ -206,8 +206,8 @@ Session 86 is the original archive milestone, not the end of the migration. Cont
 Maintain distinct categories for shared party knowledge, private character knowledge, OOC knowledge, and speculative theories. Continue improving the vault without conflating vault development with campaign reconstruction.
 
 > [!note] Current assessment
-> Batch 14 is complete after the checked export and scoped closeout corrections. We have reviewed 57.0% of the original projected archive; recordings return in Batch 15. Five significant narrative gaps remain identified across the reconstructed and remaining campaign, including Sessions 39 and 41. The later backlog count and numbering remain provisional.
+> Batch 16 is complete for historical reconstruction through Session 56, with two non-blocking item questions deferred. We have reviewed 65.1% of the original projected archive. Batch 17 has recordings for all three planned sessions. Sessions 18, 39, 41 and 75 remain identified major narrative gaps; Session 56’s central outcome is recovered, though detailed combat evidence is sparse. Later backlog count and numbering remain provisional.
 
 ---
 
-*Basis: December 1 roadmap, December 7 Batch 14 Final export, Phase 2 evidence crosswalk, Batch 14 closeout, and agreed catch-up/consolidation plan. The actual export was checked for patch parity and scoped static integrity; live rendering, branch status, and future source assignments remain unverified.*
+*Basis: prior roadmap, Batch 15 final audit, December 8 Batch 16 Final export, reviewed overlays and Phase 2 evidence crosswalk. Actual Batch 16 export checked for normalized patch parity and scoped static integrity. Live rendering, application of this closeout overlay, branch status and future source assignments remain unverified.*
