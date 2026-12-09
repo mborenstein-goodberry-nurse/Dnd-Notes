@@ -129,3 +129,18 @@ New conversations gathered later can be added with date, source, entities, knowl
 - **Low-value gaps:** Damien’s one-time mass banishment mechanics and detailed initiative/individual actions for Sessions 55–56 remain unknown; no invented mechanics or rolls. Session 56 title retained as probable table humor (player suggests a possible Xavier Renegade Angel reference); not evidence of a spell.
 - **Handoff:** Seven backup adventurers were intended for replacements and later split; identities and formal split remain for Batch 17. Eight eligible mechanical records remain level 15; no future level or party assignment imported. Carry all unrelated prior outstanding questions forward according to their existing classifications. Reconcile Chapter 7 party-card wording with approved Locations + 1 convention and `[!summary|red]` initiative styling at later Handbook maintenance; no Handbook changes here.
 - Sources: [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch16_Worldbuilding_Consolidated|Batch 16 worldbuilding and supplemental decisions]], [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch16_Wiley_Supplemental_Evidence|Wiley’s answers]], [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch16_Final_Checks_Audit|Final audit]].
+
+
+## Batch 17 checkpoint
+
+- [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch17_Restricted_Supplemental_Evidence]] — private patron identity and soul inventory; do not promote to shared knowledge.
+- Await Evidence: A16 soul-separation referent, Godric’s Blessing details, concealed 100 surge, uncertain A17 deity spelling, exact item mechanics/recipients, gem/soul count and S59 attendance. Iron Peninsula classified as a continent by player review. No forced resolution.
+- Dalton’s Batch 16 axe questions remain explicitly deferred. Review next two batches for relevant evidence; do not escalate campaign mysteries as factual reconstruction gaps.
+
+## Batch 17 — Final dispositions (December 9, 2026)
+
+- **Resolved:** guardian alliance (Narci's explanation in S57); Weary's vision (player interpretation: possible failed future, not DM-confirmed mechanics); Narci alive at S57; Aldren Fighter/Echo Knight; Iron Peninsula continent, parent Astodan; Garth and Red Church attitudes; Zorth's Emporium parent intentionally blank. Zonk retained for lore. Minor taverns consolidated into Bloomsburrow.
+- **Await Evidence — originating Batch 17; review 18, disposition by 19:** A16 soul-separation referent, A17 uncertain deity names, concealed surge on 100, uncertain item mechanics/recipients if materially relevant. Review subsequent recaps before asking. Do not escalate genuine campaign mysteries or automatically extend deadlines.
+- **Campaign Mysteries:** Godric's ascension, Fox, God of Undeath, spires (knowledge only), Zorth's master/nature/alignment, second portal, Queen Isabel. Godric's Blessing remains a possible in-character follow-up. No spoiler solicitation.
+- **Low Priority / nonblocking:** exact S59 attendance, remaining loot attribution, Aldren's homeland (player will provide when remembered), exact soul gem quantities (Emily answered as far as possible), other incidental details. Do not infer exact values.
+- Dalton's two axe questions remain explicitly deferred, nonblocking. Keep prior unresolved historical evidence and private supplemental knowledge separate. See [[SOD_Phase3_Batch17_Restricted_Supplemental_Evidence]].

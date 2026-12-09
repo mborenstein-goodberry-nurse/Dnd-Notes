@@ -3,7 +3,7 @@ type: Creature
 date: 04-17-2026
 world: Astodan
 status: Alive
-summary: Queen of the Griffin Empire
+summary: "Queen of the Griffin Empire and original patron of the party; her changed behavior and the Red Church's rise raise concerns."
 attitude: Helpful
 alignment: Unaligned
 aliases:
@@ -12,7 +12,7 @@ tags: []
 campaigns:
 - Sands of Desolation
 subtype: NPC
-statusAsOf: '[[It Begins...]]'
+statusAsOf: '[[All the Homies love Garth the Guild Guard]]'
 location: '[[Isabel''s Castle]]'
 home: null
 origin: null
@@ -54,9 +54,7 @@ portrait: null
 
 ## Description
 
-- **Session 9 (report sent, not an appearance):** The party sent a 25-word message by an apparent *[[The Wanderer's Guide to the Multiverse/Spells/Sending|Sending]]* spell, reporting the consolidated Towers of Icarus, recovered hemisphere, and duergar investigation ([[Campaigns/Sands of Desolation/Session Journal/Falatir's Sacrifice|Session 9]]). **No reply is recorded**, and Queen Isabel's `statusAsOf` remains her last confirmed physical appearance in Session 1. Queen Isabel must not be confused with the separate [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]].
-
-> Mission Update: Towers of Icarus investigated. Reduced to one tower. Hemispherical artifact found, corrupting influence. Suppressing duergar for information therein from Mechanical Wonder Founders. Over.
+Queen Isabel rules the [[Griffin Empire]] and originally commissioned the adventurers to recover powers that might help reclaim [[The Wastes]]. The empire was known for racial inclusivity and opposition to slavery. [[Narci]] reported contact with her, but subsequent reports from [[Garth]] and [[Zonk]] describe changed behavior, rising influence of the [[Red Church]], and growing exclusion of nonhumans. Her personal aide, [[Sir Alabaster]], is reportedly imprisoned. The cause of these changes and the rumors about her identity are unresolved; the party has not independently verified them. She is distinct from [[Isabelle]], the former queen of Sirvana.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -289,13 +287,20 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **Session 1:** Summoned the adventurers at [[Isabel's Castle]] to investigate the [[Tower of Icarus]] and [[Luciferian Caldera]] for powers that might help reclaim [[The Wastes|the Wastes]] from spreading corruption.
-- **[[Campaigns/Sands of Desolation/Session Journal/Falatir's Sacrifice|Session 9]] — Remote mission report:** The party sent a brief update concerning the altered [[Worlds/Astodan/Places/Tower of Icarus|Tower of Icarus]], the strange hemisphere, and their investigation of the duergar threat. The surviving wording suggests *[[The Wanderer's Guide to the Multiverse/Spells/Sending|Sending]]*. No reply is recorded. **Queen Isabel was not seen in person**, so her last-appearance `statusAsOf` is unchanged.
+
+
+- **[[Falatir's Sacrifice|Session 9]] — original message:** “Mission Update: Towers of Icarus investigated. Reduced to one tower. Hemispherical artifact found, corrupting influence. Suppressing duergar for information therein from Mechanical Wonder Founders. Over.”
+
+- **[[Isabel's Castle]] — Session 1:** Summoned the adventurers at [[Isabel's Castle]] to investigate the [[Tower of Icarus]] and [[Luciferian Caldera]] for powers that might help reclaim [[The Wastes|the Wastes]] from spreading corruption.
+- **[[Falatir's Sacrifice|Session 9]] — Remote mission report:** The party sent a brief update concerning the altered [[Tower of Icarus]], the strange hemisphere, and their investigation of the duergar threat. The surviving wording suggests *[[Sending]]*. No reply is recorded. **Queen Isabel was not seen in person**, so her last-appearance `statusAsOf` is unchanged.
 
 
 
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci says she has been communicating with the queen and that a group of hers is traveling toward Gaia’s Cradle. Rumors of her replacement by a devil are described as lies to sow dissent; a name sounding like Alarak is mentioned, but the source of the rumors remains unidentified. A12 01:54–01:55.
+- **[[Lore Galore]] (Session 52):** Narci says she has been communicating with the queen and that a group of hers is traveling toward Gaia’s Cradle. Rumors of her replacement by a devil are described as lies to sow dissent; a name sounding like Alarak is mentioned, but the source of the rumors remains unidentified. A12 01:54–01:55.
+
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Garth reports her changed behavior, increasing Red Church influence and less welcoming attitude toward nonhumans. Identity and reasons unresolved in-character.
+- **[[Diamonds are a Girl's Best Friend]] (Session 59):** Zonk reports that Alabaster, the queen's personal aide, has been imprisoned.
 
 ## Additional Details
 
@@ -304,4 +309,4 @@ if (mysteries.length) {
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
 
 > [!note]- ✧ Name distinction
-> Session 42 recognition concerns the party member [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], former queen of the united Kingdom of Sirvana. This note tracks Queen Isabel of the Griffin Empire; do not merge identities or change this NPC’s status based on the tavern scene.
+> Session 42 recognition concerns the party member [[Isabelle]], former queen of the united Kingdom of Sirvana. This note tracks Queen Isabel of the Griffin Empire; do not merge identities or change this NPC’s status based on the tavern scene.

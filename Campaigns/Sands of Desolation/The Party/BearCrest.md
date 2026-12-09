@@ -4,8 +4,8 @@ subtype: PC
 date: 04-03-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Awakened bear sent to defeat Thornwick
-status: On the Hunt
+summary: Awakened brown bear tasked by his ancestors with hunting Evil Noisy Owlbear.
+status: Active
 aliases:
 - Bear
 - Wanton Bearcrest
@@ -13,17 +13,19 @@ aliases:
 tags: []
 attitude: Friendly
 alignment: Lawful Good
-statusAsOf: null
-player: null
-race: null
+statusAsOf: '[[All the Homies love Garth the Guild Guard]]'
+player: Zach
+race: Awakened bear
 class: null
-subclass:
-level: null
+subclass: null
+level: 16
 home: null
-location: null
+location: '[[Bloomsburrow]]'
 affiliations: []
 relations: []
 image: null
+party: Material Plane
+startingLevel: 16
 ---
 # BearCrest
 
@@ -36,6 +38,8 @@ image: null
 >
 > **Level:** `VIEW[{level}]`
 >
+> **Party:** `=this.party`
+>
 > **Status:** `VIEW[{status}]`
 >
 > **Home:** `=this.home`
@@ -45,11 +49,20 @@ image: null
 ## Description
 
 
+
+Awakened brown bear tasked by his ancestors with hunting Evil Noisy Owlbear.
+
 ## Background & History
 
 
+
+Expects to become an ordinary bear when his task ends. His ancestors are the source of his inquisitorial authority; he is pursuing a sacred relic.
+
 ## Personality & Motivations
 
+
+
+Hunts [[Evil Noisy Owlbear]]. His class may be Druid (player recollection, unconfirmed).
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -281,6 +294,15 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
+
+
+
+
+- **[[The Gay Clicker]] (Session 57):** Assigned to the Material Plane party at the formal split; all characters advance to **level 16**.
+
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Travels with the Material Plane party to the Griffin Empire and stops in Bloomsburrow.
+
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Receives an axe formerly belonging to Owlbear via Thornwick; uses its scent to track Evil Noisy Owlbear toward the Dwarven Forge. Exact axe identity unknown.
 
 ## Additional Details
 

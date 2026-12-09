@@ -4,7 +4,7 @@ subtype: PC
 date: 03-31-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: 'Shadar-Kai realm wanderer introduced in Session 49; Divine Soul sorcerer with unusual green healing magic and an unresolved curse.'
+summary: Shadar-Kai realm wanderer introduced in Session 49; Divine Soul sorcerer with unusual green healing magic and an unresolved curse.
 status: Active
 aliases:
 - Wynn
@@ -12,18 +12,22 @@ aliases:
 tags: []
 alignment: Neutral
 attitude: Friendly
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]]'
+statusAsOf: '[[The Gay Clicker]]'
 player: Zach
-race: '[[The Wanderer''s Guide to the Multiverse/Races/Shadar-Kai|Shadar-Kai]]'
-class: '[[The Wanderer''s Guide to the Multiverse/Classes/Sorcerer/Sorcerer|Sorcerer]]'
-subclass: '[[The Wanderer''s Guide to the Multiverse/Classes/Sorcerer/Divine Soul|Divine Soul]]'
-level: 15
+race: '[[Shadar-Kai]]'
+class: '[[Sorcerer]]'
+subclass: '[[Divine Soul]]'
+level: 16
 home: null
-location: '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
+location: '[[Gaia''s Cradle]]'
 affiliations: []
-relations: []
+relations:
+- person: '[[Godric Griffith]]'
+  type: Divine patron
+  certainty: Confirmed
 image: null
 startingLevel: 14
+party: Shadowfell
 ---
 # Wynn
 
@@ -35,6 +39,8 @@ startingLevel: 14
 > **Class:** `$= (() => { function formatPartyClass(character) { const list = value => value == null ? [] : (Array.isArray(value) || dv.isArray(value)) ? Array.from(value) : [value]; const text = value => value == null ? "" : typeof value.markdown === "function" ? value.markdown() : String(value).trim(); const present = value => { const s = text(value); return s !== "" && s.toLowerCase() !== "null"; }; const knownSubclass = value => present(value) && text(value).toLowerCase() !== "unknown"; const classes = list(character.class); const subclasses = list(character.subclass); const classText = classes.filter(present).map(text).join("; "); const subclassText = subclasses.filter(knownSubclass).map(text).join("; "); if (!classText) return subclassText ? "Subclass: " + subclassText : "-"; if (!subclassText) return classText; if (classes.length === subclasses.length && classes.every(present)) { return classes.map((value, i) => text(value) + (knownSubclass(subclasses[i]) ? " (" + text(subclasses[i]) + ")" : "")).join("; "); } return classText + " (Subclasses: " + subclassText + ")"; } return formatPartyClass(dv.current()); })()`
 >
 > **Level:** `VIEW[{level}]`
+>
+> **Party:** `=this.party`
 >
 > **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
 >
@@ -283,21 +289,27 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** Joins the party at [[Worlds/Astodan/Places/Yomen's Rest|Yomen's Rest]] as a wanderer between realms. Visits Renline, seeks an apothecary and goes to [[Worlds/Astodan/Places/Drinkie Pad|Drinkie Pad]] with [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] and [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]. Meets [[Worlds/Astodan/People/Pong Lenis|Pong Lenis]] and hears of [[Worlds/Astodan/People/Cascade|Cascade]].
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** Helps Diane contain the burning cart, obtains a wanted poster depicting Jonks’s mask and heals Weary. A surge permanently reduces a Strength modifier by two; player considers Wynn the probable recipient, not confirmed.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Pong Lenis|Pong Lenis]] (Session 51):** Identifies himself as a Divine Soul sorcerer and recognizes that the [[Campaigns/Sands of Desolation/Other/Rejuvenation Engine|Rejuvenation Engine]] appears hungry; helps the party investigate its feeding behavior.
+- **[[The Whole Burrito]] (Session 49):** Joins the party at [[Yomen's Rest]] as a wanderer between realms. Visits Renline, seeks an apothecary and goes to [[Drinkie Pad]] with [[Diane]] and [[Weary]]. Meets [[Worlds/Astodan/People/Pong Lenis|Pong Lenis]] and hears of [[Cascade]].
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Feels discomfort upon inspecting the [[Campaigns/Sands of Desolation/Other/The Fox's Cursed Coins|The Fox's Cursed Coins]] in Zorth’s shop and tries unsuccessfully to persuade Weary to relinquish them. Draws the fox-head symbol for [[Worlds/Astodan/People/Narci|Narci]] and identifies [[Worlds/Astodan/People/The Fox|The Fox]] as the entity that banished him here. Its reasons and the means of returning home remain unknown. Learns of [[Worlds/Astodan/People/Sylas|Sylas]]’s historical work as an armorer and mechanic for [[Worlds/Astodan/Organizations/Arcana Unleashed|Arcana Unleashed]]; the next session’s recap explicitly distinguishes this as new information for Wynn rather than for the entire party.
+- **[[Code Names for Gay Sex]] (Session 50):** Helps Diane contain the burning cart, obtains a wanted poster depicting Jonks’s mask and heals Weary. A surge permanently reduces a Strength modifier by two; player considers Wynn the probable recipient, not confirmed.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Let us Battle!|Let us Battle!]] (Session 53):** Casts Sunburst against enemy forces and siege towers.
+- **[[Campaigns/Sands of Desolation/Session Journal/Pong Lenis|Pong Lenis]] (Session 51):** Identifies himself as a Divine Soul sorcerer and recognizes that the [[Rejuvenation Engine]] appears hungry; helps the party investigate its feeding behavior.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/The Battle Rages On|The Battle Rages On]] (Session 54):** Heals [[Campaigns/Sands of Desolation/Other/Soren|Soren]], briefly turns into a rabbit, then participates in the east-gate defense.
+- **[[Lore Galore]] (Session 52):** Feels discomfort upon inspecting the [[The Fox's Cursed Coins]] in Zorth’s shop and tries unsuccessfully to persuade Weary to relinquish them. Draws the fox-head symbol for [[Narci]] and identifies [[The Fox]] as the entity that banished him here. Its reasons and the means of returning home remain unknown. Learns of [[Sylas]]’s historical work as an armorer and mechanic for [[Arcana Unleashed]]; the next session’s recap explicitly distinguishes this as new information for Wynn rather than for the entire party.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Bring Back Bang!|Bring Back Bang!]] (Session 55):** Receives Godric’s Blessing; effects and duration unknown to the party. Player attendance is uncertain, but character involvement is recorded.
+- **[[Let us Battle!]] (Session 53):** Casts Sunburst against enemy forces and siege towers.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Likely present at the final battle (DM recollection); individual actions unknown.
+- **[[The Battle Rages On]] (Session 54):** Heals [[Soren]], briefly turns into a rabbit, then participates in the east-gate defense.
+
+- **[[Bring Back Bang!]] (Session 55):** Receives Godric’s Blessing; effects and duration unknown to the party. Player attendance is uncertain, but character involvement is recorded.
+
+- **[[Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Likely present at the final battle (DM recollection); individual actions unknown.
+
+- **[[The Gay Clicker]] (Session 57):** Assigned to the Shadowfell party at the formal split; all characters advance to **level 16**.
+
+- **[[The Gay Clicker]] (Session 57):** The planar merger lifts a restriction on discussing his past. Says the Fox rules the Shadowfell, the Raven Queen has lost control, and the disguised Fox branded him to sever his divine light. Banished by the Raven Queen, reason unknown; family whereabouts unknown. The Fox’s coins cause the brand pain. Names [[Godric Griffith]] as patron. His suspicion of an undead army is not verified.
 
 ## Additional Details
 

@@ -5,17 +5,17 @@ world: Astodan
 tags: []
 status: Active
 attitude: Helpful
-summary: Weary's Home Kingdom
+summary: "Weary's home kingdom; ringed defenses against the Wastes, with growing religious division."
 campaigns:
-  - Sands of Desolation
+- Sands of Desolation
 locationType: Kingdom
-statusAsOf: "[[It Begins...]]"
-parentLocation: "[[The Grand Eye]]"
-map:
-location:
+statusAsOf: '[[All the Homies love Garth the Guild Guard]]'
+parentLocation: '[[The Grand Eye]]'
+map: null
+location: null
 mapmarker: Region/Nature
 aliases: []
-image:
+image: null
 ---
 # Griffin Empire
 
@@ -65,10 +65,7 @@ image:
 
 ## Description
 
-The [[Griffin Empire]] includes [[Tangambalanga]], the hometown of [[Weary]] and his metalworking family. The recovered pre-session world overview identifies **[[Queen Isabel]]** (spelled *Isabelle* in the original document) as its ruler, and portrays the empire as inclusive of different races and opposed to slavery. These are the period's original worldbuilding notes; later circumstances may differ.
-
-*Source: original Google Docs pre-session notes, pp. 32, 41, and 47.*
-
+A kingdom on [[The Grand Eye]] ruled by [[Queen Isabel]], with capital [[Griffin Home]] and [[Weary]]'s hometown [[Tangambalanga]]. Its original reputation for inclusion and opposition to slavery is increasingly challenged by reports of the [[Red Church]]'s influence and less welcoming attitudes toward nonhumans. Its enormous ringed walls hold against the expanding Wastes; the [[Old Guard]] continues to protect outer settlements. A second portal has reportedly awakened within the empire, but its destination and exact location remain unknown.
 
 ## Notable Locations
 ```dataviewjs
@@ -672,10 +669,12 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
+
 **Before Sands of Desolation:** Weary fled his family home after a Wild Magic accident involving his younger brother [[Warrick]]. Roughly a year after the first campaign, he and [[Diane]] returned to Tangambalanga to investigate the sudden silence of his parents' letters, but the family was missing.
 
 *Source: player retrospective account, 2026-11-05; the empire's later politics should be reconstructed from session evidence.*
 
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Immense ringed stone walls hold against the expanding Wastes. Garth reports Old Guard displacement and the rise of the Red Church in the inner ring. A second portal has awakened somewhere within the empire; destination unknown.
 
 ## Additional Details
 

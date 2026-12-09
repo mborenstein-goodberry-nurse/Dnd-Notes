@@ -4,18 +4,17 @@ date: 12-08-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: How did the Fox gain power in the Shadowfell, who aided it, and what does it seek through curses and bargains?
+summary: "How did the Fox gain power in the Shadowfell, who aided it, and what does it seek through curses, bargains and a suspected undead army?"
 people:
-- '[[Worlds/Astodan/People/The Fox|The Fox]]'
-- '[[Worlds/Astodan/People/Narci|Narci]]'
-- '[[Campaigns/Sands of Desolation/The Party/Wynn|Wynn]]'
+- '[[The Fox]]'
+- '[[Narci]]'
+- '[[Wynn]]'
 organizations: []
 places: []
-firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
+firstSeen: '[[Lore Galore]]'
+lastSeen: '[[The Gay Clicker]]'
 tags: []
 ---
-
 # The Fox's Rise to Power
 
 > [!fas-infobox|right no-title] Mystery Overview
@@ -31,9 +30,12 @@ tags: []
 
 ## What We Know
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]:** Narci identifies the symbol Wynn draws as the Fox. It appeared in the Shadowfell within roughly twenty years and quickly beat back the Raven Queen. Narci believes it had help but does not identify a helper. Wynn states it banished him to this plane.
+
+- **[[Lore Galore]]:** Narci identifies the symbol Wynn draws as the Fox. It appeared in the Shadowfell within roughly twenty years and quickly beat back the Raven Queen. Narci believes it had help but does not identify a helper. Wynn states it banished him to this plane.
 - Narci identifies the Fox as the maker of cursed coins and a creature offering bargains on this plane. The five coins Weary relinquishes display a curse and necromantic aura. The larger purpose of those bargains, the Fox’s nature and its benefactor remain unknown.
 - Earlier encounters provide relevant context without demonstrating that every coin or token is the same object.
+
+- **[[The Gay Clicker]]:** Wynn says the Fox rules the Shadowfell after the Raven Queen lost control, branded him and attempted to sever his light. Suspects an undead army. Exact ascent mechanism and why Wynn was exiled unknown.
 
 ## Discoveries
 
@@ -173,7 +175,7 @@ if (!hasAssociations) {
 
 ## Related Notes
 
-- [[Campaigns/Sands of Desolation/Other/The Fox's Cursed Coins|The Fox's Cursed Coins]]
-- [[Campaigns/Sands of Desolation/Mysteries/The Fox's Token|The Fox's Token]]
-- [[Campaigns/Sands of Desolation/Mysteries/Falatir's Search|Falatir's Search]]
-- [[Worlds/Astodan/People/The Fox|The Fox]]
+- [[The Fox's Cursed Coins]]
+- [[The Fox's Token]]
+- [[Falatir's Search]]
+- [[The Fox]]

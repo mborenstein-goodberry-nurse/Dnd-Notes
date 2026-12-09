@@ -3,19 +3,19 @@ type: Place
 date: 04-23-2026
 world: Astodan
 attitude: Hostile
-summary: Giant wasteland/desert
+summary: "Devastated territory of the former Scorpinox Empire, now expanding under necrotic darkness."
 tags: []
 campaigns:
 - Sands of Desolation
 locationType: Kingdom
 status: Unknown
-statusAsOf:
-parentLocation: "[[The Grand Eye]]"
-map:
-location:
+statusAsOf: '[[All the Homies love Garth the Guild Guard]]'
+parentLocation: '[[The Grand Eye]]'
+map: null
+location: null
 mapmarker: Region/Nature
 aliases: []
-image:
+image: null
 ---
 # The Wastes
 
@@ -64,10 +64,8 @@ image:
 
 
 ## Description
-The Wastes occupy the territory associated with the former **Scorpinox Empire**, whose capital was the [[City of Rust|City of Brass]] before its devastation. The original pre-session setting briefing describes the **[[Worlds/Astodan/History/Equalizer War|Equalizer War]]** as a thousand-year global conflict that ended centuries before the campaign when an enormous spell reduced the empire to ash and dust. Undead subsequently poured from the region. This is a **historical briefing account**, and its details may have been revised by the DM.
 
-The far more recent ritual involving [[Warrick]] and the necrotic spires is a **separate event** and must not be presented as the origin of the ancient Wastes.
-
+The territory of the former **Scorpinox Empire**, whose capital was the [[City of Rust|City of Brass]]. The original setting briefing associates its devastation and subsequent undead with the [[Equalizer War]]. [[Warrick]]'s much later ritual and the [[The Necrotic Spires|Necrotic Spires]] are separate from that ancient catastrophe. The Wastes now expand beneath perpetual darkness, with patches taking on Shadowfell traits as the spires anchor the planes together.
 
 ## Notable Locations
 ```dataviewjs
@@ -671,15 +669,18 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/We find Thornwick's Son|Session 13]]:** The company enters the Wastes, where its caravan wheels struggle in the sand and a necrotic spire rises to the northwest. Weary creates temporary leather treads; nearby corruption interferes with Wild Magic and makes Diane's stronger divine spellcasting unusually difficult. Mechanically augmented undead ambush the party.
-- **[[Campaigns/Sands of Desolation/Session Journal/Blueberry Weary|Session 14]]:** The party defeats the undead, collects two necrotic bones, and first sees the long-rumored Nightwalkers. The claim of three Nightwalkers per spire is reported knowledge, not an independently verified count at every spire. The company continues onward to New Phyrexia.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]]:** While traveling away from New Phyrexia, the party observed at least one Necrotic Spire and reported distant Nightwalkers. A massive skeletal pursuer with devastating **necrotic breath** appeared amid a violent supernatural storm. No species, origin, or causal explanation for the storm is confirmed. During the escape **Noisy Owlbear was killed**; a Wild Magic surge accidentally deafened the party, and Thornwick’s **Immovable Rod** helped delay the pursuer. At the boundary of Foo Fighter territory, the storm did **not** cross. Why the boundary stopped it remains unknown.
+- **[[We find Thornwick's Son|Session 13]]:** The company enters the Wastes, where its caravan wheels struggle in the sand and a necrotic spire rises to the northwest. Weary creates temporary leather treads; nearby corruption interferes with Wild Magic and makes Diane's stronger divine spellcasting unusually difficult. Mechanically augmented undead ambush the party.
+- **[[Blueberry Weary|Session 14]]:** The party defeats the undead, collects two necrotic bones, and first sees the long-rumored Nightwalkers. The claim of three Nightwalkers per spire is reported knowledge, not an independently verified count at every spire. The company continues onward to New Phyrexia.
 
-- **Separate expedition after the Infinite Mausoleum split:** [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] and [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] encountered floating islands and observed Nightwalkers apparently patrolling the Wastes, possibly near [[Worlds/Astodan/Places/City of Rust|City of Rust]]. They recruited Gork as a guide. See [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]].
+- **[[A Deal Broken]]:** While traveling away from New Phyrexia, the party observed at least one Necrotic Spire and reported distant Nightwalkers. A massive skeletal pursuer with devastating **necrotic breath** appeared amid a violent supernatural storm. No species, origin, or causal explanation for the storm is confirmed. During the escape **Noisy Owlbear was killed**; a Wild Magic surge accidentally deafened the party, and Thornwick’s **Immovable Rod** helped delay the pursuer. At the boundary of Foo Fighter territory, the storm did **not** cross. Why the boundary stopped it remains unknown.
+
+- **Separate expedition after the Infinite Mausoleum split:** [[Thornwick]] and [[Damien Castellanos|Damien]] encountered floating islands and observed Nightwalkers apparently patrolling the Wastes, possibly near [[City of Rust]]. They recruited Gork as a guide. See [[SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]].
 - **Session 42 historical clarification:** Scorpinox (Scorpionox) is also the Sorcerer Kingdom; its colony is associated with the Wastes-option chamber of the Infinite Mausoleum.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci describes the older kingdom as the maker of the [[Campaigns/Sands of Desolation/Other/Rejuvenation Engine|Rejuvenation Engine]], recovered in postwar expeditions. She reports that the Wastes are expanding and identifies the more recent spires as the result of Warrick’s failed ritual; the ancient catastrophe and recent expansion must not be conflated. See [[Worlds/Astodan/History/Equalizer War|Equalizer War]] and [[Campaigns/Sands of Desolation/Mysteries/The Necrotic Spires|The Necrotic Spires]].
+- **[[Lore Galore]] (Session 52):** Narci describes the older kingdom as the maker of the [[Rejuvenation Engine]], recovered in postwar expeditions. She reports that the Wastes are expanding and identifies the more recent spires as the result of Warrick’s failed ritual; the ancient catastrophe and recent expansion must not be conflated. See [[Equalizer War]] and [[The Necrotic Spires]].
+
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Sandstorm rises, blocks sunlight and leaves perpetual darkness. Land turns to dust and patches take on Shadowfell traits. Necrotic spires hold the two planes together.
 
 ## Additional Details
 

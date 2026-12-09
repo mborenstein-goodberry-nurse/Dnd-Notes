@@ -123,7 +123,7 @@ Keep linked values in valid YAML. For example, a summary with a link can be ente
 summary: "The party returned the missing shipment to [[Mira Vale]] in [[Briarford]]."
 ```
 
-Use full vault-relative link paths with short display aliases if several notes share a name. The journal title, real-world date and summary are intentionally distinct: a title tells you which adventure it is; the date tells you when you played; the summary tells you what changed.
+Use the shortest unambiguous wikilink. If several notes share a name, qualify the path and use a short display alias. Escape the alias pipe inside Markdown table cells (`[[Name\|Display]]`). The journal title, real-world date and summary are intentionally distinct: a title tells you which adventure it is; the date tells you when you played; the summary tells you what changed.
 
 ### Real-world time and in-game time
 
@@ -178,7 +178,7 @@ Use the following standard to keep attendance readable and the Party and Locatio
 1. **Group characters by player.** Keep characters controlled by the same player together in a single comma-separated entry when they participate without distinct qualifications. Do not infer attendance or player ownership merely to create a group.
 2. **Separate contextual entries.** Give a character requiring additional explanatory text (such as an uncertain presence, capture or shared-body qualification) a separate bullet. Place these entries below the unqualified participants. If a shared-player group contains a character requiring distinct context, preserve the qualification even if the group must be separated.
 3. **Alphabetize unqualified entries.** Sort the characters within a same-player group alphabetically by displayed name, and sort the unqualified groups and individual entries by their first displayed character name. Contextual entries are exempt from alphabetical ordering.
-4. **Preserve meaningful groups.** Group same-player characters or established shared-body entries only where the shared context is accurate. Keep unrelated players on separate bullets. Visual balance against Locations is secondary; do not combine unrelated characters just to meet a bullet target.
+4. **Balance the Party card.** Aim for the number of Locations bullets + 1 Party bullet when practical. Group same-player characters and preserve meaningful shared-body or contextual entries. Unqualified unrelated characters may share a comma-separated bullet to balance the cards; keep alphabetical ordering and do not fabricate attendance or relationships. If the target conflicts with accurate grouping or a small roster, preserve accuracy.
 5. **Put general attendance qualifications last.** A statement such as `Remaining attendance unverified` belongs on its own final bullet. If attendance is entirely undocumented, use `Not documented` rather than guessing a roster.
 
 The cards may have unequal heights. Retain separate entries and useful qualifications rather than forcing equal height.

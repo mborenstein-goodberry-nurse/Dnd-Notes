@@ -4,24 +4,26 @@ subtype: PC
 date: 04-07-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Bug man who's helping us out
-status: Being Corrupted
+summary: Four-armed telepathic musician stranded on Astodan.
+status: Active
 aliases:
 - Jiminey Frickit
 tags: []
 attitude: Unhelpful
 alignment: Chaotic Neutral
-statusAsOf: null
-player: null
-race: null
-class: null
-subclass:
-level: null
+statusAsOf: '[[All the Homies love Garth the Guild Guard]]'
+player: Daniel
+race: Thri-Keen
+class: '[[Bard]]'
+subclass: null
+level: 16
 home: null
-location: null
+location: '[[Bloomsburrow]]'
 affiliations: []
 relations: []
 image: null
+party: Material Plane
+startingLevel: 16
 ---
 # Jimminey
 
@@ -34,6 +36,8 @@ image: null
 >
 > **Level:** `VIEW[{level}]`
 >
+> **Party:** `=this.party`
+>
 > **Status:** `VIEW[{status}]`
 >
 > **Home:** `=this.home`
@@ -43,11 +47,20 @@ image: null
 ## Description
 
 
+
+Four-armed telepathic musician stranded on Astodan.
+
 ## Background & History
 
 
+
+His brother shot down his ship while Jimminey was trying to return him to their parents. At the Bloomsburrow tavern he says he has been stranded for two years, is seven years old and does not sleep. The age/brother account in Session 57 conflicts with this; chronology remains unresolved.
+
 ## Personality & Motivations
 
+
+
+Communicates and performs music telepathically.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -279,6 +292,15 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
+
+
+
+
+- **[[The Gay Clicker]] (Session 57):** Assigned to the Material Plane party at the formal split; all characters advance to **level 16**.
+
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Travels with the Material Plane party to the Griffin Empire and stops in Bloomsburrow.
+
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Performs telepathically at [[Bloomsburrow|Critterer Crawlies]] and earns **30 gp**; hears reports about Tangambalanga.
 
 ## Additional Details
 

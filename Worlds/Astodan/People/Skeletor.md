@@ -4,18 +4,18 @@ subtype: NPC
 date: 12-03-2026
 world: Astodan
 campaigns:
-- Sands of Desolation
-status: Unknown
-statusAsOf: null
-attitude: Unknown
-location: null
-home: null
-origin: null
+  - Sands of Desolation
+status: Undead
+statusAsOf: "[[The Gay Clicker]]"
+attitude: Hostile
+location:
+home:
+origin:
 affiliations: []
 relations: []
 aliases: []
-summary: Figure documented in retrospective lore; in-character identity and role not yet established.
-portrait: null
+summary: "Four-armed undead skeletal orb thief, identified retrospectively after the Tree of Life encounter."
+portrait:
 tags: []
 ---
 # Skeletor
@@ -52,7 +52,7 @@ tags: []
 
 ## Description
 
-The surviving reconstructed journals through Session 42 do not establish an encounter with this figure. His role is retained separately as retrospective information.
+A four-armed undead skeletal figure, retrospectively identified by the player as Skeletor. A metallic object is embedded in his ribcage. He grievously wounded [[Narci]] and escaped with the orb through an arcane gate. He is distinct from [[Vinear]]; whether the party recognized him by name at the time is unverified.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -284,11 +284,14 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-No verified in-character encounter or identification through Session 42.
+
+No verified encounter through Session 42; see the subsequent Session 57 encounter below.
+
+- **[[The Gay Clicker]] (Session 57):** A four-armed necrotic skeletal figure grievously wounds Narci, feeds part of her body to the orb, and escapes through an arcane gate with it. A metallic object is embedded in its ribcage. The player identifies the creature as Skeletor retrospectively; recognition by the party is not established.
 
 ## Additional Details
 
 > [!warning]- ✧ Out-of-Character Knowledge
-> Skeletor is a younger brother of [[Worlds/Astodan/People/Anuberath|Anuberath]] and brother of [[Worlds/Astodan/People/Asriel|Asriel]]. Earlier player-reported DM hints describe Skeletor as the principal antagonist and name the three brothers among major antagonist figures. The player’s earlier suspicion concerning Diane’s boundary warning specifically concerns Anuberath, not an established action by Skeletor.
+> Skeletor is a younger brother of [[Anuberath]] and brother of [[Asriel]]. Earlier player-reported DM hints describe Skeletor as the principal antagonist and name the three brothers among major antagonist figures. The player’s earlier suspicion concerning Diane’s boundary warning specifically concerns Anuberath, not an established action by Skeletor.
 >
-> The possible association of the brothers with the Sorcerer Kingdom, Equalizer War and Infinite Mausoleum is not established history. Sources: [[Campaigns/Sands of Desolation/Mysteries/Who Warned Diane at the Foo Fighter Border|boundary warning mystery]]; [[SOD_Phase3_Batch12_Clarification_Ledger|Batch 12 clarification ledger]].
+> The possible association of the brothers with the Sorcerer Kingdom, Equalizer War and Infinite Mausoleum is not established history. Sources: [[Who Warned Diane at the Foo Fighter Border|boundary warning mystery]]; [[SOD_Phase3_Batch12_Clarification_Ledger|Batch 12 clarification ledger]].

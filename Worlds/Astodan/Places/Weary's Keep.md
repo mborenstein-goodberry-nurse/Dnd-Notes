@@ -5,12 +5,12 @@ world: Astodan
 tags: []
 status: Other
 attitude: Helpful
-summary: Keep earned by Weary through the Deck of Many Things; located in Tangambalanga in the northeastern Griffin Empire.
+summary: "Keep earned through the Deck of Many Things, located in Tangambalanga; not yet secured."
 campaigns:
 - Sands of Desolation
 locationType: Manor/Castle
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Touching Kona''s Wood|Touching Kona''s Wood]]'
-parentLocation: '[[Worlds/Astodan/Places/Tangambalanga|Tangambalanga]]'
+statusAsOf: '[[Diamonds are a Girl''s Best Friend]]'
+parentLocation: '[[Tangambalanga]]'
 map: null
 location: null
 mapmarker: null
@@ -65,7 +65,7 @@ image: null
 
 ## Description
 
-A keep earned by [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] through the Deck of Many Things. Session 44 establishes the land in the northeastern Griffin Empire; the keep is located in [[Worlds/Astodan/Places/Tangambalanga|Tangambalanga]], confirmed retrospectively by the player. The older note recorded its status as Restored, but no recovered account establishes its condition at this historical checkpoint. Other is used because Restored is not an available Place status; the previous wording is retained here for provenance.
+A keep earned by [[Weary]] through the Deck of Many Things, located in [[Tangambalanga]] in the northeastern [[Griffin Empire]]. Reports describe its sudden appearance, an expected new lord, and darkness, decay and plague nearby. Weary has not yet secured it, and its condition remains unknown.
 
 ## Notable Locations
 ```dataviewjs
@@ -669,9 +669,12 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood|Touching Kona's Wood]] (Session 44):** The land is identified as in the northeast of the Griffin Empire. Player retrospectively recalls Wiley chose Tangambalanga at about this point; existing parent location is retained.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** Weary recalls his land while traveling toward the Griffin Empire; the original journal places it in the Heralds of Draconia, conflicting with Session 44.
+- **[[Touching Kona's Wood]] (Session 44):** The land is identified as in the northeast of the Griffin Empire. Player retrospectively recalls Wiley chose Tangambalanga at about this point; existing parent location is retained.
+
+- **[[The Whole Burrito]] (Session 49):** Weary recalls his land while traveling toward the Griffin Empire; the original journal places it in the Heralds of Draconia, conflicting with Session 44.
+
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Garth says a keep appeared nearly overnight and a new lord was expected to rule the lands. Reports of darkness, decay and plague are not yet investigated. Weary has not secured the keep.
 
 ## Additional Details
 
@@ -681,4 +684,3 @@ if (results.length) {
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > Mason confirms the location as Tangambalanga using later knowledge; the Session 49 account may reflect a misunderstanding or changing information. Retain Session 44 as the historical location evidence and do not treat the later clarification as an in-world revelation here. The condition of the keep remains unverified at this checkpoint.
-

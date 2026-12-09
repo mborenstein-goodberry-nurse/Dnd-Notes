@@ -6,19 +6,22 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Unknown
-statusAsOf: null
+statusAsOf: '[[The Gay Clicker]]'
 attitude: Unknown
 location: null
 home: null
 origin: null
 affiliations:
-- organization: '[[Worlds/Astodan/Organizations/Arcana Unleashed]]'
+- organization: '[[Arcana Unleashed]]'
   role: Historical member
   status: Unknown (present day)
   certainty: Confirmed (retrospective OOC)
-relations: []
+relations:
+- person: '[[Wynn]]'
+  type: Divine patron of
+  certainty: Confirmed by Wynn’s testimony
 aliases: []
-summary: Identified in the existing portrait record as King of the Griffin Empire and a historical Arcana Unleashed member.
+summary: "First king of the Griffin Empire, historical Arcana Unleashed member and Wynn's patron."
 portrait: '[[z_Assets/Sands of Desolation/Godric Griffith (Arcana Unleashed).png]]'
 tags: []
 ---
@@ -58,7 +61,7 @@ tags: []
 
 ## Description
 
-Identified in the existing [[Campaigns/Sands of Desolation/Other/Painting - Arcana Unleashed|Painting - Arcana Unleashed]] note as King of the [[Worlds/Astodan/Places/Griffin Empire|Griffin Empire]] and a member of [[Worlds/Astodan/Organizations/Arcana Unleashed|Arcana Unleashed]]. The retrospective portrait record confirms his identity in the historical group. His reign, current whereabouts, and relationship to the separately documented [[Worlds/Astodan/People/Queen Isabel|Queen Isabel]] are not established by the available sources.
+The first king of the [[Griffin Empire]] and historical member of [[Arcana Unleashed]], identified in the [[Painting - Arcana Unleashed|group portrait]]. [[Wynn]] names Godric as his patron in [[The Gay Clicker|Session 57]]. His apparent ascension, current form, whereabouts and the means by which he acquired patron-level power are unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -290,7 +293,10 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Identified by Isabelle in the historical portrait; December 4–5 clarification corrects the erroneous Charles I entry.
+
+- **[[Highlander Rules]] (Session 40):** Identified by Isabelle in the historical portrait; December 4–5 clarification corrects the erroneous Charles I entry.
+
+- **[[The Gay Clicker]] (Session 57):** Wynn names Godric as his patron. Identified as the Griffin Empire’s first king and historical Arcana Unleashed member. Ascension mechanism and current form unknown.
 
 ## Additional Details
 

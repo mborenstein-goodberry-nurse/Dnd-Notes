@@ -4,23 +4,25 @@ subtype: PC
 date: 04-14-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Magic Obsessed [[Ozzy]], probably
-status: Alive
+summary: Goliath wizard, seven feet eight inches tall.
+status: Active
 aliases: []
 tags: []
 attitude: Indifferent
 alignment: Chaotic Neutral
-statusAsOf: null
-player: null
-race: null
-class: null
-subclass:
-level: null
+statusAsOf: '[[The Gay Clicker]]'
+player: Vanessa
+race: Goliath
+class: '[[Wizard]]'
+subclass: null
+level: 16
 home: null
-location: null
+location: '[[Gaia''s Cradle]]'
 affiliations: []
 relations: []
 image: null
+party: Material Plane
+startingLevel: 16
 ---
 # Hisirdoux
 
@@ -33,6 +35,8 @@ image: null
 >
 > **Level:** `VIEW[{level}]`
 >
+> **Party:** `=this.party`
+>
 > **Status:** `VIEW[{status}]`
 >
 > **Home:** `=this.home`
@@ -42,11 +46,20 @@ image: null
 ## Description
 
 
+
+Goliath wizard, seven feet eight inches tall.
+
 ## Background & History
 
 
+
+His family was murdered; he learned to value magic through his father.
+
 ## Personality & Motivations
 
+
+
+Pursues magic.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -278,6 +291,9 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
+
+
+- **[[The Gay Clicker]] (Session 57):** Assigned to the Material Plane party at the formal split; all characters advance to **level 16**.
 
 ## Additional Details
 

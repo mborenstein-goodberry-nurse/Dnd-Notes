@@ -153,3 +153,7 @@ The December 2 v2 release preparation is recorded above. The assembled documenta
 **Return:** [[z_Documentation/99 - Maintainers Workshop|Maintainers Workshop]] · [[z_Documentation/The Archivist's Handbook|The Archivist's Handbook]]
 
 [[#Documentation Change Log|Back to top]]
+
+### December 9, 2026 — Batch 17 review
+
+Updated Chapters 5, 6, 7, 13 and 16 for selective minor NPC/establishment notes, settlement documentation, living entity descriptions, mystery summary and resolution scope, Party card balance, and link/body formatting checks. SOD multi-party tracking is a campaign-local trial, not a shared schema or template change. Quest presentation redesign deferred to v3. Live validation remains local.

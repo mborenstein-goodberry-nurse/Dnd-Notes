@@ -8,14 +8,14 @@ campaigns:
 - Sands of Desolation
 locationType: City
 status: Active
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]]'
-parentLocation: '[[Worlds/Astodan/Places/The Bauble|The Bauble]]'
+statusAsOf: '[[The Gay Clicker]]'
+parentLocation: '[[The Bauble]]'
 map: null
 location: null
 mapmarker: Settlement
 aliases: []
 image: null
-summary: Walled elemental city within the Bauble; siege repelled in Session 56, extent of damage unknown.
+summary: "Walled elemental city within the Bauble; siege repelled, damage uncertain."
 ---
 # Gaia's Cradle
 
@@ -65,8 +65,7 @@ summary: Walled elemental city within the Bauble; siege repelled in Session 56, 
 
 ## Description
 
-The only city within [[Worlds/Astodan/Places/The Bauble|The Bauble]], described as a large walled settlement backed against an ancient mountain range near the [[Worlds/Astodan/Places/Tree of Life|Tree of Life]]. Elementals and primordials inhabit the surrounding landscape. [[Worlds/Astodan/People/Narci|Narci]] receives the party here, and [[Worlds/Astodan/People/Bastion|Bastion]] and Bane guard the great tree. One mountainside is affected by a Necrotic Spire. A chamber in the city serves as a meeting or war room. At the close of Session 52, a combined celestial and demonic army threatens the city following the breach of the Bauble.
-
+The only city within [[The Bauble]], a large walled settlement backed against ancient mountains near the [[Tree of Life]]. Elementals and primordials inhabit the surrounding landscape. [[Narci]] receives and guides the party here, and a chamber serves as a meeting or war room. A Necrotic Spire affects a mountainside. The combined celestial and demonic siege was repelled in [[Thornwick Fingered Gideon... TO DEATH!!!|Session 56]], but the extent of the damage and restoration remains unknown.
 
 ## Notable Locations
 ```dataviewjs
@@ -671,15 +670,18 @@ if (results.length) {
 ## Campaign History & Knowledge
 
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** The party arrives with Bastion, learns ancient lore from Narci and witnesses Gideon and the Sovereign preparing to besiege the city.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Let us Battle!|Let us Battle!]] (Session 53):** Defenders hold three objectives: west gate, east gate and northern wall. Approx. 60-foot walls, cannons and barbed difficult terrain protect the city; a rocky, tree-covered mountain lies south. Dryads, elves, elementals and a second adventuring group assist the defense. [[Worlds/Astodan/People/Narci|Narci]] coordinates the gates while the party holds the north.
+- **[[Lore Galore]] (Session 52):** The party arrives with Bastion, learns ancient lore from Narci and witnesses Gideon and the Sovereign preparing to besiege the city.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/The Battle Rages On|The Battle Rages On]] (Session 54):** Northern assault repelled; the party moves to the east gate, encountering Boiler Drakes, a Hound Battering Ram, fiery Hezrou and Radiant Idols.
+- **[[Let us Battle!]] (Session 53):** Defenders hold three objectives: west gate, east gate and northern wall. Approx. 60-foot walls, cannons and barbed difficult terrain protect the city; a rocky, tree-covered mountain lies south. Dryads, elves, elementals and a second adventuring group assist the defense. [[Narci]] coordinates the gates while the party holds the north.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Bring Back Bang!|Bring Back Bang!]] (Session 55):** Both gates are breached; defenders converge on the intruders.
+- **[[The Battle Rages On]] (Session 54):** Northern assault repelled; the party moves to the east gate, encountering Boiler Drakes, a Hound Battering Ram, fiery Hezrou and Radiant Idols.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** After the party withdraws inside the walls, [[Worlds/Astodan/People/Gideon|Gideon]] and [[Worlds/Astodan/People/The Sovereign|The Sovereign]] emerge from the ground and are killed. Surviving invaders flee. Extent of damage and repairs unknown.
+- **[[Bring Back Bang!]] (Session 55):** Both gates are breached; defenders converge on the intruders.
+
+- **[[Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** After the party withdraws inside the walls, [[Gideon]] and [[The Sovereign]] emerge from the ground and are killed. Surviving invaders flee. Extent of damage and repairs unknown.
+
+- **[[The Gay Clicker]] (Session 57):** The party destroys remaining hearts and examines Gideon before the orb theft; regroups at the grove and splits into two missions.
 
 ## Additional Details
 

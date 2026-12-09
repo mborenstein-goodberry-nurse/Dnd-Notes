@@ -91,3 +91,7 @@ The revised subclass uses the source's **100 rows × 3 possible outcomes** rathe
 [[Weary]] uses this homebrew subclass in *Sands of Desolation*. His childhood experiences with magic suppression and the resulting catastrophic release are part of his **established character backstory**; the homebrew PDF does **not** define a rule that unused magic accumulates over time.
 
 See [[Weary - Character Reference]] for the character-specific quick reference and his current features, once confirmed against his character sheet.
+
+## Campaign-specific adjudication
+
+**Surge roll of 100:** In [[All the Homies love Garth the Guild Guard]], Wiley explains that the DM determines a concealed surge which may activate later at a time of his choosing. Weary rolls 100 here; activation and exact effect remain pending. Do not apply this as a universal rule outside this campaign.

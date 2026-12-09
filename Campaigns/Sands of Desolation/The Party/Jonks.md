@@ -11,27 +11,28 @@ aliases:
 tags: []
 attitude: Friendly
 alignment: Neutral Good
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]]'
+statusAsOf: '[[The Gay Clicker]]'
 player: Daniel
 race: '[[The Wanderer''s Guide to the Multiverse/Races/Kobold|Kobold]]'
 class: '[[Wizard]]'
 subclass: '[[School of Necromancy]]'
-level: 15
+level: 16
 startingLevel: 12
 home: null
-location: '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
+location: '[[Gaia''s Cradle]]'
 affiliations: []
 relations:
-- person: '[[Worlds/Astodan/People/Ursula|Ursula]]'
+- person: '[[Ursula]]'
   type: Wife; killed in Cinderfang's lair
   certainty: Confirmed (Jonks testimony)
-- person: '[[Worlds/Astodan/People/Cinderfang|Cinderfang]]'
+- person: '[[Cinderfang]]'
   type: Former enslaving master; killed Ursula
   certainty: Confirmed (Session 22)
-- person: '[[Worlds/Astodan/People/Jonks Jr|Jonks Jr.]]'
+- person: '[[Jonks Jr|Jonks Jr.]]'
   type: Creator/former master and continuing loyal companion
   certainty: DM confirmed (Session 24)
 image: '[[z_Assets/Sands of Desolation/Jonks.jpg]]'
+party: Shadowfell
 ---
 # Jonks
 
@@ -45,6 +46,8 @@ image: '[[z_Assets/Sands of Desolation/Jonks.jpg]]'
 > **Class:** `$= (() => { function formatPartyClass(character) { const list = value => value == null ? [] : (Array.isArray(value) || dv.isArray(value)) ? Array.from(value) : [value]; const text = value => value == null ? "" : typeof value.markdown === "function" ? value.markdown() : String(value).trim(); const present = value => { const s = text(value); return s !== "" && s.toLowerCase() !== "null"; }; const knownSubclass = value => present(value) && text(value).toLowerCase() !== "unknown"; const classes = list(character.class); const subclasses = list(character.subclass); const classText = classes.filter(present).map(text).join("; "); const subclassText = subclasses.filter(knownSubclass).map(text).join("; "); if (!classText) return subclassText ? "Subclass: " + subclassText : "-"; if (!subclassText) return classText; if (classes.length === subclasses.length && classes.every(present)) { return classes.map((value, i) => text(value) + (knownSubclass(subclasses[i]) ? " (" + text(subclasses[i]) + ")" : "")).join("; "); } return classText + " (Subclasses: " + subclassText + ")"; } return formatPartyClass(dv.current()); })()`
 >
 > **Level:** `VIEW[{level}]`
+>
+> **Party:** `=this.party`
 >
 > **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
 >
@@ -60,11 +63,11 @@ Jonks is a **kobold wizard who practices necromancy**. He introduced himself to 
 
 ## Background & History
 
-In a more detailed **in-character introduction recorded in Session 20**, Jonks recounted that he had been enslaved by a dragon, that the dragon killed his wife by stepping on her, and that he subsequently served a necromancer before fleeing with some of that master's possessions to pursue necromancy for himself. These are **Jonks's own claims**, not independently verified biographical facts; the first introduction recorded in [[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|Session 16]] establishes that a wealthy necromancer was pursuing him. Whether his former master and that pursuer are definitely the same individual should remain open until confirmed. In [[Campaigns/Sands of Desolation/Session Journal/Session of Nat 20s|Session 17]], Jonks suspected that an attacker might be his former master; the identification was not verified.
+In a more detailed **in-character introduction recorded in Session 20**, Jonks recounted that he had been enslaved by a dragon, that the dragon killed his wife by stepping on her, and that he subsequently served a necromancer before fleeing with some of that master's possessions to pursue necromancy for himself. These are **Jonks's own claims**, not independently verified biographical facts; the first introduction recorded in [[A Deal Broken|Session 16]] establishes that a wealthy necromancer was pursuing him. Whether his former master and that pursuer are definitely the same individual should remain open until confirmed. In [[Session of Nat 20s|Session 17]], Jonks suspected that an attacker might be his former master; the identification was not verified.
 
 ## Personality & Motivations
 
-Jonks is **openly enthusiastic about necromancy**, speaking matter-of-factly about reanimating the dead and intending to turn a recovered corpse into an undead servant (success unconfirmed). His account of taking his former master's possessions suggests a desire for **independence in his magical practice**, while the pursuit gives him an immediate reason to keep moving. He also acts alongside the company: he provided magical refuge with *[[The Wanderer's Guide to the Multiverse/Spells/Rope Trick|Rope Trick]]* and helped extract Hero's Bane despite injury to his hand. His larger personal ambitions, his relationship with his wife, and the identity of his pursuer remain to be confirmed.
+Jonks is **openly enthusiastic about necromancy**, speaking matter-of-factly about reanimating the dead and intending to turn a recovered corpse into an undead servant (success unconfirmed). His account of taking his former master's possessions suggests a desire for **independence in his magical practice**, while the pursuit gives him an immediate reason to keep moving. He also acts alongside the company: he provided magical refuge with *[[Rope Trick]]* and helped extract Hero's Bane despite injury to his hand. His larger personal ambitions, his relationship with his wife, and the identity of his pursuer remain to be confirmed.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -296,33 +299,36 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]]:** Joined the traveling party after the New Phyrexia potion-shop encounter; accompanied the company during the unnatural storm and flight toward Foo Fighter territory.
-- **[[Campaigns/Sands of Desolation/Session Journal/Session of Nat 20s|Session of Nat 20s]]:** Joined the investigation of the devastated Outskirts settlement. Acquired a body he intended to reanimate as an undead servant; the original journal does not record the completed animation, but the player later confirmed this was when [[Worlds/Astodan/People/Jonks Jr|Jonks Jr.]] was created. Received a coin from [[Worlds/Astodan/People/The Fox]], with no established effect.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Into the Fiery Butthole|Into the Fiery Butthole]] (Session 20):** Used *[[The Wanderer's Guide to the Multiverse/Spells/Rope Trick|Rope Trick]]* as a refuge during the sword-driven intraparty conflict.
-- **[[Campaigns/Sands of Desolation/Session Journal/A Mound of Flesh|A Mound of Flesh]] (Session 21):** Extracted [[Campaigns/Sands of Desolation/Other/Havoc's Sword|Havoc's Sword]] using a magical hand and suffered visible hand corruption. The person called "Haley" (probably [[Campaigns/Sands of Desolation/The Party/Amorpha|Amorpha]]) stabbed him to interrupt the hold. Lasting harm or full reversal is unverified.
+- **[[A Deal Broken]]:** Joined the traveling party after the New Phyrexia potion-shop encounter; accompanied the company during the unnatural storm and flight toward Foo Fighter territory.
+- **[[Session of Nat 20s]]:** Joined the investigation of the devastated Outskirts settlement. Acquired a body he intended to reanimate as an undead servant; the original journal does not record the completed animation, but the player later confirmed this was when [[Jonks Jr|Jonks Jr.]] was created. Received a coin from [[The Fox]], with no established effect.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]]:** Recognized [[Worlds/Astodan/People/Cinderfang|Cinderfang]]'s former lair and remembered his wife [[Worlds/Astodan/People/Ursula|Ursula]]'s death. Drew on his necromancer master's knowledge to help bypass the gate, nearly fell onto the exposed hemisphere, and attacked Cinderfang after finding him imprisoned. The dragon survived and was later freed.
-- **[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]:** Investigated [[Worlds/Astodan/People/Luz|Luz]], identified her as a visibly manifested whole soul, and gave her a temporary name. Cast *[[The Wanderer's Guide to the Multiverse/Spells/Summon Greater Demon|Summon Greater Demon]]* and was reunited with [[Worlds/Astodan/People/Jonks Jr|Jonks Jr.]], whom Wiley identified as the same former companion. JJ remained loyal and apparently drew fiends away. Jonks gained a level of exhaustion; future summoning mechanics are unconfirmed.
+- **[[Into the Fiery Butthole]] (Session 20):** Used *[[Rope Trick]]* as a refuge during the sword-driven intraparty conflict.
+- **[[A Mound of Flesh]] (Session 21):** Extracted [[Havoc's Sword]] using a magical hand and suffered visible hand corruption. The person called "Haley" (probably [[Amorpha]]) stabbed him to interrupt the hold. Lasting harm or full reversal is unverified.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...|A Fucking Hydra of all Things...]] (Session 30):** Deceived by Evil Noisy Owlbear, attacked the original, and was swallowed by Mirage. Drew Vizier, Void, Knight, Rogue and Key from the genuine deck; actual effects pending Wiley’s notebook.
-- **[[Campaigns/Sands of Desolation/Session Journal/We Be Fishing|We Be Fishing]] (Session 31):** Participated in the voyage and fought the Mummy Lord. Jonks Jr. attempted to rescue him from the water.
+- **[[Away to the Caldera!]]:** Recognized [[Cinderfang]]'s former lair and remembered his wife [[Ursula]]'s death. Drew on his necromancer master's knowledge to help bypass the gate, nearly fell onto the exposed hemisphere, and attacked Cinderfang after finding him imprisoned. The dragon survived and was later freed.
+- **[[A Soul of Light]]:** Investigated [[Luz]], identified her as a visibly manifested whole soul, and gave her a temporary name. Cast *[[Summon Greater Demon]]* and was reunited with [[Jonks Jr|Jonks Jr.]], whom Wiley identified as the same former companion. JJ remained loyal and apparently drew fiends away. Jonks gained a level of exhaustion; future summoning mechanics are unconfirmed.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Returns to the company at the royal ball; later attendance not established.
+- **[[A Fucking Hydra of all Things...]] (Session 30):** Deceived by Evil Noisy Owlbear, attacked the original, and was swallowed by Mirage. Drew Vizier, Void, Knight, Rogue and Key from the genuine deck; actual effects pending Wiley’s notebook.
+- **[[We Be Fishing]] (Session 31):** Participated in the voyage and fought the Mummy Lord. Jonks Jr. attempted to rescue him from the water.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Session 46):** Player confirms Jonks attended the battle in Helm; individual combat actions are not recovered.
+- **[[Highlander Rules]] (Session 40):** Returns to the company at the royal ball; later attendance not established.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]] (Session 47):** Summons a demon; guards mistakenly blame [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona Threeman]] and kill him. Reanimates Kona’s corpse as a zombie. Acquires an [[The Wanderer's Guide to the Multiverse/Treasure/Efreeti Bottle|Efreeti Bottle]]; Wiley tentatively recalls it coming from the deck, but the exact card and acquisition timing remain unconfirmed.
+- **[[Perserverance]] (Session 46):** Player confirms Jonks attended the battle in Helm; individual combat actions are not recovered.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/When you mess with the Bean|When you mess with the Bean]] (Session 48):** Summons an efreeti from the bottle to aid the party against the Avatars of Death; wishes and remaining uses unknown.
+- **[[Zach Dies Again]] (Session 47):** Summons a demon; guards mistakenly blame [[Kona Threeman]] and kill him. Reanimates Kona’s corpse as a zombie. Acquires an [[Efreeti Bottle]]; Wiley tentatively recalls it coming from the deck, but the exact card and acquisition timing remain unconfirmed.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** Investigates [[Worlds/Astodan/People/Windell|Windell]] and a silver Dragonborn gathering intelligence on the Templars of Fate. Steals a magical ruby and 20 gp; retains a [[Campaigns/Sands of Desolation/Other/Necrotic Focusing Stone|necrotic focusing stone]] (probably the ruby). [[Worlds/Astodan/People/Zorth|Zorth]] offers a Fire Elemental Gem for [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]]’s whereabouts; disclosure unlikely and transfer unconfirmed. JJ and JK remain in the cart at Yomen’s Rest.
+- **[[When you mess with the Bean]] (Session 48):** Summons an efreeti from the bottle to aid the party against the Avatars of Death; wishes and remaining uses unknown.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** Releases the Efreeti from [[Campaigns/Sands of Desolation/Other/Jonks's Efreeti Bottle|Jonks's Efreeti Bottle]], attempts to weaponize the engine using JJ and KJ, and casts Fireball in the coach. KJ is consumed and the reanimated Dragonborn is killed by defenders. Jonks is wanted by Renline authorities and evades detection by removing his mask; disguises JJ to help transport the cart. The bottle is expended after Thornwick’s wishes. Player recalls likely absence in Sessions 51–52; no individual subsequent location verified.
+- **[[The Whole Burrito]] (Session 49):** Investigates [[Windell]] and a silver Dragonborn gathering intelligence on the Templars of Fate. Steals a magical ruby and 20 gp; retains a [[Necrotic Focusing Stone|necrotic focusing stone]] (probably the ruby). [[Zorth]] offers a Fire Elemental Gem for [[Ozzy]]’s whereabouts; disclosure unlikely and transfer unconfirmed. JJ and JK remain in the cart at Yomen’s Rest.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Let us Battle!|Let us Battle!]] (Session 53):** Uses Wall of Fire to funnel advancing enemies. Probably absent in Session 54; Session 55 attendance unverified.
+- **[[Code Names for Gay Sex]] (Session 50):** Releases the Efreeti from [[Jonks's Efreeti Bottle]], attempts to weaponize the engine using JJ and KJ, and casts Fireball in the coach. KJ is consumed and the reanimated Dragonborn is killed by defenders. Jonks is wanted by Renline authorities and evades detection by removing his mask; disguises JJ to help transport the cart. The bottle is expended after Thornwick’s wishes. Player recalls likely absence in Sessions 51–52; no individual subsequent location verified.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Likely present at the final battle; the DM specifically recalls Daniel attending. Individual actions unknown.
+- **[[Let us Battle!]] (Session 53):** Uses Wall of Fire to funnel advancing enemies. Probably absent in Session 54; Session 55 attendance unverified.
+
+- **[[Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Likely present at the final battle; the DM specifically recalls Daniel attending. Individual actions unknown.
+
+- **[[The Gay Clicker]] (Session 57):** Assigned to the Shadowfell party at the formal split; all characters advance to **level 16**.
 
 ## Additional Details
 

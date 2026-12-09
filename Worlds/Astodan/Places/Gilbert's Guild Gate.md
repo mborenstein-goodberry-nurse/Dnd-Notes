@@ -8,15 +8,15 @@ campaigns:
 - Sands of Desolation
 locationType: Small Town
 status: Active
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
-parentLocation: '[[Worlds/Astodan/Places/Heralds of Draconia|Heralds of Draconia]]'
+statusAsOf: '[[All the Homies love Garth the Guild Guard]]'
+parentLocation: '[[Heralds of Draconia]]'
 map: null
 location: null
 mapmarker: Settlement
-aliases: []
+aliases:
+- Gilbert's Guildgate
 image: null
-summary: Artisan town on the route toward the Griffin Empire, beside the Woods of
-  Wonder.
+summary: Artisan town on the route toward the Griffin Empire, beside the Woods of Wonder.
 ---
 # Gilbert's Guild Gate
 
@@ -66,7 +66,7 @@ summary: Artisan town on the route toward the Griffin Empire, beside the Woods o
 
 ## Description
 
-An artisan settlement within [[Worlds/Astodan/Places/Heralds of Draconia|Heralds of Draconia]], on the route toward the [[Worlds/Astodan/Places/Griffin Empire|Griffin Empire]]. A statue of Gilbert, described as a large Grung, stands in the town. Its artisans include metalworkers, stonemasons and woodworkers. Local carpenters take wood from the nearby [[Worlds/Astodan/Places/Woods of Wonder|Woods of Wonder]], a practice frowned upon by the forest's dryads. The party encounters [[Worlds/Astodan/People/Zorth|Zorth]] here, visits Frank Hardwell's forge and commissions instrument work at [[Worlds/Astodan/Places/Terry's Tabernacle|Terry's Tabernacle]]. No Mechanical Wonders are observed during the visit.
+An artisan settlement within [[Heralds of Draconia]], on the route toward the [[Griffin Empire]]. A statue of Gilbert, described as a large Grung, stands in the town. Its artisans include metalworkers, stonemasons and woodworkers. Local carpenters take wood from the nearby [[Woods of Wonder]], a practice frowned upon by the forest's dryads. The party encounters [[Zorth]] here, visits Frank Hardwell's forge and commissions instrument work at [[Terry's Tabernacle]]. No Mechanical Wonders were observed during the party’s first visit.
 
 
 ## Notable Locations
@@ -672,8 +672,10 @@ if (results.length) {
 ## Campaign History & Knowledge
 
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** The party arrives after leaving Renline, visits the artisans and investigates the nearby magical forest before departing.
 
+- **[[Lore Galore]] (Session 52):** The party arrives after leaving Renline, visits the artisans and investigates the nearby magical forest before departing.
+
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** The group passes the previously visited mercantile settlement en route to the Griffin Empire. Mason confirms Guildgate spelling; retain existing filename and add alias.
 
 ## Additional Details
 

@@ -323,7 +323,7 @@ Use [[z_Documentation/07 - Session Journals and Character References|Chapter 7]]
 For the current v2 dashboard:
 
 - Keep a concise summary and the journal metadata at the top.
-- Keep the Party card to the session's established participants (not the entire campaign roster). Apply the [[z_Documentation/07 - Session Journals and Character References#Party card grouping and ordering|Party card grouping and ordering standard]]; preserve attendance qualifications and keep unrelated players separate even if the cards differ in height. Never combine Gains and Conditions into one card.
+- Keep the Party card to the session's established participants (not the entire campaign roster). Apply the [[z_Documentation/07 - Session Journals and Character References#Party card grouping and ordering|Party card grouping and ordering standard]]; preserve attendance qualifications and aim for Locations + 1 Party bullets; unqualified unrelated entries may share a bullet when needed for balance. Never combine Gains and Conditions into one card.
 - Use names and meaningful links for Locations and People, adding NEW only at the first established meaningful introduction and the corresponding overview entry.
 - Keep Gains and Conditions concise and focused on lasting, useful changes; do not turn temporary combat effects into ongoing conditions.
 - Use the detailed scene overview and chronological Log for the supported narrative. Put outstanding questions at the end. Preserve OOC reconstruction information separately in a collapsed callout when appropriate for the note's audience.

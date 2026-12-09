@@ -19,14 +19,13 @@ tags: []
 questGiver: []
 assigned: null
 people:
-- '[[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]'
+- '[[Thornwick]]'
 places: []
 organizations: []
 mysteries:
-- '[[Campaigns/Sands of Desolation/Mysteries/Where Is Thornwick''s Son|Where Is Thornwick''s
-  Son]]'
+- '[[Where Is Thornwick''s Son]]'
+party: Shadowfell
 ---
-
 ### [[Reunite Thornwick with His Son]]
 
 > [!fas-infobox|right no-title] Quest Overview
@@ -46,6 +45,8 @@ mysteries:
 > >
 > > **Assigned:** `=this.assigned`
 > >
+> > **Party:** `=this.party`
+> >
 > > **Quest #:** `=this.questNum`
 
 #### Overview
@@ -62,8 +63,8 @@ Thornwick seeks a reunion with his son. Learning the son’s whereabouts and cir
 
 #### Developments
 
-- **Session 13 — [[Campaigns/Sands of Desolation/Session Journal/We find Thornwick's Son|We find Thornwick's Son]]:** Diane’s scrying reveals the son in an unidentified castle.
-- **Session 50 — [[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]]:** The Efreeti changes his son’s heart to accept Thornwick as his father. Location, safety and reunion are unconfirmed.
+- **Session 13 — [[We find Thornwick's Son]]:** Diane’s scrying reveals the son in an unidentified castle.
+- **Session 50 — [[Code Names for Gay Sex]]:** The Efreeti changes his son’s heart to accept Thornwick as his father. Location, safety and reunion are unconfirmed.
 
 #### Rewards
 

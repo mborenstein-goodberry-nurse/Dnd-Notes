@@ -4,24 +4,26 @@ subtype: PC
 date: 03-29-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Waffles's best friend
-status: Alive and Well
+summary: Former king whose kingdom was afflicted by a mind parasite.
+status: Active
 aliases:
 - Aldren
 tags: []
 attitude: Helpful
 alignment: Lawful Good
-statusAsOf: null
-player: null
-race: null
-class: null
-subclass:
-level: null
+statusAsOf: '[[The Gay Clicker]]'
+player: Ben
+race: Aarakocra
+class: "[[Fighter]]"
+subclass: "[[Echo Knight]]"
+level: 16
 home: null
-location: null
+location: '[[Gaia''s Cradle]]'
 affiliations: []
 relations: []
 image: null
+party: Shadowfell
+startingLevel: 16
 ---
 # Aldren
 
@@ -34,6 +36,8 @@ image: null
 >
 > **Level:** `VIEW[{level}]`
 >
+> **Party:** `=this.party`
+>
 > **Status:** `VIEW[{status}]`
 >
 > **Home:** `=this.home`
@@ -43,11 +47,20 @@ image: null
 ## Description
 
 
+
+Former king whose kingdom was afflicted by a mind parasite.
+
 ## Background & History
 
 
+
+Returns from Shadows Over Mourn; recounts the deaths of his brother and mother.
+
 ## Personality & Motivations
 
+
+
+Waffles’s friend.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -279,6 +292,9 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
+
+
+- **[[The Gay Clicker]] (Session 57):** Assigned to the Shadowfell party at the formal split; all characters advance to **level 16**.
 
 ## Additional Details
 

@@ -374,6 +374,14 @@ The note's **Related Quests**, **Related Mysteries**, or relationship tables oft
 
 ↑ [[#Chapter 5 — People, Places, and Organizations|Back to top]]
 
+### Decide when an independent note is useful
+
+Favor independent notes for continents, kingdoms, regions and settlements, especially towns or cities the party visits, and for explored adventure sites. For a minor NPC, tavern, shop or other point of interest inside a settlement, first consider whether a journal entry or parent-location entry is sufficient. Create a separate note when recurrence, substantial lore, quest or mystery relevance, personal significance or the archivist's explicit preference warrants one. Promote a record later if its importance grows. Populate supported metadata from the start; leave unknown facts blank rather than inventing them.
+
+### Reevaluate descriptions when updating entities
+
+Whenever an NPC, place or organization is updated, reevaluate its summary, Description and metadata at the current knowledge checkpoint. The Description is a living profile of the entity: identity, motivations, affiliations, relationships, capabilities, significance and changed circumstances where established. Do not turn it into a session-by-session log. Retain individual events, earlier beliefs and chronology in Campaign History & Knowledge; distinguish public character knowledge, attributed reports, and private/OOC evidence.
+
 ## 7. What will appear automatically?
 
 Here is a quick reference for where to expect results:

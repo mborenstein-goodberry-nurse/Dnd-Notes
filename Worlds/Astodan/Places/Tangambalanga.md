@@ -3,19 +3,19 @@ type: Place
 date: 04-03-2026
 world: Astodan
 tags: []
-status: Restored
+status: "Unknown"
 attitude: Helpful
-summary: "[[Weary]]'s Hometown"
+summary: "Weary's hometown in the Griffin Empire; reports of darkness and the disappearance of the Quest estate."
 campaigns:
-  - Sands of Desolation
+- Sands of Desolation
 locationType: Large Town
-statusAsOf:
-parentLocation: "[[Griffin Empire]]"
-map:
-location:
-mapmarker:
+statusAsOf: '[[Diamonds are a Girl''s Best Friend]]'
+parentLocation: '[[Griffin Empire]]'
+map: null
+location: null
+mapmarker: null
 aliases: []
-image:
+image: null
 ---
 # Tangambalanga
 
@@ -65,8 +65,7 @@ image:
 
 ## Description
 
-Tangambalanga is a town in the [[Griffin Empire]] and the hometown of [[Weary]]. His family held a quasi-noble position through skilled metalworking and smelting. His parents are **[[Ernon Quest]]** and **[[Divari Quest]]**. The family home was the site of a catastrophic Wild Magic surge that injured Weary's younger brother [[Warrick]] and drove Weary to flee.
-
+A town in the [[Griffin Empire]], hometown of [[Weary]] and his metalworking family, [[Ernon Quest]], [[Divari Quest]] and [[Warrick]]. The family home was the site of the Wild Magic accident that injured Warrick. The family's disappearance remains unresolved. [[Weary's Keep]] is located here; recent accounts describe the disappearance of the Quest estate and darkness, decay, death and plague in the vicinity. These reports have not yet been investigated in person.
 
 ## Notable Locations
 ```dataviewjs
@@ -670,13 +669,19 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
+
 **Before Session 1:** [[Weary]] maintained written correspondence with his parents after leaving home. When their letters abruptly stopped, Weary and [[Diane]] returned to Tangambalanga and found his family missing. Their search failed, and they were later summoned to [[Isabel's Castle]]. At the start of Sands of Desolation, the family's fate remained a mystery; later developments belong to their recorded sessions, not to the opening account.
 
 *Source: player retrospective account, 2026-11-05.*
 
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Garth and the tavern barkeep report disappearance of the Quest estate and darkness around the newly appeared keep.
+- **[[Diamonds are a Girl's Best Friend]] (Session 59):** Zorth reports decay, death, plague and a new feudal lord. These are reports, not direct observation.
 
 ## Additional Details
 
+
+
+The legacy status was “Restored”; no restoration is established at the Session 59 checkpoint. The current condition is Unknown.
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > Keep player-only information separate from what the party knows.

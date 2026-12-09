@@ -175,3 +175,7 @@ All seven planned reference notes are present in the December 2 Stage 6 document
 Return to [[z_Documentation/The Archivist's Handbook|Handbook]].
 
 [[#Documentation Inventory and Roadmap|Back to top]]
+
+### v3 design consideration — quest presentation
+
+Revisit the visual presentation of quest objectives, priority, progress and associated information in v3; retain the current v2 quest functionality. SOD's multi-party trial remains campaign-specific until separately evaluated.

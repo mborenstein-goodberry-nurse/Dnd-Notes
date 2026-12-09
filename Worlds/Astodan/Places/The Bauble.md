@@ -8,14 +8,14 @@ campaigns:
 - Sands of Desolation
 locationType: Other
 status: Active
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]]'
-parentLocation: '[[Worlds/Astodan/Places/Woods of Wonder|Woods of Wonder]]'
+statusAsOf: '[[The Gay Clicker]]'
+parentLocation: '[[Woods of Wonder]]'
 map: null
 location: null
 mapmarker: null
 aliases: []
 image: null
-summary: Protected expanded world accessible through the Woods of Wonder; breached in Session 52, siege repelled in Session 56.
+summary: "Protected expanded world within the Woods of Wonder; breached, siege repelled, orb lost."
 ---
 # The Bauble
 
@@ -65,8 +65,7 @@ summary: Protected expanded world accessible through the Woods of Wonder; breach
 
 ## Description
 
-A magically expanded world within a small space, accessible through a shimmering threshold in the [[Worlds/Astodan/Places/Woods of Wonder|Woods of Wonder]]. It contains an extensive landscape of ancient mountains, elementals, primordials, the [[Worlds/Astodan/Places/Tree of Life|Tree of Life]] and the walled city of [[Worlds/Astodan/Places/Gaia's Cradle|Gaia's Cradle]]. Narci explains that the interior has a designated area where it would manifest if the Bauble shattered entirely; many trees would die in that event. Its protections shield the inhabitants from the spire itself but do not prevent the nearby land from being affected. By the end of Session 52, the Bauble is breached, with hostile forces entering and preparing to besiege the city.
-
+A magically expanded world within a small space, accessible through a shimmering threshold in the [[Woods of Wonder]]. It contains ancient mountains, elementals, primordials, the [[Tree of Life]] and [[Gaia's Cradle]]. [[Narci]] explains that it would manifest in a designated area if shattered, killing many trees; protections shield inhabitants from the nearby spire but not the surrounding land. The breach and ensuing siege were followed by the orb's theft. The damaged tree portal was restored enough for transit, but the Bauble's full repair is unverified.
 
 ## Notable Locations
 ```dataviewjs
@@ -671,9 +670,12 @@ if (results.length) {
 ## Campaign History & Knowledge
 
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** [[Worlds/Astodan/People/Bastion|Bastion]] transports the party and cart through the threshold; [[Worlds/Astodan/People/Narci|Narci]] explains the protective space. A subsequent explosion and visible shattering reveal a breach. Complete destruction is not established.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Following the siege of [[Worlds/Astodan/Places/Gaia's Cradle|Gaia's Cradle]] (Sessions 53–56), the attacking guardians are killed and surviving invaders flee. The condition of the breached protective space is unverified.
+- **[[Lore Galore]] (Session 52):** [[Bastion]] transports the party and cart through the threshold; [[Narci]] explains the protective space. A subsequent explosion and visible shattering reveal a breach. Complete destruction is not established.
+
+- **[[Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Following the siege of [[Gaia's Cradle]] (Sessions 53–56), the attacking guardians are killed and surviving invaders flee. The condition of the breached protective space is unverified.
+
+- **[[The Gay Clicker]] (Session 57):** The defenders destroy two remaining Sovereign hearts. Damaged tree portal restored enough for transit; no conclusion on full repair of the Bauble.
 
 ## Additional Details
 

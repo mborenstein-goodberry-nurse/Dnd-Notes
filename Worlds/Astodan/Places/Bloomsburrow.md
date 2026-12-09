@@ -4,13 +4,13 @@ date: 04-18-2026
 world: Astodan
 tags: []
 attitude: Indifferent
-summary: Very Northern town in the [[Griffin Empire]]
+summary: "Northern outer-ring settlement of the Griffin Empire, protected by the Old Guard."
 campaigns:
 - Sands of Desolation
 locationType: Small Village
-status: Unknown
-statusAsOf: null
-parentLocation: null
+status: Active
+statusAsOf: '[[All the Homies love Garth the Guild Guard]]'
+parentLocation: '[[Griffin Empire]]'
 map: null
 location: null
 mapmarker: null
@@ -66,7 +66,15 @@ image: null
 ## Description
 
 
+A northern settlement of the [[Griffin Empire]] within its outer ring, with diverse residents and protection from the [[Old Guard]]. It provides a stop for travelers entering the empire.
+
 ## Notable Locations
+
+**Points of Interest**
+
+- **Critterer Crawlies:** Tavern welcoming new talent; Jimminey performed telepathically here and earned **30 gp**. The barkeep reported Tangambalanga's decline. The party shared their backstories and the evening's Wild Magic pranks here.
+- **Barnacle Boys:** Tavern across the street; the Critterer Crawlies barkeep advised Jimminey against visiting it. No visit is confirmed.
+
 ```dataviewjs
 const current = dv.current();
 
@@ -668,6 +676,9 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
+
+
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Material Plane group stops at this outer-ring settlement with diverse residents and Old Guard protection. Visits [[Bloomsburrow|Critterer Crawlies]].
 
 ## Additional Details
 

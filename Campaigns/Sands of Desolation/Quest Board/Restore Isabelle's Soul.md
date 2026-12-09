@@ -19,13 +19,13 @@ tags: []
 questGiver: []
 assigned: null
 people:
-- '[[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]]'
+- '[[Isabelle]]'
 places: []
 organizations: []
 mysteries:
-- '[[Campaigns/Sands of Desolation/Mysteries/Falatir''s Search|Falatir''s Search]]'
+- '[[Falatir''s Search]]'
+party: Material Plane
 ---
-
 ### [[Restore Isabelle's Soul]]
 
 > [!fas-infobox|right no-title] Quest Overview
@@ -45,6 +45,8 @@ mysteries:
 > >
 > > **Assigned:** `=this.assigned`
 > >
+> > **Party:** `=this.party`
+> >
 > > **Quest #:** `=this.questNum`
 
 #### Overview
@@ -61,7 +63,7 @@ Isabelle’s soul remains incomplete. The party knows three of four fragments ha
 
 #### Developments
 
-- **Session 52 — [[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]:** Table clarification establishes three of four fragments recovered. Earlier Fox testimony of two of five is preserved in the related mystery.
+- **Session 52 — [[Lore Galore]]:** Table clarification establishes three of four fragments recovered. Earlier Fox testimony of two of five is preserved in the related mystery.
 
 #### Rewards
 

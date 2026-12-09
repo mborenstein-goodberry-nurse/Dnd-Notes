@@ -3,19 +3,19 @@ type: Place
 date: 04-23-2026
 world: Astodan
 attitude: Indifferent
-summary: Elven Island
+summary: "Elven kingdom whose minor island is reportedly becoming connected to the Wastes by receding waters."
 tags: []
 campaigns:
-  - Sands of Desolation
+- Sands of Desolation
 locationType: Kingdom
 status: Unknown
-statusAsOf:
-parentLocation: "[[The Grand Eye]]"
-map:
-location:
-mapmarker:
+statusAsOf: '[[All the Homies love Garth the Guild Guard]]'
+parentLocation: '[[The Grand Eye]]'
+map: null
+location: null
+mapmarker: null
 aliases: []
-image:
+image: null
 ---
 # Astofen
 
@@ -65,6 +65,7 @@ image:
 
 ## Description
 
+An elven kingdom. As the Wastes expand and the waters recede, a land bridge is reportedly emerging between its minor island and the Wastes. [[Alathrax]] is traveling toward Astofen in response to a divine summons involving an unidentified ritual.
 
 ## Notable Locations
 ```dataviewjs
@@ -668,6 +669,9 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
+
+
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Receding water reportedly exposes a land bridge from its minor island toward the Wastes. Alathrax is summoned to investigate a ritual there.
 
 ## Additional Details
 

@@ -4,28 +4,38 @@ subtype: PC
 date: 04-03-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Elf who survived the Fey battle, lived in a cave for a while, then returned
-status: Mossy
+summary: Elf adventurer, devotee of a Fey goddess and companion of Boofy.
+status: Active
 aliases:
 - Veldrin Demos
 tags: []
 attitude: Helpful
 alignment: Lawful Good
-statusAsOf: null
-player: null
-race: null
-class: null
-subclass:
-level: null
+statusAsOf: '[[All the Homies love Garth the Guild Guard]]'
+player: Dalton
+race: '[[Elf]]'
+class:
+- '[[Fighter]]'
+- '[[Cleric]]'
+subclass: null
+level: 16
 home: null
-location: null
+location: '[[Bloomsburrow]]'
 affiliations: []
-relations: []
-image: null
+relations:
+- person: '[[Boofy]]'
+  type: Companion
+  certainty: Confirmed
+image: "[[z_Assets/Sands of Desolation/Veldrin.jpg]]"
+party: Material Plane
+startingLevel: 16
 ---
 # Veldrin
 
 > [!fas-infobox] ✧ Party Member Overview
+> ![[z_Assets/Sands of Desolation/Veldrin.jpg|240]]
+> *Artwork by Dalton.*
+>
 > **Player:** `VIEW[{player}]`
 >
 > **Race:** `=this.race`
@@ -33,6 +43,8 @@ image: null
 > **Class:** `$= (() => { function formatPartyClass(character) { const list = value => value == null ? [] : (Array.isArray(value) || dv.isArray(value)) ? Array.from(value) : [value]; const text = value => value == null ? "" : typeof value.markdown === "function" ? value.markdown() : String(value).trim(); const present = value => { const s = text(value); return s !== "" && s.toLowerCase() !== "null"; }; const knownSubclass = value => present(value) && text(value).toLowerCase() !== "unknown"; const classes = list(character.class); const subclasses = list(character.subclass); const classText = classes.filter(present).map(text).join("; "); const subclassText = subclasses.filter(knownSubclass).map(text).join("; "); if (!classText) return subclassText ? "Subclass: " + subclassText : "-"; if (!subclassText) return classText; if (classes.length === subclasses.length && classes.every(present)) { return classes.map((value, i) => text(value) + (knownSubclass(subclasses[i]) ? " (" + text(subclasses[i]) + ")" : "")).join("; "); } return classText + " (Subclasses: " + subclassText + ")"; } return formatPartyClass(dv.current()); })()`
 >
 > **Level:** `VIEW[{level}]`
+>
+> **Party:** `=this.party`
 >
 > **Status:** `VIEW[{status}]`
 >
@@ -43,11 +55,20 @@ image: null
 ## Description
 
 
+
+Elf adventurer, devotee of a Fey goddess and companion of Boofy.
+
 ## Background & History
 
 
+
+Returns from Shadows Over Mourn; survived a Fey battle, spent time in a cave and has experience of warfare. Found Boofy in an abandoned castle; has cared for earlier generations of his companions.
+
 ## Personality & Motivations
 
+
+
+Encourages Thornwick to seek his son.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -280,9 +301,21 @@ if (mysteries.length) {
 ## Campaign History & Knowledge
 
 
+
+
+
+- **[[The Gay Clicker]] (Session 57):** Assigned to the Material Plane party at the formal split; all characters advance to **level 16**.
+
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Travels with the Material Plane party to the Griffin Empire and stops in Bloomsburrow.
+
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Introduces [[Boofy]], who attempts to heal Diane’s scars and later helps her descend safely after Reverse Gravity.
+
 ## Additional Details
+
 
 
 ### Unique Abilities
 
 ### Inventory
+
+**Artwork:** Dalton’s `Veldrin.jpg` supplied by Mason; embed deferred until the updated asset folder is verified.

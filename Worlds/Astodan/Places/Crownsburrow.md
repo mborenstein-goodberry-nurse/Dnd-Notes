@@ -3,14 +3,14 @@ type: Place
 date: 04-17-2026
 world: Astodan
 tags: []
-status: Under Pseudo-Military Rule
-attitude: Friendly
-summary: Town at the Northern crossroads of the Griffen Empir
+status: Active
+attitude: Indifferent
+summary: "Northern crossroads settlement in the Griffin Empire."
 campaigns:
 - Sands of Desolation
 locationType: Large Village
-statusAsOf: null
-parentLocation: null
+statusAsOf: '[[Diamonds are a Girl''s Best Friend]]'
+parentLocation: '[[Griffin Empire]]'
 map: null
 location: null
 mapmarker: null
@@ -65,6 +65,7 @@ image: null
 
 ## Description
 
+A settlement at a four-way crossroads in the northern [[Griffin Empire]], with merchants including [[Zonk]], a Loxodon jeweler. One of the relocating entrances to [[Zorth's Emporium]] was encountered here.
 
 ## Notable Locations
 ```dataviewjs
@@ -668,6 +669,9 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
+
+
+- **[[Diamonds are a Girl's Best Friend]] (Session 59):** Town at a four-way intersection; Alathrax departs here. Diane and companions shop with Zonk and enter Zorth’s Emporium.
 
 ## Additional Details
 

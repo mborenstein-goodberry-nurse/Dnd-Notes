@@ -51,11 +51,11 @@ This is your first quest: to set up the campaign!
 
 - [x] Create a Calendar (Title it the Campaign's Title)
 - [x] Create your Character
-	- [x] Create Character in [[Campaigns/Sands of Desolation/The Party/Da Party|The Party]]
-	- [x] Link it in [[Campaigns/Sands of Desolation/Sands of Desolation|The Campaign]]
+	- [x] Create Character in [[The Party]]
+	- [x] Link it in [[Sands of Desolation|The Campaign]]
 - [x] If there are any custom rules or modules:
 	- [x] Put them in World Almanac/Other
-	- [x] Link them in [[Campaigns/Sands of Desolation/Sands of Desolation|The Campaign]]
+	- [x] Link them in [[Sands of Desolation|The Campaign]]
 - [x] If there is a map available, create it in Maps
 - [x] Enjoy!
 

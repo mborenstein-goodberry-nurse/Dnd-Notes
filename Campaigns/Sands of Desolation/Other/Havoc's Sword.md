@@ -21,16 +21,22 @@ summary: Hero's Bane, a soul-consuming sword recovered in Session 21; Weary's so
 - The weapon housed [[Havoc]], a malicious entity that whispered to [[Weary]], urged him to hurt people, and progressively consumed his soul.
 - Havoc prevented Weary from explaining its influence to [[Diane]]. Weary could not rid himself of the sword.
 
+### Artwork
+
+![[z_Assets/Sands of Desolation/Hero's Bane.jpg|400]]
+
+*Artwork by Dalton: Hero’s Bane when rediscovered in the mound of bodies.*
+
 ### Notes
 
 At the climax of the first campaign, [[Wonder]] pulled the sword away from Weary. A red mark from his **right hand to his right eye** remained, signifying a wound to his soul. The sword's whereabouts after that moment were not established by the pre-campaign account.
 
 *Source: player's retrospective recollection (2026-11-05). No item stat block or rarity has been invented.*
-- **[[Campaigns/Sands of Desolation/Session Journal/Travel & Lore for Weary|Travel & Lore for Weary]]:** Warrick claimed the sword spoke to him and that he eventually lost it; this was not independently verified at the time.
-- **[[Campaigns/Sands of Desolation/Session Journal/Into the Fiery Butthole|Into the Fiery Butthole]]:** The company found a familiar sword embedded in a living mound inside the Caldera. Companions were drawn toward it, and a struggle ensued; the weapon was **not yet recovered**.
-- **[[Campaigns/Sands of Desolation/Session Journal/A Mound of Flesh|A Mound of Flesh]]:** Jonks extracted the sword, suffering hand corruption, and Weary took possession. A sentient voice and demonic surge were reported, and a bargain was made. **Hero's Bane is the original name**, confirmed by the player. Exact contract terms and soul restoration are unverified.
-- **[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]]:** While carrying the blade, [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] privately encountered [[Worlds/Astodan/People/Havoc|Havoc]], who displayed a missing soul fragment and proposed release terms.
-- **[[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]]:** [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] took the sword and vanished in black smoke during an exchange. Havoc appeared before the party, and Weary regained his missing soul fragment. The blade's subsequent occupant or condition is **not confirmed** by the surviving account.
+- **[[Travel & Lore for Weary|Travel & Lore for Weary]]:** Warrick claimed the sword spoke to him and that he eventually lost it; this was not independently verified at the time.
+- **[[Into the Fiery Butthole|Into the Fiery Butthole]]:** The company found a familiar sword embedded in a living mound inside the Caldera. Companions were drawn toward it, and a struggle ensued; the weapon was **not yet recovered**.
+- **[[A Mound of Flesh|A Mound of Flesh]]:** Jonks extracted the sword, suffering hand corruption, and Weary took possession. A sentient voice and demonic surge were reported, and a bargain was made. **Hero's Bane is the original name**, confirmed by the player. Exact contract terms and soul restoration are unverified.
+- **[[Away to the Caldera!|Away to the Caldera!]]:** While carrying the blade, [[Weary|Weary]] privately encountered [[Havoc|Havoc]], who displayed a missing soul fragment and proposed release terms.
+- **[[Free of the Sword|Free of the Sword]]:** [[Grayson|Grayson]] took the sword and vanished in black smoke during an exchange. Havoc appeared before the party, and Weary regained his missing soul fragment. The blade's subsequent occupant or condition is **not confirmed** by the surviving account.
 
 > [!warning]- ✧ Retrospective Player Knowledge
 > The player recalls that Weary may have promised to **free Havoc** in return for recovering his soul and not being consumed. Havoc **wanted** to devour souls, and the player describes soul consumption as intrinsic to its survival. Do not treat the tentative contract as a verbatim transcript or a completed bargain. No weapon statistics or rarity are established.

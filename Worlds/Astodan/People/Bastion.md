@@ -6,25 +6,24 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Alive
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
+statusAsOf: '[[The Gay Clicker]]'
 attitude: Helpful
-location: '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
+location: '[[Tree of Life]]'
 home: null
 origin: null
 affiliations: []
 relations:
-- person: '[[Worlds/Astodan/People/Vigor|Vigor]]'
+- person: '[[Vigor]]'
   type: Associated Creator
   certainty: DM confirmed (retrospective)
-- person: '[[Worlds/Astodan/People/Narci|Narci]]'
+- person: '[[Narci]]'
   type: Ally; grants sight within the Bauble
   certainty: Confirmed (Session 52)
 - person: '[[Worlds/Astodan/People/Bane|Bane]]'
   type: Fellow guardian of the great tree
   certainty: Confirmed (Session 52)
 aliases: []
-summary: Ancient Arch Elemental associated with Vigor; protects Gaia's Cradle and grants Narci sight within the
-  Bauble.
+summary: "Ancient Arch Elemental associated with Vigor; guardian of the Tree of Life and ally of Narci."
 portrait: null
 tags: []
 ---
@@ -62,9 +61,7 @@ tags: []
 
 ## Description
 
-Bastion is an **Arch Elemental** associated with [[Worlds/Astodan/People/Vigor|Vigor]] in Astodan's divine hierarchy. Wiley confirmed this name during a recorded world-lore discussion on November 18, 2026. An earlier note also describes Bastion as an Arch Elemental but had not connected the name unambiguously to Vigor.
-
-In Session 52, the party meets Bastion as an enormous, wood-like golem. He carries the party into the Bauble and communicates directly into their minds to avoid deafening them. He takes position near the great tree at Gaia's Cradle. Narci explains that he grants her sight while she is there.
+Bastion is an **Arch Elemental** associated with [[Vigor]] in Astodan's divine hierarchy. The party meets him in [[Lore Galore|Session 52]] as an enormous, wood-like golem who communicates mentally to avoid deafening listeners. He guards the [[Tree of Life]] and grants [[Narci]] sight within [[The Bauble]]. He survived Bane's necrotic attack during the theft of the orb. His association with Vigor was corroborated by retrospective DM clarification.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -296,20 +293,23 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
+
 There is no verified encounter with Bastion in reconstructed Sands of Desolation Sessions 0-21. A fellow player recalls an encounter with Vigor's elemental arch-being in a battle before "Skeletor" took an orb; which campaign and exact scene this refers to remain unverified.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** The party encounters Bastion in the Woods of Wonder and learns he is an ancient **Arch Elemental** (A12, 01:07:30-01:08:10). He transports them into the Bauble, grants Narci sight (01:10:30), explains its purpose is protection through mental speech (01:16:30-01:17:00), and takes position beside the great tree (01:17). The original journal explicitly associates him with Vigor, corroborating Wiley's retrospective identification.
+- **[[Lore Galore]] (Session 52):** The party encounters Bastion in the Woods of Wonder and learns he is an ancient **Arch Elemental** (A12, 01:07:30-01:08:10). He transports them into the Bauble, grants Narci sight (01:10:30), explains its purpose is protection through mental speech (01:16:30-01:17:00), and takes position beside the great tree (01:17). The original journal explicitly associates him with Vigor, corroborating Wiley's retrospective identification.
 
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci identifies [[Worlds/Astodan/People/Bane|Bane]] as Bastion’s fellow guardian of the great tree. A12 01:51–01:52.
+- **[[Lore Galore]] (Session 52):** Narci identifies [[Worlds/Astodan/People/Bane|Bane]] as Bastion’s fellow guardian of the great tree. A12 01:51–01:52.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/The Battle Rages On|The Battle Rages On]] (Session 54):** Appears in [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]'s uncertain Wild Magic vision: falls amid widespread devastation. This is a vision, not a witnessed event or evidence of a status or allegiance change. See [[Campaigns/Sands of Desolation/Mysteries/Weary's Vision of the Tree of Life|Weary's Vision of the Tree of Life]].
+- **[[The Battle Rages On]] (Session 54):** Appears in [[Weary]]'s uncertain Wild Magic vision: falls amid widespread devastation. This is a vision, not a witnessed event or evidence of a status or allegiance change. See [[Weary's Vision of the Tree of Life]].
+
+- **[[The Gay Clicker]] (Session 57):** Bane impales Bastion with a necrotic spike. Bastion survives; no spreading necrotic infection observed.
 
 ## Additional Details
 
 **Confirmed:** Bastion = Vigor's Arch Elemental (DM Wiley, November 18, 2026, 08:39-08:50).
 
-**Avoid a name collision:** [[Worlds/Astodan/Places/Hallowed Bastion|Hallowed Bastion]] is a separate place, not this arch-being.
+**Avoid a name collision:** [[Hallowed Bastion]] is a separate place, not this arch-being.
 
 **Unresolved:** Exact elemental composition, full powers, and the earlier battle scene. Appearance, protective role and location are now documented for Session 52.
 
@@ -322,4 +322,4 @@ There is no verified encounter with Bastion in reconstructed Sands of Desolation
 >
 > **Prior encounter (fellow-player account):** An elemental was encountered in a battle before "Skeletor" took an orb. Neither the event's date nor the party present is established in our current records.
 >
-> **Source:** [[Campaigns/Sands of Desolation/Other/Arch Demon Notes|Arch Demon Notes]]; [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Five Creators - Retrospective Working Notes|The Five Creators - Retrospective Working Notes]].
+> **Source:** [[Arch Demon Notes]]; [[The Five Creators - Retrospective Working Notes]].

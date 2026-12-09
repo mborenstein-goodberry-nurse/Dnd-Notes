@@ -8,21 +8,21 @@ attitude: Hostile
 alignment: Lawful Evil
 aliases: []
 tags: []
-summary: Celestial Empyrean formerly guarding the destructive hemisphere; killed by Thornwick at Gaia’s Cradle in Session 56.
+summary: "Empyrean guardian of the destructive hemisphere, allied with the Sovereign to protect the orb; killed in Session 56."
 campaigns:
 - Sands of Desolation
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]]'
-location: '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
+statusAsOf: '[[Thornwick Fingered Gideon... TO DEATH!!!]]'
+location: '[[Gaia''s Cradle]]'
 home: null
 origin: null
 affiliations: []
 relations:
-- person: '[[Worlds/Astodan/People/Wonder|Wonder]]'
+- person: '[[Wonder]]'
   type: Named as patron by Wonder; attempted to restore her body
   certainty: Wonder testimony (Session 27); not independently corroborated
-- person: '[[Worlds/Astodan/People/The Sovereign|The Sovereign]]'
-  type: Observed cooperating in siege; motives unknown
-  certainty: Confirmed (Session 52)
+- person: '[[The Sovereign]]'
+  type: Allied guardian; protective purpose explained by Narci
+  certainty: Observed in Session 52; explanation in Session 57
 portrait: null
 ---
 # Gideon
@@ -59,11 +59,7 @@ portrait: null
 
 ## Description
 
-Gideon returns alive in Session 52. Wiley explicitly identifies him as an **Empyrean** and celestial. He stands alongside [[Worlds/Astodan/People/The Sovereign|The Sovereign]] beyond the walls of [[Worlds/Astodan/Places/Gaia's Cradle|Gaia's Cradle]] with angelic and demonic forces. His chest retains a healed-over wound and cracks; how he returned and why they cooperate are unknown.
-
-
-
-**Gideon the Judge** occupied an ivory throne in the central chamber of the [[Tower of Icarus|Tower of Icarus]]. The original Session 5 journal portrays him as a massive, once-radiant celestial figure wreathed in purple necrotic energy, with a mysterious **hemisphere embedded in his chest**. He condemned the intruding party and fought them. In the battle's final stretch, [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] passed a Strength check and physically tore the hemisphere from his chest (player-confirmed retrospective recollection; combat audio not preserved). The Session 6 recording begins with Gideon absent and the artifact recovered. His creature type was not confirmed at that earlier encounter; Wiley explicitly identifies him as an Empyrean in Session 52. His epithet, *the Judge*, does not on its own establish who appointed him or his authority over the captive celestials.
+Gideon the Judge was a massive, once-radiant **Empyrean**, a celestial who held the destructive hemisphere embedded in his chest at the [[Tower of Icarus]]. After the party took it, he later reappeared bearing a healed wound and allied with the fiend [[The Sovereign]]. Their forces sought the return of the orb halves they claimed to have safeguarded for millennia. [[Narci]] concludes that both guardians were protecting the world and the orb from the undead. Gideon was killed by [[Thornwick]] at [[Gaia's Cradle]] in [[Thornwick Fingered Gideon... TO DEATH!!!|Session 56]]; unfamiliar ancient magic surrounded his wound. His means of return and the origin of his guardianship remain unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -298,19 +294,22 @@ if (mysteries.length) {
 
 
 
-- **Session 5 — [[Campaigns/Sands of Desolation/Session Journal/Battle for the Bulge|Battle for the Bulge]]:** The party reached Gideon's chamber after encountering two imprisoned [[The Wanderer's Guide to the Multiverse/Bestiary/Radiant Idol|Radiant Idols]] and a [[Campaigns/Sands of Desolation/Mysteries/The Golden Eye of Icarus|golden eye]] visible only to Diane. Gideon condemned the party and fought them, apparently protecting the hemisphere in his chest. The written journal records **AC 22** and **magic resistance**; the missing combat recording cannot independently verify those values. Thornwick's player later confirmed that he succeeded on a Strength check and tore the hemisphere free during the final stretch of this fight.
-- **Session 6 — [[Campaigns/Sands of Desolation/Session Journal/A Second Session has Hit the Towers|A Second Session has Hit the Towers]] (aftermath only):** Recording B09 starts after the fight, with Gideon absent, the hemisphere recovered, and the surrounding land beginning to regenerate. Gideon does **not** reappear in this session. The legacy note marked him Dead; the supplied audio does not independently establish his fate at that historical checkpoint. Session 52 confirms his return.
 
-**Related open questions:** [[Campaigns/Sands of Desolation/Mysteries/The Hemisphere of Gideon|What is the hemisphere?]] Why were the idols imprisoned, and what authority did Gideon possess? Diane's [[Campaigns/Sands of Desolation/Mysteries/The Golden Eye of Icarus|golden-eye mystery]] has a separate [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Gideons Golden Eye Theory|player theory]] implicating Gideon, but the link is **unconfirmed**, not established lore.
+- **Session 5 — [[Battle for the Bulge]]:** The party reached Gideon's chamber after encountering two imprisoned [[Radiant Idol|Radiant Idols]] and a [[The Golden Eye of Icarus|golden eye]] visible only to Diane. Gideon condemned the party and fought them, apparently protecting the hemisphere in his chest. The written journal records **AC 22** and **magic resistance**; the missing combat recording cannot independently verify those values. Thornwick's player later confirmed that he succeeded on a Strength check and tore the hemisphere free during the final stretch of this fight.
+- **Session 6 — [[A Second Session has Hit the Towers]] (aftermath only):** Recording B09 starts after the fight, with Gideon absent, the hemisphere recovered, and the surrounding land beginning to regenerate. Gideon does **not** reappear in this session. The legacy note marked him Dead; the supplied audio does not independently establish his fate at that historical checkpoint. Session 52 confirms his return.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27 — testimony, not physical appearance):** [[Worlds/Astodan/People/Wonder|Wonder]] names Gideon as her patron and says he helped attempt to restore her body. Gideon does not appear and his **Presumed Dead** status remained unchanged at that checkpoint.
+**Related open questions:** [[The Hemisphere of Gideon|What is the hemisphere?]] Why were the idols imprisoned, and what authority did Gideon possess? Diane's [[The Golden Eye of Icarus|golden-eye mystery]] has a separate [[Gideons Golden Eye Theory|player theory]] implicating Gideon, but the link is **unconfirmed**, not established lore.
+
+- **[[Leaving the Battlefield]] (Session 27 — testimony, not physical appearance):** [[Wonder]] names Gideon as her patron and says he helped attempt to restore her body. Gideon does not appear and his **Presumed Dead** status remained unchanged at that checkpoint.
 
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Appears alive outside the city alongside [[Worlds/Astodan/People/The Sovereign|The Sovereign]]. A12 02:04–02:09 confirms his celestial Empyrean identity and persistent chest wound. Earlier presumed death is superseded, not erased.
+- **[[Lore Galore]] (Session 52):** Appears alive outside the city alongside [[The Sovereign]]. A12 02:04–02:09 confirms his celestial Empyrean identity and persistent chest wound. Earlier presumed death is superseded, not erased.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Let us Battle!|Let us Battle!]] (Session 53):** Remains behind the advancing army with [[Worlds/Astodan/People/The Sovereign|The Sovereign]], bearing earlier injuries. The attackers demand the return of something they claim to have safeguarded for millennia; the journal identifies them as guardians of the orb halves. Motives and means of return remain unknown.
+- **[[Let us Battle!]] (Session 53):** Remains behind the advancing army with [[The Sovereign]], bearing earlier injuries. The attackers demand the return of something they claim to have safeguarded for millennia; the journal identifies them as guardians of the orb halves. Motives and means of return remain unknown.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Emerges from the ground inside [[Worlds/Astodan/Places/Gaia's Cradle|Gaia's Cradle]] with [[Worlds/Astodan/People/The Sovereign|The Sovereign]]. [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] kills him, by an undocumented method. His death is recorded in the original journal.
+- **[[Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Emerges from the ground inside [[Gaia's Cradle]] with [[The Sovereign]]. [[Thornwick]] kills him, by an undocumented method. His death is recorded in the original journal.
+
+- **[[The Gay Clicker]] (Session 57):** Body examined; unfamiliar ancient magic surrounds the wound. Narci concludes he and the Sovereign had protected the orb halves from the undead. Exact survival mechanism unknown.
 
 ## Additional Details
 

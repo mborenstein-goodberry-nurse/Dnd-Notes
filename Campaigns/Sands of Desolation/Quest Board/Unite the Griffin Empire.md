@@ -1,29 +1,32 @@
 ---
 type: Quest
-subtype: Lore
-priority: 3
+subtype: Other
+priority: 2
 questNum: 50
-date: 04-03-2026
+date: 12-09-2026
 campaign: Sands of Desolation
 world: Astodan
-location: null
 fc-calendar: Sands of Desolation
 fc-date:
-  year: 2025
-  month: 12
-  day: 8
+  year: 0
+  month: 0
+  day: 0
 pixel-banner-flag-color: blue
 fc-category: Quests
-status: Undiscovered
-reconstructionOriginalStatus: Completed
-summary: We are starting with rallying the Griffin Empire against the wastes
+status: Active
+summary: Rally the Griffin Empire against the undead threat.
 tags: []
 questGiver: []
-assigned: null
-people: []
-places: []
+assigned: '[[All the Homies love Garth the Guild Guard]]'
+people:
+- '[[Garth]]'
+- '[[Queen Isabel]]'
+places:
+- '[[Griffin Empire]]'
 organizations: []
-mysteries: []
+mysteries:
+- '[[Queen Isabel''s Transformation]]'
+party: Material Plane
 ---
 ### [[Unite the Griffin Empire]]
 
@@ -44,32 +47,30 @@ mysteries: []
 > >
 > > **Assigned:** `=this.assigned`
 > >
+> > **Party:** `=this.party`
+> >
 > > **Quest #:** `=this.questNum`
 
 #### Overview
 
 
-
-Placeholder
+The Material Plane party plans to seek allies, beginning with the Griffin Empire. Garth reports divisions in its leadership and advises remaining in the outer ring. No conclusion yet about the Queen’s identity or how the alliance will be secured.
 
 #### Progression
 
 
-
-- [x] Meet with [[Queen Isabel]] (not ours)
-- [x] Enter the [[Griffin Home]] 
-- [x] Presumably defeat the Red Bishop and his order
-- [x] Defeat the Imposter Queen 
-- [x] Restore [[Queen Isabel]] to the throne
+- [ ] Investigate the situation in the Griffin Empire
+- [ ] Seek allies against the undead
 
 #### Developments
 
 
+- **[[All the Homies love Garth the Guild Guard]]:** Objective established.
+
 #### Rewards
 
 
-
-We would earn the Griffin Empire to our Side, gaining an army against the Wastes
+No external reward established.
 
 #### Related Entities
 ```dataviewjs
@@ -153,6 +154,5 @@ for (const [heading, values] of categories) {
     }
 }
 ```
-
 
 #### Additional Details

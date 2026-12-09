@@ -1,6 +1,6 @@
 # Sands of Desolation - Party Level Progression
 
-**Checkpoint:** Session 52, November 21, 2025 (Batch 15 worldbuilding review, December 8, 2026).
+**Checkpoint:** Session 59, January 30, 2026 (Batch 17 worldbuilding review).
 
 This is an out-of-character reconstruction ledger, not a record of in-world knowledge. Numeric character `level` fields are working values for the historical checkpoint, not necessarily verified individual sheet values.
 
@@ -25,29 +25,37 @@ The original October 10, 2025 journal *Zach Dies Again* says the party leveled u
 | Character | Joined (session) | Starting level | Current / final level | Basis and uncertainty |
 |---|---|---:|---:|---|
 | Amorpha | 11 | 12 | 13 | Level 12 is documented by Session 11; exact timing relative to her introduction is not known. Continued participation at Session 37 is not independently verified; existing Active status retained. |
-| Arthur Morgan / shared-body anchor | 1 | 9 | 15 (anchor); 13 (Arthur individually) | Arthur individually dead Session 46; surviving occupants remain active. |
+| Arthur Morgan / shared-body anchor | 1 | 9 | 16 (anchor); 13 (Arthur individually) | Arthur individually dead Session 46; surviving occupants remain active. |
 | Cain | 4 | 9 | 9 | Last confirmed attendance Session 4; no later advancement assigned. |
-| Diane | 0–1 | 9 | 15 | Original character plan establishes level 9. |
+| Diane | 0–1 | 9 | 16 | Original character plan establishes level 9. |
 | Falatir | 1 | 9 | 11 | Last supported party level at disappearance in Session 9; level 12 timing remains uncertain. |
 | Grayson | 4 | 9 | 13 | Present in Session 21; disappeared by Session 23. |
-| Isabelle | 10 | 11 | 15 | Level 11 is the last confirmed party milestone before her introduction; level 12 is possible if awarded before Session 11. |
+| Isabelle | 10 | 11 | 16 | Level 11 is the last confirmed party milestone before her introduction; level 12 is possible if awarded before Session 11. |
 | Jingles | 28 | 13 | 13 | Presumed dead in Session 34; no later advancement assigned. |
-| Jonks | 16 | 12 | 15 | Joined after level 12 was established and before the confirmed level 13 reminder. |
+| Jonks | 16 | 12 | 16 | Joined after level 12 was established and before the confirmed level 13 reminder. |
 | Krieg | 4 | 9 | 9 | Last definite individual appearance Session 4; Session 6 attendance only probable, retirement recapped in Session 10. Level 11 or 12 at retirement is possible; retain conservative 9 pending confirmation. |
 | Linus Lightfoot | 20 | 12 | 13 | Level 12 is the last supported level at introduction; level 13 may have been awarded around Sessions 20–21. Continued participation at Session 37 is not independently verified; existing Active status retained. |
 | Mirage | 28 | 13 | 13 | Presumed dead in Session 34; no later advancement assigned. |
 | Noisy Owlbear | 14 | 12 | 13 | First incarnation joined at level 12 and died in Session 16; second returned at party level 13 in Session 25 and died in Session 36. Displayed level refers to the second incarnation. |
 | Kona Threeman | 37 | 13 | 14 (final) | Confirmed replacement PC; dies Session 47. Inferred shared level under the approved Batch 14 convention. |
-| Ozzy | 35 | 13 | 15 | Joined in Session 35, after the level 13 milestone. |
-| Thornwick | 1 | 9 | 15 | Returned in Session 37; captured in Session 40 and rescued in Session 43 (Active). |
-| Weary | 0–1 | 9 | 15 | Original character plan establishes level 9. Level 14 by October 17, 2025, not applied to the September 5 checkpoint. |
-| Wynn Vozen | 49 | 14 | 15 | Starting level inferred from shared progression. |
+| Ozzy | 35 | 13 | 16 | Joined in Session 35, after the level 13 milestone. |
+| Thornwick | 1 | 9 | 16 | Returned in Session 37; captured in Session 40 and rescued in Session 43 (Active). |
+| Weary | 0–1 | 9 | 16 | Original character plan establishes level 9. Level 14 by October 17, 2025, not applied to the September 5 checkpoint. |
+| Wynn Vozen | 49 | 14 | 16 | Starting level inferred from shared progression. |
+
+| Aldren | 57 | 16 (working) | 16 | Level-16 founding roster; original starting level in earlier campaigns not inferred. |
+| Wanton Bearcrest | 57 | 16 (working) | 16 | Level-16 founding roster; original starting level in earlier campaigns not inferred. |
+| Hisirdoux | 57 | 16 (working) | 16 | Level-16 founding roster; original starting level in earlier campaigns not inferred. |
+| Jimminey | 57 | 16 (working) | 16 | Level-16 founding roster; original starting level in earlier campaigns not inferred. |
+| Phoebe | 57 | 16 (working) | 16 | Level-16 founding roster; original starting level in earlier campaigns not inferred. |
+| Veldrin | 57 | 16 (working) | 16 | Level-16 founding roster; original starting level in earlier campaigns not inferred. |
+| Waffles | 57 | 16 (working) | 16 | Level-16 founding roster; original starting level in earlier campaigns not inferred. |
 
 ## Advancement policy
 
-- Active PCs advance together; returning PCs catch up unless evidence indicates otherwise.
+- Before Session 57, active PCs advance together. After the split, advance only the affected party; returning PCs catch up to their assigned party unless evidence indicates otherwise.
 - PCs who permanently leave, retire or die retain their final level; a recorded return allows subsequent advancement.
-- New PCs enter at the party's level unless evidence indicates otherwise. Kona (Session 37) confirmed PC; starting level 13, final working level 14 at death in Session 47. Nocturne remains journal-only per prior preference; last documented appearance Session 38. Phoebe and any PCs not yet introduced at this checkpoint are unchanged.
+- New PCs enter at the party's level unless evidence indicates otherwise. Kona (Session 37) confirmed PC; starting level 13, final working level 14 at death in Session 47. Nocturne remains journal-only per prior preference; last documented appearance Session 38. Future PCs not yet introduced at this checkpoint are unchanged.
 - For uncertain joining or departure levels, use the last supported party level and record the uncertainty rather than claim exact sheet values. Amorpha's level at joining uses the milestone documented by her introduction session.
 - Non-player companions, other campaigns, classes, subclasses, statuses, relationships and artwork are outside this update.
 - Outstanding: exact level 10, 12, 13 and 14 award sessions; Isabelle and Linus joining levels; Krieg's last active level; individual sheets where available.
@@ -63,3 +71,15 @@ Player-provided Discord screenshot (shared during Batch 12): Skeletor, February 
 **Batch 14 application:** Diane, Weary, Isabelle, Jonks, Ozzy, Thornwick, Kona (final working level at death) and the surviving shared-body anchor advance to working level 14. Wynn starts at working 14. Amorpha and Linus retain last supported levels because participation is unverified; no status change inferred. No exact award session assigned.
 
 **Batch 15 application:** Level 15 is awarded at the end of Session 52. Diane, Weary, Isabelle, Ozzy, Wynn, Jonks, Thornwick and the surviving shared-body anchor advance under the existing shared-party convention. Jonks and Thornwick are probably absent in Sessions 51–52; advancement does not establish attendance or movement. Arthur individually retains working level 13; Kona retains final 14. Amorpha and Linus remain at last supported levels, with existing statuses retained. Starting levels and individual class splits unchanged. No second party timeline activated yet.
+
+
+## Formal split — Session 57
+
+A16: Wiley explicitly says all characters level up to **16**. Historical milestone confirmed; track the groups independently thereafter. No later level award established in S58–59.
+
+| Group | Level at split | Level at S59 checkpoint | Last verified event |
+|---|---:|---:|---|
+| Shadowfell | 16 | 16 | S57 division; departure not yet established |
+| Material Plane | 16 | 16 | S59 shopping; exact attendance unknown |
+
+See [[Campaigns/Sands of Desolation/The Party/The Party|The Party]] for roster. Arthur remains dead; his existing note represents the surviving shared body, not a resurrection. Alathrax is an NPC, not assigned PC progression. Unverified earlier PCs and future placeholders are not advanced.

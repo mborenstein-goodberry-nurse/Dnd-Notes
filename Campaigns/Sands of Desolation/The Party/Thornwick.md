@@ -11,26 +11,26 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Chaotic Good
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]]'
+statusAsOf: '[[The Gay Clicker]]'
 player: Dalton
 race: '[[Fairy]]'
 class: '[[Fighter]]'
 subclass: null
-level: 15
+level: 16
 startingLevel: 9
 home: '[[Feywild]]'
-location: '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
+location: '[[Gaia''s Cradle]]'
 affiliations: []
 relations:
-- person: '[[Worlds/Astodan/People/Baba Eris Whitewood]]'
+- person: '[[Baba Eris Whitewood]]'
   type: Enemy; Thornwick attributes his exile and skull curse to her
   certainty: Confirmed
-- person: '[[Worlds/Astodan/People/Gork|Gork]]'
+- person: '[[Gork]]'
   type: Has sidekick
   certainty: Confirmed (December 4–5 clarification)
 image: '[[z_Assets/Sands of Desolation/Thornwick.jpg]]'
+party: Shadowfell
 ---
-
 # Thornwick
 
 > [!fas-infobox] ✧ Party Member Overview
@@ -43,6 +43,8 @@ image: '[[z_Assets/Sands of Desolation/Thornwick.jpg]]'
 > **Class:** `$= (() => { function formatPartyClass(character) { const list = value => value == null ? [] : (Array.isArray(value) || dv.isArray(value)) ? Array.from(value) : [value]; const text = value => value == null ? "" : typeof value.markdown === "function" ? value.markdown() : String(value).trim(); const present = value => { const s = text(value); return s !== "" && s.toLowerCase() !== "null"; }; const knownSubclass = value => present(value) && text(value).toLowerCase() !== "unknown"; const classes = list(character.class); const subclasses = list(character.subclass); const classText = classes.filter(present).map(text).join("; "); const subclassText = subclasses.filter(knownSubclass).map(text).join("; "); if (!classText) return subclassText ? "Subclass: " + subclassText : "-"; if (!subclassText) return classText; if (classes.length === subclasses.length && classes.every(present)) { return classes.map((value, i) => text(value) + (knownSubclass(subclasses[i]) ? " (" + text(subclasses[i]) + ")" : "")).join("; "); } return classText + " (Subclasses: " + subclassText + ")"; } return formatPartyClass(dv.current()); })()`
 >
 > **Level:** `VIEW[{level}]`
+>
+> **Party:** `=this.party`
 >
 > **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
 >
@@ -58,7 +60,7 @@ Thornwick Nightshade is a **fairy and exiled king** whose face bears a **skull f
 
 ## Background & History
 
-Thornwick says that [[Worlds/Astodan/People/Baba Eris Whitewood|Baba Eris Whitewood]] ruined his kingdom, exiled him from the Fey realm, and attached the skull to his face. After the party defeated her in [[Campaigns/Sands of Desolation/Session Journal/Isabelle 2, Electric Boogaloo|Session 10]], his curse and some of his lost history remained unresolved. Recovering his signet ring in [[Campaigns/Sands of Desolation/Session Journal/Amorphous Dreams|Session 11]] brought back memories of his family, including a missing son. [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] later scryed on the son in [[Campaigns/Sands of Desolation/Session Journal/We find Thornwick's Son|Session 13]] and saw him alive in an unidentified castle, near a powerful winged undead being. The son remains unreunited with Thornwick, and the location and allegiance of those around him remain unknown.
+Thornwick says that [[Baba Eris Whitewood]] ruined his kingdom, exiled him from the Fey realm, and attached the skull to his face. After the party defeated her in [[Isabelle 2, Electric Boogaloo|Session 10]], his curse and some of his lost history remained unresolved. Recovering his signet ring in [[Amorphous Dreams|Session 11]] brought back memories of his family, including a missing son. [[Diane]] later scryed on the son in [[We find Thornwick's Son|Session 13]] and saw him alive in an unidentified castle, near a powerful winged undead being. The son remains unreunited with Thornwick, and the location and allegiance of those around him remain unknown.
 
 ## Personality & Motivations
 
@@ -294,74 +296,80 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Battle for the Bulge|Battle for the Bulge]] (Session 5) — Gideon's hemisphere:** In the final stretch of the battle with [[Gideon]], Thornwick succeeded on a **Strength check** and physically tore the mysterious [[The Hemisphere of Gideon|hemisphere]] out of Gideon's chest. This is confirmed by the player's retrospective recollection and the historical journal; the battle's final moments were not recorded.
-- **[[Campaigns/Sands of Desolation/Session Journal/A Second Session has Hit the Towers|A Second Session has Hit the Towers]] (Session 6) — Fox token and Arthur's confidence:** During a watch at the cave, Thornwick noticed an imprint resembling the iron token previously brought by [[The Fox]]. He found the shape familiar from his past, but could not place it; it stirred a feeling of **sorrow**. In a separate private conversation, [[Arthur Morgan|Arthur]] told Thornwick that his outward appearance was a disguise adopted in response to prejudice and mistreatment. Arthur's actual appearance was not disclosed in the recording. Neither confidence was established as general party knowledge.
+
+
+- **[[Battle for the Bulge]] (Session 5) — Gideon's hemisphere:** In the final stretch of the battle with [[Gideon]], Thornwick succeeded on a **Strength check** and physically tore the mysterious [[The Hemisphere of Gideon|hemisphere]] out of Gideon's chest. This is confirmed by the player's retrospective recollection and the historical journal; the battle's final moments were not recorded.
+- **[[A Second Session has Hit the Towers]] (Session 6) — Fox token and Arthur's confidence:** During a watch at the cave, Thornwick noticed an imprint resembling the iron token previously brought by [[The Fox]]. He found the shape familiar from his past, but could not place it; it stirred a feeling of **sorrow**. In a separate private conversation, [[Arthur Morgan|Arthur]] told Thornwick that his outward appearance was a disguise adopted in response to prejudice and mistreatment. Arthur's actual appearance was not disclosed in the recording. Neither confidence was established as general party knowledge.
 
 > [!warning]- ✧ Reconstruction provenance (OOC)
 > The token's connection to Thornwick's past has **not** been explained. Do not infer an established alliance or enmity between Thornwick and the Fox. The Gideon check is player-corroborated but missing from audio. Evidence: Session 5 written account, B10 and the approved journals.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Cave Divers be Like|Cave Divers be Like]] (Session 7) — Thornwick's account of Baba Eris:** He told companions that [[Worlds/Astodan/People/Baba Eris Whitewood|Baba Eris Whitewood]], a hag from the Fey realm, destroyed his kingdom, exiled him to the Material Plane, and fused a skull to his face. He woke from a troubling vision of a hag and warned that "she is coming." These are Thornwick's reported experiences and accusations; the hag was not physically encountered during this session.
-- **[[Campaigns/Sands of Desolation/Session Journal/Cave Divers be Like|Cave Divers be Like]] (Session 7) — Matching symbol:** When [[Worlds/Astodan/People/Drax|Drax]] and [[Worlds/Astodan/People/Thrax|Thrax]] displayed the banner carried by duergar raiders, Thornwick recognized the emblem as matching the mark on his flesh. The connection suggests [[Worlds/Astodan/People/Baba Eris Whitewood|Baba Eris]] may be involved, but it does **not** establish who commands the raids. See [[Campaigns/Sands of Desolation/Mysteries/Who Is Behind the Duergar Raids|Who Is Behind the Duergar Raids?]].
-- **[[Campaigns/Sands of Desolation/Session Journal/Falatir's Sacrifice|Falatir's Sacrifice]] (Session 9) — Confrontation with Falatir:** Thornwick and [[Campaigns/Sands of Desolation/The Party/Falatir|Falatir]] came close to fighting as suspicions about a concealed coin escalated. A wedding ring was forcibly removed, but the record does not establish whether Falatir's finger was severed. Falatir later departed after his apparent sacrifice.
+- **[[Cave Divers be Like]] (Session 7) — Thornwick's account of Baba Eris:** He told companions that [[Baba Eris Whitewood]], a hag from the Fey realm, destroyed his kingdom, exiled him to the Material Plane, and fused a skull to his face. He woke from a troubling vision of a hag and warned that "she is coming." These are Thornwick's reported experiences and accusations; the hag was not physically encountered during this session.
+- **[[Cave Divers be Like]] (Session 7) — Matching symbol:** When [[Drax]] and [[Thrax]] displayed the banner carried by duergar raiders, Thornwick recognized the emblem as matching the mark on his flesh. The connection suggests [[Baba Eris Whitewood|Baba Eris]] may be involved, but it does **not** establish who commands the raids. See [[Who Is Behind the Duergar Raids|Who Is Behind the Duergar Raids?]].
+- **[[Falatir's Sacrifice]] (Session 9) — Confrontation with Falatir:** Thornwick and [[Falatir]] came close to fighting as suspicions about a concealed coin escalated. A wedding ring was forcibly removed, but the record does not establish whether Falatir's finger was severed. Falatir later departed after his apparent sacrifice.
 
 > [!warning]- ✧ Batch 3 reconstruction provenance (OOC)
 > Thornwick's account identifies Baba Eris as his persecutor, and the duergar banner bears a matching emblem, but the raiders' employer and the mechanics of the curse remain unconfirmed. The hag-associated token discussed in Session 7 is not proven identical to the Fox's iron token or Falatir's later concealed coin.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Falatir's Sacrifice|Falatir's Sacrifice]] (Session 9):** The subsequent session's opening recap places Thornwick's discovery that he had a **son** and acquisition of an extraordinary axe before Session 10. The source does not fully establish the earlier encounter or the axe's official name.
-- **[[Campaigns/Sands of Desolation/Session Journal/Isabelle 2, Electric Boogaloo|Isabelle 2, Electric Boogaloo]] (Session 10):** Confronted [[Baba Eris Whitewood]] inside a cavern in the [[Grey Mountains]]. The party defeated the hag and a monstrous giant identified for Bestiary purposes as a [[The Wanderer's Guide to the Multiverse/Bestiary/Mouth of Grolantor|Mouth of Grolantor]].
-- **[[Campaigns/Sands of Desolation/Session Journal/Amorphous Dreams|Amorphous Dreams]] (Session 11):** Recovered his family signet ring from the cavern aftermath; it triggered powerful memories of his kingdom and son. A dark figure in a dream appeared consistent with [[Worlds/Astodan/People/The Fox|the Fox]], but its identity was not named to Thornwick. The guild altered his axe to hover at his side.
+- **[[Falatir's Sacrifice]] (Session 9):** The subsequent session's opening recap places Thornwick's discovery that he had a **son** and acquisition of an extraordinary axe before Session 10. The source does not fully establish the earlier encounter or the axe's official name.
+- **[[Isabelle 2, Electric Boogaloo]] (Session 10):** Confronted [[Baba Eris Whitewood]] inside a cavern in the [[Grey Mountains]]. The party defeated the hag and a monstrous giant identified for Bestiary purposes as a [[Mouth of Grolantor]].
+- **[[Amorphous Dreams]] (Session 11):** Recovered his family signet ring from the cavern aftermath; it triggered powerful memories of his kingdom and son. A dark figure in a dream appeared consistent with [[The Fox|the Fox]], but its identity was not named to Thornwick. The guild altered his axe to hover at his side.
 - **Personal mystery:** [[Where Is Thornwick's Son|Where is Thornwick's missing son?]] This remains unresolved by the end of Session 12.
-- **[[Campaigns/Sands of Desolation/Session Journal/We Meet the Fox|We Meet the Fox]] (Session 12):** Learned the axe has a curse affecting non-dwarf wielders and changing their stature. [[Diane]] used *[[The Wanderer's Guide to the Multiverse/Spells/Greater Restoration|Greater Restoration]]* to undo the immediate physical transformation. His **separate fused skull-mask curse remained**. A dark visitor taunted him about his kingdom and son and induced him to agree to play an unclear game; no precise binding terms were established. The visitor's identity as [[Worlds/Astodan/People/The Fox|the Fox]] is confirmed only out of character.
+- **[[We Meet the Fox]] (Session 12):** Learned the axe has a curse affecting non-dwarf wielders and changing their stature. [[Diane]] used *[[Greater Restoration]]* to undo the immediate physical transformation. His **separate fused skull-mask curse remained**. A dark visitor taunted him about his kingdom and son and induced him to agree to play an unclear game; no precise binding terms were established. The visitor's identity as [[The Fox|the Fox]] is confirmed only out of character.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/We find Thornwick's Son|We find Thornwick's Son]] (Session 13):** [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] successfully scryed upon Thornwick's missing son, tentatively called **Johnwick Nightshade** (spelling unverified), showing him alive in an unknown castle near a winged intelligent undead figure. The figure noticed and destroyed the scrying sensor. Thornwick was relieved yet uneasy. [[Worlds/Astodan/People/The Fox|The Fox]]'s connection to Thornwick's mask and [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]]'s coin remains a lead, not proof that the two objects are identical.
-- **[[Campaigns/Sands of Desolation/Session Journal/The Session of Surge|The Session of Surge]] (Session 15):** While in [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]], Wild Magic briefly made Thornwick miniature and imposed an ally-contact condition. These were temporary effects; their exact carryover should not be assumed.
+- **[[We find Thornwick's Son]] (Session 13):** [[Diane]] successfully scryed upon Thornwick's missing son, tentatively called **Johnwick Nightshade** (spelling unverified), showing him alive in an unknown castle near a winged intelligent undead figure. The figure noticed and destroyed the scrying sensor. Thornwick was relieved yet uneasy. [[The Fox]]'s connection to Thornwick's mask and [[Grayson]]'s coin remains a lead, not proof that the two objects are identical.
+- **[[The Session of Surge]] (Session 15):** While in [[New Phyrexia]], Wild Magic briefly made Thornwick miniature and imposed an ally-contact condition. These were temporary effects; their exact carryover should not be assumed.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Travel & Lore for Weary|Travel & Lore for Weary]] (Session 19):** Received counsel from [[Worlds/Astodan/People/Narci|Narci]] about his missing son, responsibility, and what kind of father he would be.
-- **[[Campaigns/Sands of Desolation/Session Journal/Into the Fiery Butthole|Into the Fiery Butthole]] (Session 20):** Enlarged himself and tried to block [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]]'s advance during the struggle over the sword.
-- **[[Campaigns/Sands of Desolation/Session Journal/A Mound of Flesh|A Mound of Flesh]] (Session 21):** Fought the living mound and attempted to prevent [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]]'s attacks on companions.
+- **[[Travel & Lore for Weary]] (Session 19):** Received counsel from [[Narci]] about his missing son, responsibility, and what kind of father he would be.
+- **[[Into the Fiery Butthole]] (Session 20):** Enlarged himself and tried to block [[Arthur Morgan|Arthur]]'s advance during the struggle over the sword.
+- **[[A Mound of Flesh]] (Session 21):** Fought the living mound and attempted to prevent [[Arthur Morgan|Arthur]]'s attacks on companions.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]]:** Accompanied the party toward [[Worlds/Astodan/People/Cinderfang|Cinderfang]] and the [[Worlds/Astodan/Places/Luciferian Caldera|Caldera]]. During the handling of the [[Campaigns/Sands of Desolation/Mysteries/The Hemisphere of Gideon|hemisphere]] at the fiendish gate, another companion's stumble nearly pulled him onto its dangerous exposed side.
-- **[[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]]:** Joined the group investigating the lightning-wreathed obelisk and was later reported flying around the [[Worlds/Astodan/Places/Luciferian Caldera|Caldera]] while enormously enlarged. The spell or ability involved is not firmly established.
-- **[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]:** Rejoined the others at the crater rim and continued toward the descent into the [[Worlds/Astodan/Places/Luciferian Caldera|Caldera]].
+- **[[Away to the Caldera!]]:** Accompanied the party toward [[Cinderfang]] and the [[Luciferian Caldera|Caldera]]. During the handling of the [[The Hemisphere of Gideon|hemisphere]] at the fiendish gate, another companion's stumble nearly pulled him onto its dangerous exposed side.
+- **[[Free of the Sword]]:** Joined the group investigating the lightning-wreathed obelisk and was later reported flying around the [[Luciferian Caldera|Caldera]] while enormously enlarged. The spell or ability involved is not firmly established.
+- **[[A Soul of Light]]:** Rejoined the others at the crater rim and continued toward the descent into the [[Luciferian Caldera|Caldera]].
 
-- **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** Temporarily steps away from the main company on a sidequest while the others enter the [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]. Dalton plays [[Campaigns/Sands of Desolation/The Party/Jingles|Jingles]] during the separation. See [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]] for the separately played search for his son through the Wastes. Status: **Away**.
+- **[[To the Infinidungeon!]] (Session 28):** Temporarily steps away from the main company on a sidequest while the others enter the [[Infinite Mausoleum]]. Dalton plays [[Jingles]] during the separation. See [[SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]] for the separately played search for his son through the Wastes. Status: **Away**.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** In a separate scene, [[Worlds/Astodan/People/Evil Noisy Owlbear|Evil Owlbear]] attempts unsuccessfully to turn Thornwick and [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] against the party. Main party did not witness this; Thornwick remains Away.
+- **[[Death of a Wanderer]] (Session 36):** In a separate scene, [[Evil Noisy Owlbear|Evil Owlbear]] attempts unsuccessfully to turn Thornwick and [[Arthur Morgan|Arthur]] against the party. Main party did not witness this; Thornwick remains Away.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Duality of Mason|Duality of Mason]] (Session 37):** Returns to the party with [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]]; [[Worlds/Astodan/People/Gork|Gork]] is identified as his assistant.
+- **[[Duality of Mason]] (Session 37):** Returns to the party with [[Arthur Morgan|Arthur]]; [[Gork]] is identified as his assistant.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn that shit]] (Session 38):** [[Worlds/Astodan/People/Thrax|Thrax]] temporarily takes his axe, claims to know where his son is and who holds him. The axe returns by an unclear mechanism.
+- **[[Burn that shit]] (Session 38):** [[Thrax]] temporarily takes his axe, claims to know where his son is and who holds him. The axe returns by an unclear mechanism.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Apparently attacks the Greymonts during the ball, goes down and is captured after the party escapes.
+- **[[Highlander Rules]] (Session 40):** Apparently attacks the Greymonts during the ball, goes down and is captured after the party escapes.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Capture reported in the notes; Wiley places it at the ball. The later Session 43 journal establishes the rescue date; Missing status applies through Session 42 only.
+- **[[We Invent Consent]] (Session 42):** Capture reported in the notes; Wiley places it at the ball. The later Session 43 journal establishes the rescue date; Missing status applies through Session 42 only.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Freed from captivity by [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] and [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]] using two Wish spells. His leg restraint was eventually removed. A wild magic surge exchanges Intelligence and Wisdom; duration is unknown.
+- **[[We Forget Consent]] (Session 43):** Freed from captivity by [[Ozzy]] and [[Damien Castellanos]] using two Wish spells. His leg restraint was eventually removed. A wild magic surge exchanges Intelligence and Wisdom; duration is unknown.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** Expresses obligation to Ozzy for the rescue and helps distribute revised pamphlets at the summit.
+- **[[The Meetings Keep Dragon On]] (Session 45):** Expresses obligation to Ozzy for the rescue and helps distribute revised pamphlets at the summit.
 
-- **Batch 13 clarification:** Wiley identifies the facility from which Thornwick was rescued in Session 43 as [[Worlds/Astodan/Places/The Pit|The Pit]]; geographical location unknown.
+- **Batch 13 clarification:** Wiley identifies the facility from which Thornwick was rescued in Session 43 as [[The Pit]]; geographical location unknown.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]] (Session 47):** Grieves the exchange of [[Worlds/Astodan/People/Gork|Gork]]’s soul for [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]]’s return, damages the cart, then redirects his anger toward a building after persuasion. A deck draw (likely Talons) destroys magical possessions including his Bag of Holding; his artifact axe vanishes to an unknown location rather than being destroyed (Wiley confirms the identity). His [[The Wanderer's Guide to the Multiverse/Treasure/Belt of Giant Strength|Belt of Giant Strength]] remains because of a prior Wish preventing removal.
+- **[[Zach Dies Again]] (Session 47):** Grieves the exchange of [[Gork]]’s soul for [[Ozzy]]’s return, damages the cart, then redirects his anger toward a building after persuasion. A deck draw (likely Talons) destroys magical possessions including his Bag of Holding; his artifact axe vanishes to an unknown location rather than being destroyed (Wiley confirms the identity). His [[Belt of Giant Strength]] remains because of a prior Wish preventing removal.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/When you mess with the Bean|When you mess with the Bean]] (Session 48):** Attendance tentatively recalled; no specific combat action recovered.
+- **[[When you mess with the Bean]] (Session 48):** Attendance tentatively recalled; no specific combat action recovered.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** Sharpens an axe at [[Worlds/Astodan/Places/Renline|Renline]]; its relationship to the displaced artifact is unknown.
+- **[[The Whole Burrito]] (Session 49):** Sharpens an axe at [[Renline]]; its relationship to the displaced artifact is unknown.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** Charms the Efreeti with his Stone Rune. Three wishes change his son’s heart, transport the party and cart outside Renline, and secure a promised item against the darkness. The request to restore Arthur fails; the reddish note and promised weapon remain unresolved. See [[Campaigns/Sands of Desolation/Quest Board/Reunite Thornwick with His Son|Reunite Thornwick with His Son]] and [[Campaigns/Sands of Desolation/Mysteries/Where Is Thornwick's Son|Where Is Thornwick's Son]]. Player recalls likely absence in Sessions 51–52; location after Renline unconfirmed.
+- **[[Code Names for Gay Sex]] (Session 50):** Charms the Efreeti with his Stone Rune. Three wishes change his son’s heart, transport the party and cart outside Renline, and secure a promised item against the darkness. The request to restore Arthur fails; the reddish note and promised weapon remain unresolved. See [[Reunite Thornwick with His Son]] and [[Where Is Thornwick's Son]]. Player recalls likely absence in Sessions 51–52; location after Renline unconfirmed.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Let us Battle!|Let us Battle!]] (Session 53):** Receives the [[Campaigns/Sands of Desolation/Other/Fairy Avenger|Fairy Avenger]] from the Efreeti’s final wish and destroys a siege tower.
+- **[[Let us Battle!]] (Session 53):** Receives the [[Fairy Avenger]] from the Efreeti’s final wish and destroys a siege tower.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/The Battle Rages On|The Battle Rages On]] (Session 54):** Participates in the east-gate initiative.
+- **[[The Battle Rages On]] (Session 54):** Participates in the east-gate initiative.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Kills [[Worlds/Astodan/People/Gideon|Gideon]], by an undocumented method.
+- **[[Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Kills [[Gideon]], by an undocumented method.
+
+- **[[The Gay Clicker]] (Session 57):** Assigned to the Shadowfell party at the formal split; all characters advance to **level 16**.
+
+- **[[The Gay Clicker]] (Session 57):** Senses a tether to his son deep within the Shadowfell; exact location and condition unknown.
 
 ## Additional Details
 
 
 ### Unique Abilities
 
-- **Inability to Undress:** A lasting magical effect from a Wish accidentally granted by Weary’s Wild Magic surge. Clothing reappears, repairs or reasserts itself if he tries to remove or destroy it. See [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]].
+- **Inability to Undress:** A lasting magical effect from a Wish accidentally granted by Weary’s Wild Magic surge. Clothing reappears, repairs or reasserts itself if he tries to remove or destroy it. See [[SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]].
 
 ### Inventory
 

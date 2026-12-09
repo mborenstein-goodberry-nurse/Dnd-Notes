@@ -8,21 +8,21 @@ player: Mason
 race: '[[Tiefling]]'
 class: '[[Sorcerer]]'
 subclass: '[[Wild Magic - Revised]]'
-level: 15
+level: 16
 startingLevel: 9
 status: Active
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]]'
+statusAsOf: '[[Diamonds are a Girl''s Best Friend]]'
 home: '[[Tangambalanga]]'
-location: '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
+location: '[[Crownsburrow]]'
 affiliations: []
 relations:
-- person: '[[Worlds/Astodan/People/Ernon Quest|Ernon Quest]]'
+- person: '[[Ernon Quest]]'
   type: Father
   certainty: Confirmed
-- person: '[[Worlds/Astodan/People/Divari Quest|Divari Quest]]'
+- person: '[[Divari Quest]]'
   type: Mother
   certainty: Confirmed
-- person: '[[Worlds/Astodan/People/Havoc|Havoc]]'
+- person: '[[Havoc]]'
   type: Former soul-consuming adversary; released during Hero's Bane exchange
   certainty: Confirmed
 - person: '[[Diane]]'
@@ -37,18 +37,17 @@ relations:
 - person: '[[Lunitari]]'
   type: Private encounter after Wild Magic surge; patron influence not fully understood
   certainty: Confirmed
-- person: '[[Worlds/Astodan/People/Buster|Buster]]'
+- person: '[[Buster]]'
   type: Has imp companion
   certainty: Confirmed by player review (Session 31)
 aliases:
 - Weary Quest
 - Weary Consistently Chaotic Oddball Quest
-summary: Tiefling Wild Magic sorcerer from Tangambalanga, husband of Diane; scarred by a soul-consuming sword containing
-  Havoc.
+summary: Tiefling Wild Magic sorcerer from Tangambalanga, husband of Diane; scarred by a soul-consuming sword containing Havoc.
 image: '[[z_Assets/Sands of Desolation/Weary Quest.jpg]]'
 tags: []
+party: Material Plane
 ---
-
 # Weary
 
 > [!fas-infobox] ✧ Party Member Overview
@@ -61,6 +60,8 @@ tags: []
 > **Class:** `$= (() => { function formatPartyClass(character) { const list = value => value == null ? [] : (Array.isArray(value) || dv.isArray(value)) ? Array.from(value) : [value]; const text = value => value == null ? "" : typeof value.markdown === "function" ? value.markdown() : String(value).trim(); const present = value => { const s = text(value); return s !== "" && s.toLowerCase() !== "null"; }; const knownSubclass = value => present(value) && text(value).toLowerCase() !== "unknown"; const classes = list(character.class); const subclasses = list(character.subclass); const classText = classes.filter(present).map(text).join("; "); const subclassText = subclasses.filter(knownSubclass).map(text).join("; "); if (!classText) return subclassText ? "Subclass: " + subclassText : "-"; if (!subclassText) return classText; if (classes.length === subclasses.length && classes.every(present)) { return classes.map((value, i) => text(value) + (knownSubclass(subclasses[i]) ? " (" + text(subclasses[i]) + ")" : "")).join("; "); } return classText + " (Subclasses: " + subclassText + ")"; } return formatPartyClass(dv.current()); })()`
 >
 > **Level:** `VIEW[{level}]`
+>
+> **Party:** `=this.party`
 >
 > **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
 >
@@ -337,6 +338,11 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
+
+
+
+
+
 ### Before the first campaign
 
 Weary grew up in [[Tangambalanga]], where his family's craft and status gave him a privileged but troubled upbringing. His uncontrollable Wild Magic, the failed efforts to suppress it, and the fight that injured his brother [[Warrick]] led him to run away. He later met [[Diane]] and traveled with her.
@@ -351,73 +357,83 @@ Weary and Diane married and lived for a time in [[Sun Home]]. Weary maintained w
 
 See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This foundation comes from the player's retrospective account (2026-11-05), not a recovered first-campaign transcript. Later revelations should be added in the sessions in which they were learned.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/We Give a Celestial a Piss Kink|We Give a Celestial a Piss Kink]] (Session 4) — The hidden towers:** Weary cast *[[The Wanderer's Guide to the Multiverse/Spells/Dispel Magic|Dispel Magic]]* to expose the concealed [[Tower of Icarus]]. The corrupted magical wellspring triggered a harmful Wild Magic surge that summoned a hostile [[The Wanderer's Guide to the Multiverse/Bestiary/Glabrezu|Glabrezu]]. Later, he attempted to join [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] and [[Campaigns/Sands of Desolation/The Party/Cain|Cain]] in their antics around the imprisoned idol, but [[Diane]] stopped him.
-- **[[Campaigns/Sands of Desolation/Session Journal/A Second Session has Hit the Towers|A Second Session has Hit the Towers]] (Session 6) — Hemisphere and escape:** After [[Thornwick]] recovered the [[Campaigns/Sands of Desolation/Mysteries/The Hemisphere of Gideon|hemisphere]], Weary cast *[[The Wanderer's Guide to the Multiverse/Spells/Nystul's Magic Aura|Nystul's Magic Aura]]* to conceal its magical signature. He used *[[The Wanderer's Guide to the Multiverse/Spells/Vortex Warp|Vortex Warp]]* to move [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] across a gap and his [[The Wanderer's Guide to the Multiverse/Treasure/Astral Shard|Astral Shard]] to reposition himself. He then cast twinned *[[The Wanderer's Guide to the Multiverse/Spells/Polymorph|Polymorph]]* so that he and Diane could attempt to rescue their falling companions as giant owls. Later, his *[[The Wanderer's Guide to the Multiverse/Spells/Mordenkainen's Private Sanctum|Mordenkainen's Private Sanctum]]* triggered a neutral Wild Magic surge during the cave camp.
-- **Session 6 — Private encounter with [[Lunitari|Lunitari]]:** Weary experienced an apparent future life with an older [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], then recognized that the scenario was false. The visitor revealed herself as [[Worlds/Astodan/People/Lunitari|Lunitari]], associated with magic, illusions, knowledge and trickery, and said she had answered his magical call. Weary objected to her impersonation of his wife. The DM explained out of character that the earlier neutral surge had attracted a **neutral patron**; the exact ongoing obligations and effects were not disclosed. Weary did **not** share the encounter with the whole party at this checkpoint.
+- **[[We Give a Celestial a Piss Kink]] (Session 4) — The hidden towers:** Weary cast *[[Dispel Magic]]* to expose the concealed [[Tower of Icarus]]. The corrupted magical wellspring triggered a harmful Wild Magic surge that summoned a hostile [[Glabrezu]]. Later, he attempted to join [[Arthur Morgan|Arthur]] and [[Cain]] in their antics around the imprisoned idol, but [[Diane]] stopped him.
+- **[[A Second Session has Hit the Towers]] (Session 6) — Hemisphere and escape:** After [[Thornwick]] recovered the [[The Hemisphere of Gideon|hemisphere]], Weary cast *[[Nystul's Magic Aura]]* to conceal its magical signature. He used *[[Vortex Warp]]* to move [[Diane]] across a gap and his [[Astral Shard]] to reposition himself. He then cast twinned *[[Polymorph]]* so that he and Diane could attempt to rescue their falling companions as giant owls. Later, his *[[Mordenkainen's Private Sanctum]]* triggered a neutral Wild Magic surge during the cave camp.
+- **Session 6 — Private encounter with [[Lunitari|Lunitari]]:** Weary experienced an apparent future life with an older [[Diane]], then recognized that the scenario was false. The visitor revealed herself as [[Lunitari]], associated with magic, illusions, knowledge and trickery, and said she had answered his magical call. Weary objected to her impersonation of his wife. The DM explained out of character that the earlier neutral surge had attracted a **neutral patron**; the exact ongoing obligations and effects were not disclosed. Weary did **not** share the encounter with the whole party at this checkpoint.
 
 > [!warning]- ✧ Reconstruction provenance (OOC)
 > Lunitari's name was explicitly spelled out in recording segment B10 (Session 6); the canonical filename is `Lunitari.md`. The patron outcome is OOC mechanical context rather than a publicly known party revelation. No additional spells, subclass abilities, or permanent new character powers have been inferred. Evidence: B06–B07, B09–B10 and the approved journals.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/We find Thornwick's Son|We find Thornwick's Son]] (Session 13):** Created temporary leather treads for the caravan using [[The Wanderer's Guide to the Multiverse/Spells/Creation|Creation]] in [[Worlds/Astodan/Places/The Wastes|the Wastes]]. His Wild Magic began behaving more unpredictably near the necrotic spire.
-- **[[Campaigns/Sands of Desolation/Session Journal/Blueberry Weary|Blueberry Weary]] (Session 14):** A Wild Magic surge inflated him into a round ball. His normal purple coloration inspired the table's **"blueberry"** nickname.
-- **[[Campaigns/Sands of Desolation/Session Journal/The Session of Surge|The Session of Surge]] (Session 15):** Suffered several temporary surge effects including gills and an inability to breathe air; he ended his inflated form with [[The Wanderer's Guide to the Multiverse/Spells/Dispel Magic|Dispel Magic]]. Later gained **60-foot [[The Wanderer's Guide to the Multiverse/Dictionary/Truesight|Truesight]]** and privately saw scars, tubing, machinery, and hidden equipment beneath [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]'s illusory appearance. The Truesight was **still active at the close of Session 15**. Its later expiration belongs to the as-yet-unreconstructed Session 15.5/16 transition.
+- **[[We find Thornwick's Son]] (Session 13):** Created temporary leather treads for the caravan using [[Creation]] in [[The Wastes|the Wastes]]. His Wild Magic began behaving more unpredictably near the necrotic spire.
+- **[[Blueberry Weary]] (Session 14):** A Wild Magic surge inflated him into a round ball. His normal purple coloration inspired the table's **"blueberry"** nickname.
+- **[[The Session of Surge]] (Session 15):** Suffered several temporary surge effects including gills and an inability to breathe air; he ended his inflated form with [[Dispel Magic]]. Later gained **60-foot [[Truesight]]** and privately saw scars, tubing, machinery, and hidden equipment beneath [[Graves Hellborne]]'s illusory appearance. The Truesight was **still active at the close of Session 15**. Its later expiration belongs to the as-yet-unreconstructed Session 15.5/16 transition.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/A Nice Chat with the Pirate King|A Nice Chat with the Pirate King]] — Private conversation:** Still experiencing temporary Truesight, Weary observed that the concealed machinery beneath [[Worlds/Astodan/People/Graves Hellborne]]’s apparent form was **very clearly a life-support system**. Graves did not confirm that purpose verbally, and the reason he needs it or whether it provides **other functions or advantages** is unknown. During their discussion of [[Campaigns/Sands of Desolation/Mysteries/The Necrotic Spires]], Weary personally knew that **his brother [[Worlds/Astodan/People/Warrick|Warrick]] had cast the ritual**, having **witnessed it firsthand** in the earlier campaign. He intentionally **kept this knowledge from Graves**. Graves mentioned an uncorrupted living soul but did not identify it. The shorthand about Weary’s luck remains unexplained.
-- **[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]]:** A Wild Magic surge **accidentally deafened the party** during the storm pursuit. This was temporary scene-level disruption, not a continuing condition.
-- **[[Campaigns/Sands of Desolation/Session Journal/Session of Nat 20s|Session of Nat 20s]]:** Traveled with the group into Foo Fighter territory and investigated a devastated Outskirts settlement.
+- **[[A Nice Chat with the Pirate King]] — Private conversation:** Still experiencing temporary Truesight, Weary observed that the concealed machinery beneath [[Graves Hellborne]]’s apparent form was **very clearly a life-support system**. Graves did not confirm that purpose verbally, and the reason he needs it or whether it provides **other functions or advantages** is unknown. During their discussion of [[The Necrotic Spires]], Weary personally knew that **his brother [[Warrick]] had cast the ritual**, having **witnessed it firsthand** in the earlier campaign. He intentionally **kept this knowledge from Graves**. Graves mentioned an uncorrupted living soul but did not identify it. The shorthand about Weary’s luck remains unexplained.
+- **[[A Deal Broken]]:** A Wild Magic surge **accidentally deafened the party** during the storm pursuit. This was temporary scene-level disruption, not a continuing condition.
+- **[[Session of Nat 20s]]:** Traveled with the group into Foo Fighter territory and investigated a devastated Outskirts settlement.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/A Nice Chat with the Pirate King|A Nice Chat with the Pirate King]] (Session 15.5) — Curse clarification:** Wiley identified the note about Weary's “converted luck” as a curse from [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]]. The player confirms the curse reverses the face value of a rolled die for **24 hours**, before normal bonuses (on a d20, 17 becomes 4). Its precise application time is unknown.
-- **[[Campaigns/Sands of Desolation/Session Journal/Travel & Lore for Weary|Travel & Lore for Weary]] (Session 19):** Reunited with his younger brother [[Worlds/Astodan/People/Warrick|Warrick]] and discussed the missing parents, the alleged false Hell-gate bargain, and the lost sword. Offered to help Warrick if he found a way out of his pact.
-- **[[Campaigns/Sands of Desolation/Session Journal/Into the Fiery Butthole|Into the Fiery Butthole]] (Session 20):** Carried the [[Campaigns/Sands of Desolation/Mysteries/The Hemisphere of Gideon|hemisphere]] into the [[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]] when the cart could not fit. Recognized [[Campaigns/Sands of Desolation/Other/Havoc's Sword|Havoc's Sword]] in a flesh mound; attempted to restrain companions drawn toward it.
-- **[[Campaigns/Sands of Desolation/Session Journal/A Mound of Flesh|A Mound of Flesh]] (Session 21):** Was swallowed by the living mound and later healed by [[Campaigns/Sands of Desolation/The Party/Diane|Diane]]. Took the recovered sword, felt the missing part of his soul, and apparently struck a bargain with its voice. The player **tentatively recalls** an exchange to free [[Worlds/Astodan/People/Havoc|Havoc]] in return for regaining his soul and avoiding consumption. Fulfillment and exact terms are **unconfirmed**.
+- **[[A Nice Chat with the Pirate King]] (Session 15.5) — Curse clarification:** Wiley identified the note about Weary's “converted luck” as a curse from [[Grayson]]. The player confirms the curse reverses the face value of a rolled die for **24 hours**, before normal bonuses (on a d20, 17 becomes 4). Its precise application time is unknown.
+- **[[Travel & Lore for Weary]] (Session 19):** Reunited with his younger brother [[Warrick]] and discussed the missing parents, the alleged false Hell-gate bargain, and the lost sword. Offered to help Warrick if he found a way out of his pact.
+- **[[Into the Fiery Butthole]] (Session 20):** Carried the [[The Hemisphere of Gideon|hemisphere]] into the [[Luciferian Caldera]] when the cart could not fit. Recognized [[Havoc's Sword]] in a flesh mound; attempted to restrain companions drawn toward it.
+- **[[A Mound of Flesh]] (Session 21):** Was swallowed by the living mound and later healed by [[Diane]]. Took the recovered sword, felt the missing part of his soul, and apparently struck a bargain with its voice. The player **tentatively recalls** an exchange to free [[Havoc]] in return for regaining his soul and avoiding consumption. Fulfillment and exact terms are **unconfirmed**.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]]:** While holding [[Campaigns/Sands of Desolation/Other/Havoc's Sword|Hero's Bane]], privately met [[Worlds/Astodan/People/Havoc|Havoc]], who displayed the missing slice of Weary's soul and proposed release terms: additional soul fragments or killing [[Worlds/Astodan/People/The Sovereign|the Sovereign]]. No return of the fragment was documented in this encounter.
-- **[[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]]:** After [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] took Hero's Bane and vanished during a witnessed exchange, [[Worlds/Astodan/People/Havoc|Havoc]] manifested before the party and Weary's missing soul fragment was **restored**. The precise bargain and Grayson's fate remain unknown.
-- **[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]:** Confirmed he possessed his whole soul again, though some of the earlier red coloration remained. Used *[[The Wanderer's Guide to the Multiverse/Spells/Invisibility|Invisibility]]* on [[Worlds/Astodan/People/Luz|Luz]] during the crater-rim approach; her glow still marked the ground.
+- **[[Away to the Caldera!]]:** While holding [[Havoc's Sword|Hero's Bane]], privately met [[Havoc]], who displayed the missing slice of Weary's soul and proposed release terms: additional soul fragments or killing [[The Sovereign|the Sovereign]]. No return of the fragment was documented in this encounter.
+- **[[Free of the Sword]]:** After [[Grayson]] took Hero's Bane and vanished during a witnessed exchange, [[Havoc]] manifested before the party and Weary's missing soul fragment was **restored**. The precise bargain and Grayson's fate remain unknown.
+- **[[A Soul of Light]]:** Confirmed he possessed his whole soul again, though some of the earlier red coloration remained. Used *[[Invisibility]]* on [[Luz]] during the crater-rim approach; her glow still marked the ground.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27):** Witnessed [[Worlds/Astodan/People/Wonder|Wonder]] regain her body in [[Worlds/Astodan/People/The Sovereign|the Sovereign]]'s chamber. After leaving the [[Worlds/Astodan/Places/Luciferian Caldera|Caldera]], she reunited with his brother [[Worlds/Astodan/People/Warrick|Warrick]].
-- **[[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...|A Fucking Hydra of all Things...]] (Session 30):** Drew Throne from the genuine [[Campaigns/Sands of Desolation/Other/Deck of Many Things|Deck of Many Things]]. Standard effect grants a claim to a monster-held keep and enhanced Persuasion; location and possession not established.
-- **[[Campaigns/Sands of Desolation/Session Journal/We Be Fishing|We Be Fishing]] (Session 31):** Killed the [[The Wanderer's Guide to the Multiverse/Bestiary/Aboleth|Aboleth]] with [[The Wanderer's Guide to the Multiverse/Spells/Scorching Ray|Scorching Ray]] after lifting it into the air; acquired [[Worlds/Astodan/People/Buster|Buster]] through a Wild Magic surge.
-- **[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]] (Session 32):** Received a second chance from [[Worlds/Astodan/People/Lunitari|Lunitari]]: take devotion seriously, cultivate magic and show her his best spell next meeting.
+- **[[Leaving the Battlefield]] (Session 27):** Witnessed [[Wonder]] regain her body in [[The Sovereign|the Sovereign]]'s chamber. After leaving the [[Luciferian Caldera|Caldera]], she reunited with his brother [[Warrick]].
+- **[[A Fucking Hydra of all Things...]] (Session 30):** Drew Throne from the genuine [[Campaigns/Sands of Desolation/Other/Deck of Many Things|Deck of Many Things]]. Standard effect grants a claim to a monster-held keep and enhanced Persuasion; location and possession not established.
+- **[[We Be Fishing]] (Session 31):** Killed the [[Aboleth]] with [[Scorching Ray]] after lifting it into the air; acquired [[Buster]] through a Wild Magic surge.
+- **[[A Rest Before Battle]] (Session 32):** Received a second chance from [[Lunitari]]: take devotion seriously, cultivate magic and show her his best spell next meeting.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]] (Session 34):** Experiences a Wild Magic surge while helping [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Owlbear]] after he sinks into the earth.
+- **[[A Whole Thang]] (Session 34):** Experiences a Wild Magic surge while helping [[Noisy Owlbear|Owlbear]] after he sinks into the earth.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]] (Session 35):** Travels through [[Worlds/Astodan/Places/The Hellton|the Hellton]] and agrees to investigate [[Campaigns/Sands of Desolation/Mysteries/Owlbear’s Vision of the Past|Owlbear’s vision]].
+- **[[Into Sirvana]] (Session 35):** Travels through [[The Hellton|the Hellton]] and agrees to investigate [[Owlbear’s Vision of the Past|Owlbear’s vision]].
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** Finds a book of old lineages in the restricted library section; dispels its magic and a Wild Magic surge starts a fire. Recovery of the book is unconfirmed.
+- **[[Death of a Wanderer]] (Session 36):** Finds a book of old lineages in the restricted library section; dispels its magic and a Wild Magic surge starts a fire. Recovery of the book is unconfirmed.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Duality of Mason|Duality of Mason]] (Session 37):** Discusses dwarven runecraft with [[Worlds/Astodan/People/Thrax|Thrax]] and examines the magic-dampening hall.
+- **[[Duality of Mason]] (Session 37):** Discusses dwarven runecraft with [[Thrax]] and examines the magic-dampening hall.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn that shit]] (Session 38):** Experiences Wild Magic during the riot aftermath and Owlbear’s cremation.
+- **[[Burn that shit]] (Session 38):** Experiences Wild Magic during the riot aftermath and Owlbear’s cremation.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Expelled from a bar; reason unknown.
+- **[[We Invent Consent]] (Session 42):** Expelled from a bar; reason unknown.
 
-- **Separate Wastes expedition:** A Wild Magic surge accidentally granted Thornwick a Wish, enabling him to escape a dangerous encounter and causing a lasting inability to undress. See [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]].
-- **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Escapes the escalating combat alongside Diane, using Dimension Door to evacuate Arthur’s shared-body companions unwillingly.
+- **Separate Wastes expedition:** A Wild Magic surge accidentally granted Thornwick a Wish, enabling him to escape a dangerous encounter and causing a lasting inability to undress. See [[SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]].
+- **[[Highlander Rules]] (Session 40):** Escapes the escalating combat alongside Diane, using Dimension Door to evacuate Arthur’s shared-body companions unwillingly.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Lunitari warns in a dream of a crossroads and a possible dragon attack, recommending that he bring [[Worlds/Astodan/People/Joseph Caldwell|Joseph Caldwell]] to the meeting.
+- **[[We Forget Consent]] (Session 43):** Lunitari warns in a dream of a crossroads and a possible dragon attack, recommending that he bring [[Joseph Caldwell]] to the meeting.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood|Touching Kona's Wood]] (Session 44):** Invites Joseph to Helm; likely reveals the Omnomicon to Kona. His keep is placed in the northeastern Griffin Empire (player recalls Tangambalanga).
+- **[[Touching Kona's Wood]] (Session 44):** Invites Joseph to Helm; likely reveals the Omnomicon to Kona. His keep is placed in the northeastern Griffin Empire (player recalls Tangambalanga).
 
-- **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** Arranges Joseph’s attendance and performs with Thornwick to draw the delegates’ attention.
+- **[[The Meetings Keep Dragon On]] (Session 45):** Arranges Joseph’s attendance and performs with Thornwick to draw the delegates’ attention.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/When you mess with the Bean|When you mess with the Bean]] (Session 48):** Participates in the Helm encounter; level 14 is supported by the October 17 sheet and reminder.
+- **[[When you mess with the Bean]] (Session 48):** Participates in the Helm encounter; level 14 is supported by the October 17 sheet and reminder.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** Recalls his land; visits [[Worlds/Astodan/Places/Drinkie Pad|Drinkie Pad]] with [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] and [[Campaigns/Sands of Desolation/The Party/Wynn|Wynn Vozen]]. The original journal places his land in Draconia, but the player confirms [[Worlds/Astodan/Places/Weary's Keep|Weary's Keep]] is in [[Worlds/Astodan/Places/Tangambalanga|Tangambalanga]]; historical discrepancy retained in the session provenance.
+- **[[The Whole Burrito]] (Session 49):** Recalls his land; visits [[Drinkie Pad]] with [[Diane]] and [[Wynn|Wynn Vozen]]. The original journal places his land in Draconia, but the player confirms [[Weary's Keep]] is in [[Tangambalanga]]; historical discrepancy retained in the session provenance.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** Learns from [[Worlds/Astodan/People/Pong Lenis|Pong Lenis]] that records of [[Worlds/Astodan/Places/Weary's Keep|Weary's Keep]] and its lands exist; becomes intoxicated and is retrieved by [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]]. Existing keep location retained.
+- **[[Code Names for Gay Sex]] (Session 50):** Learns from [[Worlds/Astodan/People/Pong Lenis|Pong Lenis]] that records of [[Weary's Keep]] and its lands exist; becomes intoxicated and is retrieved by [[Isabelle]]. Existing keep location retained.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Pong Lenis|Pong Lenis]] (Session 51):** Feeds raw chaotic magic to the [[Campaigns/Sands of Desolation/Other/Rejuvenation Engine|Rejuvenation Engine]], restoring its motion and drawing it into orbit. Closes his magical vent after sensing that prolonged feeding might drain his life force or soul. A voluntary surge produces a second, draconic tail; duration unknown. Attempts to contact Damien and Warrick without reply.
+- **[[Campaigns/Sands of Desolation/Session Journal/Pong Lenis|Pong Lenis]] (Session 51):** Feeds raw chaotic magic to the [[Rejuvenation Engine]], restoring its motion and drawing it into orbit. Closes his magical vent after sensing that prolonged feeding might drain his life force or soul. A voluntary surge produces a second, draconic tail; duration unknown. Attempts to contact Damien and Warrick without reply.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Acquires five [[Campaigns/Sands of Desolation/Other/The Fox's Cursed Coins|The Fox's Cursed Coins]] from [[Worlds/Astodan/People/Zorth|Zorth]]; becomes unwilling to relinquish them. Eventually removes all five and suffers **15 damage** (subsequently healed). Helps move the engine to [[Worlds/Astodan/People/Narci|Narci]]; it is transferred to an elemental attendant, not confirmed delivered to the tree. Recalls Havoc while learning the greater forces’ lore. Personal objective: [[Campaigns/Sands of Desolation/Quest Board/Find Weary's Family|Find Weary's Family]].
+- **[[Lore Galore]] (Session 52):** Acquires five [[The Fox's Cursed Coins]] from [[Zorth]]; becomes unwilling to relinquish them. Eventually removes all five and suffers **15 damage** (subsequently healed). Helps move the engine to [[Narci]]; it is transferred to an elemental attendant, not confirmed delivered to the tree. Recalls Havoc while learning the greater forces’ lore. Personal objective: [[Find Weary's Family]].
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Let us Battle!|Let us Battle!]] (Session 53):** Uses transmuted acid Fireball against the northern siege force.
+- **[[Let us Battle!]] (Session 53):** Uses transmuted acid Fireball against the northern siege force.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/The Battle Rages On|The Battle Rages On]] (Session 54):** Experiences a Wild Magic vision of [[Worlds/Astodan/People/Bastion|Bastion]] falling and [[Worlds/Astodan/People/Bane|Bane]] before a necrotic rift in the [[Worlds/Astodan/Places/Tree of Life|Tree of Life]]. Good, bad or natural surge classification unknown. See [[Campaigns/Sands of Desolation/Mysteries/Weary's Vision of the Tree of Life|Weary's Vision of the Tree of Life]].
+- **[[The Battle Rages On]] (Session 54):** Experiences a Wild Magic vision of [[Bastion]] falling and [[Worlds/Astodan/People/Bane|Bane]] before a necrotic rift in the [[Tree of Life]]. Good, bad or natural surge classification unknown. See [[Weary's Vision of the Tree of Life]].
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Bring Back Bang!|Bring Back Bang!]] (Session 55):** Attempts to free [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] from domination using acid; summons a draconic spirit.
+- **[[Bring Back Bang!]] (Session 55):** Attempts to free [[Diane]] from domination using acid; summons a draconic spirit.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Present at the final battle according to the original attendance field and established player convention; individual actions unknown.
+- **[[Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Present at the final battle according to the original attendance field and established player convention; individual actions unknown.
+
+- **[[The Gay Clicker]] (Session 57):** Assigned to the Material Plane party at the formal split; all characters advance to **level 16**.
+
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Travels with the Material Plane party to the Griffin Empire and stops in Bloomsburrow.
+
+- **[[Diamonds are a Girl's Best Friend]] (Session 59):** Participates in the shopping and lore encounters in Crownsburrow.
+
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Probably receives Boots of Elvenkind; rolls **100** on a Wild Magic surge, whose effect is concealed and may activate later at the DM’s discretion.
+
+- **[[Diamonds are a Girl's Best Friend]] (Session 59):** Receives a gallon of unrefined beholder fluid; no change to Bloodwell Vial occurs.
 
 ## Additional Details
 
@@ -433,3 +449,8 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 
 > [!note]- OOC later progression evidence
 > See [[SOD_Phase3_Batch12_Supplemental_Evidence|Batch 12 supplemental evidence]] for player-confirmed later multiclass/patron information. Exact timing remains unverified; the historical checkpoint is unchanged.
+
+### Inventory
+
+- **Boots of Elvenkind** (probable, S58).
+- **One gallon** of unrefined beholder fluid (S59); see [[Beholder Piss]].

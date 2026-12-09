@@ -240,6 +240,10 @@ For a normal session, review the journal and the records you created or edited. 
 
 ↑ [[#Chapter 13 — Recordkeeping Conventions|Back to top]]
 
+### Final review of changed records
+
+Review updated entity summaries, descriptions and metadata; keep event chronology in the history. Reconcile mystery summaries with their current questions and resolve answered central questions. Audit journal body emphasis (including monetary amounts and mechanical phrases), NEW tags, shortest unambiguous wikilinks, readable aliases where qualification is required, and escaped alias pipes in Markdown tables. Check nested callout separators as well as the rendered overview. Static checks do not establish live plugin rendering.
+
 ## 9. A portable review checklist
 
 Use this short version when reviewing a new journal and its affected world records. It is a recommendation, not a requirement to fill every field.

@@ -4,31 +4,30 @@ subtype: PC
 date: 03-29-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: White-and-blue-skinned tiefling played by Vanessa; joined after being chased from a shop for stealing.
-  Rogue; subclass unknown.
+summary: White-and-blue-skinned tiefling played by Vanessa; joined after being chased from a shop for stealing. Rogue; subclass unknown.
 status: Active
 aliases:
 - Ozzy
 tags: []
 attitude: Mixed
 alignment: Unaligned
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]]'
+statusAsOf: '[[The Gay Clicker]]'
 player: Vanessa
-race: '[[The Wanderer''s Guide to the Multiverse/Races/Tiefling|Tiefling]]'
-class: '[[The Wanderer''s Guide to the Multiverse/Classes/Rogue/Rogue|Rogue]]'
+race: '[[Tiefling]]'
+class: '[[Rogue]]'
 subclass: null
-level: 15
+level: 16
 startingLevel: 13
 home: null
-location: '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
+location: '[[Gaia''s Cradle]]'
 affiliations: []
 relations:
-- person: '[[Worlds/Astodan/People/Zorth|Zorth]]'
+- person: '[[Zorth]]'
   type: Former employer
   certainty: Confirmed
 image: null
+party: Shadowfell
 ---
-
 # Ozzy
 
 > [!fas-infobox] ✧ Party Member Overview
@@ -40,6 +39,8 @@ image: null
 >
 > **Level:** `VIEW[{level}]`
 >
+> **Party:** `=this.party`
+>
 > **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
 >
 > **Home:** `=this.home`
@@ -50,7 +51,7 @@ image: null
 
 **Level history (OOC):** Starting level 13 (Session 35); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Joined in Session 35, after the level 13 milestone. Working level 14 at Batch 14 (exact award session unverified).
 
-A mostly white- and blue-skinned tiefling. Played by Vanessa, a new player. A [[The Wanderer's Guide to the Multiverse/Classes/Rogue/Rogue|Rogue]] (confirmed by Emily via the player, November 30, 2026); subclass remains unknown.
+A mostly white- and blue-skinned tiefling. Played by Vanessa, a new player. A [[Rogue]] (confirmed by Emily via the player, November 30, 2026); subclass remains unknown.
 
 ## Background & History
 
@@ -289,33 +290,39 @@ if (mysteries.length) {
 ## Campaign History & Knowledge
 
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]] (Session 35):** Joins the party after being chased from a shop for stealing. Drinks rat poison with [[Worlds/Astodan/Places/The Hellton|the Hellton]] tavern owner without apparent ill effect; discovers hidden passages likely beneath the keep.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** Pulls the [[Campaigns/Sands of Desolation/Mysteries/The Hemisphere of Gideon|joined orb]] away from [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Owlbear]] using a tarp, recovers unspecified belongings after his death, attempts to steal a library orb and kills a guard during the fire. Recovery of the library orb is unknown.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Duality of Mason|Duality of Mason]] (Session 37):** Encourages rioters to arm themselves, helps with the cart and steals tavern coins.
+- **[[Into Sirvana]] (Session 35):** Joins the party after being chased from a shop for stealing. Drinks rat poison with [[The Hellton|the Hellton]] tavern owner without apparent ill effect; discovers hidden passages likely beneath the keep.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn that shit]] (Session 38):** Throws an incendiary flask at the gate and later gains control of a duplicate during Wild Magic.
+- **[[Death of a Wanderer]] (Session 36):** Pulls the [[The Hemisphere of Gideon|joined orb]] away from [[Noisy Owlbear|Owlbear]] using a tarp, recovers unspecified belongings after his death, attempts to steal a library orb and kills a guard during the fire. Recovery of the library orb is unknown.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Takes a priest’s token or amulet; confrontation with [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] escalates into a commotion.
+- **[[Duality of Mason]] (Session 37):** Encourages rioters to arm themselves, helps with the cart and steals tavern coins.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Engages in unspecified covert activity with [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]].
+- **[[Burn that shit]] (Session 38):** Throws an incendiary flask at the gate and later gains control of a duplicate during Wild Magic.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Infiltrates the prison with Damien and frees Thornwick with two Wish spells. Zorth recognizes her as a former employee; the memory orb reveals prior thefts, including from the Griffin Empire. Zorth’s employee dies and the orb is destroyed; mechanism unclear.
+- **[[Highlander Rules]] (Session 40):** Takes a priest’s token or amulet; confrontation with [[Diane]] escalates into a commotion.
 
-- **Batch 13 clarification:** The Session 43 rescue took place at [[Worlds/Astodan/Places/The Pit|The Pit]], a laboratory. Emily’s further account remains pending.
+- **[[We Invent Consent]] (Session 42):** Engages in unspecified covert activity with [[Arthur Morgan|Arthur]].
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]] (Session 47):** Draws Void from the [[Campaigns/Sands of Desolation/Other/Deck of Many Things|Deck of Many Things]] and returns at the cost of [[Worlds/Astodan/People/Gork|Gork]]’s soul; the counterparty and exchange mechanics remain unknown.
+- **[[We Forget Consent]] (Session 43):** Infiltrates the prison with Damien and frees Thornwick with two Wish spells. Zorth recognizes her as a former employee; the memory orb reveals prior thefts, including from the Griffin Empire. Zorth’s employee dies and the orb is destroyed; mechanism unclear.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/When you mess with the Bean|When you mess with the Bean]] (Session 48):** Recorded in initiative during the Avatar of Death encounter.
+- **Batch 13 clarification:** The Session 43 rescue took place at [[The Pit]], a laboratory. Emily’s further account remains pending.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** Explores [[Worlds/Astodan/Places/Renline|Renline]] with Soren, intending to pickpocket. [[Worlds/Astodan/People/Zorth|Zorth]] seeks information about her whereabouts from Jonks; disclosure unlikely.
+- **[[Zach Dies Again]] (Session 47):** Draws Void from the [[Campaigns/Sands of Desolation/Other/Deck of Many Things|Deck of Many Things]] and returns at the cost of [[Gork]]’s soul; the counterparty and exchange mechanics remain unknown.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Asks [[Worlds/Astodan/People/Frank Hardwell|Frank Hardwell]] about custom daggers; declines a favor-based commission for now. Applies burn cream to [[Worlds/Astodan/People/Gork|Gork]] and later removes the cloth after the recommended duration has been exceeded; the effect on his body remains unknown. See [[Campaigns/Sands of Desolation/Quest Board/Restore Gork|Restore Gork]]. Travels with the party into [[Worlds/Astodan/Places/The Bauble|The Bauble]].
+- **[[When you mess with the Bean]] (Session 48):** Recorded in initiative during the Avatar of Death encounter.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/The Battle Rages On|The Battle Rages On]] (Session 54):** Destroys a siege tower in the northern assault, then joins the east-gate defense.
+- **[[The Whole Burrito]] (Session 49):** Explores [[Renline]] with Soren, intending to pickpocket. [[Zorth]] seeks information about her whereabouts from Jonks; disclosure unlikely.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Likely present at the final battle (DM recollection); individual actions unknown.
+- **[[Lore Galore]] (Session 52):** Asks [[Frank Hardwell]] about custom daggers; declines a favor-based commission for now. Applies burn cream to [[Gork]] and later removes the cloth after the recommended duration has been exceeded; the effect on his body remains unknown. See [[Restore Gork]]. Travels with the party into [[The Bauble]].
+
+- **[[The Battle Rages On]] (Session 54):** Destroys a siege tower in the northern assault, then joins the east-gate defense.
+
+- **[[Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Likely present at the final battle (DM recollection); individual actions unknown.
+
+- **[[The Gay Clicker]] (Session 57):** Assigned to the Shadowfell party at the formal split; all characters advance to **level 16**.
+
+- **[[The Gay Clicker]] (Session 57):** Takes Narci’s letter to Warrick and learns of her proposed mantle transfer. No transfer yet.
 
 ## Additional Details
 

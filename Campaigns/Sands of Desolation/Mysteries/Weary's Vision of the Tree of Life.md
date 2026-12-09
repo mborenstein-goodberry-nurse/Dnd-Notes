@@ -3,24 +3,20 @@ type: Mystery
 date: 12-08-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Unresolved
-summary: Does Weary’s Wild Magic vision depict a real future, and what do Bastion,
-  Bane and the necrotic rift signify?
+status: "Resolved"
+summary: "What did Weary's Wild Magic vision represent? The party interprets it as a possible future in which they failed to prevent the devastation at the Tree of Life."
 people:
-- '[[Campaigns/Sands of Desolation/The Party/Weary|Weary]]'
-- '[[Worlds/Astodan/People/Bastion|Bastion]]'
+- '[[Weary]]'
+- '[[Bastion]]'
 - '[[Worlds/Astodan/People/Bane|Bane]]'
 organizations: []
 places:
-- '[[Worlds/Astodan/Places/Tree of Life|Tree of Life]]'
-- '[[Worlds/Astodan/Places/The Bauble|The Bauble]]'
-firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Battle Rages On|The
-  Battle Rages On]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Battle Rages On|The
-  Battle Rages On]]'
+- '[[Tree of Life]]'
+- '[[The Bauble]]'
+firstSeen: '[[The Battle Rages On]]'
+lastSeen: '[[The Gay Clicker]]'
 tags: []
 ---
-
 # Weary's Vision of the Tree of Life
 
 > [!fas-infobox|right no-title] Mystery Overview
@@ -36,8 +32,11 @@ tags: []
 
 ## What We Know
 
-- [[Campaigns/Sands of Desolation/Session Journal/The Battle Rages On|The Battle Rages On]]: A Wild Magic surge presents a vision described as a glimpse of the future: Bastion falls, bodies lie scattered, Bane stands before the great tree, and necrotic energy pours from a rift in it. The surge classification (good, bad or natural) is unknown. No event depicted is confirmed to have happened or to be inevitable.
+
+- [[The Battle Rages On]]: A Wild Magic surge presents a vision described as a glimpse of the future: Bastion falls, bodies lie scattered, Bane stands before the great tree, and necrotic energy pours from a rift in it. The surge classification (good, bad or natural) is unknown. No event depicted is confirmed to have happened or to be inevitable.
 - Bane’s presence does not establish responsibility or a change in allegiance.
+
+- **[[The Gay Clicker]]:** Bane attacks Bastion and the orb is stolen amid necrotic magic at the Tree of Life. Bastion and Narci survive, unlike the feared outcome. The player interprets the vision as a possible future if the party failed; elements occurred but the actual outcome differed. Resolved on that interpretation, not a DM-confirmed explanation of the surge mechanics.
 
 ## Discoveries
 
@@ -177,4 +176,4 @@ if (!hasAssociations) {
 
 ## Related Notes
 
-- [[Campaigns/Sands of Desolation/Other/Wild Magic - Revised|Wild Magic - Revised]]
+- [[Wild Magic - Revised]]

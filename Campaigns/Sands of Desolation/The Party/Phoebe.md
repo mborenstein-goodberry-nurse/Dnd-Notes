@@ -4,24 +4,32 @@ subtype: PC
 date: 04-03-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Married to an octopus man
-status: Alive
+summary: Sea elf monk with blue tattoos and a fungal condition; follower of the God of the Deep.
+status: Active
 aliases:
 - Phoebe Thalasso
 tags: []
 attitude: Helpful
 alignment: Chaotic Neutral
-statusAsOf: null
-player: null
-race: null
-class: null
-subclass:
-level: null
+statusAsOf: '[[Diamonds are a Girl''s Best Friend]]'
+player: Emily
+race: '[[Sea Elf]]'
+class: '[[Monk]]'
+subclass: '[[Way of Mercy]]'
+level: 16
 home: null
-location: null
+location: '[[Crownsburrow]]'
 affiliations: []
-relations: []
+relations:
+- person: '[[Leshy]]'
+  type: Companion
+  certainty: Confirmed
+- person: '[[God of the Deep]]'
+  type: Divine patron
+  certainty: Confirmed by Phoebe’s testimony
 image: '[[z_Assets/Sands of Desolation/Phoebe Sketch.jpg]]'
+party: Material Plane
+startingLevel: 16
 ---
 # Phoebe
 
@@ -36,6 +44,8 @@ image: '[[z_Assets/Sands of Desolation/Phoebe Sketch.jpg]]'
 >
 > **Level:** `VIEW[{level}]`
 >
+> **Party:** `=this.party`
+>
 > **Status:** `VIEW[{status}]`
 >
 > **Home:** `=this.home`
@@ -45,11 +55,20 @@ image: '[[z_Assets/Sands of Desolation/Phoebe Sketch.jpg]]'
 ## Description
 
 
+
+Sea elf monk with blue tattoos and a fungal condition; follower of the God of the Deep.
+
 ## Background & History
 
 
+
+Describes an underwater community destroyed in a conflict with a genie claiming to be their ancestor; the aftermath spread fungus across her body. She encountered her deity later, and says his protection now prevents the fungus killing her.
+
 ## Personality & Motivations
 
+
+
+Seeks to give imprisoned souls rest.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -282,9 +301,29 @@ if (mysteries.length) {
 ## Campaign History & Knowledge
 
 
+
+
+
+
+
+- **[[The Gay Clicker]] (Session 57):** Assigned to the Material Plane party at the formal split; all characters advance to **level 16**.
+
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Travels with the Material Plane party to the Griffin Empire and stops in Bloomsburrow.
+
+- **[[Diamonds are a Girl's Best Friend]] (Session 59):** Participates in the shopping and lore encounters in Crownsburrow.
+
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Introduces [[Leshy]]. Isabelle senses divine power in her amulet and Alathrax’s trident; Phoebe clarifies her god was not involved in killing the genie.
+
+- **[[Diamonds are a Girl's Best Friend]] (Session 59):** Seeks release for souls trapped in gems. Zorth recognizes her amulet and refuses a tattoo; she accepts a Ring of Free Action and refined beholder pint. The patron’s private responses are not necessarily shared knowledge.
+
 ## Additional Details
 
 
 ### Unique Abilities
 
 ### Inventory
+
+
+- [[Phoebe's Elemental Bracers]] — unnamed elemental gauntlets incorporated into Bracers of Defense; mechanics incomplete.
+- **Ring of Free Action** and **one pint of refined beholder fluid** (Session 59).
+- Soul gems; precise historical quantity not established.

@@ -6,25 +6,24 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Alive
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
-attitude: Helpful
-location: '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
+statusAsOf: '[[The Gay Clicker]]'
+attitude: "Unknown"
+location: '[[Gaia''s Cradle]]'
 home: null
 origin: null
 affiliations: []
 relations:
-- person: '[[Worlds/Astodan/People/Bastion|Bastion]]'
+- person: '[[Bastion]]'
   type: Fellow guardian of the great tree
   certainty: Confirmed (Session 52)
-- person: '[[Worlds/Astodan/People/Narci|Narci]]'
+- person: '[[Narci]]'
   type: Protective ally; exact authority unknown
   certainty: Confirmed (Session 52)
 aliases: []
-summary: Large elemental who protects the Tree of Life alongside Bastion.
+summary: "Elemental and former apparent co-guardian of the Tree of Life; attacked Bastion during the orb theft."
 portrait: null
 tags: []
 ---
-
 # Bane
 
 > [!fas-infobox|right] ✧ NPC Overview
@@ -59,7 +58,7 @@ tags: []
 
 ## Description
 
-An elemental nearly as large as [[Worlds/Astodan/People/Bastion|Bastion]]. [[Worlds/Astodan/People/Narci|Narci]] identifies him as the other guardian and explains that both protect the area around the [[Worlds/Astodan/Places/Tree of Life|Tree of Life]]. His exact elemental subtype, origins and relationship to the Creators remain unknown.
+An elemental nearly as large as [[Bastion]], identified by [[Narci]] as a fellow guardian of the [[Tree of Life]]. In [[The Gay Clicker|Session 57]], Bane attacked Bastion with a necrotic spike during the crisis at the tree. His allegiance, motives, exact elemental subtype and subsequent whereabouts are not established.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -292,9 +291,12 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** A smaller golem-like figure is seen near the city in the original journal. Narci identifies Bane and his protective role (A12 01:51–01:52). The unnamed elemental attendant carrying the orb is not identified as Bane.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/The Battle Rages On|The Battle Rages On]] (Session 54):** Appears in [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]'s uncertain Wild Magic vision: stands before the great tree as necrotic energy pours from a rift. This is a vision, not a witnessed event or evidence of a status or allegiance change. See [[Campaigns/Sands of Desolation/Mysteries/Weary's Vision of the Tree of Life|Weary's Vision of the Tree of Life]].
+- **[[Lore Galore]] (Session 52):** A smaller golem-like figure is seen near the city in the original journal. Narci identifies Bane and his protective role (A12 01:51–01:52). The unnamed elemental attendant carrying the orb is not identified as Bane.
+
+- **[[The Battle Rages On]] (Session 54):** Appears in [[Weary]]'s uncertain Wild Magic vision: stands before the great tree as necrotic energy pours from a rift. This is a vision, not a witnessed event or evidence of a status or allegiance change. See [[Weary's Vision of the Tree of Life]].
+
+- **[[The Gay Clicker]] (Session 57):** Attacks Bastion with a necrotic spike at the Tree of Life; motive and subsequent whereabouts unknown.
 
 ## Additional Details
 

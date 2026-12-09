@@ -4,27 +4,36 @@ subtype: PC
 date: 03-29-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Snake boi, nothing secret beneath that
-status: Mostly Trusted
+summary: Snake-headed adventurer; Crown paladin and Hexblade warlock.
+status: Active
 aliases: []
 tags: []
-attitude: Mine
+attitude: Helpful
 alignment: Lawful Neutral
-statusAsOf: null
-player: null
-race: null
-class: null
+statusAsOf: '[[The Gay Clicker]]'
+player: Mason
+race: "[[Yuan Ti]]"
+class:
+- '[[Paladin]]'
+- '[[Warlock]]'
 subclass:
-level: null
+- '[[Oath of the Crown]]'
+- '[[Hexblade Warlock]]'
+level: 16
 home: null
-location: null
+location: '[[Gaia''s Cradle]]'
 affiliations: []
 relations: []
-image: null
+image: "[[z_Assets/Sands of Desolation/Waffles Fight.jpg]]"
+party: Shadowfell
+startingLevel: 16
 ---
 # Waffles
 
 > [!fas-infobox] ✧ Party Member Overview
+> ![[z_Assets/Sands of Desolation/Waffles Fight.jpg|240]]
+> *Artwork by Dalton.*
+>
 > **Player:** `VIEW[{player}]`
 >
 > **Race:** `=this.race`
@@ -32,6 +41,8 @@ image: null
 > **Class:** `$= (() => { function formatPartyClass(character) { const list = value => value == null ? [] : (Array.isArray(value) || dv.isArray(value)) ? Array.from(value) : [value]; const text = value => value == null ? "" : typeof value.markdown === "function" ? value.markdown() : String(value).trim(); const present = value => { const s = text(value); return s !== "" && s.toLowerCase() !== "null"; }; const knownSubclass = value => present(value) && text(value).toLowerCase() !== "unknown"; const classes = list(character.class); const subclasses = list(character.subclass); const classText = classes.filter(present).map(text).join("; "); const subclassText = subclasses.filter(knownSubclass).map(text).join("; "); if (!classText) return subclassText ? "Subclass: " + subclassText : "-"; if (!subclassText) return classText; if (classes.length === subclasses.length && classes.every(present)) { return classes.map((value, i) => text(value) + (knownSubclass(subclasses[i]) ? " (" + text(subclasses[i]) + ")" : "")).join("; "); } return classText + " (Subclasses: " + subclassText + ")"; } return formatPartyClass(dv.current()); })()`
 >
 > **Level:** `VIEW[{level}]`
+>
+> **Party:** `=this.party`
 >
 > **Status:** `VIEW[{status}]`
 >
@@ -42,8 +53,16 @@ image: null
 ## Description
 
 
+
+*Artwork by Dalton: Waffles casting Spirit Guardians during Shadows Over Mourn, likely in a fight against Chitines.*
+
+Snake-headed adventurer; Crown paladin and Hexblade warlock.
+
 ## Background & History
 
+
+
+Returns from Shadows Over Mourn; took a former companion’s place after the companion sacrificed himself.
 
 ## Personality & Motivations
 
@@ -279,9 +298,15 @@ if (mysteries.length) {
 ## Campaign History & Knowledge
 
 
+
+- **[[The Gay Clicker]] (Session 57):** Assigned to the Shadowfell party at the formal split; all characters advance to **level 16**.
+
 ## Additional Details
+
 
 
 ### Unique Abilities
 
 ### Inventory
+
+**Artwork:** Dalton’s `Waffles Fight.jpg` depicts a Shadows Over Mourn encounter, probably against Chitines. The winged serpents depict Waffles’s Spirit Guardians. Asset supplied separately; embed deferred until the updated vault export is verified.

@@ -6,24 +6,24 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Dead
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]]'
+statusAsOf: '[[Thornwick Fingered Gideon... TO DEATH!!!]]'
 attitude: Hostile
-location: '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
+location: '[[Gaia''s Cradle]]'
 home: null
 origin: null
 affiliations: []
 relations:
-- person: '[[Worlds/Astodan/People/Cinderfang|Cinderfang]]'
+- person: '[[Cinderfang]]'
   type: Killed prior to party encounter; used skull as weapon
   certainty: Confirmed (party discovery and player clarification, Session 25)
-- person: '[[Worlds/Astodan/People/Gideon|Gideon]]'
-  type: Observed cooperating in siege; motives unknown
+- person: '[[Gideon]]'
+  type: Allied guardian; protective purpose explained by Narci
   certainty: Confirmed (Session 52)
 aliases:
 - Sovereign
 - The Unifier
 - The Infernal Champion
-summary: Fiend formerly guarding the life-associated hemisphere; killed at Gaia’s Cradle in Session 56.
+summary: "Fiend guardian of the life-associated hemisphere; allied with Gideon to protect the orb; slain in Session 56."
 portrait: null
 tags: []
 ---
@@ -61,12 +61,7 @@ tags: []
 
 ## Description
 
-The Sovereign returns alive in Session 52, identified as a fiend and standing with [[Worlds/Astodan/People/Gideon|Gideon]] outside [[Worlds/Astodan/Places/Gaia's Cradle|Gaia's Cradle]]. Wounds from earlier combat remain visible. The mechanism of his return is unknown.
-
-**The Sovereign** is the power that the party sought within [[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]], believed to control the **life-associated half of a powerful ancient rejuvenation engine**. In Session 22, [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] deciphered old Abyssal inscriptions mentioning titles including **the Unifier** and **the Infernal Champion** and a possible connection to the [[Worlds/Astodan/History/Equalizer War|Equalizer War]]. The exact reading and chronology remain uncertain.
-
-[[Worlds/Astodan/People/Cinderfang|Cinderfang]] declared he would kill the Sovereign if freed. [[Worlds/Astodan/People/Havoc|Havoc]] discussed killing the Sovereign as one route to his release from Hero's Bane, although Havoc was subsequently seen manifested after a different exchange. The party regarded the Sovereign as a **hostile enemy**, but had **not yet met him directly** by the end of [[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]. His Unknown status at that historical checkpoint described his unverified condition, not a neutral attitude. Descriptions of his strength and history may reflect others' reports or the party's interpretation.
-
+A powerful **fiend** associated with the [[Luciferian Caldera]], the life-associated hemisphere of the ancient rejuvenation engine, and the titles *the Unifier* and *the Infernal Champion* in old inscriptions. He killed [[Cinderfang]] and wielded the dragon's skull. He possessed multiple hearts and returned after his earlier defeat, joining the celestial [[Gideon]] to reclaim the orb halves. [[Narci]] concludes the guardians were protecting them from the undead. The Sovereign was killed at [[Gaia's Cradle]] in [[Thornwick Fingered Gideon... TO DEATH!!!|Session 56]]; the remaining two beating hearts were destroyed in [[The Gay Clicker|Session 57]]. His earlier return and possible relationship to the [[Equalizer War]] remain unexplained.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -298,25 +293,28 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]]:** Discussed in Havoc's bargain and in ancient inscriptions; named by Cinderfang as his intended enemy.
-- **[[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]]:** Havoc describes the party's coming fight with the Sovereign.
-- **[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]:** The party scouts its approach into the Caldera while seeking the second hemisphere.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Sovereign Fight|Sovereign Fight]] (Session 25):** First documented direct confrontation. The party discovers that the Sovereign previously killed [[Worlds/Astodan/People/Cinderfang|Cinderfang]] and sees the dragon's skull wielded in the fight; when he killed the dragon is unknown.
-- **[[Campaigns/Sands of Desolation/Session Journal/Sovereign Fight Part 2|Sovereign Fight Part 2]] (Session 26):** After a brutal prolonged struggle, [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] deals the finishing blow. The body falls in the chamber and the life-associated engine hemisphere is recovered from a yellow sphere. The party worries that some of his nine hearts or pods may remain; do not conflate the witnessed defeat with proof that no future threat is possible.
-- **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27):** The party sees his corpse near a chamber opening; operating the throne's **expel** control sends it through an aperture beneath the floor. The Caldera's fiendish occupation has apparently vanished by the time the company departs.
+- **[[Away to the Caldera!]]:** Discussed in Havoc's bargain and in ancient inscriptions; named by Cinderfang as his intended enemy.
+- **[[Free of the Sword]]:** Havoc describes the party's coming fight with the Sovereign.
+- **[[A Soul of Light]]:** The party scouts its approach into the Caldera while seeking the second hemisphere.
+
+- **[[Sovereign Fight]] (Session 25):** First documented direct confrontation. The party discovers that the Sovereign previously killed [[Cinderfang]] and sees the dragon's skull wielded in the fight; when he killed the dragon is unknown.
+- **[[Sovereign Fight Part 2]] (Session 26):** After a brutal prolonged struggle, [[Thornwick]] deals the finishing blow. The body falls in the chamber and the life-associated engine hemisphere is recovered from a yellow sphere. The party worries that some of his nine hearts or pods may remain; do not conflate the witnessed defeat with proof that no future threat is possible.
+- **[[Leaving the Battlefield]] (Session 27):** The party sees his corpse near a chamber opening; operating the throne's **expel** control sends it through an aperture beneath the floor. The Caldera's fiendish occupation has apparently vanished by the time the company departs.
 
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Appears alive outside the city with [[Worlds/Astodan/People/Gideon|Gideon]] and combined angelic and demonic armies. A12 02:04–02:09; visible lashes/wounds remain. His witnessed defeat and apparent corpse in Sessions 26–27 remain historical observations.
+- **[[Lore Galore]] (Session 52):** Appears alive outside the city with [[Gideon]] and combined angelic and demonic armies. A12 02:04–02:09; visible lashes/wounds remain. His witnessed defeat and apparent corpse in Sessions 26–27 remain historical observations.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Let us Battle!|Let us Battle!]] (Session 53):** Remains behind the advancing army with [[Worlds/Astodan/People/Gideon|Gideon]], bearing earlier injuries. The attackers demand the return of something they claim to have safeguarded for millennia; the journal identifies them as guardians of the orb halves. Motives and means of return remain unknown.
+- **[[Let us Battle!]] (Session 53):** Remains behind the advancing army with [[Gideon]], bearing earlier injuries. The attackers demand the return of something they claim to have safeguarded for millennia; the journal identifies them as guardians of the orb halves. Motives and means of return remain unknown.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Emerges from the ground inside [[Worlds/Astodan/Places/Gaia's Cradle|Gaia's Cradle]] with [[Worlds/Astodan/People/Gideon|Gideon]]. Killed in the final battle; the finishing blow is unknown.
+- **[[Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Emerges from the ground inside [[Gaia's Cradle]] with [[Gideon]]. Killed in the final battle; the finishing blow is unknown.
+
+- **[[The Gay Clicker]] (Session 57):** Two remaining beating hearts destroyed after his death in Session 56. Speak with Dead provides no useful answers; head subsequently destroyed. Narci concludes the guardians protected the orb halves.
 
 ## Additional Details
 
 > [!warning]- Unverified claims
-> The pre-Session-25 cautions remain relevant to earlier chapters. In Session 26 his defeat and the recovered hemisphere are established, but the **exact creature type, divine hierarchy, relationship to the Five Creators, Equalizer War involvement, and the fate of any remaining hearts** are not established. The earlier Dead status reflected the witnessed defeat at the Session-26 checkpoint; Session 52 confirms his return, but not its mechanism.
+> The pre-Session-25 cautions remain relevant to earlier chapters. In Session 26 his defeat and the recovered hemisphere are established, but the **exact creature type, divine hierarchy, relationship to the Five Creators, Equalizer War involvement, and the fate of any remaining hearts** are not established. The earlier Dead status reflected the witnessed defeat at the Session-26 checkpoint; Session 52 confirms his return, but not its mechanism. His fiend identity is confirmed in Session 52; he dies again in Session 56 and the remaining hearts are destroyed in Session 57.
 
 
 > [!warning]- ✧ Out-of-Character Knowledge

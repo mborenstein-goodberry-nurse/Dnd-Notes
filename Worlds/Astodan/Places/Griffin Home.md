@@ -5,17 +5,17 @@ world: Astodan
 tags: []
 status: Active
 attitude: Friendly
-summary: The Capital of the Griffin Empire
+summary: "Capital of the Griffin Empire; center of the queen's court and reported religious changes."
 campaigns:
-  - Sands of Desolation
+- Sands of Desolation
 locationType: City
-statusAsOf: "[[It Begins...]]"
-parentLocation: "[[Griffin Empire]]"
-map:
-location:
+statusAsOf: '[[Diamonds are a Girl''s Best Friend]]'
+parentLocation: '[[Griffin Empire]]'
+map: null
+location: null
 mapmarker: Capital
 aliases: []
-image:
+image: null
 ---
 # Griffin Home
 
@@ -65,6 +65,7 @@ image:
 
 ## Description
 
+Capital of the [[Griffin Empire]] and seat of [[Queen Isabel]]'s authority. [[Sir Alabaster]], a priest and her personal aide, is associated with the city and reportedly imprisoned by [[Alaric]]. Reports of religious change in the empire's inner ring remain unverified by direct observation.
 
 ## Notable Locations
 ```dataviewjs
@@ -668,6 +669,9 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
+
+
+- **[[Diamonds are a Girl's Best Friend]] (Session 59):** Zonk identifies Sir Alabaster as a priest and personal aide to Queen Isabel here; reportedly imprisoned by Alaric.
 
 ## Additional Details
 

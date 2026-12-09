@@ -110,17 +110,29 @@ Batch 15 covers Sessions 50–52; its final audit is present in this export ([[S
 
 Following the events involving Gideon and the Sovereign, the campaign begins running two parties. Their levels are intended to remain approximately aligned, but advancement does not necessarily occur simultaneously.
 
-- Track membership, knowledge, and progression separately for each party after the split.
+- Track membership, session participation, quest ownership and progression separately after the split; mysteries and world knowledge remain campaign-wide. Respect existing private/OOC boundaries.
 - Attribute subsequent level milestones to the correct party rather than applying them globally.
 - Assign new members the level of their party at introduction, unless evidence establishes otherwise.
 - Freeze permanently departed characters at their final level; reconcile returning or transferring characters using available evidence.
 - Seek player clarification when the party split and later advancement milestones are reached.
 
-## Batches 17 onward — The recording-rich era
+## Batch 17 — Formal party split (review complete)
 
-**Sessions 57–86 | January 16, 2026 onward**
+**Sessions 57–59 | January 16–30, 2026**
 
-The current inventory assigns recordings to 28 of these 30 main sessions. Some have multiple recordings and original journals. Return to approximately three-session batches, adjusting for narrative boundaries, supplemental sessions, and the two-party structure.
+| Session | Journal | Evidence |
+|---:|---|---|
+| 57 | The Gay Clicker | A16 |
+| 58 | All the Homies love Garth the Guild Guard | A17 |
+| 59 | Diamonds are a Girl's Best Friend | A18 (two transcript versions), A19 |
+
+Both parties advance to level 16 in Session 57; subsequent advancement is party-specific. Material Plane sessions 58–59 reviewed. See [[SOD_Phase3_Batch17_Final_Closeout]] and [[SOD_Phase3_Batch17_Final_Checks_Audit]]. Player review complete; correction overlay and deletion manifest require local import. No Git action performed.
+
+## Batches 18 onward — The recording-rich era
+
+**Sessions 60–86 | February 2026 onward**
+
+The prior inventory assigned recordings to 28 of the 30 main sessions from 57–86; Sessions 57–59 are now reviewed. Some have multiple recordings and original journals. Return to approximately three-session batches, adjusting for narrative boundaries, supplemental sessions, and the two-party structure.
 
 | Session | Date | Evidence issue / action |
 |---:|---|---|
@@ -130,7 +142,7 @@ The current inventory assigns recordings to 28 of these 30 main sessions. Some h
 | 75 | July 17, 2026 | Missed session; blank journal and no known recording |
 | 86 | Latest archived | Transcript available; journal needs creation |
 
-Future progression checkpoints include level 16 (January 16, 2026, Recording 16) and level 17 (by July 17/24, 2026, later journal and Recording 39). Verify dates and party attribution as reconstruction reaches them; do not advance current historical metadata prematurely.
+Level 16 is established (January 16, 2026, Recording 16). Future progression checkpoints include level 17 (by July 17/24, 2026, later journal and Recording 39). Verify dates and party attribution as reconstruction reaches them; do not advance current historical metadata prematurely.
 
 ## Remaining evidence gaps
 

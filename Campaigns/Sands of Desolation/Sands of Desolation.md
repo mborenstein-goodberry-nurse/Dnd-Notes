@@ -74,6 +74,10 @@ action QuickAdd: Macro - New Note
 --- end-multi-column
 
 
+## Dual-party campaign
+
+The formal split occurs in [[The Gay Clicker|Session 57]]. Both groups begin at **level 16**. See [[The Party|active party rosters]] and [[Campaigns/Sands of Desolation/Quest Board/Quest Board|quest assignments]]. See [[SOD Multi-Party Tracking]] for the campaign-local standard.
+
 ## [[Campaigns/Sands of Desolation/Quest Board/Quest Board|Quest Board]]
 ### Main Quest 
 ```dataviewjs
@@ -107,11 +111,12 @@ if (quests.length) {
     const mainQuest = quests[0];
 
     dv.table(
-        ["Main Quest", "Quest #", "Priority", "Summary", "Status"],
+        ["Main Quest", "Quest #", "Priority", "Party", "Summary", "Status"],
         [[
             mainQuest.file.link,
             mainQuest.questNum ?? "-",
             priorityLabels[mainQuest.priority] ?? "Unknown",
+            mainQuest.party ?? "-",
             mainQuest.summary ?? "-",
             mainQuest.status ?? "Unknown"
         ]]
@@ -152,11 +157,12 @@ const otherQuests = quests.slice(1);
 
 if (otherQuests.length) {
     dv.table(
-        ["Quest", "Quest #", "Priority", "Summary"],
+        ["Quest", "Quest #", "Priority", "Party", "Summary"],
         otherQuests.map(q => [
             q.file.link,
             q.questNum ?? "-",
             priorityLabels[q.priority] ?? "Unknown",
+            q.party ?? "-",
             q.summary ?? "-"
         ])
     );
@@ -388,11 +394,12 @@ function renderTable(headers, rows, blankColumns = []) {
 
 if (sessions.length) {
     renderTable(
-        ["Session", "Session #", "Date", "Summary"],
+        ["Session", "Session #", "Date", "Party", "Summary"],
         sessions.map(s => [
             s.file.link,
             s.sessionNum ?? "-",
             s.displayDate ?? s.date ?? "-",
+            s.party ?? "-",
             s.summary ?? "-"
         ])
     );
@@ -405,9 +412,9 @@ if (sessions.length) {
 ## People
 
 ### Character Reference
-[[Campaigns/Sands of Desolation/Diane - Character Reference|☀️ Diane]] · [[Campaigns/Sands of Desolation/Weary - Character Reference|✨ Weary]]
+[[Diane - Character Reference|☀️ Diane]] · [[Weary - Character Reference|✨ Weary]]
 
-### The Party
+### [[The Party]]
 ```button
 name New Party Member
 type command
@@ -476,7 +483,8 @@ function characterCell(character) {
 
     const link = document.createElement("a");
     link.className = "internal-link";
-    link.textContent = character.file.name;
+    link.textContent = character.file.name === "Arthur Morgan" && character.party === "Shadowfell"
+        ? "Damien / Soren (shared body)" : character.file.name;
     link.href = character.file.path;
     link.setAttribute("data-href", character.file.path);
     container.appendChild(link);
@@ -568,7 +576,8 @@ function formatPartyClass(character) {
     return classText + " (Subclasses: " + subclassText + ")";
 }
 
-if (party.length) {
+function renderRoster(members) {
+    if (!members.length) { dv.paragraph("*No party members recorded in this group.*"); return; }
     const table = document.createElement("table");
     table.className = "dataview table-view-table";
 
@@ -581,13 +590,13 @@ if (party.length) {
         .forEach((name, index) => {
             const th = document.createElement("th");
             th.className = "table-view-th";
-            th.textContent = index === 0 ? `${name} (${party.length})` : name;
+            th.textContent = index === 0 ? `${name} (${members.length})` : name;
             header.appendChild(th);
         });
 
     const tbody = table.createTBody();
     tbody.className = "table-view-tbody";
-    for (const p of party) {
+    for (const p of members) {
         const row = tbody.insertRow();
         row.insertCell().appendChild(characterCell(p));
         appendValue(row.insertCell(), p.player, p.file.path);
@@ -621,9 +630,15 @@ if (party.length) {
         );
     });
     dv.container.appendChild(table);
-} else {
-    dv.paragraph("*No party members recorded yet.*");
 }
+const groups = ["Shadowfell", "Material Plane"];
+const activeAssignment = p => String(p.status ?? "").trim().toLowerCase() === "active" && groups.includes(p.party);
+for (const group of groups) {
+    dv.header(4, group);
+    renderRoster(party.filter(p => activeAssignment(p) && p.party === group));
+}
+dv.header(4, "Other and historical party members");
+renderRoster(party.filter(p => !activeAssignment(p)));
 ```
 
 ### [[Campaigns/Sands of Desolation/People|Other Characters]] 
@@ -1425,4 +1440,4 @@ if (ordered.length) {
 
 ## Historical Campaign Pointers
 
-Confirmed player characters for the present reconstruction: [[Weary]] and [[Diane]]. Both now use the v2 **PC** schema. An older index also listed [[Waffles]] under **Me**; its player/ownership remains unverified, so no classification has been changed.
+Confirmed player characters for the present reconstruction: [[Weary]] and [[Diane]]. Both now use the v2 **PC** schema. Mason also confirms [[Waffles]] as his character, joining the Shadowfell party in Session 57. See [[The Party]] for the two rosters and [[SOD_Phase3_Party_Level_Progression|progression ledger]] for the historical level milestones.

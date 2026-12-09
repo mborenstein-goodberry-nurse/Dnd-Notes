@@ -4,24 +4,18 @@ subtype: NPC
 date: 11-05-2026
 world: Astodan
 campaigns:
-- Sands of Desolation
+  - Sands of Desolation
 status: Alive
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]]'
-attitude: Unknown
-location: '[[Worlds/Astodan/Places/Foo Fighters|Foo Fighters]]'
-home: '[[Tangambalanga]]'
-origin: '[[Tangambalanga]]'
+statusAsOf: "[[The Gay Clicker]]"
+attitude: Friendly
+location: "[[Foo Fighters|Foo Fighters]]"
+home: "[[Tangambalanga]]"
+origin: "[[Tangambalanga]]"
 affiliations: []
-relations:
-- person: '[[Weary]]'
-  type: Older brother
-  certainty: Confirmed
-- person: '[[Wonder]]'
-  type: Wife
-  certainty: Confirmed
+relations: [{"person": "[[Weary]]", "type": "Older brother", "certainty": "Confirmed"}, {"person": "[[Wonder]]", "type": "Wife", "certainty": "Confirmed"}, {"person": "[[Narci]]", "type": "Mentor; prospective predecessor", "certainty": "Intended succession; Session 57"}]
 aliases: []
-summary: Weary's estranged younger brother; he says a deceptive fiendish bargain caused him to raise the necrotic spires unintentionally.
-portrait: null
+summary: "Weary's younger brother, repentant warlock and Narci's prospective successor."
+portrait:
 tags: []
 ---
 # Warrick
@@ -58,10 +52,7 @@ tags: []
 
 ## Description
 
-A blue male tiefling described in the original notes as a **warlock** (subclass unknown). Those notes say he shows *no visible injuries*, despite the player's account of a broken horn and scarring; this is a discrepancy to reconcile, not an excuse to override the described childhood incident. A suggested red tint from sword corruption is speculative in the original note.
-
-The younger brother of [[Weary]], raised in a metalworking family in [[Tangambalanga]]. Their troubled relationship escalated when Warrick pushed their father during a fight and Weary accidentally released a severe Wild Magic surge. Warrick was scarred and one of his horns was broken.
-
+A blue tiefling warlock and the younger brother of [[Weary]], raised in a metalworking family in [[Tangambalanga]]. Their troubled relationship culminated in a Wild Magic accident that scarred Warrick and broke a horn; an older description records no visible injuries. He claims a deceptive fiendish bargain led him to raise the [[The Necrotic Spires|Necrotic Spires]] unintentionally. Now repentant, he has found some reconciliation with his brother, reunited with his wife [[Wonder]], and regards [[Narci]] as his master. She intends him to inherit her mantle; the transfer and the fate of his fiendish pact remain unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -294,15 +285,18 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
+
 In the first Astodan-series campaign, Warrick was revealed in [[Resurgence|the Resurgence]]'s ritual chamber as the antagonist behind an attempted summoning of a demon army. His wife [[Wonder]] traveled with the adventurers before revealing her complicity. Rather than summoning a demon army, the ritual created towering necrotic spires across the world.
 
 These events precede Sands of Desolation and are known from the player's retrospective account (2026-11-05), supplemented by an undated original person-of-interest entry (Google Docs, p. 38). Do not infer Warrick's later whereabouts or motives beyond those stated.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/A Nice Chat with the Pirate King|A Nice Chat with the Pirate King]] — Later testimony about the earlier ritual:** During Weary’s private conversation with [[Worlds/Astodan/People/Graves Hellborne]], Graves described a warlock using an **uncorrupted living soul** to raise the Necrotic Spires and asserted that the spell could no longer be reversed. **Weary had personally witnessed Warrick perform the earlier ritual**; he deliberately concealed that knowledge from Graves. The soul’s identity is unknown, and Graves’s claimed mechanism and irreversibility remain testimony rather than verified facts.
+- **[[A Nice Chat with the Pirate King]] — Later testimony about the earlier ritual:** During Weary’s private conversation with [[Graves Hellborne]], Graves described a warlock using an **uncorrupted living soul** to raise the Necrotic Spires and asserted that the spell could no longer be reversed. **Weary had personally witnessed Warrick perform the earlier ritual**; he deliberately concealed that knowledge from Graves. The soul’s identity is unknown, and Graves’s claimed mechanism and irreversibility remain testimony rather than verified facts.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Travel & Lore for Weary|Travel & Lore for Weary]] (Session 19):** Reunited with [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] and [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] at the approach to [[Worlds/Astodan/People/Narci|Narci]]'s grove. Warrick **claimed** a fiend promised him a gateway to Hell but gave him a different ritual, resulting in the necrotic spires. He said [[Worlds/Astodan/People/Wonder|Wonder]] and Weary's parents were missing, and that he had lost [[Campaigns/Sands of Desolation/Other/Havoc's Sword|Havoc's Sword]] after hearing it speak to him. Weary offered help if Warrick could escape his pact; no pact was broken on record. **DM retrospective follow-up (November 2026):** Wiley also recalled the company expecting another fight but being surprised by a Warrick who had found “inner peace”; Wiley said Warrick briefly fought them to verify they were flesh and blood. The exact placement of this test within Session 19 is not confirmed, and it should **not** be used to backfill the undocumented Session 18.
-- **[[Campaigns/Sands of Desolation/Session Journal/Into the Fiery Butthole|Into the Fiery Butthole]] (Session 20):** Accompanied the party toward the Caldera tunnel, then **remained with the cart** while the adventurers entered. He did not travel through the tunnel in the documented account.
-- **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27):** Reunited with his wife [[Worlds/Astodan/People/Wonder|Wonder]] after the party escaped the Caldera. She had regained her body in the Sovereign's chamber. The details of their reunion are not recorded.
+- **[[Travel & Lore for Weary]] (Session 19):** Reunited with [[Weary]] and [[Diane]] at the approach to [[Narci]]'s grove. Warrick **claimed** a fiend promised him a gateway to Hell but gave him a different ritual, resulting in the necrotic spires. He said [[Wonder]] and Weary's parents were missing, and that he had lost [[Havoc's Sword]] after hearing it speak to him. Weary offered help if Warrick could escape his pact; no pact was broken on record. **DM retrospective follow-up (November 2026):** Wiley also recalled the company expecting another fight but being surprised by a Warrick who had found “inner peace”; Wiley said Warrick briefly fought them to verify they were flesh and blood. The exact placement of this test within Session 19 is not confirmed, and it should **not** be used to backfill the undocumented Session 18.
+- **[[Into the Fiery Butthole]] (Session 20):** Accompanied the party toward the Caldera tunnel, then **remained with the cart** while the adventurers entered. He did not travel through the tunnel in the documented account.
+- **[[Leaving the Battlefield]] (Session 27):** Reunited with his wife [[Wonder]] after the party escaped the Caldera. She had regained her body in the Sovereign's chamber. The details of their reunion are not recorded.
+
+- **[[The Gay Clicker]] (Session 57):** Ozzy finds Narci’s letter expressing intent to pass her mantle to him. He considers Narci his master and believes he can take responsibilities while remaining with Wonder. Transfer not established.
 
 ## Additional Details
 

@@ -1,7 +1,7 @@
 ---
 type: Quest
 subtype: Delivery
-priority: 2
+priority: 5
 questNum: 6
 date: 11-19-2026
 campaign: Sands of Desolation
@@ -14,21 +14,23 @@ fc-date:
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
-summary: Bring the two recovered hemispheres to [[Worlds/Astodan/People/Queen Isabel|Queen Isabel]] at [[Worlds/Astodan/Places/Isabel's Castle|Isabel's Castle]] in the [[Worlds/Astodan/Places/Griffin Empire|Griffin Empire]].
+summary: Bring the two recovered hemispheres to [[Queen Isabel]] at [[Worlds/Astodan/Places/Isabel's Castle|Isabel's
+  Castle]] in the [[Griffin Empire]].
 tags: []
-questGiver: '[[Worlds/Astodan/People/Queen Isabel|Queen Isabel]]'
+questGiver: '[[Queen Isabel]]'
 assigned: null
 people:
-- '[[Worlds/Astodan/People/Narci|Narci]]'
+- '[[Narci]]'
 places:
-- '[[Worlds/Astodan/Places/Isabel''s Castle|Isabel''s Castle]]'
-- '[[Worlds/Astodan/Places/Griffin Empire|Griffin Empire]]'
-- '[[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]'
-- '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
+- '[[Isabel''s Castle]]'
+- '[[Griffin Empire]]'
+- '[[Luciferian Caldera]]'
+- '[[Gaia''s Cradle]]'
 organizations: []
 mysteries:
-- '[[Campaigns/Sands of Desolation/Mysteries/The Hemisphere of Gideon|The Hemisphere of Gideon]]'
-- '[[Campaigns/Sands of Desolation/Mysteries/The Rejuvenation Engine''s Potential|The Rejuvenation Engine''s Potential]]'
+- '[[The Hemisphere of Gideon]]'
+- '[[The Rejuvenation Engine''s Potential]]'
+party: Shared
 ---
 ### [[Deliver the Hemispheres to Queen Isabel]]
 
@@ -49,34 +51,39 @@ mysteries:
 > >
 > > **Assigned:** `=this.assigned`
 > >
+> > **Party:** `=this.party`
+> >
 > > **Quest #:** `=this.questNum`
 
 #### Overview
 
-[[Worlds/Astodan/People/Queen Isabel|Queen Isabel]] originally commissioned the party to investigate two places for artifacts or magic that might help resist [[Worlds/Astodan/Places/The Wastes|the Wastes]]. Those two retrieval missions are tracked separately:
+[[Queen Isabel]] originally commissioned the party to investigate two places for artifacts or magic that might help resist [[The Wastes|the Wastes]]. Those two retrieval missions are tracked separately:
 
-- [[Campaigns/Sands of Desolation/Quest Board/Find the Hidden Relic in the Towers (1 of 2)|Find the Hidden Relic in the Towers (1 of 2)]] — recovered the first, draining hemisphere from [[Worlds/Astodan/People/Gideon|Gideon]] in Session 5
-- [[Campaigns/Sands of Desolation/Quest Board/Find the Hidden Relic in the Caldera (2 of 2)|Find the Hidden Relic in the Caldera (2 of 2)]] — the complementary hemisphere is recovered after the Sovereign's defeat in [[Campaigns/Sands of Desolation/Session Journal/Sovereign Fight Part 2|Sovereign Fight Part 2]]
+- [[Find the Hidden Relic in the Towers (1 of 2)]] — recovered the first, draining hemisphere from [[Gideon]] in Session 5
+- [[Find the Hidden Relic in the Caldera (2 of 2)]] — the complementary hemisphere is recovered after the Sovereign's defeat in [[Sovereign Fight Part 2]]
 
-The new objective is to **bring the recovered hemispheres back to Queen Isabel at [[Worlds/Astodan/Places/Isabel's Castle|her castle]] in the [[Worlds/Astodan/Places/Griffin Empire|Griffin Empire]]** and report the results. This is a follow-up to the original assignment, **not evidence that Queen Isabel issued a separate recorded commission**. The hemispheres were held separately after the Session-26 recovery and still separate at the end of Session 27, but **joined by Session 28**. The player recalls they remained joined afterward, without confirming that separating them was impossible.
+The new objective is to **bring the recovered hemispheres back to Queen Isabel at [[Isabel's Castle|her castle]] in the [[Griffin Empire]]** and report the results. This is a follow-up to the original assignment, **not evidence that Queen Isabel issued a separate recorded commission**. The hemispheres were held separately after the Session-26 recovery and still separate at the end of Session 27, but **joined by Session 28**. The player recalls they remained joined afterward, without confirming that separating them was impossible.
 
 #### Progression
 
 - [x] Recover the draining hemisphere from the Towers (Session 5)
 - [x] Recover the complementary hemisphere from the Caldera (recovered by Session 26; Zach's notes and Session 27 recap)
-- [ ] Return to [[Worlds/Astodan/Places/Isabel's Castle|Isabel's Castle]] in the [[Worlds/Astodan/Places/Griffin Empire|Griffin Empire]] with the recovered relics
-- [ ] Present the hemispheres and report the findings to [[Worlds/Astodan/People/Queen Isabel|Queen Isabel]]
+- [ ] Return to [[Isabel's Castle]] in the [[Griffin Empire]] with the recovered relics
+- [ ] Present the hemispheres and report the findings to [[Queen Isabel]]
 
 #### Developments
 
-- **Session 1 — [[Campaigns/Sands of Desolation/Session Journal/It Begins...|It Begins...]]:** Queen Isabel assigned the party to investigate the Towers and the Caldera for possible means to oppose the Wastes. No separate delivery scene or formal delivery quest was assigned then.
+
+- **Session 1 — [[It Begins...]]:** Queen Isabel assigned the party to investigate the Towers and the Caldera for possible means to oppose the Wastes. No separate delivery scene or formal delivery quest was assigned then.
 - **Session 5:** First, draining hemisphere recovered from Gideon; the Towers retrieval is complete.
 - **Sessions 22–24:** The party still sought the life-associated hemisphere in the Caldera. **No second-hemisphere recovery or return journey is shown by the end of Session 24.**
-- **[[Campaigns/Sands of Desolation/Session Journal/Sovereign Fight Part 2|Sovereign Fight Part 2]] (Session 26):** The life-associated hemisphere is recovered after the Sovereign's defeat; both halves are in party custody.
-- **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27):** The company escapes with the hemispheres **still separate** after an unsuccessful, dangerous attempt by Jonks to join them.
-- **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** The hemispheres are now joined. Who assembled them, the permanence of the joining, and their power remain unconfirmed. The party **has not returned them to Queen Isabel** by the end of Session 28.
+- **[[Sovereign Fight Part 2]] (Session 26):** The life-associated hemisphere is recovered after the Sovereign's defeat; both halves are in party custody.
+- **[[Leaving the Battlefield]] (Session 27):** The company escapes with the hemispheres **still separate** after an unsuccessful, dangerous attempt by Jonks to join them.
+- **[[To the Infinidungeon!]] (Session 28):** The hemispheres are now joined. Who assembled them, the permanence of the joining, and their power remain unconfirmed. The party **has not returned them to Queen Isabel** by the end of Session 28.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci says she has communicated with Queen Isabel and that a group is traveling toward Gaia’s Cradle. The joined [[Campaigns/Sands of Desolation/Other/Rejuvenation Engine|Rejuvenation Engine]] is transferred to an elemental attendant for intended safekeeping at the Tree of Life. The delivery to the queen is not completed, and no release from the original assignment is established. Keep Active.
+- **[[Lore Galore]] (Session 52):** Narci says she has communicated with Queen Isabel and that a group is traveling toward Gaia’s Cradle. The joined [[Rejuvenation Engine]] is transferred to an elemental attendant for intended safekeeping at the Tree of Life. The delivery to the queen is not completed, and no release from the original assignment is established. Keep Active.
+
+- **[[The Gay Clicker]]:** The combined orb is stolen before delivery. Narci’s explanation casts doubt on the original mission; delivery is on hold, neither completed nor formally abandoned. See [[Recover or Destroy the Orb]].
 
 #### Rewards
 
@@ -168,4 +175,4 @@ for (const [heading, values] of categories) {
 #### Additional Details
 
 > [!info]- Reconstruction provenance (OOC)
-> The recovery is now anchored to [[Campaigns/Sands of Desolation/Session Journal/Sovereign Fight Part 2|Sovereign Fight Part 2]] (Session 26), with assembled engine documented by [[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28). `status: Active` reflects the outstanding delivery goal, not an earlier completion. `assigned: null` remains deliberate: no specific separate delivery commissioning scene is established. Keep this separate from **Return Queen Isabel**, which concerns restoring her to the throne in a distinct storyline.
+> The recovery is now anchored to [[Sovereign Fight Part 2]] (Session 26), with assembled engine documented by [[To the Infinidungeon!]] (Session 28). `status: Active` reflects the outstanding delivery goal, not an earlier completion. `assigned: null` remains deliberate: no specific separate delivery commissioning scene is established. Keep this separate from **Return Queen Isabel**, which concerns restoring her to the throne in a distinct storyline.

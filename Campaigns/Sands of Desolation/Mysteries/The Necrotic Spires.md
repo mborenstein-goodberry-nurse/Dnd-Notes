@@ -4,19 +4,19 @@ date: 11-05-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: What are the necrotic spires created by Warrick’s failed summoning ritual?
+summary: "What caused the Necrotic Spires to appear, whose soul was used, and how do they anchor the Shadowfell to the Material Plane? What governs their operation, extent, reversibility and relationship to earlier historical events?"
 people:
 - '[[Warrick]]'
 - '[[Wonder]]'
-- '[[Worlds/Astodan/People/Narci|Narci]]'
-- '[[Worlds/Astodan/People/Vigor|Vigor]]'
+- '[[Narci]]'
+- '[[Vigor]]'
 organizations: []
 places:
 - '[[Resurgence]]'
-- '[[Worlds/Astodan/Places/The Wastes]]'
-- '[[Worlds/Astodan/Places/The Bauble|The Bauble]]'
+- '[[The Wastes]]'
+- '[[The Bauble]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
+lastSeen: '[[All the Homies love Garth the Guild Guard]]'
 tags: []
 ---
 # [[The Necrotic Spires]]
@@ -34,21 +34,24 @@ tags: []
 
 ## What We Know
 
+
 - During the original Astodan-series campaign, [[Warrick]] attempted to summon a demon army in [[Resurgence|the Resurgence]].
 - Instead, huge necrotic spires appeared across the world.
 - The spires seem connected to a growing threat from horrific creatures such as Nightwalkers.
 - Their purpose, mechanism, and precise connection to the creatures were unknown at the start of Sands of Desolation.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/A Nice Chat with the Pirate King|A Nice Chat with the Pirate King]] — Graves’s account:** Graves described a **warlock** raising the spires by using an **uncorrupted living soul**, then asserted that the spell could no longer be reversed. He also reported rougher seas, recurring nocturnal undead, desert golems collecting corpses, and military action by the Dominion and Sirvanna. These are **his claims**, not independent verification of the ritual mechanism.
+- **[[A Nice Chat with the Pirate King]] — Graves’s account:** Graves described a **warlock** raising the spires by using an **uncorrupted living soul**, then asserted that the spell could no longer be reversed. He also reported rougher seas, recurring nocturnal undead, desert golems collecting corpses, and military action by the Dominion and Sirvanna. These are **his claims**, not independent verification of the ritual mechanism.
 - **Weary’s private firsthand knowledge:** Weary **watched Warrick perform the original ritual** and therefore knew whom Graves meant. He intentionally did **not** reveal his knowledge to Graves. **Whose soul** Graves was referring to remains unknown; witnessing the ritual does not establish the soul’s identity.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Travel & Lore for Weary|Travel & Lore for Weary]] — Warrick's later account:** Warrick tells Weary he bargained with a fiend for power and was promised a ritual opening a Hell gateway. He claims the supplied rite instead **unintentionally raised the spires**. This may challenge the earlier "demon army" explanation, but it remains his interested testimony, not objective proof of the ritual.
-- **[[Campaigns/Sands of Desolation/Session Journal/Into the Fiery Butthole|Into the Fiery Butthole]]:** Depictions of the necrotic spires appear among the Blood War carvings in a volcanic chamber inside the Caldera. The reason for this association is unknown.
+- **[[Travel & Lore for Weary]] — Warrick's later account:** Warrick tells Weary he bargained with a fiend for power and was promised a ritual opening a Hell gateway. He claims the supplied rite instead **unintentionally raised the spires**. This may challenge the earlier "demon army" explanation, but it remains his interested testimony, not objective proof of the ritual.
+- **[[Into the Fiery Butthole]]:** Depictions of the necrotic spires appear among the Blood War carvings in a volcanic chamber inside the Caldera. The reason for this association is unknown.
 
 
-- [[Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood|Touching Kona's Wood]]: Damien observes distant, faintly moving metallic platforms or floating isles near a Necrotic Spire. Their relationship to the spire is not established.
+- [[Touching Kona's Wood]]: Damien observes distant, faintly moving metallic platforms or floating isles near a Necrotic Spire. Their relationship to the spire is not established.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** The party sees a spire infecting the mountainside within [[Worlds/Astodan/Places/The Bauble|The Bauble]]. Narci says the spires appeared roughly a year earlier and that [[Worlds/Astodan/People/Warrick|Warrick]] admitted raising them while attempting to summon an army of demons against the party. She describes him as repentant. Weary recalls witnessing the ritual. Narci suggests the sickness is caused by something attempting to ascend to [[Worlds/Astodan/People/Vigor|Vigor]]’s power. These are her explanations; the entity, full ritual mechanism, soul involved, relationship to older Wastes, and reversibility remain unresolved. The spires are distinct from the ancient war’s devastation.
+- **[[Lore Galore]] (Session 52):** The party sees a spire infecting the mountainside within [[The Bauble]]. Narci says the spires appeared roughly a year earlier and that [[Warrick]] admitted raising them while attempting to summon an army of demons against the party. She describes him as repentant. Weary recalls witnessing the ritual. Narci suggests the sickness is caused by something attempting to ascend to [[Vigor]]’s power. These are her explanations; the entity, full ritual mechanism, soul involved, relationship to older Wastes, and reversibility remain unresolved. The spires are distinct from the ancient war’s devastation.
+
+- **[[All the Homies love Garth the Guild Guard]]:** S57: after the orb theft, the spires glow and the planes begin merging. S58: necrotic energy anchors the Shadowfell to the Material Plane; the Wastes expand beneath perpetual darkness. Earlier campaign sightings suggest wider reach (player recollection; not necessarily shared character knowledge). Control, ritual mechanism, geographical reach and reversibility remain investigative questions. The actionable objective of severing the connection belongs to [[Sever the Planar Connection]], not this mystery.
 
 ## Discoveries
 
@@ -189,14 +192,14 @@ if (!hasAssociations) {
 ## Related Notes
 
 - [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] — historical setup supplied by the player.
-- [[Campaigns/Sands of Desolation/Session Journal/We find Thornwick's Son|Session 13]] — the party enters the Wastes, experiences unusual magical interference, and is attacked by mechanically augmented undead near a necrotic spire.
-- [[Campaigns/Sands of Desolation/Session Journal/Blueberry Weary|Session 14]] — the party defeats the attackers, retrieves two necrotic bones, and **first sees Nightwalkers**, previously known only through rumor. "Three Nightwalkers per spire" is a **reported count**, not a visual confirmation at every spire. The structures' purpose remains unknown.
+- [[We find Thornwick's Son|Session 13]] — the party enters the Wastes, experiences unusual magical interference, and is attacked by mechanically augmented undead near a necrotic spire.
+- [[Blueberry Weary|Session 14]] — the party defeats the attackers, retrieves two necrotic bones, and **first sees Nightwalkers**, previously known only through rumor. "Three Nightwalkers per spire" is a **reported count**, not a visual confirmation at every spire. The structures' purpose remains unknown.
 
 **Reconstruction status:** Open at the start of Session 1. Its later resolution, if any, will be recorded when the relevant session has been processed.
 
 > [!warning]- ✧ Out-of-Character / Future Knowledge
 > The player has indicated that some historical questions receive answers later in the campaign. No future revelation has been added to this pre-Session-1 mystery record.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/A Nice Chat with the Pirate King|A Nice Chat with the Pirate King]]:** Graves provides a new account of the spires and mentions the unidentified uncorrupted living soul. Weary recognizes Warrick as the responsible warlock from firsthand experience but deliberately keeps this knowledge to himself. The mystery’s unresolved questions now include the soul’s identity, the role of the soul, and the reliability of Graves’s irreversibility claim.
-- [[Campaigns/Sands of Desolation/Session Journal/Travel & Lore for Weary|Travel & Lore for Weary]] — first account from Warrick himself of the fiendish bargain and supposedly accidental spire-raising.
-- [[Campaigns/Sands of Desolation/Session Journal/Into the Fiery Butthole|Into the Fiery Butthole]] — spires depicted among infernal carvings; meaning unknown.
+- **[[A Nice Chat with the Pirate King]]:** Graves provides a new account of the spires and mentions the unidentified uncorrupted living soul. Weary recognizes Warrick as the responsible warlock from firsthand experience but deliberately keeps this knowledge to himself. The mystery’s unresolved questions now include the soul’s identity, the role of the soul, and the reliability of Graves’s irreversibility claim.
+- [[Travel & Lore for Weary]] — first account from Warrick himself of the fiendish bargain and supposedly accidental spire-raising.
+- [[Into the Fiery Butthole]] — spires depicted among infernal carvings; meaning unknown.

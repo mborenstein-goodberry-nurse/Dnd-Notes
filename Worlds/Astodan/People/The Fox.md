@@ -3,24 +3,24 @@ type: Creature
 date: 04-09-2026
 world: Astodan
 status: Alive
-summary: A speaking fox associated with cursed coins and bargains; Narci reports its recent rise to power in the Shadowfell.
-attitude: Unknown
+summary: "Speaking fox associated with cursed coins and soul bargains; reportedly controls the Shadowfell."
+attitude: Hostile
 alignment: Unaligned
 aliases: []
 tags: []
 campaigns:
-- Sands of Desolation
+  - Sands of Desolation
 subtype: NPC
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Session of Nat 20s|Session of Nat 20s]]'
-location: null
-home: null
-origin: null
+statusAsOf: "[[The Gay Clicker]]"
+location:
+home:
+origin:
 affiliations: []
 relations:
-- person: '[[Campaigns/Sands of Desolation/The Party/Falatir|Falatir]]'
-  type: Private acquaintance; extent of sponsorship uncertain
-  certainty: Confirmed private encounter; wider relationship uncertain
-portrait: null
+  - person: "[[Falatir|Falatir]]"
+    type: Private acquaintance; extent of sponsorship uncertain
+    certainty: Confirmed private encounter; wider relationship uncertain
+portrait:
 ---
 # The Fox
 
@@ -56,7 +56,7 @@ portrait: null
 
 ## Description
 
-A speaking fox associated with supernatural bargains, curses and soul-related dealings. According to [[Worlds/Astodan/People/Narci|Narci]], the Fox appeared in the Shadowfell within roughly twenty years and beat back the Raven Queen, apparently with unidentified assistance. It manufactures cursed coins and makes deals with individuals on this plane. Its true nature, intentions and current whereabouts remain unknown.
+A speaking fox associated with supernatural bargains, curses and soul-related dealings. According to [[Narci]], it appeared in the Shadowfell within roughly twenty years and beat back the Raven Queen, apparently with unidentified assistance. [[Wynn]] identifies the disguised Fox as the one who branded him and attempted to sever his divine light; he says it now rules the Shadowfell and suspects it is gathering an undead army. It is also associated with the breach of Weary's sanctum and an unspecified soul separation. Its true nature, ultimate intentions and the identity of its allies remain unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -291,20 +291,23 @@ if (mysteries.length) {
 
 
 
+
 - **Session 6:** Met Falatir privately outside the sanctum at camp. The exchange made clear their established patron-like association and the Fox's interest in the shards. A token he displayed left an impression later recognized by Thornwick as something sorrowfully familiar, though Thornwick could not explain why. The other party members were not necessarily privy to the conversation.
 
 ### Sessions 11–12 — Dark visitor (knowledge boundary)
 - **[[Amorphous Dreams|Session 11]]:** Thornwick dreamed of a dark figure who threatened his son and seemed consistent with the Fox. The figure was **not** explicitly identified in the recording; player interpretation and the older journal favor this possibility.
 - **[[We Meet the Fox|Session 12]]:** A powerful dark visitor approached Thornwick and Isabelle at camp and breached a *Private Sanctum*. The players identified the figure as **the Fox**, and Wiley agreed **out of character**. The figure did not introduce itself by that name to those characters. It described Falatir's bargain and Isabelle's two-of-five soul-shard state, but those claims are not independently established facts.
 ### Session 13 — Possible connection to Thornwick's mask and Grayson's coin
-- **[[Campaigns/Sands of Desolation/Session Journal/We find Thornwick's Son|Session 13]]:** During a private experience in the Wastes, Thornwick perceived a presence connected to his skull mask and a coin carried by [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]]. The recording links that presence to the Fox; the player believes Thornwick likely knew the name by this point. **The coin's identity and equivalence to the earlier iron token remain unproven.** This is not evidence that the Fox physically appeared to the party or that everyone knew of the experience.
+- **[[We find Thornwick's Son|Session 13]]:** During a private experience in the Wastes, Thornwick perceived a presence connected to his skull mask and a coin carried by [[Grayson]]. The recording links that presence to the Fox; the player believes Thornwick likely knew the name by this point. **The coin's identity and equivalence to the earlier iron token remain unproven.** This is not evidence that the Fox physically appeared to the party or that everyone knew of the experience.
 
 - **Prior-campaign information:** The Fox's bargains involving Waffles and the rewriting of his oath belong to earlier campaign history and should remain separated from the Sands of Desolation party's in-character knowledge.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Session of Nat 20s|Session of Nat 20s]] — Jonks’s coin:** The Fox gave [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] a coin. No effect, purpose, or later consequence is established in the recovered material. This coin must **not** be assumed identical to the Fox’s earlier iron token, Grayson’s coin, or other coins encountered in the campaign.
+- **[[Session of Nat 20s]] — Jonks’s coin:** The Fox gave [[Jonks]] a coin. No effect, purpose, or later consequence is established in the recovered material. This coin must **not** be assumed identical to the Fox’s earlier iron token, Grayson’s coin, or other coins encountered in the campaign.
 
 - **Session 6 (private encounter, original description):** The Fox approached Falatir near the protected Gilded Lands/Dwarven Forge border camp, described itself as watching over allies and investments, and returned toward the Gilded Lands.
-- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci identifies the Fox from Wynn’s drawing, describes its rise in the Shadowfell and attributes the cursed coins to it. Wynn identifies it as the entity that banished him. Isabelle recalls its earlier claim about Falatir and the lich; the claim remains unverified. See [[Campaigns/Sands of Desolation/Mysteries/The Fox's Rise to Power|The Fox's Rise to Power]] and [[Campaigns/Sands of Desolation/Other/The Fox's Cursed Coins|The Fox's Cursed Coins]].
+- **[[Lore Galore]] (Session 52):** Narci identifies the Fox from Wynn’s drawing, describes its rise in the Shadowfell and attributes the cursed coins to it. Wynn identifies it as the entity that banished him. Isabelle recalls its earlier claim about Falatir and the lich; the claim remains unverified. See [[The Fox's Rise to Power]] and [[The Fox's Cursed Coins]].
+
+- **[[The Gay Clicker]] (Session 57):** Wynn says the disguised Fox branded him, attempted to sever his divine light, and now rules the Shadowfell after the Raven Queen lost control. Suspects the Fox is amassing an undead army. Fox also associated with an unspecified soul separation and breach of Weary’s sanctum.
 
 ## Additional Details
 

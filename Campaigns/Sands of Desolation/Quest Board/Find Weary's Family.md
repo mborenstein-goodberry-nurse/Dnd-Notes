@@ -19,18 +19,17 @@ tags: []
 questGiver: []
 assigned: null
 people:
-- '[[Campaigns/Sands of Desolation/The Party/Weary|Weary]]'
-- '[[Campaigns/Sands of Desolation/The Party/Diane|Diane]]'
-- '[[Worlds/Astodan/People/Ernon Quest|Ernon Quest]]'
-- '[[Worlds/Astodan/People/Divari Quest|Divari Quest]]'
+- '[[Weary]]'
+- '[[Diane]]'
+- '[[Ernon Quest]]'
+- '[[Divari Quest]]'
 places:
-- '[[Worlds/Astodan/Places/Tangambalanga|Tangambalanga]]'
+- '[[Tangambalanga]]'
 organizations: []
 mysteries:
-- '[[Campaigns/Sands of Desolation/Mysteries/The Disappearance of Weary''s Family|The
-  Disappearance of Weary''s Family]]'
+- '[[The Disappearance of Weary''s Family]]'
+party: Material Plane
 ---
-
 ### [[Find Weary's Family]]
 
 > [!fas-infobox|right no-title] Quest Overview
@@ -50,6 +49,8 @@ mysteries:
 > >
 > > **Assigned:** `=this.assigned`
 > >
+> > **Party:** `=this.party`
+> >
 > > **Quest #:** `=this.questNum`
 
 #### Overview
@@ -65,7 +66,7 @@ Weary continues to seek his missing parents as a personal objective. The mystery
 #### Developments
 
 - **Pre-campaign / Session 0:** Weary and Diane search unsuccessfully after the letters stop.
-- **[[Campaigns/Sands of Desolation/Session Journal/Travel & Lore for Weary|Travel & Lore for Weary]]:** Weary and Warrick discuss the disappearance without establishing their fate.
+- **[[Travel & Lore for Weary]]:** Weary and Warrick discuss the disappearance without establishing their fate.
 
 #### Rewards
 

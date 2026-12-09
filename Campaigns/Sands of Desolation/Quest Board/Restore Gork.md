@@ -19,16 +19,16 @@ tags: []
 questGiver: []
 assigned: null
 people:
-- '[[Worlds/Astodan/People/Gork|Gork]]'
-- '[[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]]'
-- '[[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]'
+- '[[Gork]]'
+- '[[Ozzy]]'
+- '[[Thornwick]]'
 places:
-- '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
+- '[[Gaia''s Cradle]]'
 organizations: []
 mysteries:
-- '[[Campaigns/Sands of Desolation/Mysteries/Gork’s Soul|Gork’s Soul]]'
+- '[[Gork’s Soul]]'
+party: Shadowfell
 ---
-
 ### [[Restore Gork]]
 
 > [!fas-infobox|right no-title] Quest Overview
@@ -48,6 +48,8 @@ mysteries:
 > >
 > > **Assigned:** `=this.assigned`
 > >
+> > **Party:** `=this.party`
+> >
 > > **Quest #:** `=this.questNum`
 
 #### Overview
@@ -63,7 +65,7 @@ The party wants to restore Gork if possible, as a side quest. His body is being 
 
 #### Developments
 
-- **Session 47 — [[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]]:** Gork’s soul is exchanged for Ozzy’s return.
+- **Session 47 — [[Zach Dies Again]]:** Gork’s soul is exchanged for Ozzy’s return.
 - **Sessions 50–52:** His body survives the fire and receives burn treatment. No soul recovery or resurrection is confirmed.
 
 #### Rewards
