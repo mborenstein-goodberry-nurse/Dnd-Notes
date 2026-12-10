@@ -1,128 +1,165 @@
 ---
+sessionNum: 60
 type: Session Journal
 date: 02-06-2026
 campaign: Sands of Desolation
 world: Astodan
-sessionNum: 66
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
-summary: We enter [[Tangambalanga]] and look into what caused the whole town to decay
+summary: "The party returns to Tangambalanga, where Weary learns that the town recognizes him as its lord. Exploring his corrupted keep, the adventurers discover spectral enemies and find his missing parents imprisoned beneath the manor."
 tags: []
 gameDate: Unknown (historical date not verified)
+party: Material Plane
 ---
 <div class="session-hero">
   <img class="session-hero-frame" src="z_Assets/System/Medieval-Banner.png" alt="">
-</div> 
-
+</div>
 
 ## ✧ Session Notes
-> [!fas-infobox|right no-title] Session Overview
-> ✦ 
-> ## Session Overview
-> > [!blank]
-> > |   |   | 
-> > | --- | --- |
-> > | ✦ Session | *Session `=this.sessionNum`* |
-> > | ✦ Date| *`=this.date`* |
-> > | ✦ Game | *`=this.gameDate`* |
-> 
-> > *`=this.summary`*
-> 
-> > [!blank]
-> > ### Party 
-> > - Me
+> [!fas-infobox|full-width no-title session-dashboard] Session Overview
+> ## ✧ Session Overview ✧
+> | ✦ Session | ✦ Date | ✦ In-game date |
+> |:---|:---|:---|
+> | *Session `=this.sessionNum`* | *`=this.date`* | *`=this.gameDate`* |
 >
-> > [!todo|cyan no-title no-icon]
-> > - Gains scene 1
+> *`=this.summary`*
+>
+> **Party:** Material Plane (Level 16)
+>
+> > [!note|session-cards no-icon]+ Session details — Party · Locations · People · Gains · Conditions
+> >
+> > > [!grid|col-2]
+> > > > [!todo|cyan no-title no-icon]
+> > > > ### Party
+> > > > - [[BearCrest]], [[Diane]], [[Weary]]
+> > > > - [[Hisirdoux]], [[Isabelle]], [[Jimminey]]
+> > > > - [[Phoebe]], [[Veldrin]]
+> > >
+> > > > [!todo|brown no-title no-icon]
+> > > > ### Locations
+> > > > - [[Tangambalanga]]
+> > > > - [[Weary's Keep]]
+> >
+> > > [!grid|col-2]
+> > > > [!todo|green no-title no-icon]
+> > > > ### People & Encounters
+> > > > - [[John Athen]] <span class="new-tag">new</span>
+> > > > - [[Collin Moore|Collin]] <span class="new-tag">new</span>
+> > > > - Spectral orc warrior <span class="new-tag">new</span>
+> > > > - Spectral tiefling <span class="new-tag">new</span>
+> > > > - [[Ernon Quest]], [[Divari Quest]]
+> > > > - [[Wraith King|Crowned wraith]] <span class="new-tag">new</span>
+> > >
+> > > > [!todo|purple no-title no-icon]
+> > > > ### Gains
+> > > > - Hisirdoux: [[Ring of Screech]], **3rd-level [[Spell Scroll]] of [[Fireball]]**, [[Trembling Tome|unidentified tome]]
+> > > > - Jimminey: golden necklace and **30 gp**
+> >
+> > > [!todo|red no-title no-icon]
+> > > ### Conditions
+> > > - Weary recognized as lord of Tangambalanga
+> > > - Ernon and Divari found alive but still imprisoned
+> > > - Veldrin behaving unusually after entering the tower
+> > > - Collin sheltered in the cellar
+> >
+>
+> > [!tip|session-scenes]- Detailed scene overview (expand)
+> > **Return to Tangambalanga**
+> > - The party encounters a deteriorating town; John Athen recognizes Lord Quest and reports attacks and disappearances.
 > > ---
-> > - Gains scene 2
+> > **The injured child**
+> > - Collin describes the attack on his traveling companions and offers to guide the party toward Weary's parents.
+> > ---
+> > **The outer estate**
+> > - Two groups explore the grounds. One fights an invisible spectral orc; the other discovers a concealed magical entrance.
+> > ---
+> > **The manor and tower**
+> > - A spectral tiefling appears in the tower. The group locates a route below the kitchen and discovers an inscribed ring.
+> > ---
+> > **The Quest family**
+> > - Weary finds his parents in a magically sealed cell. Attempts to free them fail; they describe a crowned undead captor.
+> > ---
+> > **The throne**
+> > - The adventurers regroup and approach a golden crown. Black mist forms into a wraith that attacks Jimminey.
 >
-> > [!todo|brown no-title no-icon]
-> > ## Locations
-> > - Places <span class="new-tag">new</span>
-> 
-> > [!todo|green no-title no-icon] 
-> > ## People 
-> > - Person 
-> 
-> > [!footer] 
-> > ## Previous Session 
-> > [[Diamonds are a Girl's Best Friend]]
+> > [!footer]
+> > **Previous Session:** [[Diamonds are a Girl's Best Friend]]
 
-### Log
+## Log
 
-A necrotic hand pushes [[Veldrin]] into the [[BearCrest|bear]]'s shit 
-We make it to Tangambalanga. It's more run down than usual, more weary and afraid as the cart rolls in, small militia forms and they make their way over 
-[[Weary]]'s keep is leaking monsters 
-Also [[Weary]] is lord, according to John Athen
-They really think I'm lord, and they have fallen into worse and worse shape since [[Weary]] left 
-He's in tattered shape and his armor has holes 
-[[BearCrest|Bear]] casts mending on the armor as we pass 
-Outside the keep is a broken and toppled cart, with a crying injured child outside 
-The ground is dead and corrupted, much death and decay 
-The kid wanted to trade with a merchant family nearby, and they were set upon. Family is dead. Kid is telling the truth 
-The kid's name is Collin 
-[[Veldrin]] shouts Marco at the keep. Nothing responds 
-The kid saw [[Weary]]'s parents 
-The kid saw the monsters drag them into the keep 
-The monsters looked like people but... hollow 
-The British lady is sowing seeds of distrust 
-The party is going right, but the parents were going left 
-Half the party is going right ([[Jimminey]], [[BearCrest|Bear]], Brit, and [[Veldrin]]), the other half is going left 
-*Start with the right side*
-There is a work house with a lit fire, bones and stuff littered along the ground 
-Orcish bones?!
-[[Hisirdoux]] (The Brit) speaks orc 
-"What happened here?" there was a battle here 
-"A what?" a battle 
-*twice asked* "What did you fight here?" It fought us and we lost. it was unfortunate, I wish I had seen __ 
-"What is the enemy we're up against" you're the enemy, you came here for death 
-He's hit with a forceful slam out of nowhere, or it misses (nice AC)
-[[Hisirdoux]] is a menace 
-[[Veldrin]] pisses on the fire and put it out. [[Jimminey]] is impressed
-They are skulking 
-*Back to us*
-[[Diane]] rolls a double nat 20 35 perception 
-We walk through a secret one way magic door 
-Oh and we heal Collin 
-*Back to them*
-[[Veldrin]] Nat 20s something 
-Strong necromancy 
-*Back to us*
-Within the inner walls, in the courtyard, there are large castle like walls, large and esteemed manor 
-there is a tiefling figure looking down at us through the windows in the tower 
-They look pale through the window 
-The tiefling is enthralled by the lyrics, bobbing his head 
-The glass is thick and ***rosy*** color 
-The rest of the party rejoins us 
-Collin says there's a lower dungeon and a throne room somewhere 
-It is a very spectral and undead Tiefling that reaches towards [[Veldrin]] as he teleports there 
-It's going to try and succeed to possess him 
-Hizzy feels something of great importance
-There are stairs through the kitchen where the cellar was meant to be 
-Hizzy arcana checks something shiny in the turkey
-[[Veldrin]] is eating the turkey even though the food cannot be safe/fresh 
-There seems to be a ring on the wishbone 
-The wishbone breaks, giving the ring to Hizzy. It's gold and silver with various scripture 
-'Whoever wields the ring has the power of screech'
-Hizzy wears the ring 
-[[Bearcrest]] goes forward throught he dimly lit room 
-There is a sound from the cells, made of bone and other expended parts 
-People are rustling for any sort of weapon 
-[[Weary]] sees his Papa and Mama 
-[[Jimminey]] is lighting fires around the manor 
-[[BearCrest|Bear]] tried to pick the lock and gets necrotically shocked 
-The fires aren't spreading around, unnaturally 
-[[Phoebe]] drenches the fires 
-Parents say that he is large, coated in distinct shadow, yellowish eyes, couldn't get his name, had a golden crown, definitely looked undead 
-We leave Collin in the dungeon and go upstairs 
-We go to the throne room. There is a worn down fabric and melted down on the throne. On the throne is a crown 
-As [[Jimminey]] goes to grab the crown, black mist forms into a wraith and slashes at [[Jimminey]]
+### Return to Tangambalanga
+
+Leaving [[Crownsburrow]], the travelers approach [[Tangambalanga]] through the woods. While examining the trail, [[Veldrin]] is pushed by a necrotic hand and falls into excrement left by [[BearCrest]]. The party proceeds toward the settlement.
+
+Tangambalanga appears much more run-down than [[Weary]] remembers. Its exhausted and frightened residents form a small militia as the cart arrives. A guard, [[John Athen]], approaches. When Weary identifies himself as a member of the Quest household, John recognizes him as **Lord Quest**, lord of the keep overlooking the town. The estate is not Weary's original family home; his claim comes from the **Throne** draw from the [[Deck of Many Things]].
+
+John reports that [[Weary's Keep]] is releasing monsters, that the settlement has suffered more than other regions of the Griffin Empire, and that many people have been lost since Weary left. The common folk are starving and creatures of the night take residents away. Weary promises to investigate and help. [[BearCrest]] casts **[[Mending]]** on John's damaged armor as the group leaves.
+
+[[Weary]] recalls that the town was bright and colorful before his departure, and that even his observant neighbor had known nothing of his parents' disappearance. The party considers whether the current corruption resembles the magic of the [[The Necrotic Spires|Necrotic Spires]], but establishes no connection. BearCrest cannot sense the presence of his ancestors in the area; something feels wrong.
+
+### Collin and the wrecked cart
+
+Near the keep stands an overturned cart with its supplies scattered. An injured, distressed child lies nearby with a large wound across his face. [[Boofy]] comforts the child while [[Weary]] subtly casts **[[Healing Word]]**, making it appear that the moth is healing him. The earth surrounding the keep is corrupted and smells of decay. [[Isabelle]] attempts to create life, but it withers almost immediately.
+
+The child identifies himself as [[Collin Moore|Collin]]. He says he and his family were traveling with tiefling merchants who wanted to investigate the estate. Creatures attacked them, hurt him and took the merchants away; he tried to fight them off with his sword. An **[[Insight]] check of 19** suggests that he sincerely wants to help and is frightened. When he learns Weary's surname, Collin recognizes it from the merchants' conversation and offers to guide Weary to where they were taken. He describes their attackers as resembling people but appearing hollow.
+
+[[Veldrin]] scales the outer wall and sends a description of the grounds back with [[Boofy]]. There are damaged buildings, smoke rising from a hut and a distant tower beyond the inner walls. [[Jimminey]] lifts the portcullis with a **[[Strength]] check of 16**, holding it manually because its mechanisms are missing. The group enters despite concerns about bringing the child. Collin goes inside; BearCrest strikes him for **10 damage** in an attempt to stop him. The child is subsequently healed. [[Leshy]] is asked to remain with the cart.
+
+The adventurers divide to explore: [[BearCrest]], [[Hisirdoux]], [[Jimminey]] and [[Veldrin]] take the right side, while [[Diane]], [[Weary]], [[Isabelle]], [[Phoebe]] and Collin take the left.
+
+### The worker's hut and spectral orc
+
+On the right, the travelers find a worker's hut with a lit fire, shredded clothes, scattered orcish bones and ruined houses. [[Hisirdoux]] casts **[[Speak with Dead]]** on an orc's remains, speaking in Orc. The answers describe a fatal battle against an unidentified adversary. The dead orc claims the adventurers themselves are enemies who came to its soil seeking death. A sudden invisible force strikes at Hisirdoux but misses against **AC 18**.
+
+[[Veldrin]] extinguishes the fire. Further exploration reveals signs of recent activity; an unseen creature attacks, dealing **10 force damage** to a member of the group. [[Boofy]] uses his unusual sight to locate it and directs Veldrin's attacks. An initial arrow hits for **15 damage**. The creature also strikes Boofy for **10 force damage**.
+
+> [!alert] Initiative — Spectral orc
+> - BearCrest, Hisirdoux, Jimminey and Veldrin are called to roll initiative. Exact order is not established by the recording.
+
+[[Veldrin]] continues attacking with Boofy's guidance, dealing **23**, **20** and **42 damage**, the final strike a critical hit. The creature dies, becoming visible as a spectral orc warrior before dissolving into mist. No corpse remains.
+
+[[BearCrest]] uses **[[Detect Magic]]** and identifies **strong [[Necromancy]]**, including an aura where the creature fell and a trail leading away. The source is not located. Jimminey performs loudly in an attempt to draw out other creatures, but no further active creatures are revealed in the immediate area.
+
+### The concealed entrance
+
+Meanwhile, the left-side group finds abandoned tents, some torn apart as if by claws. Collin remembers an entrance appearing when the travelers escaped, although he does not know the way back. [[Diane]] searches for a magical entrance and rolls **two natural 20s on a [[Perception]] check, totaling 35**. She finds a concealed **one-way magical door** through the inner wall and leads the group through it, keeping Collin close.
+
+The two groups communicate telepathically and reunite. Within the inner courtyard stands a large, once-esteemed manor with a prominent tower. A pale tiefling is visible through thick, rosy-colored glass, apparently moving its head to the music. Its identity cannot be determined from below.
+
+### The tower and the kitchen
+
+[[Veldrin]] uses his teleporting bow to reach the tower roof with an **attack roll of 27**, then crashes through the glass with a **[[Athletics]] check of 17**. Inside, he encounters a spectral, undead tiefling that reaches toward him. He returns to the party and reports that nothing happened upstairs. His companions do not immediately establish that anything is wrong.
+
+Inside the manor, [[BearCrest]] uses **[[Locate Creature]]** to seek [[Divari Quest]] after [[Weary]] describes her, sensing a direction below the building. [[Hisirdoux]] senses something magically significant, possibly a grimoire, somewhere in the manor. The party locates the route to the cellar through the kitchen pantry; the space seems warped into a dungeon.
+
+Food is scattered around the kitchen, much of it spoiled. [[Veldrin]] eats from a turkey despite the surroundings. [[Hisirdoux]] notices a shiny object on its wishbone and wins the contest to break it, acquiring a **[[Ring of Screech|gold-and-silver ring]]** inscribed in Elvish. The writing says that whoever wields it has the power of screech. Its stated ability is unlimited use of **[[Thaumaturgy]] solely to amplify the wearer's voice**. Hisirdoux puts on the ring.
+
+### The Quest family
+
+[[Diane]] casts **[[Light]]** on the ladder into the cellar. Below, the party finds cells fashioned from bones and other remains. Their occupants rustle about for improvised weapons as the adventurers approach. [[Weary]] recognizes his father, [[Ernon Quest]], who is preparing a makeshift shiv to defend himself. Ernon confirms that Weary's mother, [[Divari Quest]], is also there. Both are alive.
+
+Weary promises to free them and recount his travels. The cell cannot be manipulated with **[[Mold Earth]]**. [[Weary]] attempts to use **Twinned Spell** with **[[Vortex Warp]]** on both parents, but the magic fails to transport them and expends the spell resources. He does not trigger a Wild Magic surge. Examination reveals **[[Abjuration]]** magic on the floor and a greater protective effect. An attempted **4th-level [[Dispel Magic]]** fails with a roll of **16**. [[BearCrest]] attempts to pick the lock with a roll of **9**, suffering **26 necrotic damage**. He receives **17 healing** from a **2nd-level [[Cure Wounds]]**.
+
+The parents report that their captor is large, surrounded by distinct shadows, with yellowish eyes and a golden crown. They describe it as apparently undead and cannot provide its name. Weary reassures them that he will confront the threat and return. He also tells them that he has forgiven [[Warrick]] and asks them to trust him if they meet again. The parents remain imprisoned.
+
+### Fires, the wizard's library and regrouping
+
+Elsewhere in the manor, [[Jimminey]] lights small fires while searching cupboards and drawers, recovering an [[Inscribed Golden Necklace|inscribed golden necklace]] with Common inscriptions and **30 gp**. The fires do not spread normally. [[Hisirdoux]] investigates the tower library, finding a **3rd-level [[Spell Scroll]] of [[Fireball]]** and a [[Trembling Tome|tome that trembles when touched]], taking both. She identifies herself as an **Evocation Wizard**. The more significant magical presence she senses remains unlocated. [[Phoebe]] uses water to extinguish the fires, and the others persuade Jimminey to stop burning the manor.
+
+[[Diane]] and [[Weary]] leave Collin below with the parents for safety, instructing him to hide if he hears noises and not to touch the dangerous lock. The party regroups. [[Veldrin]] appears paler than usual; medical examination indicates something feels wrong, but he otherwise seems healthy. Diane gives him a **[[Goodberry]]**, restoring **4 hit points** and providing a day's nourishment.
+
+[[Hisirdoux]] finds that her new ring grows heavier as [[Jimminey]] approaches, but cannot establish why. Their interaction ends with Hisirdoux falling down the stairs and taking **9 bludgeoning damage**. The party comes together again and senses a greater presence toward the throne room.
+
+### The crown
+
+The adventurers enter the throne room, where a golden crown rests on a deteriorated, partially melted throne. As [[Jimminey]] moves to take the crown, black mist gathers and forms into a large wraith that swings at him. The session ends before the outcome of the attack or battle is established.
 
 ## ✧ Questions & Mysteries
 
-<!-- Add confirmed unanswered questions after reviewing session evidence; keep theories in separate notes. -->
+- [[The Disappearance of Weary's Family]] — why did the correspondence stop, and what happened to Ernon and Divari between their disappearance and imprisonment in the keep?
+- Who is the crowned undead captor, and what magic prevents the prisoners from escaping?
+- What is causing the keep's corruption, the disappearing townsfolk and the spectral orcs? Is there a connection to [[The Necrotic Spires]]?
+- What is the significance of the ring's reaction to Jimminey, and what magical presence remains in the library?
+
+> [!note]- Supplemental reconstruction context (OOC)
+> A20 confirms that the spectral tiefling successfully possessed Veldrin after a Charisma saving throw; he is incapacitated while the entity controls him. The rest of the party initially does not know this. Boofy rolls a natural 20 on an Intelligence check concerning the event, but what he communicates is not established. The exact state of the possession at the session's end remains for subsequent evidence. The comparison to the Necrotic Spires produces no reliable positive identification. The new NPC names use the original journal's spellings; the recording renders them phonetically. The original journal describes the child as injured and his family as dead; the recording gives an ambiguous account of the family's fate, so their deaths are not treated as independently verified. The initial reference to dismemberment is not treated literally because the child subsequently walks and holds hands. Supplemental player recollection identifies Warrick as the person Weary forgave and supports Hisirdoux retaining both library items. John Athen and Collin are the likely spellings, pending definitive confirmation. The player recalls the name Ring of Screech. Collin Moore is the later-confirmed working name; the initial introduction remains Collin.

@@ -3,13 +3,13 @@ type: Place
 date: 04-09-2026
 world: Astodan
 tags: []
-status: Other
+status: Active
 attitude: Helpful
-summary: "Keep earned through the Deck of Many Things, located in Tangambalanga; not yet secured."
+summary: Keep obtained through the Throne card, reclaimed by Weary after defeating its undead occupants and driving off Collin Moore.
 campaigns:
 - Sands of Desolation
 locationType: Manor/Castle
-statusAsOf: '[[Diamonds are a Girl''s Best Friend]]'
+statusAsOf: '[[Collin Fucks Me In-Game]]'
 parentLocation: '[[Tangambalanga]]'
 map: null
 location: null
@@ -65,7 +65,7 @@ image: null
 
 ## Description
 
-A keep earned by [[Weary]] through the Deck of Many Things, located in [[Tangambalanga]] in the northeastern [[Griffin Empire]]. Reports describe its sudden appearance, an expected new lord, and darkness, decay and plague nearby. Weary has not yet secured it, and its condition remains unknown.
+A keep earned by [[Weary]] through the Throne draw from the [[Deck of Many Things]], overlooking [[Tangambalanga]] in the northeastern [[Griffin Empire]]. It is not the original Quest family home. Formerly corrupted by necrotic magic and occupied by undead, it is reclaimed in Session 62. The immediate corruption recedes, but the artifacts retain unexplained magic.
 
 ## Notable Locations
 ```dataviewjs
@@ -89,6 +89,9 @@ if (children.length) {
 }
 ```
 
+- Outer wall and damaged portcullis; worker’s hut and ruined houses.
+- Inner courtyard and concealed one-way magical entrance.
+- Manor: tower library, kitchen/pantry, dungeon of bone cells and throne room. No individual map coordinates established.
 
 ## People & Organizations
 ```dataviewjs
@@ -666,6 +669,10 @@ if (results.length) {
 }
 ```
 
+- [[Weary]] — lord and owner.
+- [[Ernon Quest]] and [[Divari Quest]] — former prisoners.
+- [[Wraith King]] — defeated occupant.
+- [[Collin Moore]] — hostile intruder, departed.
 
 ## Campaign History & Knowledge
 
@@ -676,6 +683,12 @@ if (results.length) {
 
 - **[[All the Homies love Garth the Guild Guard]] (Session 58):** Garth says a keep appeared nearly overnight and a new lord was expected to rule the lands. Reports of darkness, decay and plague are not yet investigated. Weary has not secured the keep.
 
+- **[[What the hell happened at Tangambalanga]] (Session 60):** Explored the damaged outer buildings, one-way magical entrance, courtyard, manor tower, kitchen, library, bone-cell dungeon and throne room. Ernon and Divari are found imprisoned. Spectral orc defeated; crowned wraith manifests.
+
+- **[[Battle for Weary's Keep]] (Session 61):** [[Wraith King]] and spectral knights defeated; the crown, sword and skull recovered. Necrotic leakage persists.
+
+- **[[Collin Fucks Me In-Game]] (Session 62):** [[Collin Moore]] betrays the party; divine aid drives him away, the fissure closes and vegetation returns. Weary is resurrected, his parents freed, and Wiley confirms the keep is reclaimed. The party plans to stay several days.
+
 ## Additional Details
 
 > [!warning]- ✧ Out-of-Character Knowledge
@@ -683,4 +696,4 @@ if (results.length) {
 > Link the original OOC source note here when applicable.
 
 > [!warning]- ✧ Out-of-Character Knowledge
-> Mason confirms the location as Tangambalanga using later knowledge; the Session 49 account may reflect a misunderstanding or changing information. Retain Session 44 as the historical location evidence and do not treat the later clarification as an in-world revelation here. The condition of the keep remains unverified at this checkpoint.
+> Mason confirms the location as Tangambalanga using later knowledge; the Session 49 account may reflect a misunderstanding or changing information. Retain Session 44 as the historical location evidence and do not treat the later clarification as an in-world revelation here. The location is verified in Session 60 and the keep reclaimed in Session 62.

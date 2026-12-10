@@ -4,18 +4,33 @@ subtype: NPC
 date: 11-05-2026
 world: Astodan
 campaigns:
-  - Sands of Desolation
+- Sands of Desolation
 status: Alive
-statusAsOf: "[[The Gay Clicker]]"
+statusAsOf: '[[The Gay Clicker]]'
 attitude: Friendly
-location: "[[Foo Fighters|Foo Fighters]]"
-home: "[[Tangambalanga]]"
-origin: "[[Tangambalanga]]"
+location: '[[Foo Fighters|Foo Fighters]]'
+home: '[[Tangambalanga]]'
+origin: '[[Tangambalanga]]'
 affiliations: []
-relations: [{"person": "[[Weary]]", "type": "Older brother", "certainty": "Confirmed"}, {"person": "[[Wonder]]", "type": "Wife", "certainty": "Confirmed"}, {"person": "[[Narci]]", "type": "Mentor; prospective predecessor", "certainty": "Intended succession; Session 57"}]
+relations:
+- person: '[[Weary]]'
+  type: Older brother
+  certainty: Confirmed
+- person: '[[Wonder]]'
+  type: Wife
+  certainty: Confirmed
+- person: '[[Narci]]'
+  type: Mentor; prospective predecessor
+  certainty: Intended succession; Session 57
+- person: '[[Ernon Quest]]'
+  type: Father
+  certainty: Confirmed
+- person: '[[Divari Quest]]'
+  type: Mother
+  certainty: Confirmed
 aliases: []
-summary: "Weary's younger brother, repentant warlock and Narci's prospective successor."
-portrait:
+summary: Weary's younger brother, repentant warlock and Narci's prospective successor.
+portrait: null
 tags: []
 ---
 # Warrick
@@ -297,6 +312,8 @@ These events precede Sands of Desolation and are known from the player's retrosp
 - **[[Leaving the Battlefield]] (Session 27):** Reunited with his wife [[Wonder]] after the party escaped the Caldera. She had regained her body in the Sovereign's chamber. The details of their reunion are not recorded.
 
 - **[[The Gay Clicker]] (Session 57):** Ozzy finds Narci’s letter expressing intent to pass her mantle to him. He considers Narci his master and believes he can take responsibilities while remaining with Wonder. Transfer not established.
+
+- **[[Collin Fucks Me In-Game]] (Session 62):** Weary tells their parents that Warrick has changed with Narci’s guidance and asks them to trust him. The parents say fear of Warrick drove them into hiding; this is their account, not proof of his intentions. Warrick is not present.
 
 ## Additional Details
 

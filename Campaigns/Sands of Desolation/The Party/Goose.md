@@ -1,57 +1,69 @@
 ---
 type: Creature
-subtype: NPC
 date: 05-01-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Alive
 attitude: Friendly
 alignment: Unaligned
-aliases: []
 tags: []
-summary: Cute Racoon boi
-statusAsOf: null
-location: null
 home: null
-origin: null
 affiliations: []
 relations: []
-portrait: null
+subtype: PC
+summary: Raccoon-like potion seller introduced at Weary’s Keep.
+status: Active
+aliases:
+- Goose Wilder
+statusAsOf: '[[Collin Fucks Me In-Game]]'
+player: River
+race: null
+class: null
+subclass: null
+level: null
+startingLevel: null
+location: '[[Weary''s Keep]]'
+image: null
+party: Material Plane
 ---
 # Goose
 
-> [!fas-infobox|right] ✧ NPC Overview
-> ```dataviewjs
-> const portrait = dv.current().portrait;
-> if (portrait) {
->   const path = typeof portrait === "string"
->     ? portrait.replace(/^\[\[|\]\]$/g, "")
->     : portrait.path;
->   const file = app.metadataCache.getFirstLinkpathDest(path, dv.current().file.path);
->   if (file) {
->     const img = dv.el("img", "", {
->       attr: { src: app.vault.getResourcePath(file), alt: dv.current().file.name }
->     });
->     img.style.width = "100%";
->     img.style.maxHeight = "260px";
->     img.style.objectFit = "contain";
->   }
-> }
-> ```
-> *`=this.summary`*
+> [!fas-infobox] ✧ Party Member Overview
+> **Player:** `VIEW[{player}]`
 >
-> **Status:** `INPUT[inlineSelect(option(Unknown), option(Alive), option(Undead), option(Dead), option(Missing), option(Presumed Dead)):status]`
+> **Race:** `=this.race`
 >
-> **Status As Of:** `=this.statusAsOf`
+> **Class:** `$= (() => { function formatPartyClass(character) { const list = value => value == null ? [] : (Array.isArray(value) || dv.isArray(value)) ? Array.from(value) : [value]; const text = value => value == null ? "" : typeof value.markdown === "function" ? value.markdown() : String(value).trim(); const present = value => { const s = text(value); return s !== "" && s.toLowerCase() !== "null"; }; const knownSubclass = value => present(value) && text(value).toLowerCase() !== "unknown"; const classes = list(character.class); const subclasses = list(character.subclass); const classText = classes.filter(present).map(text).join("; "); const subclassText = subclasses.filter(knownSubclass).map(text).join("; "); if (!classText) return subclassText ? "Subclass: " + subclassText : "-"; if (!subclassText) return classText; if (classes.length === subclasses.length && classes.every(present)) { return classes.map((value, i) => text(value) + (knownSubclass(subclasses[i]) ? " (" + text(subclasses[i]) + ")" : "")).join("; "); } return classText + " (Subclasses: " + subclassText + ")"; } return formatPartyClass(dv.current()); })()`
 >
-> **Attitude**: `INPUT[inlineSelect(option(Unknown), option(Helpful), option(Friendly), option(Indifferent), option(Mixed), option(Unhelpful), option(Hostile)):attitude]`
+> **Level:** `VIEW[{level}]`
+>
+> **Party:** `=this.party`
+>
+> **Status:** `VIEW[{status}]`
+>
+> **Home:** `=this.home`
 >
 > **Last Known Location:** `=this.location`
->
-> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## Description
 
+
+
+
+Small raccoon-like individual found in a trash can. Exact playable race, class and subclass unknown.
+
+## Background & History
+
+
+
+
+Says he was hungry and followed the smell of trash.
+
+## Personality & Motivations
+
+
+
+
+Collects trash and offers potions for sale.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -145,9 +157,6 @@ if (incoming.length) {
     );
 }
 ```
-
-
-## Related Quests
 ```dataviewjs
 const current = dv.current();
 
@@ -188,7 +197,7 @@ const results = [];
 for (const quest of quests) {
     const roles = [];
 
-    // Check whether this NPC is the quest giver.
+    // Check whether this Character is the quest giver.
     const giver = resolveFile(
         quest.questGiver,
         quest.file.path
@@ -219,6 +228,8 @@ for (const quest of quests) {
 }
 
 if (results.length) {
+    dv.header(2, "Related Quests");
+
     results.sort((a, b) =>
         String(a.campaign).localeCompare(String(b.campaign)) ||
         a.quest.path.localeCompare(b.quest.path)
@@ -285,8 +296,12 @@ if (mysteries.length) {
 ## Campaign History & Knowledge
 
 
+
+
+- **[[Collin Fucks Me In-Game]] (Session 62):** Introduces himself as Goose Wilder during Weary’s resurrection. The group invites him to travel with them; his definitive acceptance is not recorded.
+
 ## Additional Details
 
+### Unique Abilities
 
-> [!warning]- ✧ Out-of-Character Knowledge
-> *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
+### Inventory

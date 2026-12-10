@@ -11,9 +11,9 @@ subclass: '[[Wild Magic - Revised]]'
 level: 16
 startingLevel: 9
 status: Active
-statusAsOf: '[[Diamonds are a Girl''s Best Friend]]'
+statusAsOf: '[[Collin Fucks Me In-Game]]'
 home: '[[Tangambalanga]]'
-location: '[[Crownsburrow]]'
+location: '[[Weary''s Keep]]'
 affiliations: []
 relations:
 - person: '[[Ernon Quest]]'
@@ -40,10 +40,13 @@ relations:
 - person: '[[Buster]]'
   type: Has imp companion
   certainty: Confirmed by player review (Session 31)
+- person: '[[Blinky]]'
+  type: Has blink dog companion
+  certainty: Confirmed
 aliases:
 - Weary Quest
 - Weary Consistently Chaotic Oddball Quest
-summary: Tiefling Wild Magic sorcerer from Tangambalanga, husband of Diane; scarred by a soul-consuming sword containing Havoc.
+summary: Tiefling Wild Magic sorcerer, husband of Diane and Lord Quest of Tangambalanga; reunited with his parents and reclaimed his keep.
 image: '[[z_Assets/Sands of Desolation/Weary Quest.jpg]]'
 tags: []
 party: Material Plane
@@ -435,6 +438,12 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 
 - **[[Diamonds are a Girl's Best Friend]] (Session 59):** Receives a gallon of unrefined beholder fluid; no change to Bloodwell Vial occurs.
 
+- **[[What the hell happened at Tangambalanga]] (Session 60):** Recognized as Lord Quest in Tangambalanga; finds Ernon and Divari alive but magically imprisoned, and tells them he has forgiven Warrick.
+
+- **[[Battle for Weary's Keep]] (Session 61):** Acquires [[Blinky]] and the [[Gold-and-Silver Crown]]. Magically ages **30 years** (approximately 27 to 57) and loses **4 Constitution** during the fight.
+
+- **[[Collin Fucks Me In-Game]] (Session 62):** Petrified by Wild Magic and killed when possessed Jimminey shatters his body. Diane restores him with [[True Resurrection]], reversing the magical aging and Constitution reduction (player confirmation). Their soul-merging condition ends. Reclaims the keep and frees his parents; gives Ernon a sending stone.
+
 ## Additional Details
 
 [[Aceso Aid]] — Weary and Diane's shared caravan, drawn in and described by the original character notes (p. 9). The player tentatively dates receiving it to after their marriage.
@@ -454,3 +463,6 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 
 - **Boots of Elvenkind** (probable, S58).
 - **One gallon** of unrefined beholder fluid (S59); see [[Beholder Piss]].
+
+- [[Gold-and-Silver Crown]] — recovered Session 61; retains necrotic magic in Session 62.
+- Sending stone — one given to [[Ernon Quest]] in Session 62.

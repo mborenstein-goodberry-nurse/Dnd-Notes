@@ -13,14 +13,14 @@ aliases:
 tags: []
 attitude: Friendly
 alignment: Lawful Good
-statusAsOf: '[[All the Homies love Garth the Guild Guard]]'
+statusAsOf: '[[What the hell happened at Tangambalanga]]'
 player: Zach
 race: Awakened bear
 class: null
 subclass: null
 level: 16
 home: null
-location: '[[Bloomsburrow]]'
+location: '[[Weary''s Keep]]'
 affiliations: []
 relations: []
 image: null
@@ -303,6 +303,8 @@ if (mysteries.length) {
 - **[[All the Homies love Garth the Guild Guard]] (Session 58):** Travels with the Material Plane party to the Griffin Empire and stops in Bloomsburrow.
 
 - **[[All the Homies love Garth the Guild Guard]] (Session 58):** Receives an axe formerly belonging to Owlbear via Thornwick; uses its scent to track Evil Noisy Owlbear toward the Dwarven Forge. Exact axe identity unknown.
+
+- **[[What the hell happened at Tangambalanga]] (Session 60):** Repairs John Athen’s armor, investigates necromancy, locates Divari and attempts to pick the dungeon lock. Calls himself bearfolk in A20, conflicting with the existing awakened bear description; race/class remain unresolved.
 
 ## Additional Details
 

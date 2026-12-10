@@ -10,14 +10,14 @@ aliases: []
 tags: []
 attitude: Indifferent
 alignment: Chaotic Neutral
-statusAsOf: '[[The Gay Clicker]]'
+statusAsOf: '[[Battle for Weary''s Keep]]'
 player: Vanessa
 race: Goliath
 class: '[[Wizard]]'
-subclass: null
+subclass: '[[School of Evocation]]'
 level: 16
 home: null
-location: '[[Gaia''s Cradle]]'
+location: '[[Weary''s Keep]]'
 affiliations: []
 relations: []
 image: null
@@ -295,9 +295,17 @@ if (mysteries.length) {
 
 - **[[The Gay Clicker]] (Session 57):** Assigned to the Material Plane party at the formal split; all characters advance to **level 16**.
 
+- **[[What the hell happened at Tangambalanga]] (Session 60):** Identifies herself as an Evocation Wizard. Finds the [[Ring of Screech]], a 3rd-level [[Spell Scroll]] of [[Fireball]], and a [[Trembling Tome]]; retains all three.
+
+- **[[Battle for Weary's Keep]] (Session 61):** Retrieves the [[Green-Glowing Longsword]] and [[Cursed Skull]]. Suffers temporary ability-score reductions. The skull is cursed; its associated entity is in the manor, but damaging the skull will not harm it.
+
 ## Additional Details
 
 
 ### Unique Abilities
 
 ### Inventory
+
+- [[Ring of Screech]]; **3rd-level [[Spell Scroll]] of [[Fireball]]**; [[Trembling Tome]] (Session 60).
+
+- [[Green-Glowing Longsword]] (Session 61); [[Cursed Skull]] retrieved, final custody unconfirmed in Session 62.

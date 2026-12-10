@@ -11,14 +11,14 @@ aliases:
 tags: []
 attitude: Unhelpful
 alignment: Chaotic Neutral
-statusAsOf: '[[All the Homies love Garth the Guild Guard]]'
+statusAsOf: '[[Collin Fucks Me In-Game]]'
 player: Daniel
 race: Thri-Keen
 class: '[[Bard]]'
-subclass: null
+subclass: '[[College of Lore]]'
 level: 16
 home: null
-location: '[[Bloomsburrow]]'
+location: '[[Weary''s Keep]]'
 affiliations: []
 relations: []
 image: null
@@ -302,9 +302,17 @@ if (mysteries.length) {
 
 - **[[All the Homies love Garth the Guild Guard]] (Session 58):** Performs telepathically at [[Bloomsburrow|Critterer Crawlies]] and earns **30 gp**; hears reports about Tangambalanga.
 
+- **[[What the hell happened at Tangambalanga]] (Session 60):** Finds an [[Inscribed Golden Necklace]] and **30 gp**; Hisirdoux’s ring grows heavier when he approaches.
+
+- **[[Battle for Weary's Keep]] (Session 61):** Knocked unconscious at the start of combat with the Wraith King.
+
+- **[[Collin Fucks Me In-Game]] (Session 62):** Possessed by a ghost, attacks allies and kills petrified Weary with Shatter. Possession ends; he apologizes after the resurrection. Uses Cutting Words, supporting College of Lore.
+
 ## Additional Details
 
 
 ### Unique Abilities
 
 ### Inventory
+
+- [[Inscribed Golden Necklace]] — retained through Session 62; properties unknown.

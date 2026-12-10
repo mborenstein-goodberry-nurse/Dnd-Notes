@@ -6,7 +6,7 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Unknown
-statusAsOf: '[[All the Homies love Garth the Guild Guard]]'
+statusAsOf: '[[Collin Fucks Me In-Game]]'
 attitude: Unknown
 location: null
 home: null
@@ -14,7 +14,7 @@ origin: null
 affiliations: []
 relations: []
 aliases: []
-summary: "Divine patron associated with Phoebe's amulet and Alathrax's trident."
+summary: Divine patron associated with Phoebe's amulet and Alathrax's trident.
 portrait: null
 tags: []
 ---
@@ -286,5 +286,7 @@ if (mysteries.length) {
 
 
 - **[[All the Homies love Garth the Guild Guard]] (Session 58):** Phoebe credits this deity with protecting her from a fungal condition. Isabelle senses the same divine presence in both items; it seems neither benevolent nor malevolent at that moment. The deity’s identity and nature are not established as shared party knowledge.
+
+- **[[Collin Fucks Me In-Game]] (Session 62):** Phoebe receives assurance that help is coming. A massive tentacled entity intervenes, causing Collin to retreat. Table attribution is to Phoebe’s deity; the player tentatively recalls the god himself, but exact manifestation remains uncertain.
 
 ## Additional Details

@@ -31,6 +31,8 @@ Both groups begin at **level 16** in [[The Gay Clicker]]. Names are descriptive,
 
 [[Alathrax]] accompanies this group as an NPC until Session 59; not a PC. No Shadowfell departure is confirmed at this checkpoint.
 
+**Session 62:** [[Goose|Goose Wilder]] is introduced as River’s PC and provisionally assigned to the Material Plane group; the invitation to travel is recorded, but acceptance and level are not established. Founding rosters above remain unchanged.
+
 ## Current party assignments
 
 ```dataviewjs

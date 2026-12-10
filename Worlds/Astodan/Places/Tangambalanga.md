@@ -3,13 +3,13 @@ type: Place
 date: 04-03-2026
 world: Astodan
 tags: []
-status: "Unknown"
+status: Active
 attitude: Helpful
-summary: "Weary's hometown in the Griffin Empire; reports of darkness and the disappearance of the Quest estate."
+summary: Weary’s hometown in the Griffin Empire; devastated by necrotic corruption, with recovery beginning after the keep is reclaimed.
 campaigns:
 - Sands of Desolation
 locationType: Large Town
-statusAsOf: '[[Diamonds are a Girl''s Best Friend]]'
+statusAsOf: '[[Collin Fucks Me In-Game]]'
 parentLocation: '[[Griffin Empire]]'
 map: null
 location: null
@@ -65,7 +65,7 @@ image: null
 
 ## Description
 
-A town in the [[Griffin Empire]], hometown of [[Weary]] and his metalworking family, [[Ernon Quest]], [[Divari Quest]] and [[Warrick]]. The family home was the site of the Wild Magic accident that injured Warrick. The family's disappearance remains unresolved. [[Weary's Keep]] is located here; recent accounts describe the disappearance of the Quest estate and darkness, decay, death and plague in the vicinity. These reports have not yet been investigated in person.
+A town in the [[Griffin Empire]], hometown of [[Weary]] and his metalworking family. [[Weary's Keep]] overlooks the settlement; residents recognize Weary as Lord Quest. The town has suffered starvation, decay and disappearances. The immediate corruption around the keep recedes in Session 62; complete recovery of the town and missing residents is not established.
 
 ## Notable Locations
 ```dataviewjs
@@ -89,6 +89,7 @@ if (children.length) {
 }
 ```
 
+- [[Weary's Keep]]
 
 ## People & Organizations
 ```dataviewjs
@@ -666,6 +667,9 @@ if (results.length) {
 }
 ```
 
+- [[John Athen]] — local guard.
+- [[Weary]] — recognized lord.
+- [[Ernon Quest]] and [[Divari Quest]] — found and freed in the keep.
 
 ## Campaign History & Knowledge
 
@@ -677,11 +681,15 @@ if (results.length) {
 - **[[All the Homies love Garth the Guild Guard]] (Session 58):** Garth and the tavern barkeep report disappearance of the Quest estate and darkness around the newly appeared keep.
 - **[[Diamonds are a Girl's Best Friend]] (Session 59):** Zorth reports decay, death, plague and a new feudal lord. These are reports, not direct observation.
 
+- **[[What the hell happened at Tangambalanga]] (Session 60):** Residents form a militia; [[John Athen]] recognizes Weary as Lord Quest and reports starvation, disappearances and monsters emerging from the keep.
+
+- **[[Collin Fucks Me In-Game]] (Session 62):** Vegetation begins returning around the keep after Collin retreats; the blue campfire signals victory to residents. Wider recovery remains unverified.
+
 ## Additional Details
 
 
 
-The legacy status was “Restored”; no restoration is established at the Session 59 checkpoint. The current condition is Unknown.
+The legacy status was “Restored”. The settlement remains active; recovery has begun but full restoration is not established.
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > Keep player-only information separate from what the party knows.

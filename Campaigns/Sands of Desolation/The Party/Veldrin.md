@@ -11,22 +11,24 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Lawful Good
-statusAsOf: '[[All the Homies love Garth the Guild Guard]]'
+statusAsOf: '[[Battle for Weary''s Keep]]'
 player: Dalton
 race: '[[Elf]]'
 class:
 - '[[Fighter]]'
 - '[[Cleric]]'
-subclass: null
+subclass:
+- '[[Champion]]'
+- null
 level: 16
 home: null
-location: '[[Bloomsburrow]]'
+location: '[[Weary''s Keep]]'
 affiliations: []
 relations:
 - person: '[[Boofy]]'
   type: Companion
   certainty: Confirmed
-image: "[[z_Assets/Sands of Desolation/Veldrin.jpg]]"
+image: '[[z_Assets/Sands of Desolation/Veldrin.jpg]]'
 party: Material Plane
 startingLevel: 16
 ---
@@ -309,6 +311,10 @@ if (mysteries.length) {
 - **[[All the Homies love Garth the Guild Guard]] (Session 58):** Travels with the Material Plane party to the Griffin Empire and stops in Bloomsburrow.
 
 - **[[All the Homies love Garth the Guild Guard]] (Session 58):** Introduces [[Boofy]], who attempts to heal Diane’s scars and later helps her descend safely after Reverse Gravity.
+
+- **[[What the hell happened at Tangambalanga]] (Session 60):** Explores the tower and is possessed by a spectral tiefling; initial party awareness uncertain.
+
+- **[[Battle for Weary's Keep]] (Session 61):** Freed from possession; kills the possessing ghost and Wraith King. Remarkable Athlete supports Champion Fighter.
 
 ## Additional Details
 

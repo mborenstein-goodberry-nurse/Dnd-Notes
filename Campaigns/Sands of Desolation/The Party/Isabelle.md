@@ -6,14 +6,18 @@ campaign: Sands of Desolation
 world: Astodan
 player: Ben
 race: '[[Human]]'
-class: '[[Druid]]'
-subclass: null
+class:
+- '[[Druid]]'
+- '[[Cleric]]'
+subclass:
+- '[[Circle of Wildfire]]'
+- '[[Peace Domain]]'
 level: 16
 startingLevel: 11
 status: Active
-statusAsOf: '[[All the Homies love Garth the Guild Guard]]'
+statusAsOf: '[[Collin Fucks Me In-Game]]'
 home: null
-location: '[[Bloomsburrow]]'
+location: '[[Weary''s Keep]]'
 affiliations:
 - organization: '[[House Veldrama]]'
   status: Unknown
@@ -365,6 +369,8 @@ if (mysteries.length) {
 - **[[All the Homies love Garth the Guild Guard]] (Session 58):** Travels with the Material Plane party to the Griffin Empire and stops in Bloomsburrow.
 
 - **[[All the Homies love Garth the Guild Guard]] (Session 58):** A **Natural 1** Religion check leads to sensing the amulet; a subsequent **Religion check of 29** identifies the power as neither benevolent nor malevolent at that moment.
+
+- **[[Collin Fucks Me In-Game]] (Session 62):** Her fiery companion and Emboldening Bond support Wildfire Druid / Peace Cleric (player agrees). Her bird is killed during Collin’s confrontation; likely plants the bean that creates a blue campfire.
 
 ## Additional Details
 

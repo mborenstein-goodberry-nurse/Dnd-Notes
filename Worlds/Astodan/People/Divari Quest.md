@@ -5,10 +5,10 @@ date: 11-05-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Unknown
-statusAsOf: null
-attitude: Unknown
-location: Unknown
+status: Alive
+statusAsOf: '[[Collin Fucks Me In-Game]]'
+attitude: Friendly
+location: '[[Weary''s Keep]]'
 home: '[[Tangambalanga]]'
 origin: null
 affiliations: []
@@ -19,12 +19,14 @@ relations:
 - person: '[[Ernon Quest]]'
   type: Husband
   certainty: Confirmed
+- person: '[[Warrick]]'
+  type: Son
+  certainty: Confirmed
 aliases: []
-summary: Weary's mother; missing when Sands of Desolation begins.
+summary: Weary's mother; found alive and freed from Weary's Keep.
 portrait: null
 tags: []
 ---
-
 # Divari Quest
 
 > [!fas-infobox|right] ✧ NPC Overview
@@ -297,6 +299,10 @@ if (mysteries.length) {
 Weary remained in correspondence with his parents after fleeing home. During the year before Sands of Desolation, their letters stopped, and Weary and [[Diane]] could not find the family on returning to [[Tangambalanga]]. The cause of the disappearance was unknown at the opening of the campaign.
 
 See [[The Disappearance of Weary's Family]].
+
+- **[[What the hell happened at Tangambalanga]] (Session 60):** Found alive in the bone-cell dungeon beneath the manor with [[Ernon Quest]]. Protective abjuration prevents escape; Weary promises to return and urges them to trust Warrick.
+
+- **[[Collin Fucks Me In-Game]] (Session 62):** Freed after the corruption subsides. Ernon explains that they feared Warrick, hid in the mountains, then descended after hearing of newly available land; a wraith imprisoned them. The captor rarely spoke and did not harm them. Ernon receives a sending stone from Weary for future contact.
 
 ## Additional Details
 

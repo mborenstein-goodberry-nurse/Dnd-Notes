@@ -11,14 +11,14 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Chaotic Neutral
-statusAsOf: '[[Diamonds are a Girl''s Best Friend]]'
+statusAsOf: '[[Collin Fucks Me In-Game]]'
 player: Emily
 race: '[[Sea Elf]]'
 class: '[[Monk]]'
 subclass: '[[Way of Mercy]]'
 level: 16
 home: null
-location: '[[Crownsburrow]]'
+location: '[[Weary''s Keep]]'
 affiliations: []
 relations:
 - person: '[[Leshy]]'
@@ -315,6 +315,8 @@ if (mysteries.length) {
 - **[[All the Homies love Garth the Guild Guard]] (Session 58):** Introduces [[Leshy]]. Isabelle senses divine power in her amulet and Alathrax’s trident; Phoebe clarifies her god was not involved in killing the genie.
 
 - **[[Diamonds are a Girl's Best Friend]] (Session 59):** Seeks release for souls trapped in gems. Zorth recognizes her amulet and refuses a tattoo; she accepts a Ring of Free Action and refined beholder pint. The patron’s private responses are not necessarily shared knowledge.
+
+- **[[Collin Fucks Me In-Game]] (Session 62):** Revives fallen allies and removes Diane’s stunned condition. Reports that divine aid is coming; a tentacled entity intervenes and Collin retreats. Attribution to her deity is supported, exact identity uncertain.
 
 ## Additional Details
 

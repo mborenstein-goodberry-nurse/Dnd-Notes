@@ -15,9 +15,9 @@ subclass:
 level: 16
 startingLevel: 9
 status: Active
-statusAsOf: '[[Diamonds are a Girl''s Best Friend]]'
+statusAsOf: '[[Collin Fucks Me In-Game]]'
 home: '[[Helm]]'
-location: '[[Crownsburrow]]'
+location: '[[Weary''s Keep]]'
 affiliations: []
 relations:
 - person: '[[Weary]]'
@@ -427,6 +427,8 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 
 - **[[Diamonds are a Girl's Best Friend]] (Session 59):** Purchases an Abjuration Revival Diamond for **600 gp** (six gems) and Molten Bronze Skin for **250 gp**; receives a refined beholder pint and unidentified blue potion. Breastplate form tentative.
 
+- **[[Collin Fucks Me In-Game]] (Session 62):** Defends the group during Collin’s attack, then consumes her Scroll of [[True Resurrection]] to restore Weary. Their soul-merging condition ends; she remains wary of Jimminey following his possessed attack.
+
 ## Additional Details
 
 > [!warning]- ✧ Out-of-Character Knowledge
@@ -441,3 +443,5 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 - **Robe of Useful Items** (confirmed S59); ten additional patches remain attached: two rowboats, silver coffer, iron door, two bags of 100 gp, random spell scroll, window, pit, portable ram. Gem patch spent; three diamonds and one other gem remain.
 - [[Abjuration Revival Diamond]] and [[Molten Bronze Skin]] (breastplate tentative).
 - **One pint** of [[Beholder Piss]] and [[Zorth's Unidentified Blue Potion]].
+
+- Scroll of [[True Resurrection]] — consumed restoring [[Weary]] in Session 62; no longer available.
