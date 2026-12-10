@@ -51,6 +51,7 @@ party: Material Plane
 > > > > - Hisirdoux: [[Green-Glowing Longsword]], [[Cursed Skull]]
 > > > > - Weary: [[Gold-and-Silver Crown]], [[Blinky|blink dog companion]]
 > > > > - Weary: [[Moonbeam]] identified in his [[Ring of Spell Storing]]
+> > >
 > >
 > > > [!todo|red no-title no-icon]
 > > > ### Conditions
@@ -59,6 +60,7 @@ party: Material Plane
 > > > - Several party members suffer reduced maximum hit points
 > > > - Veldrin freed from possession
 > > > - Wraith King defeated; source of necrotic leak unresolved
+> >
 >
 > > [!tip|session-scenes]- Detailed scene overview (expand)
 > > **The throne room**
@@ -160,11 +162,11 @@ The battle ends, but the source of the necrotic leak has not been found. The gro
 
 ## ✧ Questions & Mysteries
 
-- What is the source of the necrotic leak in [[Weary's Keep]], and is it connected to [[The Necrotic Spires]]?
+- [[The Corruption of Weary's Keep]] — what is the source of the necrotic leak in [[Weary's Keep]], and is it connected to [[The Necrotic Spires]]?
 - Who was the Wraith King, and whom did the possessing ghost serve?
-- What are the properties and relationships of the crown, longsword, skull, necklace and [[Ring of Screech]]? What caused the ability-score reductions?
+- [[The Artifacts of Weary's Keep]] — what are the properties and relationships of the crown, longsword, skull, necklace and [[Ring of Screech]]? What caused the ability-score reductions?
 - Can Weary's magical aging and the party's other reductions be reversed?
-- How can the party free Ernon and Divari Quest from their cell? See [[Find Weary's Family]] and [[The Disappearance of Weary's Family]].
+- How can the party free Ernon and Divari Quest from their cell? See [[Reclaim Weary's Keep]] and [[The Disappearance of Weary's Family]].
 
 > [!note]- Supplemental player clarification (OOC)
 > Weary’s blink dog was named Blinky (player recollection; exact naming scene unknown). Isabelle’s Wildfire Druid / Peace Cleric and Veldrin’s Champion Fighter are supported. Veldrin’s recalled Nature Domain conflicts with the War Priest discussion; subclass remains unresolved. The flanking advantage was an isolated ruling, not a standing campaign rule.

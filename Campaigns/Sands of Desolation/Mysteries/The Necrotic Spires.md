@@ -4,7 +4,9 @@ date: 11-05-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: "What caused the Necrotic Spires to appear, whose soul was used, and how do they anchor the Shadowfell to the Material Plane? What governs their operation, extent, reversibility and relationship to earlier historical events?"
+summary: What caused the Necrotic Spires to appear, whose soul was used, and how do they anchor the Shadowfell to the Material
+  Plane? What governs their operation, extent, reversibility and historical relationships, and is the corruption at Weary’s
+  Keep connected?
 people:
 - '[[Warrick]]'
 - '[[Wonder]]'
@@ -15,8 +17,10 @@ places:
 - '[[Resurgence]]'
 - '[[The Wastes]]'
 - '[[The Bauble]]'
+- '[[Tangambalanga]]'
+- '[[Weary''s Keep]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]'
-lastSeen: '[[All the Homies love Garth the Guild Guard]]'
+lastSeen: '[[Collin Fucks Me In-Game]]'
 tags: []
 ---
 # [[The Necrotic Spires]]
@@ -52,6 +56,10 @@ tags: []
 - **[[Lore Galore]] (Session 52):** The party sees a spire infecting the mountainside within [[The Bauble]]. Narci says the spires appeared roughly a year earlier and that [[Warrick]] admitted raising them while attempting to summon an army of demons against the party. She describes him as repentant. Weary recalls witnessing the ritual. Narci suggests the sickness is caused by something attempting to ascend to [[Vigor]]’s power. These are her explanations; the entity, full ritual mechanism, soul involved, relationship to older Wastes, and reversibility remain unresolved. The spires are distinct from the ancient war’s devastation.
 
 - **[[All the Homies love Garth the Guild Guard]]:** S57: after the orb theft, the spires glow and the planes begin merging. S58: necrotic energy anchors the Shadowfell to the Material Plane; the Wastes expand beneath perpetual darkness. Earlier campaign sightings suggest wider reach (player recollection; not necessarily shared character knowledge). Control, ritual mechanism, geographical reach and reversibility remain investigative questions. The actionable objective of severing the connection belongs to [[Sever the Planar Connection]], not this mystery.
+
+- **[[What the hell happened at Tangambalanga]] (Session 60):** The party compares Tangambalanga's decay and the keep's necromantic energy with the spires. No reliable connection is identified.
+- **[[Battle for Weary's Keep]] (Session 61):** Defeating the Wraith King does not establish the source of the local necrotic leak.
+- **[[Collin Fucks Me In-Game]] (Session 62):** The immediate surroundings of the keep begin recovering after Collin retreats and divine aid intervenes, but the crown still radiates necrotic magic. No spire is identified as the cause, and no change to the global planar connection is established. The local investigation is tracked in [[The Corruption of Weary's Keep]]; the spire mystery remains Partially Answered.
 
 ## Discoveries
 

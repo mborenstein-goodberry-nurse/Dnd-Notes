@@ -3,8 +3,8 @@ type: Mystery
 date: 11-05-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Partially Answered
-summary: "What happened to Weary's family and the Quest estate after their correspondence stopped, and how do the reports of darkness and the newly appeared keep relate?"
+status: Resolved
+summary: What happened to Ernon and Divari Quest, and why did contact with Weary cease?
 people:
 - '[[Weary]]'
 - '[[Diane]]'
@@ -15,8 +15,9 @@ people:
 organizations: []
 places:
 - '[[Tangambalanga]]'
+- '[[Weary''s Keep]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]'
-lastSeen: '[[Diamonds are a Girl''s Best Friend]]'
+lastSeen: '[[Collin Fucks Me In-Game]]'
 tags: []
 ---
 # [[The Disappearance of Weary's Family]]
@@ -45,9 +46,14 @@ tags: []
 
 
 
-- **Scope:** The knowledge question remains unresolved; the ongoing personal objective is tracked in [[Find Weary's Family]].
+- **Scope:** The knowledge question was distinct from the personal objective tracked in [[Find Weary's Family]].
 
 - **[[Diamonds are a Girl's Best Friend]]:** Garth reports disappearance of the Quest family and a newly appeared keep; the Bloomsburrow barkeep and Zorth report darkness, decay, death and plague. Family whereabouts remain unknown.
+
+- **[[What the hell happened at Tangambalanga]] (Session 60):** Weary finds Ernon and Divari alive, imprisoned in a bone-cell dungeon beneath the keep. Their attempts to escape are obstructed by powerful magic. They describe a crowned undead captor. Weary asks them to trust Warrick, whom he has forgiven.
+- **[[Battle for Weary's Keep]] (Session 61):** The Wraith King is defeated, but their rescue is not yet established.
+- **[[Collin Fucks Me In-Game]] (Session 62):** Both parents are freed. Ernon explains that they feared Warrick was coming after them and hid in the mountains. They descended after hearing about newly available land and were captured by what Ernon believes was a wraith. He reports that they had no sending stone, explaining the failure of Weary's earlier magical contact attempts. Weary gives him a stone for future communication. This is Ernon's testimony, not independent proof that Warrick intended harm. The precise logistics of the stopped letters are not separately established.
+- **Resolution:** The central disappearance question is answered: the parents hid out of fear, were captured while investigating the land, and have been found and freed. The keep's origins, corruption, and fate of other missing residents are distinct questions tracked in [[The Corruption of Weary's Keep]]. Wonder's disappearance is not resolved by this reunion.
 
 ## Discoveries
 
@@ -189,8 +195,6 @@ if (!hasAssociations) {
 
 - [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] — historical setup supplied by the player.
 
-**Reconstruction status:** Open at the start of Session 1. Its later resolution, if any, will be recorded when the relevant session has been processed.
-
-> [!warning]- ✧ Out-of-Character / Future Knowledge
-> The player has indicated that some historical questions receive answers later in the campaign. No future revelation has been added to this pre-Session-1 mystery record.
-- [[Travel & Lore for Weary]] — brothers reunite and compare what they know; disappearance remains unresolved.
+- [[Travel & Lore for Weary]] — brothers reunite and compare what they know; the disappearance was unresolved at that time.
+- [[The Corruption of Weary's Keep]] — remaining questions about the estate and local corruption.
+- [[Reclaim Weary's Keep]] — rescue and reclamation completed in Session 62.

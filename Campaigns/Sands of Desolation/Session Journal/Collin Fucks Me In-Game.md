@@ -51,12 +51,14 @@ party: Material Plane
 > > > > ### Gains
 > > > > - No new confirmed lasting treasure
 > > >
+> >
 > > > [!todo|red no-title no-icon]
 > > > ### Conditions
 > > > - Weary killed and restored to life; soul merging with Diane ended; magical aging and Constitution loss reversed
 > > > - Diane consumes her Scroll of [[True Resurrection]]
 > > > - Jimminey freed from possession
 > > > - Weary's Keep reclaimed; Ernon and Divari freed
+> >
 >
 > > [!tip|session-scenes]- Detailed scene overview (expand)
 > > **The betrayer**
@@ -164,10 +166,10 @@ The keep has been successfully reclaimed, and the party intends to spend several
 
 ## ✧ Questions & Mysteries
 
-- Who sent Collin, what is his true nature, and why was the party targeted?
-- What connects the ring, crown, sword, necklace and cursed skull, and why does the crown retain necrotic energy after the keep recovers?
-- [[The Necrotic Spires]]: Is the keep's corruption connected to the spires, or is it a separate phenomenon?
-- [[The Disappearance of Weary's Family]]: The parents' whereabouts and the immediate circumstances of their disappearance are now explained; how the newly appeared keep and the original estate relate remains unclear.
+- [[Collin Moore's Allegiance]] — who sent Collin, what is his true nature, and why was the party targeted?
+- [[The Artifacts of Weary's Keep]] — what connects the ring, crown, sword, necklace and cursed skull, and why does the crown retain necrotic energy after the keep recovers?
+- [[The Necrotic Spires]]: Is [[The Corruption of Weary's Keep|the keep's corruption]] connected to the spires, or is it a separate phenomenon?
+- [[The Disappearance of Weary's Family]]: The parents' whereabouts and immediate circumstances of their disappearance are now explained. [[Reclaim Weary's Keep]] is complete; questions about the estate remain in [[The Corruption of Weary's Keep]].
 
 > [!note]- Reconstruction provenance (OOC)
-> Sources: legacy Session 68 journal and recordings A22 (01:13:07.900) and A23 (01:39:36.360), both explicitly labeled Session 68. A23 continues the same encounter and covers the resurrection, Goose's introduction and family reunion. The legacy title and date are preserved. A22's final initiative name is noisy; turn evidence supports Jimminey. The exact surge roll for petrification is inconsistent (4/5 discussion), so no exact result is claimed. Collin's longer name, apparent reference to Tobias the Silver, other soul identity, Goose's character details, skull custody, and bean planter remain open. No later-session material used.
+> Sources: legacy Session 68 journal and recordings A22 (01:13:07.900) and A23 (01:39:36.360), both explicitly labeled Session 68. A23 continues the same encounter and covers the resurrection, Goose's introduction and family reunion. The legacy title and date are preserved. A22's final initiative name is noisy; turn evidence supports Jimminey. The exact surge roll for petrification is inconsistent (4/5 discussion), so no exact result is claimed. Player review supports Collin Moore as the working name, confirms that the separated souls were Diane and Weary's, and identifies Goose as raccoonfolk. Goose's class, subclass and formal party acceptance, the skull's final custody, and the precise bean planter remain unconfirmed; Isabelle is the likely planter. The apparent Tobias the Silver reference remains unverified and is a low-value transcription gap. No later-session material used.

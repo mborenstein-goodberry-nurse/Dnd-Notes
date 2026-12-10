@@ -53,7 +53,8 @@ party: Material Plane
 > > > > [!todo|purple no-title no-icon]
 > > > > ### Gains
 > > > > - Hisirdoux: [[Ring of Screech]], **3rd-level [[Spell Scroll]] of [[Fireball]]**, [[Trembling Tome|unidentified tome]]
-> > > > - Jimminey: golden necklace and **30 gp**
+> > > > - Jimminey: [[Inscribed Golden Necklace|golden necklace]] and **30 gp**
+> > >
 > >
 > > > [!todo|red no-title no-icon]
 > > > ### Conditions
@@ -157,9 +158,9 @@ The adventurers enter the throne room, where a golden crown rests on a deteriora
 ## ✧ Questions & Mysteries
 
 - [[The Disappearance of Weary's Family]] — why did the correspondence stop, and what happened to Ernon and Divari between their disappearance and imprisonment in the keep?
-- Who is the crowned undead captor, and what magic prevents the prisoners from escaping?
-- What is causing the keep's corruption, the disappearing townsfolk and the spectral orcs? Is there a connection to [[The Necrotic Spires]]?
-- What is the significance of the ring's reaction to Jimminey, and what magical presence remains in the library?
+- Who is the crowned undead captor, and what magic prevents the prisoners from escaping? See [[Reclaim Weary's Keep]] and [[The Corruption of Weary's Keep]].
+- [[The Corruption of Weary's Keep]] — what is causing the keep's corruption, the disappearing townsfolk and the spectral orcs? Is there a connection to [[The Necrotic Spires]]?
+- [[The Artifacts of Weary's Keep]] — what is the significance of the ring's reaction to Jimminey, and what magical presence remains in the library?
 
 > [!note]- Supplemental reconstruction context (OOC)
 > A20 confirms that the spectral tiefling successfully possessed Veldrin after a Charisma saving throw; he is incapacitated while the entity controls him. The rest of the party initially does not know this. Boofy rolls a natural 20 on an Intelligence check concerning the event, but what he communicates is not established. The exact state of the possession at the session's end remains for subsequent evidence. The comparison to the Necrotic Spires produces no reliable positive identification. The new NPC names use the original journal's spellings; the recording renders them phonetically. The original journal describes the child as injured and his family as dead; the recording gives an ambiguous account of the family's fate, so their deaths are not treated as independently verified. The initial reference to dismemberment is not treated literally because the child subsequently walks and holds hands. Supplemental player recollection identifies Warrick as the person Weary forgave and supports Hisirdoux retaining both library items. John Athen and Collin are the likely spellings, pending definitive confirmation. The player recalls the name Ring of Screech. Collin Moore is the later-confirmed working name; the initial introduction remains Collin.

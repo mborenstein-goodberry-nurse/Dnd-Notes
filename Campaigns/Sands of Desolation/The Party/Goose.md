@@ -10,13 +10,13 @@ home: null
 affiliations: []
 relations: []
 subtype: PC
-summary: Raccoon-like potion seller introduced at Weary’s Keep.
+summary: Raccoonfolk potion seller introduced at Weary’s Keep.
 status: Active
 aliases:
 - Goose Wilder
 statusAsOf: '[[Collin Fucks Me In-Game]]'
 player: River
-race: null
+race: Raccoonfolk
 class: null
 subclass: null
 level: null
@@ -49,7 +49,7 @@ party: Material Plane
 
 
 
-Small raccoon-like individual found in a trash can. Exact playable race, class and subclass unknown.
+Small raccoonfolk individual found in a trash can. Class and subclass unknown.
 
 ## Background & History
 

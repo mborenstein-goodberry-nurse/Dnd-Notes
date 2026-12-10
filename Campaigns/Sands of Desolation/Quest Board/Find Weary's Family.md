@@ -7,14 +7,10 @@ date: 12-08-2026
 campaign: Sands of Desolation
 world: Astodan
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 pixel-banner-flag-color: blue
 fc-category: Quests
-status: Active
-summary: Find Weary’s missing parents, Ernon and Divari Quest.
+status: Completed
+summary: Located Ernon and Divari Quest alive beneath Weary’s Keep in Session 60; both were freed in Session 62.
 tags: []
 questGiver: []
 assigned: null
@@ -25,10 +21,12 @@ people:
 - '[[Divari Quest]]'
 places:
 - '[[Tangambalanga]]'
+- '[[Weary''s Keep]]'
 organizations: []
 mysteries:
 - '[[The Disappearance of Weary''s Family]]'
 party: Material Plane
+gameDate: Not set
 ---
 ### [[Find Weary's Family]]
 
@@ -55,18 +53,21 @@ party: Material Plane
 
 #### Overview
 
-Weary continues to seek his missing parents as a personal objective. The mystery tracks what happened to them; this quest tracks finding them, not a guarantee that they are alive or can be rescued.
+Weary sought his missing parents as a personal objective. The objective was fulfilled when both were located alive beneath the keep in Session 60. Their rescue and the reclamation of the keep are tracked in [[Reclaim Weary's Keep]]. The explanation for their disappearance is tracked in [[The Disappearance of Weary's Family]].
 
 #### Progression
 
 - [x] Investigate the family home after correspondence stopped
-- [ ] Establish their whereabouts
-- [ ] Reach their location and find them (or recover their remains, if deceased)
+- [x] Establish their whereabouts
+- [x] Reach their location and find them (or recover their remains, if deceased)
 
 #### Developments
 
 - **Pre-campaign / Session 0:** Weary and Diane search unsuccessfully after the letters stop.
 - **[[Travel & Lore for Weary]]:** Weary and Warrick discuss the disappearance without establishing their fate.
+
+- **[[What the hell happened at Tangambalanga]] (Session 60):** Both parents are found alive in a magically secured cell beneath the keep. Finding them fulfills the objective; freeing them remains necessary.
+- **[[Collin Fucks Me In-Game]] (Session 62):** Both parents are freed and explain their disappearance. Weary gives Ernon a sending stone to maintain contact.
 
 #### Rewards
 

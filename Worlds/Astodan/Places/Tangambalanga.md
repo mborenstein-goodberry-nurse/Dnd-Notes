@@ -89,8 +89,6 @@ if (children.length) {
 }
 ```
 
-- [[Weary's Keep]]
-
 ## People & Organizations
 ```dataviewjs
 const current = dv.current();

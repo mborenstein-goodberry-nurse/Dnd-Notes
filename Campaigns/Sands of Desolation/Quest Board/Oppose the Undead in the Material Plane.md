@@ -23,9 +23,12 @@ people:
 places:
 - '[[Gilded Lands]]'
 - '[[The Wastes]]'
+- '[[Tangambalanga]]'
+- '[[Weary''s Keep]]'
 organizations: []
 mysteries:
 - '[[The Necrotic Spires]]'
+- '[[The Corruption of Weary''s Keep]]'
 party: Material Plane
 ---
 ### [[Oppose the Undead in the Material Plane]]
@@ -66,6 +69,8 @@ Narci assigns the Material Plane group to oppose the undead in the Gilded Lands 
 
 
 - **[[The Gay Clicker]]:** Objective established.
+
+- **[[Collin Fucks Me In-Game]]:** The Material Plane adventurers reclaim Weary’s Keep and the immediate necrotic corruption recedes. This local victory contributes to opposing the undead, but does not establish that the wider threat has ended. See [[Reclaim Weary's Keep]].
 
 #### Rewards
 
