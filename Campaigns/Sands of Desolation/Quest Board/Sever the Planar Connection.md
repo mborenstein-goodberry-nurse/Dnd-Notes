@@ -14,17 +14,24 @@ fc-date:
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
-summary: Separate the Shadowfell and Material Plane.
+summary: Infiltrate the Fox’s refuge in the Shadowfell City of Brass and sever the connection to the Material Plane; a possible entry route has been found.
 tags: []
-questGiver: []
+questGiver: '[[Narci]]'
 assigned: '[[The Gay Clicker]]'
 people:
 - '[[Narci]]'
 - '[[Wynn]]'
-places: []
+- '[[Caspian]]'
+- '[[Frail Grim]]'
+- '[[The Fox]]'
+places:
+- '[[Shadowfell (Astodan)]]'
+- '[[City of Brass (Shadowfell)]]'
+- '[[Castle Ravenbrook]]'
 organizations: []
 mysteries:
 - '[[The Necrotic Spires]]'
+- '[[The Fox''s Rise to Power]]'
 party: Shadowfell
 ---
 ### [[Sever the Planar Connection]]
@@ -52,20 +59,25 @@ party: Shadowfell
 
 #### Overview
 
+Narci directs the Shadowfell party to infiltrate the Fox’s refuge in the City of Brass and stop the merger. The precise mechanism for severing the connection remains unknown. Castle Ravenbrook has supplied a possible entry route.
 
-The Shadowfell party intends to sever the connection between planes. Exact means unknown; later beacon-specific objectives are not yet established.
 
 #### Progression
 
-
-- [ ] Enter the Shadowfell
-- [ ] Determine what maintains the connection
+- [x] Enter the Shadowfell
+- [x] Identify the Fox’s refuge
+- [x] Find a possible route into the city
+- [ ] Infiltrate the city and reach the refuge
+- [ ] Determine how to sever the connection
 - [ ] Sever the connection
+
 
 #### Developments
 
+- **[[The Gay Clicker]] (Session 57):** Objective established.
+- **[[We Go Under Mourn]] (Session 63):** Narci gives the infiltration briefing; the party enters the plane, observes corresponding spires, and loses the original return portal after the forest fire.
+- **[[Castlevania]] (Session 65):** Frail Grim offers a route into the City of Brass via the sewers, undercity and upper city (route recovered from the Session 66 recap). No severance has occurred.
 
-- **[[The Gay Clicker]]:** Objective established.
 
 #### Rewards
 

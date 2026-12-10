@@ -1,6 +1,6 @@
 # Deferred Evidence Ledger
 
-Collect sanitized source dialogue now; integrate only when the historical knowledge boundary permits. Review at each batch start.
+Collect sanitized source dialogue now; integrate only when the historical knowledge boundary permits. Review at each batch start; count relevant evidence opportunities, not simply consecutive batches. See the Batch 19 revised review standard below.
 
 | Source | Topics | Earliest relevance | Status |
 |---|---|---|---|
@@ -162,3 +162,37 @@ New conversations gathered later can be added with date, source, entities, knowl
 - **Resolved:** Mason confirms Goose Wilder is raccoonfolk; class/subclass and formal party acceptance remain unknown. BearCrest class/subclass remain unknown; no new race clarification supplied. Preserve the awakened bear versus bearfolk conflict.
 - **Explicitly deferred, nonblocking:** Mason has sent the outstanding Thornwick and Veldrin questions to Dalton. Veldrin class/deity questions are now pending direct player clarification; retain prior evidence-review checkpoints without requiring a reply or repeated outreach. Integrate answers or later evidence when available.
 - **Profile gaps:** Goose and BearCrest class details may be filled by subsequent recordings. Review naturally at the scheduled checkpoints; if still unavailable, leave unknown and disposition as low-priority gaps rather than requiring another outreach merely for completeness. No questions for Wiley; proceed to final audit.
+
+## Batch 19 — Deferred evidence review (Session 65 checkpoint)
+
+- Batch 17 deadline reached; targeted A24–A27 and A28 opening recap review completed. A16 soul-separation addressee remains Await Evidence at Mason’s direction until the current Shadowfell arc concludes (supersedes the proposed Ask Now disposition), nonblocking; do not conflate with Diane/Weary soul unpairing. A17 deity names remain unverified; Veldrin spelling pending Dalton, Sif/God of the Deep ambiguity low-priority factual gap unless relevant evidence emerges. Concealed surge 100 and unspecified enhanced revival diamond mechanics retired to Low Priority, no spoiler outreach. Other incidental item mechanics/recipients low priority; meaningful lore questions retain their campaign-mystery classification.
+- Batch 18 first review completed; BearCrest race/class, Goose class/subclass and formal acceptance, Veldrin domain, cursed skull custody and concealed surge 70 remain Await Evidence with disposition after the next relevant evidence opportunity; pause Material Plane question deadlines during unrelated Shadowfell batches. Dalton already contacted; no repeated outreach. No new answer established in the other party's recordings. Additional resurrection consequence and Tobias remain low priority.
+- Batch 19 new Await Evidence (first review in the next relevant batch, disposition after the second relevant batch; Batch 20/21 only if relevant): Caspian mechanical race/subclass; Beaconer Plant activation and custodian (Aldren tentative); Shadowfell time behavior; Ozzy orb continued custody/precise mechanics (origin strongly inferred); Thornwick pact/efreeti identity and terms; Raven Queen marks on Jonks/JJ; dragon whistle; scroll identities/recipient (Ozzy probable); Caspian inside castle/River attendance if materially relevant. Waffles's affliction and the other observed auras are tracked as mystery evidence, not routine mechanical gaps requiring spoiler answers. Unknown dagger owner and fallen traveler's king are low priority. Wynn restoration attribution probable, Jonks absent S63 probable, Zach S64 attendance uncertain; no further outreach solely for completeness.
+- Resolved/corroborated: Caspian Paladin, guide to Castle Ravenbrook; Frail's route via sewers/undercity/upper city; Thornwick full soul gem custody; S64 Sorrowsworn battle outcome from S65 recap. See [[SOD_Phase3_Batch19_Deferred_Evidence_Review]].
+- Player supplemental: Waffles's patron, warped tenets and feelings for Aldren confirmed; party disclosure timing unknown. [[2026-12-10 Batch 19 Waffles Supplemental Clarification]]; [[Waffles' Affliction]] remains Partially Answered.
+- Batch 16 Dalton axe questions explicitly deferred/nonblocking; prior unrelated evidence classifications unchanged. No new Wiley spoiler questions.
+
+## Batch 19 — Revised review standard (owner approved)
+
+- Count two subsequent **relevant** batches as the normal review window. Relevance is determined per question by party, characters, locations, story arc and potential cross-party evidence. Unrelated batches do not consume the window. Check recaps and cross-party references when pertinent; log review opportunities and explain any extension.
+- At the end of the relevant window, classify the question as resolved, Session Question / Ask Now, Campaign Mystery, or Low Priority as appropriate. Direct player responses already pending are nonblocking and do not require repeated outreach.
+- A16 soul-separation addressee: retain Await Evidence until the current Shadowfell arc concludes, then reassess; Isabelle remains only a candidate. Do not solicit a spoiler.
+- Batch 18 Material Plane questions: first review took place in Batch 19 but no relevant evidence opportunity was found; pause their deadline until the relevant party or evidence returns. Batch 19 Shadowfell questions: review the next two relevant batches.
+- This is a historical reconstruction workflow only. The live-session workflow does not use the Await Evidence clock. Carry this clarification to the next Handbook maintenance pass.
+
+## Resolved Deferred Questions
+
+Initial retrospective register, seeded from documented reconstruction review records. Each row is a distinct question, not necessarily a distinct event. Include only supported resolutions; distinguish later-recording evidence from player clarification and record partial advances separately. This seed is not an exhaustive historical count or a resolution-rate denominator.
+
+| Origin | Question | Resolution checkpoint | Answer | Evidence / provenance |
+|---|---|---|---|---|
+| Batch 15 / S50–52 | What weapon would Thornwick receive? | S53 / Batch 16 | Fairy Avenger; exact properties unknown | A13 opening, TXT lines 15–19, 43; [[SOD_Phase3_Batch16_Session53_Initial_Review]] |
+| Batch 15 / S50–52 | Was the efreeti's promised weapon delivered? | S53 / Batch 16 | Third wish fulfilled with Fairy Avenger | A13 opening; [[SOD_Phase3_Batch16_Worldbuilding_Consolidated]] |
+| Batch 18 / S60 | Were Weary's parents freed? | S62 | Yes | A23, lines 160–170; [[SOD_Phase3_Batch18_Session62_Initial_Review]] |
+| Batch 18 / S60 | Did the party discover Veldrin's possession? | S61 | Yes | [[SOD_Phase3_Batch18_Session61_Initial_Review]] |
+| Batch 18 / S60 | What is Jimminey's bard subclass? | S62 / Batch 18 consolidation | College of Lore supported | [[SOD_Phase3_Batch18_Worldbuilding_Consolidated]]; exact confirmation scene not assigned |
+| Batch 18 / S62 | Did resurrection restore Weary's age and Constitution? | Batch 18 supplemental | Yes, player-confirmed | [[SOD_Phase3_Batch18_Final_Checks_Audit]]; Mason clarification, not solely recording evidence |
+| Batch 19 / S63 | What is Caspian's class? | S64, corroborated in S66 recap | Paladin; race/subclass still open | A25 approx. 4:02; A28 opening; [[SOD_Phase3_Batch19_Deferred_Evidence_Review]] |
+| Batch 19 / S65 | What route did Frail Grim suggest? | S66 opening recap, reviewed in Batch 19 | Sewers, undercity, upper city | A28 approx. 0:23–0:35; [[SOD_Phase3_Batch19_Deferred_Evidence_Review]] |
+
+Initial seed: eight individually tracked answers. Additional corroborations, such as S64 battle outcome and Thornwick's soul gem custody, are recorded in the batch review above; not counted in this seed. Add new rows as questions resolve, without erasing their original context or prematurely integrating future character knowledge.

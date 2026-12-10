@@ -4,14 +4,14 @@ subtype: PC
 date: 03-29-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Kobold necromancy wizard who joined the adventuring company in Session 16 while fleeing a wealthy necromancer.
+summary: Kobold necromancy wizard and former slave; seeks his surviving necromancer master and travels with loyal companion Jonks Jr.
 status: Active
 aliases:
 - Jonks
 tags: []
 attitude: Friendly
 alignment: Neutral Good
-statusAsOf: '[[The Gay Clicker]]'
+statusAsOf: '[[Castlevania]]'
 player: Daniel
 race: '[[The Wanderer''s Guide to the Multiverse/Races/Kobold|Kobold]]'
 class: '[[Wizard]]'
@@ -19,7 +19,7 @@ subclass: '[[School of Necromancy]]'
 level: 16
 startingLevel: 12
 home: null
-location: '[[Gaia''s Cradle]]'
+location: '[[Castle Ravenbrook]]'
 affiliations: []
 relations:
 - person: '[[Ursula]]'
@@ -57,17 +57,15 @@ party: Shadowfell
 
 ## Description
 
-**Level history (OOC):** Starting level 12 (Session 16); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Joined after level 12 was established and before the confirmed level 13 reminder. Working level 14 at Batch 14 (exact award session unverified).
-
-Jonks is a **kobold wizard who practices necromancy**. He introduced himself to the company in a New Phyrexia potion shop and joined the expedition while avoiding an unnamed wealthy necromancer. The historical record does not reliably establish his physical features beyond being a kobold, his age, or where he was born.
+Jonks is a [[Kobold]] [[Wizard]] of the [[School of Necromancy]]. He joined the company while avoiding an unnamed wealthy necromancer. His loyal companion [[Jonks Jr|Jonks Jr.]] returned in a demonic form after an earlier loss. Jonks bears a permanent bird-like mark from [[Frail Grim]] associated with the Raven Queen; he felt blessed after receiving it, but its actual effects are unknown. His age, birthplace and precise appearance beyond being a kobold remain poorly documented.
 
 ## Background & History
 
-In a more detailed **in-character introduction recorded in Session 20**, Jonks recounted that he had been enslaved by a dragon, that the dragon killed his wife by stepping on her, and that he subsequently served a necromancer before fleeing with some of that master's possessions to pursue necromancy for himself. These are **Jonks's own claims**, not independently verified biographical facts; the first introduction recorded in [[A Deal Broken|Session 16]] establishes that a wealthy necromancer was pursuing him. Whether his former master and that pursuer are definitely the same individual should remain open until confirmed. In [[Session of Nat 20s|Session 17]], Jonks suspected that an attacker might be his former master; the identification was not verified.
+Jonks describes two periods of enslavement. The dragon [[Cinderfang]] killed his wife [[Ursula]]; he subsequently served a necromancer, learning by observing and listening before escaping with some of the master's possessions. Cinderfang has since died. Jonks believes his second master remains alive but does not know his whereabouts. Whether that former master and the wealthy necromancer pursuing him are the same individual remains unconfirmed.
 
 ## Personality & Motivations
 
-Jonks is **openly enthusiastic about necromancy**, speaking matter-of-factly about reanimating the dead and intending to turn a recovered corpse into an undead servant (success unconfirmed). His account of taking his former master's possessions suggests a desire for **independence in his magical practice**, while the pursuit gives him an immediate reason to keep moving. He also acts alongside the company: he provided magical refuge with *[[Rope Trick]]* and helped extract Hero's Bane despite injury to his hand. His larger personal ambitions, his relationship with his wife, and the identity of his pursuer remain to be confirmed.
+Jonks is openly enthusiastic about necromancy and seeks independence in his magical practice. He maintains a close bond with JJ and calls upon him for aid and comfort. After Cinderfang's death he expresses uncertainty about what comes next, but still wants to find and kill his former necromancer master. He willingly accepts Frail Grim's mark in support of restoring the Raven Queen, though its consequences are unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -330,8 +328,14 @@ if (mysteries.length) {
 
 - **[[The Gay Clicker]] (Session 57):** Assigned to the Shadowfell party at the formal split; all characters advance to **level 16**.
 
+- **[[The Shadows Loom]] (Session 64):** Recalls second enslavement under a necromancer, from whom he learned necromancy. Believes the former master lives and wants to kill him; whereabouts unknown. Identity with his pursuer unconfirmed.
+
+- **[[Castlevania]] (Session 65):** Partial amnesia cured with Greater Restoration. Willingly receives a permanent bird-like mark from Frail; exact effect unknown. A Religion check leaves him feeling blessed.
+
 ## Additional Details
 
+
+**Level history (OOC):** Joined at level 12 in Session 16; level 13 at the Session 37 checkpoint; working level 14 in Batch 14 (exact award unverified); level 16 at the Session 57 split.
 
 ### Unique Abilities
 

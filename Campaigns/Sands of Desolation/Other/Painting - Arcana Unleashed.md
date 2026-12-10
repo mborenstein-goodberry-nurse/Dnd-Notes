@@ -23,3 +23,7 @@ summary: Historical portrait of Arcana Unleashed encountered at the royal ball.
 ## Later context
 
 In [[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52), Narci describes [[Worlds/Astodan/People/Sylas|Sylas]] as a historical armorer, mechanic and supplier to Arcana Unleashed. The player recalls that the portrait hung in Sylas’s ballroom. This association offers a plausible explanation for its presence, but neither the reason for displaying it nor Sylas’s formal membership is established. The revelation was not known during the Session 40 ball.
+
+> [!warning]- ✧ Full historical portrait — December 10, 2026 supplemental artwork
+> ![[z_Assets/Sands of Desolation/Arcana Unleashed Painting.png|500]]
+> Full group artwork provided by Mason; individual positions are not confirmed. The earlier incomplete reference is retained above; do not backdate recognition of the complete roster to Session 40.

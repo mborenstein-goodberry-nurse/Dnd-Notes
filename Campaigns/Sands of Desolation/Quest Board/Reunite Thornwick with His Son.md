@@ -14,13 +14,15 @@ fc-date:
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
-summary: Locate and reunite Thornwick with his son.
+summary: Locate and reach Thornwick’s son, believed to be in a keep in the distant Shadowfell city, and reunite with him.
 tags: []
 questGiver: []
 assigned: null
 people:
 - '[[Thornwick]]'
-places: []
+places:
+- '[[Shadowfell (Astodan)]]'
+- '[[City of Brass (Shadowfell)]]'
 organizations: []
 mysteries:
 - '[[Where Is Thornwick''s Son]]'
@@ -58,13 +60,17 @@ Thornwick seeks a reunion with his son. Learning the son’s whereabouts and cir
 - [x] Establish that Thornwick has a son
 - [x] Obtain a vision of his son alive at the time of scrying
 - [x] Obtain the Efreeti’s intervention changing his son’s heart
-- [ ] Locate and reach his son
+- [ ] Verify the sensed presence and reach his son
 - [ ] Reunite with his son
+
 
 #### Developments
 
 - **Session 13 — [[We find Thornwick's Son]]:** Diane’s scrying reveals the son in an unidentified castle.
 - **Session 50 — [[Code Names for Gay Sex]]:** The Efreeti changes his son’s heart to accept Thornwick as his father. Location, safety and reunion are unconfirmed.
+- **[[The Shadows Loom]] (Session 64):** Thornwick senses his son apparently chained in a keep within the distant city and resolves to rescue him.
+- **[[Castlevania]] (Session 65):** Thornwick says he made an open-ended efreeti pact to obtain the power to rescue his son; no price is known to him. Frail supplies a possible route into the city. The son has not been reached.
+
 
 #### Rewards
 

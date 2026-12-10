@@ -33,6 +33,8 @@ Both groups begin at **level 16** in [[The Gay Clicker]]. Names are descriptive,
 
 **Session 62:** [[Goose|Goose Wilder]] is introduced as River’s PC and provisionally assigned to the Material Plane group; the invitation to travel is recorded, but acceptance and level are not established. Founding rosters above remain unchanged.
 
+**Session 63:** [[Caspian]] joins the Shadowfell expedition as guide and PC (River); the founding roster remains unchanged. His individual level is not established.
+
 ## Current party assignments
 
 ```dataviewjs

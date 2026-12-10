@@ -4,15 +4,15 @@ date: 11-16-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Unresolved
-summary: "Who is the wealthy necromancer pursuing Jonks, and what do they want?"
+summary: Who is the wealthy necromancer pursuing Jonks, what do they want, and are they the same person as his second enslaver and former master?
 people:
-  - "[[Campaigns/Sands of Desolation/The Party/Jonks]]"
+- '[[Campaigns/Sands of Desolation/The Party/Jonks]]'
 organizations: []
 places:
-  - "[[Worlds/Astodan/Places/New Phyrexia]]"
-  - "[[Worlds/Astodan/Places/Foo Fighters]]"
-firstSeen: "[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]]"
-lastSeen: "[[Campaigns/Sands of Desolation/Session Journal/Session of Nat 20s|Session of Nat 20s]]"
+- '[[Worlds/Astodan/Places/New Phyrexia]]'
+- '[[Worlds/Astodan/Places/Foo Fighters]]'
+firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]]'
+lastSeen: '[[The Shadows Loom]]'
 tags: []
 ---
 
@@ -33,6 +33,9 @@ tags: []
 
 - At his introduction in [[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]], Jonks said an **affluent necromancer** was after him. The individual’s name, motives, and precise relationship to Jonks were not preserved.
 - During the [[Campaigns/Sands of Desolation/Session Journal/Session of Nat 20s|Session of Nat 20s]] investigation, Jonks speculated that the scarred attacker could be his former master. This is **not confirmation** that the pursuer, Jonks’s master, and the settlement murderer are the same person.
+
+
+- **[[The Shadows Loom]] (Session 64):** Jonks describes his second enslavement by a necromancer, from whom he learned necromancy through observation. He believes the former master remains alive and wants to kill him, but does not know his location. This adds background without identifying the wealthy pursuer or confirming that the former master, pursuer and scarred attacker are the same person.
 
 ## Discoveries
 

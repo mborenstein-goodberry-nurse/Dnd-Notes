@@ -4,15 +4,17 @@ date: 11-13-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: "Where is Thornwick's son within the Shadowfell, what is his condition, and why did he appear to serve an intelligent winged undead in an unidentified castle?"
+summary: Is the presence Thornwick senses in a keep within the distant Shadowfell city truly his son, what is his current condition, and how does this relate to the winged undead and castle seen during scrying?
 people:
 - '[[Thornwick]]'
 - '[[Baba Eris Whitewood]]'
 - '[[Thrax]]'
 organizations: []
-places: []
+places:
+- '[[Shadowfell (Astodan)]]'
+- '[[City of Brass (Shadowfell)]]'
 firstSeen: '[[Falatir''s Sacrifice|Session 9]]'
-lastSeen: '[[The Gay Clicker]]'
+lastSeen: '[[The Shadows Loom]]'
 tags: []
 ---
 # [[Where Is Thornwick's Son]]
@@ -49,6 +51,9 @@ tags: []
 - **Scope:** The knowledge question concerns his location and circumstances. The reunion objective is tracked separately in [[Reunite Thornwick with His Son]].
 
 - **[[The Gay Clicker]]:** Thornwick senses a tether to his son deep within the Shadowfell. Exact location and condition unknown.
+
+
+- **[[The Shadows Loom]] (Session 64):** Thornwick senses a familiar presence associated with his son, apparently chained in a keep within the distant city. He believes he is closer than ever and intends to rescue him. No independent identification, precise location, guard identity or condition is established. It is not confirmed that this keep is the castle seen in Session 13.
 
 ## Discoveries
 

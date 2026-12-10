@@ -1,0 +1,184 @@
+---
+type: Mystery
+date: 12-10-2026
+campaign: Sands of Desolation
+world: Astodan
+status: Unresolved
+summary: How are some former members of Arcana Unleashed still active or otherwise present in the modern era, which members persisted, and what explains their apparent longevity or changed nature?
+people:
+- '[[Godric Griffith]]'
+- '[[Graves Hellborne]]'
+- '[[Karnet]]'
+- '[[Thrax]]'
+- '[[Zayn Elrash]]'
+organizations:
+- '[[Arcana Unleashed]]'
+places: []
+firstSeen: '[[Highlander Rules]]'
+lastSeen: '[[The Gay Clicker]]'
+tags: []
+---
+# [[The Longevity of Arcana Unleashed]]
+
+> [!fas-infobox|right no-title] Mystery Overview
+> ## ✧ Mystery Overview ✧
+> **Status:** `INPUT[inlineSelect(option(Unresolved), option(Partially Answered), option(Resolved)):status]`
+>
+> **First Discovered:** `=this.firstSeen`
+>
+> **Last Discovery:** `=this.lastSeen`
+## The Question
+
+*`=this.summary`*
+
+## What We Know
+
+- **[[Highlander Rules]] (Session 40):** Historical portrait identifies several members of the old party, including Graves and Thrax.
+- **[[The Meetings Keep Dragon On]] (Session 45) and [[Perserverance]] (Session 46):** Graves is physically present in the modern era and later departs with the twin-headed dragon. Neither his age nor the means of his continued existence is established.
+- **[[The Gay Clicker]] (Session 57):** Godric, recognized as the first Griffin king and historical member, is named as Wynn's patron. His present nature is not known; patronage is not proof of ordinary physical survival.
+
+> [!warning]- OOC supplemental evidence — December 10, 2026
+> Mason recalls a clue dating the Equalizer War to roughly one thousand years ago, give or take; its precise original source and whether it dates the war's end are unverified. Distinguish this from the original briefing's approximate thousand-year war duration. The group disbanded before the war, and Godric disappeared afterward. This raises the longevity question but does not establish every member survived, continuous existence, a shared explanation, or the identity of a departing member. Journal dates are evidence anchors rather than the date of this OOC question.
+
+## Discoveries
+
+### Sessions Referencing This Mystery
+```dataviewjs
+const current = dv.current();
+
+// Resolve both ordinary and path-qualified wiki links.
+function resolvesTo(value, fromPath, expectedPath) {
+    if (!value) return false;
+    const raw = value.path ?? String(value)
+        .replace(/^!?\[\[/, "")
+        .replace(/\]\]$/, "")
+        .split("|")[0];
+
+    const dest = app.metadataCache.getFirstLinkpathDest(raw, fromPath);
+    return dest?.path === expectedPath ||
+           raw === expectedPath ||
+           raw === expectedPath.replace(/\.md$/, "");
+}
+
+const sessions = dv.pages(`"Campaigns/${current.campaign}/Session Journal"`)
+    .where(s =>
+        s.type === "Session Journal" &&
+        (
+            Array.from(s.file.outlinks ?? [])
+                .some(link => resolvesTo(link, s.file.path, current.file.path)) ||
+            resolvesTo(current.firstSeen, current.file.path, s.file.path) ||
+            resolvesTo(current.lastSeen, current.file.path, s.file.path)
+        )
+    )
+    .sort(s => Number(s.sessionNum ?? -1), "asc");
+
+if (sessions.length) {
+    dv.table(
+        ["Session", "Date", "Journal"],
+        sessions.map(s => [
+            dv.fileLink(s.file.path, false, `Session ${s.sessionNum}`),
+            s.date ?? "Not recorded",
+            s.summary ?? "-"
+        ])
+    );
+} else {
+    dv.paragraph("*No linked session journals yet.*");
+}
+```
+
+## Related Quests
+```dataviewjs
+const current = dv.current();
+
+const matchesLink = (value, target) => {
+    if (!value) return false;
+
+    if (value.path) {
+        const resolved = dv.page(value.path);
+        return resolved?.file.path === target.file.path ||
+               value.path === target.file.path;
+    }
+
+    const name = String(value)
+        .replace(/^\[\[/, "")
+        .replace(/\]\]$/, "")
+        .split("|")[0];
+
+    const resolved = dv.page(name);
+
+    return resolved?.file.path === target.file.path ||
+           name === target.file.name ||
+           name === target.file.path;
+};
+
+const quests = dv.pages('"Campaigns"')
+    .where(q =>
+        q.type === "Quest" &&
+        String(q.status ?? "").trim().toLowerCase() !== "undiscovered" &&
+        Array.from(q.mysteries ?? [])
+            .some(m => matchesLink(m, current))
+    )
+    .sort(q => q.file.name, "asc");
+
+if (quests.length) {
+    dv.table(
+        ["Quest", "Campaign", "Status"],
+        quests.map(q => [
+            q.file.link,
+            q.campaign ?? "-",
+            q.status ?? "Unknown"
+        ])
+    );
+}
+```
+
+
+## Associated People & Places
+```dataviewjs
+const current = dv.current();
+
+// The frontmatter fields are the curated associations for this mystery.
+// People and Place notes can look these up in reverse via Related Mysteries.
+function asArray(value) {
+    if (value == null) return [];
+    if (Array.isArray(value)) return value;
+    if (typeof value.array === "function") return value.array();
+    return [value];
+}
+
+function linkFor(value) {
+    const text = value?.path ?? String(value);
+    const match = text.match(/^!?\[\[([^\]|]+)(?:\|([^\]]+))?\]\]$/);
+    const target = match ? match[1] : text;
+    const alias = value?.display ?? (match ? match[2] : undefined);
+    const resolved = app.metadataCache.getFirstLinkpathDest(target, current.file.path);
+
+    return resolved ? dv.fileLink(resolved.path, false, alias || undefined) : value;
+}
+
+let hasAssociations = false;
+
+for (const [label, field] of [
+    ["People", current.people],
+    ["Places", current.places],
+    ["Organizations", current.organizations]
+]) {
+    const entries = asArray(field).filter(Boolean);
+    if (!entries.length) continue;
+
+    hasAssociations = true;
+    dv.header(3, `${label} (${entries.length})`);
+    dv.list(entries.map(linkFor));
+}
+
+if (!hasAssociations) {
+    dv.paragraph("*No associated people, places, or organizations recorded yet.*");
+}
+```
+
+## Related Notes
+
+- [[The Purpose of Arcana Unleashed]]
+- [[Godric Griffith's Ascension]]
+- [[Graves's Concealed Apparatus]]
+- [[Equalizer War]]

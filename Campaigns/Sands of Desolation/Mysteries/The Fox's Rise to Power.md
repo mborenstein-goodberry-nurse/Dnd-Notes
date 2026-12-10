@@ -4,15 +4,20 @@ date: 12-08-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: "How did the Fox gain power in the Shadowfell, who aided it, and what does it seek through curses, bargains and a suspected undead army?"
+summary: How did the Fox gain control of the Shadowfell and imprison the Raven Queen, who aided it, and what does it seek through curses, bargains and a suspected undead army?
 people:
 - '[[The Fox]]'
 - '[[Narci]]'
 - '[[Wynn]]'
+- '[[Raven Queen]]'
+- '[[Frail Grim]]'
 organizations: []
-places: []
+places:
+- '[[Shadowfell (Astodan)]]'
+- '[[City of Brass (Shadowfell)]]'
+- '[[Castle Ravenbrook]]'
 firstSeen: '[[Lore Galore]]'
-lastSeen: '[[The Gay Clicker]]'
+lastSeen: '[[Castlevania]]'
 tags: []
 ---
 # The Fox's Rise to Power
@@ -36,6 +41,10 @@ tags: []
 - Earlier encounters provide relevant context without demonstrating that every coin or token is the same object.
 
 - **[[The Gay Clicker]]:** Wynn says the Fox rules the Shadowfell after the Raven Queen lost control, branded him and attempted to sever his light. Suspects an undead army. Exact ascent mechanism and why Wynn was exiled unknown.
+
+
+- **[[We Go Under Mourn]] (Session 63):** Narci identifies the Fox as the current ruler and locates its refuge in the Shadowfell counterpart of the City of Brass. The recent planar merger is distinct from Wynn's earlier departure.
+- **[[Castlevania]] (Session 65):** Frail Grim reports that the Fox began taking control shortly after Wynn's banishment, approximately one year earlier. She attributes the Queen's cage to the Fox. This does not contradict Narci's earlier estimate that it appeared within roughly twenty years: appearance and takeover may be different events. Its helpers, means of conquest and ultimate goals remain unknown. The causal relationship to Wynn's exile is unproven. The Queen's location and condition are tracked separately in [[The Raven Queen's Imprisonment]].
 
 ## Discoveries
 
@@ -179,3 +188,7 @@ if (!hasAssociations) {
 - [[The Fox's Token]]
 - [[Falatir's Search]]
 - [[The Fox]]
+
+- [[The Raven Queen's Imprisonment]]
+- [[Wynn's Curse and Exile]]
+- [[Waffles' Affliction]]

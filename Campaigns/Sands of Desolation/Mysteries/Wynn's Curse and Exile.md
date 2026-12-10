@@ -3,16 +3,21 @@ type: Mystery
 date: 12-09-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Unresolved
-summary: "Why was Wynn exiled and branded, how does the brand relate to the Fox's cursed coins, and what happened to his family?"
+status: Partially Answered
+summary: Why was Wynn exiled to the Material Plane, what purpose might the Raven Queen have intended, how does his confirmed Fox brand work and relate to cursed coins, and what became of his family?
 people:
 - '[[Wynn]]'
 - '[[The Fox]]'
 - '[[Godric Griffith]]'
-organizations: []
-places: []
+- '[[Raven Queen]]'
+- '[[Frail Grim]]'
+organizations:
+- '[[Shadar-Kai]]'
+places:
+- '[[Shadowfell (Astodan)]]'
+- '[[Castle Ravenbrook]]'
 firstSeen: '[[The Gay Clicker]]'
-lastSeen: '[[The Gay Clicker]]'
+lastSeen: '[[Castlevania]]'
 tags: []
 ---
 # [[Wynn's Curse and Exile]]
@@ -33,6 +38,10 @@ tags: []
 
 
 - **[[The Gay Clicker]]:** Wynn says the disguised Fox branded him to sever divine light; Raven Queen banished him, for unknown reasons. Fox’s coins hurt the brand. His sister was the last family member he saw.
+
+
+- **[[We Go Under Mourn]] (Session 63):** Wynn says the Raven Queen never explained his exile, but he believes the Fox was involved. His parents were unaware of his banishment at the time; their present fate is unknown. His former village has persistent amber twilight. Thornwick senses necrotic energy around the brand.
+- **[[Castlevania]] (Session 65):** Frail confirms that Wynn is cursed and expresses surprise at his survival. She dates the Fox's takeover to shortly after his banishment, approximately one year earlier, and suggests he may have had a purpose on the Material Plane. The exact exile date remains approximate (Wynn earlier describes it as years ago). Purpose, curse mechanism, family whereabouts and any causal connection remain unknown. Waffles' similar aura is comparison evidence only; see [[Waffles' Affliction]].
 
 ## Discoveries
 
@@ -171,3 +180,6 @@ if (!hasAssociations) {
 ```
 
 ## Related Notes
+
+- [[The Fox's Rise to Power]]
+- [[Waffles' Affliction]]

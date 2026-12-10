@@ -83,3 +83,8 @@ A16: Wiley explicitly says all characters level up to **16**. Historical milesto
 | Material Plane | 16 | 16 | S59 shopping; exact attendance unknown |
 
 See [[Campaigns/Sands of Desolation/The Party/The Party|The Party]] for roster. Arthur remains dead; his existing note represents the surviving shared body, not a resurrection. Alathrax is an NPC, not assigned PC progression. Unverified earlier PCs and future placeholders are not advanced.
+
+
+## Batch 19 checkpoint — Session 65 (March 13, 2026)
+
+Shadowfell party journals 63–65 use working level **16**; no advancement established. Caspian is assigned to the Shadowfell group but individual starting/current level is not verified. Material Plane progression unchanged.

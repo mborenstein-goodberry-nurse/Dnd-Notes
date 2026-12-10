@@ -4,14 +4,14 @@ subtype: PC
 date: 03-29-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: White-and-blue-skinned tiefling played by Vanessa; joined after being chased from a shop for stealing. Rogue; subclass unknown.
+summary: White-and-blue-skinned tiefling rogue with a history of theft and covert activity; former employee of Zorth.
 status: Active
 aliases:
 - Ozzy
 tags: []
 attitude: Mixed
 alignment: Unaligned
-statusAsOf: '[[The Gay Clicker]]'
+statusAsOf: '[[Castlevania]]'
 player: Vanessa
 race: '[[Tiefling]]'
 class: '[[Rogue]]'
@@ -19,7 +19,7 @@ subclass: null
 level: 16
 startingLevel: 13
 home: null
-location: '[[Gaia''s Cradle]]'
+location: '[[Castle Ravenbrook]]'
 affiliations: []
 relations:
 - person: '[[Zorth]]'
@@ -49,15 +49,15 @@ party: Shadowfell
 
 ## Description
 
-**Level history (OOC):** Starting level 13 (Session 35); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Joined in Session 35, after the level 13 milestone. Working level 14 at Batch 14 (exact award session unverified).
-
-A mostly white- and blue-skinned tiefling. Played by Vanessa, a new player. A [[Rogue]] (confirmed by Emily via the player, November 30, 2026); subclass remains unknown.
+A mostly white- and blue-skinned [[Tiefling]] and [[Rogue]], played by Vanessa. Her subclass is unknown. She is skilled at covert entry and opening locks, and has recovered several magical objects during the Shadowfell expedition.
 
 ## Background & History
 
+Ozzy joined the company in Sirvana after being chased from a shop for stealing. [[Zorth]] recognizes her as a former employee; a memory orb revealed earlier thefts, including from the Griffin Empire. She helped Damien rescue Thornwick from the Pit using Wish spells. A draw of Void from the Deck of Many Things later cost her soul; she returned through an exchange involving Gork's soul, with the precise mechanism and counterparty unknown.
 
 ## Personality & Motivations
 
+Ozzy frequently pursues valuables and opportunities for covert activity, sometimes concealing acquisitions from her companions. She also helps companions in danger, notably participating in Thornwick's rescue. Her interactions suggest a willingness to act independently and take risks; her broader personal goals remain unclear.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -324,8 +324,14 @@ if (mysteries.length) {
 
 - **[[The Gay Clicker]] (Session 57):** Takes Narci’s letter to Warrick and learns of her proposed mantle transfer. No transfer yet.
 
+- **[[The Shadows Loom]] (Session 64):** Secretly takes large dull gem from abandoned cart, likely the orb examined next session.
+
+- **[[Castlevania]] (Session 65):** Frail examines her [[Raven Queen's Orb]]; she receives the [[Blue Crystal Dragon Whistle]], gives Thornwick the full soul gem, and probably takes five unidentified scrolls. Orb custody afterward is unclear.
+
 ## Additional Details
 
+
+**Level history (OOC):** Joined at level 13 in Session 35; working level 14 in Batch 14 (exact award unverified); level 16 at the Session 57 split.
 
 ### Unique Abilities
 

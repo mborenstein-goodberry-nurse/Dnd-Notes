@@ -11,7 +11,7 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Chaotic Good
-statusAsOf: '[[The Gay Clicker]]'
+statusAsOf: '[[Castlevania]]'
 player: Dalton
 race: '[[Fairy]]'
 class: '[[Fighter]]'
@@ -19,7 +19,7 @@ subclass: null
 level: 16
 startingLevel: 9
 home: '[[Feywild]]'
-location: '[[Gaia''s Cradle]]'
+location: '[[Castle Ravenbrook]]'
 affiliations: []
 relations:
 - person: '[[Baba Eris Whitewood]]'
@@ -54,17 +54,15 @@ party: Shadowfell
 
 ## Description
 
-**Level history (OOC):** Starting level 9 (Session 1); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Returned in Session 37; existing Away status retained pending worldbuilding. Working level 14 at Batch 14 (exact award session unverified).
-
-Thornwick Nightshade is a **fairy and exiled king** whose face bears a **skull fused to it by a curse**. He wields an extraordinary ancient axe that was later enchanted to hover at his side. His family's signet ring is a powerful personal reminder of the kingdom and son taken from him; the fused skull-mask was **not** removed when a separate axe-related transformation was dispelled. His exact clothing, stature, and other physical features beyond his fairy nature and curse are not firmly documented.
+Thornwick Nightshade is a **fairy and exiled king** whose face bears a **skull fused to it by a curse**. His family's signet ring is a personal reminder of his lost kingdom and son. His earlier artifact axe was displaced by a Deck of Many Things draw; he later received the [[Fairy Avenger]] from an efreeti's wish. The earlier axe's whereabouts and the new weapon's exact properties remain unknown. He wears a ring around his neck associated with an open-ended efreeti pact; the terms and the source of his dark aura remain unresolved.
 
 ## Background & History
 
-Thornwick says that [[Baba Eris Whitewood]] ruined his kingdom, exiled him from the Fey realm, and attached the skull to his face. After the party defeated her in [[Isabelle 2, Electric Boogaloo|Session 10]], his curse and some of his lost history remained unresolved. Recovering his signet ring in [[Amorphous Dreams|Session 11]] brought back memories of his family, including a missing son. [[Diane]] later scryed on the son in [[We find Thornwick's Son|Session 13]] and saw him alive in an unidentified castle, near a powerful winged undead being. The son remains unreunited with Thornwick, and the location and allegiance of those around him remain unknown.
+Thornwick says [[Baba Eris Whitewood]] ruined his kingdom, exiled him from the Fey realm, and attached the skull to his face. Her defeat did not resolve his curse. Recovering his signet ring restored memories of his family, including a missing son. [[Diane]] once scryed on his son in an unidentified castle near a winged undead being. Later apparent sightings or sensed presences have not reunited them. During the planar merger he sensed a tether to his son deep in the Shadowfell and subsequently believes he senses him chained within a keep in the distant city. This identification is not independently verified. He was rescued from [[The Pit]] by [[Ozzy]] and [[Damien Castellanos]]; his assistant [[Gork]]'s soul was later exchanged for Ozzy's return.
 
 ## Personality & Motivations
 
-**Finding and protecting his son** is Thornwick's clearest ongoing personal goal. His reactions to his family ring, the dream visions, and Diane's scrying show that the loss of his family weighs heavily on him. He is **direct and willing to intervene physically**: he tore Gideon's hemisphere free, challenged Falatir during the coin dispute, helped Weary up the Caldera steps, and tried to block Arthur from reaching the sword. His confrontation with Baba Eris and continued concern over the skull-mask make uncovering the causes and consequences of his exile a significant thread. The record does not yet prove a concrete plan to reclaim his throne or restore his kingdom; keep those possibilities separate from established motivations.
+**Finding and protecting his son** is Thornwick's clearest ongoing goal. He is direct, physically forceful and willing to take substantial risks. He grieved the loss of Gork and expressed an obligation to Ozzy for his rescue. He seeks additional power to confront the Fox and Skeletor and rescue his son, including accepting an open-ended pact with an efreeti whose price is unknown. No concrete plan to reclaim his throne or restore his kingdom has been established.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -364,8 +362,14 @@ if (mysteries.length) {
 
 - **[[The Gay Clicker]] (Session 57):** Senses a tether to his son deep within the Shadowfell; exact location and condition unknown.
 
+- **[[The Shadows Loom]] (Session 64):** Senses a presence he associates with his son in the city’s keep. Discusses efreeti pact and ring; dark aura detected at the peak.
+
+- **[[Castlevania]] (Session 65):** Describes an open-ended pact with an efreeti for power to rescue his son, no specific price known. Keeps a [[Full Soul Gem]] in his Bag of Holding.
+
 ## Additional Details
 
+
+**Level history (OOC):** Starting level 9; level 13 at the Session 37 checkpoint; working level 14 in Batch 14 (exact award unverified); level 16 at the Session 57 split. See the progression ledger for chronology.
 
 ### Unique Abilities
 

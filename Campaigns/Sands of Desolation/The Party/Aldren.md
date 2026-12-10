@@ -11,14 +11,14 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Lawful Good
-statusAsOf: '[[The Gay Clicker]]'
+statusAsOf: '[[Castlevania]]'
 player: Ben
 race: Aarakocra
-class: "[[Fighter]]"
-subclass: "[[Echo Knight]]"
+class: '[[Fighter]]'
+subclass: '[[Echo Knight]]'
 level: 16
 home: null
-location: '[[Gaia''s Cradle]]'
+location: '[[Castle Ravenbrook]]'
 affiliations: []
 relations: []
 image: null
@@ -46,21 +46,15 @@ startingLevel: 16
 
 ## Description
 
-
-
-Former king whose kingdom was afflicted by a mind parasite.
+An Aarakocra [[Fighter]] and [[Echo Knight]], a former king whose kingdom was afflicted by a mind parasite. He travels with [[Waffles]], his friend, and is part of the Shadowfell expedition. He can summon a sand soldier.
 
 ## Background & History
 
-
-
-Returns from Shadows Over Mourn; recounts the deaths of his brother and mother.
+Aldren returns from the earlier Shadows Over Mourn campaign. He recounts losing family members; during his Shadowfell amnesia he recalls the deaths of his father, best friend and mother, and fears a renewed invasion of his homeland. The earlier account also mentions his brother's death. The exact chronology and present condition of his kingdom remain incompletely documented.
 
 ## Personality & Motivations
 
-
-
-Waffles’s friend.
+His homeland and the losses associated with it are deeply significant to him. During magical amnesia he fears renewed devastation, though that episode is not evidence of his ordinary personality. He works closely with Waffles and helps defend the company. His longer-term personal objectives remain unestablished.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -295,6 +289,8 @@ if (mysteries.length) {
 
 
 - **[[The Gay Clicker]] (Session 57):** Assigned to the Shadowfell party at the formal split; all characters advance to **level 16**.
+
+- **[[Castlevania]] (Session 65):** Suffers Shadowfell amnesia, relives fears about his homeland and is restored by Greater Restoration, probably cast by Wynn. Carries the Beaconer Plant only provisionally (player guess).
 
 ## Additional Details
 

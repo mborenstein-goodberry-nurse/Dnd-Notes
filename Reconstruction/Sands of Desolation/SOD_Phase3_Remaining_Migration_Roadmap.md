@@ -5,25 +5,25 @@ tags:
 ---
 # Sands of Desolation — Remaining Migration Roadmap
 
-> [!info] Planning snapshot — December 8, 2026
-> Phase 3, Batch 16 reviewed through Session 56; actual final export checked. Batch 17 is next. Dalton’s two item questions are explicitly deferred and non-blocking. This roadmap reflects reviewed checkpoints and provisional future numbering, not a final chronology or proof of Git synchronization.
+> [!info] Planning snapshot — December 10, 2026
+> Phase 3, Batch 19 reviewed through Session 65; actual final export checked. Batch 20 is next. Dalton’s Thornwick and Veldrin questions are explicitly deferred and non-blocking. This roadmap reflects reviewed checkpoints and provisional future numbering, not a final chronology or proof of Git synchronization.
 
 ## Progress at a glance
 
 | Milestone | Status |
 |---|---|
-| Last reviewed main session | 56 — Thornwick Fingered Gideon... TO DEATH!!! (January 9, 2026) |
-| Completed batch | 16 — Sessions 53–56 |
-| Next batch | 17 — Sessions 57–59 |
+| Last reviewed main session | 65 — Castlevania (March 13, 2026) |
+| Completed batch | 19 — Sessions 63–65 |
+| Next batch | 20 — Sessions 66–68.5 (proposed) |
 | Original archived target (projected numbering) | 86 (legacy Session 92) |
-| Main sessions reviewed against original scope | 56 of 86 (65.1%); 30 remaining |
+| Main sessions reviewed against original scope | 65 of 86 (75.6%); 21 remaining |
 | Latest tracked session label | 93 (provisional; later labels not yet normalized) |
-| Progress against latest tracked target | 56 of 93 (60.2%), illustrative only |
+| Progress against latest tracked target | 65 of 93 (69.9%), illustrative only |
 | Sessions remaining before recordings resume | 0 — recordings resume consistently in Batch 17 |
 | Assigned recording coverage, Sessions 50–86 | 32 of 37 (~86%) |
 | Assigned recording coverage, Sessions 57–86 | 28 of 30 (~93%) |
 
-Counts exclude fractional sessions and include documented evidence-gap checkpoints, not only fully recoverable narratives. The actual Batch 16 Final export contains 60 unique reviewed checkpoint journals (0–56 including 2.5, 15.5 and 49.5). The original target of 86 and the later tracked label 93 are planning figures: seven additional main sessions is a provisional catch-up estimate, not a verified count of post-archive sessions. Later journals still use legacy numbering; normalize the backlog before comparing totals. Worldbuilding and final consolidation are separate from session-count progress.
+Counts exclude fractional sessions and include documented evidence-gap checkpoints, not only fully recoverable narratives. The actual Batch 19 Final export contains 69 unique reviewed checkpoint journals (0–65 including 2.5, 15.5 and 49.5). The original target of 86 and the later tracked label 93 are planning figures: seven additional main sessions is a provisional catch-up estimate, not a verified count of post-archive sessions. Later journals still use legacy numbering; normalize the backlog before comparing totals. Worldbuilding and final consolidation are separate from session-count progress.
 
 ## Batch 12 — Finish the handwritten evidence
 
@@ -128,11 +128,32 @@ Following the events involving Gideon and the Sovereign, the campaign begins run
 
 Both parties advance to level 16 in Session 57; subsequent advancement is party-specific. Material Plane sessions 58–59 reviewed. See [[SOD_Phase3_Batch17_Final_Closeout]] and [[SOD_Phase3_Batch17_Final_Checks_Audit]]. Player review complete; correction overlay and deletion manifest require local import. No Git action performed.
 
-## Batches 18 onward — The recording-rich era
+## Batches 18–19 — Complete (reviewed through Session 65)
 
-**Sessions 60–86 | February 2026 onward**
+| Session | Journal | Evidence |
+|---:|---|---|
+| 60 | What the hell happened at Tangambalanga | A20 |
+| 61 | Battle for Weary's Keep | A21 |
+| 62 | Collin Fucks Me In-Game | A22–23 |
+| 63 | We Go Under Mourn | A24 |
+| 64 | The Shadows Loom | A25 |
+| 65 | Castlevania | A26–27 |
 
-The prior inventory assigned recordings to 28 of the 30 main sessions from 57–86; Sessions 57–59 are now reviewed. Some have multiple recordings and original journals. Return to approximately three-session batches, adjusting for narrative boundaries, supplemental sessions, and the two-party structure.
+Batch 18 final audit is present. Batch 19 actual export checked; see [[SOD_Phase3_Batch19_Final_Checks_Audit]] and [[SOD_Phase3_Batch19_Final_Closeout]]. Both parties retain working level 16 at the Batch 19 checkpoint. The Shadowfell arc provides new planar geography, the Raven Queen's imprisonment, the Fox's takeover, and Arcana Unleashed history. No new mandatory DM questions.
+
+### Standing reconstruction refinements (owner-approved Batch 19)
+
+- Review the entire note whenever any worldbuilding entity is touched: all applicable metadata, summary, description, background, motivations, relationships, affiliations, details and chronological history. Preserve established facts and evidence boundaries; do not fill unknowns by invention. Extend the final campaign-wide audit to untouched entities.
+- Home uses the most specific established homeland/home link, even if only a plane, continent or region is known; refine as evidence improves. Distinguish home from current whereabouts.
+- Use `[!summary|red]` for initiative. For bestiary entries, ensure a suitable registered definition exists or supply a self-contained inline statblock; live rendering remains a local check.
+- Count two relevant batches for historical Await Evidence, not two unrelated party batches; log evidence opportunities, pause when appropriate and maintain the resolved-question register. Keep the Fox soul-separation referent deferred until the Shadowfell arc ends. See [[Deferred Evidence Ledger]].
+- Incorporate these standards into the next Handbook maintenance pass; do not alter shared templates as part of campaign reconstruction.
+
+## Batches 20 onward — The recording-rich era
+
+**Sessions 66–86 | March 2026 onward**
+
+The prior inventory assigned recordings to 28 of the 30 main sessions from 57–86; Sessions 57–65 are now reviewed. Some have multiple recordings and original journals. Return to approximately three-session batches, adjusting for narrative boundaries, supplemental sessions, and the two-party structure.
 
 | Session | Date | Evidence issue / action |
 |---:|---|---|
@@ -183,10 +204,10 @@ Distinguish direct evidence, player recollection, DM confirmation, inference, an
 | 14 | 47–49 | Complete; journal-only stretch finished |
 | 15 | 50–52 | Reviewed; final audit present |
 | 16 | 53–56 | Complete; Dalton item follow-up deferred |
-| 17 | 57–59 | Next — A16–19; party transition and level attribution |
-| 18 | 60–62 | Recording-based reconstruction |
-| 19 | 63–65 | Recording-based reconstruction |
-| 20 | 66–68.5 | Chronology and supplemental session |
+| 17 | 57–59 | Complete — A16–19; party transition and level attribution |
+| 18 | 60–62 | Complete — Material Plane party, Tangambalanga and Weary’s family |
+| 19 | 63–65 | Complete — Shadowfell expedition and Castle Ravenbrook |
+| 20 | 66–68.5 | Next — verify chronology, A28–32 assignments and supplemental session |
 | 21 | 69–71 | Includes Emily's missed-session notes |
 | 22 | 72–74 | Recording-based reconstruction |
 | 23 | 75–77 | Includes July evidence gap |
@@ -218,8 +239,8 @@ Session 86 is the original archive milestone, not the end of the migration. Cont
 Maintain distinct categories for shared party knowledge, private character knowledge, OOC knowledge, and speculative theories. Continue improving the vault without conflating vault development with campaign reconstruction.
 
 > [!note] Current assessment
-> Batch 16 is complete for historical reconstruction through Session 56, with two non-blocking item questions deferred. We have reviewed 65.1% of the original projected archive. Batch 17 has recordings for all three planned sessions. Sessions 18, 39, 41 and 75 remain identified major narrative gaps; Session 56’s central outcome is recovered, though detailed combat evidence is sparse. Later backlog count and numbering remain provisional.
+> Batch 19 is complete for historical reconstruction through Session 65 within the reviewed scope. We have reviewed 75.6% of the original projected archive. Batch 20 has candidate recordings for its main sessions; verify assignments and the legacy Session 72 date. Dalton’s outstanding questions are nonblocking. Sessions 18, 39, 41 and 75 remain identified major narrative gaps; Session 56’s central outcome is recovered, though detailed combat evidence is sparse. Later backlog count and numbering remain provisional.
 
 ---
 
-*Basis: prior roadmap, Batch 15 final audit, December 8 Batch 16 Final export, reviewed overlays and Phase 2 evidence crosswalk. Actual Batch 16 export checked for normalized patch parity and scoped static integrity. Live rendering, application of this closeout overlay, branch status and future source assignments remain unverified.*
+*Basis: prior roadmap, actual Batch 19 Final export, approved overlays, prior audit records and Phase 2 evidence crosswalk. Final export checked for exact patch parity and scoped static integrity. Live rendering, application of this closeout overlay, branch status and future source assignments remain unverified.*

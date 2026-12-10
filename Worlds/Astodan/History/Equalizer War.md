@@ -3,7 +3,7 @@ type: Historical Event
 world: Astodan
 campaigns:
   - Sands of Desolation
-summary: An ancient global war against the Scorpinox Empire, reportedly fought for a millennium and ended by a catastrophic spell that devastated the empire and gave rise to the Wastes.
+summary: An ancient global war against the Scorpinox Empire, reportedly fought for a millennium, tentatively dated to roughly a millennium before the present, and ended by a catastrophic spell that devastated the empire and gave rise to the Wastes.
 aliases: []
 tags: []
 ---
@@ -18,7 +18,7 @@ A catastrophic spell ultimately destroyed the empire, reducing its heartland to 
 
 ## Chronology and naming
 - **Duration:** About **1,000 years of warfare**. This is the length of the conflict, **not** a confirmed age for its conclusion.
-- **End:** Described as **centuries ago**, with no precise date or year established.
+- **End:** Earlier described as **centuries ago**. A later player-supplied dating clue places the war approximately **1,000 years ago, give or take**; the precise date, uncertainty range and whether the clue refers specifically to its conclusion are not established. This estimate is independent of the reported duration.
 - **City name:** **City of Brass** is the ancient original name; **City of Rust** was already common in campaigns preceding Sands of Desolation. Learning the old name was a historical discovery, not a new renaming in this campaign.
 - **Empire name:** **Scorpinox / Scorpinosis** are both in the recovered notes; do not arbitrarily pick one as DM-confirmed spelling.
 
@@ -39,7 +39,11 @@ A catastrophic spell ultimately destroyed the empire, reducing its heartland to 
 >
 > **Knowledge distinction:** This note is a cross-campaign **historical reference**, not proof that every character in Sands of Desolation knew all these facts. Weary's prior-campaign access to forgotten history is referenced in the original briefing; the specific knowledge Diane, Weary, or the party shared at each in-character point must be established independently.
 
+> [!warning]- ✧ Batch 19 supplemental chronology (December 10, 2026)
+> [[Arcana Unleashed]] broke up before the war, with one member leaving; [[Godric Griffith]] disappeared after the war. Exact dates, departing member and causal relationships are unknown. These are retrospective lore supplied by Mason, not backdated character knowledge. The war’s duration remains distinct from time elapsed since its conclusion. Mason additionally recalls a more specific clue dating the war to roughly a thousand years ago, give or take; exact original source and date reference remain unverified. This raises a question about the longevity or continued presence of former members, without establishing that all survived.
+
 ## Open historical questions
+- How can former members of [[Arcana Unleashed]] still be active or present in the modern era given the approximate age of the war? Which members persisted, and by what means?
 - Who cast the cataclysmic spell, and what were its intended effects?
 - What were the identities and fates of the three Scorpinox emperors?
 - Where exactly was the rejuvenation engine manufactured, and why was it divided after its creation?

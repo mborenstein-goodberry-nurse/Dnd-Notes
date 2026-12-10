@@ -14,16 +14,24 @@ fc-date:
   day: 0
 pixel-banner-flag-color: blue
 fc-category: Quests
-status: Undiscovered
+status: Active
 reconstructionOriginalStatus: Completed
-summary: Find Wynn's home to see if there is a way inside the city of brass
+summary: Locate Wynn’s former Shadar-Kai village as an alternative source of assistance and possible route into the Shadowfell City of Brass; deferred in favor of Castle Ravenbrook.
 tags: []
-questGiver: []
-assigned: null
-people: []
-places: []
-organizations: []
-mysteries: []
+questGiver: '[[Narci]]'
+assigned: '[[We Go Under Mourn]]'
+people:
+- '[[Narci]]'
+- '[[Wynn]]'
+- '[[Caspian]]'
+places:
+- '[[Shadowfell (Astodan)]]'
+- '[[City of Brass (Shadowfell)]]'
+organizations:
+- '[[Shadar-Kai]]'
+mysteries:
+- '[[Wynn''s Curse and Exile]]'
+party: Shadowfell
 ---
 ### [[Find Wynn's Home]]
 
@@ -44,29 +52,32 @@ mysteries: []
 > >
 > > **Assigned:** `=this.assigned`
 > >
+> > **Party:** `=this.party`
+> >
 > > **Quest #:** `=this.questNum`
 
 #### Overview
 
+Narci identifies Wynn’s former community as a possible source of help. Wynn wishes to visit his family and proposes going there first. The party chooses Castle Ravenbrook, leaving the village as an available alternative; no visit is established by Session 65.
 
-
-Find [[Wynn]]'s home to see if there is a way inside the city of brass
 
 #### Progression
 
+- [ ] Locate and reach Wynn’s former village
+- [ ] Determine whether the community can assist the party in entering the city
 
-
-- [x] Find [[Wynn]]'s Home 
-- [x] See if there's a way into the City of Brass
 
 #### Developments
+
+- **[[We Go Under Mourn]] (Session 63):** Wynn describes the village and suggests visiting; Caspian wins the contest deciding the castle route.
+- **[[The Shadows Loom]] (Session 64):** Village remains an alternative if the castle cannot help.
+- **[[Castlevania]] (Session 65):** The party discusses traveling north to the village or entering the city. Frail provides a possible city route; the village remains unvisited.
 
 
 #### Rewards
 
+Potential assistance or route into the city, not guaranteed; opportunity for Wynn to seek his family.
 
-
-A way into the city of brass
 
 #### Related Entities
 ```dataviewjs

@@ -4,7 +4,7 @@ date: 12-03-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Unknown
+status: Disbanded
 statusAsOf: null
 attitude: Unknown
 organizationType: Adventuring Party
@@ -13,8 +13,8 @@ relations: []
 headquarters: null
 leader: null
 aliases: []
-summary: Pre-war adventuring party depicted in a historical portrait; purpose and present status unknown.
-image: '[[z_Assets/Sands of Desolation/Incomplete Arcana Unleashed Portrait.jpg]]'
+summary: Pre-Equalizer War adventuring party; disbanded before the war, original purpose unknown.
+image: '[[z_Assets/Sands of Desolation/Arcana Unleashed Painting.png]]'
 tags: []
 ---
 
@@ -90,11 +90,11 @@ tags: []
 In Session 52, [[Worlds/Astodan/People/Narci|Narci]] describes [[Worlds/Astodan/People/Sylas|Sylas]] as an armorer, mechanic and supplier for the old adventuring party. This establishes a historical association, not formal party membership.
 
 
-An adventuring party that existed before the Equalizer War, represented in a historical painting encountered at the royal ball.
+An adventuring party that existed and disbanded before the [[Equalizer War]], represented in a historical painting encountered at the royal ball. A retrospective dating clue places the war roughly a millennium before the present, raising the unresolved question of how former members or their influence persist today. The exact chronology and individual fates remain uncertain.
 
 ## Purpose & Activities
 
-Wiley confirms the group was an adventuring party before the war. Its purpose, founding date, activities and subsequent fate remain unknown.
+Wiley confirms the group was an adventuring party before the war. Its purpose, founding date and activities remain unknown. Retrospective lore establishes that the party disbanded before the war; the cause is not known.
 
 ## Members & Leadership
 ```dataviewjs
@@ -330,3 +330,12 @@ if (quests.length) {
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > Retrospective roster: [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]], [[Worlds/Astodan/People/Godric Griffith|Godric Griffith]], [[Worlds/Astodan/People/Zayn Elrash|Zayn Elrash]], [[Worlds/Astodan/People/Karnet|Karnet]]; [[Worlds/Astodan/People/Thrax|Thrax]] was the original fifth member (Wiley). See [[SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|supplemental evidence]]. The five corroborated historical affiliations populate the member table; this does not establish present-day membership or what the party recognized in Session 40.
+
+> [!warning]- ✧ Batch 19 retrospective evidence
+> Full five-member portrait supplied by Mason on December 10, 2026. One member left and the party broke up before the Equalizer War; the departing member and causal sequence are unknown. Wiley and Emily encouraged asking what the party’s original purpose was. This is an OOC hint, not a revealed answer or evidence of what the party knew at Session 65. Original incomplete portrait is retained in [[Painting - Arcana Unleashed]].
+
+## Related Mysteries
+
+- [[The Purpose of Arcana Unleashed]]
+- [[The Longevity of Arcana Unleashed]]
+- [[Godric Griffith's Ascension]]

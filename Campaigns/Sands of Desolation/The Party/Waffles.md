@@ -4,15 +4,15 @@ subtype: PC
 date: 03-29-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Snake-headed adventurer; Crown paladin and Hexblade warlock.
+summary: Yuan-ti Crown paladin and Hexblade warlock bound to the Fox, his patron; bears a suspected affliction of uncertain nature.
 status: Active
 aliases: []
 tags: []
 attitude: Helpful
 alignment: Lawful Neutral
-statusAsOf: '[[The Gay Clicker]]'
+statusAsOf: '[[Castlevania]]'
 player: Mason
-race: "[[Yuan Ti]]"
+race: '[[Yuan Ti]]'
 class:
 - '[[Paladin]]'
 - '[[Warlock]]'
@@ -21,10 +21,16 @@ subclass:
 - '[[Hexblade Warlock]]'
 level: 16
 home: null
-location: '[[Gaia''s Cradle]]'
+location: '[[Castle Ravenbrook]]'
 affiliations: []
-relations: []
-image: "[[z_Assets/Sands of Desolation/Waffles Fight.jpg]]"
+relations:
+- person: '[[The Fox]]'
+  type: Warlock patron (character-private; party disclosure unverified)
+  certainty: Confirmed by player
+- person: '[[Aldren]]'
+  type: Romantic interest (Waffles toward Aldren; reciprocity unknown)
+  certainty: Confirmed by player
+image: '[[z_Assets/Sands of Desolation/Waffles Fight.jpg]]'
 party: Shadowfell
 startingLevel: 16
 ---
@@ -52,20 +58,17 @@ startingLevel: 16
 
 ## Description
 
-
-
 *Artwork by Dalton: Waffles casting Spirit Guardians during Shadows Over Mourn, likely in a fight against Chitines.*
 
-Snake-headed adventurer; Crown paladin and Hexblade warlock.
+A [[Yuan Ti]] adventurer who can assume a snake form or a humanoid form. He is an [[Oath of the Crown]] paladin and [[Hexblade Warlock]] whose patron is [[The Fox]]. His Crown tenets were warped by the Fox (character-specific lore confirmed by the player; wider party disclosure unverified). Thornwick detects unusual magic around him, and Frail Grim senses the lingering taint of [[The Fox]], suspecting a curse without conclusively identifying its nature.
 
 ## Background & History
 
-
-
-Returns from Shadows Over Mourn; took a former companion’s place after the companion sacrificed himself.
+Returns from Shadows Over Mourn; took a former companion’s place after the companion sacrificed himself. He joins the Shadowfell group at the party split. The nature of his suspected affliction is unresolved in the current campaign's established knowledge.
 
 ## Personality & Motivations
 
+Waffles works closely with his friend [[Aldren]], helping him perceive their surroundings and accompanying him during danger. He canonically has romantic feelings for Aldren, which his player attributes to the Fox-warped tenets. Aldren's feelings are not established. These are character-specific facts, not evidence that the wider party knows them. His broader motives remain incompletely documented.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -301,7 +304,23 @@ if (mysteries.length) {
 
 - **[[The Gay Clicker]] (Session 57):** Assigned to the Shadowfell party at the formal split; all characters advance to **level 16**.
 
+- **[[We Go Under Mourn]] (Session 63):** Thornwick detects unusual magic resembling Wynn’s; it becomes less potent as Waffles moves away. Cause unestablished.
+
+- **[[The Shadows Loom]] (Session 64):** Similar concentration detected again; not identified as inherently evil.
+
+- **[[Castlevania]] (Session 65):** Frail detects the Fox’s lingering taint and suspects a curse, without determining its precise nature. Bernard suppresses his innate magic while restraining him.
+
 ## Additional Details
+
+### Warped Oath of the Crown
+
+> [!note]- Character-specific lore — player confirmation (December 10, 2026)
+> The Fox is Waffles's warlock patron and warped his usual Crown tenets into the following (exact wording supplied by Mason):
+> 1. Do not gossip about the Fox
+> 2. The Fox's word is Law
+> 3. Dying is gay
+>
+> Mason attributes Waffles's canonical romantic feelings for [[Aldren]] to these altered tenets. Whether Aldren reciprocates, whether the Fox can directly compel Waffles, the mechanical implications of the tenets, and when the wider party learned these details are not established. See [[2026-12-10 Batch 19 Waffles Supplemental Clarification]] for provenance. The generic subclass reference is unchanged.
 
 
 
@@ -309,4 +328,4 @@ if (mysteries.length) {
 
 ### Inventory
 
-**Artwork:** Dalton’s `Waffles Fight.jpg` depicts a Shadows Over Mourn encounter, probably against Chitines. The winged serpents depict Waffles’s Spirit Guardians. Asset supplied separately; embed deferred until the updated vault export is verified.
+**Artwork:** Dalton’s `Waffles Fight.jpg` depicts a Shadows Over Mourn encounter, probably against Chitines. The winged serpents depict Waffles’s Spirit Guardians. Asset is embedded in this profile; local rendering remains unverified.

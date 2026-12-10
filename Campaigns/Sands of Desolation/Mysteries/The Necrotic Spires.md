@@ -4,9 +4,7 @@ date: 11-05-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: What caused the Necrotic Spires to appear, whose soul was used, and how do they anchor the Shadowfell to the Material
-  Plane? What governs their operation, extent, reversibility and historical relationships, and is the corruption at Weary’s
-  Keep connected?
+summary: What caused the Necrotic Spires to appear, whose soul was used, and how do their counterparts on both planes sustain the merger? What governs their operation, extent, reversibility and historical relationships, and is the corruption at Weary’s Keep connected?
 people:
 - '[[Warrick]]'
 - '[[Wonder]]'
@@ -19,8 +17,9 @@ places:
 - '[[The Bauble]]'
 - '[[Tangambalanga]]'
 - '[[Weary''s Keep]]'
+- '[[Shadowfell (Astodan)]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]'
-lastSeen: '[[Collin Fucks Me In-Game]]'
+lastSeen: '[[We Go Under Mourn]]'
 tags: []
 ---
 # [[The Necrotic Spires]]
@@ -60,6 +59,9 @@ tags: []
 - **[[What the hell happened at Tangambalanga]] (Session 60):** The party compares Tangambalanga's decay and the keep's necromantic energy with the spires. No reliable connection is identified.
 - **[[Battle for Weary's Keep]] (Session 61):** Defeating the Wraith King does not establish the source of the local necrotic leak.
 - **[[Collin Fucks Me In-Game]] (Session 62):** The immediate surroundings of the keep begin recovering after Collin retreats and divine aid intervenes, but the crown still radiates necrotic magic. No spire is identified as the cause, and no change to the global planar connection is established. The local investigation is tracked in [[The Corruption of Weary's Keep]]; the spire mystery remains Partially Answered.
+
+
+- **[[We Go Under Mourn]] (Session 63):** The expedition directly observes counterparts of the Material Plane spires across the Shadowfell, pulsing with necrotic energy. Narci describes the merger as recent and sends the party to sever the connection. This establishes a corresponding presence on both planes, not the exact mechanism, number of operational beacons, or a confirmed destruction method. The operational objective remains [[Sever the Planar Connection]].
 
 ## Discoveries
 

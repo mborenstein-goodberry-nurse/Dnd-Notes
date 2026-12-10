@@ -4,7 +4,7 @@ subtype: PC
 date: 03-31-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Shadar-Kai realm wanderer introduced in Session 49; Divine Soul sorcerer with unusual green healing magic and an unresolved curse.
+summary: Shadar-Kai Divine Soul sorcerer exiled from the Shadowfell; bears the Fox’s confirmed curse and names Godric Griffith as his patron.
 status: Active
 aliases:
 - Wynn
@@ -12,14 +12,14 @@ aliases:
 tags: []
 alignment: Neutral
 attitude: Friendly
-statusAsOf: '[[The Gay Clicker]]'
+statusAsOf: '[[Castlevania]]'
 player: Zach
 race: '[[Shadar-Kai]]'
 class: '[[Sorcerer]]'
 subclass: '[[Divine Soul]]'
 level: 16
-home: null
-location: '[[Gaia''s Cradle]]'
+home: '[[Shadowfell (Astodan)]]'
+location: '[[Castle Ravenbrook]]'
 affiliations: []
 relations:
 - person: '[[Godric Griffith]]'
@@ -50,14 +50,17 @@ party: Shadowfell
 
 ## Description
 
-Pale skin, fair mid-length hair, vest over a white shirt, loose tie and cane. His arm tattoo reads “never bend nor break”; fox ears are described near the left side of his neck at the collar. Their nature is unknown. His healing magic appears green and necrotic-like. He is described as cursed; details remain unknown.
+Wynn Vozen is a [[Shadar-Kai]] wanderer between realms and a [[Divine Soul]] sorcerer. He has pale skin, fair mid-length hair, a vest over a white shirt, a loose tie and a cane. His arm tattoo reads “never bend nor break.” His healing magic appears green and necrotic-like.
 
+A full fox-head brand, separate from his Barrier Tattoo, emits necrotic energy and reacts painfully to the Fox's coins. Wynn says [[The Fox]] branded him in disguise to sever his divine light; [[Frail Grim]] confirms that the brand is a curse. Its exact mechanics and possible cure are unknown. He names [[Godric Griffith]] as his patron.
 
 ## Background & History
 
+Wynn comes from an unnamed outlying village in the [[Shadowfell (Astodan)|Shadowfell]] where the light resembles persistent amber twilight. He says the [[Raven Queen]] banished him without explaining why, and his parents were unaware of his banishment at the time. His family's present whereabouts and condition are unknown. Frail Grim places the Fox's takeover shortly after his exile, approximately one year before the expedition, and suggests that he may have had a purpose on the Material Plane. The chronology and connection remain uncertain.
 
 ## Personality & Motivations
 
+Wynn hopes to return to his family and understand his exile and curse. He is familiar with the dangers around his home and warns his companions against entering the Shadowfell forest. He helps his companions through healing and protective magic. His broader personal aims and the reason for his banishment remain unresolved.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -310,6 +313,10 @@ if (mysteries.length) {
 - **[[The Gay Clicker]] (Session 57):** Assigned to the Shadowfell party at the formal split; all characters advance to **level 16**.
 
 - **[[The Gay Clicker]] (Session 57):** The planar merger lifts a restriction on discussing his past. Says the Fox rules the Shadowfell, the Raven Queen has lost control, and the disguised Fox branded him to sever his divine light. Banished by the Raven Queen, reason unknown; family whereabouts unknown. The Fox’s coins cause the brand pain. Names [[Godric Griffith]] as patron. His suspicion of an undead army is not verified.
+
+- **[[We Go Under Mourn]] (Session 63):** Reveals parents did not know of his banishment; home is an unnamed village with amber twilight. Fox-head brand emits necrotic magic, separate from his Barrier Tattoo.
+
+- **[[Castlevania]] (Session 65):** Frail confirms the fox-head brand is a curse; reports the Fox’s takeover followed Wynn’s banishment roughly a year earlier. Wynn likely casts Greater Restoration on Jonks and Aldren.
 
 ## Additional Details
 

@@ -5,7 +5,7 @@ campaign: Sands of Desolation
 world: Astodan
 class: '[[Paladin]]'
 subclass: '[[Oathbreaker]]'
-summary: A distinct person who shares the body recorded under Arthur Morgan; separate personal history is still being reconstructed.
+summary: Oathbreaker paladin sharing a body with Damien after Arthur’s death; regards Sprout as his adopted child.
 aliases:
 - Soren Hellborne
 affiliations: []
@@ -41,7 +41,7 @@ Soren has a **direct, irreverent, and forceful** manner. He is willing to resort
 
 ## Background & History
 
-How the shared-body arrangement began and what personal history belongs uniquely to Soren have not yet been established from the reconstructed campaign record. The legacy label **“Soren Hellborne”** appears in earlier Arthur note aliases; its use as a definitive surname is unconfirmed and is preserved only for link compatibility.
+How the shared-body arrangement began remains unknown. Soren confessed responsibility for the devastated Outskirts settlement; the circumstances are recorded in Campaign History & Knowledge. After Graves extracted Arthur, Soren and Damien survived in the shared body and received a prosthetic leg. Soren regards Sprout as his adopted child. The surviving occupants now travel with the Shadowfell group. The legacy label **“Soren Hellborne”** is preserved for link compatibility; its use as a definitive surname remains unconfirmed.
 
 ## Relationships & Motivations
 
@@ -74,7 +74,7 @@ if (affiliations.length) {
 }
 ```
 
-Soren's individual relationships, allegiances, and long-term goals remain unverified. No personal animosity or general behavioral profile is inferred from a single retrospective account of violence.
+Soren’s relationship with Sprout and shared-body relationship with Damien are established; his patron identity, broader allegiances and long-term goals remain unresolved. No personal animosity or general behavioral profile is inferred from a single retrospective account of violence.
 
 ## Campaign History & Knowledge
 
@@ -103,6 +103,8 @@ Soren's individual relationships, allegiances, and long-term goals remain unveri
 - **[[Campaigns/Sands of Desolation/Session Journal/Bring Back Bang!|Bring Back Bang!]] (Session 55):** Pours a cauldron’s contents onto two Radiant Idols.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Shared body likely present at the final battle (DM recollection); individual actions and control unknown.
+
+- **[[The Shadows Loom]] (Session 64):** Both Soren and Damien are recorded making Wisdom saves during the expedition; the exact speaker of the shared-body account of anger and loss is uncertain.
 
 ## Shared Body
 

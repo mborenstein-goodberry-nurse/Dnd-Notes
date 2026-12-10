@@ -5,8 +5,8 @@ date: 12-03-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Unknown
-statusAsOf: '[[The Gay Clicker]]'
+status: Missing
+statusAsOf: null
 attitude: Unknown
 location: null
 home: null
@@ -21,7 +21,8 @@ relations:
   type: Divine patron of
   certainty: Confirmed by Wynn’s testimony
 aliases: []
-summary: "First king of the Griffin Empire, historical Arcana Unleashed member and Wynn's patron."
+summary: First king of the Griffin Empire, historical Arcana Unleashed member and Wynn’s patron; disappeared after
+  the Equalizer War (retrospective lore).
 portrait: '[[z_Assets/Sands of Desolation/Godric Griffith (Arcana Unleashed).png]]'
 tags: []
 ---
@@ -304,3 +305,6 @@ if (mysteries.length) {
 > The historical portrait is assigned to Godric by elimination from the supplied set; the contributor confirms the roster, not the individual artwork assignment in words. The image shows a historical appearance, not necessarily his current form. Source: [[SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|Arcana Unleashed supplemental evidence]].
 
 > The historical artwork is displayed in the overview.
+
+> [!warning]- ✧ Batch 19 retrospective lore
+> Mason reports Godric disappeared after the Equalizer War. Exact timing, fate and whereabouts are unknown. This does not imply death, contradict Wynn’s patron testimony, or establish when the adventurers learned the disappearance. The Session 63 journal’s ambiguous Griffin Empire reference likely concerns Godric but is not independently attributable in A24.

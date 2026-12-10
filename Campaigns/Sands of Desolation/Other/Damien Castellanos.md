@@ -5,7 +5,7 @@ campaign: Sands of Desolation
 world: Astodan
 class: '[[Paladin]]'
 subclass: Modified Oath of Treachery (Unearthed Arcana; homebrew)
-summary: Distinct person sharing a body with Arthur Morgan; privately introduced in Session 12.
+summary: Paladin created by Sylas according to his own account; survives in a shared body with Soren after Arthur’s death.
 aliases:
 - Damien
 - Damian
@@ -40,7 +40,7 @@ Damien tends to be **resourceful, observant, and guarded**. He is willing to sco
 
 ## Background & History
 
-Damien and Arthur share many experiences by virtue of inhabiting the same body, but they are **not interchangeable people**. Which memories or experiences belong uniquely to Damien has not yet been established in the reconstructed Sessions 1–15.
+Damien and Arthur shared many experiences but were not interchangeable people. Damien recalls enslavement and being raised by [[Graves Hellborne]]; he reports that [[Sylas]] created him. The details of his creation, upbringing and suspected programming remain unclear. Arthur died when Graves extracted him from the shared body; Damien and Soren survived and now share the body, which has a prosthetic leg. They travel with the Shadowfell group. His earlier connection to Isabelle is established, but its full nature and private motivations are not common party knowledge.
 
 ## Relationships & Motivations
 
@@ -76,7 +76,7 @@ if (affiliations.length) {
 
 **Session 12 (private introduction):** [[Diane]] and [[Weary]] met Damien; this does not establish a separate personal relationship with either or imply that the rest of the party knows about him.
 
-Damien's individual goals, affiliations, and further relationships remain unconfirmed. His personal connections should be recorded here, not assigned to Arthur merely because they share a body.
+Damien’s broader individual goals and affiliations remain incompletely established. His connection to Graves, reported creation by Sylas and support of Isabelle are documented above and in campaign history. His personal connections should be recorded here, not assigned to Arthur merely because they share a body.
 
 ## Campaign History & Knowledge
 
@@ -108,6 +108,12 @@ Damien's individual goals, affiliations, and further relationships remain unconf
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!|Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Shared body likely present at the final battle (DM recollection); individual actions and control unknown.
 
+- **[[We Go Under Mourn]] (Session 63):** Active consciousness when the Shadowfell expedition begins.
+
+- **[[The Shadows Loom]] (Session 64):** Participates in the journey and discusses personal history during the night watches; both consciousnesses make Wisdom saves.
+
+- **[[Castlevania]] (Session 65):** Uses Gaseous Form to enter the castle and seeks a safer route into the city from Frail Grim.
+
 ## Shared Body
 
 The body and its party mechanics are tracked through [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur's Party note]]. Personal history, agency, and relationships should be attributed to Damien here **only when supported by the evidence**, rather than duplicated automatically from Arthur.
@@ -120,4 +126,3 @@ The body and its party mechanics are tracked through [[Campaigns/Sands of Desola
 **OOC character-build confirmation (Emily, November 2026):** Damien is a paladin using a **homebrewed modification of Unearthed Arcana's Oath of Treachery**. Emily corrected her initial recollection of “Trickery” to **Treachery**. The exact homebrew features have not been provided, and this does not identify the controller of the Session 14 New Phyrexia scene or the Session 26 Owlbear attack. Keep all three shared-body identities distinct.
 
 After Session 46 the roster anchor continues to represent the surviving body; Arthur himself is dead. Do not attribute the other occupants’ histories to Arthur.
-

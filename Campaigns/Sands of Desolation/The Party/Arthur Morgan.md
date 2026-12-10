@@ -4,8 +4,8 @@ subtype: PC
 date: 03-29-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: 'Shared-body roster anchor: Arthur Morgan died in Session 46; Damien and Soren survive in the body. Individual histories are tracked
-  separately.'
+summary: 'Shared-body roster anchor: Arthur Morgan died in Session 46; Damien and Soren survive in the body. Individual
+  histories are tracked separately.'
 status: Active
 aliases:
 - Arthur
@@ -15,7 +15,7 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Unaligned
-statusAsOf: '[[The Gay Clicker]]'
+statusAsOf: '[[Castlevania]]'
 player: Emily
 race: '[[Human]]'
 class: '[[Paladin]]'
@@ -23,7 +23,7 @@ subclass: '[[Oath of Redemption]]'
 level: 16
 startingLevel: 9
 home: '[[Sparrow]]'
-location: '[[Gaia''s Cradle]]'
+location: '[[Castle Ravenbrook]]'
 affiliations: []
 relations:
 - person: '[[Damien Castellanos]]'
@@ -61,11 +61,11 @@ party: Shadowfell
 
 ## Description
 
-**Level history (OOC):** Starting level 9 (Session 1); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Returned to Active status in Session 37.
+**Level history (OOC):** Arthur began at level 9 and his last established individual working level was 13. The surviving shared-body roster anchor is level 16 as of Session 57; this is not Arthur’s individual advancement.
 
-Arthur Morgan is a **human paladin in the party's roster**, originally from [[Sparrow]]. He has deliberately presented a **disguised appearance** to others; in a private conversation with [[Thornwick]], he explained that people perceived as different had been mistreated. The appearance underneath that disguise has not been securely documented. Arthur and [[Damien Castellanos]] are distinct people sharing the same body, a secret first explicitly discussed with only selected companions. [[Soren]] is documented separately; do not assign a particular scene to him without evidence.
+Arthur Morgan was a **human paladin in the party's roster**, originally from [[Sparrow]]. He has deliberately presented a **disguised appearance** to others; in a private conversation with [[Thornwick]], he explained that people perceived as different had been mistreated. The appearance underneath that disguise has not been securely documented. Arthur and [[Damien Castellanos]] were distinct people sharing the same body, a secret first explicitly discussed with only selected companions. [[Soren]] is documented separately; do not assign a particular scene to him without evidence.
 
-**Individual status as of Session 46: Dead.** Graves shoots off the shared body’s leg, then extracts Arthur with a device driven into its chest, removing him from the shared system; the body and its other occupants survive. The metadata `status: Active` describes the shared-body roster only, not Arthur’s survival. Retain the historical filename and existing links pending review of a longer-term roster arrangement. Arthur’s individual final working level remains 13. At Batch 14 the numeric level field advances to 14 solely for the surviving shared-body roster anchor; it does not describe Arthur’s individual advancement. No class change inferred.
+**Individual status as of Session 46: Dead.** Graves shoots off the shared body’s leg, then extracts Arthur with a device driven into its chest, removing him from the shared system; the body and its other occupants survive. The metadata `status: Active` describes the shared-body roster only, not Arthur’s survival. Retain the historical filename and existing links pending review of a longer-term roster arrangement. Arthur’s individual final working level remains 13. The numeric level field tracks the surviving shared-body roster anchor, currently occupied by Damien and Soren in the Shadowfell party; it does not describe Arthur’s individual advancement. No class change inferred.
 
 ## Background & History
 
@@ -358,6 +358,8 @@ if (mysteries.length) {
 - **[[Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** The surviving shared-body occupants were likely present at the final battle (DM recollection); controller and individual actions unknown. Arthur remains dead.
 
 - **[[The Gay Clicker]] (Session 57):** The surviving shared body, occupied by Damien/Soren, joins the Shadowfell group; Arthur remains dead.
+
+- **[[Castlevania]] (Session 65):** Damien and Soren accompany the Shadowfell expedition; Arthur remains deceased. See individual biographies for personal history.
 
 ## Additional Details
 

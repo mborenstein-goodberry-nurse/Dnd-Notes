@@ -32,3 +32,5 @@ tags: []
 - **[[Campaigns/Sands of Desolation/Session Journal/Let us Battle!|Let us Battle!]] (Session 53):** [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] awakens with the [[Campaigns/Sands of Desolation/Other/Fairy Avenger|Fairy Avenger]] replacing the axe he held before; the DM confirms fulfillment of the third wish. Fate of the replaced axe unknown.
 
 *Sources: Batch 14 supplemental clarification; A09 00:00–00:37 and 00:59–01:51; Session 50 player clarification. Published rarity is Very Rare; exact campaign instance otherwise follows observed rulings.*
+
+- **[[The Shadows Loom]] (Session 64) / [[Castlevania]] (Session 65):** Thornwick describes a pact with an efreeti to gain power and rescue his son. Player believes it likely is the same efreeti; not explicitly identified. The ring, price and exact benefits remain unknown; the bottle stays expended.

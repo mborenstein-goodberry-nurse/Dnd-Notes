@@ -11,7 +11,7 @@ tags: []
 campaigns:
   - Sands of Desolation
 subtype: NPC
-statusAsOf: "[[The Gay Clicker]]"
+statusAsOf: "[[Castlevania]]"
 location:
 home:
 origin:
@@ -56,7 +56,7 @@ portrait:
 
 ## Description
 
-A speaking fox associated with supernatural bargains, curses and soul-related dealings. According to [[Narci]], it appeared in the Shadowfell within roughly twenty years and beat back the Raven Queen, apparently with unidentified assistance. [[Wynn]] identifies the disguised Fox as the one who branded him and attempted to sever his divine light; he says it now rules the Shadowfell and suspects it is gathering an undead army. It is also associated with the breach of Weary's sanctum and an unspecified soul separation. Its true nature, ultimate intentions and the identity of its allies remain unknown.
+A speaking fox associated with supernatural bargains, curses and soul-related dealings. According to [[Narci]], it appeared in the Shadowfell within roughly twenty years and beat back the Raven Queen, apparently with unidentified assistance. [[Wynn]] identifies the disguised Fox as the one who branded him and attempted to sever his divine light; he says it now rules the Shadowfell and suspects it is gathering an undead army. It is also associated with the breach of Weary's sanctum and an unspecified soul separation. Narci identifies its refuge as the [[City of Brass (Shadowfell)|Shadowfell City of Brass]]. According to [[Frail Grim]], it began taking over shortly after Wynn’s banishment and created the magical cage binding the [[Raven Queen]]. Its arrival and takeover need not be the same event. Its true nature, ultimate intentions and the identity of its allies remain unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -308,6 +308,10 @@ if (mysteries.length) {
 - **[[Lore Galore]] (Session 52):** Narci identifies the Fox from Wynn’s drawing, describes its rise in the Shadowfell and attributes the cursed coins to it. Wynn identifies it as the entity that banished him. Isabelle recalls its earlier claim about Falatir and the lich; the claim remains unverified. See [[The Fox's Rise to Power]] and [[The Fox's Cursed Coins]].
 
 - **[[The Gay Clicker]] (Session 57):** Wynn says the disguised Fox branded him, attempted to sever his divine light, and now rules the Shadowfell after the Raven Queen lost control. Suspects the Fox is amassing an undead army. Fox also associated with an unspecified soul separation and breach of Weary’s sanctum.
+
+- **[[We Go Under Mourn]] (Session 63):** Narci identifies the Shadowfell City of Brass counterpart as his refuge and him as current ruler.
+
+- **[[Castlevania]] (Session 65):** Frail reports he created the cage binding the Raven Queen and began taking over shortly after Wynn’s exile. The timing does not establish causation; earlier Narci estimate concerns appearance, not necessarily takeover.
 
 ## Additional Details
 

@@ -4,23 +4,24 @@ subtype: PC
 date: 04-17-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Firefly person, trying to preserve the light in the Shadowfell
-status: Glowing
+summary: Firefly-like Paladin played by River; guides the Shadowfell party and seeks to bring light to the darkness.
+status: Active
 aliases: []
 tags: []
 attitude: Friendly
 alignment: Lawful Good
-statusAsOf: null
-player: null
+statusAsOf: '[[Castlevania]]'
+player: River
 race: null
-class: null
-subclass:
+class: '[[Paladin]]'
+subclass: null
 level: null
 home: null
-location: null
+location: '[[Castle Ravenbrook]]'
 affiliations: []
 relations: []
 image: null
+party: Shadowfell
 ---
 # Caspian
 
@@ -41,12 +42,15 @@ image: null
 
 ## Description
 
+A silvery-black armored firefly-like adventurer carrying a lamp, speaking Common. Mechanical race and subclass are unknown. Paladin is established by A25 and corroborated by A28.
 
 ## Background & History
 
+Narci sent Caspian ahead to guide the Shadowfell expedition. He meets the adventurers after their forest fire and leads them toward Castle Ravenbrook. His earlier life, origin and family remain unknown.
 
 ## Personality & Motivations
 
+Seeks to bring light to the darkness of the Shadowfell. He is initially wary of the adventurers after witnessing their forest fire, but agrees to guide them and favors visiting Castle Ravenbrook. His broader goals and personality remain incompletely documented.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -278,6 +282,11 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
+- **[[We Go Under Mourn]] (Session 63):** Meets the expedition in a cave; Narci’s intended guide. Wins arm-wrestling contest with Wynn, determining route to Ravenbrook.
+
+- **[[The Shadows Loom]] (Session 64):** Continues to guide the party in-world while River is absent.
+
+- **[[Castlevania]] (Session 65):** A28 recap confirms he guided the expedition to Castle Ravenbrook; presence inside and player attendance unconfirmed.
 
 ## Additional Details
 

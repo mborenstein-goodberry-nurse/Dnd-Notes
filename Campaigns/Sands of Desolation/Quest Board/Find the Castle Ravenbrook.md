@@ -13,16 +13,25 @@ fc-date:
   day: 0
 pixel-banner-flag-color: blue
 fc-category: Quests
-status: Undiscovered
+status: Completed
 reconstructionOriginalStatus: Completed
-summary: Find the [[Castle Ravenbrook]] to see if there's a way into the [[City of Brass]]
+summary: Reached Castle Ravenbrook and obtained Frail Grim’s suggested route into the Shadowfell City of Brass in Session 65.
 tags: []
-questGiver: []
-assigned: null
-people: []
-places: []
+questGiver: '[[Narci]]'
+assigned: '[[We Go Under Mourn]]'
+people:
+- '[[Narci]]'
+- '[[Caspian]]'
+- '[[Frail Grim]]'
+- '[[Bernard]]'
+places:
+- '[[Shadowfell (Astodan)]]'
+- '[[City of Brass (Shadowfell)]]'
+- '[[Castle Ravenbrook]]'
 organizations: []
-mysteries: []
+mysteries:
+- '[[The Raven Queen''s Imprisonment]]'
+party: Shadowfell
 ---
 ### [[Find the Castle Ravenbrook]]
 
@@ -43,29 +52,32 @@ mysteries: []
 > >
 > > **Assigned:** `=this.assigned`
 > >
+> > **Party:** `=this.party`
+> >
 > > **Quest #:** `=this.questNum`
 
 #### Overview
 
+Find Castle Ravenbrook, one of Narci’s suggested sources of help, and determine whether its occupant can provide a way into the City of Brass.
 
-
-Find [[Castle Ravenbrook]] to see if there's a way into the [[City of Brass]]
 
 #### Progression
 
-
-
 - [x] Find [[Castle Ravenbrook]]
-- [x] See if there's a way into the [[City of Brass]]
+- [x] Determine whether there is a way into the [[City of Brass (Shadowfell)|City of Brass]]
+
 
 #### Developments
+
+- **[[We Go Under Mourn]] (Session 63):** Narci suggests the castle; the party chooses it as their first destination.
+- **[[The Shadows Loom]] (Session 64):** Caspian guides the party toward the castle via Grobnak Peak.
+- **[[Castlevania]] (Session 65):** The party reaches the castle, meets Frail Grim and receives a suggested route via the sewers, undercity and upper city (as clarified by A28). The original objective is complete; actually entering the city is a separate step in [[Sever the Planar Connection]].
 
 
 #### Rewards
 
+A possible route into the Shadowfell City of Brass; no guaranteed safe passage or external reward established.
 
-
-A way into [[Castle Ravenbrook]]
 
 #### Related Entities
 ```dataviewjs

@@ -4,11 +4,12 @@ date: 12-09-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Unresolved
-summary: "How did the first Griffin king become Wynn's patron, and what is his current nature?"
+summary: How did the first Griffin king become Wynn’s patron, what is his current nature, and what became of him after the Equalizer War?
 people:
 - '[[Godric Griffith]]'
 - '[[Wynn]]'
-organizations: []
+organizations:
+- '[[Arcana Unleashed]]'
 places: []
 firstSeen: '[[The Gay Clicker]]'
 lastSeen: '[[The Gay Clicker]]'
@@ -32,6 +33,10 @@ tags: []
 
 
 - **[[The Gay Clicker]]:** Wynn names Godric as patron; the party recognizes the historical king and Arcana Unleashed member. Current nature and means of gaining divine power are unknown.
+
+
+> [!warning]- Retrospective lore — December 10, 2026
+> Mason reports that Godric disappeared after the Equalizer War. This is supplemental lore, not an in-character discovery at Session 63 or earlier. The manner and date of disappearance and how he can now act as Wynn's patron remain unknown. The broader longevity question is tracked in [[The Longevity of Arcana Unleashed]]. Retain Session 57 as the latest confirmed in-character discovery.
 
 ## Discoveries
 
@@ -170,3 +175,6 @@ if (!hasAssociations) {
 ```
 
 ## Related Notes
+
+- [[The Longevity of Arcana Unleashed]]
+- [[The Purpose of Arcana Unleashed]]
