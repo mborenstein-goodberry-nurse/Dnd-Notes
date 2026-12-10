@@ -1,59 +1,111 @@
 ---
+sessionNum: 68.5
 type: Session Journal
 date: 04-16-2026
 campaign: Sands of Desolation
 world: Astodan
-status: null
-summary: Weary asked some pretty good questions; We learn about some of what we're up against
-sessionNum: 74.5
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
+summary: Weary and Diane consult the Omnomicon about infernal armor runes, Alaric’s prior role, the grand arbiters, threats to Astofen and the Gilded Lands, and the concealed marking glyph.
 tags: []
 gameDate: Unknown (historical date not verified)
+party: Material Plane
 ---
 <div class="session-hero">
   <img class="session-hero-frame" src="z_Assets/System/Medieval-Banner.png" alt="">
-</div> 
-
+</div>
 
 ## ✧ Session Notes
-> [!fas-infobox|right no-title] Session Overview
-> ## Session Overview
-> > [!blank]
-> > |   |   | 
-> > | --- | --- |
-> > | ✦ Session | *Session `=this.sessionNum`* |
-> > | ✦ Date| *`=this.date`* |
-> > | ✦ Game | *`=this.gameDate`* |
-> 
-> > *`=this.summary`*
-> 
-> > [!footer] 
-> > ## Previous Session 
-> > [[Hit the Ground Running]] 
+> [!fas-infobox|full-width no-title session-dashboard] Session Overview
+> ## ✧ Session Overview ✧
+> | ✦ Session | ✦ Date | ✦ In-game date |
+> |:---|:---|:---|
+> | *Session `=this.sessionNum`* | *`=this.date`* | *`=this.gameDate`* |
+>
+> *`=this.summary`*
+>
+> **Party:** Material Plane — supplemental lore exchange
+>
+> > [!note|session-cards no-icon]+ Session details — Party · Locations · People · Gains · Conditions
+> >
+> > > [!grid|col-2]
+> > > > [!todo|cyan no-title no-icon]
+> > > > ### Party
+> > > > - [[Diane]], [[Weary]]
+> > >
+> > > > [!todo|brown no-title no-icon]
+> > > > ### Locations
+> > > > - Unknown (not recorded)
+> >
+> > > [!grid|col-2]
+> > > > [!todo|green no-title no-icon]
+> > > > ### People & Encounters
+> > > > - No additional encounters recorded
+> > >
+> > > > [!todo|purple no-title no-icon]
+> > > > ### Gains
+> > > > - Five recorded answers from the [[Omnomicon]]
+> > >
+> >
+> > > [!todo|red no-title no-icon]
+> > > ### Conditions
+> > > - None recorded
+> >
+>
+> > [!tip|session-scenes]- Detailed scene overview (expand)
+> > **Armor and influence**
+> > - The book explains the runes and [[Alaric]]’s prior standing.
+> > ---
+> > **Grand arbiters and regional threats**
+> > - The book describes the arbiters and reports trouble in [[Astofen]] and the [[Gilded Lands]].
+> > ---
+> > **The marking glyph**
+> > - The book identifies its purpose without naming its owner or artist.
+> >
+>
+> > [!footer]
+> > **Previous Session:** [[Hit the Ground Running]]
 
-### Log
-*`=this.summary`*
+## Log
 
-**Q:** *[[Weary]] scribbles the infernal symbols he saw into the book* I'm seeing this symbol hidden on the armor of the Red Guard, Vindicators, and those Red Paladin guys. What does it do?
-**A:** *The infernal runes seem to be bolstering the power of the user at the cost of their sanity and their humanity, turning them into devils themselves* 
+[[Weary]] consults the [[Omnomicon]] about the markings and political developments witnessed in [[Hit the Ground Running]]. [[Diane]] contributes a question about the kingdoms that need help. The original written questions and answers are preserved in the reconstruction archive; the answers below retain their meaning without treating the semi-sentient book as omniscient.
 
-**Q:** How did [[Alaric]] spread his influence and people so quickly?
-**A:** *[[Alaric]] was already a grand arbiter and priest of the griffen empire, one could say that a change in leadership help build his faith more*
+### 1. Infernal armor runes
 
-**Q:** Wdym he was already a grand arbiter?
-**A:** *There are 2-4 grand arbiters at any one time in the griffen empire. Some build faith while others commune with angels or bolster the troops. It seems [[Alaric]] was one of the later*
+**Question:** [[Weary]] copies the hidden [[Infernal Armor Markings|infernal symbols]] from the armor of the Red Guard, [[Vindicators]] and red paladins into the book and asks what they do.
 
-**Q:** *[[Diane]] sees [[Weary]] using the book and prompts him to ask:* What kingdoms most need our assistance from the Wastes now that the shadows are spreading?
-**A:** (Wiley called it a good question :) ) *Currently Astofen is having some trouble, it seems as if the sea itself is receding. Otherwise strange tidings are happening in the gilded lands with the necropolis being emptied. These are truly dark times*
+**Answer:** The runes bolster the wearer's power at the cost of sanity and humanity, turning their wearers into devils.
 
-**Q:** *[[Weary]] shoos [[Diane]]'s poking of another question off, scribbles the DC glyph and asks* This symbol is also present on the armor, along with the other infernal symbol. What does that glyph do?
-**A:** (Damn so close) *this is a marking glyph, all it does is mark who the owner/artist, of the craft or item is.*
+### 2. Alaric's influence
+
+**Question:** How did [[Alaric]] spread his influence so quickly?
+
+**Answer:** [[Alaric]] was already a [[Grand Arbiters|grand arbiter]] and priest of the [[Griffin Empire]]. The change in leadership helped strengthen his faith's influence.
+
+### 3. The [[Grand Arbiters|grand arbiters]]
+
+**Question:** What does it mean that [[Alaric]] was already a grand arbiter?
+
+**Answer:** The [[Griffin Empire]] has **2–4 grand arbiters** at any one time. Some build faith, others commune with angels or bolster the troops. The book indicates [[Alaric]] was one of the latter.
+
+### 4. Kingdoms in need
+
+**Question:** [[Diane]] prompts [[Weary]] to ask which kingdoms most need the party's help against [[The Wastes]] now that the shadows are spreading.
+
+**Answer:** [[Astofen]] is experiencing trouble; the sea itself appears to be receding. Strange events are also occurring in the [[Gilded Lands]], where the necropolis is being emptied.
+
+### 5. The concealed glyph
+
+**Question:** [[Weary]] copies the second symbol, against which he previously rolled a check against a DC, and asks what it does.
+
+**Answer:** It is a marking glyph that identifies the owner or artist of the craft or item. The book does not identify the person or group represented by the mark.
+
+> [!note]- Evidence boundary (OOC)
+> Five questions are recorded in the written journal dated April 16, 2026. No separate recording is identified. This is a supplemental lore exchange, not a new travel or combat session; the characters' exact location and in-world timing are unverified. The [[Omnomicon]] has a maximum of five charges and expends one per question under its established mechanics; the starting or remaining charge total is not explicitly recorded here. The original shorthand "DC glyph" refers to the earlier check against a DC, not a literal D/C monogram or an in-world name. Answers represent the book's knowledge, not independent verification. The answers are not retroactively inserted into [[Hit the Ground Running|Session 68]]'s narrative.
 
 ## ✧ Questions & Mysteries
 
-<!-- Add confirmed unanswered questions after reviewing session evidence; keep theories in separate notes. -->
+- [[Queen Isabel's Transformation]] — How did the leadership change empower [[Alaric]], and who is responsible for the infernal runes?
+- [[The Infernal Armor Markings]] — Who owns or created the equipment bearing the marking glyph?
+- [[The Receding Seas of Astofen]] — Why is the sea receding around [[Astofen]]?
+- [[The Emptying Necropolis]] — Why is the necropolis being emptied in the [[Gilded Lands]], and where are its occupants going?

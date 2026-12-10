@@ -5,15 +5,15 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Active
-statusAsOf: '[[All the Homies love Garth the Guild Guard]]'
-attitude: "Unfriendly"
+statusAsOf: '[[Hit the Ground Running]]'
+attitude: Hostile
 organizationType: Religious
-parentOrganization: null
+parentOrganization: '[[Biara]]'
 relations: []
-headquarters: null
+headquarters: '[[Griffin Empire]]'
 leader: null
 aliases: []
-summary: "Emerging religious following centered on the Red Queen, with increasing influence in the inner city."
+summary: Religious movement centered on the Red Queen, exposed as Biara; its exact scope remains unclear.
 image: null
 tags: []
 alignment: Unaligned
@@ -87,12 +87,11 @@ alignment: Unaligned
 
 ## Description
 
-An emerging religious following centered on the Red Queen in the [[Griffin Empire]]. [[Garth]] reports red bishops, growing influence in the inner city and diminished tolerance of nonhumans; [[Zonk]] reports red paladins. [[Alaric]], the Red Bishop, is associated with the church. Its ultimate goals and relationship to the queen's transformation remain unresolved.
+An emerging religious movement centered on the Red Queen in the [[Griffin Empire]]. [[Garth]] and [[Zonk]] reported red bishops and paladins, increasing influence and exclusion of nonhumans. [[Alaric]], the Red Bishop, is a priest and established [[Grand Arbiters|Grand Arbiter]]. In [[Hit the Ground Running|Session 68]] red-robed scribes spread the queen’s gospel in the capital and [[Biara]] is exposed. The organization’s wider membership, true purpose and members’ knowledge of the deception remain unresolved.
 
 ## Purpose & Activities
 
-
-Emerging religious following centered on the Red Queen. Garth reports red bishops and growing influence in the inner city; Zonk reports red paladins. Nature and goals unresolved.
+Spreads the Red Queen’s gospel and exercises religious influence in the capital. [[Alaric]] requires a contract of servitude before a royal audience. The degree to which all church members participate knowingly is unknown.
 
 ## Members & Leadership
 ```dataviewjs
@@ -300,7 +299,13 @@ if (quests.length) {
 
 ## Campaign History & Knowledge
 
+- **[[All the Homies love Garth the Guild Guard]]:** Emerging religious following centered on the Red Queen. [[Garth]] reports red bishops and growing influence in the inner city; [[Zonk]] reports red paladins. Nature and goals unresolved.
 
-- **[[All the Homies love Garth the Guild Guard]]:** Emerging religious following centered on the Red Queen. Garth reports red bishops and growing influence in the inner city; Zonk reports red paladins. Nature and goals unresolved.
+- **[[Hit the Ground Running]] (Session 68):** Scribes publicly spread the Red Queen’s gospel; [[Alaric]] presents an infernal contract to [[Biara]].
+
+- **[[Omnomicon Question Session]] (Session 68.5):** [[Omnomicon]] attributes [[Alaric]]’s greater religious influence to the leadership change.
 
 ## Additional Details
+
+**Metadata scope:** [[Griffin Empire]] is the broad geographic base; no exact headquarters building is confirmed. The parent link records the movement’s allegiance to the Red Queen, exposed as [[Biara]] in [[Hit the Ground Running]]. Its formal legal standing and operational chain of command remain unknown.
+

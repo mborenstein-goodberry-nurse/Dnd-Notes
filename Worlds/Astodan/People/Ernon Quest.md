@@ -6,9 +6,9 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Alive
-statusAsOf: '[[Collin Fucks Me In-Game]]'
+statusAsOf: '[[Hit the Ground Running]]'
 attitude: Friendly
-location: '[[Weary''s Keep]]'
+location: '[[Tangambalanga]]'
 home: '[[Tangambalanga]]'
 origin: null
 affiliations: []
@@ -296,13 +296,15 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-Ernon tried to help Weary cope with Wild Magic surges, including experiments with a blood vial. After a confrontation between Weary and [[Warrick]] caused a catastrophic surge, Weary ran away but remained in written contact with his parents. During the year before Sands of Desolation, letters from his parents stopped. Weary and [[Diane]] traveled home and found the family missing. Their fate was an **open mystery at the start of Session 1**; The later outcome is recorded below.
+Ernon tried to help [[Weary]] cope with Wild Magic surges, including experiments with a blood vial. After a confrontation between Weary and [[Warrick]] caused a catastrophic surge, Weary ran away but remained in written contact with his parents. During the year before Sands of Desolation, letters from his parents stopped. Weary and [[Diane]] traveled home and found the family missing. Their fate was an **open mystery at the start of [[It Begins...|Session 1]]**; The later outcome is recorded below.
 
 See [[The Disappearance of Weary's Family]].
 
-- **[[What the hell happened at Tangambalanga]] (Session 60):** Found alive in the bone-cell dungeon beneath the manor with [[Divari Quest]]. Protective abjuration prevents escape; Weary promises to return and urges them to trust Warrick.
+- **[[What the hell happened at Tangambalanga]] (Session 60):** Found alive in the bone-cell dungeon beneath the manor with [[Divari Quest]]. Protective abjuration prevents escape; [[Weary]] promises to return and urges them to trust [[Warrick]].
 
-- **[[Collin Fucks Me In-Game]] (Session 62):** Freed after the corruption subsides. Ernon explains that they feared Warrick, hid in the mountains, then descended after hearing of newly available land; a wraith imprisoned them. The captor rarely spoke and did not harm them. Ernon receives a sending stone from Weary to maintain contact.
+- **[[Collin Fucks Me In-Game]] (Session 62):** Freed after the corruption subsides. Ernon explains that they feared [[Warrick]], hid in the mountains, then descended after hearing of newly available land; a wraith imprisoned them. The captor rarely spoke and did not harm them. Ernon receives a sending stone from [[Weary]] to maintain contact.
+
+- **[[Hit the Ground Running]] (Session 68):** The original journal records the parents reunited with [[Weary]] during the town’s recovery; their other son [[Warrick]]’s fate is not established here.
 
 ## Additional Details
 

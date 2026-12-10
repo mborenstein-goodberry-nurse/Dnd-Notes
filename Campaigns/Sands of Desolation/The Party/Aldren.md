@@ -11,16 +11,19 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Lawful Good
-statusAsOf: '[[Castlevania]]'
+statusAsOf: '[[Rest in Embers]]'
 player: Ben
 race: Aarakocra
 class: '[[Fighter]]'
 subclass: '[[Echo Knight]]'
 level: 16
 home: null
-location: '[[Castle Ravenbrook]]'
+location: '[[Shadowfell (Astodan)]]'
 affiliations: []
-relations: []
+relations:
+- person: '[[Waffles]]'
+  type: Friend; committed to helping restore his desired form
+  certainty: Confirmed (Session 66)
 image: null
 party: Shadowfell
 startingLevel: 16
@@ -52,9 +55,13 @@ An Aarakocra [[Fighter]] and [[Echo Knight]], a former king whose kingdom was af
 
 Aldren returns from the earlier Shadows Over Mourn campaign. He recounts losing family members; during his Shadowfell amnesia he recalls the deaths of his father, best friend and mother, and fears a renewed invasion of his homeland. The earlier account also mentions his brother's death. The exact chronology and present condition of his kingdom remain incompletely documented.
 
+His Session 66 account describes mind-altering slugs masking poverty and suffering, betrayal involving family and trusted people, and the eventual removal of the parasites. His people are rebuilding.
+
 ## Personality & Motivations
 
 His homeland and the losses associated with it are deeply significant to him. During magical amnesia he fears renewed devastation, though that episode is not evidence of his ordinary personality. He works closely with Waffles and helps defend the company. His longer-term personal objectives remain unestablished.
+
+He seeks justice beyond his homeland. He promises to restore [[Waffles]] to his desired form, protect him from becoming the Fox’s minion, and keep his earlier revival private. Waffles promises to follow his lead; Aldren’s romantic feelings are not established.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -291,6 +298,10 @@ if (mysteries.length) {
 - **[[The Gay Clicker]] (Session 57):** Assigned to the Shadowfell party at the formal split; all characters advance to **level 16**.
 
 - **[[Castlevania]] (Session 65):** Suffers Shadowfell amnesia, relives fears about his homeland and is restored by Greater Restoration, probably cast by Wynn. Carries the Beaconer Plant only provisionally (player guess).
+
+- **[[Waffles cries after a rock]] (Session 66):** Recounts his homeland’s deception, privately confronts [[Waffles]] over his account, and promises to help him. Witnessed the Fox revive Waffles at the end of Shadows Over Mourn.
+
+- **[[Rest in Embers]] (Session 67):** Investigates Ember’s Rest with Waffles and his Sand Soldier; companions aid his travel because he lacks darkvision.
 
 ## Additional Details
 

@@ -20,7 +20,7 @@ relations:
   type: Curator of artifacts; seeks her release
   certainty: Confirmed
 aliases: []
-summary: Former ruler of Astodan’s Shadowfell; reportedly imprisoned by the Fox.
+summary: Former Shadowfell ruler; reportedly imprisoned somewhere within the plane.
 portrait: null
 tags: []
 ---
@@ -59,7 +59,7 @@ tags: []
 ## Description
 
 
-The former ruler of the [[Shadowfell (Astodan)|Shadowfell]]. Wynn says she banished him for reasons unknown to him. The Shadar-Kai are generally loyal to her. According to [[Frail Grim]], she is bound by powerful magic in a cage made by [[The Fox]]. Her exact location and current condition are unverified.
+The former ruler of the [[Shadowfell (Astodan)|Shadowfell]]. [[Wynn]] says she banished him for reasons unknown to him. The [[Shadar-Kai]] are generally loyal to her. According to [[Frail Grim]], she is bound by powerful magic in a cage made by [[The Fox]]. Her exact location and current condition are unverified.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -291,10 +291,11 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-
-- **[[We Go Under Mourn]] (Session 63):** Narci and Wynn describe her disappearance and Wynn’s unexplained banishment.
+- **[[We Go Under Mourn]] (Session 63):** [[Narci]] and [[Wynn]] describe her disappearance and Wynn’s unexplained banishment.
 
 - **[[Castlevania]] (Session 65):** Frail describes her captivity and seeks allies to break her chains.
+
+- **[[Rest in Embers]] (Session 67):** [[Chalar-Nali]] reports that the queen is imprisoned within the Shadowfell, not another plane. The exact prison and condition remain unverified.
 
 ## Additional Details
 

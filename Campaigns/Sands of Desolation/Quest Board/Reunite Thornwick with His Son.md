@@ -20,9 +20,12 @@ questGiver: []
 assigned: null
 people:
 - '[[Thornwick]]'
+- '[[Damien Castellanos]]'
+- '[[Chalar-Nali]]'
 places:
 - '[[Shadowfell (Astodan)]]'
 - '[[City of Brass (Shadowfell)]]'
+- '[[Ember''s Rest]]'
 organizations: []
 mysteries:
 - '[[Where Is Thornwick''s Son]]'
@@ -71,6 +74,9 @@ Thornwick seeks a reunion with his son. Learning the son’s whereabouts and cir
 - **[[The Shadows Loom]] (Session 64):** Thornwick senses his son apparently chained in a keep within the distant city and resolves to rescue him.
 - **[[Castlevania]] (Session 65):** Thornwick says he made an open-ended efreeti pact to obtain the power to rescue his son; no price is known to him. Frail supplies a possible route into the city. The son has not been reached.
 
+
+- **[[Waffles cries after a rock]] (Session 66):** [[Damien Castellanos|Damien]] promises to help Thornwick find his son in return for his earlier assistance.
+- **[[Rest in Embers]] (Session 67):** [[Chalar-Nali]] has not seen his son; her assistance may provide a route into the city. No new confirmed location or reunion.
 
 #### Rewards
 

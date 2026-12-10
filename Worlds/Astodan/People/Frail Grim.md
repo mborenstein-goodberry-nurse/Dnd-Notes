@@ -59,7 +59,7 @@ tags: []
 ## Description
 
 
-A nagpa residing at [[Castle Ravenbrook]]. She researches rituals to free the [[Raven Queen]], identifies her cage as a creation of [[The Fox]], and describes his takeover as beginning shortly after Wynn’s banishment. She examines Wynn and Waffles, identifies the former as cursed and suspects the latter is cursed. She marks Jonks and Jonks Jr. to ensure their commitment. Her treatment of suspected servants is severe.
+A nagpa residing at [[Castle Ravenbrook]]. She researches rituals to free the [[Raven Queen]], identifies her cage as a creation of [[The Fox]], and describes his takeover as beginning shortly after [[Wynn]]’s banishment. She examines Wynn and [[Waffles]], identifies the former as cursed and suspects the latter is cursed. She marks [[Jonks]] and [[Jonks Jr]]. to ensure their commitment. Her treatment of suspected servants is severe.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -291,8 +291,9 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
+- **[[Castlevania]] (Session 65):** Meets the expedition, explains the orb and the Queen’s captivity, marks [[Jonks]] and JJ, and provides a safer city route (A28 recap).
 
-- **[[Castlevania]] (Session 65):** Meets the expedition, explains the orb and the Queen’s captivity, marks Jonks and JJ, and provides a safer city route (A28 recap).
+- **[[Waffles cries after a rock]] (Session 66):** The adventurers discuss her recommended sewer route into the City of Brass, about three days from Ravenbrook, but choose to visit the [[Shadar-Kai]] first. [[Caspian]] distrusts her allegiance to the [[Raven Queen]]; this is his assessment.
 
 ## Additional Details
 

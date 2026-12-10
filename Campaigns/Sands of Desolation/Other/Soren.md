@@ -106,6 +106,8 @@ Soren’s relationship with Sprout and shared-body relationship with Damien are 
 
 - **[[The Shadows Loom]] (Session 64):** Both Soren and Damien are recorded making Wisdom saves during the expedition; the exact speaker of the shared-body account of anger and loss is uncertain.
 
+- **[[Waffles cries after a rock]] (Session 66):** Explains that he and [[Damien Castellanos]] have reached an agreement about sharing their body; they do not know how they came to coexist and share the goal of killing [[Graves Hellborne]].
+
 ## Shared Body
 
 Arthur's [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Party Member note]] carries the shared body's status, class, level, equipment, and other roster details. Soren's distinct agency and personal experiences belong in this supplemental biography when supported by evidence. Soren does not receive a separate party roster entry.

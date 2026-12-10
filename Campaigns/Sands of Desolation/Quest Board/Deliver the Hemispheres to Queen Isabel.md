@@ -14,13 +14,15 @@ fc-date:
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
-summary: Bring the two recovered hemispheres to [[Queen Isabel]] at [[Worlds/Astodan/Places/Isabel's Castle|Isabel's
-  Castle]] in the [[Griffin Empire]].
+summary: Deliver the recovered hemispheres to the genuine Queen Isabel; the combined orb is stolen and Biara’s impersonation
+  makes delivery impossible for now.
 tags: []
 questGiver: '[[Queen Isabel]]'
 assigned: null
 people:
 - '[[Narci]]'
+- '[[Queen Isabel]]'
+- '[[Biara]]'
 places:
 - '[[Isabel''s Castle]]'
 - '[[Griffin Empire]]'
@@ -30,6 +32,7 @@ organizations: []
 mysteries:
 - '[[The Hemisphere of Gideon]]'
 - '[[The Rejuvenation Engine''s Potential]]'
+- '[[Queen Isabel''s Transformation]]'
 party: Shared
 ---
 ### [[Deliver the Hemispheres to Queen Isabel]]
@@ -84,6 +87,8 @@ The new objective is to **bring the recovered hemispheres back to Queen Isabel a
 - **[[Lore Galore]] (Session 52):** Narci says she has communicated with Queen Isabel and that a group is traveling toward Gaia’s Cradle. The joined [[Rejuvenation Engine]] is transferred to an elemental attendant for intended safekeeping at the Tree of Life. The delivery to the queen is not completed, and no release from the original assignment is established. Keep Active.
 
 - **[[The Gay Clicker]]:** The combined orb is stolen before delivery. Narci’s explanation casts doubt on the original mission; delivery is on hold, neither completed nor formally abandoned. See [[Recover or Destroy the Orb]].
+
+- **[[Hit the Ground Running]] (Session 68):** The party reaches the castle but the orb is still missing; [[Biara]] is exposed as the impostor. Neither possession of the relics nor delivery to the genuine queen is established. Remains Active but on hold.
 
 #### Rewards
 

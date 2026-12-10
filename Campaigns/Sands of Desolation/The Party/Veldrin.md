@@ -11,7 +11,7 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Lawful Good
-statusAsOf: '[[Battle for Weary''s Keep]]'
+statusAsOf: '[[Hit the Ground Running]]'
 player: Dalton
 race: '[[Elf]]'
 class:
@@ -22,7 +22,7 @@ subclass:
 - null
 level: 16
 home: null
-location: '[[Weary''s Keep]]'
+location: '[[Isabel''s Castle]]'
 affiliations: []
 relations:
 - person: '[[Boofy]]'
@@ -71,6 +71,8 @@ Returns from Shadows Over Mourn; survived a Fey battle, spent time in a cave and
 
 
 Encourages Thornwick to seek his son.
+
+He urges swift action to unite the Griffin Empire against the planar threat, pressing onward despite Diane’s caution. His companion [[Boofy]] helps guide the horses.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -315,6 +317,8 @@ if (mysteries.length) {
 - **[[What the hell happened at Tangambalanga]] (Session 60):** Explores the tower and is possessed by a spectral tiefling; initial party awareness uncertain.
 
 - **[[Battle for Weary's Keep]] (Session 61):** Freed from possession; kills the possessing ghost and Wraith King. Remarkable Athlete supports Champion Fighter.
+
+- **[[Hit the Ground Running]] (Session 68):** Advocates haste, suffers red-moon hallucinations and disadvantage on ability checks; [[Weary]]’s [[True Seeing]] removes both. Corroborates the Red Queen’s concealed appearance.
 
 ## Additional Details
 

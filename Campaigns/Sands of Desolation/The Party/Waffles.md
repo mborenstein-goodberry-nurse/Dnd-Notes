@@ -4,13 +4,14 @@ subtype: PC
 date: 03-29-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Yuan-ti Crown paladin and Hexblade warlock bound to the Fox, his patron; bears a suspected affliction of uncertain nature.
+summary: Yuan-ti Crown paladin and Hexblade warlock bound to the Fox; seeks companionship and restoration with Aldren’s
+  help.
 status: Active
 aliases: []
 tags: []
 attitude: Helpful
 alignment: Lawful Neutral
-statusAsOf: '[[Castlevania]]'
+statusAsOf: '[[Rest in Embers]]'
 player: Mason
 race: '[[Yuan Ti]]'
 class:
@@ -21,7 +22,7 @@ subclass:
 - '[[Hexblade Warlock]]'
 level: 16
 home: null
-location: '[[Castle Ravenbrook]]'
+location: '[[Shadowfell (Astodan)]]'
 affiliations: []
 relations:
 - person: '[[The Fox]]'
@@ -60,15 +61,20 @@ startingLevel: 16
 
 *Artwork by Dalton: Waffles casting Spirit Guardians during Shadows Over Mourn, likely in a fight against Chitines.*
 
-A [[Yuan Ti]] adventurer who can assume a snake form or a humanoid form. He is an [[Oath of the Crown]] paladin and [[Hexblade Warlock]] whose patron is [[The Fox]]. His Crown tenets were warped by the Fox (character-specific lore confirmed by the player; wider party disclosure unverified). Thornwick detects unusual magic around him, and Frail Grim senses the lingering taint of [[The Fox]], suspecting a curse without conclusively identifying its nature.
+A [[Yuan Ti]] adventurer who can assume a snake form or a humanoid form. He is an [[Oath of the Crown]] paladin and [[Hexblade Warlock]] whose patron is [[The Fox]]. His Crown tenets were warped by the Fox (character-specific lore confirmed by the player; wider party disclosure unverified). Thornwick detects unusual magic around him, and Frail Grim senses the lingering taint of [[The Fox]], suspecting a curse without conclusively identifying its nature. A private DM clarification supports that Waffles is cursed and bound to the Fox’s will; the exact mechanism is unknown, and the full account remains private.
 
 ## Background & History
 
-Returns from Shadows Over Mourn; took a former companion’s place after the companion sacrificed himself. He joins the Shadowfell group at the party split. The nature of his suspected affliction is unresolved in the current campaign's established knowledge.
+Returns from Shadows Over Mourn and joins the Shadowfell group at the party split. Once a guardsman, he recounts being transformed into a snake by [[The Fox]] during the defense of a city, left alone in the [[Shadowfell (Astodan)|Shadowfell]], and eventually finding a route to the [[Material Plane]]. He became an adventurer’s familiar before taking that adventurer’s place in the company following the companion’s sacrifice. His former companion’s name is not established in this reconstruction.
+
+> [!note]- Private character history (OOC)
+> Waffles’s denial of a bargain in Session 66 was deliberately misleading. His player explains that the transformation resulted from a bargain to save his life and likely some friends; exact terms and beneficiaries are unknown. Wiley’s pre-session clarification describes Waffles as cursed and bound to the Fox’s will, repeatedly revived and sustained by him, reluctant to serve and ambivalent about his treatment. See [[2026-12-10 Batch 20 Session 66 Player Clarification]] and [[2026-12-10 Batch 20 Waffles Pre-Session 66 DM Clarification]]. The degree of magical control and party awareness remain uncertain.
 
 ## Personality & Motivations
 
 Waffles works closely with his friend [[Aldren]], helping him perceive their surroundings and accompanying him during danger. He canonically has romantic feelings for Aldren, which his player attributes to the Fox-warped tenets. Aldren's feelings are not established. These are character-specific facts, not evidence that the wider party knows them. His broader motives remain incompletely documented.
+
+He fears being alone again and treasures companionship. He promises to follow [[Aldren]]’s lead when confronting [[The Fox]], whether negotiating or fighting, and does not wish to betray his companions. Aldren offers to restore his desired form and prevent him becoming a minion of the Fox.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -310,6 +316,10 @@ if (mysteries.length) {
 
 - **[[Castlevania]] (Session 65):** Frail detects the Fox’s lingering taint and suspects a curse, without determining its precise nature. Bernard suppresses his innate magic while restraining him.
 
+- **[[Waffles cries after a rock]] (Session 66):** Shares his history with Aldren, Caspian and Damien/Soren, withholding the bargain. Aldren recalls witnessing his revival at the end of Shadows Over Mourn; Waffles promises to follow Aldren’s lead.
+
+- **[[Rest in Embers]] (Session 67):** Investigates black flames at [[Ember's Rest]], helps [[Jonks]] and [[Thornwick]], and acquires a [[Shadow Sword]] and at least one [[Shadow Dagger]]. The company is marked in the Shadowfell. Whether the [[Light Bomb]] warning applies to him is unknown.
+
 ## Additional Details
 
 ### Warped Oath of the Crown
@@ -327,5 +337,8 @@ if (mysteries.length) {
 ### Unique Abilities
 
 ### Inventory
+
+- [[Shadow Sword]] and at least **one [[Shadow Dagger]]** (Session 67; player confirmed).
+- [[Cloak of Displacement]] — Thornwick removes a strip; no loss of magical function established.
 
 **Artwork:** Dalton’s `Waffles Fight.jpg` depicts a Shadows Over Mourn encounter, probably against Chitines. The winged serpents depict Waffles’s Spirit Guardians. Asset is embedded in this profile; local rendering remains unverified.

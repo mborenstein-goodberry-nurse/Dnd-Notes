@@ -4,19 +4,22 @@ date: 12-10-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: Where is the Raven Queen imprisoned, what magic binds her, and what is her present condition?
+summary: The Raven Queen is reportedly held by the Fox within the Shadowfell. Where exactly is she imprisoned, what binds
+  her, and what is her condition?
 people:
 - '[[Raven Queen]]'
 - '[[The Fox]]'
 - '[[Frail Grim]]'
 - '[[Wynn]]'
 - '[[Narci]]'
+- '[[Chalar-Nali]]'
 organizations: []
 places:
 - '[[Shadowfell (Astodan)]]'
 - '[[Castle Ravenbrook]]'
+- '[[Ember''s Rest]]'
 firstSeen: '[[Lore Galore]]'
-lastSeen: '[[Castlevania]]'
+lastSeen: '[[Rest in Embers]]'
 tags: []
 ---
 # [[The Raven Queen's Imprisonment]]
@@ -37,6 +40,8 @@ tags: []
 - **[[Lore Galore]] (Session 52):** Narci describes the Fox beating back the Raven Queen; the precise circumstances are not known.
 - **[[We Go Under Mourn]] (Session 63):** The Queen is missing, and Narci suggests Castle Ravenbrook as a source of information.
 - **[[Castlevania]] (Session 65):** Frail Grim says the Queen is trapped and bound by powerful magic, attributes her cage to the Fox, and researches means to restore her. Her exact location, current state and nature of the binding remain unknown. This is Frail's testimony, not a firsthand sighting. The knowledge question is separate from the practical objective of freeing her.
+
+- **[[Rest in Embers]] (Session 67):** [[Chalar-Nali]] reports that the Raven Queen remains imprisoned in the Shadowfell rather than on another plane. Her testimony narrows the search without providing a precise location, current condition or mechanism. The objective to free her remains in [[Free the Raven Queen]].
 
 ## Discoveries
 
@@ -178,3 +183,4 @@ if (!hasAssociations) {
 
 - [[The Fox's Rise to Power]]
 - [[Wynn's Curse and Exile]]
+- [[Free the Raven Queen]]

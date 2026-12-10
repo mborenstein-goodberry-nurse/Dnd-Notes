@@ -6,9 +6,9 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Unknown
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Hit the Ground Running|Hit the Ground Running]]'
 attitude: Helpful
-location: '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
+location: '[[Worlds/Astodan/Places/Crownsburrow|Crownsburrow]]'
 home: null
 origin: null
 affiliations: []
@@ -17,7 +17,7 @@ relations:
   type: Sidekick to
   certainty: Confirmed (December 4–5 clarification)
 aliases: []
-summary: Gnome sidekick to Thornwick; his soul was exchanged to bring Ozzy back, and his fate is unknown.
+summary: Gnome sidekick to Thornwick; his soul was exchanged to bring Ozzy back. His soulless body remains with the Material Plane party; his soul and ultimate fate are unknown.
 portrait: null
 tags: []
 ---
@@ -57,7 +57,7 @@ tags: []
 
 Personal assistant to [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]], as identified in the handwritten notes when Thornwick and Arthur rejoin the party in Sirvanna. A gnome recruited during Thornwick and Damien’s separate expedition through the Wastes. He served as a guide with knowledge of the region, comparable to Noisy Owlbear’s role. The precise circumstances of recruitment are disputed. See [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]].
 
-In Helm, Gork’s soul is exchanged to facilitate [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]]’s return. [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] reacts with grief and anger. The recipient of the soul, precise transaction and Gork’s subsequent condition remain unknown.
+In Helm, Gork’s soul is exchanged to facilitate [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]]’s return. [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] reacts with grief and anger. The recipient of the soul and precise transaction remain unknown. In [[Campaigns/Sands of Desolation/Session Journal/Hit the Ground Running|Hit the Ground Running]] (Session 68), his body is present in the Material Plane party’s cart at [[Worlds/Astodan/Places/Crownsburrow|Crownsburrow]]. It is described as marionette-like and comatose; the table recalls that it has been healed when injured. No return of his soul or recovery of consciousness is confirmed.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -299,7 +299,9 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** His body survives the cart fire but is burned; no evidence that his soul has returned.
 - **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Burn cream is applied to his body before the expedition to Gaia’s Cradle. Final effects and soul status remain unknown. Location reflects transport of the body, not evidence that he is alive or conscious.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Hit the Ground Running|Hit the Ground Running]] (Session 68):** A Vindicator inspects Gork’s body in the cart at [[Worlds/Astodan/Places/Crownsburrow|Crownsburrow]]. The party describes him as extremely ill and seeks someone who can heal him. [[Jimminey]] imitates his voice telepathically; this is not Gork speaking. Last directly observed location updated; the exact subsequent disposition of the body is not recorded.
+
 ## Additional Details
 
 > [!warning]- ✧ Out-of-Character Knowledge
-> The player recalls that [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] later became particularly attached to Gork. Vanessa clarifies that the attachment was partly Ozzy teasing Thornwick. The soul exchange is now anchored to Session 47 by Emily’s contemporary recap. Mason recalls proposing resurrection and being told it would not work; timing, reason and whether recovery is permanently impossible remain unconfirmed. Warrick was not involved in the recruitment account. Later journal references remain deferred.
+> The player recalls that [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] later became particularly attached to Gork. Vanessa clarifies that the attachment was partly Ozzy teasing Thornwick. The soul exchange is now anchored to Session 47 by Emily’s contemporary recap. Mason recalls proposing resurrection and being told it would not work; timing, reason and whether recovery is permanently impossible remain unconfirmed. Warrick was not involved in the recruitment account. The Session 68 cart encounter is now integrated; later references remain deferred.

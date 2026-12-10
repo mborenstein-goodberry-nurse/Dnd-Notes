@@ -10,7 +10,8 @@ fc-calendar: Sands of Desolation
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
-summary: Assist Frail Grim in releasing the Raven Queen from magical captivity; Jonks accepts a permanent mark as a sign of commitment.
+summary: Assist Frail Grim in releasing the Raven Queen, reportedly imprisoned within the Shadowfell; exact location and binding
+  remain unknown.
 tags: []
 questGiver: '[[Frail Grim]]'
 assigned: '[[Castlevania]]'
@@ -20,9 +21,11 @@ people:
 - '[[Jonks]]'
 - '[[Jonks Jr]]'
 - '[[The Fox]]'
+- '[[Chalar-Nali]]'
 places:
 - '[[Shadowfell (Astodan)]]'
 - '[[Castle Ravenbrook]]'
+- '[[Ember''s Rest]]'
 organizations: []
 mysteries:
 - '[[The Raven Queen''s Imprisonment]]'
@@ -71,6 +74,8 @@ Frail Grim seeks allies to break the Raven Queen’s chains and marks Jonks to e
 
 - **[[Castlevania]] (Session 65):** Frail reports the Queen is magically bound in a cage made by the Fox. Jonks voluntarily receives a permanent mark, and Jonks Jr. receives one as well. Their effects remain unknown.
 
+
+- **[[Rest in Embers]] (Session 67):** [[Chalar-Nali]] reports that the Queen is still imprisoned within the Shadowfell. She does not identify the location or a means of breaking the binding.
 
 #### Rewards
 

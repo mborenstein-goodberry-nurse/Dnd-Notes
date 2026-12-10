@@ -4,7 +4,8 @@ subtype: PC
 date: 03-31-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Shadar-Kai Divine Soul sorcerer exiled from the Shadowfell; bears the Fox’s confirmed curse and names Godric Griffith as his patron.
+summary: Shadar-Kai Divine Soul sorcerer exiled from Ember’s Rest; bears the Fox’s curse, serves Godric Griffith
+  and has reunited with his sister Tessa.
 status: Active
 aliases:
 - Wynn
@@ -12,19 +13,25 @@ aliases:
 tags: []
 alignment: Neutral
 attitude: Friendly
-statusAsOf: '[[Castlevania]]'
+statusAsOf: '[[Rest in Embers]]'
 player: Zach
 race: '[[Shadar-Kai]]'
 class: '[[Sorcerer]]'
 subclass: '[[Divine Soul]]'
 level: 16
-home: '[[Shadowfell (Astodan)]]'
-location: '[[Castle Ravenbrook]]'
+home: '[[Ember''s Rest]]'
+location: '[[Shadowfell (Astodan)]]'
 affiliations: []
 relations:
 - person: '[[Godric Griffith]]'
   type: Divine patron
   certainty: Confirmed
+- person: '[[Tessa]]'
+  type: Sister
+  certainty: Confirmed (Session 67)
+- person: '[[Chalar-Nali]]'
+  type: Leader of ancestral settlement; oversaw banishment
+  certainty: Confirmed (Session 67)
 image: null
 startingLevel: 14
 party: Shadowfell
@@ -56,11 +63,13 @@ A full fox-head brand, separate from his Barrier Tattoo, emits necrotic energy a
 
 ## Background & History
 
-Wynn comes from an unnamed outlying village in the [[Shadowfell (Astodan)|Shadowfell]] where the light resembles persistent amber twilight. He says the [[Raven Queen]] banished him without explaining why, and his parents were unaware of his banishment at the time. His family's present whereabouts and condition are unknown. Frail Grim places the Fox's takeover shortly after his exile, approximately one year before the expedition, and suggests that he may have had a purpose on the Material Plane. The chronology and connection remain uncertain.
+Wynn comes from [[Ember's Rest]], an outlying village in the [[Shadowfell (Astodan)|Shadowfell]] where the light resembles persistent amber twilight. He says the [[Raven Queen]] banished him without explaining why, and his parents were unaware of his banishment at the time. His sister [[Tessa]] survives the destruction of Ember’s Rest with her left arm missing; his parents are presumed dead, but their remains were not recovered. Frail Grim places the Fox's takeover shortly after his exile, approximately one year before the expedition, and suggests that he may have had a purpose on the Material Plane. The chronology and connection remain uncertain.
+
+[[Chalar-Nali]], leader of Ember’s Rest and member of the Raven Queen’s guard, oversaw his banishment. She tells him it arose from pain rather than punishment, but does not explain its underlying cause. His absence from the family portrait remains unexplained.
 
 ## Personality & Motivations
 
-Wynn hopes to return to his family and understand his exile and curse. He is familiar with the dangers around his home and warns his companions against entering the Shadowfell forest. He helps his companions through healing and protective magic. His broader personal aims and the reason for his banishment remain unresolved.
+Wynn seeks to understand his exile and curse. He has reunited with Tessa, but leaves her with Chalar-Nali and the survivors while the expedition proceeds toward the spires. He is familiar with the dangers around his home and warns his companions against entering the Shadowfell forest. He helps his companions through healing and protective magic. His broader personal aims and the reason for his banishment remain unresolved.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -317,6 +326,8 @@ if (mysteries.length) {
 - **[[We Go Under Mourn]] (Session 63):** Reveals parents did not know of his banishment; home is an unnamed village with amber twilight. Fox-head brand emits necrotic magic, separate from his Barrier Tattoo.
 
 - **[[Castlevania]] (Session 65):** Frail confirms the fox-head brand is a curse; reports the Fox’s takeover followed Wynn’s banishment roughly a year earlier. Wynn likely casts Greater Restoration on Jonks and Aldren.
+
+- **[[Rest in Embers]] (Session 67):** Returns to [[Ember's Rest]], rescues Tessa from rubble and heals her; their parents are presumed dead. Learns Chalar-Nali’s account of the exile and the spires; departs with the expedition.
 
 ## Additional Details
 

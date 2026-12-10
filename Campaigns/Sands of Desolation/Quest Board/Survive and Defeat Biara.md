@@ -2,27 +2,38 @@
 type: Quest
 subtype: Survival
 priority: 1
-questNum: 0
+questNum: 53
 date: 05-01-2026
 campaign: Sands of Desolation
 world: Astodan
 fc-calendar: Sands of Desolation
 fc-date:
-  year: 2025
-  month: 12
-  day: 8
+  year: 0
+  month: 0
+  day: 0
 pixel-banner-flag-color: blue
 fc-category: Quests
-status: Undiscovered
+status: Active
 reconstructionOriginalStatus: Completed
-summary: '[[Biara]] is impersonating [[Queen Isabel]]! Defeat her and live'
+summary: Survive the confrontation at Isabel’s Castle and defeat Biara, the greater succubus exposed as Queen Isabel’s impostor.
 tags: []
 questGiver: []
-assigned: null
-people: []
-places: []
-organizations: []
-mysteries: []
+assigned: '[[Hit the Ground Running]]'
+people:
+- '[[Biara]]'
+- '[[Queen Isabel]]'
+- '[[Alaric]]'
+- '[[Jimminey]]'
+places:
+- '[[Isabel''s Castle]]'
+- '[[Griffin Home]]'
+organizations:
+- '[[Vindicators]]'
+- '[[Red Church]]'
+mysteries:
+- '[[Queen Isabel''s Transformation]]'
+- '[[Jimminey''s Infernal Contract]]'
+party: Material Plane
 ---
 ### [[Survive and Defeat Biara]]
 
@@ -43,30 +54,27 @@ mysteries: []
 > >
 > > **Assigned:** `=this.assigned`
 > >
+> > **Party:** `=this.party`
+> >
 > > **Quest #:** `=this.questNum`
 
 #### Overview
 
-
-
-Placeholder
+The party exposes [[Biara]] in [[Isabel's Castle]]. Eight [[Vindicators]] transform into half-devil hybrids and two [[Erinyes]] descend. The session ends before combat resolution; survival and defeating the revealed threat are the immediate objectives.
 
 #### Progression
 
-
-
-- [x] Survive 
-- [x] Kill [[Biara]]
+- [x] Expose the impostor
+- [ ] Survive the confrontation
+- [ ] Defeat Biara
 
 #### Developments
 
+- **[[Hit the Ground Running]] (Session 68):** Biara’s disguise collapses after Jimminey casts Heat Metal. The party faces Biara and her transformed guards. No outcome or casualties established.
 
 #### Rewards
 
-
-
-[[Biara]] is dead
-Necessary step before we [[Return Queen Isabel]] to the throne
+Remove the immediate threat posed by Biara; potential progress toward [[Unite the Griffin Empire]]. No reward or restoration of Queen Isabel established.
 
 #### Related Entities
 ```dataviewjs

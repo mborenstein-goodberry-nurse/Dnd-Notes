@@ -15,9 +15,9 @@ subclass:
 level: 16
 startingLevel: 9
 status: Active
-statusAsOf: '[[Collin Fucks Me In-Game]]'
+statusAsOf: '[[Hit the Ground Running]]'
 home: '[[Helm]]'
-location: '[[Weary''s Keep]]'
+location: '[[Isabel''s Castle]]'
 affiliations: []
 relations:
 - person: '[[Weary]]'
@@ -93,6 +93,7 @@ Before the original Astodan-series campaign, Diane met [[Weary]] at a tavern. Th
 
 Diane begins this history with a sheltered perspective and fear rooted in her experience of the dragon attack. Her faith and desire to heal are important to her identity. The old character description portrays her as kindly and straight-laced, with a comforting bedside manner, an unease around fire, and a sense of humor brought out by Weary. These are undated design notes, not a claim about her character growth in Session 1. Her relationship with Weary develops from companionship into a mutual commitment to protect each other. Do not assume her later confidence, beliefs, or healing from trauma were already established at the start of the campaign.
 
+She advocates caution before approaching the Red Queen, attempts to contact [[Queen Isabel]] through [[Sending]], and assesses her companions’ illness and the horses’ distress.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -370,7 +371,7 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 
 - **[[Away to the Caldera!]]:** After the interrupted rest in [[Cinderfang]]'s former lair, continued with the group through the [[Luciferian Caldera|Caldera]]. She was deeply distressed during the confrontation with the dragon.
 - **[[Free of the Sword]]:** Remained with [[Weary]] and [[Jonks]] while another group investigated the obelisk.
-- **[[A Soul of Light]]:** Rejoined the others and questioned [[Luz]] about her memories, family and safety. Considered *[[Speak with Dead]]*, but the magic did not apply to a non-corpse. Her religious insight was notably strong, without a definite recorded revelation.
+- **[[A Soul of Light]]:** Rejoined the others and questioned [[Worlds/Astodan/People/Luz|Luz]] about her memories, family and safety. Considered *[[Speak with Dead]]*, but the magic did not apply to a non-corpse. Her religious insight was notably strong, without a definite recorded revelation.
 
 - **[[Infinidungeon Explorers]] (Session 29):** Held back during the [[Dracohydra]] fight; the notes’ “D-word” reference is ambiguous.
 - **[[A Rest Before Battle]] (Session 32):** Prayed to Apollo for strength. Experienced flashes of childhood and a vision of her village burning while pushing past [[Modify Memory]]; exact recovery and completeness are unknown. See [[Diane’s Altered Memories]].
@@ -428,6 +429,10 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 - **[[Diamonds are a Girl's Best Friend]] (Session 59):** Purchases an Abjuration Revival Diamond for **600 gp** (six gems) and Molten Bronze Skin for **250 gp**; receives a refined beholder pint and unidentified blue potion. Breastplate form tentative.
 
 - **[[Collin Fucks Me In-Game]] (Session 62):** Defends the group during Collin’s attack, then consumes her Scroll of [[True Resurrection]] to restore Weary. Their soul-merging condition ends; she remains wary of Jimminey following his possessed attack.
+
+- **[[Hit the Ground Running]] (Session 68):** Travels from Tangambalanga to Griffin Home, resists the red moon’s hallucinations, observes tensions among the guards and witnesses [[Biara]]’s revelation.
+
+- **[[Omnomicon Question Session]] (Session 68.5):** Prompts [[Weary]] to ask the [[Omnomicon]] which kingdoms most need their help; hears reports of Astofen’s receding sea and the Gilded Lands’ emptying necropolis. Exact location unverified.
 
 ## Additional Details
 

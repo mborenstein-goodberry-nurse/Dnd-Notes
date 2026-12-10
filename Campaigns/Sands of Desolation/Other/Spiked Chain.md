@@ -1,27 +1,33 @@
 ---
 type: Item
-subtype: Wondrous Item
+subtype: Weapon
 date: 04-09-2026
 campaign: Sands of Desolation
 world: Astodan
 alignment: Unaligned
-rarity: Common
-summary: null
-status: null
+rarity: null
+summary: Shadowfell armory weapon chosen by Thornwick.
+status: In our possession
 tags: []
-attunement: false
+attunement: null
 ---
-*`=this.summary`*
+### Spiked Chain
 
-### [[Spiked Chain]]
+**Type:** Weapon
 
-**Type**: `INPUT[inlineSelect(option(Armor), option(Potion), option(Ring), option(Rod), option(Scroll), option(Staff), option(Wand), option(Weapon), option(Wondrous Item)):subtype]`
-**Rarity**: `INPUT[inlineSelect(option(Common), option(Uncommon), option(Rare), option(Very Rare), option(Legendary), option(Artifact)):rarity]`
-**Requires Attunement**: `INPUT[toggle():attunement]`
-**Status**: `INPUT[text:status]`
-**Summary**: `INPUT[text:summary]`
+**Rarity:** Unknown
+
+**Attunement:** Unknown
 
 #### Features/Abilities
 
+- **Attack:** **10 ft. reach**, **[[Dexterity]] and proficiency to hit**.
+- **Damage:** **2d6 + [[Dexterity]] modifier [[Piercing|piercing]] damage**.
+- **DC 16 [[Dexterity]] saving throw** for one chosen or randomly determined effect: **4d10 [[Necrotic|necrotic]] damage**, grapple (**escape DC 16**, Medium or smaller restrained until released), or prone. Exact selection procedure awaits written rules.
 
 ### Notes
+
+- [[Rest in Embers]]: One available; [[Thornwick]]’s selection is supported by the recording.
+- Shadow-wreathed armory weapons carry Elvish inscriptions pledging service to the [[Raven Queen]] until death; no curse is confirmed.
+
+*Source: A31 02:16–02:30, approved Session 67 journal and player clarification. Recorded verbal rules, pending DM’s written descriptions; legacy placeholder rarity/attunement not treated as verified.*

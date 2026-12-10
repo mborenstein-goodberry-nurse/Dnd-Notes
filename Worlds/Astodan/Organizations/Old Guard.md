@@ -6,14 +6,14 @@ campaigns:
 - Sands of Desolation
 status: Active
 statusAsOf: '[[All the Homies love Garth the Guild Guard]]'
-attitude: "Friendly"
+attitude: Friendly
 organizationType: Military
-parentOrganization: null
+parentOrganization: '[[Queen Isabel]]'
 relations: []
-headquarters: null
+headquarters: '[[Griffin Empire]]'
 leader: null
 aliases: []
-summary: "Traditional paladin order of the Griffin Empire, increasingly displaced to the outer ring."
+summary: Traditional paladin order of the Griffin Empire, increasingly displaced to the outer ring.
 image: null
 tags: []
 alignment: Unaligned
@@ -87,12 +87,12 @@ alignment: Unaligned
 
 ## Description
 
-Traditional paladin order of the [[Griffin Empire]], represented by [[Garth]]. It upholds older traditions and continues to protect outer settlements as the [[Red Church]] gains influence in the inner ring. Its leadership and exact jurisdiction are not established.
+Traditional paladin order of the [[Griffin Empire]], loyal to [[Queen Isabel]] herself and represented by [[Garth]]. It upholds older traditions and continues to protect outer settlements as the [[Red Church]] gains influence in the inner ring. Its leadership and exact jurisdiction are not established.
 
 ## Purpose & Activities
 
 
-Traditional paladin order of the Griffin Empire. Garth describes its displacement toward the outer settlements and continued protection there.
+Traditional paladin order of the [[Griffin Empire]]. [[Garth]] describes its displacement toward the outer settlements and continued protection there.
 
 ## Members & Leadership
 ```dataviewjs
@@ -300,7 +300,11 @@ if (quests.length) {
 
 ## Campaign History & Knowledge
 
+- **[[All the Homies love Garth the Guild Guard]]:** Traditional paladin order of the [[Griffin Empire]]. [[Garth]] describes its displacement toward the outer settlements and continued protection there.
 
-- **[[All the Homies love Garth the Guild Guard]]:** Traditional paladin order of the Griffin Empire. Garth describes its displacement toward the outer settlements and continued protection there.
+- **[[Hit the Ground Running]] (Session 68):** Traditional guards are observed alongside red-insignia troops at the middle wall; tension between the forces is visible. Not every conventional guard is independently identified as a member of the Old Guard.
 
 ## Additional Details
+
+**Metadata scope:** [[Griffin Empire]] is the broad geographic base; no exact headquarters building is confirmed. The parent link records the order’s allegiance to [[Queen Isabel]] herself, not a claim that she personally directs its daily operations. Its operational leadership remains unknown.
+

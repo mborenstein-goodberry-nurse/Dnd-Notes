@@ -4,12 +4,15 @@ date: 11-05-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: What caused the Necrotic Spires to appear, whose soul was used, and how do their counterparts on both planes sustain the merger? What governs their operation, extent, reversibility and historical relationships, and is the corruption at Weary’s Keep connected?
+summary: Three Shadowfell beacons reportedly converge the planes; counterparts exist on both planes. What raised and powers
+  them, whose soul was used, how does the merger work, and what are its extent, reversibility and historical relationships,
+  including the possible link to Weary’s Keep?
 people:
 - '[[Warrick]]'
 - '[[Wonder]]'
 - '[[Narci]]'
 - '[[Vigor]]'
+- '[[Chalar-Nali]]'
 organizations: []
 places:
 - '[[Resurgence]]'
@@ -18,8 +21,10 @@ places:
 - '[[Tangambalanga]]'
 - '[[Weary''s Keep]]'
 - '[[Shadowfell (Astodan)]]'
+- '[[Ember''s Rest]]'
+- '[[City of Brass (Shadowfell)]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]'
-lastSeen: '[[We Go Under Mourn]]'
+lastSeen: '[[Rest in Embers]]'
 tags: []
 ---
 # [[The Necrotic Spires]]
@@ -62,6 +67,8 @@ tags: []
 
 
 - **[[We Go Under Mourn]] (Session 63):** The expedition directly observes counterparts of the Material Plane spires across the Shadowfell, pulsing with necrotic energy. Narci describes the merger as recent and sends the party to sever the connection. This establishes a corresponding presence on both planes, not the exact mechanism, number of operational beacons, or a confirmed destruction method. The operational objective remains [[Sever the Planar Connection]].
+
+- **[[Rest in Embers]] (Session 67):** [[Chalar-Nali]] reports that three great beacons around the [[City of Brass (Shadowfell)|City of Brass]] drive convergence. Disabling two may interfere with it; the Shadar-Kai supply paired [[Light Bomb|Light Bombs]]. No beacon has yet been disabled and the ritual, soul, power source, exact scope and reversibility are not established. The operational objectives belong in [[Destroy the Spires]] and [[Sever the Planar Connection]].
 
 ## Discoveries
 
@@ -213,3 +220,4 @@ if (!hasAssociations) {
 - **[[A Nice Chat with the Pirate King]]:** Graves provides a new account of the spires and mentions the unidentified uncorrupted living soul. Weary recognizes Warrick as the responsible warlock from firsthand experience but deliberately keeps this knowledge to himself. The mystery’s unresolved questions now include the soul’s identity, the role of the soul, and the reliability of Graves’s irreversibility claim.
 - [[Travel & Lore for Weary]] — first account from Warrick himself of the fiendish bargain and supposedly accidental spire-raising.
 - [[Into the Fiery Butthole]] — spires depicted among infernal carvings; meaning unknown.
+- [[Destroy the Spires]]

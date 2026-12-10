@@ -2,8 +2,8 @@
 type: Creature
 date: 04-17-2026
 world: Astodan
-status: Alive
-summary: "Queen of the Griffin Empire and original patron of the party; her changed behavior and the Red Church's rise raise concerns."
+status: Missing
+summary: Original queen of the Griffin Empire; impersonated by Biara, current whereabouts unknown.
 attitude: Helpful
 alignment: Unaligned
 aliases:
@@ -12,8 +12,8 @@ tags: []
 campaigns:
 - Sands of Desolation
 subtype: NPC
-statusAsOf: '[[All the Homies love Garth the Guild Guard]]'
-location: '[[Isabel''s Castle]]'
+statusAsOf: '[[Hit the Ground Running]]'
+location: null
 home: null
 origin: null
 affiliations: []
@@ -54,7 +54,7 @@ portrait: null
 
 ## Description
 
-Queen Isabel rules the [[Griffin Empire]] and originally commissioned the adventurers to recover powers that might help reclaim [[The Wastes]]. The empire was known for racial inclusivity and opposition to slavery. [[Narci]] reported contact with her, but subsequent reports from [[Garth]] and [[Zonk]] describe changed behavior, rising influence of the [[Red Church]], and growing exclusion of nonhumans. Her personal aide, [[Sir Alabaster]], is reportedly imprisoned. The cause of these changes and the rumors about her identity are unresolved; the party has not independently verified them. She is distinct from [[Isabelle]], the former queen of Sirvana.
+The original monarch of the [[Griffin Empire]] and the adventurers’ patron, who commissioned their mission to reclaim [[The Wastes]]. The empire was known for inclusion and opposition to slavery. Reports from [[Garth]] and [[Zonk]] later described altered policies, the rise of the [[Red Church]], and the imprisonment of her aide [[Sir Alabaster]]. In [[Hit the Ground Running|Session 68]] the party exposes [[Biara]] impersonating the queen at [[Isabel's Castle]]. No evidence establishes the original queen’s current location or whether she is alive; [[Diane]] receives no answer to Sending. She is distinct from [[Isabelle]], the former queen of Sirvana.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -287,20 +287,20 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-
-
 - **[[Falatir's Sacrifice|Session 9]] — original message:** “Mission Update: Towers of Icarus investigated. Reduced to one tower. Hemispherical artifact found, corrupting influence. Suppressing duergar for information therein from Mechanical Wonder Founders. Over.”
 
-- **[[Isabel's Castle]] — Session 1:** Summoned the adventurers at [[Isabel's Castle]] to investigate the [[Tower of Icarus]] and [[Luciferian Caldera]] for powers that might help reclaim [[The Wastes|the Wastes]] from spreading corruption.
+- **[[Isabel's Castle]] — [[It Begins...|Session 1]]:** Summoned the adventurers at [[Isabel's Castle]] to investigate the [[Tower of Icarus]] and [[Luciferian Caldera]] for powers that might help reclaim [[The Wastes|the Wastes]] from spreading corruption.
 - **[[Falatir's Sacrifice|Session 9]] — Remote mission report:** The party sent a brief update concerning the altered [[Tower of Icarus]], the strange hemisphere, and their investigation of the duergar threat. The surviving wording suggests *[[Sending]]*. No reply is recorded. **Queen Isabel was not seen in person**, so her last-appearance `statusAsOf` is unchanged.
 
 
 
 
-- **[[Lore Galore]] (Session 52):** Narci says she has been communicating with the queen and that a group of hers is traveling toward Gaia’s Cradle. Rumors of her replacement by a devil are described as lies to sow dissent; a name sounding like Alarak is mentioned, but the source of the rumors remains unidentified. A12 01:54–01:55.
+- **[[Lore Galore]] (Session 52):** [[Narci]] says she has been communicating with the queen and that a group of hers is traveling toward Gaia’s Cradle. Rumors of her replacement by a devil are described as lies to sow dissent; a name sounding like Alarak is mentioned, but the source of the rumors remains unidentified. A12 01:54–01:55.
 
-- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Garth reports her changed behavior, increasing Red Church influence and less welcoming attitude toward nonhumans. Identity and reasons unresolved in-character.
-- **[[Diamonds are a Girl's Best Friend]] (Session 59):** Zonk reports that Alabaster, the queen's personal aide, has been imprisoned.
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** [[Garth]] reports her changed behavior, increasing [[Red Church]] influence and less welcoming attitude toward nonhumans. Identity and reasons unresolved in-character.
+- **[[Diamonds are a Girl's Best Friend]] (Session 59):** [[Zonk]] reports that Alabaster, the queen's personal aide, has been imprisoned.
+
+- **[[Hit the Ground Running]] (Session 68):** Sending unanswered; [[Biara]] exposed as the impostor. The real Isabel is missing, not confirmed dead. Previous reports are not proof of her personal involvement.
 
 ## Additional Details
 
@@ -309,4 +309,4 @@ if (mysteries.length) {
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
 
 > [!note]- ✧ Name distinction
-> Session 42 recognition concerns the party member [[Isabelle]], former queen of the united Kingdom of Sirvana. This note tracks Queen Isabel of the Griffin Empire; do not merge identities or change this NPC’s status based on the tavern scene.
+> [[We Invent Consent|Session 42]] recognition concerns the party member [[Isabelle]], former queen of the united Kingdom of Sirvana. This note tracks Queen Isabel of the [[Griffin Empire]]; do not merge identities or change this NPC’s status based on the tavern scene.

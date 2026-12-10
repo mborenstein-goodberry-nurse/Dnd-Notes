@@ -4,7 +4,7 @@ date: 12-07-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: What happened to Gork’s soul when Ozzy returned, and can it be recovered?
+summary: Gork’s soul was exchanged to bring Ozzy back, and his body remains unresponsive with the Material Plane party. Who received his soul, where is it, and can it be recovered?
 people:
 - '[[Worlds/Astodan/People/Gork|Gork]]'
 - '[[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]]'
@@ -13,8 +13,9 @@ organizations: []
 places:
 - '[[Worlds/Astodan/Places/Helm|Helm]]'
 - '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
+- '[[Worlds/Astodan/Places/Crownsburrow|Crownsburrow]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Hit the Ground Running|Hit the Ground Running]]'
 tags: []
 ---
 
@@ -42,6 +43,8 @@ tags: []
 - **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** Gork’s body survives the coach fire, badly burned.
 - **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Ozzy applies burn cream to the body for longer than the recommended duration. The final physical effect is unknown. The party transports the body to Gaia’s Cradle; no return of Gork’s soul, resurrection or new evidence identifying its recipient is established.
 
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Hit the Ground Running|Hit the Ground Running]] (Session 68):** The body is still being transported in the Material Plane party’s cart at [[Worlds/Astodan/Places/Crownsburrow|Crownsburrow]]. It is described as marionette-like and comatose, with prior healing of injuries mentioned. [[Jimminey]] imitates Gork’s voice telepathically; no actual communication, restored soul or consciousness is established. The recipient and means of recovering the soul remain unknown.
 
 - **Scope:** The mystery concerns the exchange, recipient, location and recovery possibilities. The action of restoring Gork is tracked in [[Campaigns/Sands of Desolation/Quest Board/Restore Gork|Restore Gork]].
 

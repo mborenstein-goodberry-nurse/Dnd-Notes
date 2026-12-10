@@ -4,20 +4,24 @@ date: 12-09-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: Why was Wynn exiled to the Material Plane, what purpose might the Raven Queen have intended, how does his confirmed Fox brand work and relate to cursed coins, and what became of his family?
+summary: Wynn’s sister Tessa survived and his parents are presumed dead; Chalar-Nali says exile was about pain rather than
+  punishment. Why was he banished, what purpose did the Raven Queen intend, and how does the Fox’s brand work?
 people:
 - '[[Wynn]]'
 - '[[The Fox]]'
 - '[[Godric Griffith]]'
 - '[[Raven Queen]]'
 - '[[Frail Grim]]'
+- '[[Chalar-Nali]]'
+- '[[Tessa]]'
 organizations:
 - '[[Shadar-Kai]]'
 places:
 - '[[Shadowfell (Astodan)]]'
 - '[[Castle Ravenbrook]]'
+- '[[Ember''s Rest]]'
 firstSeen: '[[The Gay Clicker]]'
-lastSeen: '[[Castlevania]]'
+lastSeen: '[[Rest in Embers]]'
 tags: []
 ---
 # [[Wynn's Curse and Exile]]
@@ -42,6 +46,8 @@ tags: []
 
 - **[[We Go Under Mourn]] (Session 63):** Wynn says the Raven Queen never explained his exile, but he believes the Fox was involved. His parents were unaware of his banishment at the time; their present fate is unknown. His former village has persistent amber twilight. Thornwick senses necrotic energy around the brand.
 - **[[Castlevania]] (Session 65):** Frail confirms that Wynn is cursed and expresses surprise at his survival. She dates the Fox's takeover to shortly after his banishment, approximately one year earlier, and suggests he may have had a purpose on the Material Plane. The exact exile date remains approximate (Wynn earlier describes it as years ago). Purpose, curse mechanism, family whereabouts and any causal connection remain unknown. Waffles' similar aura is comparison evidence only; see [[Waffles' Affliction]].
+
+- **[[Rest in Embers]] (Session 67):** Wynn returns to [[Ember's Rest]], finds [[Tessa]] alive and injured, and learns that his parents are presumed dead (no remains recovered). He is absent from the family portrait. [[Chalar-Nali]], who oversaw the exile, urges him to recognize the pain behind it rather than punishment and declines to explain the reason. The family whereabouts question has advanced; exile, intended purpose and curse mechanism remain unresolved.
 
 ## Discoveries
 
@@ -183,3 +189,4 @@ if (!hasAssociations) {
 
 - [[The Fox's Rise to Power]]
 - [[Waffles' Affliction]]
+- [[Find Wynn's Home]]

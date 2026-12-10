@@ -6,9 +6,9 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Alive
-statusAsOf: '[[Collin Fucks Me In-Game]]'
+statusAsOf: '[[Hit the Ground Running]]'
 attitude: Friendly
-location: '[[Weary''s Keep]]'
+location: '[[Tangambalanga]]'
 home: '[[Tangambalanga]]'
 origin: null
 affiliations: []
@@ -61,7 +61,7 @@ tags: []
 
 ## Description
 
-Divari Quest is described as a **blue female tiefling** and the wife of [[Ernon Quest]], in [[Tangambalanga]], [[Griffin Empire]]. The same original note inconsistently labels her as “Weary's Father,” apparently a copy-editing error. The family context identifies Ernon and Divari as Weary's parents; the precise wording of the source's parental label should be checked if later materials differ.
+Divari Quest is described as a **blue female tiefling** and the wife of [[Ernon Quest]], in [[Tangambalanga]], [[Griffin Empire]]. The same original note inconsistently labels her as “[[Weary]]'s Father,” apparently a copy-editing error. The family context identifies Ernon and Divari as Weary's parents; the precise wording of the source's parental label should be checked if later materials differ.
 
 *Source: original Google Docs notes, p. 38.*
 
@@ -296,13 +296,15 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-Weary remained in correspondence with his parents after fleeing home. During the year before Sands of Desolation, their letters stopped, and Weary and [[Diane]] could not find the family on returning to [[Tangambalanga]]. The cause of the disappearance was unknown at the opening of the campaign.
+[[Weary]] remained in correspondence with his parents after fleeing home. During the year before Sands of Desolation, their letters stopped, and Weary and [[Diane]] could not find the family on returning to [[Tangambalanga]]. The cause of the disappearance was unknown at the opening of the campaign.
 
 See [[The Disappearance of Weary's Family]].
 
-- **[[What the hell happened at Tangambalanga]] (Session 60):** Found alive in the bone-cell dungeon beneath the manor with [[Ernon Quest]]. Protective abjuration prevents escape; Weary promises to return and urges them to trust Warrick.
+- **[[What the hell happened at Tangambalanga]] (Session 60):** Found alive in the bone-cell dungeon beneath the manor with [[Ernon Quest]]. Protective abjuration prevents escape; [[Weary]] promises to return and urges them to trust [[Warrick]].
 
-- **[[Collin Fucks Me In-Game]] (Session 62):** Freed after the corruption subsides. Ernon explains that they feared Warrick, hid in the mountains, then descended after hearing of newly available land; a wraith imprisoned them. The captor rarely spoke and did not harm them. Ernon receives a sending stone from Weary for future contact.
+- **[[Collin Fucks Me In-Game]] (Session 62):** Freed after the corruption subsides. Ernon explains that they feared [[Warrick]], hid in the mountains, then descended after hearing of newly available land; a wraith imprisoned them. The captor rarely spoke and did not harm them. Ernon receives a sending stone from [[Weary]] for future contact.
+
+- **[[Hit the Ground Running]] (Session 68):** The original journal records the parents reunited with [[Weary]] during the town’s recovery; their other son [[Warrick]]’s fate is not established here.
 
 ## Additional Details
 

@@ -3,18 +3,28 @@ type: Mystery
 date: 12-09-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Unresolved
-summary: "Why has Queen Isabel changed, what does the Red Church seek, and how do the rumors about her identity and Alabaster's imprisonment relate?"
+status: Partially Answered
+summary: Biara, a greater succubus, impersonated Queen Isabel; Alaric already held office before the leadership change. What
+  happened to the genuine queen, how did the takeover occur, what does the Red Church seek, and how does Alabaster’s imprisonment
+  relate?
 people:
 - '[[Queen Isabel]]'
 - '[[Alaric]]'
 - '[[Garth]]'
 - '[[Sir Alabaster]]'
-organizations: []
+- '[[Biara]]'
+- '[[Jimminey]]'
+organizations:
+- '[[Red Church]]'
+- '[[Old Guard]]'
+- '[[Grand Arbiters]]'
+- '[[Vindicators]]'
 places:
 - '[[Griffin Empire]]'
+- '[[Griffin Home]]'
+- '[[Isabel''s Castle]]'
 firstSeen: '[[All the Homies love Garth the Guild Guard]]'
-lastSeen: '[[All the Homies love Garth the Guild Guard]]'
+lastSeen: '[[Omnomicon Question Session]]'
 tags: []
 ---
 # [[Queen Isabel's Transformation]]
@@ -35,6 +45,9 @@ tags: []
 
 
 - **[[All the Homies love Garth the Guild Guard]]:** Garth describes changed behavior, less tolerance of nonhumans and displacement of Old Guard. Zonk reports red paladins and Alabaster’s imprisonment (S59). Identity and motives unresolved at this historical checkpoint.
+
+- **[[Hit the Ground Running]] (Session 68):** The party exposes [[Biara]], a greater succubus impersonating [[Queen Isabel]], when Jimminey casts Heat Metal. Alaric collapses as eight Vindicators transform. The genuine queen’s fate, Alaric’s awareness, the takeover’s circumstances and Alabaster’s imprisonment remain unexplained.
+- **[[Omnomicon Question Session]] (Session 68.5):** The [[Omnomicon]] reports that [[Alaric]] was already a Grand Arbiter and priest of the empire; the leadership change strengthened his faith’s influence. This answers part of his rise, not the Red Church’s full aims or the original queen’s fate. The impostor’s identity is resolved, but the broader investigation remains Partially Answered. The confrontation is tracked in [[Survive and Defeat Biara]]; alliance efforts in [[Unite the Griffin Empire]].
 
 ## Discoveries
 
@@ -173,3 +186,6 @@ if (!hasAssociations) {
 ```
 
 ## Related Notes
+- [[Survive and Defeat Biara]]
+- [[Unite the Griffin Empire]]
+- [[The Infernal Armor Markings]]

@@ -4,23 +4,26 @@ subtype: PC
 date: 04-07-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Four-armed telepathic musician stranded on Astodan.
+summary: Thri-Keen telepathic musician stranded on Astodan; signed an infernal contract to spare his companions.
 status: Active
 aliases:
 - Jiminey Frickit
 tags: []
 attitude: Unhelpful
 alignment: Chaotic Neutral
-statusAsOf: '[[Collin Fucks Me In-Game]]'
+statusAsOf: '[[Hit the Ground Running]]'
 player: Daniel
 race: Thri-Keen
 class: '[[Bard]]'
 subclass: '[[College of Lore]]'
 level: 16
 home: null
-location: '[[Weary''s Keep]]'
+location: '[[Isabel''s Castle]]'
 affiliations: []
-relations: []
+relations:
+- person: '[[Biara]]'
+  type: Infernal contract counterparty; signed in Session 68
+  certainty: Confirmed; full terms unresolved
 image: null
 party: Material Plane
 startingLevel: 16
@@ -61,6 +64,8 @@ His brother shot down his ship while Jimminey was trying to return him to their 
 
 
 Communicates and performs music telepathically.
+
+He volunteers to sign a contract in place of his companions, believing he is making a heroic sacrifice. He becomes suspicious of the Red Queen’s refusal to let his companions depart and tests her apparent armor.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -307,6 +312,8 @@ if (mysteries.length) {
 - **[[Battle for Weary's Keep]] (Session 61):** Knocked unconscious at the start of combat with the Wraith King.
 
 - **[[Collin Fucks Me In-Game]] (Session 62):** Possessed by a ghost, attacks allies and kills petrified Weary with Shatter. Possession ends; he apologizes after the resurrection. Uses Cutting Words, supporting College of Lore.
+
+- **[[Hit the Ground Running]] (Session 68):** Uses [[Suggestion]] on Vandur Hillcrest; signs [[Biara]]’s contract of servitude without understanding its true text. Casts [[Heat Metal]], revealing her disguise. The recorded contract sells his soul and threatens penance if broken; precise wording, enforcement and release remain unresolved.
 
 ## Additional Details
 

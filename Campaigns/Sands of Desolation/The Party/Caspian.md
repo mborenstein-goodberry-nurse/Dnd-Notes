@@ -10,14 +10,14 @@ aliases: []
 tags: []
 attitude: Friendly
 alignment: Lawful Good
-statusAsOf: '[[Castlevania]]'
+statusAsOf: '[[Waffles cries after a rock]]'
 player: River
 race: null
 class: '[[Paladin]]'
 subclass: null
 level: null
 home: null
-location: '[[Castle Ravenbrook]]'
+location: '[[Shadowfell (Astodan)]]'
 affiliations: []
 relations: []
 image: null
@@ -51,6 +51,8 @@ Narci sent Caspian ahead to guide the Shadowfell expedition. He meets the advent
 ## Personality & Motivations
 
 Seeks to bring light to the darkness of the Shadowfell. He is initially wary of the adventurers after witnessing their forest fire, but agrees to guide them and favors visiting Castle Ravenbrook. His broader goals and personality remain incompletely documented.
+
+He distrusts [[Frail Grim]]’s advice because of her allegiance to the [[Raven Queen]] and favors seeking Shadar-Kai assistance before entering the city.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -287,6 +289,8 @@ if (mysteries.length) {
 - **[[The Shadows Loom]] (Session 64):** Continues to guide the party in-world while River is absent.
 
 - **[[Castlevania]] (Session 65):** A28 recap confirms he guided the expedition to Castle Ravenbrook; presence inside and player attendance unconfirmed.
+
+- **[[Waffles cries after a rock]] (Session 66):** Guides the group north and investigates the occupied flail snail shell. The group survives the encounter, but combat details are missing. His guidance is credited in Session 67; River was probably absent, so no specific later action is assigned.
 
 ## Additional Details
 

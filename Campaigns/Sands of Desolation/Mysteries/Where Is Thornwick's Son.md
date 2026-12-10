@@ -4,17 +4,19 @@ date: 11-13-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: Is the presence Thornwick senses in a keep within the distant Shadowfell city truly his son, what is his current condition, and how does this relate to the winged undead and castle seen during scrying?
+summary: Is the presence Thornwick senses in a keep within the distant Shadowfell city truly his son, what is his current
+  condition, and how does this relate to the winged undead and castle seen during scrying?
 people:
 - '[[Thornwick]]'
 - '[[Baba Eris Whitewood]]'
 - '[[Thrax]]'
+- '[[Chalar-Nali]]'
 organizations: []
 places:
 - '[[Shadowfell (Astodan)]]'
 - '[[City of Brass (Shadowfell)]]'
 firstSeen: '[[Falatir''s Sacrifice|Session 9]]'
-lastSeen: '[[The Shadows Loom]]'
+lastSeen: '[[Rest in Embers]]'
 tags: []
 ---
 # [[Where Is Thornwick's Son]]
@@ -54,6 +56,8 @@ tags: []
 
 
 - **[[The Shadows Loom]] (Session 64):** Thornwick senses a familiar presence associated with his son, apparently chained in a keep within the distant city. He believes he is closer than ever and intends to rescue him. No independent identification, precise location, guard identity or condition is established. It is not confirmed that this keep is the castle seen in Session 13.
+
+- **[[Rest in Embers]] (Session 67):** [[Chalar-Nali]] has not seen Thornwick’s son. Her possible city route does not identify the keep or confirm his condition. The rescue remains [[Reunite Thornwick with His Son]].
 
 ## Discoveries
 

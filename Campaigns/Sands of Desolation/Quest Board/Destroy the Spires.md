@@ -1,6 +1,6 @@
 ---
 type: Quest
-subtype: Delivery
+subtype: Other
 priority: 2
 questNum: 49
 date: 04-09-2026
@@ -14,16 +14,29 @@ fc-date:
   day: 0
 pixel-banner-flag-color: blue
 fc-category: Quests
-status: Undiscovered
+status: Active
 reconstructionOriginalStatus: Active
-summary: Destroy 2-3 Beacon Spires to interfere with the Planes merging
+summary: Disable at least two of the three beacons around the Shadowfell City of Brass using the Shadar-Kai Light Bombs to
+  disrupt convergence.
 tags: []
-questGiver: []
-assigned: null
-people: []
-places: []
-organizations: []
-mysteries: []
+questGiver: '[[Chalar-Nali]]'
+assigned: '[[Rest in Embers]]'
+people:
+- '[[Chalar-Nali]]'
+- '[[Thornwick]]'
+- '[[Damien Castellanos]]'
+- '[[Jonks]]'
+- '[[Waffles]]'
+places:
+- '[[Ember''s Rest]]'
+- '[[Shadowfell (Astodan)]]'
+- '[[City of Brass (Shadowfell)]]'
+organizations:
+- '[[Shadar-Kai]]'
+mysteries:
+- '[[The Necrotic Spires]]'
+- '[[The Fox''s Rise to Power]]'
+party: Shadowfell
 ---
 ### [[Destroy the Spires]]
 
@@ -44,36 +57,30 @@ mysteries: []
 > >
 > > **Assigned:** `=this.assigned`
 > >
+> > **Party:** `=this.party`
+> >
 > > **Quest #:** `=this.questNum`
 
 #### Overview
 
-
-
-There are 3 great beacons working to converge the planes together. If we can disable 2 of them, we stand a fighting chance to prevent the planes merging. We'll use their light bombs (2 per) at the base of the spires to disable them. We could gain their assistance if we did, and it would prevent the planes merging. She can also provide a way into the [[City of Brass]]
+[[Chalar-Nali]] reports that three great beacons are converging the planes around the [[City of Brass (Shadowfell)|City of Brass]]. Disabling at least two gives a fighting chance of keeping the planes separate. The group accepts her request and receives a map, weapons and six [[Light Bomb|Light Bombs]]. This is a concrete supporting mission for [[Sever the Planar Connection]], not proof that disabling the beacons alone ends the merger.
 
 #### Progression
 
-
-
-- [x] Procure means of Destruction (Light Bombs)
-- [x] Find our way to the First Beacon 
-- [x] Plant Bombs
-- [x] Detonate Bombs ([[#Additional Details|See below]])
-- [ ] Find our way to the Second Beacon 
-- [ ] Plant Bombs
-- [ ] Detonate Bombs ([[#Additional Details|See below]])
+- [x] Obtain the means to disable the beacons (six Light Bombs)
+- [x] Obtain a map and directions
+- [ ] Reach the first beacon
+- [ ] Disable the first beacon
+- [ ] Reach and disable the second beacon
+- [ ] Assess the effect on convergence; consider the third if necessary
 
 #### Developments
 
+- **[[Rest in Embers]] (Session 67):** The party accepts the mission, receives the map and distributes three devices each to [[Thornwick]] and [[Damien Castellanos|Damien]]. The group sets out toward the nearest visible spire; no beacon has yet been disabled.
 
 #### Rewards
 
-
-
-1. Gain the assistance of the remaining armies of [[Ember's Rest]] and the [[Shadar-Kai]] 
-2. Prevent the planes merging 
-3. Find a way into the City of Brass, to save [[Thornwick]]'s Son
+Potential assistance from the surviving [[Shadar-Kai]], information about an entry route to the city, and a chance to interfere with convergence. No guarantee of success or of reaching Thornwick’s son.
 
 #### Related Entities
 ```dataviewjs
@@ -161,14 +168,5 @@ for (const [heading, values] of categories) {
 
 #### Additional Details
 
+See [[Light Bomb]] for recorded magical properties, simultaneous paired use, and the warning concerning active Fox taint. Each spire is reportedly guarded by one or two [[Nightwalker|Nightwalkers]]. The party has not settled its approach. The legacy quest described a three-round timer; the approved Session 67 journal and item note record one minute. The discrepancy is preserved in the source archive rather than silently treated as equivalent.
 
-How to ignite the [[Light Bomb]]s:  ^13b20e
-1. Open the casing  ^441d5b
-2. Pull out the large cylindrical switch, rotate it, and push it back down 
-3. After 3 rounds, it will erupt, eradicating anything tainted by the [[Fox]] 
-	1. Those cursed by the fox will also be eradicated 
-	2. [[Nightwalker]]s will also be eradicated 
-4. Once the timer starts, they ***cannot*** be stopped 
-5. We ***MUST*** set both of them off on the **same turn** 
-
-Something to note: When the creatures take notice of us, they will destroy anything associated with it

@@ -4,12 +4,12 @@ date: 04-03-2026
 world: Astodan
 tags: []
 status: Active
-attitude: Friendly
-summary: "Capital of the Griffin Empire; center of the queen's court and reported religious changes."
+attitude: Mixed
+summary: Capital of the Griffin Empire; seat of the Red Queen’s exposed impersonation.
 campaigns:
 - Sands of Desolation
 locationType: City
-statusAsOf: '[[Diamonds are a Girl''s Best Friend]]'
+statusAsOf: '[[Hit the Ground Running]]'
 parentLocation: '[[Griffin Empire]]'
 map: null
 location: null
@@ -65,7 +65,7 @@ image: null
 
 ## Description
 
-Capital of the [[Griffin Empire]] and seat of [[Queen Isabel]]'s authority. [[Sir Alabaster]], a priest and her personal aide, is associated with the city and reportedly imprisoned by [[Alaric]]. Reports of religious change in the empire's inner ring remain unverified by direct observation.
+Capital of the [[Griffin Empire]], containing a mages’ spire and [[Isabel's Castle]]. Known phonetically as Capitolium in the sector terminology, spelling unconfirmed. The streets bear red banners and red-robed scribes preach the queen’s gospel. Armored manticores guard the gates and perches in place of the expected griffins; hallucinating travelers perceive them as griffins. [[Isabelle]] detects fear even among the guards. [[Sir Alabaster]] is reportedly imprisoned by [[Alaric]]. The ruling impostor [[Biara]] is revealed in the castle.
 
 ## Notable Locations
 ```dataviewjs
@@ -669,9 +669,9 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
+- **[[Diamonds are a Girl's Best Friend]] (Session 59):** [[Zonk]] identifies [[Sir Alabaster]] as a priest and personal aide to [[Queen Isabel]] here; reportedly imprisoned by [[Alaric]].
 
-
-- **[[Diamonds are a Girl's Best Friend]] (Session 59):** Zonk identifies Sir Alabaster as a priest and personal aide to Queen Isabel here; reportedly imprisoned by Alaric.
+- **[[Hit the Ground Running]] (Session 68):** Party enters under a blood-red moon and observes altered guards, concealed infernal runes and widespread fear. Not all inhabitants are hostile.
 
 ## Additional Details
 

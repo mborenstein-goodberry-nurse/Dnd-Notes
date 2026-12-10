@@ -11,7 +11,7 @@ aliases:
 tags: []
 attitude: Mixed
 alignment: Unaligned
-statusAsOf: '[[Castlevania]]'
+statusAsOf: '[[Rest in Embers]]'
 player: Vanessa
 race: '[[Tiefling]]'
 class: '[[Rogue]]'
@@ -19,7 +19,7 @@ subclass: null
 level: 16
 startingLevel: 13
 home: null
-location: '[[Castle Ravenbrook]]'
+location: '[[Shadowfell (Astodan)]]'
 affiliations: []
 relations:
 - person: '[[Zorth]]'
@@ -327,6 +327,8 @@ if (mysteries.length) {
 - **[[The Shadows Loom]] (Session 64):** Secretly takes large dull gem from abandoned cart, likely the orb examined next session.
 
 - **[[Castlevania]] (Session 65):** Frail examines her [[Raven Queen's Orb]]; she receives the [[Blue Crystal Dragon Whistle]], gives Thornwick the full soul gem, and probably takes five unidentified scrolls. Orb custody afterward is unclear.
+
+- **[[Rest in Embers]] (Session 67):** Follows Wynn unseen, observes protective runes on his home, takes a family portrait and asks Tessa about Wynn’s banishment without learning the reason.
 
 ## Additional Details
 

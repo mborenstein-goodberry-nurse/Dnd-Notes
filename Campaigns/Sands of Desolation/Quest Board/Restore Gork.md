@@ -24,6 +24,7 @@ people:
 - '[[Thornwick]]'
 places:
 - '[[Gaia''s Cradle]]'
+- '[[Crownsburrow]]'
 organizations: []
 mysteries:
 - '[[Gork’s Soul]]'
@@ -67,6 +68,7 @@ The party wants to restore Gork if possible, as a side quest. His body is being 
 
 - **Session 47 — [[Zach Dies Again]]:** Gork’s soul is exchanged for Ozzy’s return.
 - **Sessions 50–52:** His body survives the fire and receives burn treatment. No soul recovery or resurrection is confirmed.
+- **Session 68 — [[Campaigns/Sands of Desolation/Session Journal/Hit the Ground Running|Hit the Ground Running]]:** The Material Plane party still transports [[Worlds/Astodan/People/Gork|Gork]]’s unresponsive body at [[Worlds/Astodan/Places/Crownsburrow|Crownsburrow]] and seeks someone able to help. No soul recovery, viable method or completed objective is established. The Shadowfell quest assignment is retained; physical custody of the body is with the other party.
 
 #### Rewards
 

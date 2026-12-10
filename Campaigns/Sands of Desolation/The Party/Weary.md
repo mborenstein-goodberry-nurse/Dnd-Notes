@@ -11,9 +11,9 @@ subclass: '[[Wild Magic - Revised]]'
 level: 16
 startingLevel: 9
 status: Active
-statusAsOf: '[[Collin Fucks Me In-Game]]'
+statusAsOf: '[[Hit the Ground Running]]'
 home: '[[Tangambalanga]]'
-location: '[[Weary''s Keep]]'
+location: '[[Isabel''s Castle]]'
 affiliations: []
 relations:
 - person: '[[Ernon Quest]]'
@@ -110,6 +110,7 @@ Before meeting Diane, Weary enjoyed travel but feared taking responsibility. His
 
 His experience with [[Havoc]] made him reconsider how he lived. Marrying Diane marked a commitment to mutual protection, not the resolution of all his fears or family troubles.
 
+The changes to the [[Griffin Empire]], where he grew up, trouble him. He seeks an audience with its queen and uses his magic to expose concealed markings and illusions.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -382,7 +383,7 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 
 - **[[Away to the Caldera!]]:** While holding [[Havoc's Sword|Hero's Bane]], privately met [[Havoc]], who displayed the missing slice of Weary's soul and proposed release terms: additional soul fragments or killing [[The Sovereign|the Sovereign]]. No return of the fragment was documented in this encounter.
 - **[[Free of the Sword]]:** After [[Grayson]] took Hero's Bane and vanished during a witnessed exchange, [[Havoc]] manifested before the party and Weary's missing soul fragment was **restored**. The precise bargain and Grayson's fate remain unknown.
-- **[[A Soul of Light]]:** Confirmed he possessed his whole soul again, though some of the earlier red coloration remained. Used *[[Invisibility]]* on [[Luz]] during the crater-rim approach; her glow still marked the ground.
+- **[[A Soul of Light]]:** Confirmed he possessed his whole soul again, though some of the earlier red coloration remained. Used *[[Invisibility]]* on [[Worlds/Astodan/People/Luz|Luz]] during the crater-rim approach; her glow still marked the ground.
 
 - **[[Leaving the Battlefield]] (Session 27):** Witnessed [[Wonder]] regain her body in [[The Sovereign|the Sovereign]]'s chamber. After leaving the [[Luciferian Caldera|Caldera]], she reunited with his brother [[Warrick]].
 - **[[A Fucking Hydra of all Things...]] (Session 30):** Drew Throne from the genuine [[Campaigns/Sands of Desolation/Other/Deck of Many Things|Deck of Many Things]]. Standard effect grants a claim to a monster-held keep and enhanced Persuasion; location and possession not established.
@@ -444,6 +445,10 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 
 - **[[Collin Fucks Me In-Game]] (Session 62):** Petrified by Wild Magic and killed when possessed Jimminey shatters his body. Diane restores him with [[True Resurrection]], reversing the magical aging and Constitution reduction (player confirmation). Their soul-merging condition ends. Reclaims the keep and frees his parents; gives Ernon a sending stone.
 
+- **[[Hit the Ground Running]] (Session 68):** Reunited with his family in recovering [[Tangambalanga]]. His **[[Constitution]] score decreases by 2** (cause unknown to him). Sees infernal markings and Biara’s disguise through [[True Seeing]], then forgets the preceding **24 hours** through a separate wild magic surge (61). Confronts the impostor.
+
+- **[[Omnomicon Question Session]] (Session 68.5):** Consults the [[Omnomicon]] about infernal runes, Alaric, Grand Arbiters, regional threats and the marking glyph; answers represent the book’s knowledge. Exact location and in-world timing unverified.
+
 ## Additional Details
 
 [[Aceso Aid]] — Weary and Diane's shared caravan, drawn in and described by the original character notes (p. 9). The player tentatively dates receiving it to after their marriage.
@@ -458,6 +463,9 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 
 > [!note]- OOC later progression evidence
 > See [[SOD_Phase3_Batch12_Supplemental_Evidence|Batch 12 supplemental evidence]] for player-confirmed later multiclass/patron information. Exact timing remains unverified; the historical checkpoint is unchanged.
+
+> [!note]- Soul scar and memory loss (OOC)
+> The original Session 68 journal attributes the renewed Constitution loss to the scar on his mortal soul from his petrified body being shattered. Weary does not know the cause. Whether this is the previously undocumented resurrection consequence remains uncertain. The wild magic memory loss is separate; persistence beyond Session 68 is unknown.
 
 ### Inventory
 

@@ -670,9 +670,11 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
-- **[[We Go Under Mourn]] (Session 63):** Narci proposes the castle as a source of assistance.
+- **[[We Go Under Mourn]] (Session 63):** [[Narci]] proposes the castle as a source of assistance.
 
-- **[[Castlevania]] (Session 65):** The adventurers enter, meet Bernard and Frail Grim, learn of the Raven Queen’s captivity and recover artifacts.
+- **[[Castlevania]] (Session 65):** The adventurers enter, meet Bernard and [[Frail Grim]], learn of the [[Raven Queen]]’s captivity and recover artifacts.
+
+- **[[Waffles cries after a rock]] (Session 66):** Party departs north toward the [[Shadar-Kai]] village, about one day away; sewer entrance estimated three days away.
 
 ## Additional Details
 

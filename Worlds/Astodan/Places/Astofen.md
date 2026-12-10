@@ -3,7 +3,7 @@ type: Place
 date: 04-23-2026
 world: Astodan
 attitude: Indifferent
-summary: "Elven kingdom whose minor island is reportedly becoming connected to the Wastes by receding waters."
+summary: Elven kingdom whose minor island is reportedly becoming connected to the Wastes by receding waters.
 tags: []
 campaigns:
 - Sands of Desolation
@@ -669,9 +669,9 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
-
-
 - **[[All the Homies love Garth the Guild Guard]] (Session 58):** Receding water reportedly exposes a land bridge from its minor island toward the Wastes. Alathrax is summoned to investigate a ritual there.
+
+- **[[Omnomicon Question Session]] (Session 68.5):** [[Omnomicon]] reports the sea appears to be receding. This corroborates earlier reports of retreating waters, not a verified cause or rate.
 
 ## Additional Details
 

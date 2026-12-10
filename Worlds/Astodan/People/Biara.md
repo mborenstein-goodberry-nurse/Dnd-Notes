@@ -2,22 +2,29 @@
 type: Creature
 date: 04-17-2026
 world: Astodan
-status: Dead
-summary: Succubus later revealed to have impersonated [[Queen Isabel]]
+status: Alive
+summary: Greater succubus exposed impersonating Queen Isabel; holds Jimminey’s infernal contract.
 attitude: Hostile
 alignment: Lawful Evil
-aliases: []
+aliases:
+- Red Queen
 tags: []
 campaigns:
 - Sands of Desolation
 subtype: NPC
-statusAsOf: null
-location: null
+statusAsOf: '[[Hit the Ground Running]]'
+location: '[[Isabel''s Castle]]'
 home: null
 origin: null
 affiliations: []
-relations: []
-portrait: null
+relations:
+- person: '[[Queen Isabel]]'
+  type: Impersonated
+  certainty: Confirmed
+- person: '[[Jimminey]]'
+  type: Holds infernal contract
+  certainty: Confirmed
+portrait: '[[The_Red_Queen.jpg]]'
 ---
 # Biara
 
@@ -53,9 +60,7 @@ portrait: null
 
 ## Description
 
-
-
-A succubus revealed later in the campaign to have impersonated [[Queen Isabel]]. This fact was **not known to the party in Session 1**. The point at which Biara assumed Isabel's identity, and the session in which the party learned the truth, remain to be verified during later reconstruction.
+A greater succubus who assumed the appearance and authority of [[Queen Isabel]] in the [[Griffin Empire]]. Known as the Red Queen, she receives visitors in [[Isabel's Castle]] and is the focus of the [[Red Church]]’s gospel. Her apparent form is a pale brunette monarch; truesight reveals a horned, red-skinned devil. [[Jimminey]] signs a contract of servitude presented by [[Alaric]]; Biara holds it. She is immune to fire in the encounter recorded in Session 68. Her exact date of replacement, the original queen’s fate, and the full extent of her influence remain unknown. She is alive when the confrontation begins; no combat outcome has occurred at this checkpoint.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -288,9 +293,10 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **Session 1 — before the impersonation:** [[Queen Isabel]] assigned the party its mission at [[Isabel's Castle]]. Biara was not identified or implicated in that meeting.
-- **Later revelation (session not yet identified):** The party learned that Biara had impersonated Isabel. Player recollection places the impersonation **after the original mission assignment**, but its exact beginning and the point of discovery are not yet pinned to a session.
+- **[[It Begins...|Session 1]] — before the impersonation:** [[Queen Isabel]] assigned the party its mission at [[Isabel's Castle]]. Biara was not identified or implicated in that meeting.
+- **Before [[Hit the Ground Running|Session 68]]:** Player recollection places the impersonation after the original mission assignment; the exact beginning is unknown.
 
+- **[[Hit the Ground Running]] (Session 68):** [[Weary]] and [[Veldrin]] see through the disguise; [[Jimminey]]’s [[Heat Metal]] exposes Biara to the assembled party. Eight [[Vindicators]] transform and two [[Erinyes]] descend. The player confirms her name and greater succubus identity were learned at the reveal.
 
 ## Additional Details
 

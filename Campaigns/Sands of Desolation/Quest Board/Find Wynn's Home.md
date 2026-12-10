@@ -14,9 +14,10 @@ fc-date:
   day: 0
 pixel-banner-flag-color: blue
 fc-category: Quests
-status: Active
+status: Completed
 reconstructionOriginalStatus: Completed
-summary: Locate Wynn’s former Shadar-Kai village as an alternative source of assistance and possible route into the Shadowfell City of Brass; deferred in favor of Castle Ravenbrook.
+summary: Reached [[Ember's Rest]] in Session 67; reunited Wynn with Tessa and obtained aid, a map and a possible route into
+  the city.
 tags: []
 questGiver: '[[Narci]]'
 assigned: '[[We Go Under Mourn]]'
@@ -24,9 +25,12 @@ people:
 - '[[Narci]]'
 - '[[Wynn]]'
 - '[[Caspian]]'
+- '[[Tessa]]'
+- '[[Chalar-Nali]]'
 places:
 - '[[Shadowfell (Astodan)]]'
 - '[[City of Brass (Shadowfell)]]'
+- '[[Ember''s Rest]]'
 organizations:
 - '[[Shadar-Kai]]'
 mysteries:
@@ -58,14 +62,12 @@ party: Shadowfell
 
 #### Overview
 
-Narci identifies Wynn’s former community as a possible source of help. Wynn wishes to visit his family and proposes going there first. The party chooses Castle Ravenbrook, leaving the village as an available alternative; no visit is established by Session 65.
-
+[[Narci]] identified [[Wynn]]’s former village as a possible source of assistance. The party initially chose Castle Ravenbrook, then followed the northern route proposed by [[Caspian]] to [[Ember's Rest]]. The village was devastated, but survivors supplied the party with a new mission and information about a route into the city.
 
 #### Progression
 
-- [ ] Locate and reach Wynn’s former village
-- [ ] Determine whether the community can assist the party in entering the city
-
+- [x] Locate and reach Wynn’s former village
+- [x] Determine whether the community can assist the party in entering the city
 
 #### Developments
 
@@ -74,10 +76,12 @@ Narci identifies Wynn’s former community as a possible source of help. Wynn wi
 - **[[Castlevania]] (Session 65):** The party discusses traveling north to the village or entering the city. Frail provides a possible city route; the village remains unvisited.
 
 
+- **[[Waffles cries after a rock]] (Session 66):** The party chooses the village route and reaches sight of the encampment.
+- **[[Rest in Embers]] (Session 67):** Reaches the ruined village; Wynn finds Tessa and Chalar-Nali offers assistance. The objective is fulfilled.
+
 #### Rewards
 
-Potential assistance or route into the city, not guaranteed; opportunity for Wynn to seek his family.
-
+Reunion with [[Tessa]]; [[Chalar-Nali]] offers weapons, [[Light Bomb|Light Bombs]], a map and information about a route into the city in connection with [[Destroy the Spires]]. Further assistance is conditional.
 
 #### Related Entities
 ```dataviewjs

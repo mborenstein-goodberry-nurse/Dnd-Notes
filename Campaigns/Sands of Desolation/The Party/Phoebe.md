@@ -11,14 +11,14 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Chaotic Neutral
-statusAsOf: '[[Collin Fucks Me In-Game]]'
+statusAsOf: '[[Hit the Ground Running]]'
 player: Emily
 race: '[[Sea Elf]]'
 class: '[[Monk]]'
 subclass: '[[Way of Mercy]]'
 level: 16
 home: null
-location: '[[Weary''s Keep]]'
+location: '[[Isabel''s Castle]]'
 affiliations: []
 relations:
 - person: '[[Leshy]]'
@@ -317,6 +317,8 @@ if (mysteries.length) {
 - **[[Diamonds are a Girl's Best Friend]] (Session 59):** Seeks release for souls trapped in gems. Zorth recognizes her amulet and refuses a tattoo; she accepts a Ring of Free Action and refined beholder pint. The patron’s private responses are not necessarily shared knowledge.
 
 - **[[Collin Fucks Me In-Game]] (Session 62):** Revives fallen allies and removes Diane’s stunned condition. Reports that divine aid is coming; a tentacled entity intervenes and Collin retreats. Attribution to her deity is supported, exact identity uncertain.
+
+- **[[Hit the Ground Running]] (Session 68):** Travels with the group to Griffin Home; leaves [[Leshy]] with the horses at the stable before entering the castle. Witnesses the Red Queen’s revelation.
 
 ## Additional Details
 

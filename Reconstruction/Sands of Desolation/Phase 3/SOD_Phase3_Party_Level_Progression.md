@@ -88,3 +88,7 @@ See [[Campaigns/Sands of Desolation/The Party/The Party|The Party]] for roster. 
 ## Batch 19 checkpoint — Session 65 (March 13, 2026)
 
 Shadowfell party journals 63–65 use working level **16**; no advancement established. Caspian is assigned to the Shadowfell group but individual starting/current level is not verified. Material Plane progression unchanged.
+
+## Batch 20 checkpoint — Sessions 68–68.5 (April 16, 2026)
+
+Shadowfell sessions 66–67 and Material Plane session 68 remain working level **16**; no level award established. S68.5 is a supplemental Omnomicon exchange, not an advancement event. Caspian's individual level remains unverified. Preserve separate party timelines; absence does not establish movement or advancement.

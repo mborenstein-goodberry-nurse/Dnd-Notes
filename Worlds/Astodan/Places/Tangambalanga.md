@@ -5,11 +5,11 @@ world: Astodan
 tags: []
 status: Active
 attitude: Helpful
-summary: Weary’s hometown in the Griffin Empire; devastated by necrotic corruption, with recovery beginning after the keep is reclaimed.
+summary: Weary’s hometown; recovering after the corruption around the keep recedes.
 campaigns:
 - Sands of Desolation
 locationType: Large Town
-statusAsOf: '[[Collin Fucks Me In-Game]]'
+statusAsOf: '[[Hit the Ground Running]]'
 parentLocation: '[[Griffin Empire]]'
 map: null
 location: null
@@ -65,7 +65,7 @@ image: null
 
 ## Description
 
-A town in the [[Griffin Empire]], hometown of [[Weary]] and his metalworking family. [[Weary's Keep]] overlooks the settlement; residents recognize Weary as Lord Quest. The town has suffered starvation, decay and disappearances. The immediate corruption around the keep recedes in Session 62; complete recovery of the town and missing residents is not established.
+A town in the [[Griffin Empire]], hometown of [[Weary]] and his metalworking family. [[Weary's Keep]] overlooks the settlement; residents recognize Weary as Lord Quest. The town has suffered starvation, decay and disappearances. The immediate corruption around the keep recedes in [[Collin Fucks Me In-Game|Session 62]]; complete recovery of the town and missing residents is not established.
 
 ## Notable Locations
 ```dataviewjs
@@ -671,17 +671,18 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
-
-**Before Session 1:** [[Weary]] maintained written correspondence with his parents after leaving home. When their letters abruptly stopped, Weary and [[Diane]] returned to Tangambalanga and found his family missing. Their search failed, and they were later summoned to [[Isabel's Castle]]. At the start of Sands of Desolation, the family's fate remained a mystery; later developments belong to their recorded sessions, not to the opening account.
+**Before [[It Begins...|Session 1]]:** [[Weary]] maintained written correspondence with his parents after leaving home. When their letters abruptly stopped, Weary and [[Diane]] returned to Tangambalanga and found his family missing. Their search failed, and they were later summoned to [[Isabel's Castle]]. At the start of Sands of Desolation, the family's fate remained a mystery; later developments belong to their recorded sessions, not to the opening account.
 
 *Source: player retrospective account, 2026-11-05.*
 
-- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Garth and the tavern barkeep report disappearance of the Quest estate and darkness around the newly appeared keep.
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** [[Garth]] and the tavern barkeep report disappearance of the Quest estate and darkness around the newly appeared keep.
 - **[[Diamonds are a Girl's Best Friend]] (Session 59):** Zorth reports decay, death, plague and a new feudal lord. These are reports, not direct observation.
 
-- **[[What the hell happened at Tangambalanga]] (Session 60):** Residents form a militia; [[John Athen]] recognizes Weary as Lord Quest and reports starvation, disappearances and monsters emerging from the keep.
+- **[[What the hell happened at Tangambalanga]] (Session 60):** Residents form a militia; [[John Athen]] recognizes [[Weary]] as Lord Quest and reports starvation, disappearances and monsters emerging from the keep.
 
 - **[[Collin Fucks Me In-Game]] (Session 62):** Vegetation begins returning around the keep after Collin retreats; the blue campfire signals victory to residents. Wider recovery remains unverified.
+
+- **[[Hit the Ground Running]] (Session 68):** Four days after the fighting, trees and plains recover, residents return to the citadel and [[Weary]] reunites with his parents. Complete recovery and all missing residents are not confirmed.
 
 ## Additional Details
 

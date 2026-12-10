@@ -11,7 +11,7 @@ aliases:
 tags: []
 attitude: Friendly
 alignment: Neutral Good
-statusAsOf: '[[Castlevania]]'
+statusAsOf: '[[Rest in Embers]]'
 player: Daniel
 race: '[[The Wanderer''s Guide to the Multiverse/Races/Kobold|Kobold]]'
 class: '[[Wizard]]'
@@ -19,7 +19,7 @@ subclass: '[[School of Necromancy]]'
 level: 16
 startingLevel: 12
 home: null
-location: '[[Castle Ravenbrook]]'
+location: '[[Shadowfell (Astodan)]]'
 affiliations: []
 relations:
 - person: '[[Ursula]]'
@@ -31,6 +31,9 @@ relations:
 - person: '[[Jonks Jr|Jonks Jr.]]'
   type: Creator/former master and continuing loyal companion
   certainty: DM confirmed (Session 24)
+- person: '[[Sherlock Bones]]'
+  type: Animated skeleton retained and named at Ember’s Rest; ongoing role unknown
+  certainty: Confirmed (Session 67)
 image: '[[z_Assets/Sands of Desolation/Jonks.jpg]]'
 party: Shadowfell
 ---
@@ -57,15 +60,19 @@ party: Shadowfell
 
 ## Description
 
-Jonks is a [[Kobold]] [[Wizard]] of the [[School of Necromancy]]. He joined the company while avoiding an unnamed wealthy necromancer. His loyal companion [[Jonks Jr|Jonks Jr.]] returned in a demonic form after an earlier loss. Jonks bears a permanent bird-like mark from [[Frail Grim]] associated with the Raven Queen; he felt blessed after receiving it, but its actual effects are unknown. His age, birthplace and precise appearance beyond being a kobold remain poorly documented.
+Jonks is a [[The Wanderer's Guide to the Multiverse/Races/Kobold|Kobold]] [[Wizard]] of the [[School of Necromancy]]. He joined the company while avoiding an unnamed wealthy necromancer. His loyal companion [[Jonks Jr|Jonks Jr.]] returned in a demonic form after an earlier loss. Jonks bears a permanent bird-like mark from [[Frail Grim]] associated with the Raven Queen; he felt blessed after receiving it, but its actual effects are unknown. His age, birthplace and precise appearance beyond being a kobold remain poorly documented.
 
 ## Background & History
 
 Jonks describes two periods of enslavement. The dragon [[Cinderfang]] killed his wife [[Ursula]]; he subsequently served a necromancer, learning by observing and listening before escaping with some of the master's possessions. Cinderfang has since died. Jonks believes his second master remains alive but does not know his whereabouts. Whether that former master and the wealthy necromancer pursuing him are the same individual remains unconfirmed.
 
+Before falling into [[Cinderfang]]’s service, Jonks and [[Ursula]] fled [[Dwarven Forge]]. He recalls atrocities committed in the dragon’s name; the precise acts remain unspecified.
+
 ## Personality & Motivations
 
 Jonks is openly enthusiastic about necromancy and seeks independence in his magical practice. He maintains a close bond with JJ and calls upon him for aid and comfort. After Cinderfang's death he expresses uncertainty about what comes next, but still wants to find and kill his former necromancer master. He willingly accepts Frail Grim's mark in support of restoring the Raven Queen, though its consequences are unknown.
+
+The black fires at Ember’s Rest trigger traumatic memories of Cinderfang and his wife. He responds to a survivor’s cry and rescues [[Chalar-Nali]] with animated skeletons.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -305,7 +312,7 @@ if (mysteries.length) {
 - **[[A Mound of Flesh]] (Session 21):** Extracted [[Havoc's Sword]] using a magical hand and suffered visible hand corruption. The person called "Haley" (probably [[Amorpha]]) stabbed him to interrupt the hold. Lasting harm or full reversal is unverified.
 
 - **[[Away to the Caldera!]]:** Recognized [[Cinderfang]]'s former lair and remembered his wife [[Ursula]]'s death. Drew on his necromancer master's knowledge to help bypass the gate, nearly fell onto the exposed hemisphere, and attacked Cinderfang after finding him imprisoned. The dragon survived and was later freed.
-- **[[A Soul of Light]]:** Investigated [[Luz]], identified her as a visibly manifested whole soul, and gave her a temporary name. Cast *[[Summon Greater Demon]]* and was reunited with [[Jonks Jr|Jonks Jr.]], whom Wiley identified as the same former companion. JJ remained loyal and apparently drew fiends away. Jonks gained a level of exhaustion; future summoning mechanics are unconfirmed.
+- **[[A Soul of Light]]:** Investigated [[Worlds/Astodan/People/Luz|Luz]], identified her as a visibly manifested whole soul, and gave her a temporary name. Cast *[[Summon Greater Demon]]* and was reunited with [[Jonks Jr|Jonks Jr.]], whom Wiley identified as the same former companion. JJ remained loyal and apparently drew fiends away. Jonks gained a level of exhaustion; future summoning mechanics are unconfirmed.
 
 - **[[A Fucking Hydra of all Things...]] (Session 30):** Deceived by Evil Noisy Owlbear, attacked the original, and was swallowed by Mirage. Drew Vizier, Void, Knight, Rogue and Key from the genuine deck; actual effects pending Wiley’s notebook.
 - **[[We Be Fishing]] (Session 31):** Participated in the voyage and fought the Mummy Lord. Jonks Jr. attempted to rescue him from the water.
@@ -331,6 +338,8 @@ if (mysteries.length) {
 - **[[The Shadows Loom]] (Session 64):** Recalls second enslavement under a necromancer, from whom he learned necromancy. Believes the former master lives and wants to kill him; whereabouts unknown. Identity with his pursuer unconfirmed.
 
 - **[[Castlevania]] (Session 65):** Partial amnesia cured with Greater Restoration. Willingly receives a permanent bird-like mark from Frail; exact effect unknown. A Religion check leaves him feeling blessed.
+
+- **[[Rest in Embers]] (Session 67):** Relives traumatic memories, rescues Chalar-Nali, retains and names [[Sherlock Bones]], and raises three further skeletons before departure. His Raven Queen mark is recognized by Char.
 
 ## Additional Details
 

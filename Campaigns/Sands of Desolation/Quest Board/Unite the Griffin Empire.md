@@ -14,16 +14,28 @@ fc-date:
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
-summary: Rally the Griffin Empire against the undead threat.
+summary: Rally the Griffin Empire against the undead threat; Biara has been exposed as the impostor and the audience has turned
+  hostile.
 tags: []
 questGiver: []
 assigned: '[[All the Homies love Garth the Guild Guard]]'
 people:
 - '[[Garth]]'
 - '[[Queen Isabel]]'
+- '[[Biara]]'
+- '[[Alaric]]'
+- '[[Jimminey]]'
 places:
 - '[[Griffin Empire]]'
-organizations: []
+- '[[Crownsburrow]]'
+- '[[Griffin Home]]'
+- '[[Isabel''s Castle]]'
+organizations:
+- '[[Old Guard]]'
+- '[[Red Church]]'
+- '[[Red Templars]]'
+- '[[Vindicators]]'
+- '[[Grand Arbiters]]'
 mysteries:
 - '[[Queen Isabel''s Transformation]]'
 party: Material Plane
@@ -53,19 +65,22 @@ party: Material Plane
 
 #### Overview
 
-
-The Material Plane party plans to seek allies, beginning with the Griffin Empire. Garth reports divisions in its leadership and advises remaining in the outer ring. No conclusion yet about the Queen’s identity or how the alliance will be secured.
+The Material Plane party seeks allies against the undead. Garth warned of political division; the party travels through the empire and obtains an audience. [[Biara]] is exposed as a greater succubus impersonating [[Queen Isabel]]. [[Survive and Defeat Biara]] is the immediate objective; a stable alliance remains unachieved.
 
 #### Progression
 
-
-- [ ] Investigate the situation in the Griffin Empire
-- [ ] Seek allies against the undead
+- [x] Investigate the reported divisions
+- [x] Obtain an audience and expose the impostor
+- [ ] Survive the confrontation
+- [ ] Establish a viable alliance against the undead
 
 #### Developments
 
 
 - **[[All the Homies love Garth the Guild Guard]]:** Objective established.
+
+- **[[Hit the Ground Running]] (Session 68):** The party sees tensions between the guards, concealed Infernal markings and the Red Church’s influence. Biara’s disguise drops, and the Vindicators transform. No alliance is secured.
+- **[[Omnomicon Question Session]] (Session 68.5):** The Omnomicon explains Alaric’s prior office and how the leadership change strengthened his faith’s influence; no new alliance is established.
 
 #### Rewards
 

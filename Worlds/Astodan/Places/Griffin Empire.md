@@ -4,12 +4,12 @@ date: 04-17-2026
 world: Astodan
 tags: []
 status: Active
-attitude: Helpful
-summary: "Weary's home kingdom; ringed defenses against the Wastes, with growing religious division."
+attitude: Mixed
+summary: Ringed kingdom divided between traditional forces and the Red Queen’s growing religious and military influence.
 campaigns:
 - Sands of Desolation
 locationType: Kingdom
-statusAsOf: '[[All the Homies love Garth the Guild Guard]]'
+statusAsOf: '[[Hit the Ground Running]]'
 parentLocation: '[[The Grand Eye]]'
 map: null
 location: null
@@ -65,7 +65,7 @@ image: null
 
 ## Description
 
-A kingdom on [[The Grand Eye]] ruled by [[Queen Isabel]], with capital [[Griffin Home]] and [[Weary]]'s hometown [[Tangambalanga]]. Its original reputation for inclusion and opposition to slavery is increasingly challenged by reports of the [[Red Church]]'s influence and less welcoming attitudes toward nonhumans. Its enormous ringed walls hold against the expanding Wastes; the [[Old Guard]] continues to protect outer settlements. A second portal has reportedly awakened within the empire, but its destination and exact location remain unknown.
+A kingdom on [[The Grand Eye]] formerly ruled by [[Queen Isabel]], with capital [[Griffin Home]] and [[Weary]]’s hometown [[Tangambalanga]]. Its three divisions are the lower level, upper level and capital (called phonetically Capitolium). Ringed walls protect it from the Wastes; the middle wall divides the lower and upper levels. Its original inclusivity and opposition to slavery are threatened by the [[Red Church]]’s influence. The [[Old Guard]] protects outer settlements; younger red-insignia troops and traditional guards coexist uneasily. [[Red Templars]] and [[Vindicators]] patrol the inner areas. The capital’s Red Queen is exposed as [[Biara]] in Session 68. The reach of her control, fate of the legitimate monarch and a previously reported second portal remain unresolved. The [[Grand Arbiters]] are an established religious office, not necessarily created by Biara.
 
 ## Notable Locations
 ```dataviewjs
@@ -669,12 +669,15 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
-
-**Before Sands of Desolation:** Weary fled his family home after a Wild Magic accident involving his younger brother [[Warrick]]. Roughly a year after the first campaign, he and [[Diane]] returned to Tangambalanga to investigate the sudden silence of his parents' letters, but the family was missing.
+**Before Sands of Desolation:** [[Weary]] fled his family home after a Wild Magic accident involving his younger brother [[Warrick]]. Roughly a year after the first campaign, he and [[Diane]] returned to [[Tangambalanga]] to investigate the sudden silence of his parents' letters, but the family was missing.
 
 *Source: player retrospective account, 2026-11-05; the empire's later politics should be reconstructed from session evidence.*
 
-- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Immense ringed stone walls hold against the expanding Wastes. Garth reports Old Guard displacement and the rise of the Red Church in the inner ring. A second portal has awakened somewhere within the empire; destination unknown.
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Immense ringed stone walls hold against the expanding Wastes. [[Garth]] reports [[Old Guard]] displacement and the rise of the [[Red Church]] in the inner ring. A second portal has awakened somewhere within the empire; destination unknown.
+
+- **[[Hit the Ground Running]] (Session 68):** Party sees military tension, fear, altered capital guards and infernal armor runes, then exposes [[Biara]].
+
+- **[[Omnomicon Question Session]] (Session 68.5):** [[Omnomicon]] reports the pre-existing [[Grand Arbiters]], the leadership change’s effect on faith, and transformative armor runes.
 
 ## Additional Details
 

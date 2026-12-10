@@ -66,7 +66,7 @@ summary: Twisted Shadowfell counterpart of the ancient City of Brass; the Fox’
 ## Description
 
 
-A distant city identified by Narci as the [[City of Rust|City of Brass]]’s Shadowfell counterpart and the Fox’s refuge. It is not the same location as the Material Plane ruin. Thornwick senses a presence he associates with his son in a keep there; the identity and condition are unverified.
+A distant city identified by [[Narci]] as the [[City of Rust|City of Brass]]’s Shadowfell counterpart and the Fox’s refuge. It is not the same location as the [[Material Plane]] ruin. [[Thornwick]] senses a presence he associates with his son in a keep there; the identity and condition are unverified.
 
 ## Notable Locations
 ```dataviewjs
@@ -670,12 +670,14 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
+- **[[We Go Under Mourn]] (Session 63):** [[Narci]] identifies the refuge as the expedition’s objective.
 
+- **[[Castlevania]] (Session 65):** The party seeks a safer approach from [[Frail Grim]]; A28 supplies the route. They have not yet entered the city.
 
-- **[[We Go Under Mourn]] (Session 63):** Narci identifies the refuge as the expedition’s objective.
+- **[[Waffles cries after a rock]] (Session 66):** Frail’s recommended sewer route passes through the undercity to the upper city; alternative gatehouse or wall approaches discussed, none attempted.
 
-- **[[Castlevania]] (Session 65):** The party seeks a safer approach from Frail Grim; A28 supplies the route. They have not yet entered the city.
+- **[[Rest in Embers]] (Session 67):** [[Chalar-Nali|Char]] describes three spires surrounding but not inside the city and gives the party a map. Journey toward the city estimated at four days.
 
 ## Additional Details
 
-The route supplied by Frail Grim, recovered in A28 opening recap, leads through the sewers, undercity and upper city; those subdivisions have no established names.
+The route supplied by [[Frail Grim]], recovered in A28 opening recap, leads through the sewers, undercity and upper city; those subdivisions have no established names.

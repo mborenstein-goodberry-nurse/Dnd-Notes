@@ -3,7 +3,7 @@ type: Creature
 date: 04-09-2026
 world: Astodan
 status: Alive
-summary: '[[Wynn]]''s Sister'
+summary: Wynn’s sister; survived the destruction of Ember’s Rest with her left arm missing.
 attitude: Friendly
 alignment: Unaligned
 aliases: []
@@ -11,12 +11,15 @@ tags: []
 campaigns:
 - Sands of Desolation
 subtype: NPC
-statusAsOf: null
-location: null
-home: null
+statusAsOf: '[[Rest in Embers]]'
+location: '[[Ember''s Rest]]'
+home: '[[Ember''s Rest]]'
 origin: null
 affiliations: []
-relations: []
+relations:
+- person: '[[Wynn]]'
+  type: Brother
+  certainty: Confirmed
 portrait: null
 ---
 # Tessa
@@ -53,6 +56,7 @@ portrait: null
 
 ## Description
 
+A resident of [[Ember's Rest]] and [[Wynn]]’s sister. She survives the attack beneath rubble in the family home. Wynn frees and heals her, but her left arm remains missing when he leaves; permanence is unknown. Their parents are presumed dead based on testimony, not recovered bodies. She remains with [[Chalar-Nali]] and the survivors.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -285,6 +289,7 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
+- **[[Rest in Embers]] (Session 67):** Rescued by [[Wynn]] and treated by the adventurers; remains in the settlement while they depart toward the spires.
 
 ## Additional Details
 

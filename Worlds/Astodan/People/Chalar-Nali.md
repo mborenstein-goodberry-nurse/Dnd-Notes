@@ -3,20 +3,27 @@ type: Creature
 date: 04-09-2026
 world: Astodan
 status: Alive
-summary: Leader of [[Ember's Rest]], who banished [[Wynn]]
-attitude: Indifferent
+summary: Shadar-Kai leader of Ember’s Rest and member of the Raven Queen’s personal guard.
+attitude: Helpful
 alignment: Lawful Good
-aliases: []
+aliases:
+- Char
 tags: []
 campaigns:
 - Sands of Desolation
 subtype: NPC
-statusAsOf: null
-location: null
-home: null
+statusAsOf: '[[Rest in Embers]]'
+location: '[[Ember''s Rest]]'
+home: '[[Ember''s Rest]]'
 origin: null
 affiliations: []
-relations: []
+relations:
+- person: '[[Raven Queen]]'
+  type: Personal guard
+  certainty: Confirmed
+- person: '[[Wynn]]'
+  type: Oversaw banishment
+  certainty: Confirmed
 portrait: null
 ---
 # Chalar-Nali
@@ -53,6 +60,7 @@ portrait: null
 
 ## Description
 
+Chalar-Nali, called **Char**, leads the [[Shadar-Kai]] encampment of [[Ember's Rest]] and serves in the [[Raven Queen]]’s personal guard. She wears elegant dark armor and uses meditation to endure severe pain. Rescued from the ruins by [[Jonks]] and his skeletons, she recognizes his mark and asks for assistance. She oversaw [[Wynn]]’s exile, which she describes as arising from pain rather than punishment, but leaves its explanation for Wynn to discover. She reports that the Fox and [[Nightwalker|Nightwalkers]] attacked her people in reprisal for a hunting-ground fire. With approximately ten survivors, she offers salvaged weapons, [[Light Bomb]], a map of the spires and possible future assistance in return for disrupting the beacons. Her account is testimony, not independent proof of every cause.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -285,6 +293,7 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
+- **[[Rest in Embers]] (Session 67):** Rescued from a collapsed building; briefs the adventurers on the attack, the three spires, and the [[Raven Queen]]’s imprisonment. Remains with [[Tessa]] and the survivors.
 
 ## Additional Details
 

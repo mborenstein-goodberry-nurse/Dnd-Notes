@@ -4,9 +4,8 @@ date: 12-09-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: The keep was granted by the Throne card, which requires clearing its hostile occupants; the corruption likely
-  reflects that challenge. What sustained the necrotic magic, what became of the missing residents, and was there any
-  connection to the Necrotic Spires?
+summary: Tangambalanga is recovering after the keep was cleared. What sustained the necrotic magic, what became of the other
+  missing residents, and was the corruption connected to the Necrotic Spires or solely to the Throne card’s challenge?
 people:
 - '[[Weary]]'
 - '[[John Athen]]'
@@ -19,7 +18,7 @@ places:
 - '[[Tangambalanga]]'
 - '[[Weary''s Keep]]'
 firstSeen: '[[Diamonds are a Girl''s Best Friend]]'
-lastSeen: '[[Collin Fucks Me In-Game]]'
+lastSeen: '[[Hit the Ground Running]]'
 tags: []
 ---
 # The Corruption of Weary's Keep
@@ -42,6 +41,8 @@ tags: []
 - **[[Battle for Weary's Keep]]:** Veldrin defeats the Wraith King and the possessing ghost; the leak remains unidentified after the battle. The identity and motives of the Wraith King and the ghost's master are not established.
 - **[[Collin Fucks Me In-Game]]:** Diane finds no clear leak source apart from the crown's glow. Collin says he was sent and claims to have tormented the captives; he retreats after a tentacled entity intervenes. Vegetation returns and the cell ceases to prevent the parents' release. The crown still radiates necrotic magic. This establishes local improvement, not the precise source, mechanism, or a full recovery of the town.
 - **Open questions:** What sustained the specific necrotic effects and imprisoning magic? What happened to the other missing residents? Was the corruption tied to the spires, or was it solely part of the Throne card's challenge? Collin's own identity and orders are tracked separately in [[Collin Moore's Allegiance]].
+
+- **[[Hit the Ground Running]] (Session 68):** Trees and plains are recovering, and people are returning to [[Tangambalanga]]. This confirms continued improvement, not the exact source of the corruption or the fate of every missing resident.
 
 ## Discoveries
 

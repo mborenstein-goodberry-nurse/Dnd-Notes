@@ -20,6 +20,9 @@ relations:
 - person: '[[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]'
   type: Reported upbringing by Graves
   certainty: Historical character account; unverified
+- person: '[[Thornwick]]'
+  type: Companion; intends to repay assistance by helping find his son
+  certainty: Confirmed (Session 66)
 tags: []
 ---
 
@@ -37,6 +40,8 @@ Damien is a **distinct person** who shares a single physical body with [[Campaig
 Damien is a paladin and a distinct individual who inhabits the same shapeshifting body as [[Campaigns/Sands of Desolation/Other/Soren|Soren]], formerly shared with [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]]. He has a recognizable form of his own, though its precise features remain poorly documented. A dark-haired, intimidating appearance has tentatively been associated with him, but that identification is unconfirmed. The shared body currently has a prosthetic leg.
 
 Damien tends to be **resourceful, observant, and guarded**. He is willing to scout dangerous areas, infiltrate hostile locations, and assist companions in difficult circumstances. He can also be selective about the information he shares, particularly regarding his past and his connections to [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]. His accounts of enslavement and his creation by [[Worlds/Astodan/People/Sylas|Sylas]] reveal a troubled personal history. His support for [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] demonstrates a willingness to draw upon that history to help her cause, though the full extent of his motives is not common party knowledge.
+
+He wants to repay [[Thornwick]]’s assistance by helping him find his son. He empathizes with Waffles’s fear of being controlled, drawing upon his own experience.
 
 ## Background & History
 
@@ -113,6 +118,10 @@ Damien’s broader individual goals and affiliations remain incompletely establi
 - **[[The Shadows Loom]] (Session 64):** Participates in the journey and discusses personal history during the night watches; both consciousnesses make Wisdom saves.
 
 - **[[Castlevania]] (Session 65):** Uses Gaseous Form to enter the castle and seeks a safer route into the city from Frail Grim.
+
+- **[[Waffles cries after a rock]] (Session 66):** Introduces himself, explains the shared body alongside Soren, states their shared goal of killing [[Graves Hellborne]] and his commitment to Thornwick.
+
+- **[[Rest in Embers]] (Session 67):** Finds surviving villagers at [[Ember's Rest]] and receives **3 [[Light Bomb|Light Bombs]]** for the expedition.
 
 ## Shared Body
 

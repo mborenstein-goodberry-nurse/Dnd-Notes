@@ -4,20 +4,24 @@ date: 12-08-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: How did the Fox gain control of the Shadowfell and imprison the Raven Queen, who aided it, and what does it seek through curses, bargains and a suspected undead army?
+summary: The Fox rules the Shadowfell and reportedly commands Nightwalkers and destroys communities in reprisal. How did it
+  rise, who helped it, and what does it seek through curses, bargains, marks and a suspected undead army?
 people:
 - '[[The Fox]]'
 - '[[Narci]]'
 - '[[Wynn]]'
 - '[[Raven Queen]]'
 - '[[Frail Grim]]'
+- '[[Chalar-Nali]]'
+- '[[Waffles]]'
 organizations: []
 places:
 - '[[Shadowfell (Astodan)]]'
 - '[[City of Brass (Shadowfell)]]'
 - '[[Castle Ravenbrook]]'
+- '[[Ember''s Rest]]'
 firstSeen: '[[Lore Galore]]'
-lastSeen: '[[Castlevania]]'
+lastSeen: '[[Rest in Embers]]'
 tags: []
 ---
 # The Fox's Rise to Power
@@ -45,6 +49,8 @@ tags: []
 
 - **[[We Go Under Mourn]] (Session 63):** Narci identifies the Fox as the current ruler and locates its refuge in the Shadowfell counterpart of the City of Brass. The recent planar merger is distinct from Wynn's earlier departure.
 - **[[Castlevania]] (Session 65):** Frail Grim reports that the Fox began taking control shortly after Wynn's banishment, approximately one year earlier. She attributes the Queen's cage to the Fox. This does not contradict Narci's earlier estimate that it appeared within roughly twenty years: appearance and takeover may be different events. Its helpers, means of conquest and ultimate goals remain unknown. The causal relationship to Wynn's exile is unproven. The Queen's location and condition are tracked separately in [[The Raven Queen's Imprisonment]].
+
+- **[[Rest in Embers]] (Session 67):** [[Chalar-Nali]] attributes the destruction of [[Ember's Rest]] to the Fox and its Nightwalkers, blaming a fire in its hunting grounds. The party recognizes a possible connection to its earlier fire. Char describes patrols and spire guardians; the mechanism of their obedience is unknown. The departing party is told it has been marked, but the marker and effect are unconfirmed. The evidence does not establish the Fox’s helpers or ultimate goals.
 
 ## Discoveries
 

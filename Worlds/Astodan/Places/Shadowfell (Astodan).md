@@ -15,7 +15,7 @@ location: null
 mapmarker: Region/Nature
 aliases: []
 image: null
-summary: Astodan’s Shadowfell, a distorted echo of the Material Plane now controlled by the Fox.
+summary: Astodan’s Shadowfell, controlled by the Fox; three beacons reportedly drive planar convergence.
 ---
 # Shadowfell (Astodan)
 
@@ -66,7 +66,7 @@ summary: Astodan’s Shadowfell, a distorted echo of the Material Plane now cont
 ## Description
 
 
-The campaign-specific counterpart of the [[Shadowfell]]. Its landscape is largely gray and colorless, with distorted versions of Material Plane landmarks, dangerous forests and wandering souls. The [[The Fox|Fox]] rules the plane according to Narci and Wynn. Necrotic spires pulse on both planes; the merger is recent. A distant greenish haze resembles land, but its nature is unknown. Wynn’s unnamed home village lies farther north and has persistent amber twilight.
+The campaign-specific counterpart of the [[Shadowfell]]. Its landscape is largely gray and colorless, with distorted versions of [[Material Plane]] landmarks, dangerous forests and wandering souls. The [[The Fox|Fox]] rules the plane according to [[Narci]] and [[Wynn]]. Necrotic spires pulse on both planes; the merger is recent. A distant greenish haze resembles land, but its nature is unknown. [[Ember's Rest]], Wynn’s ancestral settlement, lies north of [[Castle Ravenbrook]]. The region has persistent amber twilight.
 
 ## Notable Locations
 ```dataviewjs
@@ -670,13 +670,15 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
-
-
-- **[[We Go Under Mourn]] (Session 63):** Narci sends the expedition through a portal. A forest fire attracts Nightwalkers and closes the portal prematurely.
+- **[[We Go Under Mourn]] (Session 63):** [[Narci]] sends the expedition through a portal. A forest fire attracts [[Nightwalker|Nightwalkers]] and closes the portal prematurely.
 
 - **[[The Shadows Loom]] (Session 64):** Travel across plains, corpse-strewn terrain and [[Oakshire Woods]]; the path disappears overnight. The party experiences emotional disturbances and faces Sorrowsworn.
 
-- **[[Castlevania]] (Session 65):** At [[Castle Ravenbrook]], two adventurers suffer magical amnesia cured by Greater Restoration. [[Frail Grim]] describes the Raven Queen’s captivity and the Fox’s takeover.
+- **[[Castlevania]] (Session 65):** At [[Castle Ravenbrook]], two adventurers suffer magical amnesia cured by [[Greater Restoration]]. [[Frail Grim]] describes the [[Raven Queen]]’s captivity and the Fox’s takeover.
+
+- **[[Waffles cries after a rock]] (Session 66):** [[Caspian]] guides the party toward [[Ember's Rest|Ember’s Rest]] rather than the sewers.
+
+- **[[Rest in Embers]] (Session 67):** [[Chalar-Nali|Char]] reports three beacons around the City of Brass bringing the planes together, and that the [[Raven Queen]] remains imprisoned on this plane. Disabling two offers a chance, not guaranteed reversal.
 
 ## Additional Details
 

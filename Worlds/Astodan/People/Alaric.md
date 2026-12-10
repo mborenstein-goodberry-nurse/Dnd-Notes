@@ -3,7 +3,7 @@ type: Creature
 date: 04-03-2026
 world: Astodan
 status: Alive
-summary: "Red Bishop associated with the Red Church; reportedly responsible for Sir Alabaster's imprisonment."
+summary: Red Bishop and established Grand Arbiter; presented Jimminey’s infernal contract to Biara.
 attitude: Hostile
 alignment: Unaligned
 aliases:
@@ -13,11 +13,19 @@ tags:
 campaigns:
 - Sands of Desolation
 subtype: NPC
-statusAsOf: '[[Diamonds are a Girl''s Best Friend]]'
-location: null
+statusAsOf: '[[Hit the Ground Running]]'
+location: '[[Isabel''s Castle]]'
 home: null
 origin: null
-affiliations: [{"organization": "[[Red Church]]", "status": "Active", "certainty": "Confirmed", "role": "Red Bishop"}]
+affiliations:
+- organization: '[[Red Church]]'
+  status: Active
+  certainty: Confirmed
+  role: Red Bishop
+- organization: '[[Grand Arbiters]]'
+  status: Active
+  certainty: Confirmed
+  role: Grand Arbiter; reportedly bolsters troops
 relations: []
 portrait: '[[Alarac the Red Bishop.jpg]]'
 ---
@@ -55,7 +63,7 @@ portrait: '[[Alarac the Red Bishop.jpg]]'
 
 ## Description
 
-Alaric, the **Red Bishop**, is a religious figure associated with the [[Red Church]] and the Red Queen in the [[Griffin Empire]]. [[Garth]] warns the party against him and describes him as cruel; [[Zonk]] reports that he imprisoned [[Sir Alabaster]], the queen's personal aide. The extent of his authority, the cause of the imprisonment and his precise role in the queen's changed behavior remain unverified in-character. He is not established as the source of the earlier rumors about Queen Isabel.
+Alaric, the **Red Bishop**, is a priest of the [[Griffin Empire]] and a leading figure in the [[Red Church]]. [[Garth]] describes him as cruel; [[Zonk]] reports that he imprisoned [[Sir Alabaster]]. He demands an offering of servitude before the party can meet the Red Queen, accepts [[Jimminey]]’s signature alone, and presents the contract to [[Biara]]. Under truesight he appears human; the contract appears to him to be in Common according to the DM. When Biara’s illusion drops, he collapses clutching his head. The extent of his understanding, control or complicity remains unresolved. The [[Omnomicon]] identifies him as a pre-existing [[Grand Arbiters|Grand Arbiter]] and priest whose influence grew with the leadership change; it associates him with bolstering troops.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -288,13 +296,12 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** [[Garth]] warns the party to avoid the Red Bishop, describing him as cruel.
+- **[[Diamonds are a Girl's Best Friend]] (Session 59):** [[Zonk]] reports that Alaric imprisoned [[Sir Alabaster]]. No direct confirmation of the imprisonment or later revelations.
 
+- **[[Hit the Ground Running]] (Session 68):** Demands a contract, escorts the group to [[Biara]], and collapses when she is exposed; death is not established.
 
-
-
-
-- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Garth warns the party to avoid the Red Bishop, describing him as cruel.
-- **[[Diamonds are a Girl's Best Friend]] (Session 59):** Zonk reports that Alaric imprisoned [[Sir Alabaster]]. No direct confirmation of the imprisonment or later revelations.
+- **[[Omnomicon Question Session]] (Session 68.5):** [[Omnomicon]] reports prior [[Grand Arbiters|Grand Arbiter]] status and increased religious influence after the change of leadership.
 
 ## Additional Details
 
@@ -302,4 +309,4 @@ if (mysteries.length) {
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
 >
-> Wiley confirms the spelling Alaric and that the Red Bishop was **not** the person associated with the rumors in Session 52. At that time he followed the Red Queen, regarded the rumors as heresy, and was turning the queen into a religious figurehead. The party’s knowledge of this role at the Session 52 checkpoint is not established. [[2026-12-08 Batch 15 Supplemental Clarifications|December 8 supplemental clarifications]].
+> Wiley confirms the spelling Alaric and that the Red Bishop was **not** the person associated with the rumors in Session 52. At that time he followed the Red Queen, regarded the rumors as heresy, and was turning the queen into a religious figurehead. The party’s knowledge of this role at the [[Lore Galore|Session 52]] checkpoint is not established. [[2026-12-08 Batch 15 Supplemental Clarifications|December 8 supplemental clarifications]].

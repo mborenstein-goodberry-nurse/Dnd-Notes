@@ -14,7 +14,8 @@ fc-date:
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
-summary: Infiltrate the Fox’s refuge in the Shadowfell City of Brass and sever the connection to the Material Plane; a possible entry route has been found.
+summary: Stop the merger of the Shadowfell and Material Plane; the Shadar-Kai have supplied a plan to disable at least two
+  of three beacons.
 tags: []
 questGiver: '[[Narci]]'
 assigned: '[[The Gay Clicker]]'
@@ -24,10 +25,12 @@ people:
 - '[[Caspian]]'
 - '[[Frail Grim]]'
 - '[[The Fox]]'
+- '[[Chalar-Nali]]'
 places:
 - '[[Shadowfell (Astodan)]]'
 - '[[City of Brass (Shadowfell)]]'
 - '[[Castle Ravenbrook]]'
+- '[[Ember''s Rest]]'
 organizations: []
 mysteries:
 - '[[The Necrotic Spires]]'
@@ -59,18 +62,17 @@ party: Shadowfell
 
 #### Overview
 
-Narci directs the Shadowfell party to infiltrate the Fox’s refuge in the City of Brass and stop the merger. The precise mechanism for severing the connection remains unknown. Castle Ravenbrook has supplied a possible entry route.
-
+[[Narci]] directs the expedition to infiltrate [[The Fox]]’s refuge and stop the merger. Frail offers a sewer route; Chalar-Nali subsequently identifies three beacons and proposes disabling at least two. [[Destroy the Spires]] tracks that supporting mission. The overall connection is not yet severed.
 
 #### Progression
 
 - [x] Enter the Shadowfell
 - [x] Identify the Fox’s refuge
 - [x] Find a possible route into the city
-- [ ] Infiltrate the city and reach the refuge
-- [ ] Determine how to sever the connection
+- [x] Obtain a proposed means of disrupting the convergence
+- [ ] Carry out [[Destroy the Spires]]
+- [ ] Determine whether the planar connection persists
 - [ ] Sever the connection
-
 
 #### Developments
 
@@ -78,6 +80,8 @@ Narci directs the Shadowfell party to infiltrate the Fox’s refuge in the City 
 - **[[We Go Under Mourn]] (Session 63):** Narci gives the infiltration briefing; the party enters the plane, observes corresponding spires, and loses the original return portal after the forest fire.
 - **[[Castlevania]] (Session 65):** Frail Grim offers a route into the City of Brass via the sewers, undercity and upper city (route recovered from the Session 66 recap). No severance has occurred.
 
+
+- **[[Rest in Embers]] (Session 67):** Chalar-Nali describes the three beacons and supplies a plan. The expedition departs toward them; no effect on the connection has yet been observed.
 
 #### Rewards
 

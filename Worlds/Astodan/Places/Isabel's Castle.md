@@ -3,19 +3,19 @@ type: Place
 date: 04-03-2026
 world: Astodan
 tags: []
-attitude: Friendly
+attitude: Hostile
 status: Active
-summary: Royal castle of the [[Griffin Empire]]; where the party received its original mission
+summary: Royal castle of the Griffin Empire; Biara’s disguise exposed during the party’s second audience.
 campaigns:
-  - Sands of Desolation
+- Sands of Desolation
 locationType: Manor/Castle
-statusAsOf: "[[It Begins...]]"
-parentLocation: "[[Griffin Home]]"
-map:
-location:
+statusAsOf: '[[Hit the Ground Running]]'
+parentLocation: '[[Griffin Home]]'
+map: null
+location: null
 mapmarker: Landmark
 aliases: []
-image:
+image: null
 ---
 # Isabel's Castle
 
@@ -65,8 +65,7 @@ image:
 
 ## Description
 
-The royal castle where [[Queen Isabel]] gave the adventurers their first assignment: investigate the [[Tower of Icarus]] and [[Luciferian Caldera]] for resources that might help resist the [[The Wastes|Wastes]]. The party only learned much later that [[Biara]] had impersonated Isabel. This later revelation does **not** mean the party knew about the deception during its initial audience.
-
+Royal castle in [[Griffin Home]], where [[Queen Isabel]] originally commissioned the adventurers. In [[Hit the Ground Running|Session 68]] [[Alaric]] receives them in a ballroom-like chamber before escorting them to the throne room. [[Biara]] is exposed there impersonating Isabel; eight [[Vindicators]] transform and two [[Erinyes]] descend. The fate of the original monarch remains unknown.
 
 ## Notable Locations
 ```dataviewjs
@@ -670,9 +669,10 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
-- **Session 1:** The party met the person known as [[Queen Isabel]] here and received the mission. At that time there was no known impersonation to report.
-- **Later revelation (session to be verified):** The party discovered that [[Biara]] impersonated Queen Isabel. Player recollection places the impersonation after the first mission assignment; its exact start date and discovery session remain unconfirmed. Earlier wording that Biara simply "ruled" the castle was too broad to establish the timing or scope of her control.
+- **[[It Begins...|Session 1]]:** The party met the person known as [[Queen Isabel]] here and received the mission. At that time there was no known impersonation to report.
+- **Intervening period:** Player recollection places the impersonation after the first mission assignment; exact start date unknown.
 
+- **[[Hit the Ground Running]] (Session 68):** [[Jimminey]] signs the infernal contract; [[Biara]] is exposed and combat is imminent.
 
 ## Additional Details
 

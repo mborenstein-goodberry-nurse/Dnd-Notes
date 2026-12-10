@@ -13,7 +13,7 @@ tags: []
 **Type:** Unclassified material  
 **Rarity:** Unknown  
 **Quantity:** One vial originally collected; contaminated wood sample commissioned in Session 51  
-**Storage:** Originally probably on the shelf of oddities in [[Campaigns/Sands of Desolation/Other/Aceso Aid|Aceso Aid]]; a glass-covered sample of affected wood was commissioned for preservation. Final delivery and custody of that sample are unverified.
+**Storage:** Originally probably on the shelf of oddities in [[Campaigns/Sands of Desolation/Other/Aceso Aid|Aceso Aid]]; a glass-covered sample of affected wood was commissioned for preservation. A vial apparently containing resin previously scraped from the cart is present with the Material Plane party in Session 68; the precise composition, final delivery and custody of the larger commissioned wood sample remain unverified.
 
 #### Observed properties
 
@@ -34,3 +34,7 @@ tags: []
 - [[Campaigns/Sands of Desolation/Session Journal/Pong Lenis|Pong Lenis]] (Session 51): Party commissions removal of affected flooring and preservation of a roughly five-foot sample in a glass-covered case for **3 GP, 5 SP**. No confirmed completion or safe containment.
 
 *Additional sources: A09 01:37; A10 00:38–00:48 and closing repair discussion.*
+
+- [[Campaigns/Sands of Desolation/Session Journal/Hit the Ground Running|Hit the Ground Running]] (Session 68): A Vindicator at [[Worlds/Astodan/Places/Crownsburrow|Crownsburrow]] asks about a vial in the cart. The DM describes it as apparently containing resin previously scraped from the cart; its color is disputed. The medical explanation offered to the guard is a deception, not a confirmed use. No proof that the commissioned wood sample was delivered or safely contained.
+
+*Source: A32 TXT line 3 and subsequent cart inspection; Session 68 journal.*

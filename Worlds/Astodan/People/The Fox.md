@@ -3,24 +3,24 @@ type: Creature
 date: 04-09-2026
 world: Astodan
 status: Alive
-summary: "Speaking fox associated with cursed coins and soul bargains; reportedly controls the Shadowfell."
+summary: Speaking fox associated with cursed coins and soul bargains; reportedly controls the Shadowfell.
 attitude: Hostile
 alignment: Unaligned
 aliases: []
 tags: []
 campaigns:
-  - Sands of Desolation
+- Sands of Desolation
 subtype: NPC
-statusAsOf: "[[Castlevania]]"
-location:
-home:
-origin:
+statusAsOf: '[[Castlevania]]'
+location: null
+home: null
+origin: null
 affiliations: []
 relations:
-  - person: "[[Falatir|Falatir]]"
-    type: Private acquaintance; extent of sponsorship uncertain
-    certainty: Confirmed private encounter; wider relationship uncertain
-portrait:
+- person: '[[Falatir|Falatir]]'
+  type: Private acquaintance; extent of sponsorship uncertain
+  certainty: Confirmed private encounter; wider relationship uncertain
+portrait: null
 ---
 # The Fox
 
@@ -56,7 +56,7 @@ portrait:
 
 ## Description
 
-A speaking fox associated with supernatural bargains, curses and soul-related dealings. According to [[Narci]], it appeared in the Shadowfell within roughly twenty years and beat back the Raven Queen, apparently with unidentified assistance. [[Wynn]] identifies the disguised Fox as the one who branded him and attempted to sever his divine light; he says it now rules the Shadowfell and suspects it is gathering an undead army. It is also associated with the breach of Weary's sanctum and an unspecified soul separation. Narci identifies its refuge as the [[City of Brass (Shadowfell)|Shadowfell City of Brass]]. According to [[Frail Grim]], it began taking over shortly after Wynn’s banishment and created the magical cage binding the [[Raven Queen]]. Its arrival and takeover need not be the same event. Its true nature, ultimate intentions and the identity of its allies remain unknown.
+A speaking fox associated with supernatural bargains, curses and soul-related dealings. According to [[Narci]], it appeared in the Shadowfell within roughly twenty years and beat back the Raven Queen, apparently with unidentified assistance. [[Wynn]] identifies the disguised Fox as the one who branded him and attempted to sever his divine light; he says it now rules the Shadowfell and suspects it is gathering an undead army. It is also associated with the breach of [[Weary]]'s sanctum and an unspecified soul separation. Narci identifies its refuge as the [[City of Brass (Shadowfell)|Shadowfell City of Brass]]. According to [[Frail Grim]], it began taking over shortly after Wynn’s banishment and created the magical cage binding the [[Raven Queen]]. Its arrival and takeover need not be the same event. Its true nature, ultimate intentions and the identity of its allies remain unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -289,47 +289,45 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
+- **[[A Second Session has Hit the Towers|Session 6]] — private encounter:** Met [[Falatir]] privately outside the sanctum at the protected [[Gilded Lands]]/[[Dwarven Forge]] border camp. The exchange made clear their established patron-like association and the Fox's interest in the shards. He described himself as watching over allies and investments, then returned toward the Gilded Lands. A token he displayed left an impression later recognized by [[Thornwick]] as something sorrowfully familiar, though Thornwick could not explain why. The other party members were not necessarily privy to the conversation.
 
+- **[[Amorphous Dreams|Session 11]]:** [[Thornwick]] dreamed of a dark figure who threatened his son and seemed consistent with the Fox. The figure was **not** explicitly identified in the recording; player interpretation and the older journal favor this possibility.
+- **[[We Meet the Fox|Session 12]]:** A powerful dark visitor approached [[Thornwick]] and [[Isabelle]] at camp and breached a *Private Sanctum*. The players identified the figure as **the Fox**, and Wiley agreed **out of character**. The figure did not introduce itself by that name to those characters. It described [[Falatir]]'s bargain and Isabelle's two-of-five soul-shard state, but those claims are not independently established facts.
+- **[[We find Thornwick's Son|Session 13]]:** During a private experience in the Wastes, [[Thornwick]] perceived a presence connected to his skull mask and a coin carried by [[Grayson]]. The recording links that presence to the Fox; the player believes Thornwick likely knew the name by this point. **The coin's identity and equivalence to the earlier iron token remain unproven.** This is not evidence that the Fox physically appeared to the party or that everyone knew of the experience.
 
+- **[[Session of Nat 20s]] — Jonks’s coin:** The Fox gave [[Jonks]] a coin. No effect, purpose, or later consequence is established in the recovered material. This coin must **not** be assumed identical to the Fox’s earlier iron token, [[Grayson]]’s coin, or other coins encountered in the campaign.
 
-- **Session 6:** Met Falatir privately outside the sanctum at camp. The exchange made clear their established patron-like association and the Fox's interest in the shards. A token he displayed left an impression later recognized by Thornwick as something sorrowfully familiar, though Thornwick could not explain why. The other party members were not necessarily privy to the conversation.
+- **[[Lore Galore]] (Session 52):** [[Narci]] identifies the Fox from [[Wynn]]’s drawing, describes its rise in the Shadowfell and attributes the cursed coins to it. Wynn identifies it as the entity that banished him. [[Isabelle]] recalls its earlier claim about [[Falatir]] and the lich; the claim remains unverified. See [[The Fox's Rise to Power]] and [[The Fox's Cursed Coins]].
 
-### Sessions 11–12 — Dark visitor (knowledge boundary)
-- **[[Amorphous Dreams|Session 11]]:** Thornwick dreamed of a dark figure who threatened his son and seemed consistent with the Fox. The figure was **not** explicitly identified in the recording; player interpretation and the older journal favor this possibility.
-- **[[We Meet the Fox|Session 12]]:** A powerful dark visitor approached Thornwick and Isabelle at camp and breached a *Private Sanctum*. The players identified the figure as **the Fox**, and Wiley agreed **out of character**. The figure did not introduce itself by that name to those characters. It described Falatir's bargain and Isabelle's two-of-five soul-shard state, but those claims are not independently established facts.
-### Session 13 — Possible connection to Thornwick's mask and Grayson's coin
-- **[[We find Thornwick's Son|Session 13]]:** During a private experience in the Wastes, Thornwick perceived a presence connected to his skull mask and a coin carried by [[Grayson]]. The recording links that presence to the Fox; the player believes Thornwick likely knew the name by this point. **The coin's identity and equivalence to the earlier iron token remain unproven.** This is not evidence that the Fox physically appeared to the party or that everyone knew of the experience.
+- **[[The Gay Clicker]] (Session 57):** [[Wynn]] says the disguised Fox branded him, attempted to sever his divine light, and now rules the Shadowfell after the [[Raven Queen]] lost control. Suspects the Fox is amassing an undead army. Fox also associated with an unspecified soul separation and breach of [[Weary]]’s sanctum.
 
-- **Prior-campaign information:** The Fox's bargains involving Waffles and the rewriting of his oath belong to earlier campaign history and should remain separated from the Sands of Desolation party's in-character knowledge.
+- **[[We Go Under Mourn]] (Session 63):** [[Narci]] identifies the Shadowfell City of Brass counterpart as his refuge and him as current ruler.
 
-- **[[Session of Nat 20s]] — Jonks’s coin:** The Fox gave [[Jonks]] a coin. No effect, purpose, or later consequence is established in the recovered material. This coin must **not** be assumed identical to the Fox’s earlier iron token, Grayson’s coin, or other coins encountered in the campaign.
+- **[[Castlevania]] (Session 65):** Frail reports he created the cage binding the [[Raven Queen]] and began taking over shortly after [[Wynn]]’s exile. The timing does not establish causation; earlier [[Narci]] estimate concerns appearance, not necessarily takeover.
 
-- **Session 6 (private encounter, original description):** The Fox approached Falatir near the protected Gilded Lands/Dwarven Forge border camp, described itself as watching over allies and investments, and returned toward the Gilded Lands.
-- **[[Lore Galore]] (Session 52):** Narci identifies the Fox from Wynn’s drawing, describes its rise in the Shadowfell and attributes the cursed coins to it. Wynn identifies it as the entity that banished him. Isabelle recalls its earlier claim about Falatir and the lich; the claim remains unverified. See [[The Fox's Rise to Power]] and [[The Fox's Cursed Coins]].
+- **[[Waffles cries after a rock]] (Session 66):** [[Waffles]] privately recounts his transformation and isolation to several companions; denies bargaining, and [[Aldren]] reveals witnessing his revival in Shadows Over Mourn. His companions do not learn the full truth.
 
-- **[[The Gay Clicker]] (Session 57):** Wynn says the disguised Fox branded him, attempted to sever his divine light, and now rules the Shadowfell after the Raven Queen lost control. Suspects the Fox is amassing an undead army. Fox also associated with an unspecified soul separation and breach of Weary’s sanctum.
-
-- **[[We Go Under Mourn]] (Session 63):** Narci identifies the Shadowfell City of Brass counterpart as his refuge and him as current ruler.
-
-- **[[Castlevania]] (Session 65):** Frail reports he created the cage binding the Raven Queen and began taking over shortly after Wynn’s exile. The timing does not establish causation; earlier Narci estimate concerns appearance, not necessarily takeover.
+- **[[Rest in Embers]] (Session 67):** [[Chalar-Nali]] attributes the destruction of [[Ember's Rest|Ember’s Rest]] to the Fox and his [[Nightwalker|Nightwalkers]], in reprisal for a hunting-ground fire; the party recognizes a possible connection to its own fire. She warns that [[Light Bomb|Light Bombs]] destroy active Fox-tainted beings. [[Waffles]]’s susceptibility is not established.
 
 ## Additional Details
-
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
 >
-> **Earlier-campaign history — Waffles's account (retrospective player recollection, 2026-11-08)**
-> - Before *Sands of Desolation*, the player character later known as **Waffles** was an ordinary paladin in his hometown. He rescued a **dark-red fox** from a hunter's trap. As he did favors for the fox, it granted him increasing power, while the favors and bargains grew more dangerous and extreme.
-> - Waffles and a group of fellow paladins or soldiers were eventually lured into a giant nest, **possibly belonging to chitines and a choldrith** (the player is uncertain of the creature identification). The Fox appeared and offered a choice described as **their souls or their lives**. They survived the creatures but were transformed and bound to the Fox.
-> - Waffles became a **yuan-ti capable of shifting between a snake-like and a more humanoid form**; the exact subtype is not established here. He became one of the Fox's favorite playthings. His **Hexblade warlock** powers were granted through the Fox. In the earlier campaign, Waffles concealed his bond and dealings with the Fox from the other party members.
-> - Waffles was originally an **Oath of the Crown paladin**. After his bargain with the Fox, his oath tenets were rewritten (order not established) as: **"The Fox's word is Law"**, **"Do not gossip about the Fox"**, and **"Dying is Gay"**. These are the player's exact recollected oath wordings, not general rules imposed on others.
-> - **Unresolved question:** Whether the Fox can directly compel Waffles to obey is **unconfirmed**. Waffles has never truly challenged him. Obedience and the oath wording alone do not demonstrate magical compulsion.
+> **Earlier-campaign history — [[Waffles]]'s account (retrospective player recollection, 2026-11-08)**
+> - Before *Sands of Desolation*, the player character later known as **[[Waffles]]** was an ordinary paladin in his hometown. He rescued a **dark-red fox** from a hunter's trap. As he did favors for the fox, it granted him increasing power, while the favors and bargains grew more dangerous and extreme.
+> - [[Waffles]] and a group of fellow paladins or soldiers were eventually lured into a giant nest, **possibly belonging to chitines and a choldrith** (the player is uncertain of the creature identification). The Fox appeared and offered a choice described as **their souls or their lives**. They survived the creatures but were transformed and bound to the Fox.
+> - [[Waffles]] became a **yuan-ti capable of shifting between a snake-like and a more humanoid form**; the exact subtype is not established here. He became one of the Fox's favorite playthings. His **Hexblade warlock** powers were granted through the Fox. In the earlier campaign, Waffles concealed his bond and dealings with the Fox from the other party members.
+> - [[Waffles]] was originally an **Oath of the Crown paladin**. After his bargain with the Fox, his oath tenets were rewritten (order not established) as: **"The Fox's word is Law"**, **"Do not gossip about the Fox"**, and **"Dying is Gay"**. These are the player's exact recollected oath wordings, not general rules imposed on others.
+> - **Unresolved question:** Wiley’s pre-[[Waffles cries after a rock|Session 66]] clarification supports the curse and binding to the Fox’s will; the precise means and limits of direct magical compulsion remain unconfirmed. [[Waffles]] has never truly challenged him.
 >
 > **What the player recalls being established during the earlier campaign**
-> - The Fox was a **chaotic, antagonistic, exceptionally powerful entity**. He had **conquered the Feywild** and sought to extend his dominion into the **Material Plane**.
+> - The Fox was a **chaotic, antagonistic, exceptionally powerful entity**. He had **conquered the Feywild** and sought to extend his dominion into the **[[Material Plane]]**.
 > - The DM confirmed that the Fox **came from the Shadowfell**, consistent with the player's original backstory premise.
 >
 > **Provenance and chronology**
 > - The rescue, bargains, nest, transformation and relationship originated in the player's previous-character backstory, which the DM was free to reinterpret. The setting claims above were understood by the player to have been confirmed in that earlier campaign. This recollection is **not** evidence that the SOD party knew these facts by Session 6.
-> - The previous-campaign Waffles account should not be injected into Waffles's later SOD character note or used to establish the Fox's intentions toward Falatir without evidence from an appropriately dated SOD session. Keep the current Session 6 history above as the party-facing chronological account.
+> - The previous-campaign [[Waffles]] account should not be injected into Waffles's later SOD character note or used to establish the Fox's intentions toward [[Falatir]] without evidence from an appropriately dated SOD session. Keep the current [[A Second Session has Hit the Towers|Session 6]] history above as the party-facing chronological account.
+
+> [!note]- Private historical clarification (OOC)
+> [[2026-12-10 Batch 20 Waffles Pre-Session 66 DM Clarification]] records Wiley’s account of [[Waffles]] as cursed and bound to the Fox’s will, repeatedly revived by him and reluctant to serve. This supports the binding as a narrative fact, not a specific compulsion mechanic. The player confirms a life-saving bargain, not the denial in the [[Waffles cries after a rock|Session 66]] confession.

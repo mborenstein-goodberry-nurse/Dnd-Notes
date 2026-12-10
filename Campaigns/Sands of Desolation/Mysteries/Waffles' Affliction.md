@@ -4,19 +4,23 @@ date: 12-10-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: Waffles is bound to the Fox as his warlock patron, who warped his Crown tenets; Frail Grim suspects a curse. Is the detected taint a consequence of the pact or a separate affliction, and what are its nature, effects and possible relationship to Wynn’s brand?
+summary: The Fox transformed Waffles and revived him; companions understand him to be cursed. What are the limits and effects
+  of his binding, its relationship to his pact and Wynn’s brand, and the significance of the detected taint?
 people:
 - '[[Waffles]]'
 - '[[Wynn]]'
 - '[[Thornwick]]'
 - '[[Frail Grim]]'
 - '[[The Fox]]'
+- '[[Aldren]]'
+- '[[Chalar-Nali]]'
 organizations: []
 places:
 - '[[Shadowfell (Astodan)]]'
 - '[[Castle Ravenbrook]]'
+- '[[Ember''s Rest]]'
 firstSeen: '[[We Go Under Mourn]]'
-lastSeen: '[[Castlevania]]'
+lastSeen: '[[Rest in Embers]]'
 tags: []
 ---
 # [[Waffles' Affliction]]
@@ -40,6 +44,12 @@ tags: []
 
 > [!note]- Supplemental character knowledge (December 10, 2026; not a dated party discovery)
 > Mason confirms that [[The Fox]] is Waffles's warlock patron and warped his Oath of the Crown tenets. This is a strong possible explanation for the taint but does not prove the detected aura is a distinct curse, an ordinary pact effect, or a shared mechanism with Wynn's brand. The extent of the Fox's influence, whether there is magical compulsion, consequences of breaking the tenets and the reason the aura weakens with distance from Wynn remain open. See [[2026-12-10 Batch 19 Waffles Supplemental Clarification]].
+
+- **[[Waffles cries after a rock]] (Session 66):** Waffles tells a small group that the Fox transformed him and denies making a bargain. Aldren witnessed an earlier revival; Waffles does not know whether he could resist control. Their companions understand him as cursed, not evil. Aldren’s restoration promise is a separate objective in [[Restore Waffles' Form]].
+- **[[Rest in Embers]] (Session 67):** Chalar-Nali warns that active Fox curses may make beings susceptible to [[Light Bomb|Light Bombs]]. Whether Waffles is vulnerable is unknown; no common mechanism with Wynn’s brand is established.
+
+> [!note]- Private character clarification (OOC; conversation shortly before Session 66)
+> Wiley describes Waffles as cursed and bound to the Fox’s will, repeatedly revived and reluctant to serve. Mason confirms that the denial of a bargain was deceptive: the transformation was part of a deal to save his life and possibly others. This supports a curse and binding, but does not identify the aura’s precise magical mechanism, the degree of compulsion, the effect of the saving throws or whether his companions know the full truth.
 
 ## Discoveries
 
@@ -181,3 +191,4 @@ if (!hasAssociations) {
 
 - [[Wynn's Curse and Exile]]
 - [[The Fox's Rise to Power]]
+- [[Restore Waffles' Form]]

@@ -15,9 +15,9 @@ subclass:
 level: 16
 startingLevel: 11
 status: Active
-statusAsOf: '[[Collin Fucks Me In-Game]]'
+statusAsOf: '[[Hit the Ground Running]]'
 home: null
-location: '[[Weary''s Keep]]'
+location: '[[Isabel''s Castle]]'
 affiliations:
 - organization: '[[House Veldrama]]'
   status: Unknown
@@ -77,6 +77,7 @@ Isabelle’s possible ties to the former monarchy of [[Sirvanna|Sirvana]] were r
 - **Cautious curiosity.** She was unsettled by unfamiliar machines but explored their potential, consulting her animal companions and commissioning a steel defender.
 - **Protective of her companions and wary of bargains.** Her animals reacted with hostility or fear toward Thornwick. Isabelle remained cautious of him and challenged his apparent willingness to engage with an unknown dark entity, warning that even agreeing to its games might carry consequences.
 
+Drawing on her experience as a former monarch, she recognizes signs of tyranny and widespread fear in Griffin Home.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -371,6 +372,8 @@ if (mysteries.length) {
 - **[[All the Homies love Garth the Guild Guard]] (Session 58):** A **Natural 1** Religion check leads to sensing the amulet; a subsequent **Religion check of 29** identifies the power as neither benevolent nor malevolent at that moment.
 
 - **[[Collin Fucks Me In-Game]] (Session 62):** Her fiery companion and Emboldening Bond support Wildfire Druid / Peace Cleric (player agrees). Her bird is killed during Collin’s confrontation; likely plants the bean that creates a blue campfire.
+
+- **[[Hit the Ground Running]] (Session 68):** Recognizes the danger of Jimminey’s concealed infernal contract as he signs it and witnesses Biara’s exposure. The other successful Insight check’s attribution remains uncertain.
 
 ## Additional Details
 

@@ -11,7 +11,7 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Chaotic Good
-statusAsOf: '[[Castlevania]]'
+statusAsOf: '[[Rest in Embers]]'
 player: Dalton
 race: '[[Fairy]]'
 class: '[[Fighter]]'
@@ -19,7 +19,7 @@ subclass: null
 level: 16
 startingLevel: 9
 home: '[[Feywild]]'
-location: '[[Castle Ravenbrook]]'
+location: '[[Shadowfell (Astodan)]]'
 affiliations: []
 relations:
 - person: '[[Baba Eris Whitewood]]'
@@ -366,6 +366,8 @@ if (mysteries.length) {
 
 - **[[Castlevania]] (Session 65):** Describes an open-ended pact with an efreeti for power to rescue his son, no specific price known. Keeps a [[Full Soul Gem]] in his Bag of Holding.
 
+- **[[Rest in Embers]] (Session 67):** Loses speech for **3 long rests** after a History check and subsequent roll; Char has not seen his son. Receives [[Spiked Chain]] and **3 [[Light Bomb|Light Bombs]]**, carried in his Bag of Holding; warned of danger from active Fox-related curses.
+
 ## Additional Details
 
 
@@ -376,6 +378,8 @@ if (mysteries.length) {
 - **Inability to Undress:** A lasting magical effect from a Wish accidentally granted by Weary’s Wild Magic surge. Clothing reappears, repairs or reasserts itself if he tries to remove or destroy it. See [[SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]].
 
 ### Inventory
+
+- [[Spiked Chain]] and **3 [[Light Bomb|Light Bombs]]** (Session 67).
 
 > [!note]- Additional character art
 > **Thornwick on his axe**

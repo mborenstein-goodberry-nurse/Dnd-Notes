@@ -15,7 +15,7 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Unaligned
-statusAsOf: '[[Castlevania]]'
+statusAsOf: '[[Rest in Embers]]'
 player: Emily
 race: '[[Human]]'
 class: '[[Paladin]]'
@@ -23,7 +23,7 @@ subclass: '[[Oath of Redemption]]'
 level: 16
 startingLevel: 9
 home: '[[Sparrow]]'
-location: '[[Castle Ravenbrook]]'
+location: '[[Shadowfell (Astodan)]]'
 affiliations: []
 relations:
 - person: '[[Damien Castellanos]]'
@@ -361,6 +361,10 @@ if (mysteries.length) {
 
 - **[[Castlevania]] (Session 65):** Damien and Soren accompany the Shadowfell expedition; Arthur remains deceased. See individual biographies for personal history.
 
+- **[[Waffles cries after a rock]] (Session 66):** The surviving occupants [[Damien Castellanos]] and [[Soren]] explain their coexistence and shared goal of killing [[Graves Hellborne]]. Arthur remains individually dead.
+
+- **[[Rest in Embers]] (Session 67):** Damien finds survivors and takes custody of **3 [[Light Bomb|Light Bombs]]** in the shared body’s Bag of Holding.
+
 ## Additional Details
 
 **Class build (OOC, confirmed by player Emily, November 2026):** Arthur uses the **Oath of Redemption** paladin subclass. Damien and Soren have different subclasses; see their supplemental biographies. Their builds should not be used to infer which person controlled a historical scene.
@@ -383,6 +387,8 @@ if (mysteries.length) {
 ### Unique Abilities
 
 ### Inventory
+
+- **3 [[Light Bomb|Light Bombs]]** (Session 67; Damien’s custody, shared-body inventory).
 
 > [!note]- Additional character art
 > **Portrait sketch**

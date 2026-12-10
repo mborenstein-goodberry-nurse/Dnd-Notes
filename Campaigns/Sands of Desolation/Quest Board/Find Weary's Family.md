@@ -10,7 +10,8 @@ fc-calendar: Sands of Desolation
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Completed
-summary: Located Ernon and Divari Quest alive beneath Weary’s Keep in Session 60; both were freed in Session 62.
+summary: Located Ernon and Divari Quest alive in Session 60, freed them in Session 62, and reunited with them in the recovering
+  Tangambalanga in Session 68.
 tags: []
 questGiver: []
 assigned: null
@@ -68,6 +69,8 @@ Weary sought his missing parents as a personal objective. The objective was fulf
 
 - **[[What the hell happened at Tangambalanga]] (Session 60):** Both parents are found alive in a magically secured cell beneath the keep. Finding them fulfills the objective; freeing them remains necessary.
 - **[[Collin Fucks Me In-Game]] (Session 62):** Both parents are freed and explain their disappearance. Weary gives Ernon a sending stone to maintain contact.
+
+- **[[Hit the Ground Running]] (Session 68):** The family reunites in the recovering Tangambalanga. The completed finding and rescue objectives are not reopened.
 
 #### Rewards
 

@@ -5,11 +5,11 @@ world: Astodan
 tags: []
 status: Active
 attitude: Indifferent
-summary: "Northern crossroads settlement in the Griffin Empire."
+summary: Northern crossroads settlement in the Griffin Empire.
 campaigns:
 - Sands of Desolation
 locationType: Large Village
-statusAsOf: '[[Diamonds are a Girl''s Best Friend]]'
+statusAsOf: '[[Hit the Ground Running]]'
 parentLocation: '[[Griffin Empire]]'
 map: null
 location: null
@@ -669,9 +669,9 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
+- **[[Diamonds are a Girl's Best Friend]] (Session 59):** Town at a four-way intersection; Alathrax departs here. [[Diane]] and companions shop with [[Zonk]] and enter Zorth’s Emporium.
 
-
-- **[[Diamonds are a Girl's Best Friend]] (Session 59):** Town at a four-way intersection; Alathrax departs here. Diane and companions shop with Zonk and enter Zorth’s Emporium.
+- **[[Hit the Ground Running]] (Session 68):** Crossroads unusually empty beneath red banners; [[Red Templars]] and [[Vindicators]] present alongside militia. [[Vandur Hillcrest]] interrogates the party, then permits passage under Suggestion.
 
 ## Additional Details
 

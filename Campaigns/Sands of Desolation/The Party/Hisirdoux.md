@@ -10,14 +10,14 @@ aliases: []
 tags: []
 attitude: Indifferent
 alignment: Chaotic Neutral
-statusAsOf: '[[Battle for Weary''s Keep]]'
+statusAsOf: '[[Hit the Ground Running]]'
 player: Vanessa
 race: Goliath
 class: '[[Wizard]]'
 subclass: '[[School of Evocation]]'
 level: 16
 home: null
-location: '[[Weary''s Keep]]'
+location: '[[Isabel''s Castle]]'
 affiliations: []
 relations: []
 image: null
@@ -298,6 +298,8 @@ if (mysteries.length) {
 - **[[What the hell happened at Tangambalanga]] (Session 60):** Identifies herself as an Evocation Wizard. Finds the [[Ring of Screech]], a 3rd-level [[Spell Scroll]] of [[Fireball]], and a [[Trembling Tome]]; retains all three.
 
 - **[[Battle for Weary's Keep]] (Session 61):** Retrieves the [[Green-Glowing Longsword]] and [[Cursed Skull]]. Suffers temporary ability-score reductions. The skull is cursed; its associated entity is in the manor, but damaging the skull will not harm it.
+
+- **[[Hit the Ground Running]] (Session 68):** Attempts to prevent a Vindicator from searching the cart; fails the red-moon Wisdom save and experiences hallucinations and disadvantage on ability checks. Recovery not established by session end.
 
 ## Additional Details
 
