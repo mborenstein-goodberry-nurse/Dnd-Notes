@@ -1,8 +1,8 @@
 ---
 type: Quest
-subtype: Lore
-priority: 4
-questNum: 0
+subtype: Other
+priority: 2
+questNum: 26
 date: 05-01-2026
 campaign: Sands of Desolation
 world: Astodan
@@ -13,16 +13,21 @@ fc-date:
   day: 0
 pixel-banner-flag-color: blue
 fc-category: Quests
-status: Undiscovered
+status: Active
 reconstructionOriginalStatus: Active
-summary: Defeat the necropolis
+summary: Address the undead spilling from the Necropolis in the Gilded Lands; first agreed regional objective.
 tags: []
-questGiver: []
-assigned: null
-people: []
-places: []
+questGiver: '[[Queen Isabel]]'
+assigned: '[[What Goes Up, Must Come Down]]'
+people:
+- '[[Xerac]]'
+places:
+- '[[Gilded Lands]]'
+- '[[Hallowed Bastion]]'
 organizations: []
-mysteries: []
+mysteries:
+- '[[The Emptying Necropolis]]'
+party: Material Plane
 ---
 ### [[Defeat the Necropolis]]
 
@@ -43,28 +48,27 @@ mysteries: []
 > >
 > > **Assigned:** `=this.assigned`
 > >
+> > **Party:** `=this.party`
+> >
 > > **Quest #:** `=this.questNum`
 
 #### Overview
 
-
-
-Placeholder
+Queen Isabel reports that the dead are spilling from the Necropolis, identified by the party as [[Hallowed Bastion]], ruled by [[Xerac]]. The adventurers agree to confront this threat first as part of [[Oppose the Undead in the Material Plane]].
 
 #### Progression
 
-
-
-- [ ] Task
+- [ ] Travel to the Necropolis
+- [ ] Investigate the source and extent of the undead threat
+- [ ] Defeat or otherwise stop the threat
 
 #### Developments
 
+- **[[What Goes Up, Must Come Down]] (Session 70):** The queen reports the undead outbreak, and the party agrees to address this first.
 
 #### Rewards
 
-
-
-Money
+No external reward established.
 
 #### Related Entities
 ```dataviewjs

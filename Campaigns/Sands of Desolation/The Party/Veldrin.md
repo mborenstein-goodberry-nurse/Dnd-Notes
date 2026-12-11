@@ -4,14 +4,14 @@ subtype: PC
 date: 04-03-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Elf adventurer, devotee of a Fey goddess and companion of Boofy.
+summary: Elf adventurer, devotee of Aerdrie Faenya (wind goddess) and companion of Boofy.
 status: Active
 aliases:
 - Veldrin Demos
 tags: []
 attitude: Helpful
 alignment: Lawful Good
-statusAsOf: '[[Hit the Ground Running]]'
+statusAsOf: '[[Telephone with Emily (Missed Session)]]'
 player: Dalton
 race: '[[Elf]]'
 class:
@@ -19,10 +19,10 @@ class:
 - '[[Cleric]]'
 subclass:
 - '[[Champion]]'
-- null
+- '[[War Domain]]'
 level: 16
 home: null
-location: '[[Isabel''s Castle]]'
+location: '[[Griffin Home]]'
 affiliations: []
 relations:
 - person: '[[Boofy]]'
@@ -48,17 +48,19 @@ startingLevel: 16
 >
 > **Party:** `=this.party`
 >
-> **Status:** `VIEW[{status}]`
+> **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
 >
 > **Home:** `=this.home`
 >
 > **Last Known Location:** `=this.location`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## Description
 
 
 
-Elf adventurer, devotee of a Fey goddess and companion of Boofy.
+Elf adventurer, Champion Fighter and War Domain Cleric (one Cleric level, confirmed by Dalton), devoted to **Aerdrie Faenya**, the goddess of the wind as described by Dalton, and companion of [[Boofy]].
 
 ## Background & History
 
@@ -320,6 +322,12 @@ if (mysteries.length) {
 
 - **[[Hit the Ground Running]] (Session 68):** Advocates haste, suffers red-moon hallucinations and disadvantage on ability checks; [[Weary]]’s [[True Seeing]] removes both. Corroborates the Red Queen’s concealed appearance.
 
+- **[[Corrupted Castle Calamity]] (Session 69):** Uses bow blinking and explicitly invokes War Priest for a bonus attack; his bow’s exact properties remain unknown. Dalton subsequently confirms the War Domain Cleric multiclass. Biara’s Chainshot hits him and [[Boofy]].
+
+- **[[What Goes Up, Must Come Down]] (Session 70):** Uses Action Surge and bow attacks to deal **166 damage**, defeating Biara. Takes Jimminey’s exoskeleton head and banjo, gives Biara’s locket to Diane, and offers Goose a vacant place in the party.
+
+- **[[Telephone with Emily (Missed Session)]] (Session 71):** Feels watched on the castle stairs with BearCrest; follows Boofy as the moth flees. Joins the street battle.
+
 ## Additional Details
 
 
@@ -328,4 +336,7 @@ if (mysteries.length) {
 
 ### Inventory
 
-**Artwork:** Dalton’s `Veldrin.jpg` supplied by Mason; embed deferred until the updated asset folder is verified.
+**Artwork:** Dalton’s `Veldrin.jpg` supplied by Mason and embedded in the infobox.
+
+**Subclass and deity:** Dalton confirms one level of War Domain Cleric (his wording: “Warpriest cleric”), corroborating War Priest in A33 and A34. He names the goddess “Aerdrie Faynea”; conventional spelling Aerdrie Faenya used here, campaign-specific spelling not separately verified. Exact Fighter level allocation not separately confirmed. *Source: [[2026-12-11 Batch 21 Dalton Supplemental Clarifications]].* **Inventory additions:** Jimminey’s discarded head and banjo (S70).
+

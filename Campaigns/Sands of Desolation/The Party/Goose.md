@@ -10,18 +10,18 @@ home: null
 affiliations: []
 relations: []
 subtype: PC
-summary: Raccoonfolk potion seller introduced at Weary’s Keep.
+summary: Raccoonfolk druid and potion seller introduced at Weary’s Keep.
 status: Active
 aliases:
 - Goose Wilder
-statusAsOf: '[[Collin Fucks Me In-Game]]'
+statusAsOf: '[[What Goes Up, Must Come Down]]'
 player: River
 race: Raccoonfolk
-class: null
+class: '[[Druid]]'
 subclass: null
 level: null
 startingLevel: null
-location: '[[Weary''s Keep]]'
+location: '[[Isabel''s Castle]]'
 image: null
 party: Material Plane
 ---
@@ -38,18 +38,20 @@ party: Material Plane
 >
 > **Party:** `=this.party`
 >
-> **Status:** `VIEW[{status}]`
+> **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
 >
 > **Home:** `=this.home`
 >
 > **Last Known Location:** `=this.location`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## Description
 
 
 
 
-Small raccoonfolk individual found in a trash can. Class and subclass unknown.
+Small raccoonfolk individual found in a trash can. Druid (original Session 70 journal); subclass and exact ancestry designation remain unconfirmed.
 
 ## Background & History
 
@@ -299,6 +301,8 @@ if (mysteries.length) {
 
 
 - **[[Collin Fucks Me In-Game]] (Session 62):** Introduces himself as Goose Wilder during Weary’s resurrection. The group invites him to travel with them; his definitive acceptance is not recorded.
+
+- **[[What Goes Up, Must Come Down]] (Session 70):** Joins the castle battle, casts [[Charm Monster]] on a Black Guard and throws a potion at transformed Jimminey, whose fire immunity negates the damage. [[Veldrin]] offers a place in the group; explicit acceptance not recorded. Session 71 attendance unknown.
 
 ## Additional Details
 

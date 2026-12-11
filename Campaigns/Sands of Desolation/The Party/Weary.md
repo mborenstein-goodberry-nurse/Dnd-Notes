@@ -11,7 +11,7 @@ subclass: '[[Wild Magic - Revised]]'
 level: 16
 startingLevel: 9
 status: Active
-statusAsOf: '[[Hit the Ground Running]]'
+statusAsOf: '[[Telephone with Emily (Missed Session)]]'
 home: '[[Tangambalanga]]'
 location: '[[Isabel''s Castle]]'
 affiliations: []
@@ -71,6 +71,8 @@ party: Material Plane
 > **Home:** `=this.home`
 >
 > **Last Known Location:** `=this.location`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## Description
 
@@ -449,6 +451,12 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 
 - **[[Omnomicon Question Session]] (Session 68.5):** Consults the [[Omnomicon]] about infernal runes, Alaric, Grand Arbiters, regional threats and the marking glyph; answers represent the book’s knowledge. Exact location and in-world timing unverified.
 
+- **[[Corrupted Castle Calamity]] (Session 69):** Believing he is dreaming, casts Reverse Gravity and blasts open the throne room roof. Good surge 55 duplicates a left shoe; Neutral surge 54 creates a temporary independent duplicate linked by damage and spell slots.
+
+- **[[What Goes Up, Must Come Down]] (Session 70):** Ends concentration; both Wearys share damage and doubled healing and fall unconscious. Antimagic containment distinguishes the duplicate, which burns away; its remaining essence, described as a fraction of the Veil, merges into the original. Effects unknown.
+
+- **[[Telephone with Emily (Missed Session)]] (Session 71):** Accompanies Diane and Isabelle by narrative arrangement; no individual action confirmed.
+
 ## Additional Details
 
 [[Aceso Aid]] — Weary and Diane's shared caravan, drawn in and described by the original character notes (p. 9). The player tentatively dates receiving it to after their marriage.
@@ -474,3 +482,7 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 
 - [[Gold-and-Silver Crown]] — recovered Session 61; retains necrotic magic in Session 62.
 - Sending stone — one given to [[Ernon Quest]] in Session 62.
+
+> [!note]- Residual duplicate essence (Session 70)
+> A34 02:47–02:56: a fraction of the Veil / residual essence of the temporary duplicate merges into Weary. Wiley explicitly leaves the consequences unknown. Track as a continuing unresolved condition, separate from previous soul scar, Constitution loss and memory loss. No separate People note.
+

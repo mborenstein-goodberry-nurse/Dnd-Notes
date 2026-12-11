@@ -27,3 +27,6 @@ In [[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Se
 > [!warning]- ✧ Full historical portrait — December 10, 2026 supplemental artwork
 > ![[z_Assets/Sands of Desolation/Arcana Unleashed Painting.png|500]]
 > Full group artwork provided by Mason; individual positions are not confirmed. The earlier incomplete reference is retained above; do not backdate recognition of the complete roster to Session 40.
+
+In [[What Goes Up, Must Come Down]] (Session 70), a familiar group painting hangs in Queen Isabel’s concealed prison. A34 transcribes “Unearthed Arcana”; Mason agrees this is probably Arcana Unleashed, pending Wiley. No new organization or formal alias is established.
+

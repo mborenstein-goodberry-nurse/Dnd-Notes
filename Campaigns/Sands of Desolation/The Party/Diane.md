@@ -15,7 +15,7 @@ subclass:
 level: 16
 startingLevel: 9
 status: Active
-statusAsOf: '[[Hit the Ground Running]]'
+statusAsOf: '[[Telephone with Emily (Missed Session)]]'
 home: '[[Helm]]'
 location: '[[Isabel''s Castle]]'
 affiliations: []
@@ -60,6 +60,8 @@ party: Material Plane
 > **Home:** `=this.home`
 >
 > **Last Known Location:** `=this.location`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## Description
 
@@ -434,6 +436,12 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 
 - **[[Omnomicon Question Session]] (Session 68.5):** Prompts [[Weary]] to ask the [[Omnomicon]] which kingdoms most need their help; hears reports of Astofen’s receding sea and the Gilded Lands’ emptying necropolis. Exact location unverified.
 
+- **[[Corrupted Castle Calamity]] (Session 69):** Charmed by Biara and compelled to attack [[Jimminey]] with Guiding Bolt and Spiritual Weapon.
+
+- **[[What Goes Up, Must Come Down]] (Session 70):** Charm ends; casts Divine Word, banishing four Black Guards for 24 hours, and heals Weary for **70 hit points**. Locates Queen Isabel using Alaric’s borrowed necklace. Receives Biara’s [[Broken-Heart Locket]] and [[Isabel’s Family Tree]].
+
+- **[[Telephone with Emily (Missed Session)]] (Session 71):** Accompanies Isabelle and Weary by narrative arrangement during the queen’s briefing; no individual actions established.
+
 ## Additional Details
 
 > [!warning]- ✧ Out-of-Character Knowledge
@@ -450,3 +458,6 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 - **One pint** of [[Beholder Piss]] and [[Zorth's Unidentified Blue Potion]].
 
 - Scroll of [[True Resurrection]] — consumed restoring [[Weary]] in Session 62; no longer available.
+
+**New custody (S70):** [[Broken-Heart Locket]] and [[Isabel’s Family Tree]]; neither item’s full significance is yet established.
+

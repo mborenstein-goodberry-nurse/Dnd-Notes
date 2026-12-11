@@ -15,7 +15,7 @@ subclass:
 level: 16
 startingLevel: 11
 status: Active
-statusAsOf: '[[Hit the Ground Running]]'
+statusAsOf: '[[Telephone with Emily (Missed Session)]]'
 home: null
 location: '[[Isabel''s Castle]]'
 affiliations:
@@ -54,12 +54,14 @@ party: Material Plane
 > **Home:** `=this.home`
 >
 > **Last Known Location:** `=this.location`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## Description
 
 **Level history (OOC):** Starting level 11 (Session 10); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Level 11 is the last confirmed party milestone before her introduction; level 12 is possible if awarded before Session 11. Working level 14 at Batch 14 (exact award session unverified).
 
-Isabelle Veldrama is a [[Human|human]] druid, [[Falatir]]'s wife, and Ben's replacement party character. Her physical appearance, age, and distinctive clothing are **not reliably described** by the surviving reconstructed sources. Her abilities involve animal companions and at least one primordial or wildfire-associated companion; the exact subclass is not confirmed.
+Isabelle Veldrama is a [[Human|human]] druid, [[Falatir]]'s wife, and Ben's replacement party character. Her physical appearance, age, and distinctive clothing are **not reliably described** by the surviving reconstructed sources. Her abilities involve animal companions and at least one primordial or wildfire-associated companion; her recorded subclasses are Circle of Wildfire and Peace Domain.
 
 
 ## Background & History
@@ -70,6 +72,7 @@ Falatir gave up his own life in connection with Isabelle's return, after which s
 
 Isabelle’s possible ties to the former monarchy of [[Sirvanna|Sirvana]] were raised early and not established then. Session 42 establishes her former royal title through the tavern encounter. She found the technology of [[Anvil's Flame]] strikingly unfamiliar and researched Sirvanna's past to understand her place in the present world.
 
+Ben recalls that [[House Veldrama]] existed before Isabelle’s rise. She was an ordinary girl of modest means before coming to power through Falatir’s attraction to her. The exact political mechanism and whether she was born into the house are not established. *Source: [[2026-12-10 Batch 21 Supplemental Clarifications]].*
 
 ## Personality & Motivations
 
@@ -78,6 +81,8 @@ Isabelle’s possible ties to the former monarchy of [[Sirvanna|Sirvana]] were r
 - **Protective of her companions and wary of bargains.** Her animals reacted with hostility or fear toward Thornwick. Isabelle remained cautious of him and challenged his apparent willingness to engage with an unknown dark entity, warning that even agreeing to its games might carry consequences.
 
 Drawing on her experience as a former monarch, she recognizes signs of tyranny and widespread fear in Griffin Home.
+
+Her intended political structure for a reunified [[Sirvanna|Sirvana]] is a **Syndicalist Republic**, as confirmed by Ben. This is her goal, not an established present government.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -375,6 +380,12 @@ if (mysteries.length) {
 
 - **[[Hit the Ground Running]] (Session 68):** Recognizes the danger of Jimminey’s concealed infernal contract as he signs it and witnesses Biara’s exposure. The other successful Insight check’s attribution remains uncertain.
 
+- **[[Corrupted Castle Calamity]] (Session 69):** Commands [[Weary]] to end concentration on Reverse Gravity on his next turn.
+
+- **[[What Goes Up, Must Come Down]] (Session 70):** Takes **42 psychic damage** and equal maximum HP reduction from Biara; uses Haste and Sanctuary during the battle. Helps rescue the genuine queen and secure promised support. Persistence of the HP reduction is not established.
+
+- **[[Telephone with Emily (Missed Session)]] (Session 71):** Remains with [[Queen Isabel]] during the street fight. Ben fairly confidently recalls discussing Skeletor and the stolen hemispheres; Isabel wants them recovered. Later investigates the mysterious spine with [[Phoebe]].
+
 ## Additional Details
 
 > [!warning]- ✧ Out-of-Character / Reconstruction Provenance
@@ -382,3 +393,8 @@ if (mysteries.length) {
 > - **Not independently established:** Isabelle's physical appearance, exact death circumstances or killer, her exact druid subclass, and the exact fate of Falatir. The Session 52 clarification establishes four fragments, three recovered; the older five-fragment claim is preserved as attributed testimony.
 > - **Identity boundary:** The dark visitor was later identified as [[The Fox|the Fox]] out of character, but did not introduce itself to Isabelle by that name during Session 12. Keep the visitor's claims attributed.
 > - **Chronology:** The specific words exchanged when Isabelle joined in Session 10 are unrecorded. Do not project later explanations back into Sessions 9–10.
+
+**Autodog:** Her commissioned steel defender (Sessions 11–12) has no proper name; Isabelle calls it the autodog. *Source: [[2026-12-10 Batch 21 Supplemental Clarifications]].*
+
+**Helm summit (Sessions 45–47, retrospective):** Ben recalls support from [[Sun Home]] and the Templars before the summit, believes all delegations ultimately supported her, and confirms all signed including Isabelle. The contract survived; Wiley previously identified [[Giles McCreedy]] as its custodian. This concerns Sirvana, not the Griffin Empire.
+

@@ -4,8 +4,8 @@ date: 12-10-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Active
-statusAsOf: '[[Hit the Ground Running]]'
+status: Unknown
+statusAsOf: '[[What Goes Up, Must Come Down]]'
 attitude: Hostile
 organizationType: Military
 parentOrganization: '[[Griffin Empire]]'
@@ -13,7 +13,7 @@ relations: []
 headquarters: '[[Griffin Empire]]'
 leader: null
 aliases: []
-summary: Armored enforcers of the Red Queen’s regime; eight transform during Biara’s revelation.
+summary: Imperial armored enforcers; corrupted combatants defeated with Biara, wider group’s fate unknown.
 image: null
 tags: []
 alignment: Unaligned
@@ -300,6 +300,8 @@ if (quests.length) {
 ## Campaign History & Knowledge
 
 - **[[Hit the Ground Running]] (Session 68):** Inspect travelers, enforce restrictions, and escort the party to the Red Queen. Eight transform into half-devil hybrids when [[Biara]] is exposed. The [[Omnomicon]] subsequently describes the transformative reinforcement runes; not all Vindicators are proven to bear them.
+
+- **[[What Goes Up, Must Come Down]] (Session 70):** Four Black Guards banished for 24 hours; remaining corrupted paladins burn on Biara’s defeat. This does not establish the fate of every Vindicator.
 
 ## Additional Details
 

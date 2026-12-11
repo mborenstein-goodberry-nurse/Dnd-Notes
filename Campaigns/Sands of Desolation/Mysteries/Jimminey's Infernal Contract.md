@@ -4,8 +4,8 @@ date: 12-10-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: Jimminey signed a concealed Infernal soul contract with Biara. What are its exact terms, enforcement, penalties and
-  conditions of release?
+summary: Absolute Damnation transformed Jimminey into an Ice Devil under Biara’s contract. What exact terms governed
+  it, and can its consequences be reversed?
 people:
 - '[[Jimminey]]'
 - '[[Alaric]]'
@@ -15,7 +15,7 @@ organizations:
 places:
 - '[[Isabel''s Castle]]'
 firstSeen: '[[Hit the Ground Running]]'
-lastSeen: '[[Hit the Ground Running]]'
+lastSeen: '[[What Goes Up, Must Come Down]]'
 tags: []
 ---
 # [[Jimminey's Infernal Contract]]
@@ -34,6 +34,9 @@ tags: []
 ## What We Know
 
 - **[[Hit the Ground Running]] (Session 68):** Alaric presents a contract of servitude, and Jimminey alone signs to protect his companions. Two Insight checks of 24 reveal concealed Infernal text, immediate sale of the signer’s soul, and penance involving damnation and eternal service if broken. Exact rank and terms, enforcement, release conditions and Alaric’s understanding remain unknown. No written contract is available. No adopted release objective is yet established.
+
+- **[[Corrupted Castle Calamity]] (Session 69):** Absolute Damnation progressively petrifies Jimminey. Death during the process would send his soul to the Hells as a merregon; survival yields a different infernal transformation.
+- **[[What Goes Up, Must Come Down]] (Session 70):** He accepts the transformation, becomes an Ice Devil with an ice spear, and seeks to protect Biara. After Biara falls he is banished from the Material Plane; destination and means of release are unverified. See [[Absolute Damnation]]. Jimminey is Retired, not confirmed dead. Keep Partially Answered for exact terms, reversibility and enforcement; no recovery quest has been adopted.
 
 ## Discoveries
 

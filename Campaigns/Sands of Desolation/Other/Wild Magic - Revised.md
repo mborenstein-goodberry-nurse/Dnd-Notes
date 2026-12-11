@@ -95,3 +95,7 @@ See [[Weary - Character Reference]] for the character-specific quick reference a
 ## Campaign-specific adjudication
 
 **Surge roll of 100:** In [[All the Homies love Garth the Guild Guard]], Wiley explains that the DM determines a concealed surge which may activate later at a time of his choosing. Weary rolls 100 here; activation and exact effect remain pending. Do not apply this as a universal rule outside this campaign.
+
+### Session 69–70 adjudication: duplicate
+
+[[Weary]] rolls Good 55 (duplicate mundane shoe) and Neutral 54 (independently acting duplicate). A33–A34 establish shared damage and spell slots, separate hit point tracking, doubled healing and antimagic containment for this instance. When the duplicate expires, its residual essence merges with the original; future effects unknown. This records the campaign ruling, not a general rule for all future surges. See [[Corrupted Castle Calamity]] and [[What Goes Up, Must Come Down]].

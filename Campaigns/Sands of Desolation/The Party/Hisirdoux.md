@@ -10,14 +10,14 @@ aliases: []
 tags: []
 attitude: Indifferent
 alignment: Chaotic Neutral
-statusAsOf: '[[Hit the Ground Running]]'
+statusAsOf: '[[Telephone with Emily (Missed Session)]]'
 player: Vanessa
 race: Goliath
 class: '[[Wizard]]'
 subclass: '[[School of Evocation]]'
 level: 16
 home: null
-location: '[[Isabel''s Castle]]'
+location: '[[Griffin Home]]'
 affiliations: []
 relations: []
 image: null
@@ -37,11 +37,13 @@ startingLevel: 16
 >
 > **Party:** `=this.party`
 >
-> **Status:** `VIEW[{status}]`
+> **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
 >
 > **Home:** `=this.home`
 >
 > **Last Known Location:** `=this.location`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## Description
 
@@ -300,6 +302,10 @@ if (mysteries.length) {
 - **[[Battle for Weary's Keep]] (Session 61):** Retrieves the [[Green-Glowing Longsword]] and [[Cursed Skull]]. Suffers temporary ability-score reductions. The skull is cursed; its associated entity is in the manor, but damaging the skull will not harm it.
 
 - **[[Hit the Ground Running]] (Session 68):** Attempts to prevent a Vindicator from searching the cart; fails the red-moon Wisdom save and experiences hallucinations and disadvantage on ability checks. Recovery not established by session end.
+
+- **[[What Goes Up, Must Come Down]] (Session 70):** Enters the throne room during the fall as the battle with Biara continues.
+
+- **[[Telephone with Emily (Missed Session)]] (Session 71):** Heads to the wizard’s tower during the queen’s feast; outcome of the visit not recorded.
 
 ## Additional Details
 

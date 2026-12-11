@@ -298,3 +298,6 @@ if (mysteries.length) {
 
 > [!warning]- ✧ Reconstruction Notes
 > The spelling Giles McCreedy comes from the Session 42 handwritten account; the next original journal uses Gyles McCreedy. The alias Gyles is retained as a likely spelling variant. Wiley corrects the historical name Dallas to Giles and confirms he took the contract. Earlier player recollections of separate people and a possible sibling relationship are superseded; Dallas is a source-name error, not an established alias. Helm is the contextual last known location of the handoff. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-07 Batch 14 Supplemental Clarifications|December 7 supplemental clarifications]].
+
+Ben confirms retrospectively that all signatories including Isabelle signed and the Helm contract remained safe. This complements Wiley’s correction identifying Giles as its custodian; implementation remains unknown. *Source: [[2026-12-10 Batch 21 Supplemental Clarifications]].*
+

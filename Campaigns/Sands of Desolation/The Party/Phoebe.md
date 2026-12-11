@@ -11,14 +11,14 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Chaotic Neutral
-statusAsOf: '[[Hit the Ground Running]]'
+statusAsOf: '[[Telephone with Emily (Missed Session)]]'
 player: Emily
 race: '[[Sea Elf]]'
 class: '[[Monk]]'
 subclass: '[[Way of Mercy]]'
 level: 16
 home: null
-location: '[[Isabel''s Castle]]'
+location: '[[Griffin Home]]'
 affiliations: []
 relations:
 - person: '[[Leshy]]'
@@ -46,11 +46,13 @@ startingLevel: 16
 >
 > **Party:** `=this.party`
 >
-> **Status:** `VIEW[{status}]`
+> **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
 >
 > **Home:** `=this.home`
 >
 > **Last Known Location:** `=this.location`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## Description
 
@@ -319,6 +321,12 @@ if (mysteries.length) {
 - **[[Collin Fucks Me In-Game]] (Session 62):** Revives fallen allies and removes Diane’s stunned condition. Reports that divine aid is coming; a tentacled entity intervenes and Collin retreats. Attribution to her deity is supported, exact identity uncertain.
 
 - **[[Hit the Ground Running]] (Session 68):** Travels with the group to Griffin Home; leaves [[Leshy]] with the horses at the stable before entering the castle. Witnesses the Red Queen’s revelation.
+
+- **[[Corrupted Castle Calamity]] (Session 69):** Uses Stunning Strike (**DC 18 [[Constitution]] saving throw**) and demonstrates charm immunity in the encounter; source of immunity not established.
+
+- **[[What Goes Up, Must Come Down]] (Session 70):** Provides ranged healing to Weary and lights both concealed-door braziers with radiant strikes, enabling Isabel’s rescue.
+
+- **[[Telephone with Emily (Missed Session)]] (Session 71):** Leaps through the castle window onto a manticore, helps clear hostiles, removes a spine from BearCrest along with a fragment of bone, and investigates it with Isabelle.
 
 ## Additional Details
 

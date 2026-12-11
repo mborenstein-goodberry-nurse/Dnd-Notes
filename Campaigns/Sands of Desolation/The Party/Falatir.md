@@ -11,27 +11,33 @@ aliases:
 tags: []
 attitude: Mixed
 alignment: Neutral Evil
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Falatir's Sacrifice|Falatir's Sacrifice]]"
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Falatir''s Sacrifice|Falatir''s Sacrifice]]'
 player: Ben
-race:
+race: null
 class:
+- '[[Sorcerer]]'
+- '[[Warlock]]'
+- '[[Cleric]]'
 subclass:
+- null
+- null
+- null
 level: 11
 startingLevel: 9
-home:
-location: "[[Worlds/Astodan/Places/Dwarven Forge|Dwarven Forge region]]"
+home: null
+location: '[[Worlds/Astodan/Places/Dwarven Forge|Dwarven Forge region]]'
 affiliations: []
 relations:
-- person: "[[Isabelle]]"
-  type: "Wife; Falatir sought to restore her after her death"
+- person: '[[Isabelle]]'
+  type: Wife; Falatir sought to restore her after her death
   certainty: Confirmed
-- person: "[[Xerac]]"
-  type: "Holds Falatir's posthumous soul-service contract"
+- person: '[[Xerac]]'
+  type: Holds Falatir's posthumous soul-service contract
   certainty: Confirmed
-- person: "[[The Fox]]"
-  type: "Familiar private visitor; extent of sponsorship uncertain"
+- person: '[[The Fox]]'
+  type: Familiar private visitor; extent of sponsorship uncertain
   certainty: Confirmed
-image:
+image: '[[z_Assets/Sands of Desolation/Falatir - Ben Full Body Reference.png]]'
 ---
 # Falatir
 
@@ -49,12 +55,14 @@ image:
 > **Home:** `=this.home`
 >
 > **Last Known Location:** `=this.location`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## Description
 
 **Level history (OOC):** Starting level 9 (Session 1); current/final level 11 at the Session 37 reconstruction checkpoint, based on shared party progression. Last supported party level at disappearance in Session 9; level 12 timing remains uncertain.
 
-Falatir, also called **Fal**, was one of the original members of the Sands of Desolation adventuring company and a character played by Ben. He carried a private purpose throughout the party's early journey: finding the woman he had lost. His **physical appearance, race, and class are not established** in the surviving material, so those metadata fields remain blank.
+Falatir, also called **Fal**, was one of the original members of the Sands of Desolation adventuring company and a character played by Ben. He carried a private purpose throughout the party's early journey: finding the woman he had lost. Ben retrospectively confirms **Sorcerer 10 / Warlock 1 / Cleric 2**. Race and subclasses remain unknown. The supplied reference art depicts a pale, white-haired figure with dark armor and green spectral motifs; Ben prefers the full-body image and notes the crown may be omitted. The artwork is an appearance reference, not proof of race or equipment.
 
 ## Background & History
 
@@ -318,17 +326,20 @@ if (mysteries.length) {
 >
 > **Status:** `Presumed Dead` is the player's selected assessment of Falatir's current state at the end of the Batch 6 historical checkpoint. His disappearance/sacrifice occurred in Session 9, hence `statusAsOf` still points to that last observed event. The status does **not** verify a corpse, a final death, or a release from Xerac's agreement. The later visitor's account of servitude is testimony, not proof.
 >
-> **Open questions:** The hidden coin is distinct from his wedding ring; no confirmed link establishes that it was the Fox's token or another earlier object. The wedding ring's later holder and the exact consequences of the Xerac contract remain unknown. Falatir's race, class, physical appearance, and home are not reliably recorded.
+> **Open questions:** The hidden coin is distinct from his wedding ring; no confirmed link establishes that it was the Fox's token or another earlier object. The wedding ring's later holder and the exact consequences of the Xerac contract remain unknown. Falatir’s race, subclasses and home are not reliably recorded; Ben later supplied his class mix and appearance reference.
 
 ## Additional Details
 
 ### Unique Abilities
 
-The surviving evidence does not identify a reliable character class, subclass, or distinctive mechanical ability for Falatir. His connection to the cards and soul fragments is **not** proof of a particular spell or class feature.
+Ben confirms his multiclass composition, totaling **13 levels**. The historical level ledger places him at level 11 at disappearance; the timing of the reported build is not established. Retain the historical level metadata pending reconciliation. Subclasses and distinctive mechanical abilities remain unknown. His connection to the cards and soul fragments is **not** proof of a particular spell or class feature.
 
 ### Inventory
 
 - **Soul-fragment cards:** Falatir possessed at least one card before the encounter with Xerac; after acquiring the shard, a second card appeared. Their present whereabouts and function are unknown.
 - **Wedding ring:** A [[The Wanderer's Guide to the Multiverse/Treasure/Ring of Mind Shielding|Ring of Mind Shielding]], identified during Session 9's confrontation. It was forcibly removed or taken; **do not assume Falatir still possesses it**.
 - **Concealed coin and Fox's token:** Both appear in the record, but ownership, final location, and any connection between the two are **unconfirmed**. See [[Campaigns/Sands of Desolation/Mysteries/Falatir's Concealed Coin|Falatir's Concealed Coin]] and [[Campaigns/Sands of Desolation/Mysteries/The Fox's Token|The Fox's Token]].
+
+> [!note]- Player clarification (OOC)
+> [[2026-12-10 Batch 21 Supplemental Clarifications]]: Ben supplied the preferred full-body reference; no race inferred. The crown is reference artwork, not confirmed equipment.
 

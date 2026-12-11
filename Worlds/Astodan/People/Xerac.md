@@ -300,6 +300,8 @@ if (mysteries.length) {
 - **Session 3 / Session 4 recap:** Appeared after the arena battle and killed an approaching hydra.
 - **Session 4:** Made a contract binding Falatir's soul and future service in exchange for a shard. The contract states that the claim passes to a successor if the lich dies; no current successor is known. Released the party after they accepted responsibility for three newcomers. He remained alive when they left.
 
+- **[[What Goes Up, Must Come Down]] (Session 70):** Not seen. During the audience, the adventurers describe him as ruler of the [[Hallowed Bastion|Necropolis]] and recall its practices of replacing body parts with those of defeated creatures. Isabel reports undead spilling into the Gilded Lands; precise current operations unverified.
+
 ## Additional Details
 
 

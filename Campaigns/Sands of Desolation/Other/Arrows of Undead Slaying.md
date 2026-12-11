@@ -4,8 +4,9 @@ date: 12-09-2026
 campaign: Sands of Desolation
 world: Astodan
 subtype: Weapon
-rarity: null
-summary: Customized arrows of slaying, apparently given to Diane.
+rarity: Very Rare
+attunement: false
+summary: Magical arrows of slaying specialized against undead; two were distributed to Diane in Session 58.
 tags: []
 ---
 ### [[Arrows of Undead Slaying]]
@@ -15,10 +16,12 @@ tags: []
 
 #### Features/Abilities
 
-
-Two arrows distributed in Session 58; one use each, described as customized for undead. Exact DC, damage, rarity and acquisition source beyond distribution not established.
+- **Undead Slaying:** When an undead creature takes damage from one of these arrows, it must make a **DC 17 [[The Wanderer's Guide to the Multiverse/Gameplay/Abilities/Constitution|Constitution]] saving throw**, taking an extra **6d10 [[The Wanderer's Guide to the Multiverse/Dictionary/Damage Types/Piercing|piercing]] damage** on a failed save, or half as much extra damage on a successful save.
+- **Single Use:** After dealing its extra damage, the arrow becomes a nonmagical arrow.
+- **Attunement:** Not required.
 
 ### Notes
 
-
-- *Source: [[All the Homies love Garth the Guild Guard]], Batch A recording and player review.*
+- Two arrows were distributed to [[Diane]] in Session 58, described as customized for undead and usable once each. Current remaining quantity is unverified.
+- The listed rarity, attunement and mechanics are based on the standard [[The Wanderer's Guide to the Multiverse/Treasure/Arrow of Slaying|Arrow of Slaying]] (2014 D&D 5e), specialized against undead. No differing campaign-specific mechanics have been established; the exact DC and damage were not independently confirmed in the session evidence.
+- *Source: [[All the Homies love Garth the Guild Guard]], Batch A recording and player review; [[The Wanderer's Guide to the Multiverse/Treasure/Arrow of Slaying|Arrow of Slaying]] (System Reference Document 5.1).*

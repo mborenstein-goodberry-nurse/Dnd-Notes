@@ -3,13 +3,13 @@ type: Place
 date: 04-03-2026
 world: Astodan
 tags: []
-attitude: Hostile
+attitude: Helpful
 status: Active
-summary: Royal castle of the Griffin Empire; Biara’s disguise exposed during the party’s second audience.
+summary: Royal castle restored to Queen Isabel after Biara’s defeat; throne room damaged and hidden prison discovered.
 campaigns:
 - Sands of Desolation
 locationType: Manor/Castle
-statusAsOf: '[[Hit the Ground Running]]'
+statusAsOf: '[[Telephone with Emily (Missed Session)]]'
 parentLocation: '[[Griffin Home]]'
 map: null
 location: null
@@ -65,7 +65,7 @@ image: null
 
 ## Description
 
-Royal castle in [[Griffin Home]], where [[Queen Isabel]] originally commissioned the adventurers. In [[Hit the Ground Running|Session 68]] [[Alaric]] receives them in a ballroom-like chamber before escorting them to the throne room. [[Biara]] is exposed there impersonating Isabel; eight [[Vindicators]] transform and two [[Erinyes]] descend. The fate of the original monarch remains unknown.
+Royal castle in [[Griffin Home]], where [[Queen Isabel]] originally commissioned the adventurers. In [[Hit the Ground Running|Session 68]] [[Alaric]] receives them in a ballroom-like chamber before escorting them to the throne room. [[Biara]] is exposed there impersonating Isabel; eight [[Vindicators]] transform and two [[Erinyes]] descend. The throne room has supporting beams around 35 feet and a roof around 65 feet high. Weary damages the roof during the battle. The genuine queen is released from a concealed antimagic prison in Session 70.
 
 ## Notable Locations
 ```dataviewjs
@@ -673,6 +673,12 @@ if (results.length) {
 - **Intervening period:** Player recollection places the impersonation after the first mission assignment; exact start date unknown.
 
 - **[[Hit the Ground Running]] (Session 68):** [[Jimminey]] signs the infernal contract; [[Biara]] is exposed and combat is imminent.
+
+- **[[Corrupted Castle Calamity]] (Session 69):** Reverse Gravity suspends the combatants; Weary blasts a hole through the roof.
+
+- **[[What Goes Up, Must Come Down]] (Session 70):** Biara defeated. Behind a damage-reflecting wall, two braziers lit simultaneously with radiant energy reveal a concealed chamber holding Queen Isabel in an antimagic cage. The queen is freed and promises support.
+
+- **[[Telephone with Emily (Missed Session)]] (Session 71):** Hosts the queen’s feast and briefing while the party clears hostiles outside. The throne room’s repair status remains unknown.
 
 ## Additional Details
 

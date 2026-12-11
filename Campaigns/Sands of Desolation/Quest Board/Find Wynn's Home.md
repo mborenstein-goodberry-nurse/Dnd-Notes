@@ -2,7 +2,7 @@
 type: Quest
 subtype: Lore
 priority: 2
-questNum: 47
+questNum: 17
 date: 04-15-2026
 campaign: Sands of Desolation
 world: Astodan

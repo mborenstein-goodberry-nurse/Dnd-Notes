@@ -59,6 +59,9 @@ tags: []
 
 - **[[Rest in Embers]] (Session 67):** [[Chalar-Nali]] has not seen Thornwick’s son. Her possible city route does not identify the keep or confirm his condition. The rescue remains [[Reunite Thornwick with His Son]].
 
+> [!warning]- Supplemental player recollection (Dalton, December 11, 2026)
+> Dalton hazily recalls Thrax saying Thornwick's son would not be in the City of Brass and might already be dead. The wording, timing and truth of the statement are uncertain; this is distinct from the earlier cave encounter and does not establish the son's current location or condition. Preserve the earlier scrying and Shadowfell tether evidence. Source: [[2026-12-11 Batch 21 Dalton Supplemental Clarifications]].
+
 ## Discoveries
 
 ### Sessions Referencing This Mystery

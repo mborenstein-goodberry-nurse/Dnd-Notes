@@ -115,7 +115,10 @@ The party takes positions along the northern wall and rolls initiative.
 ## ✧ Questions & Mysteries
 
 - [[Campaigns/Sands of Desolation/Mysteries/Gideon and the Sovereign's Alliance|Gideon and the Sovereign's Alliance]]: Why are the two guardians working together, and how did their army breach the Bauble?
-- What are the full abilities of the Fairy Avenger, and what became of Thornwick's previous axe?
+- What are the full abilities of [[Fairy Avenger|Thorn's Wick]] (Fairy Avenger), and where did the original [[Axe of the Dwarven Lords]] go?
+
+> [!note]- Retrospective player clarification (December 11, 2026)
+> Dalton confirms that the Fairy Avenger is named Thorn's Wick and identifies the lost original axe as the Axe of the Dwarven Lords. Complete weapon mechanics and the lost axe's location remain unknown. Source: [[2026-12-11 Batch 21 Dalton Supplemental Clarifications]].
 
 > [!note]- Reconstruction provenance (OOC)
 > Sources: original legacy Session 59 journal and A13 (TXT/SRT; recording ends at 02:09:27). The tower destruction and Weary's surge are journal-only. Ozzy is not listed in the original initiative order and was probably absent (player recollection). The player clarified that the seven allied adventurers were backup characters intended both as replacements and for the later party split; their identities are not established here. The formal split has not yet occurred. The original initiative list is retained; the spoken order and observed enemy actions do not unambiguously establish the enemy-group slots. Exact weapon mechanics and former axe disposition remain unverified. No later gameplay imported.

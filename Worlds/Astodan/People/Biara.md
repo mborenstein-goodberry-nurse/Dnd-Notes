@@ -2,8 +2,8 @@
 type: Creature
 date: 04-17-2026
 world: Astodan
-status: Alive
-summary: Greater succubus exposed impersonating Queen Isabel; holds Jimminey’s infernal contract.
+status: Dead
+summary: Greater succubus exposed as Queen Isabel’s impostor; defeated in the castle and dissolved into fire and ash.
 attitude: Hostile
 alignment: Lawful Evil
 aliases:
@@ -12,7 +12,7 @@ tags: []
 campaigns:
 - Sands of Desolation
 subtype: NPC
-statusAsOf: '[[Hit the Ground Running]]'
+statusAsOf: '[[What Goes Up, Must Come Down]]'
 location: '[[Isabel''s Castle]]'
 home: null
 origin: null
@@ -60,7 +60,7 @@ portrait: '[[The_Red_Queen.jpg]]'
 
 ## Description
 
-A greater succubus who assumed the appearance and authority of [[Queen Isabel]] in the [[Griffin Empire]]. Known as the Red Queen, she receives visitors in [[Isabel's Castle]] and is the focus of the [[Red Church]]’s gospel. Her apparent form is a pale brunette monarch; truesight reveals a horned, red-skinned devil. [[Jimminey]] signs a contract of servitude presented by [[Alaric]]; Biara holds it. She is immune to fire in the encounter recorded in Session 68. Her exact date of replacement, the original queen’s fate, and the full extent of her influence remain unknown. She is alive when the confrontation begins; no combat outcome has occurred at this checkpoint.
+A greater succubus who assumed the appearance and authority of [[Queen Isabel]] in the [[Griffin Empire]]. Known as the Red Queen, she receives visitors in [[Isabel's Castle]] and is the focus of the [[Red Church]]’s gospel. Her apparent form is a pale brunette monarch; truesight reveals a horned, red-skinned devil. [[Jimminey]] signs a contract of servitude presented by [[Alaric]]; Biara holds it. She is immune to fire in the encounter recorded in Session 68. Her exact date of replacement and full extent of influence remain unknown. She is defeated in Session 70; whether this constitutes permanent planar death is unknown. The genuine queen is recovered alive.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -297,6 +297,10 @@ if (mysteries.length) {
 - **Before [[Hit the Ground Running|Session 68]]:** Player recollection places the impersonation after the original mission assignment; the exact beginning is unknown.
 
 - **[[Hit the Ground Running]] (Session 68):** [[Weary]] and [[Veldrin]] see through the disguise; [[Jimminey]]’s [[Heat Metal]] exposes Biara to the assembled party. Eight [[Vindicators]] transform and two [[Erinyes]] descend. The player confirms her name and greater succubus identity were learned at the reveal.
+
+- **[[Corrupted Castle Calamity]] (Session 69):** Uses Chainshot, charm and lair actions; **AC 23** observed, radiant and necrotic damage reduced, and fire immunity established earlier. Exact resistance multipliers and charm DC unknown.
+
+- **[[What Goes Up, Must Come Down]] (Session 70):** Her kiss damages Isabelle and reduces her maximum hit points; she heals. Veldrin’s **166 damage** sequence defeats her, she evaporates into fire and ash, her charm ends and remaining corrupted paladins burn. Jimminey is banished. The broken-heart locket is recovered.
 
 ## Additional Details
 

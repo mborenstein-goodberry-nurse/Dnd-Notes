@@ -97,7 +97,7 @@ The replacement peg leg is seared onto the stump of the shared body. Its provide
 
 The party draws from the [[Campaigns/Sands of Desolation/Other/Deck of Many Things|Deck of Many Things]] previously encountered in the Infinite Mausoleum. Four participants are identified from the available accounts: Ozzy, Leora, Isabelle and Thornwick. The exact draw order is not recovered; Jonks may have drawn an additional card. Leora draws Skull and summons an Avatar of Death. Isabelle gains the ability to ask the universe one question. Jonks obtains an [[The Wanderer's Guide to the Multiverse/Treasure/Efreeti Bottle|Efreeti Bottle]]; whether the bottle is specifically a card reward is not independently confirmed.
 
-[[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] loses his magical possessions, including his [[The Wanderer's Guide to the Multiverse/Treasure/Bag of Holding|Bag of Holding]] and his axe. His [[The Wanderer's Guide to the Multiverse/Treasure/Belt of Giant Strength|Belt of Giant Strength]] remains with him because an earlier [[The Wanderer's Guide to the Multiverse/Spells/Wish|Wish]] prevents it from being removed. An artifact vanishes to an unknown location elsewhere in the world rather than being destroyed, while the other lost magical items disintegrate. The displaced artifact is his axe; its name and destination remain unknown.
+[[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] loses his magical possessions, including his [[The Wanderer's Guide to the Multiverse/Treasure/Bag of Holding|Bag of Holding]] and his axe. His [[The Wanderer's Guide to the Multiverse/Treasure/Belt of Giant Strength|Belt of Giant Strength]] remains with him because an earlier [[The Wanderer's Guide to the Multiverse/Spells/Wish|Wish]] prevents it from being removed. An artifact vanishes to an unknown location elsewhere in the world rather than being destroyed, while the other lost magical items disintegrate. The displaced artifact is his axe, later identified by Dalton as the [[Axe of the Dwarven Lords]]; its destination remains unknown. *Retrospective clarification: [[2026-12-11 Batch 21 Dalton Supplemental Clarifications]].*
 
 ## ✧ Questions & Mysteries
 
@@ -105,7 +105,7 @@ The party draws from the [[Campaigns/Sands of Desolation/Other/Deck of Many Thin
 - How will the signed treaty be implemented now that Giles holds it?
 - What did Isabelle and Joseph discuss?
 - Can Thornwick’s and Isabelle’s inferred card identities be confirmed, did Jonks draw a card, and when will Isabelle use her question?
-- Where did Thornwick’s displaced axe go, and what is its name?
+- Where did Thornwick’s displaced [[Axe of the Dwarven Lords]] go?
 - Who provided and installed the replacement leg?
 
 > [!warning]- ✧ OOC Reconstruction Provenance

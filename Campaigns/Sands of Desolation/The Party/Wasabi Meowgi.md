@@ -1,24 +1,27 @@
 ---
 type: Creature
 subtype: PC
-date: 07-31-2026
+date: 05-08-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: null
-status: null
-aliases: []
+summary: Bald Tabaxi monk introduced during the liberation of Griffin Home.
+status: Active
+aliases:
+- Wisabi Meowbi
 tags: []
-statusAsOf: null
-player: null
-race: null
-class: null
-subclass:
-level: null
+statusAsOf: '[[Telephone with Emily (Missed Session)]]'
+player: Daniel
+race: '[[Tabaxi]]'
+class: '[[Monk]]'
+subclass: null
+level: 16
 home: null
-location: null
+location: '[[Griffin Home]]'
 affiliations: []
 relations: []
 image: null
+party: Material Plane
+startingLevel: 16
 ---
 # Wasabi Meowgi
 
@@ -31,14 +34,17 @@ image: null
 >
 > **Level:** `VIEW[{level}]`
 >
-> **Status:** `VIEW[{status}]`
+> **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
 >
 > **Home:** `=this.home`
 >
 > **Last Known Location:** `=this.location`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## Description
 
+A bald [[Tabaxi]] monk, played by Daniel. Mason confirms the race, class and existing profile spelling; subclass remains unknown. Level 16 is carried from the Material Plane party checkpoint, not an independently inspected sheet.
 
 ## Background & History
 
@@ -276,6 +282,7 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
+- **[[Telephone with Emily (Missed Session)]] (Session 71):** Introduced after Jimminey’s banishment. Attacks a [[Manticore]] outside the castle; several adventurers join him in smoking an unspecified substance. No backstory or subclass feature established.
 
 ## Additional Details
 

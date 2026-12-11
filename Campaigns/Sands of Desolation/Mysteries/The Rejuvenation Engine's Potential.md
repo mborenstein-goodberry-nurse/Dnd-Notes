@@ -4,8 +4,7 @@ date: 12-08-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: How does the assembled Rejuvenation Engine work, why was it divided, and
-  can it safely reverse the Wastes?
+summary: How does the assembled Rejuvenation Engine work, why was it divided, and can it safely reverse the Wastes?
 people:
 - '[[Worlds/Astodan/People/Narci|Narci]]'
 - '[[Worlds/Astodan/People/Drax|Drax]]'
@@ -14,9 +13,8 @@ organizations: []
 places:
 - '[[Worlds/Astodan/Places/The Wastes|The Wastes]]'
 - '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
-firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Amorphous Dreams|Amorphous
-  Dreams]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
+firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Amorphous Dreams|Amorphous Dreams]]'
+lastSeen: '[[Telephone with Emily (Missed Session)]]'
 tags: []
 ---
 
@@ -40,6 +38,8 @@ tags: []
 - In Sessions 50–51 the orb consumes matter and raw magic; Weary senses the risk of soul consumption.
 - In Session 52, Narci explains its ancient utility purpose, postwar recovery and possible world-shaping potential. She does not know why it was divided or what happens to consumed matter. An elemental attendant takes custody; arrival at the Tree of Life is not shown.
 - Its safe operation, full mechanism, and ability to reverse the Wastes remain unverified. The existing delivery objective is independent of these questions.
+
+- **[[Telephone with Emily (Missed Session)]] (Session 71):** Ben recalls that Isabel was informed of the stolen orb and wanted it recovered. This concerns custody and objectives, not the device’s safe operation or capabilities. No new mechanism or ability to reverse the Wastes established.
 
 ## Discoveries
 

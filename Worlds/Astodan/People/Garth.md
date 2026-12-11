@@ -59,6 +59,8 @@ tags: []
 
 A paladin of the [[Old Guard]] who protects the outer settlements of the [[Griffin Empire]]. He recognizes Weary's Quest lineage, welcomes the party and offers candid warnings about [[Alaric]], the [[Red Church]] and the queen's changed behavior. He favors the older traditions and advises the party to remain in the outer ring.
 
+The party recommends him for commendation to the rescued queen in Session 70. The original journal describes a promotion, but A34 does not establish a formal rank change.
+
 ## Relationships & Affiliations
 ```dataviewjs
 const current = dv.current();
@@ -291,5 +293,7 @@ if (mysteries.length) {
 
 
 - **[[All the Homies love Garth the Guild Guard]] (Session 58):** Welcomes Weary as a member of the Quest lineage; warns about the Red Church, Alaric and the Queen’s changed behavior. Advises remaining in the outer ring. His suspicions are testimony, not proof of the Queen’s identity.
+
+- **[[What Goes Up, Must Come Down]] (Session 70):** Mentioned in the queen’s audience: party praises his loyalty and recommends commendation. Garth is not established as present; last observed location and statusAsOf remain unchanged.
 
 ## Additional Details

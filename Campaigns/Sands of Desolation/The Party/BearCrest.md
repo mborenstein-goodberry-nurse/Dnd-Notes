@@ -4,8 +4,8 @@ subtype: PC
 date: 04-03-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Awakened brown bear tasked by his ancestors with hunting Evil Noisy Owlbear.
-status: Active
+summary: Awakened bear or bearfolk adventurer, Circle of the Moon druid and apparent barbarian; killed by Evil Noisy Owlbear.
+status: Dead
 aliases:
 - Bear
 - Wanton Bearcrest
@@ -13,14 +13,18 @@ aliases:
 tags: []
 attitude: Friendly
 alignment: Lawful Good
-statusAsOf: '[[What the hell happened at Tangambalanga]]'
+statusAsOf: '[[Telephone with Emily (Missed Session)]]'
 player: Zach
 race: Awakened bear
-class: null
-subclass: null
+class:
+- '[[Druid]]'
+- '[[Barbarian]]'
+subclass:
+- '[[Circle of the Moon]]'
+- null
 level: 16
 home: null
-location: '[[Weary''s Keep]]'
+location: '[[Griffin Home]]'
 affiliations: []
 relations: []
 image: null
@@ -40,17 +44,21 @@ startingLevel: 16
 >
 > **Party:** `=this.party`
 >
-> **Status:** `VIEW[{status}]`
+> **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
 >
 > **Home:** `=this.home`
 >
 > **Last Known Location:** `=this.location`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## Description
 
 
 
 Awakened brown bear tasked by his ancestors with hunting Evil Noisy Owlbear.
+
+His race remains uncertain: the earlier awakened brown bear description and his Session 60 self-identification as bearfolk conflict. Neither Wild Shape nor his appearance establishes ancestry.
 
 ## Background & History
 
@@ -62,7 +70,7 @@ Expects to become an ordinary bear when his task ends. His ancestors are the sou
 
 
 
-Hunts [[Evil Noisy Owlbear]]. His class may be Druid (player recollection, unconfirmed).
+Hunts [[Evil Noisy Owlbear]]. His Circle of the Moon training is confirmed; Rage strongly supports a Barbarian multiclass, but the subclass and level distribution are unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -306,9 +314,18 @@ if (mysteries.length) {
 
 - **[[What the hell happened at Tangambalanga]] (Session 60):** Repairs John Athen’s armor, investigates necromancy, locates Divari and attempts to pick the dungeon lock. Calls himself bearfolk in A20, conflicting with the existing awakened bear description; race/class remain unresolved.
 
+- **[[Corrupted Castle Calamity]] (Session 69):** Urges [[Alaric]] to protect his people, confirms Circle of the Moon from his sheet and uses Rage before assuming owlbear form.
+
+- **[[What Goes Up, Must Come Down]] (Session 70):** Assumes [[Ice Spider Queen]] form, tracks two additional human scents, helps locate the queen and finds her family tree and cage key. Gives the document to [[Diane]].
+
+- **[[Telephone with Emily (Missed Session)]] (Session 71):** A mysterious spine is removed along with a fragment of bone. At an alchemist’s establishment he makes **three [[Constitution]] saving throws**; the alchemist dies for an unclear reason. A second spine paralyzes him and [[Evil Noisy Owlbear]] kills him. Remains and companions’ response unknown.
+
 ## Additional Details
 
 
 ### Unique Abilities
 
 ### Inventory
+
+**Class evidence:** A33 00:19–00:24; Rage is strong evidence of Barbarian but exact levels and subclass are unconfirmed.
+

@@ -46,6 +46,8 @@ image: '[[z_Assets/Sands of Desolation/Grayson.jpg]]'
 > **Home:** `=this.home`
 >
 > **Last Known Location:** `=this.location`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## Description
 

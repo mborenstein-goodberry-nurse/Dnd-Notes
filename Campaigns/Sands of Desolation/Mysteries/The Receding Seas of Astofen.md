@@ -4,8 +4,8 @@ date: 12-10-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Unresolved
-summary: Why is the sea apparently receding around Astofen, and is the phenomenon connected to the spreading Wastes or planar
-  convergence?
+summary: Why is the sea apparently receding around Astofen, and is the phenomenon connected to the spreading Wastes
+  or planar convergence?
 people:
 - '[[Diane]]'
 - '[[Weary]]'
@@ -13,7 +13,7 @@ organizations: []
 places:
 - '[[Astofen]]'
 firstSeen: '[[Omnomicon Question Session]]'
-lastSeen: '[[Omnomicon Question Session]]'
+lastSeen: '[[What Goes Up, Must Come Down]]'
 tags: []
 ---
 # [[The Receding Seas of Astofen]]
@@ -32,6 +32,8 @@ tags: []
 ## What We Know
 
 - **[[Omnomicon Question Session]] (Session 68.5):** In response to Diane’s question about kingdoms in need, the Omnomicon reports that the sea appears to be receding around Astofen. No cause, extent, independent observation or adopted intervention is established.
+
+- **[[What Goes Up, Must Come Down]] (Session 70):** Queen Isabel reports deep turmoil in Astofen, without identifying a cause or confirming the receding seas. [[Save Astofen]] tracks the agreed intervention. The original question remains Unresolved.
 
 ## Discoveries
 

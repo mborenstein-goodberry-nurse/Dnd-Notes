@@ -15,7 +15,7 @@ affiliations: []
 relations: []
 aliases: []
 summary: "Four-armed undead skeletal orb thief, identified retrospectively after the Tree of Life encounter."
-portrait:
+portrait: "[[z_Assets/Sands of Desolation/Skeletor - Dalton Artwork.png]]"
 tags: []
 ---
 # Skeletor
@@ -289,7 +289,11 @@ No verified encounter through Session 42; see the subsequent Session 57 encounte
 
 - **[[The Gay Clicker]] (Session 57):** A four-armed necrotic skeletal figure grievously wounds Narci, feeds part of her body to the orb, and escapes through an arcane gate with it. A metallic object is embedded in its ribcage. The player identifies the creature as Skeletor retrospectively; recognition by the party is not established.
 
+- **[[Telephone with Emily (Missed Session)]] (Session 71):** Not seen in this session. Ben fairly confidently recalls that Isabelle discussed the encounter and theft of the orbs with Queen Isabel, who wanted them recovered. No new whereabouts or actions established. *Source: [[2026-12-10 Batch 21 Supplemental Clarifications]].*
+
 ## Additional Details
+
+**Artwork:** Dalton’s depiction of Skeletor shows a four-armed horned skeleton with dark wings, robes, a book and luminous magical effects. These are visual reference details, not proof of specific powers or equipment in play. *Source: [[2026-12-11 Batch 21 Dalton Supplemental Clarifications]].*
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > Skeletor is a younger brother of [[Anuberath]] and brother of [[Asriel]]. Earlier player-reported DM hints describe Skeletor as the principal antagonist and name the three brothers among major antagonist figures. The player’s earlier suspicion concerning Diane’s boundary warning specifically concerns Anuberath, not an established action by Skeletor.

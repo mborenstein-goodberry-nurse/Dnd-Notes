@@ -4,23 +4,23 @@ subtype: NPC
 date: 11-27-2026
 world: Astodan
 campaigns:
-  - Sands of Desolation
+- Sands of Desolation
 status: Alive
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]]"
+statusAsOf: '[[Telephone with Emily (Missed Session)]]'
 attitude: Hostile
-location:
-home:
-origin:
+location: '[[Griffin Home]]'
+home: null
+origin: null
 affiliations: []
 relations:
-  - person: "[[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]]"
-    type: Hostile counterpart of
-    certainty: DM confirmed origin (Session 29)
+- person: '[[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]]'
+  type: Hostile counterpart of
+  certainty: DM confirmed origin (Session 29)
 aliases:
-  - Evil Owlbear
-  - EOB
-summary: Hostile counterpart of Noisy Owlbear created by a bad Wild Magic surge.
-portrait:
+- Evil Owlbear
+- EOB
+summary: Hostile Wild Magic counterpart of Noisy Owlbear; killed BearCrest in Griffin Home.
+portrait: null
 tags: []
 ---
 # Evil Noisy Owlbear
@@ -57,7 +57,7 @@ tags: []
 
 ## Description
 
-A hostile counterpart of [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]]. Wiley confirms its origin in a bad Wild Magic surge and a successful deception of Jonks. Whether it is independent, and where it went, remain unknown.
+A hostile counterpart of [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]]. Wiley confirms its origin in a bad Wild Magic surge and a successful deception of Jonks. Its precise nature and independence remain unknown. It reappears at an alchemist’s establishment in Griffin Home in Session 71.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -293,6 +293,8 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...|A Fucking Hydra of all Things...]] (Session 30):** Deceives Jonks into believing the original Owlbear is evil; player tentatively recalls the double fleeing, but destination is unknown.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** In a separate scene known to the players, tries unsuccessfully to turn Arthur and Thornwick against the party. Occurs during the separate Wastes expedition; exact location unknown. The main party did not witness this but Diane and Weary later learn of the accusations. See [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]].
+
+- **[[Telephone with Emily (Missed Session)]] (Session 71):** Reveals himself after a second spine strikes and paralyzes BearCrest; his chest opens into jaws that crush BearCrest’s head. The cause/source of the first spine, precise paralytic mechanism, alchemist’s death and motives remain unknown.
 
 ## Additional Details
 

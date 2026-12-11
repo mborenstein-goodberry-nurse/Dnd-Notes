@@ -301,6 +301,8 @@ if (quests.length) {
 
 - **[[Hit the Ground Running]] (Session 68):** Patrol and guard routes toward the capital. Younger red-insignia soldiers show tension with seasoned traditional guards. Individual loyalties and exact rank structure remain unknown.
 
+- **[[What Goes Up, Must Come Down]] (Session 70):** Biara falls and the genuine queen returns. The fate and allegiance of the wider Red Templars are unverified; do not equate them all with the Black Guards.
+
 ## Additional Details
 
 **Metadata scope:** [[Griffin Empire]] is the broad geographic base; no exact headquarters building is confirmed. The parent link records broad affiliation with the [[Griffin Empire]] as a state, not a confirmed direct reporting chain.

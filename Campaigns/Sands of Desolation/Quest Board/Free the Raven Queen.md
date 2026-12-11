@@ -2,7 +2,7 @@
 type: Quest
 subtype: Other
 priority: 4
-questNum: 52
+questNum: 22
 date: 12-10-2026
 campaign: Sands of Desolation
 world: Astodan

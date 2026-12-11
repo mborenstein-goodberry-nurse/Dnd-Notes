@@ -2,18 +2,19 @@
 type: Creature
 date: 04-17-2026
 world: Astodan
-status: Missing
-summary: Original queen of the Griffin Empire; impersonated by Biara, current whereabouts unknown.
+status: Alive
+summary: Restored monarch of the Griffin Empire, freed from Biara’s imprisonment; promises imperial support.
 attitude: Helpful
 alignment: Unaligned
 aliases:
 - Isabel
+- Isabel Griffin
 tags: []
 campaigns:
 - Sands of Desolation
 subtype: NPC
-statusAsOf: '[[Hit the Ground Running]]'
-location: null
+statusAsOf: '[[Telephone with Emily (Missed Session)]]'
+location: '[[Isabel''s Castle]]'
 home: null
 origin: null
 affiliations: []
@@ -54,7 +55,7 @@ portrait: null
 
 ## Description
 
-The original monarch of the [[Griffin Empire]] and the adventurers’ patron, who commissioned their mission to reclaim [[The Wastes]]. The empire was known for inclusion and opposition to slavery. Reports from [[Garth]] and [[Zonk]] later described altered policies, the rise of the [[Red Church]], and the imprisonment of her aide [[Sir Alabaster]]. In [[Hit the Ground Running|Session 68]] the party exposes [[Biara]] impersonating the queen at [[Isabel's Castle]]. No evidence establishes the original queen’s current location or whether she is alive; [[Diane]] receives no answer to Sending. She is distinct from [[Isabelle]], the former queen of Sirvana.
+The original monarch of the [[Griffin Empire]] and the adventurers’ patron, who commissioned their mission to reclaim [[The Wastes]]. The empire was known for inclusion and opposition to slavery. Reports from [[Garth]] and [[Zonk]] later described altered policies, the rise of the [[Red Church]], and the imprisonment of her aide [[Sir Alabaster]]. In [[Hit the Ground Running|Session 68]] the party exposes [[Biara]] impersonating the queen at [[Isabel's Castle]]. Diane’s Sending is unanswered at that time. In Session 70, the genuine queen is found alive in a concealed antimagic cage and released. She is distinct from [[Isabelle]], the former queen of Sirvana.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -302,6 +303,10 @@ if (mysteries.length) {
 
 - **[[Hit the Ground Running]] (Session 68):** Sending unanswered; [[Biara]] exposed as the impostor. The real Isabel is missing, not confirmed dead. Previous reports are not proof of her personal involvement.
 
+- **[[What Goes Up, Must Come Down]] (Session 70):** Freed from an antimagic cage behind a magically concealed wall. Reports Rose supplied manticores, unidentified sources kept her informed, and the Gilded Lands, Dwarven Forge and Astofen face urgent threats. Promises imperial support; says she can handle retaking the kingdom.
+
+- **[[Telephone with Emily (Missed Session)]] (Session 71):** Hosts a feast and briefs [[Isabelle]]. Ben fairly confidently recalls telling her about Skeletor and the stolen orbs; her response was that the situation was serious and they needed to be recovered. No delivery or explicit release from the original mission is recalled. *Source: [[2026-12-10 Batch 21 Supplemental Clarifications]].*
+
 ## Additional Details
 
 
@@ -310,3 +315,6 @@ if (mysteries.length) {
 
 > [!note]- ✧ Name distinction
 > [[We Invent Consent|Session 42]] recognition concerns the party member [[Isabelle]], former queen of the united Kingdom of Sirvana. This note tracks Queen Isabel of the [[Griffin Empire]]; do not merge identities or change this NPC’s status based on the tavern scene.
+
+**Lineage:** [[Isabel’s Family Tree]] is found in the prison and given to Diane. Godric Griffith and a grandmother are mentioned in a garbled passage; the exact relationship remains pending Wiley. No familial relation is entered.
+

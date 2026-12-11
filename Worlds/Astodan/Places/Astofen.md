@@ -67,6 +67,8 @@ image: null
 
 An elven kingdom. As the Wastes expand and the waters recede, a land bridge is reportedly emerging between its minor island and the Wastes. [[Alathrax]] is traveling toward Astofen in response to a divine summons involving an unidentified ritual.
 
+Queen Isabel reports deep turmoil in Session 70; the precise cause and regional scope remain unknown.
+
 ## Notable Locations
 ```dataviewjs
 const current = dv.current();
@@ -672,6 +674,8 @@ if (results.length) {
 - **[[All the Homies love Garth the Guild Guard]] (Session 58):** Receding water reportedly exposes a land bridge from its minor island toward the Wastes. Alathrax is summoned to investigate a ritual there.
 
 - **[[Omnomicon Question Session]] (Session 68.5):** [[Omnomicon]] reports the sea appears to be receding. This corroborates earlier reports of retreating waters, not a verified cause or rate.
+
+- **[[What Goes Up, Must Come Down]] (Session 70):** Queen Isabel identifies the kingdom as an urgent concern; party plans to address it after the Necropolis and Hell Pit. No new visit.
 
 ## Additional Details
 

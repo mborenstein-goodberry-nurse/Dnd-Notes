@@ -2,7 +2,7 @@
 type: Quest
 subtype: Other
 priority: 2
-questNum: 50
+questNum: 20
 date: 12-09-2026
 campaign: Sands of Desolation
 world: Astodan
@@ -13,9 +13,9 @@ fc-date:
   day: 0
 pixel-banner-flag-color: blue
 fc-category: Quests
-status: Active
-summary: Rally the Griffin Empire against the undead threat; Biara has been exposed as the impostor and the audience has turned
-  hostile.
+status: Completed
+summary: Secure Griffin Empire support against the undead; Biara defeated, Queen Isabel restored, and remaining
+  hostile forces near the castle cleared.
 tags: []
 questGiver: []
 assigned: '[[All the Homies love Garth the Guild Guard]]'
@@ -65,14 +65,16 @@ party: Material Plane
 
 #### Overview
 
-The Material Plane party seeks allies against the undead. Garth warned of political division; the party travels through the empire and obtains an audience. [[Biara]] is exposed as a greater succubus impersonating [[Queen Isabel]]. [[Survive and Defeat Biara]] is the immediate objective; a stable alliance remains unachieved.
+The Material Plane party sought allies against the undead. After exposing and defeating [[Biara]], the adventurers freed [[Queen Isabel]], secured her pledge of imperial support, and cleared remaining enemies near the castle. The primary alliance objective is fulfilled; the full restructuring of imperial institutions is not established.
 
 #### Progression
 
 - [x] Investigate the reported divisions
 - [x] Obtain an audience and expose the impostor
-- [ ] Survive the confrontation
-- [ ] Establish a viable alliance against the undead
+- [x] Survive the confrontation
+- [x] Establish a viable alliance against the undead
+
+- [x] Restore Queen Isabel and clear remaining hostile forces near the castle
 
 #### Developments
 
@@ -82,10 +84,12 @@ The Material Plane party seeks allies against the undead. Garth warned of politi
 - **[[Hit the Ground Running]] (Session 68):** The party sees tensions between the guards, concealed Infernal markings and the Red Church’s influence. Biara’s disguise drops, and the Vindicators transform. No alliance is secured.
 - **[[Omnomicon Question Session]] (Session 68.5):** The Omnomicon explains Alaric’s prior office and how the leadership change strengthened his faith’s influence; no new alliance is established.
 
+- **[[What Goes Up, Must Come Down]] (Session 70):** Biara defeated and genuine queen freed; Isabel promises the full support of the Griffin Empire.
+- **[[Telephone with Emily (Missed Session)]] (Session 71):** The remaining manticores and death knights near the castle are defeated. Emily’s supplemental May 12 account recalls that the kingdom was saved. Completed; detailed political arrangements remain unverified.
+
 #### Rewards
 
-
-No external reward established.
+Queen Isabel’s pledge of the full support of the [[Griffin Empire]]. No separate monetary reward established.
 
 #### Related Entities
 ```dataviewjs

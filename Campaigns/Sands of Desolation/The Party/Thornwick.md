@@ -51,14 +51,19 @@ party: Shadowfell
 > **Home:** `=this.home`
 >
 > **Last Known Location:** `=this.location`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## Description
 
-Thornwick Nightshade is a **fairy and exiled king** whose face bears a **skull fused to it by a curse**. His family's signet ring is a personal reminder of his lost kingdom and son. His earlier artifact axe was displaced by a Deck of Many Things draw; he later received the [[Fairy Avenger]] from an efreeti's wish. The earlier axe's whereabouts and the new weapon's exact properties remain unknown. He wears a ring around his neck associated with an open-ended efreeti pact; the terms and the source of his dark aura remain unresolved.
+Thornwick Nightshade is a **fairy and exiled king** whose face bears a **skull fused to it by a curse**. His family's signet ring is a personal reminder of his lost kingdom and son. His original cursed legendary [[Axe of the Dwarven Lords]] was displaced by a Deck of Many Things draw; he later received [[Fairy Avenger|Thorn's Wick]], the Fairy Avenger, through an efreeti's wish. The original axe's whereabouts and the replacement's complete properties remain unknown. He wears a ring around his neck associated with an open-ended efreeti pact; the terms and the source of his dark aura remain unresolved.
 
 ## Background & History
 
 Thornwick says [[Baba Eris Whitewood]] ruined his kingdom, exiled him from the Fey realm, and attached the skull to his face. Her defeat did not resolve his curse. Recovering his signet ring restored memories of his family, including a missing son. [[Diane]] once scryed on his son in an unidentified castle near a winged undead being. Later apparent sightings or sensed presences have not reunited them. During the planar merger he sensed a tether to his son deep in the Shadowfell and subsequently believes he senses him chained within a keep in the distant city. This identification is not independently verified. He was rescued from [[The Pit]] by [[Ozzy]] and [[Damien Castellanos]]; his assistant [[Gork]]'s soul was later exchanged for Ozzy's return.
+
+> [!warning]- Supplemental recollection (OOC)
+> Dalton tentatively recalls [[Thrax]] saying the son would not be in the City of Brass and might already be dead. His recollection is explicitly hazy; neither location nor death is established. See [[Where Is Thornwick's Son]] and [[2026-12-11 Batch 21 Dalton Supplemental Clarifications]].
 
 ## Personality & Motivations
 
@@ -309,7 +314,7 @@ if (mysteries.length) {
 > [!warning]- ✧ Batch 3 reconstruction provenance (OOC)
 > Thornwick's account identifies Baba Eris as his persecutor, and the duergar banner bears a matching emblem, but the raiders' employer and the mechanics of the curse remain unconfirmed. The hag-associated token discussed in Session 7 is not proven identical to the Fox's iron token or Falatir's later concealed coin.
 
-- **[[Falatir's Sacrifice]] (Session 9):** The subsequent session's opening recap places Thornwick's discovery that he had a **son** and acquisition of an extraordinary axe before Session 10. The source does not fully establish the earlier encounter or the axe's official name.
+- **[[Falatir's Sacrifice]] (Session 9):** The subsequent session's opening recap places Thornwick's discovery that he had a **son** and acquisition of an extraordinary axe before Session 10. The precise earlier encounter remains unverified; Dalton subsequently identifies the original weapon as the [[Axe of the Dwarven Lords]] ([[2026-12-11 Batch 21 Dalton Supplemental Clarifications]]).
 - **[[Isabelle 2, Electric Boogaloo]] (Session 10):** Confronted [[Baba Eris Whitewood]] inside a cavern in the [[Grey Mountains]]. The party defeated the hag and a monstrous giant identified for Bestiary purposes as a [[Mouth of Grolantor]].
 - **[[Amorphous Dreams]] (Session 11):** Recovered his family signet ring from the cavern aftermath; it triggered powerful memories of his kingdom and son. A dark figure in a dream appeared consistent with [[The Fox|the Fox]], but its identity was not named to Thornwick. The guild altered his axe to hover at his side.
 - **Personal mystery:** [[Where Is Thornwick's Son|Where is Thornwick's missing son?]] This remains unresolved by the end of Session 12.
@@ -344,7 +349,7 @@ if (mysteries.length) {
 
 - **Batch 13 clarification:** Wiley identifies the facility from which Thornwick was rescued in Session 43 as [[The Pit]]; geographical location unknown.
 
-- **[[Zach Dies Again]] (Session 47):** Grieves the exchange of [[Gork]]’s soul for [[Ozzy]]’s return, damages the cart, then redirects his anger toward a building after persuasion. A deck draw (likely Talons) destroys magical possessions including his Bag of Holding; his artifact axe vanishes to an unknown location rather than being destroyed (Wiley confirms the identity). His [[Belt of Giant Strength]] remains because of a prior Wish preventing removal.
+- **[[Zach Dies Again]] (Session 47):** Grieves the exchange of [[Gork]]’s soul for [[Ozzy]]’s return, damages the cart, then redirects his anger toward a building after persuasion. A deck draw (likely Talons) destroys magical possessions including his Bag of Holding; his [[Axe of the Dwarven Lords]] vanishes to an unknown location rather than being destroyed (Wiley confirms the displaced item was the axe; Dalton confirms its name). His [[Belt of Giant Strength]] remains because of a prior Wish preventing removal.
 
 - **[[When you mess with the Bean]] (Session 48):** Attendance tentatively recalled; no specific combat action recovered.
 
@@ -352,7 +357,7 @@ if (mysteries.length) {
 
 - **[[Code Names for Gay Sex]] (Session 50):** Charms the Efreeti with his Stone Rune. Three wishes change his son’s heart, transport the party and cart outside Renline, and secure a promised item against the darkness. The request to restore Arthur fails; the reddish note and promised weapon remain unresolved. See [[Reunite Thornwick with His Son]] and [[Where Is Thornwick's Son]]. Player recalls likely absence in Sessions 51–52; location after Renline unconfirmed.
 
-- **[[Let us Battle!]] (Session 53):** Receives the [[Fairy Avenger]] from the Efreeti’s final wish and destroys a siege tower.
+- **[[Let us Battle!]] (Session 53):** Receives [[Fairy Avenger|Thorn's Wick]] (the Fairy Avenger) from the Efreeti’s final wish and destroys a siege tower.
 
 - **[[The Battle Rages On]] (Session 54):** Participates in the east-gate initiative.
 
@@ -379,8 +384,18 @@ if (mysteries.length) {
 
 ### Inventory
 
+- [[Fairy Avenger|Thorn's Wick]] (Fairy Avenger), received Session 53; original [[Axe of the Dwarven Lords]] lost Session 47.
+
 - [[Spiked Chain]] and **3 [[Light Bomb|Light Bombs]]** (Session 67).
 
 > [!note]- Additional character art
 > **Thornwick on his axe**
 > ![[z_Assets/Sands of Desolation/Thornwick on his Axe.jpg|360]]
+
+> [!note]- Additional battle artwork and combat reference (OOC)
+> **Thornwick and Soren during the Gideon and Sovereign fight** — Dalton's sketch; Mason tentatively identifies the opposing figure as the Sovereign. Exact scene/session unverified.
+> ![[z_Assets/Sands of Desolation/Thornwick and Soren - Gideon and Sovereign Battle - Dalton Sketch.png|360]]
+>
+> **Thornwick's attack sheet** — undated player reference; not a complete character sheet or a dated rules adjudication.
+> ![[z_Assets/Sands of Desolation/Thornwick - Attack Sheet - Dalton.png|360]]
+> See [[2026-12-11 Batch 21 Dalton Supplemental Clarifications]] for a transcription summary and build evidence. Do not assign exact multiclass levels or backdate the listed features from this sheet alone.

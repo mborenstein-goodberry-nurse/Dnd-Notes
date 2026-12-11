@@ -93,6 +93,7 @@ tags: []
 
 [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle Veldrama]] bears the Veldrama name and house symbol. The house is associated with her former rule and campaign to reunite Sirvana. Its membership, current formal leadership and surviving estates are not established.
 
+Ben confirms the house existed before Isabelle’s reign. She was of modest means before her rise through Falatir’s attraction to her. Exact descent, marriage or legal mechanism of house membership and its founding date remain unknown. *Source: [[2026-12-10 Batch 21 Supplemental Clarifications]].*
 
 ## Purpose & Activities
 

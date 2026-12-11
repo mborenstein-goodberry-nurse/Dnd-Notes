@@ -5,25 +5,25 @@ tags:
 ---
 # Sands of Desolation — Remaining Migration Roadmap
 
-> [!info] Planning snapshot — December 10, 2026
-> Phase 3, Batch 20 reviewed through Session 68.5; actual final export checked. Batch 21 is next. Dalton’s Thornwick and Veldrin questions are explicitly deferred and non-blocking. This roadmap reflects reviewed checkpoints and provisional future numbering, not a final chronology or proof of Git synchronization.
+> [!info] Planning snapshot — December 11, 2026
+> Phase 3, Batch 21 reviewed through Session 71; actual final export checked. Batch 22 is next. Dalton’s axe and Veldrin questions are answered. One stale quest placeholder requires local deletion; Wiley and Ben follow-ups remain non-blocking. This roadmap reflects reviewed checkpoints and provisional future numbering, not a final chronology or proof of Git synchronization.
 
 ## Progress at a glance
 
 | Milestone | Status |
 |---|---|
-| Last reviewed main session | 68 — Hit the Ground Running (April 3, 2026); supplemental 68.5 (April 16) |
-| Completed batch | 20 — Sessions 66–68.5 |
-| Next batch | 21 — Sessions 69–71 (proposed) |
+| Last reviewed main session | 71 — Telephone with Emily (Missed Session) (May 8, 2026) |
+| Completed batch | 21 — Sessions 69–71 |
+| Next batch | 22 — Sessions 72–74 (proposed) |
 | Original archived target (projected numbering) | 86 (legacy Session 92) |
-| Main sessions reviewed against original scope | 68 of 86 (79.1%); 18 remaining |
+| Main sessions reviewed against original scope | 71 of 86 (82.6%); 15 remaining |
 | Latest tracked session label | 93 (provisional; later labels not yet normalized) |
-| Progress against latest tracked target | 68 of 93 (73.1%), illustrative only |
+| Progress against latest tracked target | 71 of 93 (76.3%), illustrative only |
 | Sessions remaining before recordings resume | 0 — recordings resume consistently in Batch 17 |
 | Assigned recording coverage, Sessions 50–86 | 32 of 37 (~86%) |
 | Assigned recording coverage, Sessions 57–86 | 28 of 30 (~93%) |
 
-Counts exclude fractional sessions and include documented evidence-gap checkpoints, not only fully recoverable narratives. The actual Batch 20 Final export contains 73 unique reviewed checkpoint journals (0–68 including 2.5, 15.5, 49.5 and 68.5). The original target of 86 and the later tracked label 93 are planning figures: seven additional main sessions is a provisional catch-up estimate, not a verified count of post-archive sessions. Later journals still use legacy numbering; normalize the backlog before comparing totals. Worldbuilding and final consolidation are separate from session-count progress.
+Counts exclude fractional sessions and include documented evidence-gap checkpoints, not only fully recoverable narratives. The actual Batch 21 Final export contains 76 unique reviewed checkpoint journals (0–71 including 2.5, 15.5, 49.5 and 68.5). The original target of 86 and the later tracked label 93 are planning figures: seven additional main sessions is a provisional catch-up estimate, not a verified count of post-archive sessions. Later journals still use legacy numbering; normalize the backlog before comparing totals. Worldbuilding and final consolidation are separate from session-count progress.
 
 ## Batch 12 — Finish the handwritten evidence
 
@@ -153,13 +153,13 @@ Batch 18 final audit is present. Batch 19 actual export checked; see [[SOD_Phase
 
 **Sessions 69–86 | April 2026 onward**
 
-The prior inventory assigned recordings to 28 of the 30 main sessions from 57–86; Sessions 57–68 are now reviewed. Some have multiple recordings and original journals. Return to approximately three-session batches, adjusting for narrative boundaries, supplemental sessions, and the two-party structure.
+The prior inventory assigned recordings to 28 of the 30 main sessions from 57–86; Sessions 57–71 are now reviewed. Some have multiple recordings and original journals. Return to approximately three-session batches, adjusting for narrative boundaries, supplemental sessions, and the two-party structure.
 
 | Session | Date | Evidence issue / action |
 |---:|---|---|
 | 66 | March 20, 2026 | Reviewed; A28–30; duplicate date corrected |
 | 68.5 | April 16, 2026 | Omnomicon Question Session; reviewed supplemental journal |
-| 71 | May 8, 2026 | Missed session; detailed notes provided by Emily |
+| 71 | May 8, 2026 | Reviewed; Emily journal, Discord notes and voice message; Ben briefing clarification |
 | 75 | July 17, 2026 | Missed session; blank journal and no known recording |
 | 86 | Latest archived | Transcript available; journal needs creation |
 
@@ -203,13 +203,13 @@ Distinguish direct evidence, player recollection, DM confirmation, inference, an
 | 13 | 43–46 | Complete; Helm summit and supplemental integration |
 | 14 | 47–49 | Complete; journal-only stretch finished |
 | 15 | 50–52 | Reviewed; final audit present |
-| 16 | 53–56 | Complete; Dalton item follow-up deferred |
+| 16 | 53–56 | Complete; Dalton item identities resolved in Batch 21 |
 | 17 | 57–59 | Complete — A16–19; party transition and level attribution |
 | 18 | 60–62 | Complete — Material Plane party, Tangambalanga and Weary’s family |
 | 19 | 63–65 | Complete — Shadowfell expedition and Castle Ravenbrook |
 | 20 | 66–68.5 | Complete — Shadowfell, Griffin Empire, Omnomicon supplemental |
-| 21 | 69–71 | Next — A33–34, Emily's missed-session notes; verify assignments |
-| 22 | 72–74 | Recording-based reconstruction |
+| 21 | 69–71 | Complete review — A33–34, Emily notes and Ben/Dalton clarifications; local duplicate cleanup pending |
+| 22 | 72–74 | Next — Shadowfell return, A35–38 candidates; verify July 9 coverage and party |
 | 23 | 75–77 | Includes July evidence gap |
 | 24 | 78–80 | Recording-based reconstruction |
 | 25 | 81–83 | Recording-based reconstruction |
@@ -246,9 +246,24 @@ Maintain distinct categories for shared party knowledge, private character knowl
 - Deliver the Hemispheres to Queen Isabel remains Active/on hold, priority 5. Reassess when genuine Queen Isabel is met, expected Batch 21; no presumed result.
 - Preserve party-aware deferred evidence counters and the eleven-row resolved register; no mandatory questions. See [[Deferred Evidence Ledger]] and [[SOD_Phase3_Batch20_Final_Closeout]].
 
+## Batch 21 — Griffin Empire liberation (review complete)
+
+| Session | Date | Journal | Evidence |
+|---:|---|---|---|
+| 69 | April 17, 2026 | [[Corrupted Castle Calamity]] | A33; original journal |
+| 70 | May 1, 2026 | [[What Goes Up, Must Come Down]] | A34; original journal |
+| 71 | May 8, 2026 | [[Telephone with Emily (Missed Session)]] | Emily journal, May 8 Discord notes, May 12 voice message; Ben recollection |
+
+- Full worldbuilding, quest/mystery and Deferred Evidence review approved; both party working levels remain 16. Jimminey Retired; BearCrest Dead; Wasabi Meowgi introduced. No map marker edits; map workflow and functionality reserved for v4.
+- Three quests completed, three activated; delivery quest remains Active/on hold at priority 5. Quest numbering 0–28 after local deletion of stale `Save Astrofen.md`; keep `Save Astofen.md`. Original is archived.
+- Party Member template and all 29 existing SOD profiles have NPC-style alias editors; all profiles have status selectors. Shared template improvement approved. Full-note reviews continue.
+- Deferred Evidence register: 23 individual resolutions, including 12 added in Batch 21. Shadowfell-specific windows paused where irrelevant; resume only upon meaningful evidence. Dalton's axe and Veldrin answers integrated; Wiley family tree and Ben Falatir follow-up remain nonblocking.
+- Live-session workflow: after reconstruction, clarifications, worldbuilding, quests/mysteries and final audits, conduct a distinct theory/speculation phase using player-accessible evidence. Keep facts, inferences and theories separate; no privileged DM lore. Formalize in Handbook at live transition.
+- See [[SOD_Phase3_Batch21_Final_Checks_Audit]] and [[SOD_Phase3_Batch21_Final_Closeout]].
+
 > [!note] Current assessment
-> Batch 20 is complete for historical reconstruction through Session 68 and supplemental 68.5 within the reviewed scope. 68 of 86 main sessions (79.1%) reviewed. Batch 21 proposes Sessions 69–71, with A33–34 and missed-session notes. Dalton's outstanding questions are nonblocking. Sessions 18, 39, 41 and 75 remain identified major narrative gaps; Session 56's central outcome is recovered, though detailed combat evidence is sparse. Later backlog count and numbering remain provisional.
+> Historical reconstruction reviewed through Session 71. 71 of 86 main sessions (82.6%) reviewed; 15 remain in the original archive scope. Batch 22 returns to the Shadowfell in S72–73; S74 recording assignments and party remain to be verified. One stale quest placeholder requires local deletion. Sessions 18, 39, 41 and 75 remain major narrative gaps; S56 central outcome recovered. Later backlog count and numbering remain provisional.
 
 ---
 
-*Basis: prior roadmap, actual Batch 20 Final export, approved overlays and Phase 2 evidence crosswalk. Final export checked for exact patch parity and scoped static integrity. Live rendering, application of this closeout overlay, branch status and future source assignments remain unverified.*
+*Basis: prior roadmap, actual Batch 21 Final export, approved overlays and Phase 2 evidence crosswalk. Static parity verified (three review documents differ only in line endings); stale quest placeholder requires local removal. Live rendering, closeout import, deletion and Git synchronization remain unverified.*

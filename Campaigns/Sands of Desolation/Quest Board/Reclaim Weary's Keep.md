@@ -2,7 +2,7 @@
 type: Quest
 subtype: Other
 priority: 4
-questNum: 51
+questNum: 21
 date: 12-09-2026
 campaign: Sands of Desolation
 world: Astodan
@@ -164,4 +164,4 @@ for (const [heading, values] of categories) {
 #### Additional Details
 
 > [!info]- Reconstruction provenance (OOC)
-> Self-directed objective reconstructed from the promise to help John Athen and the subsequent promise to free the parents in Session 60. No formal NPC assignment or known in-game date is inferred. Priority 4 is an editorial classification of this personal side quest; quest number 51 is the next unused registration number. The broader town recovery is not claimed complete.
+> Self-directed objective reconstructed from the promise to help John Athen and the subsequent promise to free the parents in Session 60. No formal NPC assignment or known in-game date is inferred. Priority 4 is an editorial classification of this personal side quest; quest number 21 reflects the sequential numbering restored in Batch 21 (originally registered as 51). The broader town recovery is not claimed complete.

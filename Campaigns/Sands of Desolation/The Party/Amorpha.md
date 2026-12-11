@@ -40,6 +40,8 @@ image: '[[z_Assets/Sands of Desolation/Amorpha.jpg]]'
 > **Home:** `=this.home`
 >
 > **Last Known Location:** `=this.location`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## Description
 

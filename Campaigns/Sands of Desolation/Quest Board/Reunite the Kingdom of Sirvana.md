@@ -78,7 +78,7 @@ mysteries: []
 
 - **Session 43:** [[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]]: Goldsmare’s public supports Isabelle; ravens sent to Sun Home and Arbiters of Reason.
 - **Session 44:** [[Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood|Touching Kona's Wood]]: Kona prepares 200 pamphlets; Isabelle postpones distribution.
-- **Session 45:** [[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]]: Isabelle wins support of assembled delegations (Resurgence, Arbiters of Reason, Dominion, Templars of Fate and Sun Home). Stated objectives: unseat Sylas, avoid restoring the former centralized system, maintain city-states with checks and balances. Wiley confirms the aim was unification under Isabelle; final governmental structure remains unconfirmed.
+- **Session 45:** [[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]]: Isabelle wins support of assembled delegations (Resurgence, Arbiters of Reason, Dominion, Templars of Fate and Sun Home). Stated objectives: unseat Sylas, avoid restoring the former centralized system, maintain city-states with checks and balances. Wiley confirms the aim was unification under Isabelle; Ben later confirms Isabelle’s ideal governmental structure is a Syndicalist Republic; implementation remains unconfirmed.
 - **Session 46:** [[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]]: All assembled leaders killed by the dragon. All assembled vassal-state leaders signed the treaty before the attack; the document reportedly survives. Custody is established in Session 47; implementation remains unresolved. Keep quest Active; no completion inferred.
 
 - **Session 47:** [[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]]: [[Worlds/Astodan/People/Giles McCreedy|Giles McCreedy]] takes custody of the signed contract, confirmed by Wiley. Implementation remains unresolved. Quest remains Active.
@@ -86,6 +86,8 @@ mysteries: []
 - **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci relays her mentor’s account that Isabelle’s death interrupted peace talks with the Sorcerer Kingdom and dispersed power among the successor entities. See [[Worlds/Astodan/History/Fragmentation of Sirvana|Fragmentation of Sirvana]]. No change to the signed treaty’s implementation or the quest’s Active status is established.
 
 - **Current priority (Session 52 checkpoint):** Following the attack on Helm and departure from Sirvana, reunification efforts are on the backburner. The signed treaty remains with Giles McCreedy; implementation is unresolved. Retain Active status and existing progression, with Priority 5 — Neutral.
+
+- **Retrospective clarification (Sessions 45–47; Ben, December 10, 2026):** Ben recalls Sun Home and the Templars supported Isabelle before the summit and believes everyone supported her by its conclusion. He confirms all assembled signatories, including Isabelle, signed and the contract remained safe. Giles McCreedy’s custody remains as previously confirmed by Wiley. Ratification by successor leadership and actual implementation are not established. Active/on hold, priority 5.
 
 #### Rewards
 

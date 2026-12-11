@@ -6,7 +6,7 @@ campaign: Sands of Desolation
 world: Astodan
 fc-calendar: Sands of Desolation
 fc-category: Sessions
-summary: The Material Plane party clears the remaining hostile forces near Isabel's Castle and meets Wisabi Meowbi. BearCrest survives a mysterious spine injury, but is later killed by Evil Noisy Owlbear.
+summary: The Material Plane party clears the remaining hostile forces near Isabel's Castle and meets Wasabi Meowgi. BearCrest survives a mysterious spine injury, but is later killed by Evil Noisy Owlbear.
 tags: []
 gameDate: Unknown (historical date not verified)
 party: Material Plane
@@ -33,7 +33,7 @@ party: Material Plane
 > > > > ### Party
 > > > > - [[BearCrest]], [[Diane]], [[Weary]]
 > > > > - [[Hisirdoux]], [[Isabelle]], [[Phoebe]]
-> > > > - [[Veldrin]], [[Wisabi Meowbi]] <span class="new-tag">new</span>
+> > > > - [[Veldrin]], [[Wasabi Meowgi]] <span class="new-tag">new</span>
 > > >
 > > > > [!todo|brown no-title no-icon]
 > > > > ### Locations
@@ -61,7 +61,7 @@ party: Material Plane
 > > - Isabelle remains with Queen Isabel; Diane and Weary accompany her by arrangement.
 > > ---
 > > **Fighting in the streets**
-> > - Phoebe leaps from the castle; Wisabi Meowbi joins the encounter. Manticores and death knights are defeated.
+> > - Phoebe leaps from the castle; Wasabi Meowgi joins the encounter. Manticores and death knights are defeated.
 > > ---
 > > **A mysterious spine**
 > > - Phoebe removes a spine from BearCrest, but the injury costs him a fragment of bone.
@@ -79,7 +79,7 @@ party: Material Plane
 
 ### The queen's audience
 
-Following [[Biara]]'s defeat and [[Queen Isabel]]'s rescue, the adventurers remain at [[Isabel's Castle]]. [[Isabelle]] stays with the queen to discuss matters concerning the realm. [[Diane]] and [[Weary]] accompany her by arrangement; the contents of the conversation are not preserved in the available account.
+Following [[Biara]]'s defeat and [[Queen Isabel]]'s rescue, the adventurers remain at [[Isabel's Castle]]. [[Isabelle]] stays with the queen to discuss matters concerning the realm. [[Diane]] and [[Weary]] accompany her by arrangement; Ben later recalls with some confidence that Isabelle told the queen about the encounter with Skeletor and the stolen hemispheres. Isabel regarded this as serious and wanted them recovered; no other firm resolution is recalled.
 
 A book is reported to contain numerous spells, but its identity, contents and custody are not specified.
 
@@ -87,7 +87,7 @@ A book is reported to contain numerous spells, but its identity, contents and cu
 
 Believing that innocent people are being attacked outside, [[Phoebe]] leaps through a window and lands on a [[Manticore]]. [[Isabelle]] remains above, directing her companions from the castle to assist the fight. Inside, [[BearCrest]] and [[Veldrin]] feel they are being watched while descending the stairs. [[Boofy]] flees down the staircase, and the two adventurers follow.
 
-The group encounters [[Wisabi Meowbi]], a bald Tabaxi who attacks a manticore. Several adventurers subsequently join him in smoking an unspecified substance; Phoebe and Isabelle abstain. BearCrest takes the form of a bear-antelope creature. The adventurers defeat the manticores and death knights outside the castle in [[Griffin Home]].
+The group encounters [[Wasabi Meowgi]], a bald [[Tabaxi]] [[Monk]] who attacks a manticore. Several adventurers subsequently join him in smoking an unspecified substance; Phoebe and Isabelle abstain. BearCrest takes the form of a bear-antelope creature. The adventurers defeat the manticores and death knights outside the castle in [[Griffin Home]].
 
 During the fighting, BearCrest is struck by a mysterious spine that inflicts a serious injury. Phoebe successfully extracts it, but a small fragment of his bone comes away with the spine.
 
@@ -95,7 +95,7 @@ During the fighting, BearCrest is struck by a mysterious spine that inflicts a s
 
 [[Queen Isabel]] hosts a feast. Some adventurers attend while others pursue separate inquiries. [[Hisirdoux]] heads to the wizard's tower, and [[BearCrest]] seeks an alchemist to determine whether his missing bone can be restored. [[Isabelle]] and [[Phoebe]] investigate the mysterious spine.
 
-With the remaining hostile forces near the castle defeated, the party's efforts to liberate the kingdom appear to have succeeded. The exact political arrangements and the queen's private briefing are not established in the available account.
+With the remaining hostile forces near the castle defeated, the party's efforts to liberate the kingdom appear to have succeeded. The exact political arrangements and the full contents of the queen’s private briefing remain unestablished.
 
 ### The return of Evil Noisy Owlbear
 
@@ -107,8 +107,8 @@ The creature's chest opens into a set of jaws, which crush BearCrest's head and 
 
 ## ✧ Questions & Mysteries
 
-- What are the mysterious spines, and how do they cause their injuries?
+- [[The Mysterious Spines]]: What are the spines, and how do they cause their injuries?
 - Why has [[Evil Noisy Owlbear]] returned, and what is it seeking?
 
 > [!note]- Reconstruction provenance (OOC)
-> Canonical Session 71; legacy Session 77. Mason missed this session; the journal is based on Emily's written cliff notes and her May 12, 2026 voice-message transcript (TXT and SRT represent the same message). No full session recording is available in this batch. Diane and Weary's presence is an explicit handwave in the original journal, not observed actions. The original party card lists Jimminey, but A34 establishes his banishment and the notes identify Wisabi as Daniel's new character; Jimminey is therefore omitted pending contrary evidence. Goose's attendance is not established. The original notes tentatively spell Wisabi's name; the link is provisional until profile consolidation. The brief remark about a "shadowfell boy" is not attributed or interpreted. No delivery or disposition of the missing hemispheres is recorded. The level is carried forward from Session 70. No initiative order, exact DCs, damage totals, or post-death developments are invented.
+> Canonical Session 71; legacy Session 77. Mason missed this session; the journal is based on Emily's written cliff notes and her May 12, 2026 voice-message transcript (TXT and SRT represent the same message). No full session recording is available in this batch. Diane and Weary's presence is an explicit handwave in the original journal, not observed actions. The original party card lists Jimminey, but A34 establishes his banishment and the notes identify Wisabi as Daniel's new character; Jimminey is therefore omitted pending contrary evidence. Goose's attendance is not established. The original notes tentatively spell Wisabi's name; the link is provisional until profile consolidation. The brief remark about a "shadowfell boy" is not attributed or interpreted. Ben’s later recollection of the briefing is integrated with qualified attribution; no delivery is established. The level is carried forward from Session 70. No initiative order, exact DCs, damage totals, or post-death developments are invented.

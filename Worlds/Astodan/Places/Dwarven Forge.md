@@ -67,6 +67,8 @@ image: null
 
 A dwarven domain beyond the [[Gilded Lands]], with inhabited caverns, trading roads, craftspeople and mining communities. [[Anvil's Flame]] and the [[Mechanical Wonders]] are located here; duergar raids have disrupted mines and shipments, with an apparent base in the [[Grey Mountains]]. Later reports place a casino accepting souls and other valuables in the region, and a nearby whirlpool offers a possible route to [[Astofen]]. Bearcrest's scent trail suggests Evil Noisy Owlbear may be here.
 
+Queen Isabel reports a hellish pit opening after the party’s previous visit. Its exact location, origin and extent remain unknown.
+
 ## Notable Locations
 ```dataviewjs
 const current = dv.current();
@@ -678,6 +680,8 @@ if (results.length) {
 - **[[Falatir's Sacrifice|Session 9]]:** Following the expedition to recover the guild's mining equipment, the party fought and defeated a large force of duergar near a cave in the Dwarven Forge region. The exact cave location was not recorded, and the party had **not** returned the equipment to the guild by this session's end.
 
 - **[[Diamonds are a Girl's Best Friend]] (Session 59):** Bearcrest’s scent trail points toward this region; Zonk reports a casino accepting soul coins and other valuables. Alathrax intends to reach Astofen via a nearby whirlpool.
+
+- **[[What Goes Up, Must Come Down]] (Session 70):** Isabel reports the Hell Pit; party agrees to investigate after the Necropolis.
 
 ## Additional Details
 

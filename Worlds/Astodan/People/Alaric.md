@@ -3,8 +3,8 @@ type: Creature
 date: 04-03-2026
 world: Astodan
 status: Alive
-summary: Red Bishop and established Grand Arbiter; presented Jimminey’s infernal contract to Biara.
-attitude: Hostile
+summary: Red Bishop and Grand Arbiter who served Biara, questioned his faith and assisted in Queen Isabel’s rescue.
+attitude: Mixed
 alignment: Unaligned
 aliases:
 - Alaric the Red Bishop
@@ -13,7 +13,7 @@ tags:
 campaigns:
 - Sands of Desolation
 subtype: NPC
-statusAsOf: '[[Hit the Ground Running]]'
+statusAsOf: '[[What Goes Up, Must Come Down]]'
 location: '[[Isabel''s Castle]]'
 home: null
 origin: null
@@ -63,7 +63,7 @@ portrait: '[[Alarac the Red Bishop.jpg]]'
 
 ## Description
 
-Alaric, the **Red Bishop**, is a priest of the [[Griffin Empire]] and a leading figure in the [[Red Church]]. [[Garth]] describes him as cruel; [[Zonk]] reports that he imprisoned [[Sir Alabaster]]. He demands an offering of servitude before the party can meet the Red Queen, accepts [[Jimminey]]’s signature alone, and presents the contract to [[Biara]]. Under truesight he appears human; the contract appears to him to be in Common according to the DM. When Biara’s illusion drops, he collapses clutching his head. The extent of his understanding, control or complicity remains unresolved. The [[Omnomicon]] identifies him as a pre-existing [[Grand Arbiters|Grand Arbiter]] and priest whose influence grew with the leadership change; it associates him with bolstering troops.
+Alaric, the **Red Bishop**, is a priest of the [[Griffin Empire]] and a leading figure in the [[Red Church]]. [[Garth]] describes him as cruel; [[Zonk]] reports that he imprisoned [[Sir Alabaster]]. He demands an offering of servitude before the party can meet the Red Queen, accepts [[Jimminey]]’s signature alone, and presents the contract to [[Biara]]. Under truesight he appears human; the contract appears to him to be in Common according to the DM. When Biara’s illusion drops, he collapses clutching his head. The extent of his understanding, control or complicity remains unresolved. After Biara’s defeat, he weeps, believes the queen is still alive, and assists in finding and freeing her. His ultimate allegiance and office standing are not established. The [[Omnomicon]] identifies him as a pre-existing [[Grand Arbiters|Grand Arbiter]] and priest whose influence grew with the leadership change; it associates him with bolstering troops.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -302,6 +302,10 @@ if (mysteries.length) {
 - **[[Hit the Ground Running]] (Session 68):** Demands a contract, escorts the group to [[Biara]], and collapses when she is exposed; death is not established.
 
 - **[[Omnomicon Question Session]] (Session 68.5):** [[Omnomicon]] reports prior [[Grand Arbiters|Grand Arbiter]] status and increased religious influence after the change of leadership.
+
+- **[[Corrupted Castle Calamity]] (Session 69):** Shaken by Biara’s revelation; BearCrest and Veldrin urge him to protect his people. Attacks BearCrest, then casts Sanctuary.
+
+- **[[What Goes Up, Must Come Down]] (Session 70):** Weeps after Biara’s defeat, lends his necklace from the queen for the search, and lights one magical brazier with Guiding Bolt. Assists in her rescue.
 
 ## Additional Details
 

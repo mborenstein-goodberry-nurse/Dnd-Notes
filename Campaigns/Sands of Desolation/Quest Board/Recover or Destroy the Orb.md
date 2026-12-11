@@ -14,17 +14,20 @@ fc-date:
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
-summary: Recover or destroy the stolen orb.
+summary: Locate and recover or destroy the stolen Rejuvenation Engine; Queen Isabel reportedly wants it recovered.
 tags: []
 questGiver: []
 assigned: '[[The Gay Clicker]]'
 people:
 - '[[Narci]]'
+- '[[Queen Isabel]]'
+- '[[Skeletor]]'
 places:
 - '[[Tree of Life]]'
 organizations: []
 mysteries:
 - '[[The God of Undeath]]'
+- '[[The Rejuvenation Engine''s Potential]]'
 party: Shared
 ---
 ### [[Recover or Destroy the Orb]]
@@ -66,6 +69,8 @@ Narci identifies the stolen orb as one of two urgent problems following the sieg
 
 
 - **[[The Gay Clicker]]:** Objective established.
+
+- **[[Telephone with Emily (Missed Session)]] (Session 71):** Ben recalls with some confidence that Queen Isabel was informed of the encounter with Skeletor and the stolen orbs, and wanted them back. No recovery, destruction or change to Narci’s original objective is established.
 
 #### Rewards
 

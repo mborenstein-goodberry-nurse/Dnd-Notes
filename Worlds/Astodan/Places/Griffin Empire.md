@@ -4,12 +4,12 @@ date: 04-17-2026
 world: Astodan
 tags: []
 status: Active
-attitude: Mixed
-summary: Ringed kingdom divided between traditional forces and the Red Queen’s growing religious and military influence.
+attitude: Helpful
+summary: Ringed kingdom restored to Queen Isabel following Biara’s defeat; pledged support to the party.
 campaigns:
 - Sands of Desolation
 locationType: Kingdom
-statusAsOf: '[[Hit the Ground Running]]'
+statusAsOf: '[[Telephone with Emily (Missed Session)]]'
 parentLocation: '[[The Grand Eye]]'
 map: null
 location: null
@@ -65,7 +65,7 @@ image: null
 
 ## Description
 
-A kingdom on [[The Grand Eye]] formerly ruled by [[Queen Isabel]], with capital [[Griffin Home]] and [[Weary]]’s hometown [[Tangambalanga]]. Its three divisions are the lower level, upper level and capital (called phonetically Capitolium). Ringed walls protect it from the Wastes; the middle wall divides the lower and upper levels. Its original inclusivity and opposition to slavery are threatened by the [[Red Church]]’s influence. The [[Old Guard]] protects outer settlements; younger red-insignia troops and traditional guards coexist uneasily. [[Red Templars]] and [[Vindicators]] patrol the inner areas. The capital’s Red Queen is exposed as [[Biara]] in Session 68. The reach of her control, fate of the legitimate monarch and a previously reported second portal remain unresolved. The [[Grand Arbiters]] are an established religious office, not necessarily created by Biara.
+A kingdom on [[The Grand Eye]] ruled by [[Queen Isabel]], with capital [[Griffin Home]] and [[Weary]]’s hometown [[Tangambalanga]]. Its three divisions are the lower level, upper level and capital (called phonetically Capitolium). Ringed walls protect it from the Wastes; the middle wall divides the lower and upper levels. Its original inclusivity and opposition to slavery are threatened by the [[Red Church]]’s influence. The [[Old Guard]] protects outer settlements; younger red-insignia troops and traditional guards coexist uneasily. [[Red Templars]] and [[Vindicators]] patrol the inner areas. The capital’s Red Queen is exposed as [[Biara]] in Session 68. Biara is defeated and the genuine queen freed in Session 70. The party clears remaining hostiles near the castle in Session 71; Emily recalls the kingdom being saved. The exact extent of restored administration, fate of individual factions and previously reported second portal remain unresolved. The [[Grand Arbiters]] are an established religious office, not necessarily created by Biara.
 
 ## Notable Locations
 ```dataviewjs
@@ -678,6 +678,10 @@ if (results.length) {
 - **[[Hit the Ground Running]] (Session 68):** Party sees military tension, fear, altered capital guards and infernal armor runes, then exposes [[Biara]].
 
 - **[[Omnomicon Question Session]] (Session 68.5):** [[Omnomicon]] reports the pre-existing [[Grand Arbiters]], the leadership change’s effect on faith, and transformative armor runes.
+
+- **[[What Goes Up, Must Come Down]] (Session 70):** Queen Isabel promises full imperial support, says loyal followers remain and that she can retake her kingdom.
+
+- **[[Telephone with Emily (Missed Session)]] (Session 71):** Remaining hostile forces near the castle defeated; Emily’s May 12 account recalls that the kingdom had been saved. Full political implementation is not established.
 
 ## Additional Details
 

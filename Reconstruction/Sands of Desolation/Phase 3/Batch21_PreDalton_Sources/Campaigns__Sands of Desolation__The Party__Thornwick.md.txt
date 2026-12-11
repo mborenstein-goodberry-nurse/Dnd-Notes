@@ -1,0 +1,388 @@
+---
+type: Creature
+subtype: PC
+date: 03-29-2026
+campaign: Sands of Desolation
+world: Astodan
+summary: Exiled fairy king seeking his son; he attributes his ruined kingdom and skull curse to Baba Eris Whitewood.
+status: Active
+aliases:
+- Thornwick Nightshade
+tags: []
+attitude: Helpful
+alignment: Chaotic Good
+statusAsOf: '[[Rest in Embers]]'
+player: Dalton
+race: '[[Fairy]]'
+class: '[[Fighter]]'
+subclass: null
+level: 16
+startingLevel: 9
+home: '[[Feywild]]'
+location: '[[Shadowfell (Astodan)]]'
+affiliations: []
+relations:
+- person: '[[Baba Eris Whitewood]]'
+  type: Enemy; Thornwick attributes his exile and skull curse to her
+  certainty: Confirmed
+- person: '[[Gork]]'
+  type: Has sidekick
+  certainty: Confirmed (December 4–5 clarification)
+image: '[[z_Assets/Sands of Desolation/Thornwick.jpg]]'
+party: Shadowfell
+---
+# Thornwick
+
+> [!fas-infobox] ✧ Party Member Overview
+> ![[z_Assets/Sands of Desolation/Thornwick.jpg|240]]
+>
+> **Player:** `VIEW[{player}]`
+>
+> **Race:** `=this.race`
+>
+> **Class:** `$= (() => { function formatPartyClass(character) { const list = value => value == null ? [] : (Array.isArray(value) || dv.isArray(value)) ? Array.from(value) : [value]; const text = value => value == null ? "" : typeof value.markdown === "function" ? value.markdown() : String(value).trim(); const present = value => { const s = text(value); return s !== "" && s.toLowerCase() !== "null"; }; const knownSubclass = value => present(value) && text(value).toLowerCase() !== "unknown"; const classes = list(character.class); const subclasses = list(character.subclass); const classText = classes.filter(present).map(text).join("; "); const subclassText = subclasses.filter(knownSubclass).map(text).join("; "); if (!classText) return subclassText ? "Subclass: " + subclassText : "-"; if (!subclassText) return classText; if (classes.length === subclasses.length && classes.every(present)) { return classes.map((value, i) => text(value) + (knownSubclass(subclasses[i]) ? " (" + text(subclasses[i]) + ")" : "")).join("; "); } return classText + " (Subclasses: " + subclassText + ")"; } return formatPartyClass(dv.current()); })()`
+>
+> **Level:** `VIEW[{level}]`
+>
+> **Party:** `=this.party`
+>
+> **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
+>
+> **Home:** `=this.home`
+>
+> **Last Known Location:** `=this.location`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
+
+## Description
+
+Thornwick Nightshade is a **fairy and exiled king** whose face bears a **skull fused to it by a curse**. His family's signet ring is a personal reminder of his lost kingdom and son. His earlier artifact axe was displaced by a Deck of Many Things draw; he later received the [[Fairy Avenger]] from an efreeti's wish. The earlier axe's whereabouts and the new weapon's exact properties remain unknown. He wears a ring around his neck associated with an open-ended efreeti pact; the terms and the source of his dark aura remain unresolved.
+
+## Background & History
+
+Thornwick says [[Baba Eris Whitewood]] ruined his kingdom, exiled him from the Fey realm, and attached the skull to his face. Her defeat did not resolve his curse. Recovering his signet ring restored memories of his family, including a missing son. [[Diane]] once scryed on his son in an unidentified castle near a winged undead being. Later apparent sightings or sensed presences have not reunited them. During the planar merger he sensed a tether to his son deep in the Shadowfell and subsequently believes he senses him chained within a keep in the distant city. This identification is not independently verified. He was rescued from [[The Pit]] by [[Ozzy]] and [[Damien Castellanos]]; his assistant [[Gork]]'s soul was later exchanged for Ozzy's return.
+
+## Personality & Motivations
+
+**Finding and protecting his son** is Thornwick's clearest ongoing goal. He is direct, physically forceful and willing to take substantial risks. He grieved the loss of Gork and expressed an obligation to Ozzy for his rescue. He seeks additional power to confront the Fox and Skeletor and rescue his son, including accepting an open-ended pact with an efreeti whose price is unknown. No concrete plan to reclaim his throne or restore his kingdom has been established.
+
+## Relationships & Affiliations
+```dataviewjs
+const current = dv.current();
+const affiliations = current.affiliations ?? [];
+
+if (affiliations.length) {
+    dv.table(
+        ["Organization", "Status", "Certainty", "Role"],
+        affiliations.map(a => [
+            a.organization ?? "-",
+            a.status ?? "Unknown",
+            a.certainty ?? "Unknown",
+            a.role || "-"
+        ])
+    );
+}
+```
+```dataviewjs
+const current = dv.current();
+const relations = current.relations ?? [];
+
+if (relations.length) {
+    dv.header(3, "Known Personal Relationships");
+
+    dv.table(
+        ["Person", "Relationship", "Certainty"],
+        relations.map(r => [
+            r.person ?? "-",
+            r.type ?? "Unknown",
+            r.certainty ?? "Unknown"
+        ])
+    );
+}
+```
+```dataviewjs
+const current = dv.current();
+
+const worldPeople = dv.pages(`"Worlds/${current.world}/People"`);
+
+const partyMembers = dv.pages('"Campaigns"')
+    .where(p =>
+        p.type === "Creature" &&
+        p.subtype === "PC" &&
+        p.world === current.world
+    );
+
+const people = [...worldPeople, ...partyMembers]
+    .filter(p =>
+        p.type === "Creature" &&
+        ["NPC", "PC"].includes(p.subtype) &&
+        p.file.path !== current.file.path
+    );
+
+const incoming = [];
+
+for (const person of people) {
+    for (const relation of person.relations ?? []) {
+        const target = relation.person;
+        if (!target) continue;
+
+        const matches =
+            target.path === current.file.path ||
+            String(target) === current.file.name ||
+            String(target) === `[[${current.file.name}]]`;
+
+        if (matches) {
+            incoming.push({
+                person: person.file.link,
+                type: relation.type ?? "Unknown",
+                certainty: relation.certainty ?? "Unknown"
+            });
+        }
+    }
+}
+
+if (incoming.length) {
+    incoming.sort((a, b) =>
+        a.person.path.localeCompare(b.person.path)
+    );
+
+    dv.header(3, "Referenced By");
+
+    dv.table(
+        ["Person", "Their Relationship", "Certainty"],
+        incoming.map(r => [
+            r.person,
+            r.type,
+            r.certainty
+        ])
+    );
+}
+```
+```dataviewjs
+const current = dv.current();
+
+// Search quests across campaigns.
+const quests = dv.pages('"Campaigns"')
+    .where(q =>
+        q.type === "Quest" &&
+        String(q.status ?? "").trim().toLowerCase() !== "undiscovered" &&
+        q.world === current.world
+    );
+
+// Normalize arrays, Dataview DataArrays, and single values.
+function toArray(value) {
+    if (value == null) return [];
+    if (Array.isArray(value)) return value;
+    if (typeof value.array === "function") return value.array();
+    return [value];
+}
+
+// Resolve a wikilink or Dataview link to its actual file.
+function resolveFile(value, sourcePath) {
+    if (!value) return null;
+
+    const raw = value.path
+        ? value.path
+        : String(value)
+            .replace(/^!?\[\[|\]\]$/g, "")
+            .split("|")[0];
+
+    return app.metadataCache.getFirstLinkpathDest(
+        raw,
+        sourcePath
+    );
+}
+
+const results = [];
+
+for (const quest of quests) {
+    const roles = [];
+
+    // Check whether this Character is the quest giver.
+    const giver = resolveFile(
+        quest.questGiver,
+        quest.file.path
+    );
+
+    if (giver?.path === current.file.path) {
+        roles.push("Quest Giver");
+    }
+
+    // Check general quest involvement.
+    const involved = toArray(quest.people).some(value => {
+        const file = resolveFile(value, quest.file.path);
+        return file?.path === current.file.path;
+    });
+
+    if (involved && !roles.includes("Quest Giver")) {
+        roles.push("Involved");
+    }
+
+    if (roles.length) {
+        results.push({
+            quest: quest.file.link,
+            campaign: quest.campaign ?? "-",
+            involvement: roles.join(", "),
+            status: quest.status ?? "Unknown"
+        });
+    }
+}
+
+if (results.length) {
+    dv.header(2, "Related Quests");
+
+    results.sort((a, b) =>
+        String(a.campaign).localeCompare(String(b.campaign)) ||
+        a.quest.path.localeCompare(b.quest.path)
+    );
+
+    dv.table(
+        ["Quest", "Campaign", "Involvement", "Status"],
+        results.map(r => [
+            r.quest,
+            r.campaign,
+            r.involvement,
+            r.status
+        ])
+    );
+}
+```
+```dataviewjs
+const current = dv.current();
+
+const matchesLink = (value, target) => {
+    if (!value) return false;
+
+    if (value.path) {
+        const resolved = dv.page(value.path);
+        return resolved?.file.path === target.file.path ||
+               value.path === target.file.path;
+    }
+
+    const name = String(value)
+        .replace(/^\[\[/, "")
+        .replace(/\]\]$/, "")
+        .split("|")[0];
+
+    const resolved = dv.page(name);
+
+    return resolved?.file.path === target.file.path ||
+           name === target.file.name ||
+           name === target.file.path;
+};
+
+const mysteries = dv.pages('"Campaigns"')
+    .where(m =>
+        m.type === "Mystery" &&
+        Array.from(m.people ?? [])
+            .some(person => matchesLink(person, current))
+    )
+    .sort(m => m.file.name, "asc");
+
+if (mysteries.length) {
+    dv.header(2, "Related Mysteries");
+
+    dv.table(
+        ["Mystery", "Campaign", "Status"],
+        mysteries.map(m => [
+            m.file.link,
+            m.campaign ?? "-",
+            m.status ?? "Unknown"
+        ])
+    );
+}
+```
+
+
+## Campaign History & Knowledge
+
+
+
+- **[[Battle for the Bulge]] (Session 5) — Gideon's hemisphere:** In the final stretch of the battle with [[Gideon]], Thornwick succeeded on a **Strength check** and physically tore the mysterious [[The Hemisphere of Gideon|hemisphere]] out of Gideon's chest. This is confirmed by the player's retrospective recollection and the historical journal; the battle's final moments were not recorded.
+- **[[A Second Session has Hit the Towers]] (Session 6) — Fox token and Arthur's confidence:** During a watch at the cave, Thornwick noticed an imprint resembling the iron token previously brought by [[The Fox]]. He found the shape familiar from his past, but could not place it; it stirred a feeling of **sorrow**. In a separate private conversation, [[Arthur Morgan|Arthur]] told Thornwick that his outward appearance was a disguise adopted in response to prejudice and mistreatment. Arthur's actual appearance was not disclosed in the recording. Neither confidence was established as general party knowledge.
+
+> [!warning]- ✧ Reconstruction provenance (OOC)
+> The token's connection to Thornwick's past has **not** been explained. Do not infer an established alliance or enmity between Thornwick and the Fox. The Gideon check is player-corroborated but missing from audio. Evidence: Session 5 written account, B10 and the approved journals.
+
+- **[[Cave Divers be Like]] (Session 7) — Thornwick's account of Baba Eris:** He told companions that [[Baba Eris Whitewood]], a hag from the Fey realm, destroyed his kingdom, exiled him to the Material Plane, and fused a skull to his face. He woke from a troubling vision of a hag and warned that "she is coming." These are Thornwick's reported experiences and accusations; the hag was not physically encountered during this session.
+- **[[Cave Divers be Like]] (Session 7) — Matching symbol:** When [[Drax]] and [[Thrax]] displayed the banner carried by duergar raiders, Thornwick recognized the emblem as matching the mark on his flesh. The connection suggests [[Baba Eris Whitewood|Baba Eris]] may be involved, but it does **not** establish who commands the raids. See [[Who Is Behind the Duergar Raids|Who Is Behind the Duergar Raids?]].
+- **[[Falatir's Sacrifice]] (Session 9) — Confrontation with Falatir:** Thornwick and [[Falatir]] came close to fighting as suspicions about a concealed coin escalated. A wedding ring was forcibly removed, but the record does not establish whether Falatir's finger was severed. Falatir later departed after his apparent sacrifice.
+
+> [!warning]- ✧ Batch 3 reconstruction provenance (OOC)
+> Thornwick's account identifies Baba Eris as his persecutor, and the duergar banner bears a matching emblem, but the raiders' employer and the mechanics of the curse remain unconfirmed. The hag-associated token discussed in Session 7 is not proven identical to the Fox's iron token or Falatir's later concealed coin.
+
+- **[[Falatir's Sacrifice]] (Session 9):** The subsequent session's opening recap places Thornwick's discovery that he had a **son** and acquisition of an extraordinary axe before Session 10. The source does not fully establish the earlier encounter or the axe's official name.
+- **[[Isabelle 2, Electric Boogaloo]] (Session 10):** Confronted [[Baba Eris Whitewood]] inside a cavern in the [[Grey Mountains]]. The party defeated the hag and a monstrous giant identified for Bestiary purposes as a [[Mouth of Grolantor]].
+- **[[Amorphous Dreams]] (Session 11):** Recovered his family signet ring from the cavern aftermath; it triggered powerful memories of his kingdom and son. A dark figure in a dream appeared consistent with [[The Fox|the Fox]], but its identity was not named to Thornwick. The guild altered his axe to hover at his side.
+- **Personal mystery:** [[Where Is Thornwick's Son|Where is Thornwick's missing son?]] This remains unresolved by the end of Session 12.
+- **[[We Meet the Fox]] (Session 12):** Learned the axe has a curse affecting non-dwarf wielders and changing their stature. [[Diane]] used *[[Greater Restoration]]* to undo the immediate physical transformation. His **separate fused skull-mask curse remained**. A dark visitor taunted him about his kingdom and son and induced him to agree to play an unclear game; no precise binding terms were established. The visitor's identity as [[The Fox|the Fox]] is confirmed only out of character.
+
+- **[[We find Thornwick's Son]] (Session 13):** [[Diane]] successfully scryed upon Thornwick's missing son, tentatively called **Johnwick Nightshade** (spelling unverified), showing him alive in an unknown castle near a winged intelligent undead figure. The figure noticed and destroyed the scrying sensor. Thornwick was relieved yet uneasy. [[The Fox]]'s connection to Thornwick's mask and [[Grayson]]'s coin remains a lead, not proof that the two objects are identical.
+- **[[The Session of Surge]] (Session 15):** While in [[New Phyrexia]], Wild Magic briefly made Thornwick miniature and imposed an ally-contact condition. These were temporary effects; their exact carryover should not be assumed.
+
+- **[[Travel & Lore for Weary]] (Session 19):** Received counsel from [[Narci]] about his missing son, responsibility, and what kind of father he would be.
+- **[[Into the Fiery Butthole]] (Session 20):** Enlarged himself and tried to block [[Arthur Morgan|Arthur]]'s advance during the struggle over the sword.
+- **[[A Mound of Flesh]] (Session 21):** Fought the living mound and attempted to prevent [[Arthur Morgan|Arthur]]'s attacks on companions.
+
+- **[[Away to the Caldera!]]:** Accompanied the party toward [[Cinderfang]] and the [[Luciferian Caldera|Caldera]]. During the handling of the [[The Hemisphere of Gideon|hemisphere]] at the fiendish gate, another companion's stumble nearly pulled him onto its dangerous exposed side.
+- **[[Free of the Sword]]:** Joined the group investigating the lightning-wreathed obelisk and was later reported flying around the [[Luciferian Caldera|Caldera]] while enormously enlarged. The spell or ability involved is not firmly established.
+- **[[A Soul of Light]]:** Rejoined the others at the crater rim and continued toward the descent into the [[Luciferian Caldera|Caldera]].
+
+- **[[To the Infinidungeon!]] (Session 28):** Temporarily steps away from the main company on a sidequest while the others enter the [[Infinite Mausoleum]]. Dalton plays [[Jingles]] during the separation. See [[SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]] for the separately played search for his son through the Wastes. Status: **Away**.
+
+- **[[Death of a Wanderer]] (Session 36):** In a separate scene, [[Evil Noisy Owlbear|Evil Owlbear]] attempts unsuccessfully to turn Thornwick and [[Arthur Morgan|Arthur]] against the party. Main party did not witness this; Thornwick remains Away.
+
+- **[[Duality of Mason]] (Session 37):** Returns to the party with [[Arthur Morgan|Arthur]]; [[Gork]] is identified as his assistant.
+
+- **[[Burn that shit]] (Session 38):** [[Thrax]] temporarily takes his axe, claims to know where his son is and who holds him. The axe returns by an unclear mechanism.
+
+- **[[Highlander Rules]] (Session 40):** Apparently attacks the Greymonts during the ball, goes down and is captured after the party escapes.
+
+- **[[We Invent Consent]] (Session 42):** Capture reported in the notes; Wiley places it at the ball. The later Session 43 journal establishes the rescue date; Missing status applies through Session 42 only.
+
+- **[[We Forget Consent]] (Session 43):** Freed from captivity by [[Ozzy]] and [[Damien Castellanos]] using two Wish spells. His leg restraint was eventually removed. A wild magic surge exchanges Intelligence and Wisdom; duration is unknown.
+
+- **[[The Meetings Keep Dragon On]] (Session 45):** Expresses obligation to Ozzy for the rescue and helps distribute revised pamphlets at the summit.
+
+- **Batch 13 clarification:** Wiley identifies the facility from which Thornwick was rescued in Session 43 as [[The Pit]]; geographical location unknown.
+
+- **[[Zach Dies Again]] (Session 47):** Grieves the exchange of [[Gork]]’s soul for [[Ozzy]]’s return, damages the cart, then redirects his anger toward a building after persuasion. A deck draw (likely Talons) destroys magical possessions including his Bag of Holding; his artifact axe vanishes to an unknown location rather than being destroyed (Wiley confirms the identity). His [[Belt of Giant Strength]] remains because of a prior Wish preventing removal.
+
+- **[[When you mess with the Bean]] (Session 48):** Attendance tentatively recalled; no specific combat action recovered.
+
+- **[[The Whole Burrito]] (Session 49):** Sharpens an axe at [[Renline]]; its relationship to the displaced artifact is unknown.
+
+- **[[Code Names for Gay Sex]] (Session 50):** Charms the Efreeti with his Stone Rune. Three wishes change his son’s heart, transport the party and cart outside Renline, and secure a promised item against the darkness. The request to restore Arthur fails; the reddish note and promised weapon remain unresolved. See [[Reunite Thornwick with His Son]] and [[Where Is Thornwick's Son]]. Player recalls likely absence in Sessions 51–52; location after Renline unconfirmed.
+
+- **[[Let us Battle!]] (Session 53):** Receives the [[Fairy Avenger]] from the Efreeti’s final wish and destroys a siege tower.
+
+- **[[The Battle Rages On]] (Session 54):** Participates in the east-gate initiative.
+
+- **[[Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Kills [[Gideon]], by an undocumented method.
+
+- **[[The Gay Clicker]] (Session 57):** Assigned to the Shadowfell party at the formal split; all characters advance to **level 16**.
+
+- **[[The Gay Clicker]] (Session 57):** Senses a tether to his son deep within the Shadowfell; exact location and condition unknown.
+
+- **[[The Shadows Loom]] (Session 64):** Senses a presence he associates with his son in the city’s keep. Discusses efreeti pact and ring; dark aura detected at the peak.
+
+- **[[Castlevania]] (Session 65):** Describes an open-ended pact with an efreeti for power to rescue his son, no specific price known. Keeps a [[Full Soul Gem]] in his Bag of Holding.
+
+- **[[Rest in Embers]] (Session 67):** Loses speech for **3 long rests** after a History check and subsequent roll; Char has not seen his son. Receives [[Spiked Chain]] and **3 [[Light Bomb|Light Bombs]]**, carried in his Bag of Holding; warned of danger from active Fox-related curses.
+
+## Additional Details
+
+
+**Level history (OOC):** Starting level 9; level 13 at the Session 37 checkpoint; working level 14 in Batch 14 (exact award unverified); level 16 at the Session 57 split. See the progression ledger for chronology.
+
+### Unique Abilities
+
+- **Inability to Undress:** A lasting magical effect from a Wish accidentally granted by Weary’s Wild Magic surge. Clothing reappears, repairs or reasserts itself if he tries to remove or destroy it. See [[SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]].
+
+### Inventory
+
+- [[Spiked Chain]] and **3 [[Light Bomb|Light Bombs]]** (Session 67).
+
+> [!note]- Additional character art
+> **Thornwick on his axe**
+> ![[z_Assets/Sands of Desolation/Thornwick on his Axe.jpg|360]]

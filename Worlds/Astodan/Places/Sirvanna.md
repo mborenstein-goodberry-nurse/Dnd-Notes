@@ -73,6 +73,7 @@ The Sun Religion of Apollo is particularly important in Sun Home; [[Worlds/Astod
 
 *Source: original Google Docs notes, pp. 40 and 46.*
 
+Isabelle’s intended political structure for a reunified realm is a **Syndicalist Republic**. Ben confirms the Helm summit contract survived and all signed including Isabelle; support from Sun Home and the Templars preceded the summit. This is the intended political arrangement, not evidence it has been implemented. *Source: [[2026-12-10 Batch 21 Supplemental Clarifications]].*
 
 ## Notable Locations
 ```dataviewjs

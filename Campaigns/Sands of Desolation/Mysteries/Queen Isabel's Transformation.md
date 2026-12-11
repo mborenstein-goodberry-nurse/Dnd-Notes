@@ -3,10 +3,9 @@ type: Mystery
 date: 12-09-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Partially Answered
-summary: Biara, a greater succubus, impersonated Queen Isabel; Alaric already held office before the leadership change. What
-  happened to the genuine queen, how did the takeover occur, what does the Red Church seek, and how does Alabaster’s imprisonment
-  relate?
+status: Resolved
+summary: Why did Queen Isabel’s behavior change? Biara impersonated her while the genuine queen was imprisoned in
+  a concealed antimagic cage.
 people:
 - '[[Queen Isabel]]'
 - '[[Alaric]]'
@@ -24,7 +23,7 @@ places:
 - '[[Griffin Home]]'
 - '[[Isabel''s Castle]]'
 firstSeen: '[[All the Homies love Garth the Guild Guard]]'
-lastSeen: '[[Omnomicon Question Session]]'
+lastSeen: '[[What Goes Up, Must Come Down]]'
 tags: []
 ---
 # [[Queen Isabel's Transformation]]
@@ -48,6 +47,9 @@ tags: []
 
 - **[[Hit the Ground Running]] (Session 68):** The party exposes [[Biara]], a greater succubus impersonating [[Queen Isabel]], when Jimminey casts Heat Metal. Alaric collapses as eight Vindicators transform. The genuine queen’s fate, Alaric’s awareness, the takeover’s circumstances and Alabaster’s imprisonment remain unexplained.
 - **[[Omnomicon Question Session]] (Session 68.5):** The [[Omnomicon]] reports that [[Alaric]] was already a Grand Arbiter and priest of the empire; the leadership change strengthened his faith’s influence. This answers part of his rise, not the Red Church’s full aims or the original queen’s fate. The impostor’s identity is resolved, but the broader investigation remains Partially Answered. The confrontation is tracked in [[Survive and Defeat Biara]]; alliance efforts in [[Unite the Griffin Empire]].
+
+- **[[Corrupted Castle Calamity]] (Session 69):** Alaric struggles with the revelation and initially does not side decisively with the party.
+- **[[What Goes Up, Must Come Down]] (Session 70):** Biara is defeated; Alaric assists the search. The genuine Isabel is found alive in an antimagic cage behind a magically concealed wall and freed. The primary question is answered. How the takeover was accomplished, the Red Church’s broader aims and Alabaster’s imprisonment remain historical loose ends; no separate adopted investigation established.
 
 ## Discoveries
 

@@ -1,6 +1,6 @@
 # Sands of Desolation - Party Level Progression
 
-**Checkpoint:** Session 59, January 30, 2026 (Batch 17 worldbuilding review).
+**Checkpoint:** Session 71, May 8, 2026 (Batch 21 final review).
 
 This is an out-of-character reconstruction ledger, not a record of in-world knowledge. Numeric character `level` fields are working values for the historical checkpoint, not necessarily verified individual sheet values.
 
@@ -92,3 +92,17 @@ Shadowfell party journals 63–65 use working level **16**; no advancement estab
 ## Batch 20 checkpoint — Sessions 68–68.5 (April 16, 2026)
 
 Shadowfell sessions 66–67 and Material Plane session 68 remain working level **16**; no level award established. S68.5 is a supplemental Omnomicon exchange, not an advancement event. Caspian's individual level remains unverified. Preserve separate party timelines; absence does not establish movement or advancement.
+
+## Batch 21 checkpoint — Session 71 (May 8, 2026)
+
+Material Plane sessions 69–71 retain working level **16**; no new award established. Shadowfell timeline remains at working 16, without new sessions or implied attendance.
+
+| Character | Working level | Treatment |
+|---|---:|---|
+| Jimminey | 16 | Retired in S70 after infernal transformation and banishment; freeze final working level |
+| BearCrest | 16 | Dead in S71; freeze final working level |
+| Wasabi Meowgi | 16 | Introduced in S71; inferred starting level 16 under approved party-level convention |
+| Goose | Unknown | Individual starting/current level not verified; preserve null metadata |
+| Falatir | 11 (historical working) | Ben reports Sorcerer 10 / Warlock 1 / Cleric 2, total 13; timing unresolved. Do not alter historical milestone or starting level 9. |
+
+Retain existing separate party progression and individual uncertainties. See [[SOD_Phase3_Batch21_Final_Closeout]].

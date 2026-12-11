@@ -2,27 +2,36 @@
 type: Quest
 subtype: Fetch
 priority: 2
-questNum: 0
+questNum: 25
 date: 05-01-2026
 campaign: Sands of Desolation
 world: Astodan
 fc-calendar: Sands of Desolation
 fc-date:
-  year: 2025
-  month: 12
-  day: 8
+  year: 0
+  month: 0
+  day: 0
 pixel-banner-flag-color: blue
 fc-category: Quests
-status: Undiscovered
+status: Completed
 reconstructionOriginalStatus: Completed
-summary: '[[Queen Isabel]] needs to be rethroned! After you [[Survive and Defeat Biara]], return Isabel to the throne!'
+summary: The genuine Queen Isabel was located and freed from her concealed antimagic prison in Session 70.
 tags: []
 questGiver: []
-assigned: null
-people: []
-places: []
+assigned: '[[What Goes Up, Must Come Down]]'
+people:
+- '[[Queen Isabel]]'
+- '[[Alaric]]'
+- '[[Diane]]'
+- '[[Phoebe]]'
+- '[[BearCrest]]'
+places:
+- '[[Isabel''s Castle]]'
+- '[[Griffin Empire]]'
 organizations: []
-mysteries: []
+mysteries:
+- '[[Queen Isabel''s Transformation]]'
+party: Material Plane
 ---
 ### [[Return Queen Isabel]]
 
@@ -47,26 +56,23 @@ mysteries: []
 
 #### Overview
 
-
-
-Placeholder
+After [[Survive and Defeat Biara]], the adventurers search for the genuine [[Queen Isabel]], locate her hidden prison, and release her from the antimagic cage.
 
 #### Progression
 
-
-
-- [x] Complete [[Survive and Defeat Biara]]
-- [x] Locate [[Queen Isabel]] 
-- [x] Return her to the throne
+- [x] Defeat Biara
+- [x] Locate the genuine queen
+- [x] Open the concealed prison and release Isabel
+- [x] Restore Isabel to her royal role
 
 #### Developments
 
+- **[[What Goes Up, Must Come Down]] (Session 70):** Alaric lends a necklace; Diane locates Isabel, Phoebe lights the braziers, and the cage key is recovered. Isabel is freed and promises imperial support. Completed.
+- **[[Telephone with Emily (Missed Session)]] (Session 71):** Isabel hosts a feast and briefs Isabelle; this corroborates her resumed royal role.
 
 #### Rewards
 
-
-
-[[Griffin Empire]] alliance
+[[Griffin Empire]] support promised by Queen Isabel; see [[Unite the Griffin Empire]].
 
 #### Related Entities
 ```dataviewjs

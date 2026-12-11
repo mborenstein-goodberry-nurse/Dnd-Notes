@@ -4,8 +4,8 @@ date: 12-09-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Active
-statusAsOf: '[[Hit the Ground Running]]'
+status: Unknown
+statusAsOf: '[[What Goes Up, Must Come Down]]'
 attitude: Hostile
 organizationType: Religious
 parentOrganization: '[[Biara]]'
@@ -13,7 +13,7 @@ relations: []
 headquarters: '[[Griffin Empire]]'
 leader: null
 aliases: []
-summary: Religious movement centered on the Red Queen, exposed as Biara; its exact scope remains unclear.
+summary: Red Queen’s religious movement; its figurehead Biara was defeated, surviving membership and standing unknown.
 image: null
 tags: []
 alignment: Unaligned
@@ -305,7 +305,11 @@ if (quests.length) {
 
 - **[[Omnomicon Question Session]] (Session 68.5):** [[Omnomicon]] attributes [[Alaric]]’s greater religious influence to the leadership change.
 
+- **[[What Goes Up, Must Come Down]] (Session 70):** Biara is defeated; Alaric assists in rescuing Queen Isabel. No dissolution, legal status, or collective allegiance change is established.
+
 ## Additional Details
 
 **Metadata scope:** [[Griffin Empire]] is the broad geographic base; no exact headquarters building is confirmed. The parent link records the movement’s allegiance to the Red Queen, exposed as [[Biara]] in [[Hit the Ground Running]]. Its formal legal standing and operational chain of command remain unknown.
+
+The previous hostile orientation describes the encountered movement; its post-defeat organization and attitude remain unverified.
 

@@ -2,7 +2,7 @@
 type: Quest
 subtype: Survival
 priority: 1
-questNum: 53
+questNum: 23
 date: 05-01-2026
 campaign: Sands of Desolation
 world: Astodan
@@ -13,9 +13,9 @@ fc-date:
   day: 0
 pixel-banner-flag-color: blue
 fc-category: Quests
-status: Active
+status: Completed
 reconstructionOriginalStatus: Completed
-summary: Survive the confrontation at Isabel’s Castle and defeat Biara, the greater succubus exposed as Queen Isabel’s impostor.
+summary: Biara was defeated in Isabel’s Castle and her remaining corrupted paladins burned away in Session 70.
 tags: []
 questGiver: []
 assigned: '[[Hit the Ground Running]]'
@@ -60,21 +60,24 @@ party: Material Plane
 
 #### Overview
 
-The party exposes [[Biara]] in [[Isabel's Castle]]. Eight [[Vindicators]] transform into half-devil hybrids and two [[Erinyes]] descend. The session ends before combat resolution; survival and defeating the revealed threat are the immediate objectives.
+The party exposed [[Biara]], a greater succubus impersonating [[Queen Isabel]], and survived the ensuing confrontation at [[Isabel's Castle]]. Veldrin defeated Biara; permanent destruction across all planes is not established.
 
 #### Progression
 
 - [x] Expose the impostor
-- [ ] Survive the confrontation
-- [ ] Defeat Biara
+- [x] Survive the confrontation
+- [x] Defeat Biara
 
 #### Developments
 
 - **[[Hit the Ground Running]] (Session 68):** Biara’s disguise collapses after Jimminey casts Heat Metal. The party faces Biara and her transformed guards. No outcome or casualties established.
 
+- **[[Corrupted Castle Calamity]] (Session 69):** The battle continues; no resolution yet.
+- **[[What Goes Up, Must Come Down]] (Session 70):** Veldrin defeats Biara, her charm ends, the remaining corrupted paladins burn away, and initiative ends. Jimminey is banished following his infernal transformation. Quest Completed.
+
 #### Rewards
 
-Remove the immediate threat posed by Biara; potential progress toward [[Unite the Griffin Empire]]. No reward or restoration of Queen Isabel established.
+The immediate threat is defeated, permitting [[Return Queen Isabel]] and progress toward [[Unite the Griffin Empire]]. No separate external reward established.
 
 #### Related Entities
 ```dataviewjs

@@ -301,6 +301,8 @@ if (quests.length) {
 
 - **[[Omnomicon Question Session]] (Session 68.5):** Build faith, commune with angels, or bolster troops. The book associates [[Alaric]] with the latter role. Exact reporting hierarchy, leader and specific headquarters are not established.
 
+- **[[What Goes Up, Must Come Down]] (Session 70):** Alaric assists in finding the queen after Biara’s defeat. The other officeholders and institutional consequences are unknown.
+
 ## Additional Details
 
 **Metadata scope:** [[Griffin Empire]] is the broad geographic base; no exact headquarters building is confirmed. The parent link records the established religious office’s affiliation with the [[Griffin Empire]] as a state, not a confirmed direct reporting chain or membership in the [[Red Church]].

@@ -5,11 +5,11 @@ world: Astodan
 tags: []
 status: Active
 attitude: Mixed
-summary: Capital of the Griffin Empire; seat of the Red Queen’s exposed impersonation.
+summary: Capital of the Griffin Empire; Biara defeated, genuine Queen Isabel rescued, remaining hostiles near castle cleared.
 campaigns:
 - Sands of Desolation
 locationType: City
-statusAsOf: '[[Hit the Ground Running]]'
+statusAsOf: '[[Telephone with Emily (Missed Session)]]'
 parentLocation: '[[Griffin Empire]]'
 map: null
 location: null
@@ -66,6 +66,8 @@ image: null
 ## Description
 
 Capital of the [[Griffin Empire]], containing a mages’ spire and [[Isabel's Castle]]. Known phonetically as Capitolium in the sector terminology, spelling unconfirmed. The streets bear red banners and red-robed scribes preach the queen’s gospel. Armored manticores guard the gates and perches in place of the expected griffins; hallucinating travelers perceive them as griffins. [[Isabelle]] detects fear even among the guards. [[Sir Alabaster]] is reportedly imprisoned by [[Alaric]]. The ruling impostor [[Biara]] is revealed in the castle.
+
+The genuine queen returns in Session 70. In Session 71, the party clears manticores and death knights near the castle; Evil Noisy Owlbear later kills BearCrest at an unnamed alchemist’s establishment. The wizard’s tower is visited by Hisirdoux. No complete political or security settlement is established.
 
 ## Notable Locations
 ```dataviewjs
@@ -672,6 +674,10 @@ if (results.length) {
 - **[[Diamonds are a Girl's Best Friend]] (Session 59):** [[Zonk]] identifies [[Sir Alabaster]] as a priest and personal aide to [[Queen Isabel]] here; reportedly imprisoned by [[Alaric]].
 
 - **[[Hit the Ground Running]] (Session 68):** Party enters under a blood-red moon and observes altered guards, concealed infernal runes and widespread fear. Not all inhabitants are hostile.
+
+- **[[What Goes Up, Must Come Down]] (Session 70):** Biara defeated in the castle; Queen Isabel rescued.
+
+- **[[Telephone with Emily (Missed Session)]] (Session 71):** Street battle clears remaining hostile forces near the castle; feast and investigations follow.
 
 ## Additional Details
 

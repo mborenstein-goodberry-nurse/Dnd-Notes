@@ -1,0 +1,452 @@
+---
+type: Creature
+subtype: PC
+date: 04-09-2026
+campaign: Sands of Desolation
+world: Astodan
+player: Mason
+race: '[[Human]]'
+class:
+- '[[Cleric]]'
+- '[[Druid]]'
+subclass:
+- '[[Life Domain]]'
+- '[[Circle of Stars]]'
+level: 16
+startingLevel: 9
+status: Active
+statusAsOf: '[[Hit the Ground Running]]'
+home: '[[Helm]]'
+location: '[[Isabel''s Castle]]'
+affiliations: []
+relations:
+- person: '[[Weary]]'
+  type: Husband
+  certainty: Confirmed
+- person: '[[Gavin Aceso]]'
+  type: Adoptive father
+  certainty: Confirmed
+- person: '[[Auriel Tabbris]]'
+  type: Biological mother
+  certainty: Confirmed
+- person: '[[Joseph Caldwell]]'
+  type: Biological father
+  certainty: Confirmed
+aliases:
+- Diane Aceso Quest
+- Diane Quest
+summary: Devotee of Apollo and Life Domain cleric with two Circle of Stars druid levels; Weary's wife and traveling companion.
+image: '[[z_Assets/Sands of Desolation/Diane Quest.png]]'
+tags: []
+party: Material Plane
+---
+# Diane
+
+> [!fas-infobox] ✧ Party Member Overview
+> ![[z_Assets/Sands of Desolation/Diane Quest.png|240]]
+>
+> **Player:** `VIEW[{player}]`
+>
+> **Race:** `=this.race`
+>
+> **Class:** `$= (() => { function formatPartyClass(character) { const list = value => value == null ? [] : (Array.isArray(value) || dv.isArray(value)) ? Array.from(value) : [value]; const text = value => value == null ? "" : typeof value.markdown === "function" ? value.markdown() : String(value).trim(); const present = value => { const s = text(value); return s !== "" && s.toLowerCase() !== "null"; }; const knownSubclass = value => present(value) && text(value).toLowerCase() !== "unknown"; const classes = list(character.class); const subclasses = list(character.subclass); const classText = classes.filter(present).map(text).join("; "); const subclassText = subclasses.filter(knownSubclass).map(text).join("; "); if (!classText) return subclassText ? "Subclass: " + subclassText : "-"; if (!subclassText) return classText; if (classes.length === subclasses.length && classes.every(present)) { return classes.map((value, i) => text(value) + (knownSubclass(subclasses[i]) ? " (" + text(subclasses[i]) + ")" : "")).join("; "); } return classText + " (Subclasses: " + subclassText + ")"; } return formatPartyClass(dv.current()); })()`
+>
+> **Level:** `VIEW[{level}]`
+>
+> **Party:** `=this.party`
+>
+> **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
+>
+> **Home:** `=this.home`
+>
+> **Last Known Location:** `=this.location`
+
+## Description
+
+**Level history (OOC):** Starting level 9 (Session 0–1); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Original character plan establishes level 9. Working level 14 at Batch 14 (exact award session unverified).
+
+At the start of Sands of Desolation, Diane was a **level 9 character (Life cleric 7 / Stars druid 2)**, according to the original character plan.
+
+Diane Aceso Quest was raised in [[Sun Home]], a sub-kingdom of [[Sirvanna]] whose Sun Religion venerates Apollo. She is a Life Domain cleric with two levels in Circle of Stars druid. Her druid training includes *Goodberry*, which she combines with her cleric abilities.
+
+
+## Appearance & Personal Details
+
+The original illustrated character reference (undated within the recovered document) depicts Diane with **blonde hair and blue eyes**, with burn scars on her **neck, shoulder, and hip**. Her battle-worn armor mixes leather and iron with red, orange, and gold Apollo imagery; she wears a linear sun holy symbol, carries a mace, and bears a shield marked with a sun and an eye. These are design descriptions from the historic notes, not proof that every detail was already present in Session 1.
+
+Her recorded hobbies include historical/non-fiction reading, board games, puzzles, journaling with sketches, gardening, and knot-tying. Expressions she uses include *By the Sun* and *May the sun light your way*.
+
+*Source: original Google Docs information sheets, pp. 5–6.*
+
+## Background & History
+
+Diane's original notes list **[[Helm|Meridian]]** as her hometown. They place Meridian in [[Sirvanna]], but do not establish whether the dragon-damaged village is Meridian itself.
+
+Diane was adopted at a young age by [[Gavin Aceso]] and grew up relatively sheltered. She aspired to serve as a cleric, strengthened by her connection to the sun and Apollo.
+
+A dragon attacked her village, burning large parts of it and severely burning Diane. The attack left visible scars and profound trauma. The dragon's identity and the details of the attack are not established in this pre-campaign account.
+
+Before the original Astodan-series campaign, Diane met [[Weary]] at a tavern. They began traveling together, bringing her into a wider world she had previously experienced only in limited ways.
+
+
+## Personality & Motivations
+
+Diane begins this history with a sheltered perspective and fear rooted in her experience of the dragon attack. Her faith and desire to heal are important to her identity. The old character description portrays her as kindly and straight-laced, with a comforting bedside manner, an unease around fire, and a sense of humor brought out by Weary. These are undated design notes, not a claim about her character growth in Session 1. Her relationship with Weary develops from companionship into a mutual commitment to protect each other. Do not assume her later confidence, beliefs, or healing from trauma were already established at the start of the campaign.
+
+She advocates caution before approaching the Red Queen, attempts to contact [[Queen Isabel]] through [[Sending]], and assesses her companions’ illness and the horses’ distress.
+
+## Relationships & Affiliations
+```dataviewjs
+const current = dv.current();
+const affiliations = current.affiliations ?? [];
+
+if (affiliations.length) {
+    dv.table(
+        ["Organization", "Status", "Certainty", "Role"],
+        affiliations.map(a => [
+            a.organization ?? "-",
+            a.status ?? "Unknown",
+            a.certainty ?? "Unknown",
+            a.role || "-"
+        ])
+    );
+}
+```
+```dataviewjs
+const current = dv.current();
+const relations = current.relations ?? [];
+
+if (relations.length) {
+    dv.header(3, "Known Personal Relationships");
+
+    dv.table(
+        ["Person", "Relationship", "Certainty"],
+        relations.map(r => [
+            r.person ?? "-",
+            r.type ?? "Unknown",
+            r.certainty ?? "Unknown"
+        ])
+    );
+}
+```
+```dataviewjs
+const current = dv.current();
+
+const worldPeople = dv.pages(`"Worlds/${current.world}/People"`);
+
+const partyMembers = dv.pages('"Campaigns"')
+    .where(p =>
+        p.type === "Creature" &&
+        p.subtype === "PC" &&
+        p.world === current.world
+    );
+
+const people = [...worldPeople, ...partyMembers]
+    .filter(p =>
+        p.type === "Creature" &&
+        ["NPC", "PC"].includes(p.subtype) &&
+        p.file.path !== current.file.path
+    );
+
+const incoming = [];
+
+for (const person of people) {
+    for (const relation of person.relations ?? []) {
+        const target = relation.person;
+        if (!target) continue;
+
+        const matches =
+            target.path === current.file.path ||
+            String(target) === current.file.name ||
+            String(target) === `[[${current.file.name}]]`;
+
+        if (matches) {
+            incoming.push({
+                person: person.file.link,
+                type: relation.type ?? "Unknown",
+                certainty: relation.certainty ?? "Unknown"
+            });
+        }
+    }
+}
+
+if (incoming.length) {
+    incoming.sort((a, b) =>
+        a.person.path.localeCompare(b.person.path)
+    );
+
+    dv.header(3, "Referenced By");
+
+    dv.table(
+        ["Person", "Their Relationship", "Certainty"],
+        incoming.map(r => [
+            r.person,
+            r.type,
+            r.certainty
+        ])
+    );
+}
+```
+```dataviewjs
+const current = dv.current();
+
+// Search quests across campaigns.
+const quests = dv.pages('"Campaigns"')
+    .where(q =>
+        q.type === "Quest" &&
+        String(q.status ?? "").trim().toLowerCase() !== "undiscovered" &&
+        q.world === current.world
+    );
+
+// Normalize arrays, Dataview DataArrays, and single values.
+function toArray(value) {
+    if (value == null) return [];
+    if (Array.isArray(value)) return value;
+    if (typeof value.array === "function") return value.array();
+    return [value];
+}
+
+// Resolve a wikilink or Dataview link to its actual file.
+function resolveFile(value, sourcePath) {
+    if (!value) return null;
+
+    const raw = value.path
+        ? value.path
+        : String(value)
+            .replace(/^!?\[\[|\]\]$/g, "")
+            .split("|")[0];
+
+    return app.metadataCache.getFirstLinkpathDest(
+        raw,
+        sourcePath
+    );
+}
+
+const results = [];
+
+for (const quest of quests) {
+    const roles = [];
+
+    // Check whether this Character is the quest giver.
+    const giver = resolveFile(
+        quest.questGiver,
+        quest.file.path
+    );
+
+    if (giver?.path === current.file.path) {
+        roles.push("Quest Giver");
+    }
+
+    // Check general quest involvement.
+    const involved = toArray(quest.people).some(value => {
+        const file = resolveFile(value, quest.file.path);
+        return file?.path === current.file.path;
+    });
+
+    if (involved && !roles.includes("Quest Giver")) {
+        roles.push("Involved");
+    }
+
+    if (roles.length) {
+        results.push({
+            quest: quest.file.link,
+            campaign: quest.campaign ?? "-",
+            involvement: roles.join(", "),
+            status: quest.status ?? "Unknown"
+        });
+    }
+}
+
+if (results.length) {
+    dv.header(2, "Related Quests");
+
+    results.sort((a, b) =>
+        String(a.campaign).localeCompare(String(b.campaign)) ||
+        a.quest.path.localeCompare(b.quest.path)
+    );
+
+    dv.table(
+        ["Quest", "Campaign", "Involvement", "Status"],
+        results.map(r => [
+            r.quest,
+            r.campaign,
+            r.involvement,
+            r.status
+        ])
+    );
+}
+```
+```dataviewjs
+const current = dv.current();
+
+const matchesLink = (value, target) => {
+    if (!value) return false;
+
+    if (value.path) {
+        const resolved = dv.page(value.path);
+        return resolved?.file.path === target.file.path ||
+               value.path === target.file.path;
+    }
+
+    const name = String(value)
+        .replace(/^\[\[/, "")
+        .replace(/\]\]$/, "")
+        .split("|")[0];
+
+    const resolved = dv.page(name);
+
+    return resolved?.file.path === target.file.path ||
+           name === target.file.name ||
+           name === target.file.path;
+};
+
+const mysteries = dv.pages('"Campaigns"')
+    .where(m =>
+        m.type === "Mystery" &&
+        Array.from(m.people ?? [])
+            .some(person => matchesLink(person, current))
+    )
+    .sort(m => m.file.name, "asc");
+
+if (mysteries.length) {
+    dv.header(2, "Related Mysteries");
+
+    dv.table(
+        ["Mystery", "Campaign", "Status"],
+        mysteries.map(m => [
+            m.file.link,
+            m.campaign ?? "-",
+            m.status ?? "Unknown"
+        ])
+    );
+}
+```
+
+
+## Campaign History & Knowledge
+
+
+
+
+
+
+### Before the first campaign
+
+Raised in [[Sun Home]] by her adoptive father [[Gavin Aceso]], Diane trained as a cleric of Apollo. A devastating dragon attack scarred her physically and emotionally. She eventually met [[Weary]] in a tavern and traveled with him.
+
+### First Astodan-series campaign
+
+Diane and Weary were among those sent into [[Resurgence|the Resurgence]] to stop another demon-summoning ritual. Weary carried a sword containing the malicious entity [[Havoc]], but its influence was kept from Diane by Havoc itself; whether Diane later learned the full truth is not established by this account. At the confrontation with [[Warrick]], the ritual instead produced massive necrotic spires across the world.
+
+### Between campaigns — roughly one year
+
+Diane and Weary remained together, married, and spent time in [[Sun Home]]. Their traveling home, the [[Aceso Aid]] caravan, may have been given to them after their marriage; the timing is the player's tentative recollection (2026-11-05), not a dated event. They traveled to [[Tangambalanga]] when correspondence from Weary's parents abruptly stopped. Finding his family missing, they searched unsuccessfully before being summoned to [[Isabel's Castle]]. The disappearance was **unresolved when Sands of Desolation began**.
+
+See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for the shared chronology. History comes from the player's retrospective account (2026-11-05), enriched by the original Google Docs information sheets (especially pp. 5–6, 38, 43, 46). Since the recovered document was maintained during later sessions, not every undated design detail can be placed precisely before Session 1.
+
+- **[[We Give a Celestial a Piss Kink]] (Session 4) — Tower approach:** Diane restrained [[Weary]] when he tried to join the antics at the concealed [[Radiant Idol]] pedestal. She interpreted a Celestial inscription suggesting the prisoner was bound until someone desired its worth.
+- **[[Battle for the Bulge]] (Session 5) — The eye:** In the middle tower, Diane alone saw a **moving golden eye** following the group along the ceiling. Other companions could not perceive it. She also felt an overwhelming, frightening presence toward the central tower; she eventually continued after a companion helped calm her. The eye disappeared near Gideon's chamber. Its relationship to [[Gideon]] remains an [[The Golden Eye of Icarus|open mystery]], not a confirmed identification.
+- **[[A Second Session has Hit the Towers]] (Session 6) — Escape and the road:** [[Weary]] teleported Diane across a broken bridge, and later twinned *[[Polymorph]]* transformed them both into giant owls to rescue falling companions. Diane suggested heading toward the [[Dwarven Forge]] to seek [[Drax]] before attempting the [[Luciferian Caldera]]. She told the group about the earlier rose-masked woman's encounter, without confirming the woman's identity.
+- **Session 6 — Private vision:** During the cave watch, Diane experienced a terrifying vision of her childhood village burning, including her mother's death and her father's rescue of her. [[Weary]] comforted her afterward. Diane later prayed to Apollo and felt reassured. This is a revisiting of her past, **not evidence of another present-day attack**.
+
+> [!warning]- ✧ Reconstruction provenance (OOC)
+> The golden eye's controller is not identified in the recordings. Diane's traumatic memory is her individual experience; do not assume the party witnessed it or that the vision resolves ambiguities in the older pre-campaign biographies. Evidence: B07–B10 and the approved Sessions 4–6 journals.
+
+- **[[Amorphous Dreams]] (Session 11):** Dreamed of the rose-masked woman, later named **[[Pleasure]]** to Diane by [[Thrax]]. In a separate private conversation, Thrax helped Diane recover a childhood memory of a **red-and-black, two-headed dragon** destroying her home. [[Gavin Aceso]], her adoptive father, carried her from the danger. The dragon's identity and the original cause of her memory seal remain unverified. Neither this private encounter nor the identification of Pleasure automatically becomes party-wide knowledge.
+- **[[We Meet the Fox]] (Session 12):** During a later camp watch, Diane broke [[Weary]]'s enchantment using *[[Dispel Magic]]* and suffered her own frightening dragon-related vision. She expressed doubts about the memories recovered with [[Thrax]]. In a private conversation [[Arthur Morgan|Arthur]] revealed to Diane and Weary that he and [[Damien Castellanos|Damien]] were distinct consciousnesses sharing one body. Do not generalize this secret to the whole party.
+
+- **[[We find Thornwick's Son]] (Session 13):** Her second *[[Scrying]]* attempt revealed [[Thornwick]]'s son alive in an unidentified castle, in the company of an intelligent winged undead. The undead detected and destroyed the scrying sensor. After entering [[The Wastes|the Wastes]], Diane struggled to channel stronger divine magic but could still cast [[Goodberry]]. She recognized the augmented undead as similar to enemies encountered with [[Weary]] on the approach to [[Resurgence|the Resurgence]] in an earlier campaign (retrospective recollection).
+- **[[The Session of Surge]] (Session 15):** Helped keep [[Weary]] alive when a Wild Magic surge gave him gills and prevented him from breathing air. She cast [[Cure Wounds]] during the emergency in [[New Phyrexia]].
+
+- **[[A Deal Broken]] — First message in New Phyrexia:** As Diane and the party left [[Graves Hellborne|Graves]]’s meeting room, [[Pleasure]] approached to meet him and **Pleasure personally slipped a physical note into Diane’s pocket** (player-confirmed clarification). It referred to her home, [[Sun Home]], and suggested a future encounter. Diane alone could read its contents; it appeared blank to [[Noisy Owlbear]]. Pleasure is the known **deliverer**, but whether she authored the note remains unconfirmed.
+- **[[A Deal Broken]] — Second message at the Foo Fighter boundary:** Diane received a **direct, Sending-like warning** not to trespass as the storm failed to cross into Foo Fighter territory. The warning was distinct from the physical note; its sender and actual spell remain unknown in-character.
+- **[[Session of Nat 20s]]:** Traveled into Foo Fighter territory and encountered the aftermath of the Outskirts settlement massacre; the attacker’s identity was not established by the party.
+
+> [!warning]- ✧ Player-only lead about the boundary warning
+> The player recalls OOC DM hints naming **Skeletor**, his older dragon-like brother **Anuberath**, and younger brother **Asriel** as major antagonistic figures. The player **believes Anuberath may have delivered the boundary warning**. This is not a confirmed sender identification and was not known to Diane in-character. The hints do not connect either brother to Pleasure’s separately delivered physical note.
+
+- **[[Travel & Lore for Weary]] (Session 19):** Stayed outside [[Narci]]'s grove with [[Weary]] and [[Warrick]] during the brothers' uneasy reunion.
+- **[[Into the Fiery Butthole]] (Session 20):** Was among those drawn toward [[Havoc's Sword]] in the [[Luciferian Caldera|Caldera]]. [[Weary]] used *[[Hold Person]]* on her in the escalating conflict.
+- **[[A Mound of Flesh]] (Session 21):** Healed [[Weary]] and [[Grayson]] after the mound was destroyed. The extent of any lingering sword influence is not documented.
+
+- **[[Away to the Caldera!]]:** After the interrupted rest in [[Cinderfang]]'s former lair, continued with the group through the [[Luciferian Caldera|Caldera]]. She was deeply distressed during the confrontation with the dragon.
+- **[[Free of the Sword]]:** Remained with [[Weary]] and [[Jonks]] while another group investigated the obelisk.
+- **[[A Soul of Light]]:** Rejoined the others and questioned [[Worlds/Astodan/People/Luz|Luz]] about her memories, family and safety. Considered *[[Speak with Dead]]*, but the magic did not apply to a non-corpse. Her religious insight was notably strong, without a definite recorded revelation.
+
+- **[[Infinidungeon Explorers]] (Session 29):** Held back during the [[Dracohydra]] fight; the notes’ “D-word” reference is ambiguous.
+- **[[A Rest Before Battle]] (Session 32):** Prayed to Apollo for strength. Experienced flashes of childhood and a vision of her village burning while pushing past [[Modify Memory]]; exact recovery and completeness are unknown. See [[Diane’s Altered Memories]].
+
+- **[[A Whole Thang]] (Session 34):** Travels with the party into [[Sirvanna|Sirvana proper]].
+
+- **[[Into Sirvana]] (Session 35):** Meets [[Ozzy]] in the outer cities.
+
+- **[[Death of a Wanderer]] (Session 36):** Attempts unsuccessfully to revive [[Noisy Owlbear|Owlbear]] (likely [[Revivify]]), casts [[Speak with Dead]] on him and learns [[Isabelle]] is the key to the [[The Spirit Walk|Spirit Walk]]; researches Isabelle and [[House Belladonna]] in a library. Accompanies [[Thrax]] to the [[Mechanical Wonders]] guild hall.
+
+- **[[Burn that shit]] (Session 38):** Recognizes [[Thrax]]’s roar as the one she heard when her home burned; she tentatively recalls realizing his responsibility. Disclosure and definitive proof remain unknown.
+
+- **[[Highlander Rules]] (Session 40):** A priest requests help finding a missing token or amulet. [[Locate Object]] reveals [[Ozzy]] took it. Following a confrontation involving her dragon trauma, Diane summons the guards.
+
+- **[[We Invent Consent]] (Session 42):** Present by established joint-player attendance convention; the company seeks allies in Goldsmare.
+
+- **Session 40 supplemental clarification:** Escapes the ball combat with Weary; the pair evacuate Arthur’s shared-body companions using Dimension Door. They later learn Evil Owlbear attempted to turn Thornwick and Damien against them; the attempt fails.
+
+- **[[We Forget Consent]] (Session 43):** Contacts Gavin; discussion of a stolen pendant raises an uncertain connection to her mother.
+
+- **[[Touching Kona's Wood]] (Session 44):** Learns Auriel Tabbris is her biological mother and reaches [[Helm]].
+
+- **[[The Meetings Keep Dragon On]] (Session 45):** Gavin acknowledges sealing traumatic memories with Modify Memory and restores them. She remembers Auriel, a Solar, carving a pendant and dying while defending her against a corrupted twin-headed dragon. Gavin recalls her missing biological father’s name began with J. Diane gains immunity to being frightened by dragons; see [[Diane’s Altered Memories]].
+
+- **[[Perserverance]] (Session 46):** The summit is attacked by the twin-headed dragon; the player believes it is the same creature as the one from her childhood. Individual actions and further family revelations are not recovered.
+
+- **Batch 13 supplemental confirmation:** [[Joseph Caldwell]] is Diane’s biological father; the connection was learned by this historical period, but the precise scene is not recovered. See [[Diane’s Biological Father]]. The pendant, possible marriage and Lunitari’s reasons remain unresolved.
+
+- **[[When you mess with the Bean]] (Session 48):** Returns to active participation at Helm during the Avatar of Death encounter.
+
+- **[[The Whole Burrito]] (Session 49):** Visits [[Drinkie Pad]] with [[Weary]] and [[Wynn|Wynn Vozen]]; meets [[Worlds/Astodan/People/Pong Lenis|Pong Lenis]] and hears of [[Cascade]].
+
+- **[[Code Names for Gay Sex]] (Session 50):** Frees Dawn and Dusk from the burning [[Aceso Aid]], extinguishes the interior, heals companions and confronts [[Jonks]] and [[Thornwick]] about the damage and the wishes.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Pong Lenis|Pong Lenis]] (Session 51):** Locates the horses nearby, helps arrange repairs and examines [[Pink Resin]]; touches the affected wood without an immediate observable effect. Purchases a grounding anchor for **2 GP**.
+
+- **[[Lore Galore]] (Session 52):** Explains her wish to support [[Weary]] in finding his family (see [[Find Weary's Family]]). Helps persuade him to relinquish the cursed coins, recalls the Fox’s earlier interference and asks [[Narci]] about the delivery obligation to [[Queen Isabel]]. Learns the reported history of the engine, greater forces and Fox; witnesses the siege preparations at [[Gaia's Cradle]].
+
+- **[[Let us Battle!]] (Session 53):** Restrains a siege tower with Entangle.
+
+- **[[The Battle Rages On]] (Session 54):** Falls during the northern assault and subsequently returns to her feet.
+
+- **[[Bring Back Bang!]] (Session 55):** Dominated by a Radiant Idol; later casts Heal on [[Weary]]. No lasting condition confirmed.
+
+- **[[Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Present at the final battle under the established player attendance convention; individual actions unknown.
+
+- **[[The Gay Clicker]] (Session 57):** Assigned to the Material Plane party at the formal split; all characters advance to **level 16**.
+
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Travels with the Material Plane party to the Griffin Empire and stops in Bloomsburrow.
+
+- **[[Diamonds are a Girl's Best Friend]] (Session 59):** Participates in the shopping and lore encounters in Crownsburrow.
+
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Receives two customized undead-slaying arrows and apparently the Robe of Useful Items; robe possession independently corroborated in Session 59.
+
+- **[[Diamonds are a Girl's Best Friend]] (Session 59):** Purchases an Abjuration Revival Diamond for **600 gp** (six gems) and Molten Bronze Skin for **250 gp**; receives a refined beholder pint and unidentified blue potion. Breastplate form tentative.
+
+- **[[Collin Fucks Me In-Game]] (Session 62):** Defends the group during Collin’s attack, then consumes her Scroll of [[True Resurrection]] to restore Weary. Their soul-merging condition ends; she remains wary of Jimminey following his possessed attack.
+
+- **[[Hit the Ground Running]] (Session 68):** Travels from Tangambalanga to Griffin Home, resists the red moon’s hallucinations, observes tensions among the guards and witnesses [[Biara]]’s revelation.
+
+- **[[Omnomicon Question Session]] (Session 68.5):** Prompts [[Weary]] to ask the [[Omnomicon]] which kingdoms most need their help; hears reports of Astofen’s receding sea and the Gilded Lands’ emptying necropolis. Exact location unverified.
+
+## Additional Details
+
+> [!warning]- ✧ Out-of-Character Knowledge
+> The pre-campaign history is based on a retrospective player account. Preserve the order in which later-session information becomes known; do not backfill future reveals into Session 1. Do not assume Diane knew about Havoc while Weary was magically prevented from telling her.
+
+> [!note]- Additional character art
+> **Diane and Weary**
+> ![[z_Assets/Sands of Desolation/Diane and Weary.jpg|360]]
+
+### Inventory
+
+- **Robe of Useful Items** (confirmed S59); ten additional patches remain attached: two rowboats, silver coffer, iron door, two bags of 100 gp, random spell scroll, window, pit, portable ram. Gem patch spent; three diamonds and one other gem remain.
+- [[Abjuration Revival Diamond]] and [[Molten Bronze Skin]] (breastplate tentative).
+- **One pint** of [[Beholder Piss]] and [[Zorth's Unidentified Blue Potion]].
+
+- Scroll of [[True Resurrection]] — consumed restoring [[Weary]] in Session 62; no longer available.

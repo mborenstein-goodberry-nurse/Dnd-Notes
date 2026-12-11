@@ -139,7 +139,7 @@ The battle pauses at the end of its first round, with Biara still alive and the 
 ## ✧ Questions & Mysteries
 
 - [[Queen Isabel's Transformation]]: Where is the genuine Queen Isabel, and what has happened to her?
-- What will Jimminey become if the infernal transformation runs its course, and can the contract be undone?
+- [[Jimminey's Infernal Contract]]: What will Jimminey become, and can the contract be undone?
 - What are the limits of the connection between Weary and his duplicate?
 - Will Alaric ultimately turn against Biara or defend her?
 

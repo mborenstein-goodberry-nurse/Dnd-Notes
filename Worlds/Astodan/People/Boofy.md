@@ -6,9 +6,9 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Alive
-statusAsOf: '[[All the Homies love Garth the Guild Guard]]'
+statusAsOf: '[[Telephone with Emily (Missed Session)]]'
 attitude: Helpful
-location: '[[Bloomsburrow]]'
+location: '[[Griffin Home]]'
 home: null
 origin: null
 affiliations: []
@@ -17,7 +17,7 @@ relations:
   type: Companion
   certainty: Confirmed
 aliases: []
-summary: "Veldrin's enlarging moth companion."
+summary: Veldrin's enlarging moth companion.
 portrait: null
 tags: []
 ---
@@ -289,5 +289,11 @@ if (mysteries.length) {
 
 
 - **[[All the Homies love Garth the Guild Guard]] (Session 58):** Found in an abandoned castle and followed Veldrin from his cave. Attempts to heal Diane’s scars and helps her glide down after Reverse Gravity. Familiar/summon mechanics unknown.
+
+- **[[Corrupted Castle Calamity]] (Session 69):** Struck by Biara’s Chainshot alongside Veldrin for **26 fire damage** each.
+
+- **[[What Goes Up, Must Come Down]] (Session 70):** Assists Veldrin’s descent during the fall.
+
+- **[[Telephone with Emily (Missed Session)]] (Session 71):** Flees down the castle stairs; BearCrest and Veldrin follow.
 
 ## Additional Details

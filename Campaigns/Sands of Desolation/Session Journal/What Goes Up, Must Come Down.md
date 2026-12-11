@@ -56,7 +56,7 @@ party: Material Plane
 > >
 > > > [!todo|red no-title no-icon]
 > > > ### Conditions
-> > > - [[Jimminey]]: transformed into an [[Ice Devil]] and banished from the Material Plane.
+> > > - [[Jimminey]]: transformed into an Ice Devil and banished from the Material Plane.
 > > > - [[Weary]]: duplicate destroyed; residual essence absorbed, consequences unknown.
 > > > - [[Weary]]: restoration of missing memories not established.
 >
@@ -102,7 +102,7 @@ Weary and his duplicate attempt [[Banishment]] against enemies, but the targets 
 
 ### Absolute Damnation
 
-[[Jimminey]] reflects upon the agreement he made to save his friends and chooses not to resist his metamorphosis. His petrified body splits as a blue insect-like creature emerges: an [[Ice Devil]] armed with an ice spear. Under the contract's influence, he now seeks to protect Biara. His former player character's adventuring career ends here, although his player controls the transformed creature for the remaining combat.
+[[Jimminey]] reflects upon the agreement he made to save his friends and chooses not to resist his metamorphosis. His petrified body splits as a blue insect-like creature emerges: an Ice Devil armed with an ice spear. Under the contract's influence, he now seeks to protect Biara. His former player character's adventuring career ends here, although his player controls the transformed creature for the remaining combat.
 
 > [!summary|red] Initiative!
 > - [[Veldrin]] (**natural 20**)
@@ -138,7 +138,7 @@ Hisirdoux joins the fight. Goose casts [[Charm Monster]] on a Black Guard and, u
 
 [[Alaric]] weeps in the aftermath of the battle, and the party attempts to comfort him. He believes the genuine [[Queen Isabel]] must still be alive. The adventurers begin [[Return Queen Isabel]].
 
-Alaric lends the party a necklace given to him by the queen. A prayer and **check of 19** reveal a living presence within the castle. [[BearCrest]] detects two additional human scents and the party returns the necklace to Alaric before requesting it again for Diane's search. Meanwhile [[Veldrin]] finds a heart-shaped locket marked with a broken-heart symbol on Biara's remains and gives it to [[Diane]] for later identification.
+Alaric lends the party a necklace given to him by the queen. A prayer and **check of 19** reveal a living presence within the castle. [[BearCrest]] detects two additional human scents and the party returns the necklace to Alaric before requesting it again for Diane's search. Meanwhile [[Veldrin]] finds a [[Broken-Heart Locket|heart-shaped locket marked with a broken-heart symbol]] on Biara's remains and gives it to [[Diane]] for later identification.
 
 Using [[Locate Creature]] and Alaric's necklace, Diane determines that the genuine queen is upstairs, to the left, behind several walls. BearCrest carries Diane and Alaric toward the location while the others follow. During the search, [[Goose]] and Veldrin introduce themselves; Veldrin mentions a vacant place in their group following Jimminey's departure.
 
@@ -148,7 +148,7 @@ The search ends at a seemingly solid wall flanked by two magical, draconic-looki
 
 [[Alaric]] casts [[Guiding Bolt]] at a brazier, causing it to glow blue. [[Phoebe]] ultimately lights both braziers with radiant strikes, and the hidden door opens when both are lit simultaneously.
 
-Inside, the party finds [[Queen Isabel]] confined within an antimagic cage, a familiar painting of Unearthed Arcana, and several chests. Isabel reports that Rose was present and had supplied Biara with manticores. The chests contain the cage key, texts, and a family tree of Isabel Griffin's lineage. The family tree is passed to [[Diane]]; the details of the relationship to Godric Griffith and Unearthed Arcana are not yet securely established. The key is used to release Isabel.
+Inside, the party finds [[Queen Isabel]] confined within an antimagic cage, a familiar [[Painting - Arcana Unleashed|painting probably depicting Arcana Unleashed]], and several chests. Isabel reports that Rose was present and had supplied Biara with manticores. The chests contain the cage key, texts, and a [[Isabel’s Family Tree|family tree of Isabel Griffin’s lineage]]. The family tree is passed to [[Diane]]; the relationship to [[Godric Griffith]] and the grandmother reference are unclear; the organization name is provisionally interpreted as [[Arcana Unleashed]]. The key is used to release Isabel.
 
 **[[Return Queen Isabel]] is completed.**
 
@@ -170,17 +170,17 @@ New quests:
 
 - [[Defeat the Necropolis]]
 - [[Defeat the Hell Pit]]
-- [[Save Astrofen|Save Astofen]]
+- [[Save Astofen]]
 
 The party plans to rest at the castle before confronting the manticores outside. The queen offers to explain what has happened during their absence; that fuller briefing is deferred until the next session. No delivery of the missing hemispheres is established.
 
 ## ✧ Questions & Mysteries
 
-- What became of Jimminey after his banishment, and can his transformation be reversed?
+- [[Jimminey's Infernal Contract]]: What became of Jimminey after his banishment, and can his transformation be reversed?
 - What is the significance of Biara's broken-heart locket?
-- What does Isabel's lineage document reveal about her family and Unearthed Arcana?
+- What does Isabel's lineage document reveal about her family and Arcana Unleashed?
 - What are the consequences of the duplicate's essence merging into Weary?
-- What caused the Hell Pit to open in the Dwarven Forge, and what is happening in Astofen?
+- What caused the Hell Pit to open in the Dwarven Forge? [[The Receding Seas of Astofen]]: Is the reported turmoil related to the receding seas? [[The Emptying Necropolis]]: What is driving the undead outbreak?
 
 > [!note]- Reconstruction provenance (OOC)
-> Canonical Session 70; legacy Session 76. Reconstructed from the original journal and Recording A34 TXT/SRT (03-Nov-2026 23-05-14). Level 16 carried forward. Original journal describes the four banishments as permanent; A34 specifies a 24-hour restriction, not permanent banishment. Garth's recommendation is recorded; a formal promotion is not independently established in A34. Jimminey's departure is not treated as confirmed death. The original Save Astrofen link is retained with a corrected display alias until the quest rename is coordinated. No later session revelations incorporated.
+> Canonical Session 70; legacy Session 76. Reconstructed from the original journal and Recording A34 TXT/SRT (03-Nov-2026 23-05-14). Level 16 carried forward. Original journal describes the four banishments as permanent; A34 specifies a 24-hour restriction, not permanent banishment. Garth's recommendation is recorded; a formal promotion is not independently established in A34. Jimminey's departure is not treated as confirmed death. The legacy Save Astrofen quest title is corrected to Save Astofen in the Batch 21 quest review. No later session revelations incorporated.

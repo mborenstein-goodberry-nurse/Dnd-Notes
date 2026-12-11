@@ -1,8 +1,8 @@
 ---
 type: Quest
-subtype: Lore
-priority: 4
-questNum: 0
+subtype: Other
+priority: 2
+questNum: 27
 date: 05-01-2026
 campaign: Sands of Desolation
 world: Astodan
@@ -13,16 +13,18 @@ fc-date:
   day: 0
 pixel-banner-flag-color: blue
 fc-category: Quests
-status: Undiscovered
+status: Active
 reconstructionOriginalStatus: Active
-summary: Defeat the Hell pit
+summary: Address the hellish pit reported in the Dwarven Forge; second agreed regional objective.
 tags: []
-questGiver: []
-assigned: null
+questGiver: '[[Queen Isabel]]'
+assigned: '[[What Goes Up, Must Come Down]]'
 people: []
-places: []
+places:
+- '[[Dwarven Forge]]'
 organizations: []
 mysteries: []
+party: Material Plane
 ---
 ### [[Defeat the Hell Pit]]
 
@@ -43,28 +45,27 @@ mysteries: []
 > >
 > > **Assigned:** `=this.assigned`
 > >
+> > **Party:** `=this.party`
+> >
 > > **Quest #:** `=this.questNum`
 
 #### Overview
 
-
-
-Placeholder
+Queen Isabel reports that a hellish pit opened in the [[Dwarven Forge]] after the party’s prior visit. The adventurers agree to address this after the Necropolis.
 
 #### Progression
 
-
-
-- [ ] Task
+- [ ] Travel to the Dwarven Forge
+- [ ] Investigate the pit and its threat
+- [ ] Stop or contain the threat
 
 #### Developments
 
+- **[[What Goes Up, Must Come Down]] (Session 70):** The queen reports the pit and the party adopts it as the second objective.
 
 #### Rewards
 
-
-
-Money
+No external reward established.
 
 #### Related Entities
 ```dataviewjs

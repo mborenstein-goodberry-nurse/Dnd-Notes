@@ -14,8 +14,8 @@ fc-date:
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
-summary: Deliver the recovered hemispheres to the genuine Queen Isabel; the combined orb is stolen and Biara’s impersonation
-  makes delivery impossible for now.
+summary: Deliver the recovered hemispheres to the genuine Queen Isabel. Isabel is restored and reportedly informed
+  of the theft; delivery remains on hold while the orb is missing.
 tags: []
 questGiver: '[[Queen Isabel]]'
 assigned: null
@@ -71,8 +71,9 @@ The new objective is to **bring the recovered hemispheres back to Queen Isabel a
 
 - [x] Recover the draining hemisphere from the Towers (Session 5)
 - [x] Recover the complementary hemisphere from the Caldera (recovered by Session 26; Zach's notes and Session 27 recap)
-- [ ] Return to [[Isabel's Castle]] in the [[Griffin Empire]] with the recovered relics
-- [ ] Present the hemispheres and report the findings to [[Queen Isabel]]
+- [x] Return to [[Isabel's Castle]] in the [[Griffin Empire]] (without the stolen relics)
+- [x] Report the loss to the genuine Queen Isabel (Ben’s qualified recollection)
+- [ ] Present the recovered hemispheres to [[Queen Isabel]]
 
 #### Developments
 
@@ -89,6 +90,9 @@ The new objective is to **bring the recovered hemispheres back to Queen Isabel a
 - **[[The Gay Clicker]]:** The combined orb is stolen before delivery. Narci’s explanation casts doubt on the original mission; delivery is on hold, neither completed nor formally abandoned. See [[Recover or Destroy the Orb]].
 
 - **[[Hit the Ground Running]] (Session 68):** The party reaches the castle but the orb is still missing; [[Biara]] is exposed as the impostor. Neither possession of the relics nor delivery to the genuine queen is established. Remains Active but on hold.
+
+- **[[What Goes Up, Must Come Down]] (Session 70):** The genuine queen is freed. No orb delivery occurs.
+- **[[Telephone with Emily (Missed Session)]] (Session 71):** Ben later recalls with some confidence that Isabelle reported the encounter with Skeletor and the theft; Isabel regarded the loss as serious and wanted the orbs back. No explicit cancellation, delivery or release from the objective is established. Retain Active/on hold, priority 5. [[Recover or Destroy the Orb]] tracks the current recovery-or-destruction objective separately.
 
 #### Rewards
 

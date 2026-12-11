@@ -304,6 +304,8 @@ if (quests.length) {
 
 - **[[Hit the Ground Running]] (Session 68):** Traditional guards are observed alongside red-insignia troops at the middle wall; tension between the forces is visible. Not every conventional guard is independently identified as a member of the Old Guard.
 
+- **[[What Goes Up, Must Come Down]] (Session 70):** Queen Isabel rescued and loyal followers acknowledged; Garth recommended for commendation. No new chain of command established.
+
 ## Additional Details
 
 **Metadata scope:** [[Griffin Empire]] is the broad geographic base; no exact headquarters building is confirmed. The parent link records the order’s allegiance to [[Queen Isabel]] herself, not a claim that she personally directs its daily operations. Its operational leadership remains unknown.

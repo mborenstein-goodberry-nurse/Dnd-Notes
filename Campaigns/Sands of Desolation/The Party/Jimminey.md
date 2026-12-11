@@ -4,21 +4,21 @@ subtype: PC
 date: 04-07-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Thri-Keen telepathic musician stranded on Astodan; signed an infernal contract to spare his companions.
-status: Active
+summary: Thri-Keen bard transformed into an Ice Devil by Absolute Damnation and banished from the Material Plane; retired, not confirmed dead.
+status: Retired
 aliases:
 - Jiminey Frickit
 tags: []
 attitude: Unhelpful
 alignment: Chaotic Neutral
-statusAsOf: '[[Hit the Ground Running]]'
+statusAsOf: '[[What Goes Up, Must Come Down]]'
 player: Daniel
 race: Thri-Keen
 class: '[[Bard]]'
 subclass: '[[College of Lore]]'
 level: 16
 home: null
-location: '[[Isabel''s Castle]]'
+location: null
 affiliations: []
 relations:
 - person: '[[Biara]]'
@@ -41,17 +41,21 @@ startingLevel: 16
 >
 > **Party:** `=this.party`
 >
-> **Status:** `VIEW[{status}]`
+> **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
 >
 > **Home:** `=this.home`
 >
 > **Last Known Location:** `=this.location`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## Description
 
 
 
 Four-armed telepathic musician stranded on Astodan.
+
+His former Thri-Keen form is the recorded playable ancestry. After Absolute Damnation he becomes an Ice Devil (ice spear variant); the new form is not a new PC profile.
 
 ## Background & History
 
@@ -315,6 +319,10 @@ if (mysteries.length) {
 
 - **[[Hit the Ground Running]] (Session 68):** Uses [[Suggestion]] on Vandur Hillcrest; signs [[Biara]]’s contract of servitude without understanding its true text. Casts [[Heat Metal]], revealing her disguise. The recorded contract sells his soul and threatens penance if broken; precise wording, enforcement and release remain unresolved.
 
+- **[[Corrupted Castle Calamity]] (Session 69):** Progressively petrifies under Absolute Damnation. If he dies during the process, his soul would become a merregon in the Blood War; surviving leads to a different infernal form.
+
+- **[[What Goes Up, Must Come Down]] (Session 70):** Accepts the transformation, emerges from his exoskeleton as an Ice Devil and protects [[Biara]]. After her defeat he is banished from the Material Plane. His destination and possible reversal remain unknown. His PC career ends; [[Veldrin]] takes his discarded exoskeleton head and banjo.
+
 ## Additional Details
 
 
@@ -323,3 +331,6 @@ if (mysteries.length) {
 ### Inventory
 
 - [[Inscribed Golden Necklace]] — retained through Session 62; properties unknown.
+
+**Retirement:** Involuntary end to the character’s adventuring career, not a confirmed death. The location of his other belongings and the infernal contract’s continuing enforceability remain unknown. Player decision: Retired.
+

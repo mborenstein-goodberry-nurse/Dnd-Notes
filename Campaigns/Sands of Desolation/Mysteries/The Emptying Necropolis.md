@@ -3,16 +3,20 @@ type: Mystery
 date: 12-10-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Unresolved
-summary: Why is the necropolis in the Gilded Lands being emptied, who is responsible, and where are its occupants going?
+status: Partially Answered
+summary: The Necropolis is reportedly spilling undead into the Gilded Lands. Is this connected to its reported emptying,
+  and what is driving the phenomenon?
 people:
 - '[[Diane]]'
 - '[[Weary]]'
+- '[[Queen Isabel]]'
+- '[[Xerac]]'
 organizations: []
 places:
 - '[[Gilded Lands]]'
+- '[[Hallowed Bastion]]'
 firstSeen: '[[Omnomicon Question Session]]'
-lastSeen: '[[Omnomicon Question Session]]'
+lastSeen: '[[What Goes Up, Must Come Down]]'
 tags: []
 ---
 # [[The Emptying Necropolis]]
@@ -31,6 +35,8 @@ tags: []
 ## What We Know
 
 - **[[Omnomicon Question Session]] (Session 68.5):** The Omnomicon reports that the necropolis in the Gilded Lands is being emptied. It does not explain by whom, why, or where anything removed is going. No independent confirmation or adopted expedition is established.
+
+- **[[What Goes Up, Must Come Down]] (Session 70):** Queen Isabel reports that the dead are spilling forth from the Necropolis. The party identifies it as Hallowed Bastion and recalls Xerac as ruler. The report provides a possible destination for some undead, but the cause, scale and connection to the Omnomicon’s report are not established. The adopted expedition is tracked in [[Defeat the Necropolis]].
 
 ## Discoveries
 
