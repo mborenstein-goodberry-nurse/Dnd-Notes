@@ -1,102 +1,114 @@
 ---
+sessionNum: 71
 type: Session Journal
 date: 05-08-2026
 campaign: Sands of Desolation
 world: Astodan
-sessionNum: 77
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
-summary: So the party helps officially free the [[Griffin Empire]] and [[Bearcrest]] fucking dies
+summary: The Material Plane party clears the remaining hostile forces near Isabel's Castle and meets Wisabi Meowbi. BearCrest survives a mysterious spine injury, but is later killed by Evil Noisy Owlbear.
 tags: []
 gameDate: Unknown (historical date not verified)
+party: Material Plane
 ---
 <div class="session-hero">
   <img class="session-hero-frame" src="z_Assets/System/Medieval-Banner.png" alt="">
-</div> 
-
+</div>
 
 ## ✧ Session Notes
-> [!fas-infobox|right no-title] Session Overview
+> [!fas-infobox|full-width no-title session-dashboard] Session Overview
 > ## ✧ Session Overview ✧
-> > [!blank]
-> > |   |   | 
-> > | --- | --- |
-> > | ✦ Session | *Session `=this.sessionNum`* |
-> > | ✦ Date| *`=this.date`* |
-> > | ✦ Game | *`=this.gameDate`* |
-> 
-> > *`=this.summary`*
-> 
-> > [!blank]
-> > ### Party 
-> > - [[BearCrest]] 
-> > - [[Hisirdoux]]
-> > - [[Jimminey|Jiminey Frickit]] 
-> > - [[Phoebe]]
-> > - [[Wisabi Meowbi]] <span class="new-tag">new</span>
-> > - [[Veldrin]]
+> | ✦ Session | ✦ Date | ✦ In-game date |
+> |:---|:---|:---|
+> | *Session `=this.sessionNum`* | *`=this.date`* | *`=this.gameDate`* |
 >
-> > [!todo|cyan no-title no-icon]
-> > - [[Isabelle]] and [[Queen Isabel]] go to do lore stuff 
-> > 	- Hand wave Diane and Weary were with her 
-> > - [[Phoebe]] jumps onto [[Manticore]] outside
-> > ---
-> > - We meet Daniel's new character: [[Wisabi Meowbi]] 
-> > ---
-> > - Evil Owlbear reveals himself
-> > - [[BearCrest]] fucking dies 
+> *`=this.summary`*
 >
-> > [!todo|brown no-title no-icon]
-> > ## Locations
-> > - [[Isabel's Castle]] 
-> > - City surrounding the castle
-> 
-> > [!todo|green no-title no-icon] 
-> > ## People 
-> > - [[Queen Isabel]] 
-> > - [[Wisabi Meowbi]] <span class="new-tag">new</span>
-> > - Evil Owlbear 
-> 
-> > [!footer] 
-> > ## Previous Session 
-> > [[Campaigns/Sands of Desolation/Session Journal/What Goes Up, Must Come Down|What Goes Up, Must Come Down]]
+> **Party:** Material Plane (Level 16)
+>
+> > [!note|session-cards no-icon]+ Session details — Party · Locations · People · Gains · Conditions
+> >
+> > > [!grid|col-2]
+> > > > [!todo|cyan no-title no-icon]
+> > > > ### Party
+> > > > - [[BearCrest]], [[Diane]], [[Weary]]
+> > > > - [[Hisirdoux]], [[Isabelle]], [[Phoebe]]
+> > > > - [[Veldrin]], [[Wisabi Meowbi]] <span class="new-tag">new</span>
+> > >
+> > > > [!todo|brown no-title no-icon]
+> > > > ### Locations
+> > > > - [[Isabel's Castle]]
+> > > > - [[Griffin Home]]
+> >
+> > > [!grid|col-2]
+> > > > [!todo|green no-title no-icon]
+> > > > ### People & Encounters
+> > > > - [[Boofy]]
+> > > > - [[Evil Noisy Owlbear]]
+> > > > - [[Queen Isabel]]
+> > > > - [[Manticore|Manticores]], Death knights
+> > >
+> > > > [!todo|purple no-title no-icon]
+> > > > ### Gains
+> > > > - No confirmed lasting treasure.
+> >
+> > > [!todo|red no-title no-icon]
+> > > ### Conditions
+> > > - [[BearCrest]]: killed by [[Evil Noisy Owlbear]].
+>
+> > [!tip|session-scenes]- Detailed scene overview (expand)
+> > **The queen's audience**
+> > - Isabelle remains with Queen Isabel; Diane and Weary accompany her by arrangement.
+> > ---
+> > **Fighting in the streets**
+> > - Phoebe leaps from the castle; Wisabi Meowbi joins the encounter. Manticores and death knights are defeated.
+> > ---
+> > **A mysterious spine**
+> > - Phoebe removes a spine from BearCrest, but the injury costs him a fragment of bone.
+> > ---
+> > **The feast and investigation**
+> > - Isabel hosts a feast. Hisirdoux visits the wizard's tower, BearCrest seeks an alchemist, and Isabelle and Phoebe investigate the spine.
+> > ---
+> > **The Evil Owlbear returns**
+> > - BearCrest is struck by a second spine, paralyzed and killed by Evil Noisy Owlbear.
+>
+> > [!footer]
+> > **Previous Session:** [[What Goes Up, Must Come Down]]
 
-### Log
-I landed on a manticore
-Shit I meant to send that here lol
-Ima send cliffnotes in here
-Book contains spells
-A lot of good ones
-SO apparently Horse piss makes you roll good according to Dalton
-- Try it out and report next weel (*No*)
-Bearcrest and Veldrin are going down the stairs and they are being watched. Boofie ran away down the stairs as fast as she could and they run down the stairs out of fear
-We all went outside now from the castle
-We met Daniels new character
-He tore up a manticore
-Wisabi Meowbi I think is his name
-Basically a bald tabaxi
-Who is HIGH af
-EVERYONE is getting high now
-Except for Phoebe and Isabelle
-Bearcrest becomes a Bear Antelope
-new character is shadowfell boy 👀
-Ok we had a fight - We killed the manticores and death knights. Bearcrest was stung with a mysterious spine
-This spine REALLY damaged him but Phoebe was able to remove it but sadly it took a small chunk of his bone out
-We are investigating what the spine is while the others smoke and feast with Queen Isabelle
-Shes hosting a feast for them
-Hizadooks is going to the wizards tower, Bearcrest is going to the alchemist to see if they can help regrow his bone
-Isabelle and Phoebe went aside to investigate this spine
-At the alchemists: Bearcrest makes three con saves when he taps shoulder of alchemist and alchemist dies. Another spine stabs him.
-OH GOD HE IS PARALIZED
-He was physically turned around to see Owlbear (OH GOD NO) 
-EVIL OWLBEAR EVIL OWLBEAR
-Chest rips opens fucking the thing style and crushes his head in his jaws and kills bearcrest
-Bearcrest is actually dead
+## Log
+
+### The queen's audience
+
+Following [[Biara]]'s defeat and [[Queen Isabel]]'s rescue, the adventurers remain at [[Isabel's Castle]]. [[Isabelle]] stays with the queen to discuss matters concerning the realm. [[Diane]] and [[Weary]] accompany her by arrangement; the contents of the conversation are not preserved in the available account.
+
+A book is reported to contain numerous spells, but its identity, contents and custody are not specified.
+
+### Fighting in the streets
+
+Believing that innocent people are being attacked outside, [[Phoebe]] leaps through a window and lands on a [[Manticore]]. [[Isabelle]] remains above, directing her companions from the castle to assist the fight. Inside, [[BearCrest]] and [[Veldrin]] feel they are being watched while descending the stairs. [[Boofy]] flees down the staircase, and the two adventurers follow.
+
+The group encounters [[Wisabi Meowbi]], a bald Tabaxi who attacks a manticore. Several adventurers subsequently join him in smoking an unspecified substance; Phoebe and Isabelle abstain. BearCrest takes the form of a bear-antelope creature. The adventurers defeat the manticores and death knights outside the castle in [[Griffin Home]].
+
+During the fighting, BearCrest is struck by a mysterious spine that inflicts a serious injury. Phoebe successfully extracts it, but a small fragment of his bone comes away with the spine.
+
+### The feast and investigation
+
+[[Queen Isabel]] hosts a feast. Some adventurers attend while others pursue separate inquiries. [[Hisirdoux]] heads to the wizard's tower, and [[BearCrest]] seeks an alchemist to determine whether his missing bone can be restored. [[Isabelle]] and [[Phoebe]] investigate the mysterious spine.
+
+With the remaining hostile forces near the castle defeated, the party's efforts to liberate the kingdom appear to have succeeded. The exact political arrangements and the queen's private briefing are not established in the available account.
+
+### The return of Evil Noisy Owlbear
+
+At the alchemist's establishment, BearCrest taps the alchemist on the shoulder and makes **three [[Constitution]] saving throws**. The alchemist dies, though the precise cause is unclear. A second spine strikes BearCrest, leaving him [[Paralyzed|paralyzed]]. He is physically turned around to face [[Evil Noisy Owlbear]].
+
+The creature's chest opens into a set of jaws, which crush BearCrest's head and kill him. His companions' response and the disposition of his remains are not recorded.
+
+**[[BearCrest]] is dead.**
 
 ## ✧ Questions & Mysteries
 
-<!-- Add confirmed unanswered questions after reviewing session evidence; keep theories in separate notes. -->
+- What are the mysterious spines, and how do they cause their injuries?
+- Why has [[Evil Noisy Owlbear]] returned, and what is it seeking?
+
+> [!note]- Reconstruction provenance (OOC)
+> Canonical Session 71; legacy Session 77. Mason missed this session; the journal is based on Emily's written cliff notes and her May 12, 2026 voice-message transcript (TXT and SRT represent the same message). No full session recording is available in this batch. Diane and Weary's presence is an explicit handwave in the original journal, not observed actions. The original party card lists Jimminey, but A34 establishes his banishment and the notes identify Wisabi as Daniel's new character; Jimminey is therefore omitted pending contrary evidence. Goose's attendance is not established. The original notes tentatively spell Wisabi's name; the link is provisional until profile consolidation. The brief remark about a "shadowfell boy" is not attributed or interpreted. No delivery or disposition of the missing hemispheres is recorded. The level is carried forward from Session 70. No initiative order, exact DCs, damage totals, or post-death developments are invented.
