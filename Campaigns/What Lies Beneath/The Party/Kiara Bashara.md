@@ -37,6 +37,23 @@ tags: []
 # Kiara Bashara
 
 > [!fas-infobox] ✧ Party Member Overview
+> ```dataviewjs
+> const portrait = dv.current().image;
+> if (portrait) {
+>   const path = typeof portrait === "string"
+>     ? portrait.replace(/^\[\[|\]\]$/g, "")
+>     : portrait.path;
+>   const file = app.metadataCache.getFirstLinkpathDest(path, dv.current().file.path);
+>   if (file) {
+>     const img = dv.el("img", "", {
+>       attr: { src: app.vault.getResourcePath(file), alt: dv.current().file.name }
+>     });
+>     img.style.width = "100%";
+>     img.style.maxHeight = "260px";
+>     img.style.objectFit = "contain";
+>   }
+> }
+> ```
 > **Player:** `VIEW[{player}]`
 >
 > **Race:** `=this.race`

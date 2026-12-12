@@ -100,11 +100,11 @@ John reports that [[Weary's Keep]] is releasing monsters, that the settlement ha
 
 ### Collin and the wrecked cart
 
-Near the keep stands an overturned cart with its supplies scattered. An injured, distressed child lies nearby with a large wound across his face. [[Boofy]] comforts the child while [[Weary]] subtly casts **[[Healing Word]]**, making it appear that the moth is healing him. The earth surrounding the keep is corrupted and smells of decay. [[Isabelle]] attempts to create life, but it withers almost immediately.
+Near the keep stands an overturned cart with its supplies scattered. An injured, distressed child lies nearby with a large wound across his face. [[Boofie]] comforts the child while [[Weary]] subtly casts **[[Healing Word]]**, making it appear that the moth is healing him. The earth surrounding the keep is corrupted and smells of decay. [[Isabelle]] attempts to create life, but it withers almost immediately.
 
 The child identifies himself as [[Collin Moore|Collin]]. He says he and his family were traveling with tiefling merchants who wanted to investigate the estate. Creatures attacked them, hurt him and took the merchants away; he tried to fight them off with his sword. An **[[Insight]] check of 19** suggests that he sincerely wants to help and is frightened. When he learns Weary's surname, Collin recognizes it from the merchants' conversation and offers to guide Weary to where they were taken. He describes their attackers as resembling people but appearing hollow.
 
-[[Veldrin]] scales the outer wall and sends a description of the grounds back with [[Boofy]]. There are damaged buildings, smoke rising from a hut and a distant tower beyond the inner walls. [[Jimminey]] lifts the portcullis with a **[[Strength]] check of 16**, holding it manually because its mechanisms are missing. The group enters despite concerns about bringing the child. Collin goes inside; BearCrest strikes him for **10 damage** in an attempt to stop him. The child is subsequently healed. [[Leshy]] is asked to remain with the cart.
+[[Veldrin]] scales the outer wall and sends a description of the grounds back with [[Boofie]]. There are damaged buildings, smoke rising from a hut and a distant tower beyond the inner walls. [[Jimminey]] lifts the portcullis with a **[[Strength]] check of 16**, holding it manually because its mechanisms are missing. The group enters despite concerns about bringing the child. Collin goes inside; BearCrest strikes him for **10 damage** in an attempt to stop him. The child is subsequently healed. [[Leshy]] is asked to remain with the cart.
 
 The adventurers divide to explore: [[BearCrest]], [[Hisirdoux]], [[Jimminey]] and [[Veldrin]] take the right side, while [[Diane]], [[Weary]], [[Isabelle]], [[Phoebe]] and Collin take the left.
 
@@ -112,7 +112,7 @@ The adventurers divide to explore: [[BearCrest]], [[Hisirdoux]], [[Jimminey]] an
 
 On the right, the travelers find a worker's hut with a lit fire, shredded clothes, scattered orcish bones and ruined houses. [[Hisirdoux]] casts **[[Speak with Dead]]** on an orc's remains, speaking in Orc. The answers describe a fatal battle against an unidentified adversary. The dead orc claims the adventurers themselves are enemies who came to its soil seeking death. A sudden invisible force strikes at Hisirdoux but misses against **AC 18**.
 
-[[Veldrin]] extinguishes the fire. Further exploration reveals signs of recent activity; an unseen creature attacks, dealing **10 force damage** to a member of the group. [[Boofy]] uses his unusual sight to locate it and directs Veldrin's attacks. An initial arrow hits for **15 damage**. The creature also strikes Boofy for **10 force damage**.
+[[Veldrin]] extinguishes the fire. Further exploration reveals signs of recent activity; an unseen creature attacks, dealing **10 force damage** to a member of the group. [[Boofie]] uses his unusual sight to locate it and directs Veldrin's attacks. An initial arrow hits for **15 damage**. The creature also strikes Boofy for **10 force damage**.
 
 > [!alert] Initiative — Spectral orc
 > - BearCrest, Hisirdoux, Jimminey and Veldrin are called to roll initiative. Exact order is not established by the recording.

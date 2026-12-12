@@ -43,7 +43,7 @@ party: Material Plane
 > > > > ### People & Encounters
 > > > > - [[Alaric]]
 > > > > - [[Biara]]
-> > > > - [[Boofy]]
+> > > > - [[Boofie]]
 > > > > - [[Erinyes]], Black Guard
 > > >
 > > > > [!todo|purple no-title no-icon]
@@ -59,7 +59,7 @@ party: Material Plane
 >
 > > [!tip|session-scenes]- Detailed scene overview (expand)
 > > **The infernal court**
-> > - [[Veldrin]] attacks from above; Biara's Chainshot strikes him and [[Boofy]]. [[Phoebe]] discovers reduced radiant and necrotic damage.
+> > - [[Veldrin]] attacks from above; Biara's Chainshot strikes him and [[Boofie]]. [[Phoebe]] discovers reduced radiant and necrotic damage.
 > > ---
 > > **A crisis of faith**
 > > - [[BearCrest]] urges Alaric to defend his people, then assumes owlbear form. Biara charms several adventurers.
@@ -98,7 +98,7 @@ With the Red Queen exposed as [[Biara]], a greater succubus impersonating [[Quee
 
 ^1e9098
 
-The hall has a grand church-like interior, with wooden supporting beams and a large stained-glass portrayal of Queen Isabel behind Biara. [[Veldrin]] uses his bow's blinking ability to reach an elevated firing position. His attacks establish Biara's **AC of 23** and deal a combined **64 magical piercing damage**. At the end of his turn, Biara uses Chainshot, dealing **26 fire damage** each to Veldrin and [[Boofy]]. The attack can bounce between targets, increasing its damage dice by **1d8** on a bounce.
+The hall has a grand church-like interior, with wooden supporting beams and a large stained-glass portrayal of Queen Isabel behind Biara. [[Veldrin]] uses his bow's blinking ability to reach an elevated firing position. His attacks establish Biara's **AC of 23** and deal a combined **64 magical piercing damage**. At the end of his turn, Biara uses Chainshot, dealing **26 fire damage** each to Veldrin and [[Boofie]]. The attack can bounce between targets, increasing its damage dice by **1d8** on a bounce.
 
 [[Phoebe]] attacks Biara with a series of strikes, using Stunning Strike (**DC 18 [[Constitution]] saving throw**). She discovers that both radiant and necrotic damage affect Biara less than expected. Biara attempts to enthrall Phoebe with a legendary action, but Phoebe's immunity to being charmed prevents it from taking hold.
 

@@ -60,7 +60,7 @@ party: Material Plane
 > > > > - [[Narci]]
 > > > > - [[Leshy]] <span class="new-tag">new</span>
 > > > > - [[Garth]] <span class="new-tag">new</span>
-> > > > - [[Boofy]] <span class="new-tag">new</span>
+> > > > - [[Boofie]] <span class="new-tag">new</span>
 > > >
 > > > > [!todo|purple no-title no-icon]
 > > > > ### Gains
@@ -134,7 +134,7 @@ Over drinks, the adventurers begin to learn about one another:
 - [[Jimminey]] explains that his ship crashed on this world after his brother shot him down. He had intended to return his brother to their parents and has been stranded here for two years. He communicates telepathically, including music. He says he is seven years old and does not sleep; the age chronology conflicts with the previous introduction.
 - [[Phoebe]] describes an underwater community destroyed following a conflict with a genie who claimed to be an ancestor. A strange fungus spread over her body, but she believes the protection of her deity, the [[God of the Deep]], now prevents it from killing her. She clarifies she encountered the deity after the genie incident; he did not help kill the genie.
 - [[Alathrax]] explains that he intends to travel toward Astofen to answer a divine summons concerning an impending ritual. He plans to separate from the group after traveling farther south with them. Its nature and participants remain unclear.
-- [[Veldrin]] names his deity as a goddess of the Fey, whose name is not clearly transcribed. The group also learns about his long isolation in a cave and his experience with warfare. Veldrin recounts finding [[Boofy]] in an abandoned castle and caring for earlier generations of companions. Boofy attempts to heal Diane’s scars.
+- [[Veldrin]] names his deity as a goddess of the Fey, whose name is not clearly transcribed. The group also learns about his long isolation in a cave and his experience with warfare. Veldrin recounts finding [[Boofie]] in an abandoned castle and caring for earlier generations of companions. Boofy attempts to heal Diane’s scars.
 - [[Isabelle]] says she does not currently follow a particular deity. When she attempts to reach out, she senses power in Phoebe's amulet. Further examination detects the same divine presence in [[Alathrax]]'s trident. A **Natural 1** Religion check precedes the response; a subsequent **Religion check of 29** identifies the power as neither benevolent nor malevolent at present. Phoebe calls her deity the god of the deep.
 - [[Diane]] and [[Weary]] explain their connections to Apollo and Lunitari, including how Weary encountered Lunitari after a Wild Magic surge. Weary recounts gaining the keep from a crown-bearing card in the Infinite Mausoleum and the need to secure it before taking possession.
 
@@ -144,7 +144,7 @@ The barkeep warns Jimminey against visiting the [[Bloomsburrow|Barnacle Boys]] a
 
 Bearcrest smokes peyote in the tavern and triggers a **neutral surge (48)**. Magical darts strike his companions, including an additional dart when Diane reaches toward him. [[Weary]] casts **[[Dispel Magic]]**, stopping the effect, but rolls a **100** on his own Wild Magic surge. Its effect is concealed and will occur at a time chosen by the DM.
 
-Weary and Bearcrest drink a strong beverage called the Mother of Berries and pass out. Their companions take advantage of the opportunity to prank them, first growing flowers on their heads and then moving them outside. [[Alathrax]] reveals his tentacled aquatic form as water is dropped on the pair to wake them. Bearcrest lashes out in fright; Weary casts **[[Reverse Gravity]]** centered on himself. The spell sends loose objects and several people upward. Diane fails to secure herself, but a levitation attempt arrests her ascent; [[Boofy]], Veldrin's moth companion, which can increase in size, helps her glide down once Weary ends the spell. Diane reprimands Weary for his reckless magic. The group returns to the tavern, and the session ends before they continue toward the keep.
+Weary and Bearcrest drink a strong beverage called the Mother of Berries and pass out. Their companions take advantage of the opportunity to prank them, first growing flowers on their heads and then moving them outside. [[Alathrax]] reveals his tentacled aquatic form as water is dropped on the pair to wake them. Bearcrest lashes out in fright; Weary casts **[[Reverse Gravity]]** centered on himself. The spell sends loose objects and several people upward. Diane fails to secure herself, but a levitation attempt arrests her ascent; [[Boofie]], Veldrin's moth companion, which can increase in size, helps her glide down once Weary ends the spell. Diane reprimands Weary for his reckless magic. The group returns to the tavern, and the session ends before they continue toward the keep.
 
 ## ✧ Questions & Mysteries
 

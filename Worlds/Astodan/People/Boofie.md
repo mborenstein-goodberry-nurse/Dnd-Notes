@@ -21,7 +21,7 @@ summary: Veldrin's enlarging moth companion.
 portrait: null
 tags: []
 ---
-# Boofy
+# Boofie
 
 > [!fas-infobox|right] ✧ NPC Overview
 > ```dataviewjs

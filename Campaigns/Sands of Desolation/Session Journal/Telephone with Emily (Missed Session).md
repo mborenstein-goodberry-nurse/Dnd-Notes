@@ -43,7 +43,7 @@ party: Material Plane
 > > > [!grid|col-2]
 > > > > [!todo|green no-title no-icon]
 > > > > ### People & Encounters
-> > > > - [[Boofy]]
+> > > > - [[Boofie]]
 > > > > - [[Evil Noisy Owlbear]]
 > > > > - [[Queen Isabel]]
 > > > > - [[Manticore|Manticores]], Death knights
@@ -85,7 +85,7 @@ A book is reported to contain numerous spells, but its identity, contents and cu
 
 ### Fighting in the streets
 
-Believing that innocent people are being attacked outside, [[Phoebe]] leaps through a window and lands on a [[Manticore]]. [[Isabelle]] remains above, directing her companions from the castle to assist the fight. Inside, [[BearCrest]] and [[Veldrin]] feel they are being watched while descending the stairs. [[Boofy]] flees down the staircase, and the two adventurers follow.
+Believing that innocent people are being attacked outside, [[Phoebe]] leaps through a window and lands on a [[Manticore]]. [[Isabelle]] remains above, directing her companions from the castle to assist the fight. Inside, [[BearCrest]] and [[Veldrin]] feel they are being watched while descending the stairs. [[Boofie]] flees down the staircase, and the two adventurers follow.
 
 The group encounters [[Wasabi Meowgi]], a bald [[Tabaxi]] [[Monk]] who attacks a manticore. Several adventurers subsequently join him in smoking an unspecified substance; Phoebe and Isabelle abstain. BearCrest takes the form of a bear-antelope creature. The adventurers defeat the manticores and death knights outside the castle in [[Griffin Home]].
 
