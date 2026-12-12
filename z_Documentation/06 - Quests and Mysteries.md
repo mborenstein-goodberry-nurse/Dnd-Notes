@@ -353,13 +353,17 @@ Start with the Session Journal and ask:
 - Did a meaningful new discovery change the Mystery's `lastSeen`? Is the relevant journal linked?
 - Are there people, places, organizations or mysteries that are now materially associated with a Quest or Mystery?
 
-Update the appropriate records rather than rewriting entire histories. A Quest's summary should still tell a reader what matters about the objective; a Mystery's summary should retain the question. Keep the more detailed account in the note's history and the Session Journal.
+Update the appropriate records rather than rewriting entire histories. A Quest's summary should still tell a reader what matters about the objective; a Mystery's summary should retain its current central question(s). When adding a substantive investigative question, update the summary to reflect it. Resolve the mystery when its central question is answered; retain secondary historical uncertainties in the evidence rather than indefinitely expanding the mystery. Keep knowledge-gathering questions distinct from actionable objectives, which belong in quests. Keep the more detailed account in the note's history and the Session Journal.
 
 **Recommended recordkeeping:** Separate confirmed information from suspicions, distinguish a witness's claim from a verified discovery, and do not present information the character could not know as if the party had learned it. Keep theories and out-of-character information separate from factual records. Link to supporting records when useful, using a full path with a short display alias if names are ambiguous. For example, `[[Campaigns/Example Campaign/Session Journal/Trouble in Briarford|Trouble in Briarford]]` reads as the journal title while identifying the intended note. Record the numerical session reference outside the link where it adds useful chronological context.
 
 Completing or resolving a record is not the same as deleting it. Retaining old quests and mysteries preserves the adventure's history and lets the relationship tables continue to provide context later.
 
 ↑ [[#Chapter 6 — Quests and Mysteries|Back to top]]
+
+### Preserve player theories without promoting them to canon
+
+Record an OOC theory in the appropriate player-knowledge or theory record, with the exact relevant statement, attribution, date or source locator, degree of certainty, and competing explanations where useful. Distinguish a participant’s inference, a GM reaction, explicit GM assent, and an established in-world discovery. A reaction is not confirmation; even explicit OOC confirmation is not automatically character knowledge. Keep OOC evidence in clearly labeled, appropriately restricted sections and cross-reference the theory from affected notes without merging identities or changing canonical relationship properties prematurely. Do not invent discovery dates for OOC-only mysteries. Review supporting and contradictory evidence through play, without a mandatory escalation deadline or spoiler-seeking questions. A collapsed callout is not access control.
 
 ## 7. Troubleshooting
 

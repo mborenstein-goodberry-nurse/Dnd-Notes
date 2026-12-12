@@ -78,9 +78,27 @@ Most world records are designed to give a useful overview of their current state
 
 For example, suppose a guild was active in Session 4 and disbanded in Session 6. Set its current status to `Disbanded` when that is established, and preserve the Session 4 activity in the history. Do not rewrite Session 4 to describe a disbanded guild. If Session 6 only established that its headquarters was deserted, disbandment may still be uncertain.
 
+### Review the whole affected worldbuilding note
+
+This is a general standard for all worldbuilding records, not just NPCs. Whenever significant new information is established, review all applicable sections and properties of the affected note, including its summary, description, current state, history, relationships, affiliations, mechanics and links. Check the connected records where a change has reciprocal or downstream implications. Review broadly within each affected note, but edit only what the evidence warrants; do not rewrite unrelated content or apply knowledge beyond the approved checkpoint. In a live vault, preserve established later developments when correcting earlier history.
+
+| Record | Additional checks where applicable |
+|---|---|
+| People and Party Members | Identity, personality, abilities, status, location and relationships |
+| Places | Geography, current condition, inhabitants, governance and relevant connections |
+| Organizations | Purpose, leadership, membership, activity and status |
+| Items, treasures and other things | Properties, charges, custody, condition and usage |
+| Deities, patrons and other lore records | Domains, affiliations, followers, known powers and knowledge boundaries |
+| Quests and Mysteries | Summary, objectives or primary questions, progression, evidence, priority and resolution |
+| Any other worldbuilding record | All applicable sections and metadata |
+
+Use separate journal-linked history bullets for meaningful developments in different sessions, including item acquisition, transfers and expenditure. Keep earlier and newer artwork when both provide meaningful context; identify reference artwork and its provenance without inferring unestablished mechanics, identities or events from an image. Do not discard or replace an older representation merely because a new one is available.
+
 ### People: a focused update
 
 Check identity, status, location, affiliations and the relevant history. Distinguish a temporary absence from a departure, and a confirmed death from a presumed death or disappearance. The exact NPC and Party Member status selectors are different; use the values offered by the appropriate note (see Chapter 5).
+
+Where a player’s departure is established, use the Party Member status `Player Departed` rather than leaving the character Active. Keep historical participation and established character fate distinct from player availability. Do not invent a departure date or session; leave the status-date property unset if unsupported and explain the limitation in prose.
 
 `location` represents the last known location in the character overview. It does not mean that the character can never move elsewhere, and `home` is a separate property. Do not update a character's location to the party's destination simply because the party traveled there. If the person was not present, their last known location may remain unchanged.
 

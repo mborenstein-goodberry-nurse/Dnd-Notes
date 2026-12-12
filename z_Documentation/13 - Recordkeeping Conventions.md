@@ -160,6 +160,8 @@ These are illustrative values and link names; verify actual targets in the curre
 
 Inside a Markdown table, escape the alias separator in a wikilink so it is not read as a column delimiter: `[[Worlds/Example World/People/Mira Vale\|Mira Vale]]`. Outside tables use the ordinary unescaped alias separator. Validate consistent table column counts using unescaped pipes, and inspect live rendering when possible. New note names can also make older short links ambiguous; check affected basenames across the vault and qualify the intended targets, rather than renaming unrelated notes automatically.
 
+When a full path is necessary in ordinary prose, add a concise display alias (for example, `[[Worlds/Example World/People/Mira Vale|Mira Vale]]`) rather than exposing the entire path to the reader. Check aliases in relationship entries as well as prose, using the existing schema and escaping rules. Retain explicit paths when they prevent ambiguity.
+
 ### The NEW marker
 
 The Session Journal uses a small inline marker for meaningful first introductions. The established format is:
@@ -239,6 +241,10 @@ For a normal session, review the journal and the records you created or edited. 
 | A note contains information a character did not know | Move or label the information appropriately; review related summaries and properties for unintended disclosure. |
 
 ↑ [[#Chapter 13 — Recordkeeping Conventions|Back to top]]
+
+### Final review of changed records
+
+Review updated entity summaries, descriptions and metadata; keep event chronology in the history. Reconcile mystery summaries with their current questions and resolve answered central questions. Audit journal body emphasis (including monetary amounts and mechanical phrases), NEW tags, shortest unambiguous wikilinks, readable aliases where qualification is required, and escaped alias pipes in Markdown tables. Check nested callout separators as well as the rendered overview. Static checks do not establish live plugin rendering.
 
 ## 9. A portable review checklist
 
