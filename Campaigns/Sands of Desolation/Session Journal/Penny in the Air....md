@@ -3,7 +3,7 @@ type: Session Journal
 date: 08-21-2026
 campaign: Sands of Desolation
 world: Astodan
-sessionNum: 85
+sessionNum: 81
 fc-calendar: Sands of Desolation
 fc-date:
   year: 0
@@ -54,7 +54,7 @@ gameDate: Unknown (historical date not verified)
 > 
 > > [!footer] 
 > > ## Previous Session 
-> > [[Campaigns/Sands of Desolation/Session Journal/Session 84|Session 84]]
+> > [[Campaigns/Sands of Desolation/Session Journal/Session 84|Session 80]]
 
 ### Meowgi went to get some milk... 
 Actually he turns into a puff of smoke and gets high off of it 

@@ -291,6 +291,8 @@ No verified encounter through Session 42; see the subsequent Session 57 encounte
 
 - **[[Telephone with Emily (Missed Session)]] (Session 71):** Not seen in this session. Ben fairly confidently recalls that Isabelle discussed the encounter and theft of the orbs with Queen Isabel, who wanted them recovered. No new whereabouts or actions established. *Source: [[2026-12-10 Batch 21 Supplemental Clarifications]].*
 
+- **[[Session 80|Session 76]] (July 9, 2026):** A demilich speaks favorably of Skeletor, claims he has retreated and refers to a prophesied reclamation. Testimony only; no direct sighting or verified new location.
+
 ## Additional Details
 
 **Artwork:** Dalton’s depiction of Skeletor shows a four-armed horned skeleton with dark wings, robes, a book and luminous magical effects. These are visual reference details, not proof of specific powers or equipment in play. *Source: [[2026-12-11 Batch 21 Dalton Supplemental Clarifications]].*
@@ -298,4 +300,7 @@ No verified encounter through Session 42; see the subsequent Session 57 encounte
 > [!warning]- ✧ Out-of-Character Knowledge
 > Skeletor is a younger brother of [[Anuberath]] and brother of [[Asriel]]. Earlier player-reported DM hints describe Skeletor as the principal antagonist and name the three brothers among major antagonist figures. The player’s earlier suspicion concerning Diane’s boundary warning specifically concerns Anuberath, not an established action by Skeletor.
 >
-> The possible association of the brothers with the Sorcerer Kingdom, Equalizer War and Infinite Mausoleum is not established history. Sources: [[Who Warned Diane at the Foo Fighter Border|boundary warning mystery]]; [[SOD_Phase3_Batch12_Clarification_Ledger|Batch 12 clarification ledger]].
+> The possible association of the brothers with the Sorcerer Kingdom, Equalizer War and Infinite Mausoleum is not established history. Sources: [[Who Warned Diane at the Foo Fighter Border|boundary warning mystery]]; [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 06|Batch 12 clarification ledger]].
+
+> [!warning]- Batch 22 player theory (OOC)
+> Mason strongly suspects Skeletor is Karnet following Emily’s attempted explanation and Wiley’s smile. This is not established identity. See [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Karnet Is Skeletor Theory|Karnet Is Skeletor Theory]].

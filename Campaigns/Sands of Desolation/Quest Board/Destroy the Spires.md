@@ -16,8 +16,7 @@ pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
 reconstructionOriginalStatus: Active
-summary: Disable at least two of the three beacons around the Shadowfell City of Brass using the Shadar-Kai Light Bombs to
-  disrupt convergence.
+summary: One of three Shadowfell beacons destroyed; the northern spire is next. Disable at least two using paired Light Bombs to disrupt convergence.
 tags: []
 questGiver: '[[Chalar-Nali]]'
 assigned: '[[Rest in Embers]]'
@@ -69,14 +68,18 @@ party: Shadowfell
 
 - [x] Obtain the means to disable the beacons (six Light Bombs)
 - [x] Obtain a map and directions
-- [ ] Reach the first beacon
-- [ ] Disable the first beacon
+- [x] Reach the first beacon
+- [x] Disable the first beacon
 - [ ] Reach and disable the second beacon
 - [ ] Assess the effect on convergence; consider the third if necessary
 
 #### Developments
 
 - **[[Rest in Embers]] (Session 67):** The party accepts the mission, receives the map and distributes three devices each to [[Thornwick]] and [[Damien Castellanos|Damien]]. The group sets out toward the nearest visible spire; no beacon has yet been disabled.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Here comes Trouble, and make it Double|Here comes Trouble, and make it Double]] (Session 72):** The party approaches the first spire and observes two Nightwalker guardians.
+- **[[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]] (Session 75):** Damien and Thornwick activate two Light Bombs together. The first spire is destroyed; four bombs remain, assuming no further losses. Waffles and Thornwick regain partial mobility.
+- **[[Campaigns/Sands of Desolation/Session Journal/Session 80|Session 76]] (Session 76):** The party selects the northern spire and ends approximately half a day away. The group reiterates that disabling two spires is required to obtain a secret castle route.
 
 #### Rewards
 
@@ -168,5 +171,5 @@ for (const [heading, values] of categories) {
 
 #### Additional Details
 
-See [[Light Bomb]] for recorded magical properties, simultaneous paired use, and the warning concerning active Fox taint. Each spire is reportedly guarded by one or two [[Nightwalker|Nightwalkers]]. The party has not settled its approach. The legacy quest described a three-round timer; the approved Session 67 journal and item note record one minute. The discrepancy is preserved in the source archive rather than silently treated as equivalent.
+See [[Light Bomb]] for recorded magical properties, simultaneous paired use, and the warning concerning active Fox taint. Each spire is reportedly guarded by one or two [[Nightwalker|Nightwalkers]]. The party has destroyed one spire and selected the northern target. The original one-minute countdown recorded in Session 67 was explicitly revised at the table to **three rounds** in Session 75. The earlier instruction remains historical evidence.
 

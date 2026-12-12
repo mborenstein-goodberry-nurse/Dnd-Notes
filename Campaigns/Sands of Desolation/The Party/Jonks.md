@@ -4,14 +4,14 @@ subtype: PC
 date: 03-29-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Kobold necromancy wizard and former slave; seeks his surviving necromancer master and travels with loyal companion Jonks Jr.
+summary: Kobold necromancy wizard and former slave; seeks his surviving necromancer master; his loyal companion Jonks Jr. died in Session 74.
 status: Active
 aliases:
 - Jonks
 tags: []
 attitude: Friendly
 alignment: Neutral Good
-statusAsOf: '[[Rest in Embers]]'
+statusAsOf: '[[Session 80]]'
 player: Daniel
 race: '[[The Wanderer''s Guide to the Multiverse/Races/Kobold|Kobold]]'
 class: '[[Wizard]]'
@@ -29,7 +29,7 @@ relations:
   type: Former enslaving master; killed Ursula
   certainty: Confirmed (Session 22)
 - person: '[[Jonks Jr|Jonks Jr.]]'
-  type: Creator/former master and continuing loyal companion
+  type: Creator/former master and loyal companion (died Session 74)
   certainty: DM confirmed (Session 24)
 - person: '[[Sherlock Bones]]'
   type: Animated skeleton retained and named at Ember’s Rest; ongoing role unknown
@@ -88,7 +88,7 @@ Before falling into [[Cinderfang]]’s service, Jonks and [[Ursula]] fled [[Dwar
 
 ## Personality & Motivations
 
-Jonks is openly enthusiastic about necromancy and seeks independence in his magical practice. He maintains a close bond with JJ and calls upon him for aid and comfort. After Cinderfang's death he expresses uncertainty about what comes next, but still wants to find and kill his former necromancer master. He willingly accepts Frail Grim's mark in support of restoring the Raven Queen, though its consequences are unknown.
+Jonks is openly enthusiastic about necromancy and seeks independence in his magical practice. He maintained a close bond with JJ and called upon him for aid and comfort before JJ’s death in Session 74. After Cinderfang's death he expresses uncertainty about what comes next, but still wants to find and kill his former necromancer master. He willingly accepts Frail Grim's mark in support of restoring the Raven Queen, though its consequences are unknown.
 
 The black fires at Ember’s Rest trigger traumatic memories of Cinderfang and his wife. He responds to a survivor’s cry and rescues [[Chalar-Nali]] with animated skeletons.
 
@@ -358,6 +358,10 @@ if (mysteries.length) {
 - **[[Castlevania]] (Session 65):** Partial amnesia cured with Greater Restoration. Willingly receives a permanent bird-like mark from Frail; exact effect unknown. A Religion check leaves him feeling blessed.
 
 - **[[Rest in Embers]] (Session 67):** Relives traumatic memories, rescues Chalar-Nali, retains and names [[Sherlock Bones]], and raises three further skeletons before departure. His Raven Queen mark is recognized by Char.
+
+- **[[Two Against the Night]] (Session 74):** Battles a Nightwalker with Soren. [[Jonks Jr|JJ]] dies (cause not securely established); Jonks acquires a mysterious sphere nicknamed [[Campaigns/Sands of Desolation/Other/Necroegg|Necroegg]]. Its properties and formal name are unknown.
+- **[[Back from the Break!]] (Session 75):** The Fox consumes a hand and returns it attached to the other arm; both hands remain on one arm. Ozzy retrieves the sphere for safekeeping; subsequent custody unverified. The Fox offers an opportunity to see JJ again, without an established agreement.
+- **[[Session 80|Session 76]] (July 9, 2026):** Both hands remain attached to one arm; the group discusses his increasingly fox-like appearance. No new mechanical effect is established.
 
 ## Additional Details
 

@@ -4,8 +4,7 @@ date: 12-10-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: The Fox transformed Waffles and revived him; companions understand him to be cursed. What are the limits and effects
-  of his binding, its relationship to his pact and Wynn’s brand, and the significance of the detected taint?
+summary: What are the nature and limits of Waffles’ binding to the Fox, its relation to his pact and Wynn’s brand, and the connection between the later soul-linked leg injury and the spires?
 people:
 - '[[Waffles]]'
 - '[[Wynn]]'
@@ -20,7 +19,7 @@ places:
 - '[[Castle Ravenbrook]]'
 - '[[Ember''s Rest]]'
 firstSeen: '[[We Go Under Mourn]]'
-lastSeen: '[[Rest in Embers]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]]'
 tags: []
 ---
 # [[Waffles' Affliction]]
@@ -50,6 +49,10 @@ tags: []
 
 > [!note]- Private character clarification (OOC; conversation shortly before Session 66)
 > Wiley describes Waffles as cursed and bound to the Fox’s will, repeatedly revived and reluctant to serve. Mason confirms that the denial of a bargain was deceptive: the transformation was part of a deal to save his life and possibly others. This supports a curse and binding, but does not identify the aura’s precise magical mechanism, the degree of compulsion, the effect of the saving throws or whether his companions know the full truth.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Here comes Trouble, and make it Double|Here comes Trouble, and make it Double]] (Session 72):** The Fox severs Waffles’ ability to use his legs, rather than physically breaking them. He retains movement in snake form. The Fox calls him a betrayer; Waffles denies it. The underlying pact, compulsion and meaning of the taint remain unresolved.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]] (Session 75):** The destruction of the first spire coincides with restoration of his right leg, but the left remains unusable. This does not establish that his earlier transformation or binding has been reversed.
 
 ## Discoveries
 

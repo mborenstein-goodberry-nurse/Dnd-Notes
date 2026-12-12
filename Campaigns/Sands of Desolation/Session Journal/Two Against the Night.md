@@ -1,5 +1,5 @@
 ---
-sessionNum: 73
+sessionNum: 74
 type: Session Journal
 date: 06-25-2026
 campaign: Sands of Desolation
@@ -46,7 +46,7 @@ party: Shadowfell
 > > >
 > > > > [!todo|purple no-title no-icon]
 > > > > ### Gains
-> > > > - Mysterious sphere (Jonks; nicknamed Necroegg)
+> > > > - Mysterious sphere (Jonks; nicknamed [[Campaigns/Sands of Desolation/Other/Necroegg|Necroegg]])
 > > >
 > >
 > > > [!todo|red no-title no-icon]
@@ -62,7 +62,7 @@ party: Shadowfell
 > > - Jonks obtains a sphere left by the Nightwalker. JJ dies during the events of the session; exact circumstances are unknown.
 >
 > > [!footer]
-> > **Previous Session:** [[Here comes Trouble, and make it Double]]
+> > **Previous Session:** [[Shadows of Discord]]
 
 ## Log
 
@@ -71,7 +71,7 @@ party: Shadowfell
 
 ### The Nightwalker
 
-In the [[Shadowfell (Astodan)|Shadowfell]], [[Soren]] and [[Jonks]] face a [[Nightwalker]]. Soren attempts to help Jonks obtain the creature, but the encounter ends with its destruction rather than its capture. Soren reports dealing **227 damage in one turn** before any unverified reduction for resistances, and delivers the killing blow. The Nightwalker dissipates, leaving a mysterious spherical object that Jonks takes. The object is nicknamed Necroegg; its properties remain unknown.
+In the [[Shadowfell (Astodan)|Shadowfell]], [[Soren]] and [[Jonks]] face a [[Nightwalker]]. Soren attempts to help Jonks obtain the creature, but the encounter ends with its destruction rather than its capture. Soren reports dealing **227 damage in one turn** before any unverified reduction for resistances, and delivers the killing blow. The Nightwalker dissipates, leaving a mysterious spherical object that Jonks takes. The object is nicknamed [[Campaigns/Sands of Desolation/Other/Necroegg|Necroegg]]; its properties remain unknown.
 
 ### The aftermath
 

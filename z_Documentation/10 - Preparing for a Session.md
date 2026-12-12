@@ -149,6 +149,10 @@ Open a map or character sheet separately when useful. Avoid keeping so many tabs
 
 ↑ [[#Chapter 10 — Preparing for a Session|Back to top]]
 
+### Keep reconstruction material out of ordinary searches (optional)
+
+If an optional historical reconstruction archive is cluttering campaign lookups, open **Settings → Files & Links → Excluded files**, select **Manage**, and add the `Reconstruction` folder (or the appropriate archival subfolder). This hides excluded files from native Search, Graph and unlinked mentions and deprioritizes them in Quick Switcher and link suggestions; other plugins may behave differently. Check the effects in your own vault. The files remain available by direct navigation and links. Do not exclude live campaign notes merely to reduce results. This is a local preference, not a required plugin or framework setting, and it is not a privacy control. See [[z_Documentation/16 - Historical Reconstruction|Chapter 16]] for lossless archival consolidation.
+
 ## 7. A worked example — returning to Briarford
 
 Continue the fictional campaign from Chapters 5–9. Session 2, *The Empty Wagon*, ended with the recovered shipment returned to Mira Vale. The Lantern Guild rewarded the party, and they learned that a ward beneath the road deliberately extinguishes the lanterns. They did not yet establish why. The shipment quest is Completed and **The Midnight Lanterns** is Partially Answered.

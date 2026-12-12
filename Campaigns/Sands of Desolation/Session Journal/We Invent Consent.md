@@ -107,4 +107,4 @@ The party identifies former constituents of Sirvana as potential targets for rec
 > **Evidence boundaries:** Wiley confirms the Banshee’s Wail and party knowledge, Giles’s name and royal-guard role, the kingdom’s fragmentation after Isabel’s death, the exclusion of the Pirate Kingdom, the Scorpionox/Sorcerer Kingdom identity and its colony connection. Kris’s suspicion does not prove royal responsibility. Capture occurred at the ball; the subsequent Session 43 journal establishes the rescue date, superseding the provisional Session 41 attribution. Gill Bates and remaining attendance are unverified. No level progression inferred. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]].
 >
 
-> **Review:** [[SOD_Phase3_Batch12_Session42_Initial_Review|Session 42 initial review]].
+> **Review:** [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 04|Session 42 initial review]].

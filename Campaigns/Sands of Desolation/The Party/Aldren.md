@@ -11,7 +11,7 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Lawful Good
-statusAsOf: '[[Rest in Embers]]'
+statusAsOf: '[[Here comes Trouble, and make it Double]]'
 player: Ben
 race: Aarakocra
 class: '[[Fighter]]'
@@ -321,6 +321,8 @@ if (mysteries.length) {
 - **[[Waffles cries after a rock]] (Session 66):** Recounts his homeland’s deception, privately confronts [[Waffles]] over his account, and promises to help him. Witnessed the Fox revive Waffles at the end of Shadows Over Mourn.
 
 - **[[Rest in Embers]] (Session 67):** Investigates Ember’s Rest with Waffles and his Sand Soldier; companions aid his travel because he lacks darkvision.
+
+- **[[Here comes Trouble, and make it Double]] (Session 72):** Helps remove parasites and rescues injured companions; uses Mold Earth to aid Caspian, identifies the soul-linked nature of the injuries and protects camp with Mordenkainen’s Private Sanctum. Challenges Waffles over his attempt to conceal a parasite.
 
 ## Additional Details
 

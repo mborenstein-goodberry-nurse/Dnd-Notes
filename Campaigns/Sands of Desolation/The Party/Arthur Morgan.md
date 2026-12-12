@@ -35,7 +35,7 @@ relations:
 - person: '[[Sprout]]'
   type: Former warlock familiar (adopted by Soren after Arthur’s death)
   certainty: Confirmed by player review (Session 34)
-image: '[[z_Assets/Sands of Desolation/Arthur Morgan (2).jpg]]'
+image: '[[z_Assets/Sands of Desolation/Arthur - Character Portrait.png]]'
 party: Shadowfell
 ---
 # Arthur Morgan
@@ -347,7 +347,7 @@ if (mysteries.length) {
 - **[[A Soul of Light]]:** [[Damien Castellanos|Damien]] scouted the crater rim and identified the route to a structure and stairs leading down into the [[Luciferian Caldera|Caldera]].
 
 - **[[Leaving the Battlefield]] (Session 27):** The shared body is involved in the argument over joining the [[The Hemisphere of Gideon|engine hemispheres]]. The transcript associates the most violent gauntlet retaliation with [[Soren]]; the player thinks that attribution likely, but the precise transitions among Arthur, [[Damien Castellanos|Damien]] and Soren remain unclear. Do not assign all acts to Arthur as an individual.
-- **[[To the Infinidungeon!]] (Session 28):** Emily temporarily plays [[Mirage]] instead, while the Arthur/[[Damien Castellanos|Damien]]/[[Soren]] body takes a break. The shared body temporarily leaves the main company on a sidequest, as confirmed by the campaign note-taker during Batch 10. **Away** indicates temporary separation, not permanent departure, injury or death. The player recalls Damien undertaking the Wastes expedition with Thornwick; see [[SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]]. This does not establish Arthur’s control during individual scenes.
+- **[[To the Infinidungeon!]] (Session 28):** Emily temporarily plays [[Mirage]] instead, while the Arthur/[[Damien Castellanos|Damien]]/[[Soren]] body takes a break. The shared body temporarily leaves the main company on a sidequest, as confirmed by the campaign note-taker during Batch 10. **Away** indicates temporary separation, not permanent departure, injury or death. The player recalls Damien undertaking the Wastes expedition with Thornwick; see [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 11|Wastes expedition]]. This does not establish Arthur’s control during individual scenes.
 
 - **[[A Whole Thang]] (Session 34):** [[Sprout]], his carrot golem warlock familiar, is rediscovered by [[Noisy Owlbear|Owlbear]] in the cart.
 
@@ -386,6 +386,10 @@ if (mysteries.length) {
 ## Additional Details
 
 **Class build (OOC, confirmed by player Emily, November 2026):** Arthur uses the **Oath of Redemption** paladin subclass. Damien and Soren have different subclasses; see their supplemental biographies. Their builds should not be used to infer which person controlled a historical scene.
+
+> [!info]- ✧ Character reference artwork (December 2026)
+> ![[z_Assets/Sands of Desolation/Arthur Damien Soren - Character Reference.png|600]]
+> Arthur, Damien and Soren are depicted separately for reference, not as three simultaneously present bodies. Earlier Arthur profile artwork remains available: ![[z_Assets/Sands of Desolation/Arthur Morgan (2).jpg|240]].
 
 ### Shared Body — Identity Reference
 

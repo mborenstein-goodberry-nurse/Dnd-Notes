@@ -5,11 +5,11 @@ date: 04-20-2026
 campaign: Sands of Desolation
 world: Astodan
 summary: Hobgoblin pickpocket who joined the party in Anvil's Flame during Session 11.
-status: Active
+status: Player Departed
 aliases: []
 tags: []
 attitude: Friendly
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/A Mound of Flesh|A Mound of Flesh]]'
+statusAsOf:
 player: Alondra
 race: '[[Hobgoblin]]'
 class: null
@@ -61,7 +61,7 @@ image: '[[z_Assets/Sands of Desolation/Amorpha.jpg]]'
 
 ## Description
 
-**Level history (OOC):** Starting level 12 (Session 11); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Level 12 is documented by Session 11; exact timing relative to her introduction is not known. Continued participation at Session 37 is not independently verified; existing Active status retained.
+**Level history (OOC):** Starting level 12 (Session 11); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Level 12 is documented by Session 11; exact timing relative to her introduction is not known. Continued participation at Session 37 is not independently verified. Player departure was reported by Mason on December 12, 2026; the exact departure session and in-world fate are unknown. Previous status reference: [[Campaigns/Sands of Desolation/Session Journal/A Mound of Flesh|A Mound of Flesh]].
 
 Amorpha is a **hobgoblin** who joined the company in [[Worlds/Astodan/Places/Anvil's Flame|Anvil's Flame]]. She presented herself as an opportunistic pickpocket, stealing several companions' coin purses shortly after arriving. Her precise age, clothing, distinctive features, and fighting style have not been reliably established; the earlier records do not support a more detailed physical portrait.
 
@@ -71,7 +71,7 @@ The party first met Amorpha in [[Campaigns/Sands of Desolation/Session Journal/A
 
 ## Personality & Motivations
 
-Amorpha's actions establish a **bold, opportunistic approach to theft**, including taking risks that create friction with otherwise friendly people. She has continued traveling with the company while trying to understand the dreams and the threatening figure connected to them. At [[Campaigns/Sands of Desolation/Session Journal/Travel & Lore for Weary|Narci's grove]], she heard warnings about whom she chooses to steal from and about the meaning of her dreams. The sources do **not** establish her ultimate goal, her moral code, or whether she intends to give up stealing; those should remain open rather than be inferred from the jokes at the table.
+Amorpha's actions establish a **bold, opportunistic approach to theft**, including taking risks that create friction with otherwise friendly people. During her travels with the company, she tried to understand the dreams and the threatening figure connected to them. At [[Campaigns/Sands of Desolation/Session Journal/Travel & Lore for Weary|Narci's grove]], she heard warnings about whom she chooses to steal from and about the meaning of her dreams. The sources do **not** establish her ultimate goal, her moral code, or whether she intends to give up stealing; those should remain open rather than be inferred from the jokes at the table.
 
 ## Relationships & Affiliations
 ```dataviewjs

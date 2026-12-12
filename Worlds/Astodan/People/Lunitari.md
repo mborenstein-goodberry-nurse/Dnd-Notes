@@ -309,4 +309,4 @@ if (mysteries.length) {
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
 
 > [!note]- OOC later progression evidence
-> See [[SOD_Phase3_Batch12_Supplemental_Evidence|Batch 12 supplemental evidence]] for player-confirmed later multiclass/patron information. Exact timing remains unverified; the historical checkpoint is unchanged.
+> See [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 10|Batch 12 supplemental evidence]] for player-confirmed later multiclass/patron information. Exact timing remains unverified; the historical checkpoint is unchanged.

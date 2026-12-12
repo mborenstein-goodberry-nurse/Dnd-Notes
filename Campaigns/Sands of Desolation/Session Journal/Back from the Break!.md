@@ -1,5 +1,5 @@
 ---
-sessionNum: 74
+sessionNum: 75
 type: Session Journal
 date: 07-03-2026
 campaign: Sands of Desolation
@@ -89,7 +89,7 @@ party: Shadowfell
 
 The Shadowfell party is within approximately half a day's journey of a [[The Necrotic Spires|Necrotic Spire]]. [[Wynn]], [[Ozzy]], [[Thornwick]] and [[Waffles]] awaken to discover that Jonks and Soren are missing. In the distance, a Nightwalker and other figures are launched into the air amid flashes of light. They hurry toward the disturbance.
 
-Waffles travels in snake form around Wynn's shoulders. Wynn stumbles into Thornwick after a **natural 1 on an [[Athletics]] check**, and falls again on a subsequent **[[Athletics]] check of 6**. Waffles remains attached despite the falls. The group eventually reaches the others in a barren forest, where a wave of necrotic energy washes over them. Jonks appears injured and cradles a conspicuous bulge beneath his robes. Soren explains that it is the object left by the Nightwalker rather than an actual pregnancy, and tells the others about JJ's death. The object is nicknamed Necroegg; its nature remains unknown.
+Waffles travels in snake form around Wynn's shoulders. Wynn stumbles into Thornwick after a **natural 1 on an [[Athletics]] check**, and falls again on a subsequent **[[Athletics]] check of 6**. Waffles remains attached despite the falls. The group eventually reaches the others in a barren forest, where a wave of necrotic energy washes over them. Jonks appears injured and cradles a conspicuous bulge beneath his robes. Soren explains that it is the object left by the Nightwalker rather than an actual pregnancy, and tells the others about JJ's death. The object is nicknamed [[Campaigns/Sands of Desolation/Other/Necroegg|Necroegg]]; its nature remains unknown.
 
 ### Planning the assault
 
@@ -120,7 +120,7 @@ The infiltrators disappear from sight and advance. After the agreed delay, Waffl
 > 10. [[Aldren]]
 > 11. [[Jonks]]
 
-The spire's defenders include a Nightwalker, multiple Bodaks and Shadows. A Death Knight emerges from the spire and appears to direct its defenses. It hurls a blast of fire and necrotic energy toward the party, and the rhinoceros is lost during the fighting. Recurring necrotic lair effects require a **DC 23 [[Constitution]] saving throw**, inflicting further damage and temporarily reducing maximum hit points. The Nightwalker uses Finger of Doom against Wynn, leaving him unable to act for part of the battle.
+The spire's defenders include a Nightwalker, multiple [[The Wanderer's Guide to the Multiverse/Bestiary/Bodak|Bodaks]] and [[The Wanderer's Guide to the Multiverse/Bestiary/Shadow|Shadows]]. A [[The Wanderer's Guide to the Multiverse/Bestiary/Death Knight|Death Knight]] emerges from the spire and appears to direct its defenses. It hurls a blast of fire and necrotic energy toward the party, and the rhinoceros is lost during the fighting. Recurring necrotic lair effects require a **DC 23 [[Constitution]] saving throw**, inflicting further damage and temporarily reducing maximum hit points. The Nightwalker uses Finger of Doom against Wynn, leaving him unable to act for part of the battle.
 
 [[Aldren]] and [[Jonks]] take more active roles as their players arrive. The others fight the undead and try to survive the repeated waves while [[Damien Castellanos|Damien]] and Thornwick approach the base of the spire. They conceal the bombs so that the defenders will not readily discover them. Damien and Thornwick coordinate their actions and activate the two devices in the same round, beginning the **three-round countdown**.
 

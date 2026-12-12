@@ -1,30 +1,30 @@
 # Sands of Desolation - Phase 3 Reconstruction Status
 
-> **Reconstruction progress tracker.** This lists **reviewed historical checkpoints**, not the campaign's actual current Session 93 position. The Git commit/merge states must be updated only after those actions are confirmed locally.
+> **Reconstruction progress tracker.** This lists **reviewed historical checkpoints**, not the latest live session (currently normalized 90, legacy 94). The Git commit/merge states must be updated only after those actions are confirmed locally.
 
 | Batch | Sessions included | Review state | Evidence and handoff |
 |---|---|---|---|
-| 0 - Foundations | Session 0 and pre-campaign setup | Reviewed | [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch0_Change_Review|Batch 0 Review]] |
-| 1 - First adventures | Sessions 1, 2, 2.5, 3 | **Reviewed; ready for SOD-Migration commit** | [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch1_Final_Closeout|Batch 1 Final Closeout]] |
-| 2 - Towers of Icarus | Sessions 4-6 | **Player reviewed; final QC patch ready for import; commit unverified** | [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch2_Final_Closeout|Batch 2 Closeout]] |
+| 0 - Foundations | Session 0 and pre-campaign setup | Reviewed | [[Reconstruction/Sands of Desolation/Batch Records/Batch 00 - Reconstruction Record#Source 01|Batch 0 Review]] |
+| 1 - First adventures | Sessions 1, 2, 2.5, 3 | **Reviewed; ready for SOD-Migration commit** | [[Reconstruction/Sands of Desolation/Batch Records/Batch 01 - Reconstruction Record#Source 02|Batch 1 Final Closeout]] |
+| 2 - Towers of Icarus | Sessions 4-6 | **Player reviewed; final QC patch ready for import; commit unverified** | [[Reconstruction/Sands of Desolation/Batch Records/Batch 02 - Reconstruction Record#Source 10|Batch 2 Closeout]] |
 | 3 - Early consequences | Sessions 7–9 | Historically reviewed; branch import/commit not reverified here | [[Reconstruction/Sands of Desolation/Phase 2/SOD_Phase_2_Master_Session_Evidence_Crosswalk|Evidence Crosswalk]] (no dedicated Batch 3 closeout found in this folder) |
-| 4 - Caldera groundwork | Sessions 10–12 | Reviewed; import/commit not reverified here | [[Reconstruction/Sands of Desolation/Phase 3/SOD_Batch4_Worldbuilding_Pass2_Review|Batch 4 Worldbuilding Review]] |
-| 5 - Next encounters | Sessions 13–15 | Reviewed; import/commit not reverified here | [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch5_Worldbuilding_Review|Batch 5 Worldbuilding Review]] |
-| 6 - Gaps and revelations | Sessions 15.5–18 | Reviewed (Session 18 evidence remains sparse); import/commit not reverified here | [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch6_Worldbuilding_Review_and_Manifest|Batch 6 Review]] |
-| 7 - Toward the Caldera | Sessions 19–21 | Reviewed; import/commit not reverified here | [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch7_Worldbuilding_Review_and_Manifest|Batch 7 Review]] |
-| 8 - The Caldera | Sessions 22–24 | **Player-reviewed; final static audit passed; last import/commit not yet confirmed** | [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch8_Final_Closeout|Batch 8 Closeout]] |
+| 4 - Caldera groundwork | Sessions 10–12 | Reviewed; import/commit not reverified here | [[Reconstruction/Sands of Desolation/Batch Records/Batch 04 - Reconstruction Record#Source 05|Batch 4 Worldbuilding Review]] |
+| 5 - Next encounters | Sessions 13–15 | Reviewed; import/commit not reverified here | [[Reconstruction/Sands of Desolation/Batch Records/Batch 05 - Reconstruction Record#Source 06|Batch 5 Worldbuilding Review]] |
+| 6 - Gaps and revelations | Sessions 15.5–18 | Reviewed (Session 18 evidence remains sparse); import/commit not reverified here | [[Reconstruction/Sands of Desolation/Batch Records/Batch 06 - Reconstruction Record#Source 07|Batch 6 Review]] |
+| 7 - Toward the Caldera | Sessions 19–21 | Reviewed; import/commit not reverified here | [[Reconstruction/Sands of Desolation/Batch Records/Batch 07 - Reconstruction Record#Source 08|Batch 7 Review]] |
+| 8 - The Caldera | Sessions 22–24 | **Player-reviewed; final static audit passed; last import/commit not yet confirmed** | [[Reconstruction/Sands of Desolation/Batch Records/Batch 08 - Reconstruction Record#Source 13|Batch 8 Closeout]] |
 
-| 9 - The Sovereign & Mausoleum | Sessions 25–28 | **Player-reviewed; final static audit passed; final import/commit not yet confirmed** | [[SOD_Phase3_Batch9_Final_Closeout|Batch 9 Closeout]] |
+| 9 - The Sovereign & Mausoleum | Sessions 25–28 | **Player-reviewed; final static audit passed; final import/commit not yet confirmed** | [[Reconstruction/Sands of Desolation/Batch Records/Batch 09 - Reconstruction Record#Source 13|Batch 9 Closeout]] |
 
-| 10 - Infinite Mausoleum | Sessions 29–32 (legacy 29, 30, 32, 33) | **Player-reviewed; final scoped static QA passed after corrective overlay; final import/commit pending** | [[SOD_Phase3_Batch10_Final_Closeout|Batch 10 Closeout]] · [[SOD_Phase3_Batch10_Clarification_Ledger|Clarification ledger]] |
+| 10 - Infinite Mausoleum | Sessions 29–32 (legacy 29, 30, 32, 33) | **Player-reviewed; final scoped static QA passed after corrective overlay; final import/commit pending** | [[Reconstruction/Sands of Desolation/Batch Records/Batch 10 - Reconstruction Record#Source 09|Batch 10 Closeout]] · [[Reconstruction/Sands of Desolation/Batch Records/Batch 10 - Reconstruction Record#Source 06|Clarification ledger]] |
 
-| 11 - Mausoleum conclusion & Sirvana | Sessions 33–36 (legacy 35, 37, 39, 40) | **Player-reviewed; final scoped static QA passed after corrective overlay; import/commit pending** | [[SOD_Phase3_Batch11_Final_Closeout|Batch 11 Closeout]] · [[SOD_Phase3_Batch11_Clarification_Ledger|Clarification ledger]] |
+| 11 - Mausoleum conclusion & Sirvana | Sessions 33–36 (legacy 35, 37, 39, 40) | **Player-reviewed; final scoped static QA passed after corrective overlay; import/commit pending** | [[Reconstruction/Sands of Desolation/Batch Records/Batch 11 - Reconstruction Record#Source 09|Batch 11 Closeout]] · [[Reconstruction/Sands of Desolation/Batch Records/Batch 11 - Reconstruction Record#Source 05|Clarification ledger]] |
 
-| 12 - Sirvana unrest & reunification | Sessions 37–42 (39 and 41 gaps; rescue moved to 43) | **Supplemental player-reviewed; scoped static audit passed December 5; final documentation import, commit and sync pending; Zach follow-ups non-blocking** | [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Supplemental_Closeout|Supplemental closeout]] |
+| 12 - Sirvana unrest & reunification | Sessions 37–42 (39 and 41 gaps; rescue moved to 43) | **Supplemental player-reviewed; scoped static audit passed December 5; final documentation import, commit and sync pending; Zach follow-ups non-blocking** | [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 09|Supplemental closeout]] |
 
-| 13 - Helm summit & Arthur’s death | Sessions 43–46 | **Player/DM reviewed; supplemental integration and scoped static QA passed; actual final export verified; live rendering/commit/sync unverified** | [[SOD_Phase3_Batch13_Final_Closeout|Batch 13 closeout]] |
+| 13 - Helm summit & Arthur’s death | Sessions 43–46 | **Player/DM reviewed; supplemental integration and scoped static QA passed; actual final export verified; live rendering/commit/sync unverified** | [[Reconstruction/Sands of Desolation/Batch Records/Batch 13 - Reconstruction Record#Source 11|Batch 13 closeout]] |
 
-| 14 - Helm aftermath & Draconia | Sessions 47–49 | **Player/DM reviewed; actual final export verified; scoped static QA passed after closeout corrections; closeout import/commit/sync pending** | [[SOD_Phase3_Batch14_Final_Closeout|Batch 14 closeout]] · [[SOD_Phase3_Batch14_Final_Checks_Audit|Final audit]] |
+| 14 - Helm aftermath & Draconia | Sessions 47–49 | **Player/DM reviewed; actual final export verified; scoped static QA passed after closeout corrections; closeout import/commit/sync pending** | [[Reconstruction/Sands of Desolation/Batch Records/Batch 14 - Reconstruction Record#Source 08|Batch 14 closeout]] · [[Reconstruction/Sands of Desolation/Batch Records/Batch 14 - Reconstruction Record#Source 07|Final audit]] |
 
 ## Supplemental historical clarifications — Batches 0–9 (November 2026)
 
@@ -37,7 +37,7 @@ DM Wiley's and player Emily's spoiler-limited retrospective clarifications for S
 3. Keep chronological distinctions between what happened, what was known at the time, DM recap statements, original paper notes, and later player recollection.
 4. Use path-qualified wikilinks with readable aliases, and link relevant creatures, items, spells, People, Places, quests, and mysteries.
 5. Treat currently `Undiscovered` future quests as hidden until their discovery sessions. Maintain accurate worldbuilding frontmatter at each checkpoint.
-6. End the next batch with a source/decision closeout like [[SOD_Phase3_Batch2_Final_Closeout|Batch 2's closeout]], not only an initial import review. Preserve PDFs, photographs and ledgers unchanged.
+6. End the next batch with a source/decision closeout like [[Reconstruction/Sands of Desolation/Batch Records/Batch 02 - Reconstruction Record#Source 10|Batch 2's closeout]], not only an initial import review. Preserve PDFs, photographs and ledgers unchanged.
 7. If Dataview looks inconsistent with correct source metadata, **restart Obsidian first**; then inspect queries or cached metadata only if necessary.
 
 ## Permanent evidence policy
@@ -47,3 +47,40 @@ Keep Phase 2 ledgers and the master crosswalk, original Google Docs PDF, Zach ph
 **World names:** Astodan = world; Astofen = elven kingdom; The Grand Eye = continent.
 
 **Folder relocation:** The current Sands of Desolation reconstruction root is `Reconstruction/Sands of Desolation/`. Archived import manifests and instructions may retain their original pre-relocation paths; treat them as historical records, not current import destinations.
+
+## Batch 22 chronology reconciliation — December 12, 2026
+
+The June 12 and June 25, 2026 sessions were recovered from contemporaneous player messages; Mason accepts the June 12 session's existence after reviewing Discord. No original legacy numbers assigned to these two sessions. The following dated mapping supersedes provisional normalized labels for this range, not original source labels. Original transcripts, original journal snapshots, and historical review filenames/content remain as recorded. Prior Batch 22 reviews use their then-current normalized numbers (72, 73, 74, 75); resolve by date/title or this mapping. Existing live journal filenames are deliberately unchanged, including numeric legacy filenames, to preserve evidence links. Future unnamed sessions may be titled when reconstructed. No future narrative has been reviewed in this pass.
+
+| Canonical | Legacy/source label | Date | Journal | Evidence / state |
+|---:|---:|---|---|---|
+| 72 | 78 | 05-22-2026 | [[Campaigns/Sands of Desolation/Session Journal/Here comes Trouble, and make it Double|Here comes Trouble, and make it Double]] | A35; approved |
+| 73 | — | 06-12-2026 | [[Campaigns/Sands of Desolation/Session Journal/Shadows of Discord|Shadows of Discord]] | Emily Q2 June 12; recovered |
+| 74 | — | 06-25-2026 | [[Campaigns/Sands of Desolation/Session Journal/Two Against the Night|Two Against the Night]] | Emily Q2 June 25 + A36 recap; approved |
+| 75 | 79 | 07-03-2026 | [[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]] | A36; approved |
+| 76 | 80 | 07-09-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 80|Session 80]] | A37–38; approved partial |
+| 77 | 81 | 07-17-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 81|Session 81]] | Missing recording; pending reconstruction |
+| 78 | 82 | 07-24-2026 | [[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]] | A39–40 |
+| 79 | 83 | 07-31-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 83|Session 83]] | A41 |
+| 80 | 84 | 08-14-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 84|Session 84]] | A42 |
+| 81 | 85 | 08-21-2026 | [[Campaigns/Sands of Desolation/Session Journal/Penny in the Air....|Penny in the Air...]] | A43 |
+| 82 | 86 | 08-28-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 86|Session 86]] | A44 |
+| 83 | 87 | 09-04-2026 | [[Campaigns/Sands of Desolation/Session Journal/Daniel's Last Session|Daniel's Last Session]] | A45–46 |
+| 84 | 88 | 09-11-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 88|Session 88]] | A47 |
+| 85 | 89 | 09-18-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 89|Session 89]] | A48–49 |
+| 86 | 90 | 09-25-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 90|Session 90]] | A50 |
+| 87 | 91 | 11-14-2026 | [[Campaigns/Sands of Desolation/Session Journal/Dying for Pie|Dying for Pie]] | Later backlog |
+| 88 | 92 | 11-20-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 92|Session 92]] | Original archive endpoint (legacy 92) |
+| 89 | 93 | 12-04-2026 | [[Campaigns/Sands of Desolation/Session Journal/Krack a Lackin|Krack a Lackin]] | Later backlog |
+| 90 | 94 | 12-11-2026 | [[Campaigns/Sands of Desolation/Session Journal/Experimental Gloryholes|Experimental Gloryholes]] | December 11 live journal and transcript; pending reconstruction |
+
+Original archive target: 88 main sessions (legacy 92). Current inventory: 90 main sessions (legacy 94), plus four fractional journals and Session 0. Batch 22 covers 72–76, including the two recovered sessions; 76/90 (84.4%) through the drafted/previously reviewed historical checkpoint, 14 main sessions remaining. Original archive milestone: 76/88 (86.4%), 12 remaining. Batch 22 is not closed; import, recovered journal approval and final QA remain pending.
+
+
+## Batch 22 final closeout — December 12, 2026
+
+| Batch | Sessions | Review state | Evidence |
+|---|---|---|---|
+| 22 | 72–76 | Player/DM reviewed; actual final export verified; static closeout audit passed with minor reference correction | [[Reconstruction/Sands of Desolation/Batch Records/Batch 22 - Reconstruction Record#Final audit and closeout|Batch 22 closeout]] |
+
+Current checkpoint: 76/90 (84.4%), original milestone 76/88 (86.4%). 22/27 planned batches complete. Batch 23 covers 77–79 provisionally. Closeout patch import, Git commit and branch synchronization are not verified. Earlier status statements above remain historical snapshots.

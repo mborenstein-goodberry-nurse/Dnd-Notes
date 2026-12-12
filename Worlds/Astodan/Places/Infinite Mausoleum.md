@@ -690,7 +690,7 @@ if (results.length) {
 > [!warning]- ✧ Out-of-Character Knowledge
 > Keep player-only information separate from what the party knows.
 > Link the original OOC source note here when applicable.
-> Retrospective clarification (November 27, 2026): the precise timing of earlier revelations remains uncertain; the test’s purpose was established by Session 33; see the [[SOD_Phase3_Batch10_Clarification_Ledger|restricted reconstruction ledger]]. The first-room meeting with the Curator is confirmed but not dated to a specific session.
+> Retrospective clarification (November 27, 2026): the precise timing of earlier revelations remains uncertain; the test’s purpose was established by Session 33; see the [[Reconstruction/Sands of Desolation/Batch Records/Batch 10 - Reconstruction Record#Source 06|restricted reconstruction ledger]]. The first-room meeting with the Curator is confirmed but not dated to a specific session.
 
 > [!warning]- ✧ Session 42 — provisional historical lead
-> The surviving notes mention “same people as the mausoleum” alongside Anuberath, the Sorcerer Kingdom and the Equalizer War. The player’s interpretation is provisional; this does not identify the mausoleum’s builders, occupants or connection to the Scorpinox Empire. See [[SOD_Phase3_Batch12_Clarification_Ledger|clarification ledger]].
+> The surviving notes mention “same people as the mausoleum” alongside Anuberath, the Sorcerer Kingdom and the Equalizer War. The player’s interpretation is provisional; this does not identify the mausoleum’s builders, occupants or connection to the Scorpinox Empire. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 06|clarification ledger]].

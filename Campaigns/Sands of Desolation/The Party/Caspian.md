@@ -10,7 +10,7 @@ aliases: []
 tags: []
 attitude: Friendly
 alignment: Lawful Good
-statusAsOf: '[[Waffles cries after a rock]]'
+statusAsOf: '[[Here comes Trouble, and make it Double]]'
 player: River
 race: null
 class: '[[Paladin]]'
@@ -310,6 +310,8 @@ if (mysteries.length) {
 - **[[Castlevania]] (Session 65):** A28 recap confirms he guided the expedition to Castle Ravenbrook; presence inside and player attendance unconfirmed.
 
 - **[[Waffles cries after a rock]] (Session 66):** Guides the group north and investigates the occupied flail snail shell. The group survives the encounter, but combat details are missing. His guidance is credited in Session 67; River was probably absent, so no specific later action is assigned.
+
+- **[[Here comes Trouble, and make it Double]] (Session 72):** The Fox severs his ability to use his wings. Caspian identifies [[Worlds/Astodan/People/Helm (Deity)|Helm]] as his deity; an accidental invocation summons an [[Worlds/Astodan/People/Envoy of Myrkul|envoy of Myrkul]], not the god himself. The envoy partially restores one wing, takes **20 years of his lifespan**, and leaves a whitish hand-shaped mark. He remains unable to fly. The envoy describes the injury as an eternal curse and claims it cannot lift it while the responsible being remains in the land.
 
 ## Additional Details
 

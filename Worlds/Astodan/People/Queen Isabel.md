@@ -18,7 +18,10 @@ location: '[[Isabel''s Castle]]'
 home: null
 origin: null
 affiliations: []
-relations: []
+relations:
+- person: '[[Godric Griffith]]'
+  type: Great-great-grandfather
+  certainty: Confirmed by DM (December 2026)
 portrait: null
 ---
 # Queen Isabel
@@ -55,7 +58,7 @@ portrait: null
 
 ## Description
 
-The original monarch of the [[Griffin Empire]] and the adventurers’ patron, who commissioned their mission to reclaim [[The Wastes]]. The empire was known for inclusion and opposition to slavery. Reports from [[Garth]] and [[Zonk]] later described altered policies, the rise of the [[Red Church]], and the imprisonment of her aide [[Sir Alabaster]]. In [[Hit the Ground Running|Session 68]] the party exposes [[Biara]] impersonating the queen at [[Isabel's Castle]]. Diane’s Sending is unanswered at that time. In Session 70, the genuine queen is found alive in a concealed antimagic cage and released. She is distinct from [[Isabelle]], the former queen of Sirvana.
+The original monarch of the [[Griffin Empire]] and the adventurers’ patron, who commissioned their mission to reclaim [[The Wastes]]. The empire was known for inclusion and opposition to slavery. Reports from [[Garth]] and [[Zonk]] later described altered policies, the rise of the [[Red Church]], and the imprisonment of her aide [[Sir Alabaster]]. In [[Hit the Ground Running|Session 68]] the party exposes [[Biara]] impersonating the queen at [[Isabel's Castle]]. Diane’s Sending is unanswered at that time. In Session 70, the genuine queen is found alive in a concealed antimagic cage and released. She is the great-great-granddaughter of [[Godric Griffith]], as confirmed by the family-tree discovery and subsequent DM clarification. She is distinct from [[Isabelle]], the former queen of Sirvana.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -316,5 +319,5 @@ if (mysteries.length) {
 > [!note]- ✧ Name distinction
 > [[We Invent Consent|Session 42]] recognition concerns the party member [[Isabelle]], former queen of the united Kingdom of Sirvana. This note tracks Queen Isabel of the [[Griffin Empire]]; do not merge identities or change this NPC’s status based on the tavern scene.
 
-**Lineage:** [[Isabel’s Family Tree]] is found in the prison and given to Diane. Godric Griffith and a grandmother are mentioned in a garbled passage; the exact relationship remains pending Wiley. No familial relation is entered.
+**Lineage:** [[Isabel’s Family Tree]] is found in the prison and given to Diane. Wiley subsequently confirms that Isabel is [[Godric Griffith]]’s great-great-granddaughter. The intermediate generations and the identity or membership of the grandmother mentioned in the garbled passage remain unresolved.
 

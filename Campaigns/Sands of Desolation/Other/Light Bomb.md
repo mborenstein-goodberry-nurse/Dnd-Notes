@@ -20,11 +20,12 @@ tags: []
 #### Features/Abilities
 
 - Fictional magical effect: eradicates beings affected by active taint of [[The Fox]], including [[Nightwalker|Nightwalkers]] and active cursed beings within its area. [[Chalar-Nali|Char]] warns that a bearer of [[Thornwick]]’s cursed mask is at risk.
-- For the spire mission, two must be activated together at the base of a spire; **1-minute timer**, cannot be stopped once activated. Radius not quantified.
+- For the spire mission, two must be activated together at the base of a spire; **three-round timer** (revised from one minute in Session 75), cannot be stopped once activated. Radius not quantified.
 - Applicability to [[Waffles]]’s specific condition remains unknown.
 
 ### Notes
 
-- [[Rest in Embers]]: [[Chalar-Nali]] supplies **6 Light Bombs**, divided equally between [[Thornwick]] and [[Damien Castellanos|Damien]] (three each). None used at this checkpoint.
+- [[Rest in Embers]]: [[Chalar-Nali]] supplies **6 Light Bombs**, divided equally between [[Thornwick]] and [[Damien Castellanos|Damien]] (three each). None used at that checkpoint.
+- [[Back from the Break!]] (Session 75): The countdown is revised to **three rounds**. Damien and Thornwick activate **two Light Bombs** together at the first spire and destroy it. Four remain, assuming no further losses; custody of the remaining devices is not securely established.
 
-*Source: A31 02:06–02:19 and 02:31–02:34; approved Session 67 journal.*
+*Source: A31 02:06–02:19 and 02:31–02:34; approved Session 67 journal; A36 and Session 75 evidence review.*

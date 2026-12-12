@@ -160,6 +160,8 @@ These are illustrative values and link names; verify actual targets in the curre
 
 Inside a Markdown table, escape the alias separator in a wikilink so it is not read as a column delimiter: `[[Worlds/Example World/People/Mira Vale\|Mira Vale]]`. Outside tables use the ordinary unescaped alias separator. Validate consistent table column counts using unescaped pipes, and inspect live rendering when possible. New note names can also make older short links ambiguous; check affected basenames across the vault and qualify the intended targets, rather than renaming unrelated notes automatically.
 
+When a full path is necessary in ordinary prose, add a concise display alias (for example, `[[Worlds/Example World/People/Mira Vale|Mira Vale]]`) rather than exposing the entire path to the reader. Check aliases in relationship entries as well as prose, using the existing schema and escaping rules. Retain explicit paths when they prevent ambiguity.
+
 ### The NEW marker
 
 The Session Journal uses a small inline marker for meaningful first introductions. The established format is:

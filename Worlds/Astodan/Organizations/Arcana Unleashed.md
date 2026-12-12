@@ -326,10 +326,10 @@ if (quests.length) {
 > **[[Worlds/Astodan/People/Zayn Elrash|Zayn Elrash]]**
 > ![[z_Assets/Sands of Desolation/Zayn Elrash (Arcana Unleashed).png|240]]
 >
-> **[[Worlds/Astodan/People/Karnet|Karnet]]** — individual portrait not yet available.
+> **[[Worlds/Astodan/People/Karnet|Karnet]]** — individual reference supplied December 2026; its historical period is not established. See his profile.
 
 > [!warning]- ✧ Out-of-Character Knowledge
-> Retrospective roster: [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]], [[Worlds/Astodan/People/Godric Griffith|Godric Griffith]], [[Worlds/Astodan/People/Zayn Elrash|Zayn Elrash]], [[Worlds/Astodan/People/Karnet|Karnet]]; [[Worlds/Astodan/People/Thrax|Thrax]] was the original fifth member (Wiley). See [[SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|supplemental evidence]]. The five corroborated historical affiliations populate the member table; this does not establish present-day membership or what the party recognized in Session 40.
+> Retrospective roster: [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]], [[Worlds/Astodan/People/Godric Griffith|Godric Griffith]], [[Worlds/Astodan/People/Zayn Elrash|Zayn Elrash]], [[Worlds/Astodan/People/Karnet|Karnet]]; [[Worlds/Astodan/People/Thrax|Thrax]] was the original fifth member (Wiley). See [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 05|supplemental evidence]]. The five corroborated historical affiliations populate the member table; this does not establish present-day membership or what the party recognized in Session 40.
 
 > [!warning]- ✧ Batch 19 retrospective evidence
 > Full five-member portrait supplied by Mason on December 10, 2026. One member left and the party broke up before the Equalizer War; the departing member and causal sequence are unknown. Wiley and Emily encouraged asking what the party’s original purpose was. This is an OOC hint, not a revealed answer or evidence of what the party knew at Session 65. Original incomplete portrait is retained in [[Painting - Arcana Unleashed]].

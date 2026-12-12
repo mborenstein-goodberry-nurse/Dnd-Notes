@@ -4,7 +4,7 @@ date: 12-10-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Unresolved
-summary: How are some former members of Arcana Unleashed still active or otherwise present in the modern era, which members persisted, and what explains their apparent longevity or changed nature?
+summary: How are former members of Arcana Unleashed still present or active, which persisted, and what explains their apparent longevity, changed nature or possible shared identities?
 people:
 - '[[Godric Griffith]]'
 - '[[Graves Hellborne]]'
@@ -39,6 +39,9 @@ tags: []
 
 > [!warning]- OOC supplemental evidence — December 10, 2026
 > Mason recalls a clue dating the Equalizer War to roughly one thousand years ago, give or take; its precise original source and whether it dates the war's end are unverified. Distinguish this from the original briefing's approximate thousand-year war duration. The group disbanded before the war, and Godric disappeared afterward. This raises the longevity question but does not establish every member survived, continuous existence, a shared explanation, or the identity of a departing member. Journal dates are evidence anchors rather than the date of this OOC question.
+
+> [!warning]- OOC supplemental evidence — December 11, 2026
+> Two related hypotheses warrant attention: [[Campaigns/Sands of Desolation/Mysteries/Karnet and Skeletor's Identity|Karnet and Skeletor's Identity]] and [[Campaigns/Sands of Desolation/Mysteries/Thrax and Drax’s Draconic Form|Thrax and Drax’s Draconic Form]]. The first is strongly suspected by Mason following Emily’s attempted explanation and Wiley’s smile; the second has explicit verbal assent from Wiley to Zach’s statement. Neither establishes a common longevity mechanism, additional membership, or an in-character revelation. See [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Karnet Is Skeletor Theory|Karnet Is Skeletor Theory]] and [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Drax and Thrax Shared Identity Theory|Drax and Thrax Shared Identity Theory]].
 
 ## Discoveries
 

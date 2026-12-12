@@ -14,7 +14,7 @@ fc-date:
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
-summary: Locate and reach Thornwick’s son, believed to be in a keep in the distant Shadowfell city, and reunite with him.
+summary: Reach Thornwick’s son, believed to be held in a Shadowfell castle, and reunite with him; the Fox claims he has been disfigured.
 tags: []
 questGiver: []
 assigned: null
@@ -77,6 +77,9 @@ Thornwick seeks a reunion with his son. Learning the son’s whereabouts and cir
 
 - **[[Waffles cries after a rock]] (Session 66):** [[Damien Castellanos|Damien]] promises to help Thornwick find his son in return for his earlier assistance.
 - **[[Rest in Embers]] (Session 67):** [[Chalar-Nali]] has not seen his son; her assistance may provide a route into the city. No new confirmed location or reunion.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]] (Session 75):** The Fox claims the son wants to see Thornwick, has lost his mouth and legs, and has changed since the earlier Wish. Thornwick vows to erase the Fox from every plane. The claims are unverified; no reunion occurs.
+- **[[Campaigns/Sands of Desolation/Session Journal/Session 80|Session 76]] (Session 76):** The party reiterates that destroying two spires is necessary to obtain a secret route into the castle where they believe the son is held. The speaker who promised the route is unclear.
 
 #### Rewards
 

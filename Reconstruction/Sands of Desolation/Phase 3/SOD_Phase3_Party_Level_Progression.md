@@ -1,6 +1,6 @@
 # Sands of Desolation - Party Level Progression
 
-**Checkpoint:** Session 71, May 8, 2026 (Batch 21 final review).
+**Checkpoint:** Session 76, July 9, 2026 (Batch 22 final review).
 
 This is an out-of-character reconstruction ledger, not a record of in-world knowledge. Numeric character `level` fields are working values for the historical checkpoint, not necessarily verified individual sheet values.
 
@@ -105,4 +105,9 @@ Material Plane sessions 69–71 retain working level **16**; no new award establ
 | Goose | Unknown | Individual starting/current level not verified; preserve null metadata |
 | Falatir | 11 (historical working) | Ben reports Sorcerer 10 / Warlock 1 / Cleric 2, total 13; timing unresolved. Do not alter historical milestone or starting level 9. |
 
-Retain existing separate party progression and individual uncertainties. See [[SOD_Phase3_Batch21_Final_Closeout]].
+Retain existing separate party progression and individual uncertainties. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record#Source 08|SOD_Phase3_Batch21_Final_Closeout]].
+
+
+## Batch 22 checkpoint — Session 76 (July 9, 2026)
+
+Shadowfell sessions 72–76 retain working party level 16. No new advancement established at this checkpoint; Material Plane remains at its prior working level. Individual level uncertainty remains, including Caspian. Linus Lightfoot and Amorpha are Player Departed; preserve their last working level and do not infer a departure session. No future advancement applied. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 22 - Reconstruction Record#Final audit and closeout|Batch 22 closeout]].

@@ -43,15 +43,15 @@ party: Shadowfell
 > > > > ### People & Encounters
 > > > > - Vampiric slugs
 > > > > - [[The Fox]]
-> > > > - Darkmantles
-> > > > - Thornwick's genie patron
+> > > > - [[The Wanderer's Guide to the Multiverse/Bestiary/Darkmantle|Darkmantles]]
+> > > > - [[Worlds/Astodan/People/Thornwick's Genie Patron|Thornwick's genie patron]]
 > > > > - [[Nightwalker|Nightwalkers]]
-> > > > - Envoy of Myrkul <span class="new-tag">new</span>
-> > > > - Helm (mentioned)
+> > > > - [[Worlds/Astodan/People/Envoy of Myrkul|Envoy of Myrkul]] <span class="new-tag">new</span>
+> > > > - [[Worlds/Astodan/People/Helm (Deity)|Helm]] (mentioned)
 > > >
 > > > > [!todo|purple no-title no-icon]
 > > > > ### Gains
-> > > > - Makeshift leg braces ([[Waffles]]; **half movement speed**)
+> > > > - [[Campaigns/Sands of Desolation/Other/Makeshift Leg Braces|Makeshift leg braces]] ([[Waffles]]; **half movement speed**)
 > > >
 > >
 > > > [!todo|red no-title no-icon]
@@ -69,7 +69,7 @@ party: Shadowfell
 > > - [[Thornwick]], [[Caspian]] and [[Waffles]] fall unconscious at a pillar in a pool of black ichor. [[The Fox]] severs their soul-linked control of wings or legs.
 > > ---
 > > **Retreat and recovery**
-> > - Darkmantles emerge. The group escapes to the left passage; healing fails to restore mobility. Thornwick's patron offers aid or a boon for enduring a week without flight.
+> > - [[The Wanderer's Guide to the Multiverse/Bestiary/Darkmantle|Darkmantles]] emerge. The group escapes to the left passage; healing fails to restore mobility. Thornwick's patron offers aid or a boon for enduring a week without flight.
 > > ---
 > > **The first spire**
 > > - The party emerges about a day's travel from the nearest spire. Two [[Nightwalker|Nightwalkers]] are aware of them. [[Aldren]] establishes a protected camp.

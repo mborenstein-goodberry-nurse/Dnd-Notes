@@ -3,7 +3,7 @@ type: Session Journal
 date: 07-24-2026
 campaign: Sands of Desolation
 world: Astodan
-sessionNum: 82
+sessionNum: 78
 fc-calendar: Sands of Desolation
 fc-date:
   year: 0
@@ -50,7 +50,7 @@ gameDate: Unknown (historical date not verified)
 > 
 > > [!footer] 
 > > ## Previous Session 
-> > [[Campaigns/Sands of Desolation/Session Journal/Session 81|Session 81]]
+> > [[Campaigns/Sands of Desolation/Session Journal/Session 81|Session 77]]
 
 ### Recap 
 We are headed to the Northern Spire to destroy it as it is less defended 

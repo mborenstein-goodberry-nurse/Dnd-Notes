@@ -78,6 +78,8 @@ Rename through Obsidian rather than an external file manager when practical, so 
 
 ↑ [[#Chapter 7 — Session Journals and Character References|Back to top]]
 
+When auditing navigation, verify both the intended Previous Session destination and the footer itself. Compare its quote depth and blank-line separators with a known working journal. The footer must remain outside the collapsed Detailed Scene Overview and visible in normal Reading view. Check the previous-session chain after inserting or renumbering a journal; inspect actual rendering locally rather than treating a valid link as proof that the footer is visible.
+
 ## 3. Journal properties: what drives the automatic features
 
 The fields at the top of the note are its properties (the underlying YAML frontmatter). Most are populated on creation. Do not remove the generated identifiers simply to make the Properties panel shorter.

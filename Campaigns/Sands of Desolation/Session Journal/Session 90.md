@@ -3,7 +3,7 @@ type: Session Journal
 date: 09-25-2026
 campaign: Sands of Desolation
 world: Astodan
-sessionNum: 90
+sessionNum: 86
 fc-calendar: Sands of Desolation
 fc-date:
   year: 0
@@ -50,7 +50,7 @@ gameDate: Unknown (historical date not verified)
 > 
 > > [!footer] 
 > > ## Previous Session 
-> > [[Campaigns/Sands of Desolation/Session Journal/Session 89|Session 89]]
+> > [[Campaigns/Sands of Desolation/Session Journal/Session 89|Session 85]]
 
 ## Log
 [[Hisirdoux]] is back!!! Give her the [[Lucky]] feat to keep her! 

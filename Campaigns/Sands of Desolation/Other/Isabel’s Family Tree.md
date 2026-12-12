@@ -17,10 +17,10 @@ tags: []
 
 #### Features/Abilities
 
-- Text details and precise relationships not securely transcribed. Godric Griffith, a grandmother and probable Arcana Unleashed are mentioned.
+- Wiley confirms [[Queen Isabel]] is the great-great-granddaughter of [[Godric Griffith]]. The intermediate generations and grandmother’s identity remain unknown. [[Arcana Unleashed]] is the confirmed organization name, not proof of the grandmother’s membership.
 
 ### Notes
 
-- BearCrest finds it in a chest with texts and gives it to [[Diane]] (A34 02:44–02:47). Wiley clarification pending. Do not infer any genealogical link.
+- BearCrest finds it in a chest with texts and gives it to [[Diane]] (A34 02:44–02:47). Wiley confirms the great-great-grandparent relationship (December 2026); no other genealogical link is established.
 
 *Source: [[What Goes Up, Must Come Down]], A34; descriptive working name.*

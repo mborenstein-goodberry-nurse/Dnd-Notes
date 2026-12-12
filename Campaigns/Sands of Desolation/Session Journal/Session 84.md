@@ -3,7 +3,7 @@ type: Session Journal
 date: 08-14-2026
 campaign: Sands of Desolation
 world: Astodan
-sessionNum: 84
+sessionNum: 80
 fc-calendar: Sands of Desolation
 fc-date:
   year: 0
@@ -52,7 +52,7 @@ gameDate: Unknown (historical date not verified)
 > 
 > > [!footer] 
 > > ## Previous Session 
-> > [[Campaigns/Sands of Desolation/Session Journal/Session 83|Session 83]]
+> > [[Campaigns/Sands of Desolation/Session Journal/Session 83|Session 79]]
 
 ### Log
 Phoebe gets cart-sick 

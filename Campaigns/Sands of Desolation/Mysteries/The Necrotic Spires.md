@@ -4,9 +4,7 @@ date: 11-05-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: Three Shadowfell beacons reportedly converge the planes; counterparts exist on both planes. What raised and powers
-  them, whose soul was used, how does the merger work, and what are its extent, reversibility and historical relationships,
-  including the possible link to Weary’s Keep?
+summary: What raised and powers the spires, whose soul was used, and how do the beacons drive convergence and relate to the Fox’s afflictions? Their extent, reversibility and historical links remain uncertain.
 people:
 - '[[Warrick]]'
 - '[[Wonder]]'
@@ -24,7 +22,7 @@ places:
 - '[[Ember''s Rest]]'
 - '[[City of Brass (Shadowfell)]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]'
-lastSeen: '[[Rest in Embers]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Session 80|Session 76]]'
 tags: []
 ---
 # [[The Necrotic Spires]]
@@ -69,6 +67,12 @@ tags: []
 - **[[We Go Under Mourn]] (Session 63):** The expedition directly observes counterparts of the Material Plane spires across the Shadowfell, pulsing with necrotic energy. Narci describes the merger as recent and sends the party to sever the connection. This establishes a corresponding presence on both planes, not the exact mechanism, number of operational beacons, or a confirmed destruction method. The operational objective remains [[Sever the Planar Connection]].
 
 - **[[Rest in Embers]] (Session 67):** [[Chalar-Nali]] reports that three great beacons around the [[City of Brass (Shadowfell)|City of Brass]] drive convergence. Disabling two may interfere with it; the Shadar-Kai supply paired [[Light Bomb|Light Bombs]]. No beacon has yet been disabled and the ritual, soul, power source, exact scope and reversibility are not established. The operational objectives belong in [[Destroy the Spires]] and [[Sever the Planar Connection]].
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Here comes Trouble, and make it Double|Here comes Trouble, and make it Double]] (Session 72):** Nightwalkers guard the first spire and appear aware of the expedition; a further patrol accompanies undead. The mechanism of their awareness is unknown.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]] (Session 75):** The first spire emits waves of necrotic damage that temporarily reduce maximum hit points and is defended by undead including a Death Knight. Paired Light Bombs consume the structure in light. Waffles’ right leg and one of Thornwick’s wings regain function immediately afterward. This establishes a temporal association with partial recovery, not a proven causal mechanism, universal cure, or confirmed global effect on convergence.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Session 80|Session 76]] (Session 76):** The demilich offers conflicting assessments of the northern spire’s defenses. The party chooses that spire. Neither the reliability of its account nor the relationship of the Cult of Bones to the spires is established. Operational steps belong to [[Destroy the Spires]] and [[Sever the Planar Connection]].
 
 ## Discoveries
 

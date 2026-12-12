@@ -20,6 +20,9 @@ relations:
 - person: '[[Wynn]]'
   type: Divine patron of
   certainty: Confirmed by Wynn’s testimony
+- person: '[[Queen Isabel]]'
+  type: Great-great-granddaughter
+  certainty: Confirmed by DM (December 2026)
 aliases: []
 summary: First king of the Griffin Empire, historical Arcana Unleashed member and Wynn’s patron; disappeared after
   the Equalizer War (retrospective lore).
@@ -62,7 +65,7 @@ tags: []
 
 ## Description
 
-The first king of the [[Griffin Empire]] and historical member of [[Arcana Unleashed]], identified in the [[Painting - Arcana Unleashed|group portrait]]. [[Wynn]] names Godric as his patron in [[The Gay Clicker|Session 57]]. His apparent ascension, current form, whereabouts and the means by which he acquired patron-level power are unknown.
+The first king of the [[Griffin Empire]] and historical member of [[Arcana Unleashed]], identified in the [[Painting - Arcana Unleashed|group portrait]]. [[Wynn]] names Godric as his patron in [[The Gay Clicker|Session 57]]. He is [[Queen Isabel]]’s great-great-grandfather, as confirmed by the DM following the family-tree discovery. His apparent ascension, current form, whereabouts and the means by which he acquired patron-level power are unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -299,10 +302,12 @@ if (mysteries.length) {
 
 - **[[The Gay Clicker]] (Session 57):** Wynn names Godric as his patron. Identified as the Griffin Empire’s first king and historical Arcana Unleashed member. Ascension mechanism and current form unknown.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/What Goes Up, Must Come Down|What Goes Up, Must Come Down]] (Session 70):** The family tree found by BearCrest and given to Diane establishes Queen Isabel’s lineage; Wiley later confirms that she is Godric’s great-great-granddaughter. Intermediate generations remain unidentified.
+
 ## Additional Details
 
 > [!warning]- ✧ Arcana Unleashed — retrospective artwork and lore
-> The historical portrait is assigned to Godric by elimination from the supplied set; the contributor confirms the roster, not the individual artwork assignment in words. The image shows a historical appearance, not necessarily his current form. Source: [[SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|Arcana Unleashed supplemental evidence]].
+> The historical portrait is assigned to Godric by elimination from the supplied set; the contributor confirms the roster, not the individual artwork assignment in words. The image shows a historical appearance, not necessarily his current form. Source: [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 05|Arcana Unleashed supplemental evidence]].
 
 > The historical artwork is displayed in the overview.
 

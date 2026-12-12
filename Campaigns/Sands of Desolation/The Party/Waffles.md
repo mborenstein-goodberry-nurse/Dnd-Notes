@@ -11,7 +11,7 @@ aliases: []
 tags: []
 attitude: Helpful
 alignment: Lawful Neutral
-statusAsOf: '[[Rest in Embers]]'
+statusAsOf: '[[Back from the Break!]]'
 player: Mason
 race: '[[Yuan Ti]]'
 class:
@@ -337,6 +337,9 @@ if (mysteries.length) {
 - **[[Waffles cries after a rock]] (Session 66):** Shares his history with Aldren, Caspian and Damien/Soren, withholding the bargain. Aldren recalls witnessing his revival at the end of Shadows Over Mourn; Waffles promises to follow Aldren’s lead.
 
 - **[[Rest in Embers]] (Session 67):** Investigates black flames at [[Ember's Rest]], helps [[Jonks]] and [[Thornwick]], and acquires a [[Shadow Sword]] and at least one [[Shadow Dagger]]. The company is marked in the Shadowfell. Whether the [[Light Bomb]] warning applies to him is unknown.
+
+- **[[Here comes Trouble, and make it Double]] (Session 72):** The Fox severs the connection between his soul and legs, leaving them physically intact but unusable. Snake form remains mobile. Damien constructs [[Campaigns/Sands of Desolation/Other/Makeshift Leg Braces|braces]] allowing **half speed**, requiring **1 minute to don** or **1 minute to doff**; they fall away on transformation. The retained vampiric slug is lost for good.
+- **[[Back from the Break!]] (Session 75):** Destruction of the first spire restores his right leg; left leg remains unusable.
 
 ## Additional Details
 

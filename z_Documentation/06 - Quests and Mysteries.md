@@ -361,6 +361,10 @@ Completing or resolving a record is not the same as deleting it. Retaining old q
 
 ↑ [[#Chapter 6 — Quests and Mysteries|Back to top]]
 
+### Preserve player theories without promoting them to canon
+
+Record an OOC theory in the appropriate player-knowledge or theory record, with the exact relevant statement, attribution, date or source locator, degree of certainty, and competing explanations where useful. Distinguish a participant’s inference, a GM reaction, explicit GM assent, and an established in-world discovery. A reaction is not confirmation; even explicit OOC confirmation is not automatically character knowledge. Keep OOC evidence in clearly labeled, appropriately restricted sections and cross-reference the theory from affected notes without merging identities or changing canonical relationship properties prematurely. Do not invent discovery dates for OOC-only mysteries. Review supporting and contradictory evidence through play, without a mandatory escalation deadline or spoiler-seeking questions. A collapsed callout is not access control.
+
 ## 7. Troubleshooting
 
 For an apparently stale Dataview table, **reload or reopen the affected note first**. If that does not help, fully close and reopen Obsidian. If the display is still incorrect, check the following before editing a query or script.

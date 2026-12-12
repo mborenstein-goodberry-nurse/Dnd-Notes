@@ -33,9 +33,13 @@ Soren is a **third distinct person** sharing one physical body with [[Campaigns/
 
 Soren's first **significant identified involvement** in the reconstructed campaign chronology relates to events in [[Session of Nat 20s|Session 17]]. The later DM recollection establishes a confession to certain original party members; the exact timing of that conversation is unverified.
 
+> [!info] ✧ Character reference
+> ![[z_Assets/Sands of Desolation/Soren - Character Portrait.png|240]]
+> *Player-supplied artwork, December 2026. See [[Campaigns/Sands of Desolation/The Party/Arthur Morgan#Shared Body — Identity Reference|shared-body reference]]; no separate roster entry.*
+
 ## Description & Personality
 
-Soren is a paladin and a distinct individual who inhabits the same shapeshifting body as [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]], formerly shared with [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]]. His usual individual appearance is not securely established. The shared body currently has a prosthetic leg; the scarred, red-haired, red-eyed fighter seen in the vision of the devastated settlement is not confirmed to represent his usual form.
+Soren is a paladin and a distinct individual who inhabits the same shapeshifting body as [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]], formerly shared with [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]]. The December 2026 player-supplied character reference depicts Soren with red hair, red eyes and dark adventuring attire. The shared body currently has a prosthetic leg; the scarred, red-haired, red-eyed fighter seen in the vision of the devastated settlement is not confirmed to represent his usual form.
 
 Soren has a **direct, irreverent, and forceful** manner. He is willing to resort to extreme violence, and his confession regarding the devastated Outskirts settlement demonstrates the severity of which he is capable. Yet he also displays attachment and concern for others: he has aided companions in danger and regards [[Worlds/Astodan/People/Sprout|Sprout]] as his adopted child following Arthur's death. His fierce attachment to those he cares about exists alongside his capacity for destructive behavior. The full nature of his personal allegiances and motivations remains incompletely understood by the party.
 
@@ -107,6 +111,8 @@ Soren’s relationship with Sprout and shared-body relationship with Damien are 
 - **[[The Shadows Loom]] (Session 64):** Both Soren and Damien are recorded making Wisdom saves during the expedition; the exact speaker of the shared-body account of anger and loss is uncertain.
 
 - **[[Waffles cries after a rock]] (Session 66):** Explains that he and [[Damien Castellanos]] have reached an agreement about sharing their body; they do not know how they came to coexist and share the goal of killing [[Graves Hellborne]].
+
+- **[[Two Against the Night]] (Session 74):** Battles a Nightwalker alongside Jonks, dealing a reported **227 damage in one turn** before resistance adjustments are known, and delivers the killing blow. JJ dies during the encounter; Jonks obtains a mysterious sphere.
 
 ## Shared Body
 

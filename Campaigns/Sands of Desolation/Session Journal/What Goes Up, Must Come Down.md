@@ -148,7 +148,7 @@ The search ends at a seemingly solid wall flanked by two magical, draconic-looki
 
 [[Alaric]] casts [[Guiding Bolt]] at a brazier, causing it to glow blue. [[Phoebe]] ultimately lights both braziers with radiant strikes, and the hidden door opens when both are lit simultaneously.
 
-Inside, the party finds [[Queen Isabel]] confined within an antimagic cage, a familiar [[Painting - Arcana Unleashed|painting probably depicting Arcana Unleashed]], and several chests. Isabel reports that Rose was present and had supplied Biara with manticores. The chests contain the cage key, texts, and a [[Isabel’s Family Tree|family tree of Isabel Griffin’s lineage]]. The family tree is passed to [[Diane]]; the relationship to [[Godric Griffith]] and the grandmother reference are unclear; the organization name is provisionally interpreted as [[Arcana Unleashed]]. The key is used to release Isabel.
+Inside, the party finds [[Queen Isabel]] confined within an antimagic cage, a familiar [[Painting - Arcana Unleashed|painting depicting Arcana Unleashed]], and several chests. Isabel reports that Rose was present and had supplied Biara with manticores. The chests contain the cage key, texts, and a [[Isabel’s Family Tree|family tree of Isabel Griffin’s lineage]]. [[BearCrest]] passes the family tree to [[Diane]]. Queen Isabel is [[Godric Griffith]]’s great-great-granddaughter (subsequent DM clarification). The organization is [[Arcana Unleashed]]; the grandmother reference remains unclear. The key is used to release Isabel.
 
 **[[Return Queen Isabel]] is completed.**
 

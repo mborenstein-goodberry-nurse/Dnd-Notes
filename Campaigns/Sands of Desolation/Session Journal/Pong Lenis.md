@@ -112,7 +112,7 @@ Workers begin extending and repairing the coach. After learning the resin is sti
 - Where are Dawn and Dusk, and will they be recovered safely?
 
 > [!warning]- ✧ OOC Reconstruction Provenance
-> **Sources:** November 14, 2025; legacy 57 → canonical 51. Original journal and A10 (Session 57 – Recording 10, timestamped TXT/SRT). Evidence anchors and original journal preserved in `SOD_Phase3_Batch15_Session51_Initial_Review.md`. Historical in-game date unverified.
+> **Sources:** November 14, 2025; legacy 57 → canonical 51. Original journal and A10 (Session 57 – Recording 10, timestamped TXT/SRT). Evidence anchors and original journal preserved in [[Reconstruction/Sands of Desolation/Batch Records/Batch 15 - Reconstruction Record#Source 02|SOD_Phase3_Batch15_Session51_Initial_Review.md]]. Historical in-game date unverified.
 >
 > **Uncertainty:** Diane, Weary, Isabelle and Wynn have clear present-tense participation. A forest hunting scene and a private exchange suggest the shared-body companion may be active, but attribution is not secure; Jonks, Thornwick, Ozzy, Leora and Ehud are not established as active participants by this recording. Do not infer departures. The jar finding supersedes the previous impression in Session 50; the earlier report has been reconciled. The Far Realm is a proposed identification, not a confirmed plane. Schlitterfrog and Packs Jenis are joke-laden references, not verified map entries. Repairs and display case are commissioned, not confirmed completed. Related worldbuilding notes were integrated in Batch 15.
 

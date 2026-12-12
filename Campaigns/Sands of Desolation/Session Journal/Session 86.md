@@ -3,7 +3,7 @@ type: Session Journal
 date: 08-28-2026
 campaign: Sands of Desolation
 world: Astodan
-sessionNum: 86
+sessionNum: 82
 fc-calendar: Sands of Desolation
 fc-date:
   year: 0
@@ -50,7 +50,7 @@ gameDate: Unknown (historical date not verified)
 > 
 > > [!footer] 
 > > ## Previous Session 
-> > [[Penny in the Air...|Balloon in the Air...]]
+> > [[Campaigns/Sands of Desolation/Session Journal/Penny in the Air....|Penny in the Air....]]
 
 ## Meowgi Returns 
 Meowgi reappears in a puff of smoke, and falls out of the basket 

@@ -3,7 +3,7 @@ type: Session Journal
 date: 09-04-2026
 campaign: Sands of Desolation
 world: Astodan
-sessionNum: 87
+sessionNum: 83
 fc-calendar: Sands of Desolation
 fc-date:
   year: 0
@@ -55,7 +55,7 @@ gameDate: Unknown (historical date not verified)
 > 
 > > [!footer] 
 > > ## Previous Session 
-> > [[Campaigns/Sands of Desolation/Session Journal/Session 86|Session 86]]
+> > [[Campaigns/Sands of Desolation/Session Journal/Session 86|Session 82]]
 
 ## Skeleton Revealed
 We start to make our way across the wastes. Everything here is dead. Some gain a point of [[Exhaustion]] 

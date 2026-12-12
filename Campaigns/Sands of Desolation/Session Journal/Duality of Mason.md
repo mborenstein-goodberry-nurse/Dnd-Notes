@@ -105,7 +105,7 @@ At a tavern run by Arnald <span class="new-tag">new</span>, a human, [[Campaigns
 
 After discussing the town, the group remains near the tavern. [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] slips out into the riots around the [[Worlds/Astodan/Organizations/Mechanical Wonders|Mechanical Wonders]] guild hall, where guards hold the crowd back with pikes. The session ends amid the unrest.
 
-The returning companions had been on a separately played expedition through the Wastes to seek Thornwick’s son. They acquired Gork as a sidekick and guide; see [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]] for the undated account.
+The returning companions had been on a separately played expedition through the Wastes to seek Thornwick’s son. They acquired Gork as a sidekick and guide; see [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 11|Wastes expedition]] for the undated account.
 
 ## ✧ Questions & Mysteries
 
@@ -119,6 +119,6 @@ The returning companions had been on a separately played expedition through the 
 >
 > **Sources:** IMG_8056.HEIC, IMG_8057.HEIC and IMG_8058.HEIC, under Reconstruction/Sands of Desolation/Sources/Zach’s notes. The original journal is an unfilled template. Starred table remarks concerning the session title are omitted from the in-character account. Kona Threeman is player-confirmed; Karnet spelling is player-confirmed by later evidence; Gork and Arnald spellings remain provisional. The third page is dated July 25 and explicitly marks the session end; its starred Order’s Demand line is not treated as a completed action here, since the August 1 page records that action. The reference to Arthur remembering a name (possibly “Beledrama”) is unclear. The notes describe missing brothers in the public encounter and a brother’s disappearance as the motivation for the guild investigation; the exact number and relationship are unverified. The initial basin/container and delivered alloy are recorded in sequence without assuming their precise relationship. The spell name Vortex Warp is inferred from “vortex warps.” The body/rumors line is ambiguous. Player review: Zach’s replacement PC Kona is a French-accented, frequently smoking kobold; Initial recollection suggests Bard, possibly College of Eloquence; Session 38’s recorded Order’s Demand also supports possible Order Domain Cleric levels. Class/subclass remain unverified pending Zach. Arthur and Thornwick’s return supported; Isabelle, Jonks and Nocturne attendance unknown. Player recalls Kona likely inspired the riot over living conditions. Karnet is familiar and becomes relevant later (OOC only). Ozzy became attached to Gork; timing/context unknown. Other questions remain open. Class and exact individual sheet level remain unverified; worldbuilding review uses shared level 13.
 >
-> **Later evidence:** [[SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|Arcana Unleashed supplemental evidence]]. Karnet is the confirmed spelling; other historical questions remain open.
+> **Later evidence:** [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 05|Arcana Unleashed supplemental evidence]]. Karnet is the confirmed spelling; other historical questions remain open.
 >
-> **Review:** [[SOD_Phase3_Batch12_Session37_Initial_Review|Session 37 initial review]].
+> **Review:** [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 01|Session 37 initial review]].

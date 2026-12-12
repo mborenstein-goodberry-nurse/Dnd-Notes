@@ -55,7 +55,7 @@ tags: []
 
 ## Description
 
-Personal assistant to [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]], as identified in the handwritten notes when Thornwick and Arthur rejoin the party in Sirvanna. A gnome recruited during Thornwick and Damien’s separate expedition through the Wastes. He served as a guide with knowledge of the region, comparable to Noisy Owlbear’s role. The precise circumstances of recruitment are disputed. See [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]].
+Personal assistant to [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]], as identified in the handwritten notes when Thornwick and Arthur rejoin the party in Sirvanna. A gnome recruited during Thornwick and Damien’s separate expedition through the Wastes. He served as a guide with knowledge of the region, comparable to Noisy Owlbear’s role. The precise circumstances of recruitment are disputed. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 11|Wastes expedition]].
 
 In Helm, Gork’s soul is exchanged to facilitate [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]]’s return. [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] reacts with grief and anger. The recipient of the soul and precise transaction remain unknown. In [[Campaigns/Sands of Desolation/Session Journal/Hit the Ground Running|Hit the Ground Running]] (Session 68), his body is present in the Material Plane party’s cart at [[Worlds/Astodan/Places/Crownsburrow|Crownsburrow]]. It is described as marionette-like and comatose; the table recalls that it has been healed when injured. No return of his soul or recovery of consciousness is confirmed.
 

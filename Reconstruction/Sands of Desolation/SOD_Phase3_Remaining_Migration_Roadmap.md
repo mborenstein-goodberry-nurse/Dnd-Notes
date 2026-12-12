@@ -5,25 +5,22 @@ tags:
 ---
 # Sands of Desolation — Remaining Migration Roadmap
 
-> [!info] Planning snapshot — December 11, 2026
-> Phase 3, Batch 21 reviewed through Session 71; actual final export checked. Batch 22 is next. Dalton’s axe and Veldrin questions are answered. One stale quest placeholder requires local deletion; Wiley and Ben follow-ups remain non-blocking. This roadmap reflects reviewed checkpoints and provisional future numbering, not a final chronology or proof of Git synchronization.
+> [!info] Current planning snapshot — December 12, 2026
+> Batch 22 reviewed through normalized Session 76 (July 9); final vault export verified December 12, 2026. Archive consolidation and Handbook amendments are present. Batch 23 is next. Original recording and legacy labels remain unchanged. Closeout overlay import and Git synchronization remain unverified.
 
 ## Progress at a glance
 
 | Milestone | Status |
 |---|---|
-| Last reviewed main session | 71 — Telephone with Emily (Missed Session) (May 8, 2026) |
-| Completed batch | 21 — Sessions 69–71 |
-| Next batch | 22 — Sessions 72–74 (proposed) |
-| Original archived target (projected numbering) | 86 (legacy Session 92) |
-| Main sessions reviewed against original scope | 71 of 86 (82.6%); 15 remaining |
-| Latest tracked session label | 93 (provisional; later labels not yet normalized) |
-| Progress against latest tracked target | 71 of 93 (76.3%), illustrative only |
-| Sessions remaining before recordings resume | 0 — recordings resume consistently in Batch 17 |
-| Assigned recording coverage, Sessions 50–86 | 32 of 37 (~86%) |
-| Assigned recording coverage, Sessions 57–86 | 28 of 30 (~93%) |
+| Last completed batch | 22 — Sessions 72–76 |
+| Next work | 23 — Sessions 77–79 |
+| Reviewed historical checkpoint | 76 of 90 main sessions (84.4%); 14 remaining |
+| Original archive milestone | 88 (legacy 92); 76 of 88 (86.4%); 12 remaining |
+| Latest dated live journal | 90 (legacy 94), December 11, 2026 |
+| Next batch | 23 — Sessions 77–79 (proposed) |
+| Planned batches | 27 through the current live target; 22 closed, five remaining; boundaries provisional |
 
-Counts exclude fractional sessions and include documented evidence-gap checkpoints, not only fully recoverable narratives. The actual Batch 21 Final export contains 76 unique reviewed checkpoint journals (0–71 including 2.5, 15.5, 49.5 and 68.5). The original target of 86 and the later tracked label 93 are planning figures: seven additional main sessions is a provisional catch-up estimate, not a verified count of post-archive sessions. Later journals still use legacy numbering; normalize the backlog before comparing totals. Worldbuilding and final consolidation are separate from session-count progress.
+Counts exclude Session 0 and four fractional journals. The recovered June 12 and June 25 sessions add two main sessions relative to the original normalized archive projection. The latest legacy label is not the current canonical number. See dated reconciliation in the [[SOD_Phase_2_Master_Session_Evidence_Crosswalk|Evidence Crosswalk]].
 
 ## Batch 12 — Finish the handwritten evidence
 
@@ -38,7 +35,7 @@ Counts exclude fractional sessions and include documented evidence-gap checkpoin
 | 41 | Unknown | August 29; documented evidence gap; original notes sought |
 | 42 | We Invent Consent | Two photographs and partial original journal |
 
-Batch 12 player review and supplemental static audit completed December 5, 2026. Session 39 remains a documented gap; Session 41 is also a gap after Batch 13 established that Thornwick’s rescue occurred in Session 43. Local commit and branch synchronization are unverified. Zach’s additional notes and answers are non-blocking and may be incorporated later. See [[SOD_Phase3_Batch12_Supplemental_Closeout|Supplemental closeout]].
+Batch 12 player review and supplemental static audit completed December 5, 2026. Session 39 remains a documented gap; Session 41 is also a gap after Batch 13 established that Thornwick’s rescue occurred in Session 43. Local commit and branch synchronization are unverified. Zach’s additional notes and answers are non-blocking and may be incorporated later. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 09|Supplemental closeout]].
 
 ### Batch 12 worldbuilding and closeout
 
@@ -73,7 +70,7 @@ No known recordings or handwritten pages are assigned to these sessions. Session
 - [x] Five-card dashboard correction, approved Party card standard and Handbook documentation; retrospective Party card pass through Session 38.
 - [x] Supplemental evidence integration; Diane’s biological father confirmed as Joseph Caldwell; unresolved pendant and other family details retained.
 - [x] Correct treaty chronology, Intrix attribution, Helm rename, Waveland classification and the Pit location.
-- [x] Scoped static QA and actual final export verification (see [[SOD_Phase3_Batch13_Final_Checks_Audit|Batch 13 audit]] and [[SOD_Phase3_Batch13_Final_Closeout|closeout]]).
+- [x] Scoped static QA and actual final export verification (see [[Reconstruction/Sands of Desolation/Batch Records/Batch 13 - Reconstruction Record#Source 10|Batch 13 audit]] and [[Reconstruction/Sands of Desolation/Batch Records/Batch 13 - Reconstruction Record#Source 11|closeout]]).
 - [ ] Verify live rendering and local Git commit/branch synchronization; outstanding clarification questions are non-blocking.
 
 ## Batch 14 — Finish the journal-only era (complete)
@@ -88,7 +85,7 @@ No known recordings or handwritten pages are assigned to these sessions. Session
 
 Reviewed original journals, recollections and later recaps. Applied working level 14 to eligible active PCs in this batch by approved reconstruction convention; Arthur's individual final working level stays 13. The exact award date is unresolved (September 26, October 3 and October 10 are candidates). Track Damien/Soren's injury, grief, and lost access to Arthur's abilities without introducing later Xander revelations prematurely. Carry outstanding evidence forward via the [[Reconstruction/Sands of Desolation/Deferred Evidence Ledger|Deferred Evidence Ledger]].
 
-Batch 14 player/DM review and actual-export verification complete; see [[SOD_Phase3_Batch14_Final_Closeout|Batch 14 closeout]]. Zorth and Giles duplicate identities resolved; remaining evidence non-blocking. Closeout import and local commit/sync remain pending.
+Batch 14 player/DM review and actual-export verification complete; see [[Reconstruction/Sands of Desolation/Batch Records/Batch 14 - Reconstruction Record#Source 08|Batch 14 closeout]]. Zorth and Giles duplicate identities resolved; remaining evidence non-blocking. Closeout import and local commit/sync remain pending.
 
 ## Batches 15–16 — Recordings return (complete)
 
@@ -104,7 +101,7 @@ Batch 14 player/DM review and actual-export verification complete; see [[SOD_Pha
 | 55 | Bring Back Bang! | Original journal |
 | 56 | Thornwick Fingered Gideon... TO DEATH!!! | Original journal, player/DM recollections, A16 retrospective context; major outcomes recovered |
 
-Batch 15 covers Sessions 50–52; its final audit is present in this export ([[SOD_Phase3_Batch15_Final_Checks_Audit|Batch 15 audit]]). Batch 16 covers Sessions 53–56, with all four journals and consolidated worldbuilding reviewed and Wiley’s answers integrated. Level 15 was established in Session 52 and retained through Session 56. Both guardians died in Session 56; remaining heart destruction belongs to Session 57. Exact combat mechanics and city damage remain incompletely documented. See [[SOD_Phase3_Batch16_Final_Closeout|Batch 16 closeout]]. The standalone Batch 15 closeout is not present in this export; this roadmap catches up the reviewed checkpoint without claiming a separate closeout was imported.
+Batch 15 covers Sessions 50–52; its final audit is present in this export ([[Reconstruction/Sands of Desolation/Batch Records/Batch 15 - Reconstruction Record#Source 10|Batch 15 audit]]). Batch 16 covers Sessions 53–56, with all four journals and consolidated worldbuilding reviewed and Wiley’s answers integrated. Level 15 was established in Session 52 and retained through Session 56. Both guardians died in Session 56; remaining heart destruction belongs to Session 57. Exact combat mechanics and city damage remain incompletely documented. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 16 - Reconstruction Record#Source 10|Batch 16 closeout]]. The standalone Batch 15 closeout is not present in this export; this roadmap catches up the reviewed checkpoint without claiming a separate closeout was imported.
 
 ### Transition to two adventuring parties
 
@@ -126,7 +123,7 @@ Following the events involving Gideon and the Sovereign, the campaign begins run
 | 58 | All the Homies love Garth the Guild Guard | A17 |
 | 59 | Diamonds are a Girl's Best Friend | A18 (two transcript versions), A19 |
 
-Both parties advance to level 16 in Session 57; subsequent advancement is party-specific. Material Plane sessions 58–59 reviewed. See [[SOD_Phase3_Batch17_Final_Closeout]] and [[SOD_Phase3_Batch17_Final_Checks_Audit]]. Player review complete; correction overlay and deletion manifest require local import. No Git action performed.
+Both parties advance to level 16 in Session 57; subsequent advancement is party-specific. Material Plane sessions 58–59 reviewed. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 17 - Reconstruction Record#Source 09|SOD_Phase3_Batch17_Final_Closeout]] and [[Reconstruction/Sands of Desolation/Batch Records/Batch 17 - Reconstruction Record#Source 08|SOD_Phase3_Batch17_Final_Checks_Audit]]. Player review complete; correction overlay and deletion manifest require local import. No Git action performed.
 
 ## Batches 18–19 — Complete (reviewed through Session 65)
 
@@ -139,7 +136,7 @@ Both parties advance to level 16 in Session 57; subsequent advancement is party-
 | 64 | The Shadows Loom | A25 |
 | 65 | Castlevania | A26–27 |
 
-Batch 18 final audit is present. Batch 19 actual export checked; see [[SOD_Phase3_Batch19_Final_Checks_Audit]] and [[SOD_Phase3_Batch19_Final_Closeout]]. Both parties retain working level 16 at the Batch 19 checkpoint. The Shadowfell arc provides new planar geography, the Raven Queen's imprisonment, the Fox's takeover, and Arcana Unleashed history. No new mandatory DM questions.
+Batch 18 final audit is present. Batch 19 actual export checked; see [[Reconstruction/Sands of Desolation/Batch Records/Batch 19 - Reconstruction Record#Source 10|SOD_Phase3_Batch19_Final_Checks_Audit]] and [[Reconstruction/Sands of Desolation/Batch Records/Batch 19 - Reconstruction Record#Source 11|SOD_Phase3_Batch19_Final_Closeout]]. Both parties retain working level 16 at the Batch 19 checkpoint. The Shadowfell arc provides new planar geography, the Raven Queen's imprisonment, the Fox's takeover, and Arcana Unleashed history. No new mandatory DM questions.
 
 ### Standing reconstruction refinements (owner-approved Batch 19)
 
@@ -151,7 +148,7 @@ Batch 18 final audit is present. Batch 19 actual export checked; see [[SOD_Phase
 
 ## Batches 20 onward — The recording-rich era
 
-**Sessions 69–86 | April 2026 onward**
+**Sessions 69–88 | April 2026 onward (reconciled archive target)**
 
 The prior inventory assigned recordings to 28 of the 30 main sessions from 57–86; Sessions 57–71 are now reviewed. Some have multiple recordings and original journals. Return to approximately three-session batches, adjusting for narrative boundaries, supplemental sessions, and the two-party structure.
 
@@ -160,8 +157,8 @@ The prior inventory assigned recordings to 28 of the 30 main sessions from 57–
 | 66 | March 20, 2026 | Reviewed; A28–30; duplicate date corrected |
 | 68.5 | April 16, 2026 | Omnomicon Question Session; reviewed supplemental journal |
 | 71 | May 8, 2026 | Reviewed; Emily journal, Discord notes and voice message; Ben briefing clarification |
-| 75 | July 17, 2026 | Missed session; blank journal and no known recording |
-| 86 | Latest archived | Transcript available; journal needs creation |
+| 77 | July 17, 2026 | Missed session; blank journal and no known recording |
+| 88 | Latest archived | Transcript available; journal needs creation |
 
 Level 16 is established (January 16, 2026, Recording 16). Future progression checkpoints include level 17 (by July 17/24, 2026, later journal and Recording 39). Verify dates and party attribution as reconstruction reaches them; do not advance current historical metadata prematurely.
 
@@ -175,7 +172,7 @@ Level 16 is established (January 16, 2026, Recording 16). Future progression che
 | 39 | August 15, 2025 | Await possible additional notes from Zach |
 | 41 | August 29, 2025 | Documented gap; seek original notes; rescue established in Session 43 |
 | 56 | January 9, 2026 | Major outcomes recovered through original journal, A16 context and player/DM recollection; exact blows and damage unknown (non-blocking) |
-| 75 | July 17, 2026 | Seek notes, recaps, and clarification from participants |
+| 77 | July 17, 2026 | Seek notes, recaps, and clarification from participants |
 
 ### Chronology and evidence assignment questions
 
@@ -209,20 +206,19 @@ Distinguish direct evidence, player recollection, DM confirmation, inference, an
 | 19 | 63–65 | Complete — Shadowfell expedition and Castle Ravenbrook |
 | 20 | 66–68.5 | Complete — Shadowfell, Griffin Empire, Omnomicon supplemental |
 | 21 | 69–71 | Complete review — A33–34, Emily notes and Ben/Dalton clarifications; local duplicate cleanup pending |
-| 22 | 72–74 | Next — Shadowfell return, A35–38 candidates; verify July 9 coverage and party |
-| 23 | 75–77 | Includes July evidence gap |
-| 24 | 78–80 | Recording-based reconstruction |
-| 25 | 81–83 | Recording-based reconstruction |
-| 26 | 84–86 | Catch up to archived sources |
-| 27 | 87–90 (provisional) | Continue normal catch-up batches |
-| 28 | 91–93 (provisional) | Smaller catch-up batch; verify canonical numbering first |
-| 29+ | Newly accumulated sessions | Flexible catch-up until backlog is empty |
+| 22 | 72–76 | In progress — Shadowfell return, two recovered June sessions, A35–38 |
+| 23 | 77–79 | Includes July evidence gap |
+| 24 | 80–82 | Recording-based reconstruction |
+| 25 | 83–85 | Recording-based reconstruction |
+| 26 | 86–88 | Catch up to archived sources |
+| 27 | 89–90 (provisional) | Post-archive catch-up through current live target |
+| 28+ | Newly accumulated sessions | Flexible catch-up until backlog is empty |
 
 These boundaries are planning proposals, not fixed commitments. Batch size should reflect available evidence and story continuity rather than an arbitrary session count.
 
 ## Final campaign-wide consolidation
 
-Session 86 is the original archive milestone, not the end of the migration. Continue batching the newer backlog; reserve comprehensive consolidation for the actual live checkpoint. Once historical reconstruction catches up to the live campaign:
+Session 88 (legacy 92) is the revised original archive milestone, not the end of the migration. Continue batching the newer backlog; reserve comprehensive consolidation for the actual live checkpoint. Once historical reconstruction catches up to the live campaign:
 
 - [ ] Reconcile unresolved mysteries and quests across the campaign.
 - [ ] Audit visited Place attitudes and evidence-supported entity statuses; formalize the approved convention in Handbook Chapters 5 and 12 during Handbook maintenance. Unknown is reserved for genuine uncertainty.
@@ -244,7 +240,7 @@ Maintain distinct categories for shared party knowledge, private character knowl
 - Organization parent/allegiance may reference an established Person, Place or Organization; headquarters may use the broadest supported geographic base. No artificial government entity solely for hierarchy. Reparent later if a specific institution is established. Preserve v2 schema; consider label and hierarchy improvements in v3.
 - v3 quest design: separate current Status from final Outcome (Completed, Failed, Abandoned, Cancelled, Superseded); Delayed is nonterminal. Review with Quest Board redesign, no v2 changes now.
 - Deliver the Hemispheres to Queen Isabel remains Active/on hold, priority 5. Reassess when genuine Queen Isabel is met, expected Batch 21; no presumed result.
-- Preserve party-aware deferred evidence counters and the eleven-row resolved register; no mandatory questions. See [[Deferred Evidence Ledger]] and [[SOD_Phase3_Batch20_Final_Closeout]].
+- Preserve party-aware deferred evidence counters and the eleven-row resolved register; no mandatory questions. See [[Deferred Evidence Ledger]] and [[Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record#Source 14|SOD_Phase3_Batch20_Final_Closeout]].
 
 ## Batch 21 — Griffin Empire liberation (review complete)
 
@@ -259,11 +255,67 @@ Maintain distinct categories for shared party knowledge, private character knowl
 - Party Member template and all 29 existing SOD profiles have NPC-style alias editors; all profiles have status selectors. Shared template improvement approved. Full-note reviews continue.
 - Deferred Evidence register: 23 individual resolutions, including 12 added in Batch 21. Shadowfell-specific windows paused where irrelevant; resume only upon meaningful evidence. Dalton's axe and Veldrin answers integrated; Wiley family tree and Ben Falatir follow-up remain nonblocking.
 - Live-session workflow: after reconstruction, clarifications, worldbuilding, quests/mysteries and final audits, conduct a distinct theory/speculation phase using player-accessible evidence. Keep facts, inferences and theories separate; no privileged DM lore. Formalize in Handbook at live transition.
-- See [[SOD_Phase3_Batch21_Final_Checks_Audit]] and [[SOD_Phase3_Batch21_Final_Closeout]].
+- See [[Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record#Source 07|SOD_Phase3_Batch21_Final_Checks_Audit]] and [[Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record#Source 08|SOD_Phase3_Batch21_Final_Closeout]].
 
-> [!note] Current assessment
+> [!note]- Historical Batch 21 assessment (superseded)
 > Historical reconstruction reviewed through Session 71. 71 of 86 main sessions (82.6%) reviewed; 15 remain in the original archive scope. Batch 22 returns to the Shadowfell in S72–73; S74 recording assignments and party remain to be verified. One stale quest placeholder requires local deletion. Sessions 18, 39, 41 and 75 remain major narrative gaps; S56 central outcome recovered. Later backlog count and numbering remain provisional.
 
 ---
 
 *Basis: prior roadmap, actual Batch 21 Final export, approved overlays and Phase 2 evidence crosswalk. Static parity verified (three review documents differ only in line endings); stale quest placeholder requires local removal. Live rendering, closeout import, deletion and Git synchronization remain unverified.*
+
+## Batch 22 chronology reconciliation — December 12, 2026
+
+The June 12 and June 25, 2026 sessions were recovered from contemporaneous player messages; Mason accepts the June 12 session's existence after reviewing Discord. No original legacy numbers assigned to these two sessions. The following dated mapping supersedes provisional normalized labels for this range, not original source labels. Original transcripts, original journal snapshots, and historical review filenames/content remain as recorded. Prior Batch 22 reviews use their then-current normalized numbers (72, 73, 74, 75); resolve by date/title or this mapping. Existing live journal filenames are deliberately unchanged, including numeric legacy filenames, to preserve evidence links. Future unnamed sessions may be titled when reconstructed. No future narrative has been reviewed in this pass.
+
+| Canonical | Legacy/source label | Date | Journal | Evidence / state |
+|---:|---:|---|---|---|
+| 72 | 78 | 05-22-2026 | [[Campaigns/Sands of Desolation/Session Journal/Here comes Trouble, and make it Double|Here comes Trouble, and make it Double]] | A35; approved |
+| 73 | — | 06-12-2026 | [[Campaigns/Sands of Desolation/Session Journal/Shadows of Discord|Shadows of Discord]] | Emily Q2 June 12; recovered |
+| 74 | — | 06-25-2026 | [[Campaigns/Sands of Desolation/Session Journal/Two Against the Night|Two Against the Night]] | Emily Q2 June 25 + A36 recap; approved |
+| 75 | 79 | 07-03-2026 | [[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]] | A36; approved |
+| 76 | 80 | 07-09-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 80|Session 80]] | A37–38; approved partial |
+| 77 | 81 | 07-17-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 81|Session 81]] | Missing recording; pending reconstruction |
+| 78 | 82 | 07-24-2026 | [[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]] | A39–40 |
+| 79 | 83 | 07-31-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 83|Session 83]] | A41 |
+| 80 | 84 | 08-14-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 84|Session 84]] | A42 |
+| 81 | 85 | 08-21-2026 | [[Campaigns/Sands of Desolation/Session Journal/Penny in the Air....|Penny in the Air...]] | A43 |
+| 82 | 86 | 08-28-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 86|Session 86]] | A44 |
+| 83 | 87 | 09-04-2026 | [[Campaigns/Sands of Desolation/Session Journal/Daniel's Last Session|Daniel's Last Session]] | A45–46 |
+| 84 | 88 | 09-11-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 88|Session 88]] | A47 |
+| 85 | 89 | 09-18-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 89|Session 89]] | A48–49 |
+| 86 | 90 | 09-25-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 90|Session 90]] | A50 |
+| 87 | 91 | 11-14-2026 | [[Campaigns/Sands of Desolation/Session Journal/Dying for Pie|Dying for Pie]] | Later backlog |
+| 88 | 92 | 11-20-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 92|Session 92]] | Original archive endpoint (legacy 92) |
+| 89 | 93 | 12-04-2026 | [[Campaigns/Sands of Desolation/Session Journal/Krack a Lackin|Krack a Lackin]] | Later backlog |
+| 90 | 94 | 12-11-2026 | [[Campaigns/Sands of Desolation/Session Journal/Experimental Gloryholes|Experimental Gloryholes]] | December 11 live journal and transcript; pending reconstruction |
+
+Original archive target: 88 main sessions (legacy 92). Current inventory: 90 main sessions (legacy 94), plus four fractional journals and Session 0. Batch 22 covers 72–76, including the two recovered sessions; 76/90 (84.4%) through the drafted/previously reviewed historical checkpoint, 14 main sessions remaining. Original archive milestone: 76/88 (86.4%), 12 remaining. Batch 22 is not closed; import, recovered journal approval and final QA remain pending.
+
+## Prior planning snapshot (preserved for provenance)
+
+> [!info] Planning snapshot — December 11, 2026
+> Phase 3, Batch 21 reviewed through Session 71; actual final export checked. Batch 22 is next. Dalton’s axe and Veldrin questions are answered. One stale quest placeholder requires local deletion; Wiley and Ben follow-ups remain non-blocking. This roadmap reflects reviewed checkpoints and provisional future numbering, not a final chronology or proof of Git synchronization.
+
+## Progress at a glance
+
+| Milestone | Status |
+|---|---|
+| Last reviewed main session | 71 — Telephone with Emily (Missed Session) (May 8, 2026) |
+| Completed batch | 21 — Sessions 69–71 |
+| Next batch | 22 — Sessions 72–74 (proposed) |
+| Original archived target (projected numbering) | 86 (legacy Session 92) |
+| Main sessions reviewed against original scope | 71 of 86 (82.6%); 15 remaining |
+| Latest tracked session label | 93 (provisional; later labels not yet normalized) |
+| Progress against latest tracked target | 71 of 93 (76.3%), illustrative only |
+| Sessions remaining before recordings resume | 0 — recordings resume consistently in Batch 17 |
+| Assigned recording coverage, Sessions 50–86 | 32 of 37 (~86%) |
+| Assigned recording coverage, Sessions 57–86 | 28 of 30 (~93%) |
+
+Counts exclude fractional sessions and include documented evidence-gap checkpoints, not only fully recoverable narratives. The actual Batch 21 Final export contains 76 unique reviewed checkpoint journals (0–71 including 2.5, 15.5, 49.5 and 68.5). The original target of 86 and the later tracked label 93 are planning figures: seven additional main sessions is a provisional catch-up estimate, not a verified count of post-archive sessions. Later journals still use legacy numbering; normalize the backlog before comparing totals. Worldbuilding and final consolidation are separate from session-count progress.
+
+
+
+## Batch 22 final closeout — December 12, 2026
+
+Final export reviewed through Session 76. 76/90 main sessions (84.4%); 14 remaining. Original milestone 76/88 (86.4%); 12 remaining. 22/27 planned batches complete (81.5%); five remaining, subject to future sessions and batch boundaries. Next: Batch 23 (77–79). See [[Reconstruction/Sands of Desolation/Batch Records/Batch 22 - Reconstruction Record#Final audit and closeout|Batch 22 closeout]]. Prior snapshots above retain their historical status.

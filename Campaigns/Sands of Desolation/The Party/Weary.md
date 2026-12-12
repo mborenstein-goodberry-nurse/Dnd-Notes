@@ -420,7 +420,7 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 
 - **[[We Invent Consent]] (Session 42):** Expelled from a bar; reason unknown.
 
-- **Separate Wastes expedition:** A Wild Magic surge accidentally granted Thornwick a Wish, enabling him to escape a dangerous encounter and causing a lasting inability to undress. See [[SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]].
+- **Separate Wastes expedition:** A Wild Magic surge accidentally granted Thornwick a Wish, enabling him to escape a dangerous encounter and causing a lasting inability to undress. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 11|Wastes expedition]].
 - **[[Highlander Rules]] (Session 40):** Escapes the escalating combat alongside Diane, using Dimension Door to evacuate Arthur’s shared-body companions unwillingly.
 
 - **[[We Forget Consent]] (Session 43):** Lunitari warns in a dream of a crossroads and a possible dragon attack, recommending that he bring [[Joseph Caldwell]] to the meeting.
@@ -486,7 +486,7 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 > ![[z_Assets/Sands of Desolation/Diane and Weary.jpg|360]]
 
 > [!note]- OOC later progression evidence
-> See [[SOD_Phase3_Batch12_Supplemental_Evidence|Batch 12 supplemental evidence]] for player-confirmed later multiclass/patron information. Exact timing remains unverified; the historical checkpoint is unchanged.
+> See [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 10|Batch 12 supplemental evidence]] for player-confirmed later multiclass/patron information. Exact timing remains unverified; the historical checkpoint is unchanged.
 
 > [!note]- Soul scar and memory loss (OOC)
 > The original Session 68 journal attributes the renewed Constitution loss to the scar on his mortal soul from his petrified body being shattered. Weary does not know the cause. Whether this is the previously undocumented resurrection consequence remains uncertain. The wild magic memory loss is separate; persistence beyond Session 68 is unknown.

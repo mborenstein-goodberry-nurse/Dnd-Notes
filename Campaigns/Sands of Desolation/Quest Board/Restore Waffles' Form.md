@@ -10,7 +10,7 @@ fc-calendar: Sands of Desolation
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
-summary: Help Waffles regain the form he desires and prevent him from becoming a minion of the Fox, as Aldren explicitly promised.
+summary: Help Waffles regain his desired form and autonomy; destroying the first spire restored one leg, but the underlying affliction persists.
 tags: []
 questGiver: null
 assigned: '[[Waffles cries after a rock]]'
@@ -51,7 +51,7 @@ gameDate: Not set
 
 #### Overview
 
-[[Aldren]] vows to find a way to restore [[Waffles]] to the form he desires and to prevent him becoming one of [[The Fox]]’s minions. This is Aldren’s personal commitment, not a formal party-wide commission. Waffles promises to follow Aldren’s lead when confronting the Fox. No restoration method has been identified.
+[[Aldren]] vows to find a way to restore [[Waffles]] to the form he desires and to prevent him becoming one of [[The Fox]]’s minions. This is Aldren’s personal commitment, not a formal party-wide commission. Waffles promises to follow Aldren’s lead when confronting the Fox. No complete restoration method has been identified; the first spire’s destruction produces partial recovery from the later mobility injury.
 
 #### Progression
 
@@ -64,6 +64,9 @@ gameDate: Not set
 
 - **[[Waffles cries after a rock]] (Session 66):** Waffles recounts his transformation to a small group, and Aldren promises to help. Waffles is unsure whether he can resist the Fox’s control.
 - **[[Rest in Embers]] (Session 67):** Chalar-Nali warns that active Fox curses may make individuals susceptible to Light Bombs. Applicability to Waffles is unknown.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Here comes Trouble, and make it Double|Here comes Trouble, and make it Double]] (Session 72):** The Fox severs Waffles’ ability to use his legs through soul-linked magic. Damien constructs braces permitting half-speed movement; snake form remains mobile.
+- **[[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]] (Session 75):** The destruction of the first spire restores use of Waffles’ right leg. His left remains unusable. This is partial recovery, not restoration of his desired form or proof that his binding has ended.
 
 #### Rewards
 

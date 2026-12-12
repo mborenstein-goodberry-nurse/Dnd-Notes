@@ -14,8 +14,7 @@ fc-date:
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
-summary: Stop the merger of the Shadowfell and Material Plane; the Shadar-Kai have supplied a plan to disable at least two
-  of three beacons.
+summary: Stop the merger of the Shadowfell and Material Plane; one of the three beacons has been destroyed, but severance is not established.
 tags: []
 questGiver: '[[Narci]]'
 assigned: '[[The Gay Clicker]]'
@@ -82,6 +81,9 @@ party: Shadowfell
 
 
 - **[[Rest in Embers]] (Session 67):** Chalar-Nali describes the three beacons and supplies a plan. The expedition departs toward them; no effect on the connection has yet been observed.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]] (Session 75):** The first spire falls. Two victims of the Fox regain partial mobility, but no global change in convergence is established. The Fox claims an unnamed lich above the Shadowfell directs the merger.
+- **[[Campaigns/Sands of Desolation/Session Journal/Session 80|Session 76]] (Session 76):** The party travels toward the northern spire; the supporting mission is still active.
 
 #### Rewards
 

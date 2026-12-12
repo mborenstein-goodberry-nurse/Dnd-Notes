@@ -3,7 +3,7 @@ type: Session Journal
 date: 11-20-2026
 campaign: Sands of Desolation
 world: Astodan
-sessionNum: 92
+sessionNum: 88
 fc-calendar: Sands of Desolation
 fc-date:
   year: 2025

@@ -4,8 +4,7 @@ date: 11-13-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: Is the presence Thornwick senses in a keep within the distant Shadowfell city truly his son, what is his current
-  condition, and how does this relate to the winged undead and castle seen during scrying?
+summary: Is the presence Thornwick senses in a Shadowfell keep truly his son, where is he held, and is the Fox’s claim of disfigurement following the Wish true? How does this relate to the earlier scrying?
 people:
 - '[[Thornwick]]'
 - '[[Baba Eris Whitewood]]'
@@ -16,7 +15,7 @@ places:
 - '[[Shadowfell (Astodan)]]'
 - '[[City of Brass (Shadowfell)]]'
 firstSeen: '[[Falatir''s Sacrifice|Session 9]]'
-lastSeen: '[[Rest in Embers]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Session 80|Session 76]]'
 tags: []
 ---
 # [[Where Is Thornwick's Son]]
@@ -42,7 +41,7 @@ tags: []
 - **[[We find Thornwick's Son|Session 13]]:** Diane successfully scried on Thornwick's son and saw him **alive, apparently healthy and well cared for**, in engraved armor in an **unidentified castle** with an intelligent white-boned, angelic-winged undead. He seemed to be serving as a squire or trainee, but his role, allegiance, and freedom of choice remain uncertain. The undead detected and destroyed the scrying sensor. **Johnwick Nightshade** is the provisional name from the original journal, pending verification. His geographical whereabouts and prospects for reunion are still unknown; this is why the mystery is **Partially Answered**, not Resolved.
 - [[Baba Eris Whitewood]] is central to Thornwick's account of his kingdom's destruction and exile, but her defeat in Session 10 did not resolve the whereabouts of his child.
 
-- During the separately played [[SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]], Thornwick encounters a false version of his son that decays into an undead figure and taunts him. It does not establish the real son’s location or involvement of the Fox.
+- During the separately played [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 11|Wastes expedition]], Thornwick encounters a false version of his son that decays into an undead figure and taunts him. It does not establish the real son’s location or involvement of the Fox.
 
 > [!warning]- Supplemental player recollection (Dalton, December 5, 2026)
 > Dalton clarifies the disturbing statement was during the cave encounter, not Thrax’s conversation. The speaker is unidentified. He recalls, uncertainly, “something about his skin being peeled off or something lol. Or that he was beyond saving.” This is not exact dialogue, confirmation of the son’s fate, or evidence of literal skinning.
@@ -61,6 +60,10 @@ tags: []
 
 > [!warning]- Supplemental player recollection (Dalton, December 11, 2026)
 > Dalton hazily recalls Thrax saying Thornwick's son would not be in the City of Brass and might already be dead. The wording, timing and truth of the statement are uncertain; this is distinct from the earlier cave encounter and does not establish the son's current location or condition. Preserve the earlier scrying and Shadowfell tether evidence. Source: [[2026-12-11 Batch 21 Dalton Supplemental Clarifications]].
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]] (Session 75):** The Fox claims Thornwick’s son wants to see him, lacks a mouth and legs, and has been different since the Wish. It claims to have enjoyed deforming him. No independent sighting verifies these claims or their relationship to the Wish.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Session 80|Session 76]] (Session 76):** The party believes a secret route to the castle will become available after two spires are destroyed. The son’s actual location, condition and identity remain unverified.
 
 ## Discoveries
 

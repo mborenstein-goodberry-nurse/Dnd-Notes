@@ -11,7 +11,7 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Chaotic Good
-statusAsOf: '[[Rest in Embers]]'
+statusAsOf: '[[Back from the Break!]]'
 player: Dalton
 race: '[[Fairy]]'
 class: '[[Fighter]]'
@@ -347,7 +347,7 @@ if (mysteries.length) {
 - **[[Free of the Sword]]:** Joined the group investigating the lightning-wreathed obelisk and was later reported flying around the [[Luciferian Caldera|Caldera]] while enormously enlarged. The spell or ability involved is not firmly established.
 - **[[A Soul of Light]]:** Rejoined the others at the crater rim and continued toward the descent into the [[Luciferian Caldera|Caldera]].
 
-- **[[To the Infinidungeon!]] (Session 28):** Temporarily steps away from the main company on a sidequest while the others enter the [[Infinite Mausoleum]]. Dalton plays [[Jingles]] during the separation. See [[SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]] for the separately played search for his son through the Wastes. Status: **Away**.
+- **[[To the Infinidungeon!]] (Session 28):** Temporarily steps away from the main company on a sidequest while the others enter the [[Infinite Mausoleum]]. Dalton plays [[Jingles]] during the separation. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 11|Wastes expedition]] for the separately played search for his son through the Wastes. Status: **Away**.
 
 - **[[Death of a Wanderer]] (Session 36):** In a separate scene, [[Evil Noisy Owlbear|Evil Owlbear]] attempts unsuccessfully to turn Thornwick and [[Arthur Morgan|Arthur]] against the party. Main party did not witness this; Thornwick remains Away.
 
@@ -389,6 +389,9 @@ if (mysteries.length) {
 
 - **[[Rest in Embers]] (Session 67):** Loses speech for **3 long rests** after a History check and subsequent roll; Char has not seen his son. Receives [[Spiked Chain]] and **3 [[Light Bomb|Light Bombs]]**, carried in his Bag of Holding; warned of danger from active Fox-related curses.
 
+- **[[Here comes Trouble, and make it Double]] (Session 72):** Loses use of both wings through the Fox’s soul-linked injury. His [[Worlds/Astodan/People/Thornwick's Genie Patron|genie patron]] estimates two to three days before offering repair; Thornwick accepts a **one-week** challenge without relying on the genie to repair his wings, for a potential stronger boon.
+- **[[Back from the Break!]] (Session 75):** Helps Damien activate paired Light Bombs. One wing regains function when the spire falls; flight remains impaired. No known change to the genie challenge. The Fox claims his son lacks a mouth and legs and has changed since the Wish; these claims remain unverified.
+
 ## Additional Details
 
 
@@ -396,7 +399,7 @@ if (mysteries.length) {
 
 ### Unique Abilities
 
-- **Inability to Undress:** A lasting magical effect from a Wish accidentally granted by Weary’s Wild Magic surge. Clothing reappears, repairs or reasserts itself if he tries to remove or destroy it. See [[SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]].
+- **Inability to Undress:** A lasting magical effect from a Wish accidentally granted by Weary’s Wild Magic surge. Clothing reappears, repairs or reasserts itself if he tries to remove or destroy it. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 11|Wastes expedition]].
 
 ### Inventory
 

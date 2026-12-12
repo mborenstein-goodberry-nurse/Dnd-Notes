@@ -35,9 +35,13 @@ tags: []
 
 Damien is a **distinct person** who shares a single physical body with [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]]. During a private scene in [[We Meet the Fox|Session 12]], Arthur introduced Damien to [[Diane]] and [[Weary]]. The conversation did not establish how this arrangement began or whether the rest of the party knew.
 
+> [!info] ✧ Character reference
+> ![[z_Assets/Sands of Desolation/Damien - Character Portrait.png|240]]
+> *Player-supplied artwork, December 2026. See [[Campaigns/Sands of Desolation/The Party/Arthur Morgan#Shared Body — Identity Reference|shared-body reference]]; no separate roster entry.*
+
 ## Description & Personality
 
-Damien is a paladin and a distinct individual who inhabits the same shapeshifting body as [[Campaigns/Sands of Desolation/Other/Soren|Soren]], formerly shared with [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]]. He has a recognizable form of his own, though its precise features remain poorly documented. A dark-haired, intimidating appearance has tentatively been associated with him, but that identification is unconfirmed. The shared body currently has a prosthetic leg.
+Damien is a paladin and a distinct individual who inhabits the same shapeshifting body as [[Campaigns/Sands of Desolation/Other/Soren|Soren]], formerly shared with [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]]. The December 2026 player-supplied character reference depicts Damien with dark brown hair, a serious expression and dark adventuring attire. The shared body currently has a prosthetic leg.
 
 Damien tends to be **resourceful, observant, and guarded**. He is willing to scout dangerous areas, infiltrate hostile locations, and assist companions in difficult circumstances. He can also be selective about the information he shares, particularly regarding his past and his connections to [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]. His accounts of enslavement and his creation by [[Worlds/Astodan/People/Sylas|Sylas]] reveal a troubled personal history. His support for [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] demonstrates a willingness to draw upon that history to help her cause, though the full extent of his motives is not common party knowledge.
 
@@ -91,7 +95,7 @@ Damien’s broader individual goals and affiliations remain incompletely establi
 - **[[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]]:** Present with the group that investigated the Caldera obelisk; the figure of light was recovered after the structure was broken.
 - **[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]:** Scouted the crater rim while the companions planned a way down. Found a descent structure and communicated his observations.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** The shared body temporarily leaves the main company on a sidequest during the Infinite Mausoleum expedition. The player recalls Damien traveling with Thornwick through the Wastes to search for his son; see [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]]. Roster status is tracked on [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]].
+- **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** The shared body temporarily leaves the main company on a sidequest during the Infinite Mausoleum expedition. The player recalls Damien traveling with Thornwick through the Wastes to search for his son; see [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 11|Wastes expedition]]. Roster status is tracked on [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]].
 
 - **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Rescues Thornwick with Ozzy. Recounts remembered enslavement, being raised by [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]], and mind-control programming likely attributable to Graves.
 
@@ -122,6 +126,10 @@ Damien’s broader individual goals and affiliations remain incompletely establi
 - **[[Waffles cries after a rock]] (Session 66):** Introduces himself, explains the shared body alongside Soren, states their shared goal of killing [[Graves Hellborne]] and his commitment to Thornwick.
 
 - **[[Rest in Embers]] (Session 67):** Finds surviving villagers at [[Ember's Rest]] and receives **3 [[Light Bomb|Light Bombs]]** for the expedition.
+
+- **[[Here comes Trouble, and make it Double]] (Session 72):** Removes parasites, assists injured companions and constructs Waffles’s leg braces.
+- **[[Back from the Break!]] (Session 75):** Helps Thornwick plant and activate paired Light Bombs at the first spire.
+- **[[Session 80|Session 76]] (July 9, 2026):** Uses Reap on a defeated demilich identified as an iteration of Xerac; gains **Avoidance** (no damage on a successful saving throw for half damage; half damage on failure). A phylactery award is unconfirmed.
 
 ## Shared Body
 

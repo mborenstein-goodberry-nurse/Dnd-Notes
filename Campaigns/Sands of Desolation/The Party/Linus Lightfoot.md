@@ -10,8 +10,8 @@ class: "[[The Wanderer's Guide to the Multiverse/Classes/Bard/Bard|Bard]]"
 subclass:
 level: 13
 startingLevel: 12
-status: Active
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]]"
+status: Player Departed
+statusAsOf:
 home:
 location: "[[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]"
 affiliations: []
@@ -59,7 +59,7 @@ tags: []
 
 ## Description
 
-**Level history (OOC):** Starting level 12 (Session 20); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Level 12 is the last supported level at introduction; level 13 may have been awarded around Sessions 20–21. Continued participation at Session 37 is not independently verified; existing Active status retained.
+**Level history (OOC):** Starting level 12 (Session 20); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Level 12 is the last supported level at introduction; level 13 may have been awarded around Sessions 20–21. Continued participation at Session 37 is not independently verified. Player departure was reported by Mason on December 12, 2026; the exact departure session and in-world fate are unknown. Previous status reference: [[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]].
 
 Linus Lightfoot is an **aasimar bard** who joined the company shortly before its entry into the Luciferian Caldera. In his recorded character introduction, he described himself as **strikingly attractive and attentive to his appearance**, with a theatrical manner of presenting himself. His precise age, clothing, and identifying physical traits are not securely documented.
 

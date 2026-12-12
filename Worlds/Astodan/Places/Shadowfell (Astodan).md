@@ -680,6 +680,10 @@ if (results.length) {
 
 - **[[Rest in Embers]] (Session 67):** [[Chalar-Nali|Char]] reports three beacons around the City of Brass bringing the planes together, and that the [[Raven Queen]] remains imprisoned on this plane. Disabling two offers a chance, not guaranteed reversal.
 
+- **[[Here comes Trouble, and make it Double]] (Session 72):** Tunnel travel appears to distort perceived duration; no universal conversion ratio established. Nightwalkers guard the first spire and patrol with undead.
+- **[[Back from the Break!]] (Session 75):** Paired Light Bombs destroy the first spire; two victims of the Fox regain partial limb function.
+- **[[Session 80|Session 76]] (July 9, 2026):** Lesser Restoration removes apathy from an affected adventurer; caster and recipient unclear. The party heads toward the northern spire.
+
 ## Additional Details
 
 No precise map, planar boundaries, time differential or explanation of the green haze is established. The village and burning grove remain descriptive localities rather than named settlements.

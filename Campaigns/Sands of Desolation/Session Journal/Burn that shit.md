@@ -127,6 +127,6 @@ The company sets out toward Diane’s home in the [[Campaigns/Sands of Desolatio
 >
 > **Player review (December 3, 2026):** Player tentatively recalls Diane realizing Thrax was responsible for burning her home; whether she shared this is unknown. The axe and exact information about Thornwick’s son remain unresolved. Player confirms the peyote cremation and accompanying Wild Magic effects by recollection; prefers Greymont as the spelling (still provisional). Karnet and the royal unveiling require Wiley’s clarification. Under the 2014-era 5e rules, Order’s Demand is the Order Domain Cleric’s 2nd-level Channel Divinity feature (Tasha’s Cauldron of Everything, p. 32); if accurately recorded and not homebrew, it supports at least two Cleric levels. Bard/Eloquence recollection remains unverified; possible multiclass. No class or subclass assigned.
 >
-> **Later evidence:** [[SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|Arcana Unleashed supplemental evidence]]. Karnet is the confirmed spelling; other historical questions remain open.
+> **Later evidence:** [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 05|Arcana Unleashed supplemental evidence]]. Karnet is the confirmed spelling; other historical questions remain open.
 >
-> **Review:** [[SOD_Phase3_Batch12_Session38_Initial_Review|Session 38 initial review]].
+> **Review:** [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 02|Session 38 initial review]].

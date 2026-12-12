@@ -326,3 +326,6 @@ if (mysteries.length) {
 
 > [!warning]- ✧ Historical portrait correction
 > The handwritten name Drax was corrected by Wiley: Thrax was the original Arcana Unleashed member. Do not assign Drax a historical affiliation on this evidence. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]].
+
+> [!warning]- Batch 22 player theory (OOC)
+> Zach’s statement that Drax and Thrax were one person at the time depicted received Wiley’s verbal assent; exact period and mechanism remain uncertain. See [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Drax and Thrax Shared Identity Theory|Drax and Thrax Shared Identity Theory]].

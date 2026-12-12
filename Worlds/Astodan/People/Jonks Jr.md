@@ -5,10 +5,10 @@ date: 11-19-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Alive
-statusAsOf: '[[Castlevania]]'
+status: Dead
+statusAsOf: '[[Two Against the Night]]'
 attitude: Helpful
-location: '[[Castle Ravenbrook]]'
+location: '[[Shadowfell (Astodan)]]'
 home: null
 origin: null
 affiliations: []
@@ -19,7 +19,7 @@ relations:
 aliases:
 - JJ
 - Jonks Junior
-summary: Jonks’s loyal companion, formerly undead and later summoned as a tanarukk; bears a permanent mark associated with the Raven Queen.
+summary: Jonks’s loyal companion, formerly undead and later summoned as a tanarukk; bore a Raven Queen mark and died in Session 74.
 portrait: null
 tags: []
 ---
@@ -59,7 +59,7 @@ tags: []
 
 **Jonks Jr. (JJ)** first came into being as an undead companion of [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] during [[Campaigns/Sands of Desolation/Session Journal/Session of Nat 20s|Session 17]], following the massacre in [[Worlds/Astodan/Places/Foo Fighters|Foo Fighter territory]]. The original journal records Jonks acquiring a corpse and intending to animate it; the player retrospectively confirms that JJ was created during that session. Jonks later lost JJ when the party collapsed an infernal cavern. In [[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]], Jonks summoned a tanarukk through [[The Wanderer's Guide to the Multiverse/Spells/Summon Greater Demon|Summon Greater Demon]]. Jonks believed the creature was his lost companion; the DM **explicitly confirmed** it was the same Jonks Jr., now appearing in a demonic form.
 
-JJ greeted Jonks affectionately, carried him back from the crater rim, and agreed to divert approaching fiends. His loyalty to Jonks persisted. The exact mechanics of his transformation, his planar situation and how reliably Jonks can call the **same individual** again remain undetermined. The party did not establish that he became permanently free or independent. At Castle Ravenbrook, [[Frail Grim]] placed a permanent mark associated with the [[Raven Queen]] on JJ as well as Jonks; its effect remains unknown.
+JJ greeted Jonks affectionately, carried him back from the crater rim, and agreed to divert approaching fiends. His loyalty to Jonks persisted. The exact mechanics of his transformation, his planar situation and how reliably Jonks can call the **same individual** again remain undetermined. The party did not establish that he became permanently free or independent. At Castle Ravenbrook, [[Frail Grim]] placed a permanent mark associated with the [[Raven Queen]] on JJ as well as Jonks; its effect remains unknown. JJ’s death during the Nightwalker encounter in [[Two Against the Night]] (Session 74) is reported in the following session; the exact cause remains unconfirmed.
 
 
 ## Relationships & Affiliations
@@ -305,6 +305,8 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** Shatters the shelf while attempting to strike the engine at Jonks’s direction; later disguised as a Dragonborn to help pull the damaged [[Campaigns/Sands of Desolation/Other/Aceso Aid|Aceso Aid]] into Renline. His precise later location is not established.
 
 - **[[Castlevania]] (Session 65):** Summoned during Jonks’s amnesia; receives a separate permanent mark from Frail Grim associated with the Raven Queen. Effect unknown.
+
+- **[[Two Against the Night]] (Session 74):** Dies during the encounter involving Jonks, Soren and a Nightwalker, as reported in the following session. The Nightwalker is a plausible cause, not confirmed.
 
 ## Additional Details
 

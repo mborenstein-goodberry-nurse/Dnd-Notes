@@ -3,7 +3,7 @@ type: Session Journal
 date: 09-18-2026
 campaign: Sands of Desolation
 world: Astodan
-sessionNum: 89
+sessionNum: 85
 fc-calendar: Sands of Desolation
 fc-date:
   year: 0
@@ -50,7 +50,7 @@ gameDate: Unknown (historical date not verified)
 > 
 > > [!footer] 
 > > ## Previous Session 
-> > [[Campaigns/Sands of Desolation/Session Journal/Session 88|Session 88]]
+> > [[Campaigns/Sands of Desolation/Session Journal/Session 88|Session 84]]
 
 ## Taking our time at the crossroads
 [[Qhira]] tries to harvest some of the magical stone from the wall 

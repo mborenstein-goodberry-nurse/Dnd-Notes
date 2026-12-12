@@ -4,7 +4,7 @@ date: 12-06-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: How do Thrax and Drax share a draconic form, and what caused its corruption and attack?
+summary: How do Thrax and Drax share a draconic form, were they one individual at an earlier period, and what caused the transformation, corruption and attack?
 people:
 - '[[Worlds/Astodan/People/Thrax|Thrax]]'
 - '[[Worlds/Astodan/People/Drax|Drax]]'
@@ -45,6 +45,9 @@ tags: []
 
 
 - **Scope:** The identity of the combined form is known; the mechanism, corruption and motives remain unanswered.
+
+> [!warning]- OOC supplemental evidence — December 11, 2026
+> Mason reports that while showing the notes and artwork, Zach asked which Thrax was depicted, then said “Oh, that’s right, that’s when Thrax and Drax were one person.” Wiley replied “Yep.” This strongly supports a shared-person interpretation for the period being discussed, beyond the already documented twin-headed form, but does not establish which period, the original identity, chronology, mechanism, or whether the statement describes Cerax. See [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Drax and Thrax Shared Identity Theory|Drax and Thrax Shared Identity Theory]]. Keep the two NPC records and existing Arcana Unleashed membership attribution separate. No new in-character discovery date.
 
 ## Discoveries
 

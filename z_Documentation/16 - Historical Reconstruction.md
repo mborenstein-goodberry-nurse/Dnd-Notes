@@ -97,7 +97,9 @@ Reconstruction/
       Legacy Notes/
       Photographs/
     Phase 2/                   # evidence inventories and crosswalk
-    Phase 3/                   # session reviews, decisions and closeouts
+    Phase 3/                   # active reviews and cross-batch resources
+    Batch Records/             # one permanent record per completed batch
+    Historical Archives/       # recoverable originals and verification manifests
 ```
 
 These are ordinary folders and Markdown records, not required framework note types. The phase names reflect the original project's organization: preparation and preservation first, evidence mapping second, reconstruction third. A smaller project may use one folder and a single ledger instead. Keep private media outside the shareable vault where appropriate. The campaign-neutral handbook does not include the original project's private evidence.
@@ -171,6 +173,10 @@ Do not infer weekly play from a recurring game schedule. An absence of planning 
 When a chronology correction is approved, update the mapping and record its implications for later sessions. Do not globally renumber unreviewed journals just to make the dashboard count agree with a provisional projection. When the mapping is established and a broader renumber is actually planned, check session numbers, dates, previous-session links, historical references, quests and mystery references, and any affected viewer behavior. Retain the original source filenames.
 
 See [[z_Documentation/07 - Session Journals and Character References|Chapter 7]] for numbering behavior. A fractional entry or a later pre-existing journal may affect the next number proposed by the creation macro; historical journal creation therefore requires particular care. Do not use the automatically suggested next number as proof of a missing historical session. Verify all generated properties and previous-session links.
+
+A contemporaneous participant message describing that day’s gameplay can establish a previously undocumented session even if the archivist cannot remember attending. Separate the decision that play occurred from the question of how much narrative can be recovered. If existence is still uncertain, retain a candidate date and evidence while awaiting confirmation; once sufficiently established and accepted, create an evidence-limited journal or documented gap without making additional recollections a blocker. Attribute the surviving account, preserve its original date and wording, and do not infer attendance, combat outcomes or mechanical details from silence.
+
+When inserting a recovered session, reconcile the approved canonical numbers in later live journals, previous-session navigation, numeric references, quest/mystery discovery and status references, item histories, display aliases and relevant trackers. Preserve legacy filenames and source IDs unless a separate rename is approved. Keep historical reviews and snapshots intact with a crosswalk explaining the numbering in use at the time; do not perform indiscriminate text replacement. Check that whole-number sessions are unique and ordered, with supplements and Session 0 handled according to the established convention.
 
 ### C. Establish a starting state
 
@@ -294,13 +300,13 @@ Classify remaining questions by handling, separately from the kind of evidence i
 | Classification | Handling |
 |---|---|
 | Session Questions (Ask Now) | Material recordkeeping questions unlikely to be answered by the available upcoming evidence; ask the appropriate player or GM now. |
-| Await Evidence | Likely to be clarified by upcoming recordings; defer and review at each subsequent batch. |
+| Deferred Evidence | Likely to be clarified by upcoming evidence; review relevance each batch and count only meaningful evidence opportunities. |
 | Campaign Mysteries | Preserve in the relevant mystery or evidence record; discover through play, without a mandatory escalation deadline. |
 | Low Priority | Surface the gap in the supplemental review; let the archivist decide whether to ask, defer or leave it unresolved. |
 
-For Await Evidence, record the originating batch and an escalation deadline two batches later. For example, a question deferred in Batch 15 is reviewed in Batch 16 and escalated by Batch 17 if still unanswered. Do not silently renew the deadline. An explicit reclassification or decision that the question is no longer worth pursuing may replace escalation; genuine campaign mysteries are never escalated merely because time has passed.
+For Deferred Evidence (formerly Await Evidence), record the originating batch, reason, relevant party or evidence scope, next review and a window of two meaningful evidence opportunities. Start at 0/2 and advance only when a later batch contains evidence that could reasonably address that question. An unrelated party’s batch does not consume an opportunity, although relevant cross-party references and recaps should still be checked. Record the reason for advancing or holding each counter. At 2/2, resolve, ask the appropriate participant, explicitly extend or reclassify the entry, or record the gap as unresolved with a reason. Do not silently renew the window. If a participant is unavailable, do not require outreach; an unresolved profile or mechanics gap can remain documented and be revisited if new evidence arrives. A specifically approved extension may follow an arc rather than a fixed batch count. Genuine campaign mysteries have no escalation deadline.
 
-When reconstruction catches up to the present, review outstanding Await Evidence entries and resolve, ask or explicitly reclassify them. Retire Await Evidence, the two-batch deadline and the next-recording lookahead for normal live-session processing; use Session Questions, Campaign Mysteries and Low Priority instead (Chapter 15).
+When reconstruction catches up to the present, review outstanding Deferred Evidence entries and resolve, ask, explicitly reclassify or document them as unresolved. Retire the historical Deferred Evidence classification, two-opportunity window and next-recording lookahead for normal live-session processing; use Session Questions, Campaign Mysteries and Low Priority instead (Chapter 15).
 
 ### D. Keep a clarification ledger
 
@@ -314,7 +320,7 @@ For larger batches, consolidate decisions in one ledger instead of forcing futur
 
 If a later clarification supersedes an earlier interpretation, preserve the old review or mark the earlier decision as superseded with a dated explanation. Update the accepted journal and affected records rather than silently editing the raw source. Do not invent a response to a question that has not been answered.
 
-For deferred questions also retain classification, originating batch, reason, next review, escalation deadline (Await Evidence only), and final disposition with evidence locator. Carry open entries forward in each handoff; surface Low Priority gaps to the archivist and preserve Campaign Mysteries in their appropriate records. A resolved documentation question need not resolve an in-world mystery.
+For deferred questions also retain classification, originating batch, reason, next review, relevant party/scope, opportunity counter and approved extension (Deferred Evidence only), and final disposition with evidence locator. Carry open entries forward in each handoff; surface Low Priority gaps to the archivist and preserve Campaign Mysteries in their appropriate records. A resolved documentation question need not resolve an in-world mystery.
 
 ### E. Draft using the current journal conventions
 
@@ -539,6 +545,8 @@ If Dataview appears stale, reload or reopen the affected note first, then restar
 
 A scoped relationship audit may need to read counterpart notes outside the batch to verify reciprocity. That is a read-only verification unless their modification is approved. If an inconsistent role or absent reciprocal entry is found, propose a targeted correction and record the added scope. Do not claim that all relationships in the vault were audited when only the affected ones were checked.
 
+Review the full contents of each affected worldbuilding note according to [[z_Documentation/12 - Maintaining Your World|Chapter 12]], including descriptions, summaries and current properties, not merely appended history. Check Previous Session footer visibility as well as link destinations.
+
 ### B. Import and perform the local review
 
 Keep a recoverable baseline. Review the manifest, then import approved new and replacement files into the correct working vault with their relative paths intact. Do not use a full-vault replacement for a small patch. Check local modifications made since the snapshot; resolve any conflicts deliberately. Remove or rename existing files only when the approved plan explicitly calls for it and relevant references have been reviewed.
@@ -556,7 +564,7 @@ Include the following:
 - Chronology corrections, new mapping decisions and any unresolved session-existence questions.
 - Scope of static QA, corrections made and remaining live checks.
 - Current import and review status, explicitly distinguishing local actions not yet confirmed.
-- Non-blocking follow-ups, blocking issues, clarification classifications and Await Evidence deadlines, and the recommended evidence packet for the next batch.
+- Non-blocking follow-ups, blocking issues, clarification classifications and Deferred Evidence counters/dispositions, and the recommended evidence packet for the next batch.
 
 Example reusable closeout form:
 
@@ -601,6 +609,16 @@ Update the progress tracker when the actual stage changes. A batch with supporte
 
 ↑ [[#Chapter 16 — Historical Reconstruction|Back to top]]
 
+### D. Consolidate completed batch documentation without loss
+
+During review, keep individual session reviews, manifests and decision records as needed. At closeout, consolidate batch-specific documentation into one permanent Markdown record per completed batch. Include the full substantive contents of the originals, including evidence excerpts, timestamp anchors, source identifiers, original journal snapshots, clarifications, superseded decisions, worldbuilding, quests/mysteries, Deferred Evidence, corrections and audit/closeout history. This is consolidation, not a summary or deletion of evidence. Preserve the original permitted files byte-for-byte in a recoverable archive with their paths, and record a manifest mapping each original to a uniquely identifiable section of the consolidated record. Use a table of contents and stable section headings; display historical snapshots as literal text where necessary to prevent old frontmatter or executable content from being mistaken for live records.
+
+Keep original recordings/transcripts, cross-batch evidence ledgers, chronology crosswalk, roadmap and other ongoing resources independently accessible. Respect privacy, consent and retention obligations; do not distribute private source archives with the reusable framework.
+
+Before cleanup: back up originals; verify the archive against source bytes (hashes are useful); compare consolidated contents to each source; redirect affected live links to the intended sections and verify their destinations; verify imported records and reference updates against the intended files. Use a dry run or equivalent explicit inventory and obtain local approval before removing only the verified superseded standalone files. Refuse deletion on an unexpected mismatch; retain the backup and manifest. Check the resulting archive and live links locally, and append final verification and closeout to the consolidated record. A later correction should be dated and appended to that record rather than spawning another permanent review file. The exact folder layout, compression format and automation are optional; the integrity and recoverability checks are not optional when performing destructive cleanup.
+
+Track progress against both the original archive milestone (adjusted when confirmed missing sessions change its scope) and the current full campaign catch-up target. Report reviewed and accepted/completed sessions and batches separately, denominators, percentages, remaining counts and provisional future batch boundaries. Update the live target as sessions occur; distinguish normalized numbers from legacy labels and avoid counting a draft batch as closed.
+
 ## 10. Reusable reconstruction records
 
 The following records can be Markdown files, local tables or another suitable format. You do not need specialized plugins to maintain them. For smaller projects, combine related records rather than copying the entire directory structure.
@@ -610,7 +628,7 @@ The following records can be Markdown files, local tables or another suitable fo
 | Source-batch ledger | Stable ID, original locator, type, date evidence, candidate match, coverage | When evidence is collected or reattributed |
 | Master crosswalk | Legacy slot, journal, proposed/accepted canonical number, associated sources, confidence, existence | When matching or chronology changes |
 | Initial session review | Scope, sources inspected, sequence, uncertainty, questions | Before approving each journal |
-| Clarification ledger | Evidence issue, attributed response, date, decision, classification, originating batch, reason, next review, Await Evidence deadline and final disposition/source | After human review or later clarification; review open entries each batch |
+| Clarification ledger | Evidence issue, attributed response, date, decision, classification, originating batch, reason, next review, relevant evidence scope, Deferred Evidence counter/extension and final disposition/source | After human review or later clarification; review open entries each batch |
 | Worldbuilding review and manifest | Cutoff, proposed actions, supporting evidence, path list, deferred decisions | After journal review; before applying connected changes |
 | Final checks audit | Baseline comparison, scope, checks and results, corrections, limitations | After approved changes are prepared or imported |
 | Final closeout and progress tracker | Accepted checkpoint, review/import state, outstanding issues, next scope | At completion and after verified local actions |
@@ -625,6 +643,9 @@ note, identify its path, proposed action, source or approved session,
 status/knowledge implications and any unresolved decision. Search for
 existing aliases and preserve prior histories and unrelated manual edits.
 Do not apply later character levels, identities or lore prematurely.
+
+Review the entire affected worldbuilding note, including its summary,
+description, properties, mechanics and links, not just history.
 
 After I approve the proposal, prepare only the agreed files and a manifest.
 Check affected YAML, link targets, intended reciprocal relationships,

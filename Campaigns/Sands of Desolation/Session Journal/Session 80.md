@@ -1,5 +1,5 @@
 ---
-sessionNum: 75
+sessionNum: 76
 type: Session Journal
 date: 07-09-2026
 campaign: Sands of Desolation
@@ -44,7 +44,7 @@ party: Shadowfell
 > > > > ### People & Encounters
 > > > > - [[Xerac]] (demilich iteration)
 > > > > - [[Skeletor]] (mentioned)
-> > > > - Cult of Bones <span class="new-tag">new</span>
+> > > > - [[Worlds/Astodan/Organizations/Cult of Bones|Cult of Bones]] <span class="new-tag">new</span>
 > > > > - [[Shadar-Kai]] (bodies)
 > > >
 > > > > [!todo|purple no-title no-icon]
@@ -86,7 +86,7 @@ At a camp in the [[Shadowfell (Astodan)|Shadowfell]], near the [[City of Brass (
 
 ### The demilich falls
 
-As the skull moves away, the party attacks. The fighting includes a **natural 20**, an attack using hidden arm blades and a final **78 radiant damage**. The skull is destroyed. The table identifies the demilich as an iteration of [[Xerac]] and discusses the existence of multiple copies. The defeat of this iteration does not establish Xerac's final destruction.
+As the skull moves away, the party attacks. The fighting includes a **natural 20**, an attack using hidden arm blades and a final **78 radiant damage**. The skull is destroyed. The table identifies the [[The Wanderer's Guide to the Multiverse/Bestiary/Demilich|demilich]] as an iteration of [[Xerac]] and discusses the existence of multiple copies. The defeat of this iteration does not establish Xerac's final destruction.
 
 [[Damien Castellanos|Damien]] uses Reap on the fallen demilich and acquires **Avoidance**: when subjected to an effect that allows a saving throw for half damage, he instead takes **no damage on a successful save and half damage on a failed save**. A remark about gaining a phylactery is not established as an actual item award. [[Jonks]] expresses frustration that he was prevented from raising the lich. His two hands remain attached to the same arm.
 
@@ -106,3 +106,4 @@ The session ends with the party approximately **half a day's journey** from the 
 
 - [[The Necrotic Spires]] — How reliable is the demilich's account of the remaining defenses and Skeletor's involvement?
 - [[The Fox's Rise to Power]] — What is the relationship between Xerac's iterations, Skeletor and the Cult of Bones?
+- [[Campaigns/Sands of Desolation/Mysteries/Xerac's Iterations|Xerac's Iterations]] — How do Xerac’s iterations work, and what does destroying one accomplish?

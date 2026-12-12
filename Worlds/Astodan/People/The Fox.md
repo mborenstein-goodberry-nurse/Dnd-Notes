@@ -11,7 +11,7 @@ tags: []
 campaigns:
 - Sands of Desolation
 subtype: NPC
-statusAsOf: '[[Castlevania]]'
+statusAsOf: '[[Back from the Break!]]'
 location: null
 home: null
 origin: null
@@ -56,7 +56,7 @@ portrait: null
 
 ## Description
 
-A speaking fox associated with supernatural bargains, curses and soul-related dealings. According to [[Narci]], it appeared in the Shadowfell within roughly twenty years and beat back the Raven Queen, apparently with unidentified assistance. [[Wynn]] identifies the disguised Fox as the one who branded him and attempted to sever his divine light; he says it now rules the Shadowfell and suspects it is gathering an undead army. It is also associated with the breach of [[Weary]]'s sanctum and an unspecified soul separation. Narci identifies its refuge as the [[City of Brass (Shadowfell)|Shadowfell City of Brass]]. According to [[Frail Grim]], it began taking over shortly after Wynn’s banishment and created the magical cage binding the [[Raven Queen]]. Its arrival and takeover need not be the same event. Its true nature, ultimate intentions and the identity of its allies remain unknown.
+A speaking fox associated with supernatural bargains, curses and soul-related dealings. According to [[Narci]], it appeared in the Shadowfell within roughly twenty years and beat back the Raven Queen, apparently with unidentified assistance. [[Wynn]] identifies the disguised Fox as the one who branded him and attempted to sever his divine light; he says it now rules the Shadowfell and suspects it is gathering an undead army. It is also associated with the breach of [[Weary]]'s sanctum and an unspecified soul separation. Narci identifies its refuge as the [[City of Brass (Shadowfell)|Shadowfell City of Brass]]. According to [[Frail Grim]], it began taking over shortly after Wynn’s banishment and created the magical cage binding the [[Raven Queen]]. Its arrival and takeover need not be the same event. Its demonstrated powers include severing soul-linked limb function without physically removing limbs and rearranging body parts. It states that it wants to enjoy both realms without traveling between them and attributes planar convergence to a lich above the Shadowfell. Its true nature, full intentions and the identity of its allies remain unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -308,6 +308,9 @@ if (mysteries.length) {
 - **[[Waffles cries after a rock]] (Session 66):** [[Waffles]] privately recounts his transformation and isolation to several companions; denies bargaining, and [[Aldren]] reveals witnessing his revival in Shadows Over Mourn. His companions do not learn the full truth.
 
 - **[[Rest in Embers]] (Session 67):** [[Chalar-Nali]] attributes the destruction of [[Ember's Rest|Ember’s Rest]] to the Fox and his [[Nightwalker|Nightwalkers]], in reprisal for a hunting-ground fire; the party recognizes a possible connection to its own fire. She warns that [[Light Bomb|Light Bombs]] destroy active Fox-tainted beings. [[Waffles]]’s susceptibility is not established.
+
+- **[[Here comes Trouble, and make it Double]] (Session 72):** Manifests through a white pillar in black ichor, severs Waffles’s soul-linked leg function and Thornwick’s and Caspian’s wing function. Accuses Waffles of betrayal; the accusation is unverified.
+- **[[Back from the Break!]] (Session 75):** The first spire’s destruction partially reverses Waffles’s and Thornwick’s injuries. Appears as a small black ichor-like creature, rearranges Jonks’s hands, claims to have deformed Thornwick’s son, and says a lich above the Shadowfell directs planar convergence. States his own aim is to enjoy both realms without traveling between them. His claims about the son and lich remain testimony.
 
 ## Additional Details
 

@@ -4,8 +4,7 @@ date: 12-10-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: The Raven Queen is reportedly held by the Fox within the Shadowfell. Where exactly is she imprisoned, what binds
-  her, and what is her condition?
+summary: Where is the Raven Queen imprisoned, what binds her, what is her condition, and how does Jonks’ connection to her relate to the Fox’s offer concerning JJ?
 people:
 - '[[Raven Queen]]'
 - '[[The Fox]]'
@@ -19,7 +18,7 @@ places:
 - '[[Castle Ravenbrook]]'
 - '[[Ember''s Rest]]'
 firstSeen: '[[Lore Galore]]'
-lastSeen: '[[Rest in Embers]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]]'
 tags: []
 ---
 # [[The Raven Queen's Imprisonment]]
@@ -42,6 +41,8 @@ tags: []
 - **[[Castlevania]] (Session 65):** Frail Grim says the Queen is trapped and bound by powerful magic, attributes her cage to the Fox, and researches means to restore her. Her exact location, current state and nature of the binding remain unknown. This is Frail's testimony, not a firsthand sighting. The knowledge question is separate from the practical objective of freeing her.
 
 - **[[Rest in Embers]] (Session 67):** [[Chalar-Nali]] reports that the Raven Queen remains imprisoned in the Shadowfell rather than on another plane. Her testimony narrows the search without providing a precise location, current condition or mechanism. The objective to free her remains in [[Free the Raven Queen]].
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]] (Session 75):** The Fox offers Jonks a chance to see JJ again; their discussion reveals Jonks’ existing connection to the Raven Queen to those present. The offer’s terms, the marks’ function and the Queen’s location or binding are not established. JJ’s death in [[Campaigns/Sands of Desolation/Session Journal/Two Against the Night|Two Against the Night]] does not establish his soul’s destination.
 
 ## Discoveries
 

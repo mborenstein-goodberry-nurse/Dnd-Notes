@@ -294,4 +294,4 @@ if (mysteries.length) {
 >
 > The player previously suspected that Anuberath may have delivered Diane’s territorial warning at the Foo Fighter boundary. This is an unverified theory, not an identification of the sender; see [[Campaigns/Sands of Desolation/Mysteries/Who Warned Diane at the Foo Fighter Border|boundary warning mystery]]. The suggested association with the Sorcerer Kingdom, its possible participation in the Equalizer War, and its connection to the Infinite Mausoleum remain provisional.
 >
-> Sources: [[SOD_Phase3_Batch12_Clarification_Ledger|Batch 12 clarification ledger]]; earlier OOC provenance in the boundary warning mystery.
+> Sources: [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 06|Batch 12 clarification ledger]]; earlier OOC provenance in the boundary warning mystery.

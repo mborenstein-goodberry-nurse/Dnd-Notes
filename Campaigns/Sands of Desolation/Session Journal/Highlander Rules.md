@@ -116,4 +116,4 @@ The dispute escalates into combat. [[Campaigns/Sands of Desolation/The Party/Jon
 > **Evidence boundaries:** December 4 group discussion and December 5 Wiley answers correct the handwritten Charles I identification to Godric; Thrax was the original Arcana Unleashed member. The full later roster and soul-split mechanism are not assumed to have been known here. Both brothers were captive; Kaleb’s rescue and combat details come from retrospective player recollection. Wiley confirms capture at the ball. The next-session rescue is recalled but its precise date remains uncertain. Nocturne attendance remains unverified. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]].
 >
 
-> **Review:** [[SOD_Phase3_Batch12_Session40_Initial_Review|Session 40 initial review]].
+> **Review:** [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 03|Session 40 initial review]].

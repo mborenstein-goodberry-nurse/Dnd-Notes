@@ -274,7 +274,7 @@ EVIDENCE AND KNOWLEDGE
    question. Closing a review question is not resolving an in-world
    mystery, and resolving a mystery need not answer every review question.
    Use the handling classifications in Section 4B: Session Questions,
-   Campaign Mysteries, Low Priority, and (historical only) Await Evidence.
+   Campaign Mysteries, Low Priority, and (historical only) Deferred Evidence.
 
 SESSION JOURNAL STANDARD
 10. Preserve the generated journal structure and its existing metadata.
@@ -465,7 +465,7 @@ Not every unanswered question belongs in the campaign's Mystery Viewer. The assi
 
 For a normal session, a short grouped review is sufficient. The historical route may record these categories in its existing clarification ledger. An administrative question can be closed because the archivist confirms an answer is unavailable or a proposed change is deferred, while the narrative mystery remains open. Conversely, a mystery may be resolved even if the transcript leaves a minor detail of the discovery unclear. Apply the actual Mystery status to the in-world question, not the completeness of the review.
 
-These evidence kinds are distinct from the **supplemental handling classifications**. In live-session processing use Session Questions (ask now), Campaign Mysteries (track through play, no deadline), and Low Priority (surface for archivist discretion). Historical reconstruction adds Await Evidence: review the next available session recap before asking, stop at new gameplay, and record a two-batch escalation deadline for unresolved documentation questions. Review each batch; escalate by the second subsequent batch unless explicitly resolved or reclassified. Preserve timestamped retrospective evidence and knowledge boundaries. When caught up, disposition outstanding Await Evidence entries and retire that historical-only category. See Chapters 15 and 16 for the detailed procedure.
+These evidence kinds are distinct from the **supplemental handling classifications**. In live-session processing use Session Questions (ask now), Campaign Mysteries (track through play, no deadline), and Low Priority (surface for archivist discretion). Historical reconstruction adds Deferred Evidence: review the next available session recap before asking, stop at new gameplay, and track two meaningful evidence opportunities for each unresolved documentation question. Review relevance each batch; pause counters for unrelated party batches and advance only when relevant evidence was available. At 2/2 resolve, ask, document an extension, reclassify or retain an unresolved gap with a reason; do not require outreach to unavailable participants. Preserve timestamped retrospective evidence and knowledge boundaries. When caught up, disposition outstanding Deferred Evidence entries and retire that historical-only category. See Chapters 15 and 16 for the detailed procedure.
 
 ↑ [[#Chapter 17 — The AI Collaboration Guide|Back to top]]
 
@@ -655,10 +655,12 @@ certainty, applicable session, knowledge boundary and affected notes.
 Before the supplemental questionnaire, check the next available recording's
 opening recap only, stopping at new gameplay. Record source/timestamps and
 classify remaining questions per Chapter 16. Track originating batch, reason,
-next review and two-batch deadline for Await Evidence; escalate if still
-unanswered unless explicitly reclassified. Track Campaign Mysteries without
+next review, relevant party/scope and two meaningful evidence opportunities
+for Deferred Evidence. Hold counters for unrelated batches; at 2/2 resolve,
+ask, extend with approval, reclassify or document an unresolved gap. Do not
+require outreach to unavailable participants. Track Campaign Mysteries without
 a deadline and surface Low Priority gaps for my decision. On catching up,
-disposition remaining Await Evidence entries and retire that category.
+disposition remaining Deferred Evidence entries and retire that category.
 Distinguish missing historical evidence from actual in-world mysteries.
 If a later recollection contradicts an earlier mapping, present the change
 and its downstream implications. Preserve earlier raw sources; record
@@ -683,6 +685,14 @@ dependent targets required to check them. Report remaining gaps,
 non-blocking follow-ups, revised chronology decisions, final historical
 checkpoint, next candidate sessions and any uncertainty. Update the
 agreed crosswalk, tracker and closeout notes only with approved decisions.
+Distinguish the original archive milestone from the current live catch-up
+target, and accepted completion from draft progress. Recover undocumented
+sessions from attributable evidence without inventing missing events; retain
+legacy identifiers and audit canonical references after approved renumbering.
+At closeout consolidate all batch-specific records without loss, preserving
+recoverable originals, a source-to-section manifest and cross-batch ledgers.
+Verify contents, backup, links and imported files before approved cleanup.
+Append closeout to the permanent batch record.
 Separate static checks from the archivist's local import/rendering checks.
 
 For this response, perform only the authorized next stage and stop at the
@@ -725,6 +735,11 @@ notes and aliases before proposing new ones. Do not create a standalone
 record merely because a name appeared. Preserve the actual folder and
 schema conventions, including shared-world and campaign-specific scope.
 
+For significant discoveries, review descriptions and summaries across all
+affected worldbuilding types, not just NPCs. Use readable aliases for
+qualified links, retain useful prior artwork, and keep OOC theories
+attributed and separate from in-character knowledge.
+
 Return a review table with:
 - Existing note to update, new note to create, existing note to link,
   or explicit no-change/defer decision.
@@ -740,8 +755,10 @@ Return a review table with:
 For party members, keep attendance, membership status, class/subclass,
 level and historical knowledge distinct. Use the correct party-specific
 progression evidence; do not extrapolate missing levels or later fates.
-For NPCs, places and organizations, update the relevant current state and
-append chronological history rather than replacing earlier discoveries.
+For every affected worldbuilding note, review all applicable sections and
+properties: summary, description, current state, relationships, mechanics,
+links and history. Modify only evidence-supported changes; preserve earlier
+discoveries and use separate journal-linked developments by session.
 For quests and mysteries, evaluate their own completion/resolution
 criteria and maintain the relevant references. Review investigative
 boundaries and actual actionable objectives separately; retain related

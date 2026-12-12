@@ -4,8 +4,7 @@ date: 12-08-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: The Fox rules the Shadowfell and reportedly commands Nightwalkers and destroys communities in reprisal. How did it
-  rise, who helped it, and what does it seek through curses, bargains, marks and a suspected undead army?
+summary: How did the Fox take power, who helped it, and what are the limits and purposes of its soul manipulation, bargains and role in convergence? It claims to seek entertainment across both realms.
 people:
 - '[[The Fox]]'
 - '[[Narci]]'
@@ -21,7 +20,7 @@ places:
 - '[[Castle Ravenbrook]]'
 - '[[Ember''s Rest]]'
 firstSeen: '[[Lore Galore]]'
-lastSeen: '[[Rest in Embers]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Session 80|Session 76]]'
 tags: []
 ---
 # The Fox's Rise to Power
@@ -51,6 +50,12 @@ tags: []
 - **[[Castlevania]] (Session 65):** Frail Grim reports that the Fox began taking control shortly after Wynn's banishment, approximately one year earlier. She attributes the Queen's cage to the Fox. This does not contradict Narci's earlier estimate that it appeared within roughly twenty years: appearance and takeover may be different events. Its helpers, means of conquest and ultimate goals remain unknown. The causal relationship to Wynn's exile is unproven. The Queen's location and condition are tracked separately in [[The Raven Queen's Imprisonment]].
 
 - **[[Rest in Embers]] (Session 67):** [[Chalar-Nali]] attributes the destruction of [[Ember's Rest]] to the Fox and its Nightwalkers, blaming a fire in its hunting grounds. The party recognizes a possible connection to its earlier fire. Char describes patrols and spire guardians; the mechanism of their obedience is unknown. The departing party is told it has been marked, but the marker and effect are unconfirmed. The evidence does not establish the Fox’s helpers or ultimate goals.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Here comes Trouble, and make it Double|Here comes Trouble, and make it Double]] (Session 72):** The Fox disables the soul-linked use of Waffles’ legs and Thornwick’s and Caspian’s wings, deliberately sparing them. Ordinary healing fails. Thornwick’s patron offers repair; Myrkul’s envoy describes Caspian’s curse as beyond its own ability to fully remove while the responsible being remains in the land. Neither statement establishes a universal rule.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]] (Session 75):** The first spire’s destruction partially reverses two injuries. The Fox later consumes and rearranges Jonks’ hand, claims an unnamed lich above the Shadowfell directs the merger, and says it wants to enjoy both realms without travelling between them. These are its stated motives and testimony, not proof of its entire agenda or the lich’s identity.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Session 80|Session 76]] (Session 76):** A demilich identified at the table as an iteration of Xerac speaks favorably of Skeletor and says he has retreated. A banner is identified as belonging to the Cult of Bones, not the Fox’s army. Neither establishes an alliance. See [[Campaigns/Sands of Desolation/Mysteries/Xerac's Iterations|Xerac's Iterations]] for the separate identity question.
 
 ## Discoveries
 

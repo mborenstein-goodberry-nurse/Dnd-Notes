@@ -3,7 +3,7 @@ type: Session Journal
 date: 12-04-2026
 campaign: Sands of Desolation
 world: Astodan
-sessionNum: 93
+sessionNum: 89
 fc-calendar: Sands of Desolation
 fc-date:
   year: 2025
@@ -65,7 +65,7 @@ tags:
 > > -
 >
 > > [!footer]
-> > **Previous Session:** [[Campaigns/Sands of Desolation/Session Journal/Session 92|Session 92]]
+> > **Previous Session:** [[Campaigns/Sands of Desolation/Session Journal/Session 92|Session 88]]
 
 ## Log
 Veldrin has [[chef]] feat fr fr 

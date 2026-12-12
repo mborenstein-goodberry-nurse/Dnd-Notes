@@ -300,7 +300,7 @@ if (mysteries.length) {
 
 > [!warning]- ✧ Arcana Unleashed — retrospective artwork and lore
 > The player confirms that Elrash is his surname and that he was the major antagonist of the previous campaign. The lore contributor describes a fight that severely injured him; he was kept in stasis until [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]] stabilized him and then rebuilt himself with mechanical parts. The contributor attributes both his own and [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]’s cybernetic alterations to Zayn’s work. The suggestion that Heat Metal would affect him is OOC commentary, not a demonstrated or adjudicated result. His return, the fight, stabilization and later appearance are not dated to Session 40.
-> Source: [[SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|Arcana Unleashed supplemental evidence]].
+> Source: [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 05|Arcana Unleashed supplemental evidence]].
 >
 > The historical artwork is displayed in the overview.
 >
