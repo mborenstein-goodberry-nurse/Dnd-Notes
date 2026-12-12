@@ -6,7 +6,8 @@
   "defaultViewMode": "preview",
   "vimMode": false,
   "userIgnoreFilters": [
-    "z_Templates/"
+    "z_Templates/",
+    "Reconstruction/"
   ],
   "promptDelete": false,
   "propertiesInDocument": "hidden"

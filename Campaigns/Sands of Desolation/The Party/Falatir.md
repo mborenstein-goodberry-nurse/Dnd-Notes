@@ -7,41 +7,58 @@ world: Astodan
 summary: Falatir sought shards connected to his lost wife Isabelle, accepted dangerous bargains, and vanished after an apparent sacrifice in Session 9; presumed dead, but his fate is unverified.
 status: Presumed Dead
 aliases:
-- Fal
+  - Fal
 tags: []
 attitude: Mixed
 alignment: Neutral Evil
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Falatir''s Sacrifice|Falatir''s Sacrifice]]'
+statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Falatir's Sacrifice|Falatir's Sacrifice]]"
 player: Ben
-race: null
+race:
 class:
-- '[[Sorcerer]]'
-- '[[Warlock]]'
-- '[[Cleric]]'
+  - "[[Sorcerer]]"
+  - "[[Warlock]]"
+  - "[[Cleric]]"
 subclass:
-- null
-- null
-- null
+  - 
+  - 
+  - 
 level: 11
 startingLevel: 9
-home: null
-location: '[[Worlds/Astodan/Places/Dwarven Forge|Dwarven Forge region]]'
+home:
+location: "[[Worlds/Astodan/Places/Dwarven Forge|Dwarven Forge region]]"
 affiliations: []
 relations:
-- person: '[[Isabelle]]'
-  type: Wife; Falatir sought to restore her after her death
-  certainty: Confirmed
-- person: '[[Xerac]]'
-  type: Holds Falatir's posthumous soul-service contract
-  certainty: Confirmed
-- person: '[[The Fox]]'
-  type: Familiar private visitor; extent of sponsorship uncertain
-  certainty: Confirmed
-image: '[[z_Assets/Sands of Desolation/Falatir - Ben Full Body Reference.png]]'
+  - person: "[[Isabelle]]"
+    type: Wife; Falatir sought to restore her after her death
+    certainty: Confirmed
+  - person: "[[Xerac]]"
+    type: Holds Falatir's posthumous soul-service contract
+    certainty: Confirmed
+  - person: "[[The Fox]]"
+    type: Familiar private visitor; extent of sponsorship uncertain
+    certainty: Confirmed
+image: "[[Falatir - Ben Full Body Reference.png]]"
 ---
 # Falatir
 
 > [!fas-infobox] ✧ Party Member Overview
+> ```dataviewjs
+> const portrait = dv.current().image;
+> if (portrait) {
+>   const path = typeof portrait === "string"
+>     ? portrait.replace(/^\[\[|\]\]$/g, "")
+>     : portrait.path;
+>   const file = app.metadataCache.getFirstLinkpathDest(path, dv.current().file.path);
+>   if (file) {
+>     const img = dv.el("img", "", {
+>       attr: { src: app.vault.getResourcePath(file), alt: dv.current().file.name }
+>     });
+>     img.style.width = "100%";
+>     img.style.maxHeight = "260px";
+>     img.style.objectFit = "contain";
+>   }
+> }
+> ```
 > **Player:** `VIEW[{player}]`
 >
 > **Race:** `=this.race`

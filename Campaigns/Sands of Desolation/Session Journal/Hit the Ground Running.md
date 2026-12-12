@@ -62,7 +62,7 @@ party: Material Plane
 > > > ### Conditions
 > > > - [[Weary]]: **[[Constitution]] score decreases by 2**; **previous 24 hours of memories lost**.
 > > > - [[Jimminey]] signs an infernal soul contract.
-> > > - [[Hisirdoux]], [[Boofy]] and Dusk: hallucinations; **disadvantage on all ability checks** (end not recorded).
+> > > - [[Hisirdoux]], [[Boofie]] and Dusk: hallucinations; **disadvantage on all ability checks** (end not recorded).
 > >
 >
 > > [!tip|session-scenes]- Detailed scene overview (expand)
@@ -109,11 +109,11 @@ The [[Vindicators|Vindicator]] directs the party south toward the capital and at
 
 After approximately **1 hour**, the party reaches the middle wall, separating the lower and upper levels of the [[Griffin Empire]] from one another. Siege weapons line the walls but are in need of refurbishment. A mix of conventional guards and [[Red Templars]] patrol the area; with a **natural 20 on a [[Perception]] check**, [[Diane]] observes the tension between them. The red-insignia soldiers tend to be younger than the more seasoned guards.
 
-By midafternoon [[Diane]] seeks a settlement in which to rest, but [[Veldrin]] and [[Boofy]] encourage the horses to continue toward the capital. Boofy succeeds on an **[[Animal Handling]] check of 20**, and Dawn and Dusk continue toward the capital instead of stopping. Diane attempts to contact [[Queen Isabel]] again through [[Sending]] and receives no answer.
+By midafternoon [[Diane]] seeks a settlement in which to rest, but [[Veldrin]] and [[Boofie]] encourage the horses to continue toward the capital. Boofy succeeds on an **[[Animal Handling]] check of 20**, and Dawn and Dusk continue toward the capital instead of stopping. Diane attempts to contact [[Queen Isabel]] again through [[Sending]] and receives no answer.
 
 ### Beneath the red moon
 
-As the party reaches the road leading into [[Griffin Home]], an early dusk falls and the moon turns blood red. Everyone, including companions and horses, makes a **DC 15 [[Wisdom]] saving throw**. [[Diane]] rolls **19** and [[Weary]] rolls **17**. Dusk, [[Boofy]], [[Veldrin]] and [[Hisirdoux]] fail; the summoned divine steed also rolls below the DC in the recording. Those who fail experience vivid hallucinations and **disadvantage on all ability checks**. Those who succeed still feel uneasy.
+As the party reaches the road leading into [[Griffin Home]], an early dusk falls and the moon turns blood red. Everyone, including companions and horses, makes a **DC 15 [[Wisdom]] saving throw**. [[Diane]] rolls **19** and [[Weary]] rolls **17**. Dusk, [[Boofie]], [[Veldrin]] and [[Hisirdoux]] fail; the summoned divine steed also rolls below the DC in the recording. Those who fail experience vivid hallucinations and **disadvantage on all ability checks**. Those who succeed still feel uneasy.
 
 Approximately **1 hour** later, the party reaches the capital's gatehouse. Instead of a griffin, a large [[Manticore]] wears altered ceremonial armor of the [[Griffin Empire]]. It has metal-sharpened claws and a modified tail, and stands guard rather than attacking. The hallucinating companions perceive it as a griffin. [[Diane]]'s **[[Medicine]] check of 19** confirms that [[Veldrin]] is unwell but does not establish the cause.
 

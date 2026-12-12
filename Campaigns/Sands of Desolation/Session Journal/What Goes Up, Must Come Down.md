@@ -43,7 +43,7 @@ party: Material Plane
 > > > > ### People & Encounters
 > > > > - [[Alaric]]
 > > > > - [[Biara]]
-> > > > - [[Boofy]]
+> > > > - [[Boofie]]
 > > > > - [[Erinyes]], Black Guard
 > > > > - [[Queen Isabel]]
 > > >
@@ -90,7 +90,7 @@ The battle resumes in the ruined throne room of [[Isabel's Castle]], with the co
 
 ![[Corrupted Castle Calamity#^1e9098]]
 
-[[Veldrin]] prepares to descend onto [[Biara]] with [[Boofy]]'s assistance. [[Phoebe]] directs ranged healing strikes at Weary, restoring substantial health; the DM confirms that healing, as well as damage, is doubled through the duplicate connection. [[BearCrest]] changes from owlbear form to an [[Ice Spider Queen]], allowing him to remain on the ceiling when gravity returns.
+[[Veldrin]] prepares to descend onto [[Biara]] with [[Boofie]]'s assistance. [[Phoebe]] directs ranged healing strikes at Weary, restoring substantial health; the DM confirms that healing, as well as damage, is doubled through the duplicate connection. [[BearCrest]] changes from owlbear form to an [[Ice Spider Queen]], allowing him to remain on the ceiling when gravity returns.
 
 Biara attempts to kiss Isabelle, who succeeds on her saving throw but still suffers **42 psychic damage** and an equal reduction in maximum hit points. Biara regains health. During the lair action, the adventurers are subjected to additional charm and Bane effects; [[Diane]]'s previous charm has expired. The duplicate Weary is affected by Bane.
 
