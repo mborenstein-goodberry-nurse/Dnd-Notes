@@ -7,7 +7,7 @@ status: Unresolved
 summary: Who did Graves mean by his son, and why did he demand him back from Arthur?
 people:
 - '[[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]'
-- '[[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]]'
+- '[[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]]'
 - '[[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]]'
 - '[[Campaigns/Sands of Desolation/Other/Soren|Soren]]'
 - '[[Worlds/Astodan/People/Intrix|Intrix]]'
@@ -179,7 +179,7 @@ if (!hasAssociations) {
 ## Related Notes
 
 - [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]
-- [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]]
+- [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]]
 - [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]]
 - [[Campaigns/Sands of Desolation/Other/Soren|Soren]]
 - [[Worlds/Astodan/People/Intrix|Intrix]]

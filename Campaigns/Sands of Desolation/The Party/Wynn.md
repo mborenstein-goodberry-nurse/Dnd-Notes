@@ -13,12 +13,12 @@ aliases:
 tags: []
 alignment: Neutral
 attitude: Friendly
-statusAsOf: '[[Rest in Embers]]'
+statusAsOf: '[[Quicky Licky Thornwicky]]'
 player: Zach
 race: '[[Shadar-Kai]]'
 class: '[[Sorcerer]]'
 subclass: '[[Divine Soul]]'
-level: 16
+level: 17
 home: '[[Ember''s Rest]]'
 location: '[[Shadowfell (Astodan)]]'
 affiliations: []
@@ -347,6 +347,8 @@ if (mysteries.length) {
 - **[[Castlevania]] (Session 65):** Frail confirms the fox-head brand is a curse; reports the Fox’s takeover followed Wynn’s banishment roughly a year earlier. Wynn likely casts Greater Restoration on Jonks and Aldren.
 
 - **[[Rest in Embers]] (Session 67):** Returns to [[Ember's Rest]], rescues Tessa from rubble and heals her; their parents are presumed dead. Learns Chalar-Nali’s account of the exile and the spires; departs with the expedition.
+
+- **[[Quicky Licky Thornwicky]] (Session 78):** Shadowfell party advancement to **Level 17** is confirmed in the opening recap (exact award timing unverified). Receives the Quicky Licky blessing and shared telepathic link.
 
 ## Additional Details
 

@@ -97,7 +97,7 @@ The green-armored knight, [[Worlds/Astodan/People/Vigor|Vigor]], appeared. The n
 
 The party took a long rest. [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]] drew from the [[Campaigns/Sands of Desolation/Other/Deck of Many Things|Deck of Many Things]], receiving the **Comet** card. The table used a modified effect; its specifics and outcome remain unrecorded.
 
-Owlbear also found **[[Worlds/Astodan/People/Sprout|Sprout]]**, the carrot golem and warlock familiar of [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]], hidden in the cart. The rediscovery was largely humorous; how long Sprout had been there is unknown.
+Owlbear also found **[[Worlds/Astodan/People/Sprout|Sprout]]**, the carrot golem and warlock familiar of [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]], hidden in the cart. The rediscovery was largely humorous; how long Sprout had been there is unknown.
 
 ### Crossing into Sirvana
 

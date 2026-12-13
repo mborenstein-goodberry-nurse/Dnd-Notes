@@ -35,7 +35,7 @@ banner: z_Assets/Sands of Desolation/Sands of Desolation.png
 > > > > ### Party
 > > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]], [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
 > > > > - [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] — presumed dead after disappearance
-> > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur / Damien]] — shared body; [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] present
+> > > > - [[Campaigns/Sands of Desolation/The Party/Shared Body|Arthur / Damien]] — shared body; [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] present
 > > >
 > > > > [!todo|brown no-title no-icon]
 > > > > ### Locations

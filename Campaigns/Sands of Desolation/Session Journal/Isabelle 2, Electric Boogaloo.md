@@ -32,7 +32,7 @@ gameDate: Unknown (historical date not verified)
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]], [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
+> > > > - [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]], [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
 > > > > - [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]], [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] <span class="new-tag">new</span>, [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
 > > >
 > > > > [!todo|brown no-title no-icon]
@@ -74,7 +74,7 @@ A remark in the contemporary journal raises the possibility that Isabelle **was 
 
 ### ✧ Thornwick's Past Comes Into Focus
 
-The journal's opening recap mentions that [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] and Thornwick had defeated a powerful opponent, that Thornwick now possessed an **axe**, and that he had learned he had a **son**. These appear under “Where we left off”; the player has assigned **the axe acquisition and the discovery of his son to Session 9**. They are retained here only as a recap, not newly occurring Session 10 events.
+The journal's opening recap mentions that [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] and Thornwick had defeated a powerful opponent, that Thornwick now possessed an **axe**, and that he had learned he had a **son**. These appear under “Where we left off”; the player has assigned **the axe acquisition and the discovery of his son to Session 9**. They are retained here only as a recap, not newly occurring Session 10 events.
 
 [[Worlds/Astodan/People/Baba Eris Whitewood|Baba Eris Whitewood]] was said to have Thornwick's son in her care and to be raising him against his father. She derided Thornwick as a bad role model. Thornwick's full memories of the child and his lost kingdom had not yet been restored: the opening of Session 11 would revisit those memories through a recovered signet ring.
 

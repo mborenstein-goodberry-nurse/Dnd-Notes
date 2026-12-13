@@ -6,7 +6,7 @@ campaigns:
 - Sands of Desolation
 status: Active
 statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]]'
-attitude: Unknown
+attitude: Indifferent
 locationType: Kingdom
 parentLocation: '[[The Grand Eye]]'
 map: null
@@ -695,6 +695,8 @@ Before Sands of Desolation, the surrounding sub-kingdoms repeatedly intervened a
 - **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** The party learns that the former united kingdom fractured into successor entities after Isabel’s death and that Isabelle’s old royal title may enable reunification. See [[Worlds/Astodan/History/Fragmentation of Sirvana|Fragmentation of Sirvana]].
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci recounts her mentor’s explanation of the former kingdom’s breakup following Isabelle’s death during peace negotiations. See [[Worlds/Astodan/History/Fragmentation of Sirvana|Fragmentation of Sirvana]]. No new boundaries or successor-state status inferred.
+
+- **[[Session 83|Old Friends, New Allies]] (Session 79):** [[Isabelle]] retires from adventuring and returns with her autodog to help address regional turmoil; outcome unestablished.
 
 ## Additional Details
 

@@ -14,10 +14,10 @@ subclass:
 - '[[Peace Domain]]'
 level: 16
 startingLevel: 11
-status: Active
-statusAsOf: '[[Telephone with Emily (Missed Session)]]'
+status: Retired
+statusAsOf: '[[Session 83|Old Friends, New Allies]]'
 home: null
-location: '[[Isabel''s Castle]]'
+location: '[[Sirvanna|Sirvana]]'
 affiliations:
 - organization: '[[House Veldrama]]'
   status: Unknown
@@ -29,7 +29,7 @@ relations:
   certainty: Confirmed
 aliases:
 - Isabelle Veldrama
-summary: Falatir's wife and Ben's replacement PC, who joined the party in Session 10.
+summary: Falatir’s wife and former adventurer; retired in Session 79 to address turmoil in Sirvana with her autodog.
 image: '[[z_Assets/Sands of Desolation/Isabelle.jpg]]'
 tags: []
 party: Material Plane
@@ -401,6 +401,8 @@ if (mysteries.length) {
 - **[[What Goes Up, Must Come Down]] (Session 70):** Takes **42 psychic damage** and equal maximum HP reduction from Biara; uses Haste and Sanctuary during the battle. Helps rescue the genuine queen and secure promised support. Persistence of the HP reduction is not established.
 
 - **[[Telephone with Emily (Missed Session)]] (Session 71):** Remains with [[Queen Isabel]] during the street fight. Ben fairly confidently recalls discussing Skeletor and the stolen hemispheres; Isabel wants them recovered. Later investigates the mysterious spine with [[Phoebe]].
+
+- **[[Session 83|Old Friends, New Allies]] (Session 79):** Retires at **Level 16**, returns to [[Sirvanna|Sirvana]] with her autodog to help address turmoil there (Mason’s recollection of the canonical write-off). No political outcome assumed.
 
 ## Additional Details
 

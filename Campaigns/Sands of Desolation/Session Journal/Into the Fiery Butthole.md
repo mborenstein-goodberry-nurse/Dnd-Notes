@@ -32,7 +32,7 @@ gameDate: Unknown (historical date not verified)
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Amorpha|Amorpha]], [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Amorpha|Amorpha]], [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]]
 > > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
 > > > > - [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]], [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]]
 > > > > - [[Campaigns/Sands of Desolation/The Party/Linus Lightfoot|Linus Lightfoot]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
@@ -115,7 +115,7 @@ Stonework and imagery along the route changed into increasingly infernal scenes.
 
 The descending passage opened into a great volcanic crucible. At its center lay an enormous **mound of mangled humanoid and fiendish bodies**, with an elegant-looking **longsword** embedded in the mass. When [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] studied it, he recognized the weapon connected to the scar and lost piece of his soul: **[[Campaigns/Sands of Desolation/Other/Havoc's Sword|Havoc's Sword]]**. He immediately urged everyone to stay back.
 
-The warning came too late to prevent an argument. A number of companions felt an extraordinary **need to possess the sword**, especially [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] and the body shared by [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] and [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]]. [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] was also drawn toward the weapon. Weary recognized the danger, saying that the pull echoed what he already knew of the sword, and pleaded with the others to resist. Some were less aware of any pull, and Jonks became disoriented about why the group was there at all. The sword was still some distance across the chamber.
+The warning came too late to prevent an argument. A number of companions felt an extraordinary **need to possess the sword**, especially [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] and the body shared by [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] and [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]]. [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] was also drawn toward the weapon. Weary recognized the danger, saying that the pull echoed what he already knew of the sword, and pleaded with the others to resist. Some were less aware of any pull, and Jonks became disoriented about why the group was there at all. The sword was still some distance across the chamber.
 
 ### Fear, restraint, and the dash toward the mound
 
@@ -135,7 +135,7 @@ As Grayson climbed the heap of bodies, **hands from within the mound seized him*
 - Why did the apparently stable tunnel contain a fiendish garrison, and what was the **infernal-looking gateway** encountered beyond it? What accounted for the infernal influence in the [[Worlds/Astodan/Places/Luciferian Caldera|Caldera]]?
 - Who was the **enthroned infernal figure** shown in the volcanic carvings, and why were the [[Campaigns/Sands of Desolation/Mysteries/The Necrotic Spires|necrotic spires]] depicted alongside the Blood War?
 - Why had [[Campaigns/Sands of Desolation/Other/Havoc's Sword|Havoc's Sword]] appeared in a mound of corpses, and **who or what** was drawing people toward it?
-- What is causing [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]]'s red-eyed behavior, and which of the consciousnesses sharing his body is acting at this moment?
+- What is causing [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]]'s red-eyed behavior, and which of the consciousnesses sharing his body is acting at this moment?
 - Can [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] escape the **animating corpse mound**, and can the party keep the sword from claiming another victim?
 - What precisely does **Potion Mix #5** do, and how long do its altered attributes last?
 

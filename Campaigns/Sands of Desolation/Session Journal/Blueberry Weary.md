@@ -32,7 +32,7 @@ gameDate: Unknown (historical date not verified)
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] — credited with ending the Wastes battle; later appears dark-haired and has a notable rapport with the Pirate King (possibly [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]], unconfirmed)
+> > > > - [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] — credited with ending the Wastes battle; later appears dark-haired and has a notable rapport with the Pirate King (possibly [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]], unconfirmed)
 > > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] — accompanies the group into the pirate kingdom
 > > > > - [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] — inflated into a ball by a Wild Magic surge; nicknamed a blueberry because of his usual purple coloring
 > > > > - [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] — separates from the company, taking **Creed** with him
@@ -93,7 +93,7 @@ gameDate: Unknown (historical date not verified)
 
 The journey through [[Worlds/Astodan/Places/The Wastes|the Wastes]] had ended in an ambush near a necrotic spire. Electrified undead, black-boned spellcasters, heavily armored skeletons, and a bone golem had emerged from the sand. The surviving recording of [[Campaigns/Sands of Desolation/Session Journal/We find Thornwick's Son|Session 13]] ended with the encounter **still underway**.
 
-The company prevailed. Both the original account and Zach's separate notes credit [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] with finishing off the opposition, though the actual actions and order of the final blows are **not available on a Session 14 recording**. In the aftermath, the companions **collected two necrotic bones**.
+The company prevailed. Both the original account and Zach's separate notes credit [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] with finishing off the opposition, though the actual actions and order of the final blows are **not available on a Session 14 recording**. In the aftermath, the companions **collected two necrotic bones**.
 
 Their information about the spires also grew. The contemporary notes state that **Nightwalkers guard the spires**, with **three guardians assigned to each**, and that the spires **exude necrotic energy**. Long rumored, the **Nightwalkers were seen by the party for the first time** during this encounter. The written accounts do not show a count at every spire, so the three-guardian figure remains reported information. The origin and purpose of the structures remained a concern, as did the strange mechanical modifications seen on the undead who attacked the caravan.
 

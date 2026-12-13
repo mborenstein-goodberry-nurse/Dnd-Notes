@@ -4,19 +4,20 @@ subtype: PC
 date: 03-29-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Kobold necromancy wizard and former slave; seeks his surviving necromancer master; his loyal companion Jonks Jr. died in Session 74.
+summary: Kobold necromancy wizard and former slave; raven-like transformation and devotion to the Raven Queen; seeks
+  his former master.
 status: Active
 aliases:
 - Jonks
 tags: []
 attitude: Friendly
 alignment: Neutral Good
-statusAsOf: '[[Session 80]]'
+statusAsOf: '[[Quicky Licky Thornwicky]]'
 player: Daniel
 race: '[[The Wanderer''s Guide to the Multiverse/Races/Kobold|Kobold]]'
 class: '[[Wizard]]'
 subclass: '[[School of Necromancy]]'
-level: 16
+level: 17
 startingLevel: 12
 home: null
 location: '[[Shadowfell (Astodan)]]'
@@ -34,6 +35,12 @@ relations:
 - person: '[[Sherlock Bones]]'
   type: Animated skeleton retained and named at Ember’s Rest; ongoing role unknown
   certainty: Confirmed (Session 67)
+- person: '[[Raven Queen]]'
+  type: Devoted follower
+  certainty: Session 78 recap
+- person: '[[Frell]]'
+  type: Marked and transformed by
+  certainty: Session 77 contemporary account
 image: '[[z_Assets/Sands of Desolation/Jonks.jpg]]'
 party: Shadowfell
 ---
@@ -77,6 +84,9 @@ party: Shadowfell
 > **Aliases:** `INPUT[inlineList:aliases]`
 
 ## Description
+
+
+**Current appearance (Session 77 onward):** Raven-like wing, claw-like limb and second raven head; previous Fox-like features removed. The mark and inscription denouncing the Fox are recorded in the session. Mechanical race and abilities remain unverified; retain existing kobold metadata.
 
 Jonks is a [[The Wanderer's Guide to the Multiverse/Races/Kobold|Kobold]] [[Wizard]] of the [[School of Necromancy]]. He joined the company while avoiding an unnamed wealthy necromancer. His loyal companion [[Jonks Jr|Jonks Jr.]] returned in a demonic form after an earlier loss. Jonks bears a permanent bird-like mark from [[Frail Grim]] associated with the Raven Queen; he felt blessed after receiving it, but its actual effects are unknown. His age, birthplace and precise appearance beyond being a kobold remain poorly documented.
 
@@ -362,6 +372,11 @@ if (mysteries.length) {
 - **[[Two Against the Night]] (Session 74):** Battles a Nightwalker with Soren. [[Jonks Jr|JJ]] dies (cause not securely established); Jonks acquires a mysterious sphere nicknamed [[Campaigns/Sands of Desolation/Other/Necroegg|Necroegg]]. Its properties and formal name are unknown.
 - **[[Back from the Break!]] (Session 75):** The Fox consumes a hand and returns it attached to the other arm; both hands remain on one arm. Ozzy retrieves the sphere for safekeeping; subsequent custody unverified. The Fox offers an opportunity to see JJ again, without an established agreement.
 - **[[Session 80|Session 76]] (July 9, 2026):** Both hands remain attached to one arm; the group discusses his increasingly fox-like appearance. No new mechanical effect is established.
+
+- **[[Quicky Licky Thornwicky]] (Session 78):** Shadowfell party advancement to **Level 17** is confirmed in the opening recap (exact award timing unverified).
+
+- **[[Session 81|A Change of Feathers]] (Session 77):** Frell marks Jonks; the Fox-like features disappear, his hands are redistributed, a raven wing replaces the nub, and he develops a second raven-like head. The next recap describes full devotion to the [[Raven Queen]]. Mason tentatively recalls the Fox’s corruption ended when this influence began; residual connections and mechanical effects are unknown.
+- **[[Quicky Licky Thornwicky]] (Session 78):** Travels with the group; player absent. Evacuation is discussed during the spire assault.
 
 ## Additional Details
 

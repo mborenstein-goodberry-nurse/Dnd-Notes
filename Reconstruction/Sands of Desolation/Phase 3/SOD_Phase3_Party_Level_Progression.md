@@ -1,6 +1,6 @@
 # Sands of Desolation - Party Level Progression
 
-**Checkpoint:** Session 76, July 9, 2026 (Batch 22 final review).
+**Checkpoint:** Session 79, July 31, 2026 (Batch 23 metadata review).
 
 This is an out-of-character reconstruction ledger, not a record of in-world knowledge. Numeric character `level` fields are working values for the historical checkpoint, not necessarily verified individual sheet values.
 
@@ -25,7 +25,10 @@ The original October 10, 2025 journal *Zach Dies Again* says the party leveled u
 | Character | Joined (session) | Starting level | Current / final level | Basis and uncertainty |
 |---|---|---:|---:|---|
 | Amorpha | 11 | 12 | 13 | Level 12 is documented by Session 11; exact timing relative to her introduction is not known. Continued participation at Session 37 is not independently verified; existing Active status retained. |
-| Arthur Morgan / shared-body anchor | 1 | 9 | 16 (anchor); 13 (Arthur individually) | Arthur individually dead Session 46; surviving occupants remain active. |
+| Arthur Morgan | 1 | 9 | 13 (final historical) | Individual death S46; Presumed Dead roster classification. |
+| Damien Castellanos | Shared-body origin; identified S12 | 9 | 17 (final historical) | Shared-body progression through destruction S78; Presumed Dead. |
+| Soren | Shared-body origin; identified involvement S17 | 9 | 17 (final historical) | Shared-body progression through destruction S78; Presumed Dead. |
+| Shared Body (historical roster anchor, not another PC) | 1 | 9 | 17 (final historical) | Destroyed S78; Presumed Dead. |
 | Cain | 4 | 9 | 9 | Last confirmed attendance Session 4; no later advancement assigned. |
 | Diane | 0–1 | 9 | 16 | Original character plan establishes level 9. |
 | Falatir | 1 | 9 | 11 | Last supported party level at disappearance in Session 9; level 12 timing remains uncertain. |
@@ -111,3 +114,9 @@ Retain existing separate party progression and individual uncertainties. See [[R
 ## Batch 22 checkpoint — Session 76 (July 9, 2026)
 
 Shadowfell sessions 72–76 retain working party level 16. No new advancement established at this checkpoint; Material Plane remains at its prior working level. Individual level uncertainty remains, including Caspian. Linus Lightfoot and Amorpha are Player Departed; preserve their last working level and do not infer a departure session. No future advancement applied. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 22 - Reconstruction Record#Final audit and closeout|Batch 22 closeout]].
+
+## Batch 23 checkpoint — Session 79 (July 31, 2026)
+
+Shadowfell **Level 17** confirmed at opening of [[Quicky Licky Thornwicky]]; exact award time unknown. Update assigned established-level active characters Aldren, Jonks, Ozzy, Thornwick, Waffles and Wynn; Caspian remains individually unverified. [[Shared Body]] final historical working level 17; destroyed, not a PC. Arthur, Damien and Soren now have individual PC profiles in Other, Presumed Dead from the traveling party perspective; current independent post-awakening levels unverified. Starting level 9 for all three; Arthur’s final historical working level is 13 at S46, Damien and Soren retain 17 at S78. The shared-body note resides in The Party as the Shadowfell roster anchor, also Presumed Dead. Material Plane remains **Level 16** through [[Session 83|Old Friends, New Allies]] (owner confirmation). Isabelle retires at 16; Qhira returns at working group level 16. No advancement projected to later sessions.
+
+**Batch 23 roster migration:** Earlier references to the Arthur roster anchor describe the historical shared body, now documented separately at [[Shared Body]].

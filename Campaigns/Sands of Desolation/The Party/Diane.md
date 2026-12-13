@@ -15,9 +15,9 @@ subclass:
 level: 16
 startingLevel: 9
 status: Active
-statusAsOf: '[[Telephone with Emily (Missed Session)]]'
+statusAsOf: '[[Session 83|Old Friends, New Allies]]'
 home: '[[Helm]]'
-location: '[[Isabel''s Castle]]'
+location: '[[Sparrow]]'
 affiliations: []
 relations:
 - person: '[[Weary]]'
@@ -35,7 +35,8 @@ relations:
 aliases:
 - Diane Aceso Quest
 - Diane Quest
-summary: Devotee of Apollo and Life Domain cleric with two Circle of Stars druid levels; Weary's wife and traveling companion.
+summary: Devotee of Apollo and Life Domain cleric with two Circle of Stars druid levels; Weary's wife and traveling
+  companion.
 image: '[[z_Assets/Sands of Desolation/Diane Quest.png]]'
 tags: []
 party: Material Plane
@@ -458,6 +459,8 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 
 - **[[Telephone with Emily (Missed Session)]] (Session 71):** Accompanies Isabelle and Weary by narrative arrangement during the queen’s briefing; no individual actions established.
 
+- **[[Session 83|Old Friends, New Allies]] (Session 79):** Helps the two Hell Knight brothers escape the capital. Returns to Sparrow, reunites with Qhira and buys supplies and cart upgrades. Trades her velvet cloak and silver dagger previously used against Joseph Caldwell for two sets of studded leather horse armor.
+
 ## Additional Details
 
 > [!warning]- ✧ Out-of-Character Knowledge
@@ -477,3 +480,4 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 
 **New custody (S70):** [[Broken-Heart Locket]] and [[Isabel’s Family Tree]]; neither item’s full significance is yet established.
 
+**Session 79 inventory update:** 30 iron spikes (**3 gp**), arcane portable ram (**10 gp**), two flasks of holy water, shovel, sledgehammer and cheese wheel; two sets of horse armor acquired by barter, velvet cloak and silver dagger surrendered. Cart spikes installed. Weary retrieves one **100 gp** patch from a Robe of Useful Items; ownership of the robe used in this scene is not independently established here, so no specific patch count is decremented. Horse companion progression approved; exact level pending.

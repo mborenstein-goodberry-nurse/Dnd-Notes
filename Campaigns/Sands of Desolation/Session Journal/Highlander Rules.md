@@ -33,7 +33,7 @@ gameDate: Unknown (historical date not verified)
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
 > > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]], [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]], [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona Threeman]], [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] (shared body with [[Campaigns/Sands of Desolation/Other/Soren|Soren]])
+> > > > - [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] (shared body with [[Campaigns/Sands of Desolation/Other/Soren|Soren]])
 > > > > - Remaining attendance unverified
 > > >
 > > > > [!todo|brown no-title no-icon]
@@ -100,7 +100,7 @@ Amid the commotion, which the handwritten notes also associate with [[Campaigns/
 
 ### Combat and capture
 
-The dispute escalates into combat. [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] casts [[The Wanderer's Guide to the Multiverse/Spells/Reverse Gravity|Reverse Gravity]]; [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] apparently attacks the Greymonts and goes down. [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] and [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] escape, using [[The Wanderer's Guide to the Multiverse/Spells/Dimension Door|Dimension Door]] to remove [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] and his shared-body companions [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] and [[Campaigns/Sands of Desolation/Other/Soren|Soren]] unwillingly after a failed save. Thornwick is left behind and captured by the Greymonts.
+The dispute escalates into combat. [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] casts [[The Wanderer's Guide to the Multiverse/Spells/Reverse Gravity|Reverse Gravity]]; [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] apparently attacks the Greymonts and goes down. [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] and [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] escape, using [[The Wanderer's Guide to the Multiverse/Spells/Dimension Door|Dimension Door]] to remove [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] and his shared-body companions [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] and [[Campaigns/Sands of Desolation/Other/Soren|Soren]] unwillingly after a failed save. Thornwick is left behind and captured by the Greymonts.
 
 ## ✧ Questions & Mysteries
 

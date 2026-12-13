@@ -683,6 +683,8 @@ if (results.length) {
 
 - **[[Telephone with Emily (Missed Session)]] (Session 71):** Remaining hostile forces near the castle defeated; Emily’s May 12 account recalls that the kingdom had been saved. Full political implementation is not established.
 
+- **[[Session 83|Old Friends, New Allies]] (Session 79):** Capital restoration continues; Queen Isabel reports imperial and Dwarven Forge assistance against the Necropolis undead.
+
 ## Additional Details
 
 

@@ -11,12 +11,12 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Chaotic Good
-statusAsOf: '[[Back from the Break!]]'
+statusAsOf: '[[Quicky Licky Thornwicky]]'
 player: Dalton
 race: '[[Fairy]]'
 class: '[[Fighter]]'
 subclass: null
-level: 16
+level: 17
 startingLevel: 9
 home: '[[Feywild]]'
 location: '[[Shadowfell (Astodan)]]'
@@ -391,6 +391,8 @@ if (mysteries.length) {
 
 - **[[Here comes Trouble, and make it Double]] (Session 72):** Loses use of both wings through the Fox’s soul-linked injury. His [[Worlds/Astodan/People/Thornwick's Genie Patron|genie patron]] estimates two to three days before offering repair; Thornwick accepts a **one-week** challenge without relying on the genie to repair his wings, for a potential stronger boon.
 - **[[Back from the Break!]] (Session 75):** Helps Damien activate paired Light Bombs. One wing regains function when the spire falls; flight remains impaired. No known change to the genie challenge. The Fox claims his son lacks a mouth and legs and has changed since the Wish; these claims remain unverified.
+
+- **[[Quicky Licky Thornwicky]] (Session 78):** Shadowfell party advancement to **Level 17** is confirmed in the opening recap (exact award timing unverified). Receives the Quicky Licky blessing and shared telepathic link.
 
 ## Additional Details
 

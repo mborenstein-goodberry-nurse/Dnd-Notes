@@ -32,7 +32,7 @@ gameDate: Unknown (historical date not verified)
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]] / [[Campaigns/Sands of Desolation/Other/Soren|Soren]]
+> > > > - [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]] / [[Campaigns/Sands of Desolation/Other/Soren|Soren]]
 > > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
 > > > > - [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona Threeman]], Nocturne
 > > > > - [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
@@ -82,7 +82,7 @@ gameDate: Unknown (historical date not verified)
 
 ### The riot
 
-The group is near the tavern as [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]] steps away, [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] looks rough, and [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] sneaks behind the building. Nocturne is horsing around while [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] and [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] look around. Outside the [[Worlds/Astodan/Organizations/Mechanical Wonders|Mechanical Wonders]] guild hall, [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] uses an ability recorded as Order’s Demand to charm the mob and urges it to charge. The crowd becomes violent, hoists Kona up, and he attempts to get over the fence. He subsequently flies clear of the mob to watch. [[Campaigns/Sands of Desolation/Other/Soren|Soren]] and [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] approach the unrest.
+The group is near the tavern as [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]] steps away, [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] looks rough, and [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] sneaks behind the building. Nocturne is horsing around while [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] and [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] look around. Outside the [[Worlds/Astodan/Organizations/Mechanical Wonders|Mechanical Wonders]] guild hall, [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] uses an ability recorded as Order’s Demand to charm the mob and urges it to charge. The crowd becomes violent, hoists Kona up, and he attempts to get over the fence. He subsequently flies clear of the mob to watch. [[Campaigns/Sands of Desolation/Other/Soren|Soren]] and [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] approach the unrest.
 
 [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] throws an improvised incendiary flask, striking the gate and causing [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] to panic. [[Worlds/Astodan/People/Thrax|Thrax]] roars, frightening the crowd away. [[Campaigns/Sands of Desolation/Other/Soren|Soren]] picks Diane up as the party attempts to understand what is happening. Diane recognizes the roar as the same one she heard when her home burned. Ozzy remains frightened.
 

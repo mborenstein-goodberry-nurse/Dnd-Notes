@@ -32,7 +32,7 @@ gameDate: Unknown (historical date not verified)
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]], [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
+> > > > - [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]], [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
 > > > > - [[Campaigns/Sands of Desolation/The Party/Falatir|Falatir]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
 > > > > - [[Campaigns/Sands of Desolation/The Party/Cain|Cain]] (addressed during caravan watch; level of participation unclear)
 > > >
@@ -77,7 +77,7 @@ gameDate: Unknown (historical date not verified)
 
 ### ✧ After a Troubled Night
 
-The party stirred in the cave where they had sheltered after escaping the [[Worlds/Astodan/Places/Tower of Icarus|Tower of Icarus]]. The night's dreams and visions had left several companions shaken. [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] woke screaming, warning [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] that **"she is coming."** He described a hag seizing and squeezing him in his dream, and spoke anxiously about needing to become stronger before she reached him.
+The party stirred in the cave where they had sheltered after escaping the [[Worlds/Astodan/Places/Tower of Icarus|Tower of Icarus]]. The night's dreams and visions had left several companions shaken. [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] woke screaming, warning [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] that **"she is coming."** He described a hag seizing and squeezing him in his dream, and spoke anxiously about needing to become stronger before she reached him.
 
 [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] emerged pale, frightened, and unusually silent. [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] stayed close, guiding and reassuring her. She was not ready to discuss what had happened to her. The group resolved to continue toward the Dwarven Forge, hoping to find [[Worlds/Astodan/People/Drax|Drax]], whom Diane had met earlier, and obtain help with the relic recovered from [[Worlds/Astodan/People/Gideon|Gideon]].
 

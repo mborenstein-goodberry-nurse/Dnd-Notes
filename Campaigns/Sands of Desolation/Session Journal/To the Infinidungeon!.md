@@ -34,7 +34,7 @@ gameDate: Unknown (historical date not verified)
 > > > > ### Party
 > > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
 > > > > - [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]], [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] / [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] / [[Campaigns/Sands of Desolation/Other/Soren|Soren]] — shared body; controller varies
+> > > > - [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] / [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] / [[Campaigns/Sands of Desolation/Other/Soren|Soren]] — shared body; controller varies
 > > > > - **[[Campaigns/Sands of Desolation/The Party/Mirage|Mirage]]** <span class="new-tag">new</span> — small soul-bound construct joining the journey
 > > > > - **[[Campaigns/Sands of Desolation/The Party/Jingles|Jingles]]** — clown freed from a tavern owner's restraints
 > > >
@@ -68,7 +68,7 @@ gameDate: Unknown (historical date not verified)
 > > [!tip|session-scenes]- Detailed scene overview (expand)
 > > **The engine and the road north**
 > > - Zach notes the hemispheres being put together. Someone tests the orb by briefly creating a sandwich that collapses into dirt; the artifact seems to object to this trivial use.
-> > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] and [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] step away for time to themselves. The other companions head toward the [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]].
+> > - [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] and [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] step away for time to themselves. The other companions head toward the [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]].
 > > ---
 > > **A city of strange bargains**
 > > - The travelers reach a friendly **goblinoid settlement** <span class="new-tag">new</span> calling its residents Meshites; signage appears to say **Machaimia**, but the official place name remains unverified. [[Worlds/Astodan/People/Zorth|Zorth]], the legless goblin merchant previously encountered by Grayson, sells suspicious items and mentions an enchanter with a caravan near the mausoleum.
@@ -93,7 +93,7 @@ After the company returned to [[Worlds/Astodan/Places/Foo Fighters|Foo Fighters]
 
 A voice associated with the object appears to reject this petty use of its power, implying that it has shaped the world and should be called upon for something more consequential. The assembled object and its capabilities provoke unease rather than a clear breakthrough. **The identity of the speaker and the full consequences of joining the hemispheres remain uncertain.** The group also reflects on the previous night's conflict: [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] had been badly triggered by the shared body's dragon-like fire, and the relationship between the companions remains strained.
 
-Both **[[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]]** and **[[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]** step aside for what the table calls much-needed mental-health days. The remaining company continues toward the [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]], which the travelers believe may hold objects or knowledge connected to their aims. One companion invokes the ancestors as a reason to seek the site. The cart is back in the party's possession, allowing the journey to proceed more easily.
+Both **[[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]]** and **[[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]** step aside for what the table calls much-needed mental-health days. The remaining company continues toward the [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]], which the travelers believe may hold objects or knowledge connected to their aims. One companion invokes the ancestors as a reason to seek the site. The cart is back in the party's possession, allowing the journey to proceed more easily.
 
 ### A goblinoid settlement of the Meshites
 

@@ -33,7 +33,7 @@ gameDate: Unknown (historical date not verified)
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
 > > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]], [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur / Damien / Soren]] (Arthur killed during battle)
+> > > > - [[Campaigns/Sands of Desolation/The Party/Shared Body|Arthur / Damien / Soren]] (Arthur killed during battle)
 > > > > - [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] (presence tentatively recalled)
 > > >
 > > > > [!todo|brown no-title no-icon]
@@ -54,7 +54,7 @@ gameDate: Unknown (historical date not verified)
 > >
 > > > [!todo|red no-title no-icon]
 > > > ### Conditions
-> > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]]: extracted and killed within the shared body
+> > > - [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]]: extracted and killed within the shared body
 > > > - Shared body: leg lost; Damien and Soren knocked unconscious
 > > > - All assembled leaders killed by the dragon
 >
@@ -81,7 +81,7 @@ The party enters combat, dividing its efforts between fighting the dragon and su
 
 ### The Pirate King confronts Arthur
 
-As [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] and other members of the party escape the building, the [[Worlds/Astodan/People/Graves Hellborne|Pirate King]] is waiting. Graves addresses Arthur as something resembling a virus and demands the return of his son. He shoots off the shared body’s leg with a modified firearm, then drives a device into its chest to extract Arthur. The pain renders Damien and Soren unconscious, and Isabelle must find a way to drag them to safety.
+As [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] and other members of the party escape the building, the [[Worlds/Astodan/People/Graves Hellborne|Pirate King]] is waiting. Graves addresses Arthur as something resembling a virus and demands the return of his son. He shoots off the shared body’s leg with a modified firearm, then drives a device into its chest to extract Arthur. The pain renders Damien and Soren unconscious, and Isabelle must find a way to drag them to safety.
 
 Arthur dies as a distinct individual within the body shared with [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] and [[Campaigns/Sands of Desolation/Other/Soren|Soren]]; he is no longer part of their shared system. This is not an established death of the physical body or of its other occupants. The extraction device’s exact operation and the identity of the son Graves demands are unknown. Damien and Soren lose access to Arthur’s abilities.
 

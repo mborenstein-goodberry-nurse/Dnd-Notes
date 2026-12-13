@@ -326,3 +326,8 @@ Mason relayed Wiley’s response regarding [[Campaigns/Sands of Desolation/Sessi
 ## Batch 22 final handoff — December 12, 2026
 
 Reviewed through normalized Session 76. The earlier Batch 22 review used provisional numbers: its S74 recap is now S75 and S75 arrival/attendance refers to S76. June 12 session confirmed and integrated; June 25 is S74. Register remains 26. No evidence counters advanced during closeout. Preserve Necroegg, remaining Light Bomb custody and genie challenge at 0/2; Emily phylactery clarification and optional Dalton questions are nonblocking; no River outreach. Fox soul-separation extension remains until the relevant arc ends. No spoiler outreach for campaign theories. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 22 - Reconstruction Record#Final audit and closeout|Batch 22 closeout]].
+
+
+## Batch 23 — Phantom Blades follow-up (December 13, 2026)
+
+- **Damien Castellanos / Phantom Blades — Await Evidence:** Mason recalls affiliation being mentioned but does not recall whether confirmed. Session 14 (Blueberry Weary) records the dark-haired shared body's red-stained guild emblem and familiarity with Graves; controller and actual membership uncertain. Damien's profile records suspected membership, status Unknown. Review relevant later evidence; no resolution increment.

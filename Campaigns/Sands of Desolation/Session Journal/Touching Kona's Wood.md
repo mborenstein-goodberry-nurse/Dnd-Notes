@@ -32,7 +32,7 @@ gameDate: Unknown (historical date not verified)
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Damien]]
+> > > > - [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]]
 > > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
 > > > > - [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]]
 > > > > - [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]]
@@ -97,7 +97,7 @@ A faint afterimage remains where a fey is presumed to have appeared, likened in 
 
 ### Waveland and the pamphlets
 
-[[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Damien]] observes faintly moving, metallic-looking platforms in the distance near a [[Campaigns/Sands of Desolation/Mysteries/The Necrotic Spires|Necrotic Spire]]. The notes describe them as floating isles. The party passes by [[Worlds/Astodan/Places/Waveland|Waveland]] <span class="new-tag">new</span>, a fiefdom associated with House Waveland, on its journey. [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] proposes remaining behind for a day to spread news of [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]]'s return, but Isabelle strongly objects to delaying the group. Kona agrees to postpone his outreach.
+[[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] observes faintly moving, metallic-looking platforms in the distance near a [[Campaigns/Sands of Desolation/Mysteries/The Necrotic Spires|Necrotic Spire]]. The notes describe them as floating isles. The party passes by [[Worlds/Astodan/Places/Waveland|Waveland]] <span class="new-tag">new</span>, a fiefdom associated with House Waveland, on its journey. [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] proposes remaining behind for a day to spread news of [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]]'s return, but Isabelle strongly objects to delaying the group. Kona agrees to postpone his outreach.
 
 Kona prepares 200 pamphlets bearing [[Worlds/Astodan/Organizations/House Veldrama|House Veldrama]]’s symbol to support her claim and the effort to [[Campaigns/Sands of Desolation/Quest Board/Reunite the Kingdom of Sirvana|reunite Sirvana]]. Their original contents are recorded as follows:
 

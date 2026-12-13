@@ -65,7 +65,7 @@ gameDate: Unknown (historical date not verified)
 > > - The party learns that House Greymont currently rules Sirvana, that House Belladonna was its original ruling house, and that the Greymonts practice unusual rituals based on status.
 > > ---
 > > **A vision of the past**
-> > - A sandstorm is noted along the exterior of [[Worlds/Astodan/Places/The Wastes|the Wastes]]. Smoking peyote for the third time that day, [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]] experiences a Wild Magic surge that shows him a vision of the past: [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Damien]] stands on a balcony, with [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] below. A crash brings Owlbear out of the vision.
+> > - A sandstorm is noted along the exterior of [[Worlds/Astodan/Places/The Wastes|the Wastes]]. Smoking peyote for the third time that day, [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]] experiences a Wild Magic surge that shows him a vision of the past: [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] stands on a balcony, with [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] below. A crash brings Owlbear out of the vision.
 > > ---
 > > **Hidden passages and a decision**
 > > - [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] discovers secret passages, servants' quarters, tunnels and a large metal door, and searches servants' belongings.
@@ -91,7 +91,7 @@ The party learned that **[[Worlds/Astodan/Organizations/House Greymont|House Gre
 
 ### A vision of the past
 
-A sandstorm was noted blowing through the exterior of [[Worlds/Astodan/Places/The Wastes|the Wastes]]. [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]] smoked peyote for the third time that day. Each hit of peyote triggers random Wild Magic; this surge showed him a vision of the past. In it, [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Damien]] stood on a balcony, while [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] was below. A crash occurred and Owlbear snapped out of the vision. The time, place and meaning of what he saw remained unestablished.
+A sandstorm was noted blowing through the exterior of [[Worlds/Astodan/Places/The Wastes|the Wastes]]. [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]] smoked peyote for the third time that day. Each hit of peyote triggers random Wild Magic; this surge showed him a vision of the past. In it, [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] stood on a balcony, while [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] was below. A crash occurred and Owlbear snapped out of the vision. The time, place and meaning of what he saw remained unestablished.
 
 ### Hidden passages and a decision
 

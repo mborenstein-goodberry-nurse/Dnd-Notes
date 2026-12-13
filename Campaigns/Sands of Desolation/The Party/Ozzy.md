@@ -11,12 +11,12 @@ aliases:
 tags: []
 attitude: Mixed
 alignment: Unaligned
-statusAsOf: '[[Rest in Embers]]'
+statusAsOf: '[[Quicky Licky Thornwicky]]'
 player: Vanessa
 race: '[[Tiefling]]'
 class: '[[Rogue]]'
 subclass: null
-level: 16
+level: 17
 startingLevel: 13
 home: null
 location: '[[Shadowfell (Astodan)]]'
@@ -348,6 +348,8 @@ if (mysteries.length) {
 - **[[Castlevania]] (Session 65):** Frail examines her [[Raven Queen's Orb]]; she receives the [[Blue Crystal Dragon Whistle]], gives Thornwick the full soul gem, and probably takes five unidentified scrolls. Orb custody afterward is unclear.
 
 - **[[Rest in Embers]] (Session 67):** Follows Wynn unseen, observes protective runes on his home, takes a family portrait and asks Tessa about Wynn’s banishment without learning the reason.
+
+- **[[Quicky Licky Thornwicky]] (Session 78):** Shadowfell party advancement to **Level 17** is confirmed in the opening recap (exact award timing unverified).
 
 ## Additional Details
 

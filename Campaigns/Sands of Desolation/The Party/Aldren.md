@@ -11,12 +11,12 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Lawful Good
-statusAsOf: '[[Here comes Trouble, and make it Double]]'
+statusAsOf: '[[Quicky Licky Thornwicky]]'
 player: Ben
 race: Aarakocra
 class: '[[Fighter]]'
 subclass: '[[Echo Knight]]'
-level: 16
+level: 17
 home: null
 location: '[[Shadowfell (Astodan)]]'
 affiliations: []
@@ -323,6 +323,8 @@ if (mysteries.length) {
 - **[[Rest in Embers]] (Session 67):** Investigates Ember’s Rest with Waffles and his Sand Soldier; companions aid his travel because he lacks darkvision.
 
 - **[[Here comes Trouble, and make it Double]] (Session 72):** Helps remove parasites and rescues injured companions; uses Mold Earth to aid Caspian, identifies the soul-linked nature of the injuries and protects camp with Mordenkainen’s Private Sanctum. Challenges Waffles over his attempt to conceal a parasite.
+
+- **[[Quicky Licky Thornwicky]] (Session 78):** Shadowfell party advancement to **Level 17** is confirmed in the opening recap (exact award timing unverified). Receives the Quicky Licky blessing and shared telepathic link.
 
 ## Additional Details
 

@@ -13,7 +13,7 @@ home:
 origin:
 affiliations: []
 relations:
-  - person: "[[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]]"
+  - person: "[[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]]"
     type: Former warlock familiar of
     certainty: Confirmed by player review (Session 34)
   - person: '[[Campaigns/Sands of Desolation/Other/Soren|Soren]]'
@@ -58,7 +58,7 @@ tags: []
 
 ## Description
 
-Sprout is the carrot golem warlock familiar of [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]]. No individual statistics or additional powers are established.
+Sprout is the carrot golem warlock familiar of [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]]. No individual statistics or additional powers are established.
 
 ## Relationships & Affiliations
 ```dataviewjs

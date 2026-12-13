@@ -11,7 +11,7 @@ aliases: []
 tags: []
 attitude: Helpful
 alignment: Lawful Neutral
-statusAsOf: '[[Back from the Break!]]'
+statusAsOf: '[[Quicky Licky Thornwicky]]'
 player: Mason
 race: '[[Yuan Ti]]'
 class:
@@ -20,7 +20,7 @@ class:
 subclass:
 - '[[Oath of the Crown]]'
 - '[[Hexblade Warlock]]'
-level: 16
+level: 17
 home: null
 location: '[[Shadowfell (Astodan)]]'
 affiliations: []
@@ -340,6 +340,8 @@ if (mysteries.length) {
 
 - **[[Here comes Trouble, and make it Double]] (Session 72):** The Fox severs the connection between his soul and legs, leaving them physically intact but unusable. Snake form remains mobile. Damien constructs [[Campaigns/Sands of Desolation/Other/Makeshift Leg Braces|braces]] allowing **half speed**, requiring **1 minute to don** or **1 minute to doff**; they fall away on transformation. The retained vampiric slug is lost for good.
 - **[[Back from the Break!]] (Session 75):** Destruction of the first spire restores his right leg; left leg remains unusable.
+
+- **[[Quicky Licky Thornwicky]] (Session 78):** Shadowfell party advancement to **Level 17** is confirmed in the opening recap (exact award timing unverified). Receives the Quicky Licky blessing and shared telepathic link.
 
 ## Additional Details
 

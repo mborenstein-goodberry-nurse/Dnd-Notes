@@ -32,7 +32,7 @@ gameDate: Unknown (historical date not verified)
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]]
+> > > > - [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]]
 > > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
 > > > > - [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona Threeman]] <span class="new-tag">new</span>
 > > > > - [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
@@ -72,7 +72,7 @@ gameDate: Unknown (historical date not verified)
 > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] repairs the [[Campaigns/Sands of Desolation/Other/Aceso Aid|cart]]; [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] and [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] fail to hitch it, but [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] succeeds. The group navigates crowds and riots to deliver the alloy. Kona questions its intended use, but [[Worlds/Astodan/People/Thrax|Thrax]] does not elaborate.
 > > ---
 > > **The party reunites**
-> > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]] and [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] emerge from the carts. [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] dispels an enlargement effect when Thornwick sits on Weary; Weary uses [[The Wanderer's Guide to the Multiverse/Spells/Vortex Warp|Vortex Warp]] and a surge knocks members of the group prone. [[Worlds/Astodan/People/Gork|Gork]] is identified as Thornwick’s personal assistant. At a tavern, Ozzy steals coins while Kona performs and Arthur and Thornwick drink. Kona later slips out into riots outside the guild hall, where guards hold back the crowd with pikes.
+> > - [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]] and [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] emerge from the carts. [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] dispels an enlargement effect when Thornwick sits on Weary; Weary uses [[The Wanderer's Guide to the Multiverse/Spells/Vortex Warp|Vortex Warp]] and a surge knocks members of the group prone. [[Worlds/Astodan/People/Gork|Gork]] is identified as Thornwick’s personal assistant. At a tavern, Ozzy steals coins while Kona performs and Arthur and Thornwick drink. Kona later slips out into riots outside the guild hall, where guards hold back the crowd with pikes.
 >
 > > [!footer]
 > > **Previous Session:** [[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]]
@@ -97,11 +97,11 @@ The party travels to the industrial center <span class="new-tag">new</span> in [
 
 ### The party reunited
 
-[[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]] and [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] emerge from the carts and reunite with the group. Thornwick sits on Weary, but [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] dispels an effect responsible for Thornwick’s large size. [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] uses [[The Wanderer's Guide to the Multiverse/Spells/Vortex Warp|Vortex Warp]] and experiences a Wild Magic surge that knocks members of the group prone. [[Worlds/Astodan/People/Gork|Gork]] <span class="new-tag">new</span> is identified as Thornwick’s personal assistant.
+[[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]] and [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] emerge from the carts and reunite with the group. Thornwick sits on Weary, but [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] dispels an effect responsible for Thornwick’s large size. [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] uses [[The Wanderer's Guide to the Multiverse/Spells/Vortex Warp|Vortex Warp]] and experiences a Wild Magic surge that knocks members of the group prone. [[Worlds/Astodan/People/Gork|Gork]] <span class="new-tag">new</span> is identified as Thornwick’s personal assistant.
 
 The notes also describe Weary showing something involving a body to Arthur and Thornwick and quelling rumors, but do not establish whose body is involved or what rumors are addressed.
 
-At a tavern run by Arnald <span class="new-tag">new</span>, a human, [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] sneaks around and steals coins. [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] performs in the tavern as [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]] and [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] drink.
+At a tavern run by Arnald <span class="new-tag">new</span>, a human, [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] sneaks around and steals coins. [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] performs in the tavern as [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]] and [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] drink.
 
 After discussing the town, the group remains near the tavern. [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] slips out into the riots around the [[Worlds/Astodan/Organizations/Mechanical Wonders|Mechanical Wonders]] guild hall, where guards hold the crowd back with pikes. The session ends amid the unrest.
 

@@ -29,3 +29,5 @@ tags: []
 - [[Back from the Break!]] (Session 75): The countdown is revised to **three rounds**. Damien and Thornwick activate **two Light Bombs** together at the first spire and destroy it. Four remain, assuming no further losses; custody of the remaining devices is not securely established.
 
 *Source: A31 02:06–02:19 and 02:31–02:34; approved Session 67 journal; A36 and Session 75 evidence review.*
+
+- [[Quicky Licky Thornwicky]] (Session 78): Thornwick activates and releases **2 Light Bombs** at the northern spire. The blast destroys the spire and the shared body. **4 of 6** are now documented expended; **2 remain available**, confirmed by Mason after checking. Only two spires have been destroyed; the third remains standing. Individual custodian unknown. Potential future uses include the third spire or the Fox’s lair; neither is a committed plan or established effect.

@@ -2,22 +2,23 @@
 type: Creature
 subtype: PC
 date: 11-20-2026
-campaign: "Sands of Desolation"
-world: "Astodan"
-player: "Ben"
-race:
-class:
+campaign: Sands of Desolation
+world: Astodan
+player: Ben
+race: null
+class: Gunblade (Homebrew)
 level: 16
 status: Active
-statusAsOf:
-home:
-location:
+statusAsOf: '[[Session 83|Old Friends, New Allies]]'
+home: null
+location: '[[Sparrow]]'
 affiliations: []
 relations: []
 aliases: []
-summary:
-image:
+summary: Returning companion of Diane and Weary; Gunblade pursuing a year-long experiment involving the Necropolis.
+image: null
 tags: []
+party: Material Plane
 ---
 # Qhira
 
@@ -58,11 +59,20 @@ tags: []
 ## Description
 
 
+
+Qhira is a returning adventurer played by Ben. She now uses a homebrew Gunblade class; race, earlier class and detailed class mechanics are not established. Her working level is **16** with the Material Plane party.
+
 ## Background & History
 
 
+
+Previously accompanied [[Diane]] and [[Weary]] on the adventure involving [[Warrick]]’s ritual (Mason’s confirmation); the exact earlier roster chronology is not yet established.
+
 ## Personality & Motivations
 
+
+
+Pursues a year-long experiment requiring something from the Necropolis, and seeks materials associated with the dark spires. Warns companions that an unidentified pursuer could kill those traveling with her, but declines to identify that person.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -293,5 +303,6 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
+- **[[Session 83|Old Friends, New Allies]] (Session 79):** Reunites with Diane and Weary in Sparrow and joins their expedition. Offers lodging through a mining clan near the wall and mountain.
 
 ## Additional Details

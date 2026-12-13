@@ -11,9 +11,9 @@ subclass: '[[Wild Magic - Revised]]'
 level: 16
 startingLevel: 9
 status: Active
-statusAsOf: '[[Telephone with Emily (Missed Session)]]'
+statusAsOf: '[[Session 83|Old Friends, New Allies]]'
 home: '[[Tangambalanga]]'
-location: '[[Isabel''s Castle]]'
+location: '[[Sparrow]]'
 affiliations: []
 relations:
 - person: '[[Ernon Quest]]'
@@ -46,7 +46,8 @@ relations:
 aliases:
 - Weary Quest
 - Weary Consistently Chaotic Oddball Quest
-summary: Tiefling Wild Magic sorcerer, husband of Diane and Lord Quest of Tangambalanga; reunited with his parents and reclaimed his keep.
+summary: Tiefling Wild Magic sorcerer, husband of Diane and Lord Quest of Tangambalanga; reunited with his parents
+  and reclaimed his keep.
 image: '[[z_Assets/Sands of Desolation/Weary Quest.jpg]]'
 tags: []
 party: Material Plane
@@ -473,6 +474,8 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 
 - **[[Telephone with Emily (Missed Session)]] (Session 71):** Accompanies Diane and Isabelle by narrative arrangement; no individual action confirmed.
 
+- **[[Session 83|Old Friends, New Allies]] (Session 79):** Helps extract the Hell Knight brothers. A wild surge permanently swaps his **[[Strength]] and [[Intelligence]] scores**; exact pre/post values unverified. A separate insult surge ends at the next long rest. [[Mordenkainen's Private Sanctum]] disrupts an active scrying effect.
+
 ## Additional Details
 
 [[Aceso Aid]] — Weary and Diane's shared caravan, drawn in and described by the original character notes (p. 9). The player tentatively dates receiving it to after their marriage.
@@ -502,3 +505,4 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 > [!note]- Residual duplicate essence (Session 70)
 > A34 02:47–02:56: a fraction of the Veil / residual essence of the temporary duplicate merges into Weary. Wiley explicitly leaves the consequences unknown. Track as a continuing unresolved condition, separate from previous soul scar, Constitution loss and memory loss. No separate People note.
 
+**Session 79 inventory:** Potion of Polychromide consumed (divided between the two brothers by DM adjudication). Permanent Strength/Intelligence swap; numerical values pending original sheet verification.

@@ -4,21 +4,21 @@ subtype: PC
 date: 04-03-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Sea elf monk with blue tattoos and a fungal condition; follower of the God of the Deep.
+summary: Genasi monk with blue tattoos and a fungal condition; follower of the God of the Deep.
 status: Active
 aliases:
 - Phoebe Thalasso
 tags: []
 attitude: Helpful
 alignment: Chaotic Neutral
-statusAsOf: '[[Telephone with Emily (Missed Session)]]'
+statusAsOf: '[[Session 83|Old Friends, New Allies]]'
 player: Emily
-race: '[[Sea Elf]]'
+race: Genasi
 class: '[[Monk]]'
 subclass: '[[Way of Mercy]]'
 level: 16
 home: null
-location: '[[Griffin Home]]'
+location: '[[Sparrow]]'
 affiliations: []
 relations:
 - person: '[[Leshy]]'
@@ -74,7 +74,7 @@ startingLevel: 16
 
 
 
-Sea elf monk with blue tattoos and a fungal condition; follower of the God of the Deep.
+Genasi monk with blue tattoos and a fungal condition; follower of the God of the Deep.
 
 ## Background & History
 
@@ -343,6 +343,8 @@ if (mysteries.length) {
 - **[[What Goes Up, Must Come Down]] (Session 70):** Provides ranged healing to Weary and lights both concealed-door braziers with radiant strikes, enabling Isabel’s rescue.
 
 - **[[Telephone with Emily (Missed Session)]] (Session 71):** Leaps through the castle window onto a manticore, helps clear hostiles, removes a spine from BearCrest along with a fragment of bone, and investigates it with Isabelle.
+
+- **[[Session 83|Old Friends, New Allies]] (Session 79):** Helps the cursed brothers escape Griffin Home and travels to Sparrow. OOC correction: Phoebe is a genasi; the earlier Sea Elf label was an archival error, not a transformation. Exact subtype unconfirmed.
 
 ## Additional Details
 

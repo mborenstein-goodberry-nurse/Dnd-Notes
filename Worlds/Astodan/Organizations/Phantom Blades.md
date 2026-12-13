@@ -94,7 +94,7 @@ The **Phantom Blades** are one of five named guilds operating in [[Worlds/Astoda
 ## Purpose & Activities
 
 - The adventurers begin searching for the Phantom Blades in [[Campaigns/Sands of Desolation/Session Journal/Blueberry Weary|Session 14]], led by new companion [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]].
-- [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] is observed wearing a necklace with a **red-stained Phantom Blade emblem**. This suggests a connection but **does not establish guild membership or allegiance**. The mark's meaning and the guild's specific activities remain unknown.
+- The [[Campaigns/Sands of Desolation/The Party/Shared Body|shared body]], described as Arthur in the original account, is observed wearing a necklace with a **red-stained Phantom Blade emblem**. This suggests a connection but **does not establish guild membership or allegiance**. The mark's meaning and the guild's specific activities remain unknown. [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]] is a suspected member, not a confirmed one; his control of the body in this encounter is uncertain.
 
 
 
@@ -109,6 +109,7 @@ const folders = [
 
 for (const campaign of current.campaigns ?? []) {
     folders.push(`Campaigns/${campaign}/The Party`);
+    folders.push(`Campaigns/${campaign}/Other`);
 }
 
 // Search all relevant folders, avoiding duplicate notes.
@@ -116,7 +117,9 @@ const people = new Map();
 
 for (const folder of folders) {
     for (const person of dv.pages(`"${folder}"`)) {
-        people.set(person.file.path, person);
+        if (person.type === "Creature" && ["PC", "NPC"].includes(person.subtype)) {
+            people.set(person.file.path, person);
+        }
     }
 }
 
@@ -129,7 +132,10 @@ for (const person of people.values()) {
 
         if (!target) continue;
 
+        const raw = target.path ?? String(target).replace(/^\[\[|\]\]$/g, "").split("|")[0];
+        const resolved = app.metadataCache.getFirstLinkpathDest(raw, person.file.path);
         const matches =
+            resolved?.path === current.file.path ||
             target.path === current.file.path ||
             String(target) === current.file.name ||
             String(target) === `[[${current.file.name}]]`;
@@ -150,15 +156,17 @@ if (members.length) {
         a.person.path.localeCompare(b.person.path)
     );
 
-    dv.table(
+    const suspected = members.filter(m => String(m.certainty).toLowerCase() === "suspected");
+    const other = members.filter(m => !suspected.includes(m));
+    const render = rows => dv.table(
         ["Person", "Role", "Status", "Certainty"],
-        members.map(m => [
-            m.person,
-            m.role,
-            m.status,
-            m.certainty
-        ])
+        rows.map(m => [m.person, m.role, m.status, m.certainty])
     );
+    if (other.length) render(other);
+    if (suspected.length) {
+        dv.header(3, "Suspected Members");
+        render(suspected);
+    }
 }
 ```
 

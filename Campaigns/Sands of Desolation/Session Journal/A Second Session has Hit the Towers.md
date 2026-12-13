@@ -28,7 +28,7 @@ gameDate: Unknown
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]], [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]], [[Campaigns/Sands of Desolation/The Party/Falatir|Falatir]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
+> > > > - [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]], [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]], [[Campaigns/Sands of Desolation/The Party/Falatir|Falatir]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
 > > > > - [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] (present by camp dialogue)
 > > > > - [[Campaigns/Sands of Desolation/The Party/Krieg|Krieg]] / [[Campaigns/Sands of Desolation/The Party/Cain|Cain]] (continuity probable, precise attendance not always clear)
 > > >
@@ -81,7 +81,7 @@ They traveled beyond the Gilded Lands' border and found a large cave suitable fo
 
 During the first watch, a talking **[[Worlds/Astodan/People/The Fox|Fox]]** approached [[Campaigns/Sands of Desolation/The Party/Falatir|Falatir]] from outside the protected camp and set down an iron token he recognized. The Fox spoke to him as a familiar ally or sponsor, referred to **two shards already obtained**, and implied that more were needed for Falatir's search. The Fox warned that difficult choices lay ahead and that he could not supply every answer or be present for every danger. Falatir remained determined to find **her** again. The Fox returned toward the Gilded Lands. This private exchange corroborates the Fox's involvement with Falatir without establishing his deeper identity or what all the shards do.
 
-During a later watch, [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] noticed an imprint of a similar token near the cave entrance. He recognized it as familiar from his past but could not place it. The impression brought him a sense of **sorrow**. Thornwick also spoke privately with [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]], who admitted that the appearance he presented to others was a **disguise**, adopted because of the hostility he had faced from people who feared or mistreated those who were different. The conversation did not disclose Arthur's concealed appearance, and this confidence was not addressed to the whole party.
+During a later watch, [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] noticed an imprint of a similar token near the cave entrance. He recognized it as familiar from his past but could not place it. The impression brought him a sense of **sorrow**. Thornwick also spoke privately with [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]], who admitted that the appearance he presented to others was a **disguise**, adopted because of the hostility he had faced from people who feared or mistreated those who were different. The conversation did not disclose Arthur's concealed appearance, and this confidence was not addressed to the whole party.
 
 ### ✧ Diane's Memory and Weary's Visitor
 

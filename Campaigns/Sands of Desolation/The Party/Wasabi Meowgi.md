@@ -9,14 +9,14 @@ status: Active
 aliases:
 - Wisabi Meowbi
 tags: []
-statusAsOf: '[[Telephone with Emily (Missed Session)]]'
+statusAsOf: '[[Session 83|Old Friends, New Allies]]'
 player: Daniel
 race: '[[Tabaxi]]'
 class: '[[Monk]]'
-subclass: null
+subclass: '[[Way of Shadow]]'
 level: 16
 home: null
-location: '[[Griffin Home]]'
+location: '[[Sparrow]]'
 affiliations: []
 relations: []
 image: null
@@ -300,6 +300,8 @@ if (mysteries.length) {
 ## Campaign History & Knowledge
 
 - **[[Telephone with Emily (Missed Session)]] (Session 71):** Introduced after Jimminey’s banishment. Attacks a [[Manticore]] outside the castle; several adventurers join him in smoking an unspecified substance. No backstory or subclass feature established.
+
+- **[[Session 83|Old Friends, New Allies]] (Session 79):** Befriends the cursed Hell Knight brothers and helps conceal them with [[Pass Without Trace]]. Communicates in Abyssal through monk ability; Way of Shadow subclass confirmed. Buys 12 arcane smokes and one tonic for **175 gp** with party assistance. Repeated use causes temporary exhaustion and wild effects; lasting mechanics unknown.
 
 ## Additional Details
 

@@ -32,7 +32,7 @@ gameDate: Unknown (historical date not verified)
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]]
+> > > > - [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]]
 > > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
 > > > > - [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona Threeman]], [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]]
 > > > > - [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] (reported captured; presence unverified)
@@ -82,7 +82,7 @@ The notes report that [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornw
 
 ### Seeking allies
 
-The original journal briefly records a fight, without identifying the opponents or circumstances. The party travels to the Gill Bates barge area <span class="new-tag">new</span> and is directed to [[Worlds/Astodan/Places/Goldsmare|Goldsmare]] <span class="new-tag">new</span> to seek allies. [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] and [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] engage in unspecified covert activity. The group arrives in a city described as less lavish than the capital and heads toward [[Worlds/Astodan/Places/Loins Tavern|Loins Tavern]] <span class="new-tag">new</span>.
+The original journal briefly records a fight, without identifying the opponents or circumstances. The party travels to the Gill Bates barge area <span class="new-tag">new</span> and is directed to [[Worlds/Astodan/Places/Goldsmare|Goldsmare]] <span class="new-tag">new</span> to seek allies. [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] and [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] engage in unspecified covert activity. The group arrives in a city described as less lavish than the capital and heads toward [[Worlds/Astodan/Places/Loins Tavern|Loins Tavern]] <span class="new-tag">new</span>.
 
 ### Recognition at the tavern
 

@@ -32,7 +32,7 @@ gameDate: Unknown (historical date not verified)
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Amorpha|Amorpha]], [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]], [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Amorpha|Amorpha]], [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]], [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
 > > > > - [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]], [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]], [[Campaigns/Sands of Desolation/The Party/Linus Lightfoot|Linus Lightfoot]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
 > > >
 > > > > [!todo|brown no-title no-icon]
@@ -100,7 +100,7 @@ The party descended enormous volcanic steps into a barren, smoke-choked wastelan
 
 As they traveled, [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] explained the undertaking to companions less familiar with its purpose. The company was pursuing [[Campaigns/Sands of Desolation/Quest Board/Find the Hidden Relic in the Caldera (2 of 2)|the hidden Caldera relic]], the second half of an ancient device: they already carried a **life-draining hemisphere**, and now needed its **life-associated counterpart**. They believed a powerful fiend—the **[[Worlds/Astodan/People/The Sovereign|Sovereign]]**—had long possessed that other half and used it for his own benefit. Discussion turned to how dangerous it might be to confront someone empowered by such an object, and whether theft or clever use of the hemisphere might succeed where a direct battle would not.
 
-[[Campaigns/Sands of Desolation/The Party/Weary|Weary]] also publicly named the recovered sword **Hero's Bane**. Tensions over the weapon lingered. Comments about [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] and [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] suggested that an additional presence might have surfaced in their shared body. No in-character introduction or recognition of this third individual is reliably captured. (The player's retrospective identification is preserved in the collapsed provenance, not presented here as party knowledge.)
+[[Campaigns/Sands of Desolation/The Party/Weary|Weary]] also publicly named the recovered sword **Hero's Bane**. Tensions over the weapon lingered. Comments about [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] and [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] suggested that an additional presence might have surfaced in their shared body. No in-character introduction or recognition of this third individual is reliably captured. (The player's retrospective identification is preserved in the collapsed provenance, not presented here as party knowledge.)
 
 ### The warded gate
 
@@ -131,7 +131,7 @@ Asked what he would do if released, [[Worlds/Astodan/People/Cinderfang|Cinderfan
 - What did Havoc mean when he said **Iferit and Withengar** had escaped while he remained imprisoned?
 - What caused **[[Worlds/Astodan/People/Cinderfang|Cinderfang]]** to become fused into the corrupted hill, and what relationship does he have to the [[Worlds/Astodan/People/The Sovereign|Sovereign]]?
 - Can [[Worlds/Astodan/People/Cinderfang|Cinderfang]]'s stated willingness to attack the [[Worlds/Astodan/People/The Sovereign|Sovereign]] be trusted? What consequences follow from releasing him?
-- Did an unidentified third individual sharing [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] and [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]]'s body become active here, and did anyone in the party recognize or speak with them?
+- Did an unidentified third individual sharing [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] and [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]]'s body become active here, and did anyone in the party recognize or speak with them?
 - What is the true cost of activating or fully reuniting the hemispheres, particularly with only **two protective metal sheets** remaining?
 
 > [!warning]- ✧ OOC Reconstruction Provenance — Source Limits

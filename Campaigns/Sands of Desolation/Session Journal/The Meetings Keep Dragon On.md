@@ -32,7 +32,7 @@ gameDate: Unknown (historical date not verified)
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Damien]]
+> > > > - [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]]
 > > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
 > > > > - [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]]
 > > > > - [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
@@ -86,7 +86,7 @@ gameDate: Unknown (historical date not verified)
 
 The conversation establishes border friction with the [[Worlds/Astodan/Places/Heralds of Draconia|Heralds of Draconia]] <span class="new-tag">new</span>, a separate kingdom to the east whose population is described as largely [[The Wanderer's Guide to the Multiverse/Races/Dragonborn|Dragonborn]], [[The Wanderer's Guide to the Multiverse/Races/Kobold|Kobold]]s and [[The Wanderer's Guide to the Multiverse/Races/Lizardfolk|Lizardfolk]]. The [[Worlds/Astodan/Places/Templars of Fate|Templars of Fate]] and [[Worlds/Astodan/Places/Sun Home|Sun Home]] frequently join forces against the [[Worlds/Astodan/Places/Resurgence|Resurgence]].
 
-[[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] remains at the manor to revise the pamphlets to reflect her political stance. [[Campaigns/Sands of Desolation/The Party/Weary|Weary]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] and [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Damien]] go to a tavern, giving Diane time alone with Gavin. Thornwick expresses a sense of obligation to [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] for rescuing him with two Wish spells. Damien arranges for the [[Worlds/Astodan/People/Graves Hellborne|Pirate King]] to attend the meeting, while Weary arranges for [[Worlds/Astodan/People/Joseph Caldwell|Joseph Caldwell]] to come.
+[[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] remains at the manor to revise the pamphlets to reflect her political stance. [[Campaigns/Sands of Desolation/The Party/Weary|Weary]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] and [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] go to a tavern, giving Diane time alone with Gavin. Thornwick expresses a sense of obligation to [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] for rescuing him with two Wish spells. Damien arranges for the [[Worlds/Astodan/People/Graves Hellborne|Pirate King]] to attend the meeting, while Weary arranges for [[Worlds/Astodan/People/Joseph Caldwell|Joseph Caldwell]] to come.
 
 ### Gavin's account of the attack
 
@@ -113,11 +113,11 @@ Gavin continues repairing Diane's memories as she relives the events. The journa
 
 [[Worlds/Astodan/People/Gavin Aceso|Gavin]] explains the defenses built since the attack: walls, ballistae and additional paladins granted by the [[Worlds/Astodan/Places/Templars of Fate|Templars of Fate]]. Clerics maintain a recently established aura of [[The Wanderer's Guide to the Multiverse/Spells/Sanctuary|Sanctuary]], a protective measure intended to be replicated in other cities.
 
-At the tavern, [[Campaigns/Sands of Desolation/The Party/Weary|Weary]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] and [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Damien]] have had several drinks. The notes record Damien's attraction to Thornwick. The party then takes a [[The Wanderer's Guide to the Multiverse/Dictionary/Long Rest|Long Rest]].
+At the tavern, [[Campaigns/Sands of Desolation/The Party/Weary|Weary]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] and [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] have had several drinks. The notes record Damien's attraction to Thornwick. The party then takes a [[The Wanderer's Guide to the Multiverse/Dictionary/Long Rest|Long Rest]].
 
 ### The meeting of the kingdoms
 
-[[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Damien]] remains in control of the shared body the next day. News of the meeting has spread beyond the intended Templar delegates. [[Worlds/Astodan/People/Joseph Caldwell|Joseph Caldwell]] is present and introduces himself to Gavin; the notes record no further conversation between them. The [[Worlds/Astodan/People/Graves Hellborne|Pirate King]] is physically present, concealed among the crowd. [[Worlds/Astodan/People/Sylas|Sylas]] is nowhere to be seen, and the party sees no apparent formal representation from [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]]. The [[Worlds/Astodan/Places/Resurgence|Resurgence]] has sent delegates; representatives are welcome regardless of affiliation. No delegate from [[Worlds/Astodan/Places/Goldsmare|Goldsmare]] is present because it has already pledged fealty.
+[[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] remains in control of the shared body the next day. News of the meeting has spread beyond the intended Templar delegates. [[Worlds/Astodan/People/Joseph Caldwell|Joseph Caldwell]] is present and introduces himself to Gavin; the notes record no further conversation between them. The [[Worlds/Astodan/People/Graves Hellborne|Pirate King]] is physically present, concealed among the crowd. [[Worlds/Astodan/People/Sylas|Sylas]] is nowhere to be seen, and the party sees no apparent formal representation from [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]]. The [[Worlds/Astodan/Places/Resurgence|Resurgence]] has sent delegates; representatives are welcome regardless of affiliation. No delegate from [[Worlds/Astodan/Places/Goldsmare|Goldsmare]] is present because it has already pledged fealty.
 
 The party's stated political objectives are:
 
@@ -127,7 +127,7 @@ The party's stated political objectives are:
 
 These objectives reflect the party’s stated position at the meeting and refine the effort to [[Campaigns/Sands of Desolation/Quest Board/Reunite the Kingdom of Sirvana|reunite Sirvana]]. Wiley confirms the objective was reunification under Isabelle; the eventual governmental structure remains uncertain.
 
-The Pirate King privately beckons [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Damien]] to approach him. Damien does not do so and does not reveal the King's presence to the others. The party mingles with the delegates. [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] distributes the revised pamphlets, and he and [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] perform their song to draw the delegates' attention. The Templars are hesitant but willing to listen.
+The Pirate King privately beckons [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] to approach him. Damien does not do so and does not reveal the King's presence to the others. The party mingles with the delegates. [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] distributes the revised pamphlets, and he and [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] perform their song to draw the delegates' attention. The Templars are hesitant but willing to listen.
 
 ### Isabelle secures support
 
@@ -141,7 +141,7 @@ The Pirate King privately beckons [[Campaigns/Sands of Desolation/The Party/Arth
 | Templars of Fate | Receptive |
 | Sun Home | Receptive |
 
-Isabelle detects no magical items through her examination. None of the delegates are old enough to have witnessed her original rule. Her speech wins the support of the [[Worlds/Astodan/Places/Resurgence|Resurgence]] and the [[Worlds/Astodan/Places/Arbiters of Reason|Arbiters of Reason]]. The [[Worlds/Astodan/Places/The Dominion|Dominion]], described as the financial backers of the kingdom, demands immediate proof and a name to swear by; [[Worlds/Astodan/People/Giles McCreedy|Giles]] is not considered sufficient. Isabelle reveals that [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Damien]] was present during her rule, and the Dominion agrees. All assembled leaders sign the treaty before the attack (DM-confirmed); this does not establish support from absent kingdoms.
+Isabelle detects no magical items through her examination. None of the delegates are old enough to have witnessed her original rule. Her speech wins the support of the [[Worlds/Astodan/Places/Resurgence|Resurgence]] and the [[Worlds/Astodan/Places/Arbiters of Reason|Arbiters of Reason]]. The [[Worlds/Astodan/Places/The Dominion|Dominion]], described as the financial backers of the kingdom, demands immediate proof and a name to swear by; [[Worlds/Astodan/People/Giles McCreedy|Giles]] is not considered sufficient. Isabelle reveals that [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] was present during her rule, and the Dominion agrees. All assembled leaders sign the treaty before the attack (DM-confirmed); this does not establish support from absent kingdoms.
 
 ### The dragon arrives
 

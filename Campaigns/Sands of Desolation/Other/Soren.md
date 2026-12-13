@@ -1,59 +1,121 @@
 ---
-type: Other
+type: Creature
+subtype: PC
 date: 11-15-2026
 campaign: Sands of Desolation
 world: Astodan
-class: '[[Paladin]]'
-subclass: '[[Oathbreaker]]'
-summary: Oathbreaker paladin sharing a body with Damien after Arthur’s death; regards Sprout as his adopted child.
+summary: Oathbreaker paladin formerly sharing a body with Damien; the body was destroyed in Session 78.
+status: Presumed Dead
 aliases:
 - Soren Hellborne
+tags: []
+attitude: Helpful
+alignment: null
+statusAsOf: '[[Quicky Licky Thornwicky]]'
+player: Emily
+race: '[[Changeling]]'
+class: '[[Paladin]]'
+subclass: '[[Oathbreaker]]'
+level: 17
+startingLevel: 9
+home: null
+location: '[[Shadowfell (Astodan)]]'
 affiliations: []
 relations:
-- person: '[[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]]'
+- person: '[[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]]'
   type: Formerly shared physical body (Arthur died Session 46)
   certainty: Confirmed
 - person: '[[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]]'
-  type: Shares physical body
+  type: Formerly shared physical body (destroyed Session 78)
   certainty: Confirmed
 - person: '[[Worlds/Astodan/People/Sprout|Sprout]]'
   type: Adopted companion
   certainty: Soren testimony (Session 50)
-tags: []
+image: '[[z_Assets/Sands of Desolation/Soren - Character Portrait.png]]'
+party: Shadowfell
+sharedBody: '[[Shared Body]]'
 ---
 
 # Soren
 
-> [!note] ✧ Supplemental Character Biography
-> This is a **separate person's biography**, not another Party Member or NPC roster entry. The shared body's mechanical and party record remains at [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]], as it does for [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]].
+> [!fas-infobox] ✧ Party Member Overview
+> ```dataviewjs
+> const portrait = dv.current().image;
+> if (portrait) {
+>   const path = typeof portrait === "string"
+>     ? portrait.replace(/^\[\[|\]\]$/g, "")
+>     : portrait.path;
+>   const file = app.metadataCache.getFirstLinkpathDest(path, dv.current().file.path);
+>   if (file) {
+>     const img = dv.el("img", "", {
+>       attr: { src: app.vault.getResourcePath(file), alt: dv.current().file.name }
+>     });
+>     img.style.width = "100%";
+>     img.style.maxHeight = "260px";
+>     img.style.objectFit = "contain";
+>   }
+> }
+> ```
+>
+> **Player:** `VIEW[{player}]`
+>
+> **Race:** `=this.race`
+>
+> **Class:** `$= (() => { function formatPartyClass(character) { const list = value => value == null ? [] : (Array.isArray(value) || dv.isArray(value)) ? Array.from(value) : [value]; const text = value => value == null ? "" : typeof value.markdown === "function" ? value.markdown() : String(value).trim(); const present = value => { const s = text(value); return s !== "" && s.toLowerCase() !== "null"; }; const knownSubclass = value => present(value) && text(value).toLowerCase() !== "unknown"; const classes = list(character.class); const subclasses = list(character.subclass); const classText = classes.filter(present).map(text).join("; "); const subclassText = subclasses.filter(knownSubclass).map(text).join("; "); if (!classText) return subclassText ? "Subclass: " + subclassText : "-"; if (!subclassText) return classText; if (classes.length === subclasses.length && classes.every(present)) { return classes.map((value, i) => text(value) + (knownSubclass(subclasses[i]) ? " (" + text(subclasses[i]) + ")" : "")).join("; "); } return classText + " (Subclasses: " + subclassText + ")"; } return formatPartyClass(dv.current()); })()`
+>
+> **Level:** `VIEW[{level}]`
+>
+> **Party:** `=this.party`
+>
+> **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
+>
+> **Home:** `=this.home`
+>
+> **Last Known Location:** `=this.location`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
+
 
 ## Overview
 
-Soren is a **third distinct person** sharing one physical body with [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]] and [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]]. The player describes this as Arthur's **DID system**. All three should be treated as distinct individuals with their own agency; the existence of a shared body does not make their thoughts, decisions, personal histories, or relationships interchangeable.
+Soren is a **third distinct person** who formerly shared one physical body with [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]] and [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]]. The player describes this as Arthur's **DID system**. All three should be treated as distinct individuals with their own agency; the existence of a shared body does not make their thoughts, decisions, personal histories, or relationships interchangeable.
 
 Soren's first **significant identified involvement** in the reconstructed campaign chronology relates to events in [[Session of Nat 20s|Session 17]]. The later DM recollection establishes a confession to certain original party members; the exact timing of that conversation is unverified.
 
-> [!info] ✧ Character reference
-> ![[z_Assets/Sands of Desolation/Soren - Character Portrait.png|240]]
-> *Player-supplied artwork, December 2026. See [[Campaigns/Sands of Desolation/The Party/Arthur Morgan#Shared Body — Identity Reference|shared-body reference]]; no separate roster entry.*
-
 ## Description & Personality
 
-Soren is a paladin and a distinct individual who inhabits the same shapeshifting body as [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]], formerly shared with [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]]. The December 2026 player-supplied character reference depicts Soren with red hair, red eyes and dark adventuring attire. The shared body currently has a prosthetic leg; the scarred, red-haired, red-eyed fighter seen in the vision of the devastated settlement is not confirmed to represent his usual form.
+Soren is a changeling paladin and a distinct individual who formerly inhabited the same shapeshifting body as [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]], formerly shared with [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]]. The December 2026 player-supplied character reference depicts Soren with red hair, red eyes and dark adventuring attire. The former shared body had a prosthetic leg until its destruction in Session 78; the scarred, red-haired, red-eyed fighter seen in the vision of the devastated settlement is not confirmed to represent his usual form.
 
 Soren has a **direct, irreverent, and forceful** manner. He is willing to resort to extreme violence, and his confession regarding the devastated Outskirts settlement demonstrates the severity of which he is capable. Yet he also displays attachment and concern for others: he has aided companions in danger and regards [[Worlds/Astodan/People/Sprout|Sprout]] as his adopted child following Arthur's death. His fierce attachment to those he cares about exists alongside his capacity for destructive behavior. The full nature of his personal allegiances and motivations remains incompletely understood by the party.
 
 ## Background & History
 
-How the shared-body arrangement began remains unknown. Soren confessed responsibility for the devastated Outskirts settlement; the circumstances are recorded in Campaign History & Knowledge. After Graves extracted Arthur, Soren and Damien survived in the shared body and received a prosthetic leg. Soren regards Sprout as his adopted child. The surviving occupants now travel with the Shadowfell group. The legacy label **“Soren Hellborne”** is preserved for link compatibility; its use as a definitive surname remains unconfirmed.
+How the shared-body arrangement began remains unknown. Soren confessed responsibility for the devastated Outskirts settlement; the circumstances are recorded in Campaign History & Knowledge. After Graves extracted Arthur, Soren and Damien survived in the shared body and received a prosthetic leg. Soren regards Sprout as his adopted child. The surviving occupants traveled with the Shadowfell group until the shared body was destroyed in Session 78. The legacy label **“Soren Hellborne”** is preserved for link compatibility; its use as a definitive surname remains unconfirmed.
 
-## Relationships & Motivations
+## Relationships & Affiliations
+```dataviewjs
+const current = dv.current();
+const affiliations = current.affiliations ?? [];
 
+if (affiliations.length) {
+    dv.table(
+        ["Organization", "Status", "Certainty", "Role"],
+        affiliations.map(a => [
+            a.organization ?? "-",
+            a.status ?? "Unknown",
+            a.certainty ?? "Unknown",
+            a.role || "-"
+        ])
+    );
+}
+```
 ```dataviewjs
 const current = dv.current();
 const relations = current.relations ?? [];
 
 if (relations.length) {
+    dv.header(3, "Known Personal Relationships");
+
     dv.table(
         ["Person", "Relationship", "Certainty"],
         relations.map(r => [
@@ -63,16 +125,195 @@ if (relations.length) {
         ])
     );
 }
+```
+```dataviewjs
+const current = dv.current();
 
-const affiliations = current.affiliations ?? [];
-if (affiliations.length) {
+const worldPeople = dv.pages(`"Worlds/${current.world}/People"`);
+
+const partyMembers = dv.pages('"Campaigns"')
+    .where(p =>
+        p.type === "Creature" &&
+        p.subtype === "PC" &&
+        p.world === current.world
+    );
+
+const people = [...worldPeople, ...partyMembers]
+    .filter(p =>
+        p.type === "Creature" &&
+        ["NPC", "PC"].includes(p.subtype) &&
+        p.file.path !== current.file.path
+    );
+
+const incoming = [];
+
+for (const person of people) {
+    for (const relation of person.relations ?? []) {
+        const target = relation.person;
+        if (!target) continue;
+
+        const matches =
+            target.path === current.file.path ||
+            String(target) === current.file.name ||
+            String(target) === `[[${current.file.name}]]`;
+
+        if (matches) {
+            incoming.push({
+                person: person.file.link,
+                type: relation.type ?? "Unknown",
+                certainty: relation.certainty ?? "Unknown"
+            });
+        }
+    }
+}
+
+if (incoming.length) {
+    incoming.sort((a, b) =>
+        a.person.path.localeCompare(b.person.path)
+    );
+
+    dv.header(3, "Referenced By");
+
     dv.table(
-        ["Organization", "Status", "Certainty", "Role"],
-        affiliations.map(a => [
-            a.organization ?? "-",
-            a.status ?? "Unknown",
-            a.certainty ?? "Unknown",
-            a.role || "-"
+        ["Person", "Their Relationship", "Certainty"],
+        incoming.map(r => [
+            r.person,
+            r.type,
+            r.certainty
+        ])
+    );
+}
+```
+```dataviewjs
+const current = dv.current();
+
+// Search quests across campaigns.
+const quests = dv.pages('"Campaigns"')
+    .where(q =>
+        q.type === "Quest" &&
+        String(q.status ?? "").trim().toLowerCase() !== "undiscovered" &&
+        q.world === current.world
+    );
+
+// Normalize arrays, Dataview DataArrays, and single values.
+function toArray(value) {
+    if (value == null) return [];
+    if (Array.isArray(value)) return value;
+    if (typeof value.array === "function") return value.array();
+    return [value];
+}
+
+// Resolve a wikilink or Dataview link to its actual file.
+function resolveFile(value, sourcePath) {
+    if (!value) return null;
+
+    const raw = value.path
+        ? value.path
+        : String(value)
+            .replace(/^!?\[\[|\]\]$/g, "")
+            .split("|")[0];
+
+    return app.metadataCache.getFirstLinkpathDest(
+        raw,
+        sourcePath
+    );
+}
+
+const results = [];
+
+for (const quest of quests) {
+    const roles = [];
+
+    // Check whether this Character is the quest giver.
+    const giver = resolveFile(
+        quest.questGiver,
+        quest.file.path
+    );
+
+    if (giver?.path === current.file.path) {
+        roles.push("Quest Giver");
+    }
+
+    // Check general quest involvement.
+    const involved = toArray(quest.people).some(value => {
+        const file = resolveFile(value, quest.file.path);
+        return file?.path === current.file.path;
+    });
+
+    if (involved && !roles.includes("Quest Giver")) {
+        roles.push("Involved");
+    }
+
+    if (roles.length) {
+        results.push({
+            quest: quest.file.link,
+            campaign: quest.campaign ?? "-",
+            involvement: roles.join(", "),
+            status: quest.status ?? "Unknown"
+        });
+    }
+}
+
+if (results.length) {
+    dv.header(2, "Related Quests");
+
+    results.sort((a, b) =>
+        String(a.campaign).localeCompare(String(b.campaign)) ||
+        a.quest.path.localeCompare(b.quest.path)
+    );
+
+    dv.table(
+        ["Quest", "Campaign", "Involvement", "Status"],
+        results.map(r => [
+            r.quest,
+            r.campaign,
+            r.involvement,
+            r.status
+        ])
+    );
+}
+```
+```dataviewjs
+const current = dv.current();
+
+const matchesLink = (value, target) => {
+    if (!value) return false;
+
+    if (value.path) {
+        const resolved = dv.page(value.path);
+        return resolved?.file.path === target.file.path ||
+               value.path === target.file.path;
+    }
+
+    const name = String(value)
+        .replace(/^\[\[/, "")
+        .replace(/\]\]$/, "")
+        .split("|")[0];
+
+    const resolved = dv.page(name);
+
+    return resolved?.file.path === target.file.path ||
+           name === target.file.name ||
+           name === target.file.path;
+};
+
+const mysteries = dv.pages('"Campaigns"')
+    .where(m =>
+        m.type === "Mystery" &&
+        Array.from(m.people ?? [])
+            .some(person => matchesLink(person, current))
+    )
+    .sort(m => m.file.name, "asc");
+
+if (mysteries.length) {
+    dv.header(2, "Related Mysteries");
+
+    dv.table(
+        ["Mystery", "Campaign", "Status"],
+        mysteries.map(m => [
+            m.file.link,
+            m.campaign ?? "-",
+            m.status ?? "Unknown"
         ])
     );
 }
@@ -86,7 +327,7 @@ Soren’s relationship with Sprout and shared-body relationship with Damien are 
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27 — likely identification):** The recording names Soren in connection with a summoned-gauntlet counterattack after Jonks tries to seize an engine hemisphere. Jonks is knocked unconscious; the shared body later helps stabilize him. The player considers Soren the likely actor given the violence and gauntlet, but exact moments of control are unverified.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** The shared body temporarily leaves the main company on a sidequest during the Infinite Mausoleum expedition. The individual in control and the details of the sidequest are unknown. Roster status is tracked on [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]].
+- **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** The shared body temporarily leaves the main company on a sidequest during the Infinite Mausoleum expedition. The individual in control and the details of the sidequest are unknown. Historical bodily presence is tracked on [[Shared Body]].
 
 - **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Encounters [[Worlds/Astodan/People/Intrix|Intrix]], who addresses the collective as a weapon unaware of its nature. Exact patron identity is not established.
 
@@ -114,9 +355,14 @@ Soren’s relationship with Sprout and shared-body relationship with Damien are 
 
 - **[[Two Against the Night]] (Session 74):** Battles a Nightwalker alongside Jonks, dealing a reported **227 damage in one turn** before resistance adjustments are known, and delivers the killing blow. JJ dies during the encounter; Jonks obtains a mysterious sphere.
 
+- **[[Quicky Licky Thornwicky]] (Session 78):** The shared body is destroyed during the northern spire assault.
+
+> [!note]- Private character knowledge — Soren
+> Soren awakens chained to a wall in the sixth layer of the Abyss. An enormous demonic being approaches him. He cannot hear his former companions. The being’s identity, intentions and Soren’s individual mechanics remain unknown. The surviving party has not been shown to know these details.
+
 ## Shared Body
 
-Arthur's [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Party Member note]] carries the shared body's status, class, level, equipment, and other roster details. Soren's distinct agency and personal experiences belong in this supplemental biography when supported by evidence. Soren does not receive a separate party roster entry.
+[[Shared Body]] carries the historical physical statistics, level, shared equipment and common experiences. Soren's distinct agency, class and personal experiences belong in this full PC profile when supported by evidence. The note is outside the folder-scoped traveling roster.
 
 > [!warning]- ✧ Reconstruction Provenance (OOC spoilers)
 > The campaign note-taker confirms **Soren committed the massacre**, and later clarified that the speaker Wiley remembered confessing was Soren. Wiley remembers the confession being heard by Diane, Grayson, Thornwick and Weary, but is unsure of additional witnesses or exactly when it happened. Therefore it is **not purely OOC knowledge**; do not assert that every party member knew before the confession.
@@ -131,7 +377,7 @@ Arthur's [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Party Member no
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Shared-body presence supported by player recollection; control of individual scenes not established.
 
-Arthur is individually dead as of Session 46; the shared-body anchor remains active for surviving occupants.
+Arthur died in Session 46; the surviving shared-body anchor remained active until its destruction in Session 78. Independent mechanics remain unverified; see the private awakening scene above.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** Helps dislodge the engine from the burning coach, then leaves with [[Worlds/Astodan/People/Sprout|Sprout]], whom he says he adopted after Arthur’s death. **Private encounter:** his unnamed patron calls him a child of change, warns of a force approaching along Dragon Pass and directs him via Guildscape toward [[Worlds/Astodan/Places/Woods of Wonder|Woods of Wonder]]. Mentions Havoc, Withengar (transcription matches existing name) and Solaris (unverified). Soren seeks Arthur’s return and the Pirate King’s death. The patron asks him not to reveal the source of the information; party does not know its identity.
 
@@ -142,3 +388,14 @@ Arthur is individually dead as of Session 46; the shared-body anchor remains act
 ## Additional Details
 > [!warning]- ✧ Session 21 possible appearance — unconfirmed
 > Zach's note uses "third personality" during [[Campaigns/Sands of Desolation/Session Journal/A Mound of Flesh|A Mound of Flesh]], and the player believes **Soren** would be the explanation if someone other than Arthur and Damien was involved. No independent recording or in-character introduction confirms Soren appeared at that moment. Do **not** assign his actions or motives based on this uncertain scene.
+
+**Roster checkpoint:** Presumed Dead from the traveling party’s perspective following S78. The private awakening is not common party knowledge. Former group assignment and last party-known location: Shadowfell. Starting level **9** and final historical working level **17** at the destruction of the body in S78; race metadata is Changeling as confirmed by the campaign note-taker. Independent post-awakening mechanics, precise whereabouts and inventory remain unverified. See [[Shared Body]] for historical statistics.
+
+
+### Unique Abilities
+
+Independent abilities not yet verified.
+
+### Inventory
+
+Independent inventory not yet verified. See [[Shared Body]] for former shared equipment.

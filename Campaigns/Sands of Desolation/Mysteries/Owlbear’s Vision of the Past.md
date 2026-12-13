@@ -8,7 +8,7 @@ summary: What was the significance of Damien, Isabelle and the crash in Owlbearâ
 people:
 - '[[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]]'
 - '[[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]]'
-- '[[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]]'
+- '[[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]]'
 organizations: []
 places:
 - '[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]'

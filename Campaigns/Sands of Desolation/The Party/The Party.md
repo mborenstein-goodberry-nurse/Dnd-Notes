@@ -12,7 +12,7 @@ Both groups begin at **level 16** in [[The Gay Clicker]]. Names are descriptive,
 
 ### Shadowfell
 - [[Aldren]]
-- [[Damien Castellanos|Damien]] / [[Soren]] (shared body; [[Arthur Morgan|roster anchor]])
+- [[Damien Castellanos|Damien]] / [[Soren]] (shared body; [[Shared Body|roster anchor]])
 - [[Jonks]]
 - [[Ozzy]]
 - [[Thornwick]]
@@ -42,8 +42,8 @@ const current = dv.current();
 
 const party = dv.pages(`"Campaigns/${current.campaign}/The Party"`)
     .where(p =>
-        p.type === "Creature" &&
-        p.subtype === "PC" &&
+        ((p.type === "Creature" && p.subtype === "PC") ||
+         (p.type === "Other" && p.rosterAnchor === true)) &&
         p.campaign === current.campaign
     )
     .array()
@@ -100,8 +100,8 @@ function characterCell(character) {
 
     const link = document.createElement("a");
     link.className = "internal-link";
-    link.textContent = character.file.name === "Arthur Morgan" && character.party === "Shadowfell"
-        ? "Damien / Soren (shared body)" : character.file.name;
+    link.textContent = character.rosterAnchor === true
+        ? "Arthur / Damien / Soren (Shared Body)" : character.file.name;
     link.href = character.file.path;
     link.setAttribute("data-href", character.file.path);
     container.appendChild(link);
@@ -249,10 +249,13 @@ function renderRoster(members) {
     dv.container.appendChild(table);
 }
 const groups = ["Shadowfell", "Material Plane"];
-const activeAssignment = p => String(p.status ?? "").trim().toLowerCase() === "active" && groups.includes(p.party);
+// Historical shared-body anchor retains its assigned roster slot without becoming Active.
+const rosterAssignment = p => groups.includes(p.party) &&
+    (String(p.status ?? "").trim().toLowerCase() === "active" ||
+     (p.type === "Other" && p.rosterAnchor === true));
 for (const group of groups) {
     dv.header(3, group);
-    renderRoster(party.filter(p => activeAssignment(p) && p.party === group));
+    renderRoster(party.filter(p => rosterAssignment(p) && p.party === group));
 }
 const unassigned = party.filter(p => String(p.status ?? "").trim().toLowerCase() === "active" && !groups.includes(p.party));
 if (unassigned.length) {
@@ -261,6 +264,10 @@ if (unassigned.length) {
 }
 ```
 
+
+> [!note]- Former shared-body adventurers
+> [[Shared Body]] — historical physical/roster record, destroyed S78. Individual PC profiles: [[Arthur Morgan]], [[Damien Castellanos]], [[Soren]] (Presumed Dead from the traveling party’s perspective at S79).
+
 ## Full historical roster
 
 ```dataviewjs
@@ -268,8 +275,8 @@ const current = dv.current();
 
 const party = dv.pages(`"Campaigns/${current.campaign}/The Party"`)
     .where(p =>
-        p.type === "Creature" &&
-        p.subtype === "PC" &&
+        ((p.type === "Creature" && p.subtype === "PC") ||
+         (p.type === "Other" && p.rosterAnchor === true)) &&
         p.campaign === current.campaign
     )
     .array()
@@ -326,8 +333,8 @@ function characterCell(character) {
 
     const link = document.createElement("a");
     link.className = "internal-link";
-    link.textContent = character.file.name === "Arthur Morgan" && character.party === "Shadowfell"
-        ? "Damien / Soren (shared body)" : character.file.name;
+    link.textContent = character.rosterAnchor === true
+        ? "Arthur / Damien / Soren (Shared Body)" : character.file.name;
     link.href = character.file.path;
     link.setAttribute("data-href", character.file.path);
     container.appendChild(link);
