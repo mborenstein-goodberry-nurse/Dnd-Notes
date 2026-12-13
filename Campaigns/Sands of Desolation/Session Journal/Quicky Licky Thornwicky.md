@@ -79,7 +79,7 @@ party: Shadowfell
 > > - Damien, Soren and Arthur each awaken separately in different circumstances. These scenes are private character knowledge.
 >
 > > [!footer]
-> > **Previous Session:** [[Campaigns/Sands of Desolation/Session Journal/Session 81|Session 77]]
+> > **Previous Session:** [[Campaigns/Sands of Desolation/Session Journal/A Change of Feathers|A Change of Feathers]]
 
 ## Log
 
@@ -148,10 +148,12 @@ From inside his protective barrier, Aldren sees the shimmer of an invisible figu
 ## ✧ Questions & Mysteries
 
 - [[The Necrotic Spires]] — What is the full effect of the northern spire's destruction on the merging planes?
-- Why did Jodie appear at the site of the explosion?
-- What happened to Arthur, Damien and Soren's souls, and how did they awaken independently after the destruction of their shared body?
-- Who is the being that restored Damien, and what does it mean by describing him as its asset?
-- Who is holding Soren in the Abyss, and what is intended for him?
-- Where has Arthur awakened, and what is the nature of his new body?
+- [[Jodie at the Northern Spire]] — Why did Jodie appear at the site of the explosion?
+> [!note]- Private character questions
+> - [[The Separation of Arthur, Damien and Soren]] (private character knowledge) — What happened to Arthur, Damien and Soren's souls, and how did they awaken independently after the destruction of their shared body?
+> - Who is the being that restored Damien, and what does it mean by describing him as its asset?
+> - Who is holding Soren in the Abyss, and what is intended for him?
+> - Where has Arthur awakened, and what is the nature of his new body?
+
 - Where did the Quicky Licky originate, and how did it grow in the Shadowfell?
 

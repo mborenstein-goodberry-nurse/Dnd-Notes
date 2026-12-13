@@ -116,7 +116,7 @@ The journal closes on an unresolved encounter: **[[Worlds/Astodan/People/The Fox
 - Was the blood-covered, red-haired figure actually connected to Jonks's former master?
 - Who or what are the **Iron Shadows**, and did they have any part in the killings?
 - Why did **the Fox** give **Jonks** a coin, and what significance does it have?
-- Who cast **Silence** on the party, and what prompted the suspicion that they were being watched?
+- [[Who Is Scrying on the Party]] — Who cast **Silence** on the party, and what prompted the suspicion that they were being watched?
 
 > [!warning]- ✧ OOC Reconstruction Provenance — Identity of the Attacker
 > The player confirms **[[Campaigns/Sands of Desolation/Other/Soren|Soren]]** was responsible for the **orc village** massacre. DM Wiley later recalled that **Soren confessed** to the original party, specifically **Diane, Grayson, Thornwick and Weary** (other witnesses uncertain). The precise session/moment of the confession was not established, so the initial investigation should not be rewritten as if the party knew from the outset. Unlike earlier drafts, Soren's involvement was **not exclusively OOC** once those companions heard the confession.

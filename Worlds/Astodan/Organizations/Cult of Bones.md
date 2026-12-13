@@ -5,7 +5,7 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Unknown
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Session 80|Session 76]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Skull and Bones|Skull and Bones]]'
 attitude: Unknown
 organizationType: null
 parentOrganization: null
@@ -299,7 +299,7 @@ if (quests.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Session 80|Session 76]]:** The party identifies the banner previously found among bodies as belonging to the Cult of Bones, not the Fox’s army. Finder and subsequent custody are uncertain.
+- **[[Campaigns/Sands of Desolation/Session Journal/Skull and Bones|Skull and Bones]]:** The party identifies the banner previously found among bodies as belonging to the Cult of Bones, not the Fox’s army. Finder and subsequent custody are uncertain.
 
 ## Additional Details
 

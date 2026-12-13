@@ -4,8 +4,7 @@ date: 12-10-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: The Necropolis is reportedly spilling undead into the Gilded Lands. Is this connected to its reported emptying,
-  and what is driving the phenomenon?
+summary: Xerac and the Wastes are aligned, and undead are spilling from the Necropolis as the planes merge. Is the emptying part of a coordinated effort to conquer the Material Plane, and what are its timing, command structure and relationship to convergence?
 people:
 - '[[Diane]]'
 - '[[Weary]]'
@@ -15,8 +14,9 @@ organizations: []
 places:
 - '[[Gilded Lands]]'
 - '[[Hallowed Bastion]]'
+- '[[The Wastes]]'
 firstSeen: '[[Omnomicon Question Session]]'
-lastSeen: '[[What Goes Up, Must Come Down]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]]'
 tags: []
 ---
 # [[The Emptying Necropolis]]
@@ -37,6 +37,12 @@ tags: []
 - **[[Omnomicon Question Session]] (Session 68.5):** The Omnomicon reports that the necropolis in the Gilded Lands is being emptied. It does not explain by whom, why, or where anything removed is going. No independent confirmation or adopted expedition is established.
 
 - **[[What Goes Up, Must Come Down]] (Session 70):** Queen Isabel reports that the dead are spilling forth from the Necropolis. The party identifies it as Hallowed Bastion and recalls Xerac as ruler. The report provides a possible destination for some undead, but the cause, scale and connection to the Omnomicon’s report are not established. The adopted expedition is tracked in [[Defeat the Necropolis]].
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Queen Isabel reports widespread undead, including war and arena casualties and animals. The Griffin Empire and Dwarven Forge help contain the outbreak; undead from the north appear more organized than those from the west. Their command structure, source and relationship to the reported emptying remain unknown. The expedition belongs to [[Defeat the Necropolis]].
+
+- **Established campaign knowledge (player clarification, December 13, 2026):** [[Xerac]] and [[The Wastes]] are aligned. The exact session in which this alignment was established is not yet identified in this review; it is not a new Session 79 discovery.
+
+- **Working interpretation (player inference):** The timing of the Necropolis emptying and undead offensive may be intended to help conquer the Material Plane while the planes merge. The known alignment, ongoing [[The Necrotic Spires|planar convergence]] and undead offensive support this possibility. The precise strategy, causal relationship, command structure and reason for the timing are not independently confirmed. The knowledge question remains **Partially Answered**; the operational response remains [[Defeat the Necropolis]] and [[Oppose the Undead in the Material Plane]].
 
 ## Discoveries
 

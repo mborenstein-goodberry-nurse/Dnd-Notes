@@ -291,7 +291,7 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Session 81|A Change of Feathers]]:** Marks and transforms [[Jonks]].
+- **[[A Change of Feathers|A Change of Feathers]]:** Marks and transforms [[Jonks]].
 - **[[Quicky Licky Thornwicky]]:** Accompanies the party and assists in the assault; subsequent whereabouts unknown.
 
 ## Additional Details

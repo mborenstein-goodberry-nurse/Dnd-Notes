@@ -136,7 +136,7 @@ Wasabi's repeated arcane smoke use leaves him with **2 levels of exhaustion**. A
 
 ## ✧ Questions & Mysteries
 
-- Who was attempting to scry on the party, and why?
-- What keeps Freddy Jr. and Henry bound to their Hell Knight armor, and can their curse be lifted?
-- Who is pursuing Qhira, and what material does Qhira need from the Necropolis?
+- [[Who Is Scrying on the Party]] — Who was attempting to scry on the party, and why?
+- [[The Infernal Armor Markings]] — What keeps Freddy Jr. and Henry bound to their Hell Knight armor, and can their curse be lifted?
+- [[Who Is Pursuing Qhira]] — Who is pursuing Qhira, and what material does Qhira need from the Necropolis?
 - Why are the undead from the north more organized than those from the west? ([[The Emptying Necropolis]])

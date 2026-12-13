@@ -55,7 +55,7 @@ gameDate: Unknown (historical date not verified)
 > 
 > > [!footer] 
 > > ## Previous Session 
-> > [[Campaigns/Sands of Desolation/Session Journal/Session 86|Session 82]]
+> > [[The Penny Drops|Session 82]]
 
 ## Skeleton Revealed
 We start to make our way across the wastes. Everything here is dead. Some gain a point of [[Exhaustion]] 

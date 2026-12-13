@@ -287,7 +287,7 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Session 81|A Change of Feathers]]:** Meets the group alongside Frell.
+- **[[A Change of Feathers|A Change of Feathers]]:** Meets the group alongside Frell.
 - **[[Quicky Licky Thornwicky]]:** Accompanies Frell toward the mushroom and spire.
 
 ## Additional Details

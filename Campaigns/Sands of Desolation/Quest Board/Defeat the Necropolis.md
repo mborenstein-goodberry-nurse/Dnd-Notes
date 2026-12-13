@@ -15,15 +15,18 @@ pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
 reconstructionOriginalStatus: Active
-summary: Address the undead spilling from the Necropolis in the Gilded Lands; first agreed regional objective.
+summary: Travel to Hallowed Bastion and stop the lich and the undead outbreak in the Gilded Lands; Queen Isabel reiterates this as the primary regional objective in Session 79.
 tags: []
 questGiver: '[[Queen Isabel]]'
 assigned: '[[What Goes Up, Must Come Down]]'
 people:
 - '[[Xerac]]'
+- '[[Qhira]]'
 places:
 - '[[Gilded Lands]]'
 - '[[Hallowed Bastion]]'
+- '[[Griffin Home]]'
+- '[[Sparrow]]'
 organizations: []
 mysteries:
 - '[[The Emptying Necropolis]]'
@@ -65,6 +68,8 @@ Queen Isabel reports that the dead are spilling from the Necropolis, identified 
 #### Developments
 
 - **[[What Goes Up, Must Come Down]] (Session 70):** The queen reports the undead outbreak, and the party agrees to address this first.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Queen Isabel reports that the Gilded Lands are overwhelmed and northern undead are more organized than western attackers. She reiterates the Necropolis and its resident lich as the priority. The party leaves Griffin Home, reaches Sparrow to resupply, and Qhira joins seeking experimental materials. They have not yet reached the Necropolis.
 
 #### Rewards
 

@@ -33,7 +33,7 @@ An enormous mushroom and myconid hive in the barren Shadowfell, near the norther
 
 ## Campaign History & Knowledge
 
-- [[Session 81|A Change of Feathers]]: Discovered.
+- [[A Change of Feathers|A Change of Feathers]]: Discovered.
 - [[Quicky Licky Thornwicky]]: Four adventurers receive a magical blessing before attacking the spire.
 
 ## Additional Details

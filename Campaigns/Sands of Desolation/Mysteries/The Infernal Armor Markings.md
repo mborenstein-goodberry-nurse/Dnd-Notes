@@ -4,12 +4,14 @@ date: 12-10-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: The reinforcement runes reportedly transform wearers into devils and the marking glyph identifies an owner or artist.
-  Who created or owns the marked equipment, and how do the concealed runes and glyph relate?
+summary: Who created or owns the marked equipment, how do the reinforcement runes and glyph relate, and why do some transformed Hell Knights retain their minds and remain bound to their armor after Biara’s defeat?
 people:
 - '[[Weary]]'
 - '[[Alaric]]'
 - '[[Biara]]'
+- '[[Fredrick]]'
+- '[[Freddy Jr|Freddy Jr.]]'
+- '[[Henry]]'
 organizations:
 - '[[Vindicators]]'
 - '[[Red Templars]]'
@@ -17,7 +19,7 @@ places:
 - '[[Griffin Empire]]'
 - '[[Griffin Home]]'
 firstSeen: '[[Hit the Ground Running]]'
-lastSeen: '[[Omnomicon Question Session]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]]'
 tags: []
 ---
 # [[The Infernal Armor Markings]]
@@ -37,6 +39,8 @@ tags: []
 
 - **[[Hit the Ground Running]] (Session 68):** Weary detects concealed Infernal markings on armor; the Vindicators’ runes flare as they mutate into half-devil hybrids. A second familiar glyph is examined. The origin and identity remain unknown.
 - **[[Omnomicon Question Session]] (Session 68.5):** The Omnomicon says the reinforcement runes increase power at the cost of sanity and humanity, turning wearers into devils; the marking glyph identifies the owner or artist of the item. It does not identify either. No literal D/C monogram is established; “DC glyph” was player shorthand for the check. See [[Infernal Armor Markings]] for established lore.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Fredrick’s sons, FJ and Henry, retain their minds and seek removal of armor fused with demonic flesh or safe passage out of Griffin Home. The party helps them escape; their curse remains unresolved. No examination establishes that their armor bears the same glyphs as the Vindicators’ armor, or that its maker or mechanism is identical.
 
 ## Discoveries
 

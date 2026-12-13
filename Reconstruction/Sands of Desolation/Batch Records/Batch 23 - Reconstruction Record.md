@@ -2174,3 +2174,76 @@ Arthur statusAsOf references S46, his last party-known individual event, while t
 ## Phantom Blades affiliation — December 13, 2026
 
 Mason recalls the affiliation being mentioned but cannot confirm membership. Rechecked the original Batch 23 Initial vault's Session 14 journal (Blueberry Weary): dark-haired shared body, familiar with Graves, red-stained Phantom Blade sigil on necklace; controller and meaning unconfirmed. Record Damien's affiliation as Member / Unknown status / Suspected certainty, not as an established fact. Phantom Blades membership query now includes PC/NPC notes in Other and resolves links via the metadata cache, displaying suspected members separately. Shared Body historical account unchanged. Keep confirmation pending for relevant evidence; no resolution increment or new outreach. No deletions.
+
+## Quest and mystery review — December 13, 2026
+
+Baseline: owner-uploaded Batch 23 Spot Check.zip, approved journals S77–79, existing quest/mystery notes, and owner confirmations. No new transcript analysis or later-session revelations imported.
+
+### Decisions
+- Destroy the Spires: Completed effective S78; at least two beacons required. Owner superseded earlier recollection of three destroyed: exactly two destroyed, third standing, two Light Bombs retained, custodian unknown. Assessing convergence moves to Sever the Planar Connection, still Active. Potential third-spire or Fox-lair attack is not an adopted quest.
+- Reunite Thornwick with His Son: still Active, condition for promised route satisfied; route and son not reached.
+- Defeat the Necropolis and Oppose the Undead in the Material Plane: Active; renewed orders, resupply and travel, northern/western distinction. Free the Raven Queen: Active, Jonks's devotion not evidence of release. Reunite the Kingdom of Sirvana: Active/on hold, priority 5; Isabelle's retirement not treaty implementation.
+- Existing mysteries updated: Necrotic Spires, Fox's Rise to Power, Raven Queen's Imprisonment, Where Is Thornwick's Son, Emptying Necropolis, Infernal Armor Markings. All remain Partially Answered. The Hell Knights' lingering condition is a related open question, not proof of an identical glyph or origin. No new Xerac iteration evidence in these journals; leave that mystery unchanged.
+- New mysteries: mysterious crest, ADS separation (private scenes collapsed), Jodie at northern spire, unidentified scrying observer, Qhira's pursuer. Quicky Licky origin remains journal-level question until consequential evidence emerges; no new quest for ordinary shopping, the completed escape of the brothers, Qhira's private experiment, or Diane's intended ranch visit. No adopted party-wide curse-removal objective evidenced.
+- Journal question sections linked to relevant mystery notes. Dashboard blocks unmodified. Legacy filenames retained pending integration. No v3 schema or global template changes. Deferred Evidence ledger and count untouched pending dedicated review.
+
+Review pending owner approval.
+
+## Quest and mystery review revision — December 13, 2026
+
+Owner approved the quests; flagged visible path-qualified journal links, recurring surveillance and the known Xerac/Wastes alignment. Corrected unaliased Quicky Licky Thornwicky links in seven quest/mystery notes, preserving targets and approved quest content. Reframed Who Is Scrying on the Party as an ongoing investigation: S5 golden eye (earliest possible lead, separate mystery), S17 Silence and suspected surveillance, S44 Isabelle's discovery, S64 and S71 possible leads, S79 confirmed incoming scrying. Added historical journal question backlinks and cross-reference to the golden eye mystery. Identified S63 Narci firefly and S13 outgoing scry are distinct; do not assume a single observer. No post-S79 evidence imported. Emptying Necropolis summary and evidence now reflect owner-confirmed Xerac/Wastes alignment (original discovery session not verified here) and owner inference that the offensive is timed to aid conquest of the Material Plane during convergence. Motive not confirmed. Quest content and mystery status unchanged. Deferred Evidence count unchanged.
+
+## Deferred Evidence review — December 13, 2026
+
+Checkpoint: normalized S79, July 31, 2026. Baseline: Batch 23 Spot Check plus approved Quests and Mysteries Review and Fix overlays. Reopened the Deferred Evidence Ledger, approved journals and item/profile records; targeted searches of the original A39–41 TXT recordings and opening A42 recap (first 11 physical lines); checked the July 17 portion of Emily's Hints 2026 Q3 and the August 15 entry date only for this review. TXT line references count physical lines including blanks. No subsequent narrative incorporated. Count opportunities per question, not simply party presence. Preserve every prior disposition not explicitly superseded.
+
+### Carryover review
+
+| Origin / question | Count / disposition | Evidence and decision |
+|---|---|---|
+| B16 axe mechanics/location; B17–18 Veldrin deity/domain | Prior partial resolutions / nonblocking | No new identified item evidence; previous four counted Dalton answers unchanged. |
+| B17 A16 Fox soul-separation addressee | Owner extension remains | A40 559 and following private awakening scenes are a distinct event; no evidence identifies the A16 addressee. Arc not established as concluded. Revisit as relevant, no spoiler outreach. |
+| B18 Goose subclass/acceptance; cursed skull custody | 1/2 each, unchanged | No identifiable discussion in S77–79 or opening A42 recap; Material Plane return alone is insufficient. |
+| B18 concealed surges, additional resurrection consequence, BearCrest profile gaps | Low Priority, unchanged | No new disclosed evidence. |
+| B19 Caspian race/subclass and earlier attendance | Low Priority, unchanged | No new clear mechanical identification; no River outreach. |
+| B19 Beaconer Plant activation/custody | 1/2 unchanged | No item-specific discussion; do not confuse ordinary planting/bomb placement. |
+| B19 Shadowfell time behavior | Prior qualified partial answer / Low Priority | No general conversion established. |
+| B19 Thornwick pact/efreeti | Prior 2/2; optional Dalton clarification | No new identified patron name or original terms. Distinct from later boon challenge below. |
+| B19 Ozzy orb | 1/2 unchanged | Hellfire Orb A40 335 is an enemy ability, not Ozzy's artifact. Necroegg not assumed to be same artifact. |
+| B19 Raven Queen marks on Jonks/JJ | Campaign Mystery, unchanged | Q3 July 17 and A39 5 show renewed raven influence and physical transformation; A40 557 Raven Queen blink mention does not explain original marks, JJ's fate or mechanics. |
+| B19 dragon whistle / five scrolls | 1/2 unchanged | No identifiable new item-specific evidence. Transcript references to scrolling do not establish scroll custody. |
+| B20 shadow weapon distribution/properties | 0/2 unchanged | No identified new allocation or properties. |
+| B20 infernal contract wording/penalty/Insight; Capitolium spelling | 1/2; 0/2 unchanged | Hell Knight brothers' condition does not establish the earlier contract's exact wording or spellings. |
+| B21 Wasabi subclass | Resolved | A41 227–233: explicit “I am a Shadow Monk”; 2014 rules explicitly discussed. Metadata already correct; stale description corrected in this patch. |
+| B21 duplicate Weary essence; Broken-Heart Locket; Garth promotion; Veldrin bow | 0/2 each unchanged | No identifiable relevant new evidence. STR/INT swap distinct from prior duplicate essence. |
+| B21 queen's sources | 1/2 | S79 renewed briefing about undead activity is a meaningful opportunity; no source identity or method established. Do not treat her report as source identification. |
+| B22 Necroegg identity/properties and custody | 1/2 | A39 9 asks about mysterious egg; A40 551 mentions egg as precious cargo in evacuation involving Ozzy. Pronoun unclear; owner does not recall holder. Supports continued presence, not identity, powers, custody or fate after blast. |
+| B22 remaining Light Bomb survival/custody | Survival resolved; individual custody 1/2 | A40 555–559 two bombs detonated; Mason later confirms two remain, superseding tentative three-spire recollection. No individual holder established. |
+| B22 genie challenge outcome | 1/2 | A39 11 confirms Thornwick's second wing still impaired before northern assault; does not establish original challenge completion or reward. No new genie terms disclosed. |
+| B22 demilich phylactery | Ask Now / optional, unchanged | No new identifiable awarded phylactery in A39–41. Earlier Emily question drafted, reply/sending unverified. No repeat outreach required. |
+| B23 Damien / Phantom Blades | 0/2, newly deferred | Owner remembers association, not confirmed membership. Suspected remains; no backdating future revelations. |
+
+### New questions and dispositions
+
+- Await Evidence (0/2; next two meaningful opportunities): Frell/Krell spelling (Emily explicitly corrects to Frell July 17; A39 1 and A40 97, 481, 557 render Krell; working name retained); Slick spelling if meaningful (A39 1 corroborates shield guardian, not official spelling); Jonks transformation mechanics if actually disclosed; Qhira race and homebrew Gunblade details if supplied; Phoebe genasi subtype; Weary STR/INT numerical before/after values (prior Level 17 sheet not available to inspect in this review; do not infer historical scores from a later sheet); horse companion levels/arcane ram details if consequential; Potion of Polychromide source/full rules (2014 baseline; A41 181 renders polychromide, 203 renders polychromy; owner explicitly confirms Polychromide; no substitute rules imported).
+- Campaign Mysteries: crest, ADS separation, Jodie, ongoing surveillance, Qhira pursuer, Necropolis coordination, spires, Fox and Raven Queen. No clock or spoiler outreach. Mason estimates 90% certainty that the golden eye was Gideon's; retain as strongly suspected, not confirmed. Keep distinct from later observers. Golden Eye and scrying note clarification queued for integration as agreed. Xerac/Wastes alignment owner-confirmed, conquest motive working theory; already incorporated in mystery review.
+- Low Priority: exact S77 attendance and corpse creature identification unless later consequential; incidental merchant spelling/loot allocation and combat mechanics. The Quicky Licky's origin stays journal-level; no new permanent mystery. Ordinary questions answered within B23 (Jodie identification, quest completion, Phoebe race correction, Isabelle retirement, Qhira history, party level distinction) are preserved in the record, not added to the retrospective register.
+- Dated evidence: Q3 July 17 explicitly records Frell spelling correction, crest and Jonks transformation; A39 opening corroborates. August 15 private Arthur mini-session is queued for the next chronology review; do not import its narrative into S78–79, or assign a main-session number before classification. Later Q3/flashback entries remain deferred. No full future transcript review.
+- Ask Now: no new mandatory questions. Earlier optional Emily phylactery and Dalton pact/name clarifications remain nonblocking, with no presumed answers. Ben's unresolved Falatir race/subclasses remain optional. No River outreach; no repeat requests or DM spoilers.
+
+### Register and handoff
+
+29 counted resolutions (26 prior + 3): two destroyed beacons confirmed; two remaining Light Bombs survive; Wasabi Way of Shadow. No count for unknown individual custody, same-batch answers or theories. The two spire/inventory entries are distinct questions; neither resolves planar convergence. No quest or mystery status changes in this evidence pass. Fix the stale Wasabi description only; preserve all other profile text and approved journal formatting. The ledger's earlier sections and original questions remain intact. Integration and final audit pending, including approved journal filename/link reconciliation and Golden Eye clarification. Do not increment evidence windows again during closeout.
+
+
+## Final audit and closeout
+
+**December 13, 2026 — final export: `Batch 23 Final.zip`.**
+
+- Final export ZIP integrity passed; 2,661 files excluding directory entries. Relative to Batch 23 Initial: 88 changed, 20 added, 1 removed (superseded Arthur roster note). All 108 expected files from ordered final worldbuilding, dashboard, ADS metadata, affiliation, quest/mystery and Deferred Evidence patches match exactly. No out-of-patch changes or additions found.
+- Approved titles reconciled: legacy Session 80 → Skull and Bones (canonical 76); legacy Session 81 → A Change of Feathers (77); legacy Session 83 → Old Friends, New Allies (79). Session 78 unchanged. 96 live wikilinks across 53 notes/trackers redirected; original batch snapshots and sources retained. No changes to session numbers, dates or approved journal callout nesting. Inventory: 0–90 consecutive integer sessions plus four fractional journals.
+- All approved character, roster, quest and mystery revisions imported; Deferred Evidence register 29. Gideon golden-eye recollection recorded as strongly suspected, not established; later surveillance remains unidentified. No evidence windows advanced twice.
+- Shadowfell level 17; Material Plane level 16. Two beacons destroyed, two Light Bombs available, individual custodian unknown. Destroy the Spires completed; severance unresolved. ADS independent PC records remain in Other, shared-body roster placeholder in The Party; all Presumed Dead at party knowledge boundary.
+- Scoped changed-note YAML and rename targets checked; static callout nesting compared to approved originals. Original source files, historical reconstruction snapshots and global templates not modified by this overlay. Live Obsidian rendering, Git commit and branch synchronization remain unverified.
+
+**Closeout:** Batch 23 reviewed through Session 79 (July 31, 2026). 79/90 (87.8%) main sessions, 11 remaining; original archive milestone 79/88 (89.8%), 9 remaining. 23/27 planned batches (85.2%), four remaining. Batch 24: Sessions 80–82 (A42–44), plus chronological assessment of August 15 private mini-session. Closeout import and local removal of the three superseded journal filenames pending.

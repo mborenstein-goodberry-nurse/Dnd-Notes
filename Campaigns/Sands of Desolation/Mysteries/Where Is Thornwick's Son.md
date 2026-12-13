@@ -4,18 +4,20 @@ date: 11-13-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: Is the presence Thornwick senses in a Shadowfell keep truly his son, where is he held, and is the Fox’s claim of disfigurement following the Wish true? How does this relate to the earlier scrying?
+summary: Is the presence Thornwick senses in a Shadowfell keep truly his son, where is he held, and is the Fox’s claim of disfigurement following the Wish true? How does this relate to the earlier scrying? A route has been promised but not disclosed.
 people:
 - '[[Thornwick]]'
 - '[[Baba Eris Whitewood]]'
 - '[[Thrax]]'
 - '[[Chalar-Nali]]'
+- '[[Frell]]'
+- '[[Slick]]'
 organizations: []
 places:
 - '[[Shadowfell (Astodan)]]'
 - '[[City of Brass (Shadowfell)]]'
 firstSeen: '[[Falatir''s Sacrifice|Session 9]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Session 80|Session 76]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]]'
 tags: []
 ---
 # [[Where Is Thornwick's Son]]
@@ -63,7 +65,9 @@ tags: []
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]] (Session 75):** The Fox claims Thornwick’s son wants to see him, lacks a mouth and legs, and has been different since the Wish. It claims to have enjoyed deforming him. No independent sighting verifies these claims or their relationship to the Wish.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Session 80|Session 76]] (Session 76):** The party believes a secret route to the castle will become available after two spires are destroyed. The son’s actual location, condition and identity remain unverified.
+- **[[Campaigns/Sands of Desolation/Session Journal/Skull and Bones|Skull and Bones]] (Session 76):** The party believes a secret route to the castle will become available after two spires are destroyed. The son’s actual location, condition and identity remain unverified.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/A Change of Feathers|A Change of Feathers]]–[[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]] (Sessions 77–78):** Frell and Slick promise information about a secret entrance to the City of Brass once the northern spire is destroyed. That condition is met. The route and the son’s location and condition remain unknown; no independent sighting or reunion occurs.
 
 ## Discoveries
 

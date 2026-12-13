@@ -4,7 +4,7 @@ date: 12-10-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: Where is the Raven Queen imprisoned, what binds her, what is her condition, and how does Jonks’ connection to her relate to the Fox’s offer concerning JJ?
+summary: Where is the Raven Queen imprisoned, what binds her, what is her condition, and how do Jonks’s marks, renewed devotion and raven transformation relate to her and the Fox’s offer concerning JJ?
 people:
 - '[[Raven Queen]]'
 - '[[The Fox]]'
@@ -12,13 +12,15 @@ people:
 - '[[Wynn]]'
 - '[[Narci]]'
 - '[[Chalar-Nali]]'
+- '[[Jonks]]'
+- '[[Frell]]'
 organizations: []
 places:
 - '[[Shadowfell (Astodan)]]'
 - '[[Castle Ravenbrook]]'
 - '[[Ember''s Rest]]'
 firstSeen: '[[Lore Galore]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/A Change of Feathers|A Change of Feathers]]'
 tags: []
 ---
 # [[The Raven Queen's Imprisonment]]
@@ -43,6 +45,8 @@ tags: []
 - **[[Rest in Embers]] (Session 67):** [[Chalar-Nali]] reports that the Raven Queen remains imprisoned in the Shadowfell rather than on another plane. Her testimony narrows the search without providing a precise location, current condition or mechanism. The objective to free her remains in [[Free the Raven Queen]].
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]] (Session 75):** The Fox offers Jonks a chance to see JJ again; their discussion reveals Jonks’ existing connection to the Raven Queen to those present. The offer’s terms, the marks’ function and the Queen’s location or binding are not established. JJ’s death in [[Campaigns/Sands of Desolation/Session Journal/Two Against the Night|Two Against the Night]] does not establish his soul’s destination.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/A Change of Feathers|A Change of Feathers]] (Session 77):** Frell marks Jonks; his fox features vanish and raven features emerge. The subsequent recap confirms his devotion to the Raven Queen. This does not establish that she is free, where she is held, her present condition, or the fate of JJ’s soul.
 
 ## Discoveries
 

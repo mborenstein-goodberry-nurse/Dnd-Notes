@@ -58,10 +58,10 @@ The June 12 and June 25, 2026 sessions were recovered from contemporaneous playe
 | 73 | — | 06-12-2026 | [[Campaigns/Sands of Desolation/Session Journal/Shadows of Discord|Shadows of Discord]] | Emily Q2 June 12; recovered |
 | 74 | — | 06-25-2026 | [[Campaigns/Sands of Desolation/Session Journal/Two Against the Night|Two Against the Night]] | Emily Q2 June 25 + A36 recap; approved |
 | 75 | 79 | 07-03-2026 | [[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]] | A36; approved |
-| 76 | 80 | 07-09-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 80|Session 80]] | A37–38; approved partial |
-| 77 | 81 | 07-17-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 81|Session 81]] | Missing recording; pending reconstruction |
-| 78 | 82 | 07-24-2026 | [[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]] | A39–40 |
-| 79 | 83 | 07-31-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 83|Session 83]] | A41 |
+| 76 | 80 | 07-09-2026 | [[Campaigns/Sands of Desolation/Session Journal/Skull and Bones|Skull and Bones]] | A37–38; approved partial |
+| 77 | 81 | 07-17-2026 | [[Campaigns/Sands of Desolation/Session Journal/A Change of Feathers|A Change of Feathers]] | Emily Q3 July 17 + A39 recap; partial, approved in B23 |
+| 78 | 82 | 07-24-2026 | [[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]] | A39–40; approved in B23 |
+| 79 | 83 | 07-31-2026 | [[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]] | A41; approved in B23 |
 | 80 | 84 | 08-14-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 84|Session 84]] | A42 |
 | 81 | 85 | 08-21-2026 | [[Campaigns/Sands of Desolation/Session Journal/Penny in the Air....|Penny in the Air...]] | A43 |
 | 82 | 86 | 08-28-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 86|Session 86]] | A44 |
@@ -84,3 +84,12 @@ Original archive target: 88 main sessions (legacy 92). Current inventory: 90 mai
 | 22 | 72–76 | Player/DM reviewed; actual final export verified; static closeout audit passed with minor reference correction | [[Reconstruction/Sands of Desolation/Batch Records/Batch 22 - Reconstruction Record#Final audit and closeout|Batch 22 closeout]] |
 
 Current checkpoint: 76/90 (84.4%), original milestone 76/88 (86.4%). 22/27 planned batches complete. Batch 23 covers 77–79 provisionally. Closeout patch import, Git commit and branch synchronization are not verified. Earlier status statements above remain historical snapshots.
+
+
+## Batch 23 final closeout — December 13, 2026
+
+Final export reviewed through Session 79 (July 31). 79/90 main sessions (87.8%); 11 remaining. Original archive milestone 79/88 (89.8%); 9 remaining. 23/27 planned batches complete (85.2%); four remaining, subject to additional sessions and evidence. Next Batch 24: Sessions 80–82 (A42–44); assess Emily’s August 15 private Arthur mini-session for fractional-journal treatment without increasing the main-session denominator prematurely. Deferred Evidence resolutions: 29. S77 remains partial. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 23 - Reconstruction Record#Final audit and closeout|Batch 23 closeout]]. Earlier snapshots retain their historical status. Closeout overlay import and Git synchronization unverified.
+
+| Batch | Sessions | Review state | Evidence and handoff |
+|---|---|---|---|
+| 23 | 77–79 | Player reviewed; actual final export verified; static closeout overlay prepared | [[Reconstruction/Sands of Desolation/Batch Records/Batch 23 - Reconstruction Record#Final audit and closeout|Batch 23 closeout]] |

@@ -109,6 +109,7 @@ The creature's chest opens into a set of jaws, which crush BearCrest's head and 
 
 - [[The Mysterious Spines]]: What are the spines, and how do they cause their injuries?
 - Why has [[Evil Noisy Owlbear]] returned, and what is it seeking?
+- [[Who Is Scrying on the Party]] — What made BearCrest and Veldrin feel watched in the castle?
 
 > [!note]- Reconstruction provenance (OOC)
 > Canonical Session 71; legacy Session 77. Mason missed this session; the journal is based on Emily's written cliff notes and her May 12, 2026 voice-message transcript (TXT and SRT represent the same message). No full session recording is available in this batch. Diane and Weary's presence is an explicit handwave in the original journal, not observed actions. The original party card lists Jimminey, but A34 establishes his banishment and the notes identify Wisabi as Daniel's new character; Jimminey is therefore omitted pending contrary evidence. Goose's attendance is not established. The original notes tentatively spell Wisabi's name; the link is provisional until profile consolidation. The brief remark about a "shadowfell boy" is not attributed or interpreted. Ben’s later recollection of the briefing is integrated with qualified attribution; no delivery is established. The level is carried forward from Session 70. No initiative order, exact DCs, damage totals, or post-death developments are invented.

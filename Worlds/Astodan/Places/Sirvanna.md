@@ -696,7 +696,7 @@ Before Sands of Desolation, the surrounding sub-kingdoms repeatedly intervened a
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci recounts her mentor’s explanation of the former kingdom’s breakup following Isabelle’s death during peace negotiations. See [[Worlds/Astodan/History/Fragmentation of Sirvana|Fragmentation of Sirvana]]. No new boundaries or successor-state status inferred.
 
-- **[[Session 83|Old Friends, New Allies]] (Session 79):** [[Isabelle]] retires from adventuring and returns with her autodog to help address regional turmoil; outcome unestablished.
+- **[[Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** [[Isabelle]] retires from adventuring and returns with her autodog to help address regional turmoil; outcome unestablished.
 
 ## Additional Details
 

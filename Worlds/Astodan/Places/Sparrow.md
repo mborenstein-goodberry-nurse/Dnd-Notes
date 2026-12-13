@@ -671,7 +671,7 @@ if (results.length) {
 
 - **[[It Begins...|Session 1]]:** The party passed through or by Sparrow on their way from the [[Griffin Empire]] into the [[Gilded Lands]]. [[Arthur Morgan|Arthur]] identified it as his hometown and recalled living there with an elderly couple he considered family; their precise relationship is unknown. Nearby damage from fighting was observed. (Elderly-couple detail: retrospective player recollection.)
 
-- **[[Session 83|Old Friends, New Allies]] (Session 79):** Party returns and meets Jerry, Tom, Barry and [[Qhira]]. Arthur’s former guardians are identified as the Grey Roots (provisional spelling); their ranch is reached by turning at the large oak. The ranch is not visited this session.
+- **[[Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Party returns and meets Jerry, Tom, Barry and [[Qhira]]. Arthur’s former guardians are identified as the Grey Roots (provisional spelling); their ranch is reached by turning at the large oak. The ranch is not visited this session.
 
 ## Additional Details
 

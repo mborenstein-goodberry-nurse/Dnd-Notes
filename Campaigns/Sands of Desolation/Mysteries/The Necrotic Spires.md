@@ -4,7 +4,7 @@ date: 11-05-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: What raised and powers the spires, whose soul was used, and how do the beacons drive convergence and relate to the Fox’s afflictions? Their extent, reversibility and historical links remain uncertain.
+summary: Two of three Shadowfell beacons have been destroyed. What raised and powers the spires, whose soul was used, and how do the beacons drive convergence and relate to the Fox’s afflictions? The effect of their destruction, extent, reversibility and historical links remain uncertain.
 people:
 - '[[Warrick]]'
 - '[[Wonder]]'
@@ -22,7 +22,7 @@ places:
 - '[[Ember''s Rest]]'
 - '[[City of Brass (Shadowfell)]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Session 80|Session 76]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]]'
 tags: []
 ---
 # [[The Necrotic Spires]]
@@ -72,7 +72,10 @@ tags: []
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]] (Session 75):** The first spire emits waves of necrotic damage that temporarily reduce maximum hit points and is defended by undead including a Death Knight. Paired Light Bombs consume the structure in light. Waffles’ right leg and one of Thornwick’s wings regain function immediately afterward. This establishes a temporal association with partial recovery, not a proven causal mechanism, universal cure, or confirmed global effect on convergence.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Session 80|Session 76]] (Session 76):** The demilich offers conflicting assessments of the northern spire’s defenses. The party chooses that spire. Neither the reliability of its account nor the relationship of the Cult of Bones to the spires is established. Operational steps belong to [[Destroy the Spires]] and [[Sever the Planar Connection]].
+- **[[Campaigns/Sands of Desolation/Session Journal/Skull and Bones|Skull and Bones]] (Session 76):** The demilich offers conflicting assessments of the northern spire’s defenses. The party chooses that spire. Neither the reliability of its account nor the relationship of the Cult of Bones to the spires is established. Operational steps belong to [[Destroy the Spires]] and [[Sever the Planar Connection]].
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]] (Session 78):** Paired Light Bombs destroy the northern beacon, leaving a crater and destroying the shared body. The effect on convergence and any soul-linked afflictions is not established. The assigned minimum is met; the actionable objectives remain [[Destroy the Spires]] and [[Sever the Planar Connection]].
+- **Supplemental confirmation (December 13, 2026):** Two of the three identified Shadowfell beacons have been destroyed; the third remains standing. This does not establish the number of all spires across the planes.
 
 ## Discoveries
 

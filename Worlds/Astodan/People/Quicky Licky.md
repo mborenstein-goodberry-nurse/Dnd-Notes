@@ -284,7 +284,7 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Session 81|A Change of Feathers]]:** Mushroom discovered near the northern spire.
+- **[[A Change of Feathers|A Change of Feathers]]:** Mushroom discovered near the northern spire.
 - **[[Quicky Licky Thornwicky]]:** Thornwick, Wynn, Aldren and Waffles receive the blessing; refuses harvesting and military assistance.
 
 ## Additional Details

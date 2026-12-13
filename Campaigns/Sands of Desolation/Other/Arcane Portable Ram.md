@@ -19,4 +19,4 @@ tags: []
 
 ### Notes
 
-- [[Session 83|Old Friends, New Allies]]: [[Diane]] buys the ram from Tom for **10 gp**. Intended to assist with doors secured by [[Arcane Lock]]. Formal name, magical properties and mechanics remain unverified.
+- [[Old Friends, New Allies|Old Friends, New Allies]]: [[Diane]] buys the ram from Tom for **10 gp**. Intended to assist with doors secured by [[Arcane Lock]]. Formal name, magical properties and mechanics remain unverified.

@@ -14,7 +14,7 @@ fc-date:
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
-summary: Seek recognition of Isabel as queen from the successor kingdoms of Sirvana.
+summary: Seek recognition of Isabel as queen from the successor kingdoms of Sirvana; Isabelle returns to Sirvana in Session 79 to attend to its turmoil, but treaty implementation remains unverified.
 tags: []
 questGiver: '[[Worlds/Astodan/People/Giles McCreedy|Giles McCreedy]]'
 assigned: '[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]]'
@@ -88,6 +88,8 @@ mysteries: []
 - **Current priority (Session 52 checkpoint):** Following the attack on Helm and departure from Sirvana, reunification efforts are on the backburner. The signed treaty remains with Giles McCreedy; implementation is unresolved. Retain Active status and existing progression, with Priority 5 — Neutral.
 
 - **Retrospective clarification (Sessions 45–47; Ben, December 10, 2026):** Ben recalls Sun Home and the Templars supported Isabelle before the summit and believes everyone supported her by its conclusion. He confirms all assembled signatories, including Isabelle, signed and the contract remained safe. Giles McCreedy’s custody remains as previously confirmed by Wiley. Ratification by successor leadership and actual implementation are not established. Active/on hold, priority 5.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Isabelle retires from the traveling party and returns to Sirvana with her autodog to attend to her kingdom and address its turmoil (player clarification). This does not establish treaty implementation or renewed party-wide commitment. Retain Active/on hold, Priority 5.
 
 #### Rewards
 

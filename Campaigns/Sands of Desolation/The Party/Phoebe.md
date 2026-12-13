@@ -11,7 +11,7 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Chaotic Neutral
-statusAsOf: '[[Session 83|Old Friends, New Allies]]'
+statusAsOf: '[[Old Friends, New Allies|Old Friends, New Allies]]'
 player: Emily
 race: Genasi
 class: '[[Monk]]'
@@ -344,7 +344,7 @@ if (mysteries.length) {
 
 - **[[Telephone with Emily (Missed Session)]] (Session 71):** Leaps through the castle window onto a manticore, helps clear hostiles, removes a spine from BearCrest along with a fragment of bone, and investigates it with Isabelle.
 
-- **[[Session 83|Old Friends, New Allies]] (Session 79):** Helps the cursed brothers escape Griffin Home and travels to Sparrow. OOC correction: Phoebe is a genasi; the earlier Sea Elf label was an archival error, not a transformation. Exact subtype unconfirmed.
+- **[[Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Helps the cursed brothers escape Griffin Home and travels to Sparrow. OOC correction: Phoebe is a genasi; the earlier Sea Elf label was an archival error, not a transformation. Exact subtype unconfirmed.
 
 ## Additional Details
 

@@ -5,20 +5,20 @@ tags:
 ---
 # Sands of Desolation — Remaining Migration Roadmap
 
-> [!info] Current planning snapshot — December 12, 2026
-> Batch 22 reviewed through normalized Session 76 (July 9); final vault export verified December 12, 2026. Archive consolidation and Handbook amendments are present. Batch 23 is next. Original recording and legacy labels remain unchanged. Closeout overlay import and Git synchronization remain unverified.
+> [!info] Current planning snapshot — December 13, 2026
+> Batch 23 reviewed through normalized Session 79 (July 31); final vault export verified December 13, 2026. Batch 24 is next. Original recording and legacy labels remain unchanged; three approved journal titles reconciled in the closeout overlay. Import and Git synchronization remain unverified.
 
 ## Progress at a glance
 
 | Milestone | Status |
 |---|---|
-| Last completed batch | 22 — Sessions 72–76 |
-| Next work | 23 — Sessions 77–79 |
-| Reviewed historical checkpoint | 76 of 90 main sessions (84.4%); 14 remaining |
-| Original archive milestone | 88 (legacy 92); 76 of 88 (86.4%); 12 remaining |
+| Last completed batch | 23 — Sessions 77–79 |
+| Next work | 24 — Sessions 80–82 |
+| Reviewed historical checkpoint | 79 of 90 main sessions (87.8%); 11 remaining |
+| Original archive milestone | 88 (legacy 92); 79 of 88 (89.8%); 9 remaining |
 | Latest dated live journal | 90 (legacy 94), December 11, 2026 |
-| Next batch | 23 — Sessions 77–79 (proposed) |
-| Planned batches | 27 through the current live target; 22 closed, five remaining; boundaries provisional |
+| Next batch | 24 — Sessions 80–82 (proposed) |
+| Planned batches | 27 through the current live target; 23 closed, four remaining; boundaries provisional |
 
 Counts exclude Session 0 and four fractional journals. The recovered June 12 and June 25 sessions add two main sessions relative to the original normalized archive projection. The latest legacy label is not the current canonical number. See dated reconciliation in the [[SOD_Phase_2_Master_Session_Evidence_Crosswalk|Evidence Crosswalk]].
 
@@ -157,10 +157,10 @@ The prior inventory assigned recordings to 28 of the 30 main sessions from 57–
 | 66 | March 20, 2026 | Reviewed; A28–30; duplicate date corrected |
 | 68.5 | April 16, 2026 | Omnomicon Question Session; reviewed supplemental journal |
 | 71 | May 8, 2026 | Reviewed; Emily journal, Discord notes and voice message; Ben briefing clarification |
-| 77 | July 17, 2026 | Missed session; blank journal and no known recording |
+| 77 | July 17, 2026 | Partially recovered from Emily’s July 17 messages and A39 recap; no direct recording |
 | 88 | Latest archived | Transcript available; journal needs creation |
 
-Level 16 is established (January 16, 2026, Recording 16). Future progression checkpoints include level 17 (by July 17/24, 2026, later journal and Recording 39). Verify dates and party attribution as reconstruction reaches them; do not advance current historical metadata prematurely.
+Level 16 is established (January 16, 2026, Recording 16). Shadowfell Level 17 is confirmed by S78 (A39); Material Plane remains Level 16 through S79. Verify the later Material Plane advancement when reached.
 
 ## Remaining evidence gaps
 
@@ -172,7 +172,7 @@ Level 16 is established (January 16, 2026, Recording 16). Future progression che
 | 39 | August 15, 2025 | Await possible additional notes from Zach |
 | 41 | August 29, 2025 | Documented gap; seek original notes; rescue established in Session 43 |
 | 56 | January 9, 2026 | Major outcomes recovered through original journal, A16 context and player/DM recollection; exact blows and damage unknown (non-blocking) |
-| 77 | July 17, 2026 | Seek notes, recaps, and clarification from participants |
+| 77 | July 17, 2026 | Partial reconstruction approved; further direct evidence welcome, nonblocking |
 
 ### Chronology and evidence assignment questions
 
@@ -206,9 +206,9 @@ Distinguish direct evidence, player recollection, DM confirmation, inference, an
 | 19 | 63–65 | Complete — Shadowfell expedition and Castle Ravenbrook |
 | 20 | 66–68.5 | Complete — Shadowfell, Griffin Empire, Omnomicon supplemental |
 | 21 | 69–71 | Complete review — A33–34, Emily notes and Ben/Dalton clarifications; local duplicate cleanup pending |
-| 22 | 72–76 | In progress — Shadowfell return, two recovered June sessions, A35–38 |
-| 23 | 77–79 | Includes July evidence gap |
-| 24 | 80–82 | Recording-based reconstruction |
+| 22 | 72–76 | Complete — Shadowfell return, two recovered June sessions, A35–38 |
+| 23 | 77–79 | Complete — S77 partial recovery, A39–41, ADS restructuring |
+| 24 | 80–82 | A42–44; review August 15 private Arthur mini-session chronologically |
 | 25 | 83–85 | Recording-based reconstruction |
 | 26 | 86–88 | Catch up to archived sources |
 | 27 | 89–90 (provisional) | Post-archive catch-up through current live target |
@@ -274,10 +274,10 @@ The June 12 and June 25, 2026 sessions were recovered from contemporaneous playe
 | 73 | — | 06-12-2026 | [[Campaigns/Sands of Desolation/Session Journal/Shadows of Discord|Shadows of Discord]] | Emily Q2 June 12; recovered |
 | 74 | — | 06-25-2026 | [[Campaigns/Sands of Desolation/Session Journal/Two Against the Night|Two Against the Night]] | Emily Q2 June 25 + A36 recap; approved |
 | 75 | 79 | 07-03-2026 | [[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]] | A36; approved |
-| 76 | 80 | 07-09-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 80|Session 80]] | A37–38; approved partial |
-| 77 | 81 | 07-17-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 81|Session 81]] | Missing recording; pending reconstruction |
-| 78 | 82 | 07-24-2026 | [[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]] | A39–40 |
-| 79 | 83 | 07-31-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 83|Session 83]] | A41 |
+| 76 | 80 | 07-09-2026 | [[Campaigns/Sands of Desolation/Session Journal/Skull and Bones|Skull and Bones]] | A37–38; approved partial |
+| 77 | 81 | 07-17-2026 | [[Campaigns/Sands of Desolation/Session Journal/A Change of Feathers|A Change of Feathers]] | Emily Q3 July 17 + A39 recap; partial, approved in B23 |
+| 78 | 82 | 07-24-2026 | [[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]] | A39–40; approved in B23 |
+| 79 | 83 | 07-31-2026 | [[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]] | A41; approved in B23 |
 | 80 | 84 | 08-14-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 84|Session 84]] | A42 |
 | 81 | 85 | 08-21-2026 | [[Campaigns/Sands of Desolation/Session Journal/Penny in the Air....|Penny in the Air...]] | A43 |
 | 82 | 86 | 08-28-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 86|Session 86]] | A44 |
@@ -319,3 +319,8 @@ Counts exclude fractional sessions and include documented evidence-gap checkpoin
 ## Batch 22 final closeout — December 12, 2026
 
 Final export reviewed through Session 76. 76/90 main sessions (84.4%); 14 remaining. Original milestone 76/88 (86.4%); 12 remaining. 22/27 planned batches complete (81.5%); five remaining, subject to future sessions and batch boundaries. Next: Batch 23 (77–79). See [[Reconstruction/Sands of Desolation/Batch Records/Batch 22 - Reconstruction Record#Final audit and closeout|Batch 22 closeout]]. Prior snapshots above retain their historical status.
+
+
+## Batch 23 final closeout — December 13, 2026
+
+Final export reviewed through Session 79 (July 31). 79/90 main sessions (87.8%); 11 remaining. Original archive milestone 79/88 (89.8%); 9 remaining. 23/27 planned batches complete (85.2%); four remaining, subject to additional sessions and evidence. Next Batch 24: Sessions 80–82 (A42–44); assess Emily’s August 15 private Arthur mini-session for fractional-journal treatment without increasing the main-session denominator prematurely. Deferred Evidence resolutions: 29. S77 remains partial. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 23 - Reconstruction Record#Final audit and closeout|Batch 23 closeout]]. Earlier snapshots retain their historical status. Closeout overlay import and Git synchronization unverified.

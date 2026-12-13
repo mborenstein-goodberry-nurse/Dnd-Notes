@@ -9,7 +9,7 @@ race: null
 class: Gunblade (Homebrew)
 level: 16
 status: Active
-statusAsOf: '[[Session 83|Old Friends, New Allies]]'
+statusAsOf: '[[Old Friends, New Allies|Old Friends, New Allies]]'
 home: null
 location: '[[Sparrow]]'
 affiliations: []
@@ -303,6 +303,6 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Session 83|Old Friends, New Allies]] (Session 79):** Reunites with Diane and Weary in Sparrow and joins their expedition. Offers lodging through a mining clan near the wall and mountain.
+- **[[Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Reunites with Diane and Weary in Sparrow and joins their expedition. Offers lodging through a mining clan near the wall and mountain.
 
 ## Additional Details

@@ -297,7 +297,7 @@ if (mysteries.length) {
 
 - **[[Rest in Embers]] (Session 67):** [[Chalar-Nali]] reports that the queen is imprisoned within the Shadowfell, not another plane. The exact prison and condition remain unverified.
 
-- **[[Session 81|A Change of Feathers]]–[[Quicky Licky Thornwicky]]:** Jonks receives a raven-like transformation and is described as fully devoted to the Raven Queen. This does not establish that she has been released from imprisonment or that she acted directly.
+- **[[A Change of Feathers|A Change of Feathers]]–[[Quicky Licky Thornwicky]]:** Jonks receives a raven-like transformation and is described as fully devoted to the Raven Queen. This does not establish that she has been released from imprisonment or that she acted directly.
 
 ## Additional Details
 

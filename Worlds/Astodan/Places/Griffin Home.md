@@ -679,7 +679,7 @@ if (results.length) {
 
 - **[[Telephone with Emily (Missed Session)]] (Session 71):** Street battle clears remaining hostile forces near the castle; feast and investigations follow.
 
-- **[[Session 83|Old Friends, New Allies]] (Session 79):** Reconstruction continues; griffins and shops return, Old Guard and imperial forces largely contain remaining resistance. [[Fredrick]] shelters his sons, two cursed Hell Knights who escape with the party’s help.
+- **[[Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Reconstruction continues; griffins and shops return, Old Guard and imperial forces largely contain remaining resistance. [[Fredrick]] shelters his sons, two cursed Hell Knights who escape with the party’s help.
 
 ## Additional Details
 

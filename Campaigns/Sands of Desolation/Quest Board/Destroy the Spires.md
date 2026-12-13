@@ -14,9 +14,9 @@ fc-date:
   day: 0
 pixel-banner-flag-color: blue
 fc-category: Quests
-status: Active
+status: Completed
 reconstructionOriginalStatus: Active
-summary: One of three Shadowfell beacons destroyed; the northern spire is next. Disable at least two using paired Light Bombs to disrupt convergence.
+summary: 'Completed in Session 78: two of the three Shadowfell beacons destroyed, meeting Chalar-Nali’s requirement. One remains standing and two Light Bombs remain available; severance is unverified.'
 tags: []
 questGiver: '[[Chalar-Nali]]'
 assigned: '[[Rest in Embers]]'
@@ -26,6 +26,8 @@ people:
 - '[[Damien Castellanos]]'
 - '[[Jonks]]'
 - '[[Waffles]]'
+- '[[Frell]]'
+- '[[Slick]]'
 places:
 - '[[Ember''s Rest]]'
 - '[[Shadowfell (Astodan)]]'
@@ -70,8 +72,8 @@ party: Shadowfell
 - [x] Obtain a map and directions
 - [x] Reach the first beacon
 - [x] Disable the first beacon
-- [ ] Reach and disable the second beacon
-- [ ] Assess the effect on convergence; consider the third if necessary
+- [x] Reach and disable the second beacon
+- The effect on convergence and any optional third-spire assault belong to [[Sever the Planar Connection]], not the completed minimum requirement.
 
 #### Developments
 
@@ -79,7 +81,11 @@ party: Shadowfell
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Here comes Trouble, and make it Double|Here comes Trouble, and make it Double]] (Session 72):** The party approaches the first spire and observes two Nightwalker guardians.
 - **[[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]] (Session 75):** Damien and Thornwick activate two Light Bombs together. The first spire is destroyed; four bombs remain, assuming no further losses. Waffles and Thornwick regain partial mobility.
-- **[[Campaigns/Sands of Desolation/Session Journal/Session 80|Session 76]] (Session 76):** The party selects the northern spire and ends approximately half a day away. The group reiterates that disabling two spires is required to obtain a secret castle route.
+- **[[Campaigns/Sands of Desolation/Session Journal/Skull and Bones|Skull and Bones]] (Session 76):** The party selects the northern spire and ends approximately half a day away. The group reiterates that disabling two spires is required to obtain a secret castle route.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/A Change of Feathers|A Change of Feathers]] (Session 77):** Frell and Slick agree to assist with the northern spire and offer information about a secret city entrance after its destruction.
+- **[[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]] (Session 78):** Thornwick deploys two Light Bombs; the northern spire is destroyed. The required two beacons are disabled. The shared body is destroyed in the blast. Completed. The promised route is not yet disclosed in the journal.
+- **Supplemental confirmation (December 13, 2026):** Two spires destroyed in total; the third remains standing. Two Light Bombs remain available, with individual custody unknown. Their possible future use against the third spire or the Fox’s lair is not an adopted objective.
 
 #### Rewards
 
@@ -171,5 +177,5 @@ for (const [heading, values] of categories) {
 
 #### Additional Details
 
-See [[Light Bomb]] for recorded magical properties, simultaneous paired use, and the warning concerning active Fox taint. Each spire is reportedly guarded by one or two [[Nightwalker|Nightwalkers]]. The party has destroyed one spire and selected the northern target. The original one-minute countdown recorded in Session 67 was explicitly revised at the table to **three rounds** in Session 75. The earlier instruction remains historical evidence.
+See [[Light Bomb]] for recorded magical properties, simultaneous paired use, and the warning concerning active Fox taint. Each spire is reportedly guarded by one or two [[Nightwalker|Nightwalkers]]. Two of the three beacons have been destroyed; the assigned minimum is fulfilled. The original one-minute countdown recorded in Session 67 was explicitly revised at the table to **three rounds** in Session 75. The earlier instruction remains historical evidence.
 

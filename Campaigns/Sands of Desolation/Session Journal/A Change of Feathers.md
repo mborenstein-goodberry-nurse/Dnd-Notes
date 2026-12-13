@@ -72,7 +72,7 @@ party: Shadowfell
 > > - The party discovers an enormous mushroom and decides to investigate before attacking the northern spire. The next session's recap confirms level 17.
 >
 > > [!footer]
-> > **Previous Session:** [[Campaigns/Sands of Desolation/Session Journal/Session 80|Session 76]]
+> > **Previous Session:** [[Campaigns/Sands of Desolation/Session Journal/Skull and Bones|Skull and Bones]]
 
 ## Log
 
@@ -97,6 +97,6 @@ By the following session's opening recap, the party has advanced to **Level 17**
 
 ## ✧ Questions & Mysteries
 
-- What faction or kingdom does the crest represent, and what does Jonks's former master know about it?
+- [[The Mysterious Crest in the Shadowfell]] — What faction or kingdom does the crest represent, and what does Jonks's former master know about it?
 - [[The Raven Queen's Imprisonment]] — What does Jonks's new devotion and transformation signify for his connection to the Raven Queen?
 - [[The Fox's Rise to Power]] — Does any residual influence of the Fox remain after Jonks's transformation, or was it entirely removed?

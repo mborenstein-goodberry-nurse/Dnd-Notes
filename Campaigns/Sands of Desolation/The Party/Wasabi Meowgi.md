@@ -9,7 +9,7 @@ status: Active
 aliases:
 - Wisabi Meowbi
 tags: []
-statusAsOf: '[[Session 83|Old Friends, New Allies]]'
+statusAsOf: '[[Old Friends, New Allies|Old Friends, New Allies]]'
 player: Daniel
 race: '[[Tabaxi]]'
 class: '[[Monk]]'
@@ -61,7 +61,7 @@ startingLevel: 16
 
 ## Description
 
-A bald [[Tabaxi]] monk, played by Daniel. Mason confirms the race, class and existing profile spelling; subclass remains unknown. Level 16 is carried from the Material Plane party checkpoint, not an independently inspected sheet.
+A bald [[Tabaxi]] monk, played by Daniel. Mason confirms the race, class and existing profile spelling; [[Way of Shadow]] is explicitly confirmed during the Shadow Arts discussion in [[Old Friends, New Allies|Old Friends, New Allies]] (Session 79). Level 16 is carried from the Material Plane party checkpoint, not an independently inspected sheet.
 
 ## Background & History
 
@@ -301,7 +301,7 @@ if (mysteries.length) {
 
 - **[[Telephone with Emily (Missed Session)]] (Session 71):** Introduced after Jimminey’s banishment. Attacks a [[Manticore]] outside the castle; several adventurers join him in smoking an unspecified substance. No backstory or subclass feature established.
 
-- **[[Session 83|Old Friends, New Allies]] (Session 79):** Befriends the cursed Hell Knight brothers and helps conceal them with [[Pass Without Trace]]. Communicates in Abyssal through monk ability; Way of Shadow subclass confirmed. Buys 12 arcane smokes and one tonic for **175 gp** with party assistance. Repeated use causes temporary exhaustion and wild effects; lasting mechanics unknown.
+- **[[Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Befriends the cursed Hell Knight brothers and helps conceal them with [[Pass Without Trace]]. Communicates in Abyssal through monk ability; Way of Shadow subclass confirmed. Buys 12 arcane smokes and one tonic for **175 gp** with party assistance. Repeated use causes temporary exhaustion and wild effects; lasting mechanics unknown.
 
 ## Additional Details
 

@@ -14,7 +14,7 @@ fc-date:
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
-summary: Oppose the spreading undead; Griffin Empire support is secured and the Necropolis is the next agreed objective.
+summary: Oppose the spreading undead; imperial and Dwarven Forge assistance is reported, and the party is traveling toward the Necropolis.
 tags: []
 questGiver: []
 assigned: '[[The Gay Clicker]]'
@@ -73,6 +73,8 @@ Narci assigns the Material Plane group to oppose the undead in the Gilded Lands 
 - **[[Collin Fucks Me In-Game]]:** The Material Plane adventurers reclaim Weary’s Keep and the immediate necrotic corruption recedes. This local victory contributes to opposing the undead, but does not establish that the wider threat has ended. See [[Reclaim Weary's Keep]].
 
 - **[[What Goes Up, Must Come Down]]–[[Telephone with Emily (Missed Session)]] (Sessions 70–71):** Queen Isabel promises imperial support; the liberation is completed. Isabel reports the dead spilling from the Necropolis and the party agrees to address it first. See [[Defeat the Necropolis]]. Wider undead threat remains active.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Queen Isabel confirms that imperial forces and the Dwarven Forge have helped contain the undead, but the Gilded Lands remain overwhelmed. The party prioritizes [[Defeat the Necropolis]] and reaches Sparrow. The wider objective remains active.
 
 #### Rewards
 

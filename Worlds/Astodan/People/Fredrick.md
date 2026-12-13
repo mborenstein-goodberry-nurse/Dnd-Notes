@@ -6,7 +6,7 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Alive
-statusAsOf: '[[Session 83|Old Friends, New Allies]]'
+statusAsOf: '[[Old Friends, New Allies|Old Friends, New Allies]]'
 attitude: Helpful
 location: '[[Griffin Home]]'
 home: null
@@ -291,6 +291,6 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Session 83|Old Friends, New Allies]]:** Introduces his sons to the group and assists their escape.
+- **[[Old Friends, New Allies|Old Friends, New Allies]]:** Introduces his sons to the group and assists their escape.
 
 ## Additional Details

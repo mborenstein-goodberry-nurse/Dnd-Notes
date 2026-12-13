@@ -12,11 +12,11 @@ Collect sanitized source dialogue now; integrate only when the historical knowle
 | [[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again\|Zach Dies Again]] (2025-10-10; legacy 52) | Dallas McCreedy | When this session is reconstructed | Resolved by Wiley: Dallas is a historical name error for Giles McCreedy; Giles took custody of the contract. Duplicate NPC absent in the actual Batch 14 Final export. |
 | [[Campaigns/Sands of Desolation/Session Journal/The Gay Clicker\|The Gay Clicker]] (2026-01-16; legacy 63) | Godric Griffith | When this session is reconstructed | Review original journal; later lore deferred |
 | [[Campaigns/Sands of Desolation/Session Journal/Hit the Ground Running\|Hit the Ground Running]] (2026-04-03; legacy 74) | Gork | When this session is reconstructed | Session 68 reviewed; body condition/location integrated; soul still unresolved |
-| [[Campaigns/Sands of Desolation/Session Journal/Halloween One-Shot\|Halloween One-Shot]] and [[Campaigns/Sands of Desolation/Session Journal/Session 84\|Session 84]] | Skeletor | When these records are evaluated | Verify chronology and canon before integrating |
+| [[Campaigns/Sands of Desolation/Session Journal/Halloween One-Shot\|Halloween One-Shot]] and [[All's Well That Ends Well\|Session 84]] | Skeletor | When these records are evaluated | Verify chronology and canon before integrating |
 
 | [[Emily's Discord Hints 2024.txt\|Emily's Discord Hints 2024]] | Source collection; contents not yet classified | Undetermined; assess against relevant session | Deferred — unreviewed for lore integration |
 | [[Emily's Hints 2026 Q2.txt\|Emily's Hints 2026 Q2]] | Dated source collection; May 8 notes corroborate S71 journal | May 8, 2026 / S71 for lines 18–118; other entries individually | May 8 portion reviewed in B21; other dated entries remain deferred |
-| [[Emily's Hints 2026 Q3\|Emily's Hints 2026 Q3]] | Source collection; contents not yet classified | Undetermined; assess against relevant session | Deferred — unreviewed for lore integration |
+| [[Emily's Hints 2026 Q3\|Emily's Hints 2026 Q3]] | Dated source collection; July 9 and July 17 notes | S76 and S77 respectively; later entries individually | July entries reviewed in B22–23; August 15 private mini-session queued for chronological review, not imported into S78 |
 | [[Emily's Trio Flashback 2026 Sep to Nov.txt\|Emily's Trio Flashback 2026 Sep to Nov]] | Source collection; contents not yet classified | Undetermined; assess against relevant session | Deferred — unreviewed for lore integration |
 | [[Emily's VM 5.12.2026 (transcribed on 03-Dec-2026 18-12-43).txt\|Emily's VM 5.12.2026 (transcribed on 03-Dec-2026 18-12-43)]] and [[Emily's VM 5.12.2026 (transcribed on 03-Dec-2026 18-12-43).srt\|timestamped SRT]] | Voice message; TXT and SRT are paired formats of one source | Session 71 / May 8, 2026 (message May 12) | Integrated in B21; liberation, Phoebe’s actions and BearCrest’s death corroborated; queen briefing supplied separately by Ben |
 
@@ -284,10 +284,13 @@ Initial retrospective register, seeded from documented reconstruction review rec
 | B20 / S67 | What is the Light Bomb countdown? | S74 / B22 | Three rounds, explicitly revised from one minute | A36 00:27:32–00:30:30; [[Reconstruction/Sands of Desolation/Batch Records/Batch 22 - Reconstruction Record#Source 04|SOD_Phase3_Batch22_Session74_Revised_Review]] |
 | B21 / S70 rescue | How is Queen Isabel related to Godric Griffith? | B22 Wiley clarification | Great-great-granddaughter; intermediate generations unnamed | Wiley direct answer, recorded in [[Reconstruction/Sands of Desolation/Batch Records/Batch 22 - Reconstruction Record#Source 06|SOD_Phase3_Batch22_Worldbuilding_Pass1_Review]] |
 | B21 / S70 rescue | Was Unearthed Arcana intended to mean Arcana Unleashed? | B22 Wiley clarification | Yes; historical party and painting reference, not unrelated rules terminology | Wiley direct answer, recorded in [[Reconstruction/Sands of Desolation/Batch Records/Batch 22 - Reconstruction Record#Source 06|SOD_Phase3_Batch22_Worldbuilding_Pass1_Review]] |
+| B20 / S67–78 spire objective; B23 supplemental follow-up | How many of the three identified beacons have been destroyed? | B23 owner confirmation | Two; third standing; assigned minimum met | Mason supersedes his earlier tentative recollection, [[Reconstruction/Sands of Desolation/Batch Records/Batch 23 - Reconstruction Record#Deferred Evidence review — December 13, 2026|Batch 23 Deferred Evidence review]] |
+| B22 / S75–78 remaining Light Bomb inventory | Did the two nominally remaining Light Bombs survive? | B23 owner confirmation | Yes, two available; custodian unknown | Mason relays confirmation after checking; A40 555–559 documents expenditure, not custody; [[Reconstruction/Sands of Desolation/Batch Records/Batch 23 - Reconstruction Record#Deferred Evidence review — December 13, 2026|Batch 23 Deferred Evidence review]] |
+| B21 / Wasabi profile | What is Wasabi Meowgi's Monk subclass? | S79 / B23 | Way of Shadow | A41 TXT 227–233, explicit self-identification; [[Reconstruction/Sands of Desolation/Batch Records/Batch 23 - Reconstruction Record#Deferred Evidence review — December 13, 2026|Batch 23 Deferred Evidence review]] |
 
 Initial seed: eight individually tracked answers; three added in Batch 20 and eight in the initial Batch 21 review and four in the late Dalton clarification (twenty-three total). B21 additions include three historical evidence resolutions and five prior player-clarification answers; not a count of complete multi-part investigations or a resolution-rate denominator. Same-batch clarifications (Wasabi, Jimminey status, queen briefing), within-batch clone mechanics, and already registered treaty chronology are documented separately, not double-counted. Add new rows as questions resolve, preserving original context and knowledge boundaries.
 
-Batch 22 adds three distinct resolutions (26 total). The prior twenty-three entries and historical tally explanation remain intact.
+Batch 22 adds three distinct resolutions (26 total). The prior twenty-three entries and historical tally explanation remain intact. Batch 23 adds three distinct resolutions (29 total): two separately tracked spire/inventory confirmations, plus the B21 Wasabi subclass question. Custody remains open; no same-batch character corrections, theories or partial advances counted.
 
 ## Batch 22 chronology reconciliation — December 12, 2026
 
@@ -299,10 +302,10 @@ The June 12 and June 25, 2026 sessions were recovered from contemporaneous playe
 | 73 | — | 06-12-2026 | [[Campaigns/Sands of Desolation/Session Journal/Shadows of Discord|Shadows of Discord]] | Emily Q2 June 12; recovered |
 | 74 | — | 06-25-2026 | [[Campaigns/Sands of Desolation/Session Journal/Two Against the Night|Two Against the Night]] | Emily Q2 June 25 + A36 recap; approved |
 | 75 | 79 | 07-03-2026 | [[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]] | A36; approved |
-| 76 | 80 | 07-09-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 80|Session 80]] | A37–38; approved partial |
-| 77 | 81 | 07-17-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 81|Session 81]] | Missing recording; pending reconstruction |
+| 76 | 80 | 07-09-2026 | [[Campaigns/Sands of Desolation/Session Journal/Skull and Bones|Skull and Bones]] | A37–38; approved partial |
+| 77 | 81 | 07-17-2026 | [[Campaigns/Sands of Desolation/Session Journal/A Change of Feathers|A Change of Feathers]] | Missing recording; pending reconstruction |
 | 78 | 82 | 07-24-2026 | [[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]] | A39–40 |
-| 79 | 83 | 07-31-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 83|Session 83]] | A41 |
+| 79 | 83 | 07-31-2026 | [[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]] | A41 |
 | 80 | 84 | 08-14-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 84|Session 84]] | A42 |
 | 81 | 85 | 08-21-2026 | [[Campaigns/Sands of Desolation/Session Journal/Penny in the Air....|Penny in the Air...]] | A43 |
 | 82 | 86 | 08-28-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 86|Session 86]] | A44 |
@@ -331,3 +334,45 @@ Reviewed through normalized Session 76. The earlier Batch 22 review used provisi
 ## Batch 23 — Phantom Blades follow-up (December 13, 2026)
 
 - **Damien Castellanos / Phantom Blades — Await Evidence:** Mason recalls affiliation being mentioned but does not recall whether confirmed. Session 14 (Blueberry Weary) records the dark-haired shared body's red-stained guild emblem and familiarity with Graves; controller and actual membership uncertain. Damien's profile records suspected membership, status Unknown. Review relevant later evidence; no resolution increment.
+
+## Deferred Evidence review — December 13, 2026
+
+Checkpoint: normalized S79, July 31, 2026. Baseline: Batch 23 Spot Check plus approved Quests and Mysteries Review and Fix overlays. Reopened the Deferred Evidence Ledger, approved journals and item/profile records; targeted searches of the original A39–41 TXT recordings and opening A42 recap (first 11 physical lines); checked the July 17 portion of Emily's Hints 2026 Q3 and the August 15 entry date only for this review. TXT line references count physical lines including blanks. No subsequent narrative incorporated. Count opportunities per question, not simply party presence. Preserve every prior disposition not explicitly superseded.
+
+### Carryover review
+
+| Origin / question | Count / disposition | Evidence and decision |
+|---|---|---|
+| B16 axe mechanics/location; B17–18 Veldrin deity/domain | Prior partial resolutions / nonblocking | No new identified item evidence; previous four counted Dalton answers unchanged. |
+| B17 A16 Fox soul-separation addressee | Owner extension remains | A40 559 and following private awakening scenes are a distinct event; no evidence identifies the A16 addressee. Arc not established as concluded. Revisit as relevant, no spoiler outreach. |
+| B18 Goose subclass/acceptance; cursed skull custody | 1/2 each, unchanged | No identifiable discussion in S77–79 or opening A42 recap; Material Plane return alone is insufficient. |
+| B18 concealed surges, additional resurrection consequence, BearCrest profile gaps | Low Priority, unchanged | No new disclosed evidence. |
+| B19 Caspian race/subclass and earlier attendance | Low Priority, unchanged | No new clear mechanical identification; no River outreach. |
+| B19 Beaconer Plant activation/custody | 1/2 unchanged | No item-specific discussion; do not confuse ordinary planting/bomb placement. |
+| B19 Shadowfell time behavior | Prior qualified partial answer / Low Priority | No general conversion established. |
+| B19 Thornwick pact/efreeti | Prior 2/2; optional Dalton clarification | No new identified patron name or original terms. Distinct from later boon challenge below. |
+| B19 Ozzy orb | 1/2 unchanged | Hellfire Orb A40 335 is an enemy ability, not Ozzy's artifact. Necroegg not assumed to be same artifact. |
+| B19 Raven Queen marks on Jonks/JJ | Campaign Mystery, unchanged | Q3 July 17 and A39 5 show renewed raven influence and physical transformation; A40 557 Raven Queen blink mention does not explain original marks, JJ's fate or mechanics. |
+| B19 dragon whistle / five scrolls | 1/2 unchanged | No identifiable new item-specific evidence. Transcript references to scrolling do not establish scroll custody. |
+| B20 shadow weapon distribution/properties | 0/2 unchanged | No identified new allocation or properties. |
+| B20 infernal contract wording/penalty/Insight; Capitolium spelling | 1/2; 0/2 unchanged | Hell Knight brothers' condition does not establish the earlier contract's exact wording or spellings. |
+| B21 Wasabi subclass | Resolved | A41 227–233: explicit “I am a Shadow Monk”; 2014 rules explicitly discussed. Metadata already correct; stale description corrected in this patch. |
+| B21 duplicate Weary essence; Broken-Heart Locket; Garth promotion; Veldrin bow | 0/2 each unchanged | No identifiable relevant new evidence. STR/INT swap distinct from prior duplicate essence. |
+| B21 queen's sources | 1/2 | S79 renewed briefing about undead activity is a meaningful opportunity; no source identity or method established. Do not treat her report as source identification. |
+| B22 Necroegg identity/properties and custody | 1/2 | A39 9 asks about mysterious egg; A40 551 mentions egg as precious cargo in evacuation involving Ozzy. Pronoun unclear; owner does not recall holder. Supports continued presence, not identity, powers, custody or fate after blast. |
+| B22 remaining Light Bomb survival/custody | Survival resolved; individual custody 1/2 | A40 555–559 two bombs detonated; Mason later confirms two remain, superseding tentative three-spire recollection. No individual holder established. |
+| B22 genie challenge outcome | 1/2 | A39 11 confirms Thornwick's second wing still impaired before northern assault; does not establish original challenge completion or reward. No new genie terms disclosed. |
+| B22 demilich phylactery | Ask Now / optional, unchanged | No new identifiable awarded phylactery in A39–41. Earlier Emily question drafted, reply/sending unverified. No repeat outreach required. |
+| B23 Damien / Phantom Blades | 0/2, newly deferred | Owner remembers association, not confirmed membership. Suspected remains; no backdating future revelations. |
+
+### New questions and dispositions
+
+- Await Evidence (0/2; next two meaningful opportunities): Frell/Krell spelling (Emily explicitly corrects to Frell July 17; A39 1 and A40 97, 481, 557 render Krell; working name retained); Slick spelling if meaningful (A39 1 corroborates shield guardian, not official spelling); Jonks transformation mechanics if actually disclosed; Qhira race and homebrew Gunblade details if supplied; Phoebe genasi subtype; Weary STR/INT numerical before/after values (prior Level 17 sheet not available to inspect in this review; do not infer historical scores from a later sheet); horse companion levels/arcane ram details if consequential; Potion of Polychromide source/full rules (2014 baseline; A41 181 renders polychromide, 203 renders polychromy; owner explicitly confirms Polychromide; no substitute rules imported).
+- Campaign Mysteries: crest, ADS separation, Jodie, ongoing surveillance, Qhira pursuer, Necropolis coordination, spires, Fox and Raven Queen. No clock or spoiler outreach. Mason estimates 90% certainty that the golden eye was Gideon's; retain as strongly suspected, not confirmed. Keep distinct from later observers. Golden Eye and scrying note clarification incorporated at Batch 23 closeout; existing player theory updated. Xerac/Wastes alignment owner-confirmed, conquest motive working theory; already incorporated in mystery review.
+- Low Priority: exact S77 attendance and corpse creature identification unless later consequential; incidental merchant spelling/loot allocation and combat mechanics. The Quicky Licky's origin stays journal-level; no new permanent mystery. Ordinary questions answered within B23 (Jodie identification, quest completion, Phoebe race correction, Isabelle retirement, Qhira history, party level distinction) are preserved in the record, not added to the retrospective register.
+- Dated evidence: Q3 July 17 explicitly records Frell spelling correction, crest and Jonks transformation; A39 opening corroborates. August 15 private Arthur mini-session is queued for the next chronology review; do not import its narrative into S78–79, or assign a main-session number before classification. Later Q3/flashback entries remain deferred. No full future transcript review.
+- Ask Now: no new mandatory questions. Earlier optional Emily phylactery and Dalton pact/name clarifications remain nonblocking, with no presumed answers. Ben's unresolved Falatir race/subclasses remain optional. No River outreach; no repeat requests or DM spoilers.
+
+### Register and handoff
+
+29 counted resolutions (26 prior + 3): two destroyed beacons confirmed; two remaining Light Bombs survive; Wasabi Way of Shadow. No count for unknown individual custody, same-batch answers or theories. The two spire/inventory entries are distinct questions; neither resolves planar convergence. No quest or mystery status changes in this evidence pass. Fix the stale Wasabi description only; preserve all other profile text and approved journal formatting. The ledger's earlier sections and original questions remain intact. Integration and final static audit completed in the Batch 23 closeout overlay; approved journal filename/link reconciliation and Golden Eye clarification included. Import and Git synchronization unverified. Evidence windows unchanged during closeout.

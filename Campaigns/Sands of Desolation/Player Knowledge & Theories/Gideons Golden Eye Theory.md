@@ -57,6 +57,8 @@ The golden eye trailing the party through the [[Worlds/Astodan/Places/Tower of I
 - **Session 5 (B08, high confidence):** Diane sees the eye; it retreats near the chamber where Gideon is encountered. The retrospective 2026-11-08 player review places B08 in Session 5, though no independent recording date establishes the boundary.
 - **Player retrospective (2026-11-06):** proposed the Gideon connection as a strong but unconfirmed hunch.
 
+- **Player retrospective (2026-12-13):** Mason estimates 90% certainty that the eye was Gideon’s; no new independent in-world corroboration. Status remains Unconfirmed. Do not attribute subsequent surveillance to Gideon on this basis.
+
 ## Related Entities
 
 ```dataviewjs

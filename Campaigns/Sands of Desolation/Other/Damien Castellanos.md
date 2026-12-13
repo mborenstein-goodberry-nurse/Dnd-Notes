@@ -376,7 +376,7 @@ Damien’s broader individual goals and affiliations remain incompletely establi
 
 - **[[Here comes Trouble, and make it Double]] (Session 72):** Removes parasites, assists injured companions and constructs Waffles’s leg braces.
 - **[[Back from the Break!]] (Session 75):** Helps Thornwick plant and activate paired Light Bombs at the first spire.
-- **[[Session 80|Session 76]] (July 9, 2026):** Uses Reap on a defeated demilich identified as an iteration of Xerac; gains **Avoidance** (no damage on a successful saving throw for half damage; half damage on failure). A phylactery award is unconfirmed.
+- **[[Skull and Bones|Skull and Bones]] (July 9, 2026):** Uses Reap on a defeated demilich identified as an iteration of Xerac; gains **Avoidance** (no damage on a successful saving throw for half damage; half damage on failure). A phylactery award is unconfirmed.
 
 - **[[Quicky Licky Thornwicky]] (Session 78):** The shared body is destroyed during the northern spire assault.
 

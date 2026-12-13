@@ -84,6 +84,7 @@ Combat began. The old journal records Gideon's formidable defenses, including an
 ## ✧ Questions & Mysteries
 
 - [[Campaigns/Sands of Desolation/Mysteries/The Golden Eye of Icarus|What was the moving golden eye visible only to Diane?]]
+- [[Who Is Scrying on the Party]] — Could the golden eye be connected to the recurring surveillance, or is it a separate observer?
 - [[Campaigns/Sands of Desolation/Mysteries/The Hemisphere of Gideon|What is the hemisphere in Gideon's chest, and is it the relic Queen Isabel sought?]]
 - Who placed or sentenced the captive [[The Wanderer's Guide to the Multiverse/Bestiary/Radiant Idol|Radiant Idols]], and what authority does **the Judge** exercise?
 - Why does the tower prevent the party from leaving until it proceeds toward the central chamber?

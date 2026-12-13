@@ -14,7 +14,7 @@ fc-date:
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
-summary: Stop the merger of the Shadowfell and Material Plane; one of the three beacons has been destroyed, but severance is not established.
+summary: Stop the merger of the Shadowfell and Material Plane. Two of three beacons have been destroyed; the supporting mission is complete, but severance is not established.
 tags: []
 questGiver: '[[Narci]]'
 assigned: '[[The Gay Clicker]]'
@@ -25,6 +25,8 @@ people:
 - '[[Frail Grim]]'
 - '[[The Fox]]'
 - '[[Chalar-Nali]]'
+- '[[Frell]]'
+- '[[Slick]]'
 places:
 - '[[Shadowfell (Astodan)]]'
 - '[[City of Brass (Shadowfell)]]'
@@ -69,7 +71,7 @@ party: Shadowfell
 - [x] Identify the Fox’s refuge
 - [x] Find a possible route into the city
 - [x] Obtain a proposed means of disrupting the convergence
-- [ ] Carry out [[Destroy the Spires]]
+- [x] Carry out [[Destroy the Spires]]
 - [ ] Determine whether the planar connection persists
 - [ ] Sever the connection
 
@@ -83,7 +85,10 @@ party: Shadowfell
 - **[[Rest in Embers]] (Session 67):** Chalar-Nali describes the three beacons and supplies a plan. The expedition departs toward them; no effect on the connection has yet been observed.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]] (Session 75):** The first spire falls. Two victims of the Fox regain partial mobility, but no global change in convergence is established. The Fox claims an unnamed lich above the Shadowfell directs the merger.
-- **[[Campaigns/Sands of Desolation/Session Journal/Session 80|Session 76]] (Session 76):** The party travels toward the northern spire; the supporting mission is still active.
+- **[[Campaigns/Sands of Desolation/Session Journal/Skull and Bones|Skull and Bones]] (Session 76):** The party travels toward the northern spire; the supporting mission is still active.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/A Change of Feathers|A Change of Feathers]]–[[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]] (Sessions 77–78):** Frell and Slick offer help and a secret entry route. The northern beacon falls, fulfilling [[Destroy the Spires]]. No global change in convergence is established. The route has not yet been disclosed.
+- **Supplemental clarification (December 13, 2026):** The third beacon remains and two Light Bombs are available. Destroying the remaining beacon or attempting to destroy the Fox’s lair are possible courses of action, not committed plans or proven means of severance.
 
 #### Rewards
 

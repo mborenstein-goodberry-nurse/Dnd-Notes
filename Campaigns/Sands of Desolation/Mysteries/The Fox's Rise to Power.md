@@ -4,7 +4,7 @@ date: 12-08-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: How did the Fox take power, who helped it, and what are the limits and purposes of its soul manipulation, bargains and role in convergence? It claims to seek entertainment across both realms.
+summary: How did the Fox take power, who helped it, and what are the limits and purposes of its soul manipulation, bargains and role in convergence? It claims to seek entertainment across both realms. Can its influence be removed, as Jonks’s change suggests?
 people:
 - '[[The Fox]]'
 - '[[Narci]]'
@@ -13,6 +13,8 @@ people:
 - '[[Frail Grim]]'
 - '[[Chalar-Nali]]'
 - '[[Waffles]]'
+- '[[Jonks]]'
+- '[[Frell]]'
 organizations: []
 places:
 - '[[Shadowfell (Astodan)]]'
@@ -20,7 +22,7 @@ places:
 - '[[Castle Ravenbrook]]'
 - '[[Ember''s Rest]]'
 firstSeen: '[[Lore Galore]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Session 80|Session 76]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/A Change of Feathers|A Change of Feathers]]'
 tags: []
 ---
 # The Fox's Rise to Power
@@ -55,7 +57,9 @@ tags: []
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]] (Session 75):** The first spire’s destruction partially reverses two injuries. The Fox later consumes and rearranges Jonks’ hand, claims an unnamed lich above the Shadowfell directs the merger, and says it wants to enjoy both realms without travelling between them. These are its stated motives and testimony, not proof of its entire agenda or the lich’s identity.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Session 80|Session 76]] (Session 76):** A demilich identified at the table as an iteration of Xerac speaks favorably of Skeletor and says he has retreated. A banner is identified as belonging to the Cult of Bones, not the Fox’s army. Neither establishes an alliance. See [[Campaigns/Sands of Desolation/Mysteries/Xerac's Iterations|Xerac's Iterations]] for the separate identity question.
+- **[[Campaigns/Sands of Desolation/Session Journal/Skull and Bones|Skull and Bones]] (Session 76):** A demilich identified at the table as an iteration of Xerac speaks favorably of Skeletor and says he has retreated. A banner is identified as belonging to the Cult of Bones, not the Fox’s army. Neither establishes an alliance. See [[Campaigns/Sands of Desolation/Mysteries/Xerac's Iterations|Xerac's Iterations]] for the separate identity question.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/A Change of Feathers|A Change of Feathers]] (Session 77):** Frell marks Jonks; his fox-like features disappear and raven-like ones emerge. The next recap identifies Jonks as devoted to the Raven Queen. Mason tentatively recalls the Fox’s influence disappearing when the Raven Queen’s influence began. Neither the magical mechanism, any residual connection nor a universal method of removing Fox influence is established.
 
 ## Discoveries
 

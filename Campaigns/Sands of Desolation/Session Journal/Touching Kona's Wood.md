@@ -145,7 +145,7 @@ The location of [[Worlds/Astodan/Places/Weary's Keep|Weary's Keep]], the land pr
 
 - What produced the fey-like afterimage and the pink resin? Why does the resin carry an elevated casting of Message, and what can it communicate?
 - What are the metallic floating platforms seen near the Necrotic Spire?
-- What was watching the party, and why did its presence seem to vanish upon entering Sun Home?
+- [[Who Is Scrying on the Party]] — What was watching the party, and why did its presence seem to vanish upon entering Sun Home?
 - What is the full nature of [[Worlds/Astodan/Places/Waveland|Waveland]]'s charter and political relationship with House Greymont?
 - How did the party learn [[Worlds/Astodan/People/Joseph Caldwell|Joseph Caldwell]]'s surname and [[Worlds/Astodan/People/Auriel Tabbris|Auriel Tabbris]]'s identity? Is there a connection between Joseph, Auriel and the pendant discussed in the previous session?
 - Why did Lunitari want Joseph to attend the meeting in [[Worlds/Astodan/Places/Helm|Helm]]?

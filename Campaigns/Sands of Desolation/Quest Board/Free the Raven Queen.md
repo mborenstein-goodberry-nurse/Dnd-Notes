@@ -10,8 +10,7 @@ fc-calendar: Sands of Desolation
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
-summary: Assist Frail Grim in releasing the Raven Queen, reportedly imprisoned within the Shadowfell; exact location and binding
-  remain unknown.
+summary: Jonks seeks to assist Frail Grim in securing the Raven Queen’s release; his renewed devotion and raven transformation are established, but her location and binding remain unknown.
 tags: []
 questGiver: '[[Frail Grim]]'
 assigned: '[[Castlevania]]'
@@ -22,6 +21,7 @@ people:
 - '[[Jonks Jr]]'
 - '[[The Fox]]'
 - '[[Chalar-Nali]]'
+- '[[Frell]]'
 places:
 - '[[Shadowfell (Astodan)]]'
 - '[[Castle Ravenbrook]]'
@@ -76,6 +76,8 @@ Frail Grim seeks allies to break the Raven Queen’s chains and marks Jonks to e
 
 
 - **[[Rest in Embers]] (Session 67):** [[Chalar-Nali]] reports that the Queen is still imprisoned within the Shadowfell. She does not identify the location or a means of breaking the binding.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/A Change of Feathers|A Change of Feathers]] (Session 77):** Frell marks Jonks, whose fox-like features disappear and are replaced by raven-like ones. The next recap confirms his devotion to the Raven Queen. Her actual release or a method of breaking her binding is not established.
 
 #### Rewards
 

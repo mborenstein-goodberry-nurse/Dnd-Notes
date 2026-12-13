@@ -15,7 +15,7 @@ subclass:
 level: 16
 startingLevel: 9
 status: Active
-statusAsOf: '[[Session 83|Old Friends, New Allies]]'
+statusAsOf: '[[Old Friends, New Allies|Old Friends, New Allies]]'
 home: '[[Helm]]'
 location: '[[Sparrow]]'
 affiliations: []
@@ -459,7 +459,7 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 
 - **[[Telephone with Emily (Missed Session)]] (Session 71):** Accompanies Isabelle and Weary by narrative arrangement during the queen’s briefing; no individual actions established.
 
-- **[[Session 83|Old Friends, New Allies]] (Session 79):** Helps the two Hell Knight brothers escape the capital. Returns to Sparrow, reunites with Qhira and buys supplies and cart upgrades. Trades her velvet cloak and silver dagger previously used against Joseph Caldwell for two sets of studded leather horse armor.
+- **[[Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Helps the two Hell Knight brothers escape the capital. Returns to Sparrow, reunites with Qhira and buys supplies and cart upgrades. Trades her velvet cloak and silver dagger previously used against Joseph Caldwell for two sets of studded leather horse armor.
 
 ## Additional Details
 

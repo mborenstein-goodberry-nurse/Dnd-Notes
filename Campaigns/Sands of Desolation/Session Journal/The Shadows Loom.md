@@ -156,6 +156,7 @@ The recording ends during the battle. The contemporary journal records that the 
 - [[Where Is Thornwick's Son]] — Is the presence Thornwick senses within the distant city's keep truly his son, and what is his condition?
 - [[Waffles' Affliction]] — What is the source of the similar magical auras around Wynn and Waffles, and how does Thornwick's dark aura relate, if at all?
 - [[Who Is Pursuing Jonks]] — Who was Jonks's second master, and is that necromancer the same person pursuing him?
+- [[Who Is Scrying on the Party]] — What was watching Ozzy and Thornwick in the forest, and is it related to other surveillance?
 - What is the nature of the large dull gem recovered from the abandoned cart?
 - Who was the fallen traveler's king, and why had the castle become unsafe?
 - What are the consequences and terms of Thornwick's pact with the efreeti?

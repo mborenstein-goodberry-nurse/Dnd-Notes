@@ -6,7 +6,7 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Alive
-statusAsOf: '[[Session 83|Old Friends, New Allies]]'
+statusAsOf: '[[Old Friends, New Allies|Old Friends, New Allies]]'
 attitude: Friendly
 location: null
 home: null
@@ -290,6 +290,6 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Session 83|Old Friends, New Allies]]:** The group helps him and his brother escape Griffin Home using magical camouflage and teleportation.
+- **[[Old Friends, New Allies|Old Friends, New Allies]]:** The group helps him and his brother escape Griffin Home using magical camouflage and teleportation.
 
 ## Additional Details

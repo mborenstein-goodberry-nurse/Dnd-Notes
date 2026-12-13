@@ -12,8 +12,8 @@ people:
 - '[[Worlds/Astodan/People/The Fox|The Fox]]'
 organizations: []
 places: []
-firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Session 80|Session 76]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Session 80|Session 76]]'
+firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Skull and Bones|Skull and Bones]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Skull and Bones|Skull and Bones]]'
 tags: []
 ---
 # Xerac's Iterations
@@ -32,7 +32,7 @@ tags: []
 ## What We Know
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]] (Session 75):** The Fox claims an unnamed lich above the Shadowfell directs the merger. This is context, not identification of Xerac.
-- **[[Campaigns/Sands of Desolation/Session Journal/Session 80|Session 76]] (Session 76):** The party destroys a demilich identified at the table as an iteration of Xerac and discusses multiple copies. The skull speaks favorably of Skeletor and reports his retreat. Its destruction does not establish Xerac’s permanent death, the nature of the copies, the role of a phylactery, or the identity of the lich above. Mason tentatively corroborates the demilich identification; he arrived late.
+- **[[Campaigns/Sands of Desolation/Session Journal/Skull and Bones|Skull and Bones]] (Session 76):** The party destroys a demilich identified at the table as an iteration of Xerac and discusses multiple copies. The skull speaks favorably of Skeletor and reports his retreat. Its destruction does not establish Xerac’s permanent death, the nature of the copies, the role of a phylactery, or the identity of the lich above. Mason tentatively corroborates the demilich identification; he arrived late.
 
 ## Discoveries
 

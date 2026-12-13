@@ -371,11 +371,11 @@ if (mysteries.length) {
 
 - **[[Two Against the Night]] (Session 74):** Battles a Nightwalker with Soren. [[Jonks Jr|JJ]] dies (cause not securely established); Jonks acquires a mysterious sphere nicknamed [[Campaigns/Sands of Desolation/Other/Necroegg|Necroegg]]. Its properties and formal name are unknown.
 - **[[Back from the Break!]] (Session 75):** The Fox consumes a hand and returns it attached to the other arm; both hands remain on one arm. Ozzy retrieves the sphere for safekeeping; subsequent custody unverified. The Fox offers an opportunity to see JJ again, without an established agreement.
-- **[[Session 80|Session 76]] (July 9, 2026):** Both hands remain attached to one arm; the group discusses his increasingly fox-like appearance. No new mechanical effect is established.
+- **[[Skull and Bones|Skull and Bones]] (July 9, 2026):** Both hands remain attached to one arm; the group discusses his increasingly fox-like appearance. No new mechanical effect is established.
 
 - **[[Quicky Licky Thornwicky]] (Session 78):** Shadowfell party advancement to **Level 17** is confirmed in the opening recap (exact award timing unverified).
 
-- **[[Session 81|A Change of Feathers]] (Session 77):** Frell marks Jonks; the Fox-like features disappear, his hands are redistributed, a raven wing replaces the nub, and he develops a second raven-like head. The next recap describes full devotion to the [[Raven Queen]]. Mason tentatively recalls the Fox’s corruption ended when this influence began; residual connections and mechanical effects are unknown.
+- **[[A Change of Feathers|A Change of Feathers]] (Session 77):** Frell marks Jonks; the Fox-like features disappear, his hands are redistributed, a raven wing replaces the nub, and he develops a second raven-like head. The next recap describes full devotion to the [[Raven Queen]]. Mason tentatively recalls the Fox’s corruption ended when this influence began; residual connections and mechanical effects are unknown.
 - **[[Quicky Licky Thornwicky]] (Session 78):** Travels with the group; player absent. Evacuation is discussed during the spire assault.
 
 ## Additional Details

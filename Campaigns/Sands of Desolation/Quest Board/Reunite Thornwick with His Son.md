@@ -14,7 +14,7 @@ fc-date:
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
-summary: Reach Thornwick’s son, believed to be held in a Shadowfell castle, and reunite with him; the Fox claims he has been disfigured.
+summary: Reach Thornwick’s son and reunite with him. Two spires are destroyed, meeting the condition for a promised secret city entrance; the son’s whereabouts and condition remain unverified.
 tags: []
 questGiver: []
 assigned: null
@@ -22,6 +22,8 @@ people:
 - '[[Thornwick]]'
 - '[[Damien Castellanos]]'
 - '[[Chalar-Nali]]'
+- '[[Frell]]'
+- '[[Slick]]'
 places:
 - '[[Shadowfell (Astodan)]]'
 - '[[City of Brass (Shadowfell)]]'
@@ -79,7 +81,10 @@ Thornwick seeks a reunion with his son. Learning the son’s whereabouts and cir
 - **[[Rest in Embers]] (Session 67):** [[Chalar-Nali]] has not seen his son; her assistance may provide a route into the city. No new confirmed location or reunion.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]] (Session 75):** The Fox claims the son wants to see Thornwick, has lost his mouth and legs, and has changed since the earlier Wish. Thornwick vows to erase the Fox from every plane. The claims are unverified; no reunion occurs.
-- **[[Campaigns/Sands of Desolation/Session Journal/Session 80|Session 76]] (Session 76):** The party reiterates that destroying two spires is necessary to obtain a secret route into the castle where they believe the son is held. The speaker who promised the route is unclear.
+- **[[Campaigns/Sands of Desolation/Session Journal/Skull and Bones|Skull and Bones]] (Session 76):** The party reiterates that destroying two spires is necessary to obtain a secret route into the castle where they believe the son is held. The speaker who promised the route is unclear.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/A Change of Feathers|A Change of Feathers]] (Session 77):** Frell and Slick offer help destroying the northern spire and information about a secret entrance afterward.
+- **[[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]] (Session 78):** The second spire is destroyed, satisfying the condition. Thornwick asks the party to save his son if he dies. The entrance itself is not yet revealed, and no reunion occurs.
 
 #### Rewards
 

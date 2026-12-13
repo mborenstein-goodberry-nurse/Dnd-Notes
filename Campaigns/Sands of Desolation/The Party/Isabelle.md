@@ -15,7 +15,7 @@ subclass:
 level: 16
 startingLevel: 11
 status: Retired
-statusAsOf: '[[Session 83|Old Friends, New Allies]]'
+statusAsOf: '[[Old Friends, New Allies|Old Friends, New Allies]]'
 home: null
 location: '[[Sirvanna|Sirvana]]'
 affiliations:
@@ -402,7 +402,7 @@ if (mysteries.length) {
 
 - **[[Telephone with Emily (Missed Session)]] (Session 71):** Remains with [[Queen Isabel]] during the street fight. Ben fairly confidently recalls discussing Skeletor and the stolen hemispheres; Isabel wants them recovered. Later investigates the mysterious spine with [[Phoebe]].
 
-- **[[Session 83|Old Friends, New Allies]] (Session 79):** Retires at **Level 16**, returns to [[Sirvanna|Sirvana]] with her autodog to help address turmoil there (Mason’s recollection of the canonical write-off). No political outcome assumed.
+- **[[Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Retires at **Level 16**, returns to [[Sirvanna|Sirvana]] with her autodog to help address turmoil there (Mason’s recollection of the canonical write-off). No political outcome assumed.
 
 ## Additional Details
 

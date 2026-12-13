@@ -681,7 +681,7 @@ if (results.length) {
 
 - **[[What Goes Up, Must Come Down]] (Session 70):** Queen Isabel reports dead spilling forth from the [[Hallowed Bastion|Necropolis]], reinforcing earlier reports of undead incursion. No current settlement survey or government status established.
 
-- **[[Session 83|Old Friends, New Allies]] (Session 79):** Queen Isabel reports the region is overwhelmed by undead from the Necropolis, with imperial and Dwarven Forge assistance. Northern attacks appear more organized than western attacks.
+- **[[Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Queen Isabel reports the region is overwhelmed by undead from the Necropolis, with imperial and Dwarven Forge assistance. Northern attacks appear more organized than western attacks.
 
 ## Additional Details
 

@@ -11,7 +11,7 @@ subclass: '[[Wild Magic - Revised]]'
 level: 16
 startingLevel: 9
 status: Active
-statusAsOf: '[[Session 83|Old Friends, New Allies]]'
+statusAsOf: '[[Old Friends, New Allies|Old Friends, New Allies]]'
 home: '[[Tangambalanga]]'
 location: '[[Sparrow]]'
 affiliations: []
@@ -474,7 +474,7 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 
 - **[[Telephone with Emily (Missed Session)]] (Session 71):** Accompanies Diane and Isabelle by narrative arrangement; no individual action confirmed.
 
-- **[[Session 83|Old Friends, New Allies]] (Session 79):** Helps extract the Hell Knight brothers. A wild surge permanently swaps his **[[Strength]] and [[Intelligence]] scores**; exact pre/post values unverified. A separate insult surge ends at the next long rest. [[Mordenkainen's Private Sanctum]] disrupts an active scrying effect.
+- **[[Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Helps extract the Hell Knight brothers. A wild surge permanently swaps his **[[Strength]] and [[Intelligence]] scores**; exact pre/post values unverified. A separate insult surge ends at the next long rest. [[Mordenkainen's Private Sanctum]] disrupts an active scrying effect.
 
 ## Additional Details
 
