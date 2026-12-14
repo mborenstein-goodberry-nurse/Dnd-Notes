@@ -4,18 +4,21 @@ date: 12-06-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Unresolved
-summary: Who did Graves mean by his son, and why did he demand him back from Arthur?
+summary: Who did Graves mean by his son when demanding him back from Arthur, and what is the significance of his later reference to his boys and
+  apology to Arthur?
 people:
 - '[[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]'
 - '[[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]]'
 - '[[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]]'
 - '[[Campaigns/Sands of Desolation/Other/Soren|Soren]]'
 - '[[Worlds/Astodan/People/Intrix|Intrix]]'
+- '[[Zayn Elrash]]'
 organizations: []
 places:
 - '[[Worlds/Astodan/Places/Helm|Helm]]'
+- '[[New Phyrexia]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/A Voice in the Void|A Voice in the Void]]'
 tags: []
 ---
 
@@ -39,6 +42,10 @@ tags: []
 
 > [!warning]- OOC theory
 > The player and Emily initially assumed Damien, but later revelations have made them unsure. No later information is imported here.
+
+> [!note]- Private character discovery — Session 80.5
+> - **[[Campaigns/Sands of Desolation/Session Journal/A Voice in the Void|A Voice in the Void]]:** Arthur hears Graves ask whether his boys will be all right and insist on seeing his son. Emily also reports that Graves apologizes directly to Arthur for forcibly separating him from Damien and Soren. These provide new evidence of concern and regret, but do not identify the son or establish the nature of the relationship between Graves and all three. Not shared party knowledge.
+
 
 ## Discoveries
 

@@ -62,9 +62,10 @@ The June 12 and June 25, 2026 sessions were recovered from contemporaneous playe
 | 77 | 81 | 07-17-2026 | [[Campaigns/Sands of Desolation/Session Journal/A Change of Feathers|A Change of Feathers]] | Emily Q3 July 17 + A39 recap; partial, approved in B23 |
 | 78 | 82 | 07-24-2026 | [[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]] | A39–40; approved in B23 |
 | 79 | 83 | 07-31-2026 | [[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]] | A41; approved in B23 |
-| 80 | 84 | 08-14-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 84|Session 84]] | A42 |
-| 81 | 85 | 08-21-2026 | [[Campaigns/Sands of Desolation/Session Journal/Penny in the Air....|Penny in the Air...]] | A43 |
-| 82 | 86 | 08-28-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 86|Session 86]] | A44 |
+| 80 | 84 | 08-14-2026 | [[Campaigns/Sands of Desolation/Session Journal/All's Well That Ends Well|All's Well That Ends Well]] | A42 |
+| 80.5 | — | 08-15-2026 | [[Campaigns/Sands of Desolation/Session Journal/A Voice in the Void|A Voice in the Void]] | Emily Q3 private written account |
+| 81 | 85 | 08-21-2026 | [[Campaigns/Sands of Desolation/Session Journal/Penny in the Air...|Penny in the Air...]] | A43 |
+| 82 | 86 | 08-28-2026 | [[Campaigns/Sands of Desolation/Session Journal/The Penny Drops|The Penny Drops]] | A44 |
 | 83 | 87 | 09-04-2026 | [[Campaigns/Sands of Desolation/Session Journal/Daniel's Last Session|Daniel's Last Session]] | A45–46 |
 | 84 | 88 | 09-11-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 88|Session 88]] | A47 |
 | 85 | 89 | 09-18-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 89|Session 89]] | A48–49 |
@@ -93,3 +94,12 @@ Final export reviewed through Session 79 (July 31). 79/90 main sessions (87.8%);
 | Batch | Sessions | Review state | Evidence and handoff |
 |---|---|---|---|
 | 23 | 77–79 | Player reviewed; actual final export verified; static closeout overlay prepared | [[Reconstruction/Sands of Desolation/Batch Records/Batch 23 - Reconstruction Record#Final audit and closeout|Batch 23 closeout]] |
+
+
+## Batch 24 final closeout — December 13, 2026
+
+Final export reviewed through Session 82 (August 28). **82/90 main sessions (91.1%)**, eight remaining; original archive milestone 82/88 (93.2%), six remaining; 24/27 planned batches complete (88.9%), three remaining. S80.5 is an additional private mini-session, excluded from main counts. Deferred Evidence register: 31. Next Batch 25: S83–85 (legacy 87–89, A45–49). Earlier planning snapshots are historical. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 24 - Reconstruction Record#Final audit and closeout|Batch 24 closeout]]. Closeout overlay import, live rendering and local Git synchronization remain unverified.
+
+| Batch | Sessions | Review state | Evidence and handoff |
+|---|---|---|---|
+| 24 | 80–82 + 80.5 | Player reviewed; final export verified; closeout overlay prepared | [[Reconstruction/Sands of Desolation/Batch Records/Batch 24 - Reconstruction Record#Final audit and closeout|Batch 24 closeout]] |

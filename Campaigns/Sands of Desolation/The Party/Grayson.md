@@ -4,29 +4,34 @@ subtype: PC
 date: 04-20-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Human warlock introduced at the Hallowed Bastion; Xerac is identified as his patron by Session 9.
-status: Presumed Dead
+summary: Returning adventurer revealed beneath the Triple B disguise in Session 82; historically a human warlock of Xerac.
+  Current class and subclass unverified.
+status: Active
 aliases:
 - Grayson Underwood
 - Underwood
+- Bartemous Barry Bardington
+- Triple B
+- BBB
 tags: []
 attitude: Friendly
 alignment: Neutral Evil
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]]'
+statusAsOf: '[[The Penny Drops]]'
 player: Zach Glass
 race: '[[Human]]'
-class: '[[Warlock]]'
-subclass:
-level: 13
+class: null
+subclass: null
+level: 16
 startingLevel: 9
 home: null
-location: '[[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]'
+location: '[[Gilded Lands]]'
 affiliations: []
 relations:
-- person: '[[Worlds/Astodan/People/Xerac]]'
-  type: Warlock patron; pact terms unknown
-  certainty: Confirmed
+- person: '[[Xerac]]'
+  type: Historical warlock patron; current pact status unknown
+  certainty: Confirmed historically
 image: '[[z_Assets/Sands of Desolation/Grayson.jpg]]'
+party: Material Plane
 ---
 # Grayson
 
@@ -67,9 +72,9 @@ image: '[[z_Assets/Sands of Desolation/Grayson.jpg]]'
 
 ## Description
 
-**Level history (OOC):** Starting level 9 (Session 4); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Present in Session 21; disappeared by Session 23.
+**Level history (OOC):** Starting level 9 (Session 4); historical level 13 at the earlier reconstruction checkpoint, based on shared party progression. Present in Session 21; disappeared by Session 23.
 
-Grayson Underwood entered the story as a **human warlock** carrying a staff and a deck of cards, with a small imp described near him. His original appearance should not be confused with his **later skeletal body**, documented by the Caldera expedition; the transformation's exact cause and timing remain incompletely reconstructed. His patron is [[Worlds/Astodan/People/Xerac|Xerac]], though their bargain is not known in full.
+Grayson Underwood entered the story as a **human warlock** carrying a staff and a deck of cards, with a small imp described near him. His original appearance should not be confused with his **later skeletal body**, documented by the Caldera expedition; the transformation's exact cause and timing remain incompletely reconstructed. His historical patron was [[Worlds/Astodan/People/Xerac|Xerac]], though their bargain and present relationship are not known in full.
 
 ## Background & History
 
@@ -328,6 +333,12 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]]:** Present during the trek toward the Caldera and the discovery of Cinderfang.
 - **[[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]]:** Took [[Campaigns/Sands of Desolation/Other/Havoc's Sword|Hero's Bane]] during an exchange witnessed by the party, then **vanished into black smoke** as [[Worlds/Astodan/People/Havoc|Havoc]] manifested. [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] regained his missing soul fragment. The party soon spoke of Grayson as dead, but the surviving evidence does not establish his fate. **Party status: Presumed Dead as of Session 23**, not confirmed permanently dead.
 
+- **[[All's Well That Ends Well]] (Session 80):** Appears in the cart as Bartemous Barry Bardington (Triple B), a turquoise-skinned humanoid in a yellow scout uniform. Claims to be a Wizard and joins the expedition. His identity is not yet known to the party.
+
+- **[[Penny in the Air...]] (Session 81):** Claims to be a Bard; identifies Veldrin’s hat and joins the balloon expedition. The claims do not establish his actual class.
+
+- **[[The Penny Drops]] (Session 82):** His illusion drops after the aerial emergency, revealing a metallic skeleton recognized as Grayson. Returns to Active status with the Material Plane group; how he returned is unknown. Owner confirms that Grayson remains human and is level 16; his current class and subclass are unverified.
+
 ## Additional Details
 
 ### Homebrew curse (player confirmed)
@@ -339,3 +350,5 @@ Grayson has a special curse that **reverses the rolled face on a die for 24 hour
 ### Unique Abilities
 
 ### Inventory
+
+**Current build (OOC):** Human Warlock was his historical build. Owner confirms his race remains human and his current level is 16. His current class and subclass remain unverified; whether his class build changed is unknown. “Magic” may have been a table joke or transcription artifact; it is not a canonical alias.

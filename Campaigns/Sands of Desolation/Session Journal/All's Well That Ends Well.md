@@ -39,22 +39,22 @@ party: Material Plane
 > > > > [!todo|brown no-title no-icon]
 > > > > ### Locations
 > > > > - [[Sparrow]], [[Griffin Empire]]
-> > > > - Arthur's family farm <span class="new-tag">new</span>
-> > > > - Western border gate, [[Gilded Lands]]
+> > > > - [[Arthur's Family Farm|Arthur's family farm]] <span class="new-tag">new</span>
+> > > > - [[Western Border Gate|Western border gate]], [[Gilded Lands]]
 > > >
 > >
 > > > [!grid|col-2]
 > > > > [!todo|green no-title no-icon]
 > > > > ### People & Encounters
-> > > > - Stan Callahan-Morgan <span class="new-tag">new</span>, [[Sprout]]
-> > > > - Radiant octopus <span class="new-tag">new</span>, Boofy
-> > > > - Captain Richard <span class="new-tag">new</span>, nameless skeleton <span class="new-tag">new</span>
+> > > > - [[Stan Callahan-Morgan]] <span class="new-tag">new</span>, [[Sprout]]
+> > > > - Radiant octopus <span class="new-tag">new</span>, [[Boofie]]
+> > > > - [[Captain Richard]] <span class="new-tag">new</span>, [[Nameless Tricorn Skeleton|nameless skeleton]] <span class="new-tag">new</span>
 > > > > - Unidentified follower <span class="new-tag">new</span>, [[Leshy]]
 > > >
 > > > > [!todo|purple no-title no-icon]
 > > > > ### Gains
 > > > > - Triple B joins
-> > > > - [[Veldrin]]: unidentified magical tricorn hat
+> > > > - [[Veldrin]]: [[Unidentified Magical Tricorn Hat|unidentified magical tricorn hat]]
 > > > > - [[Qhira]] reinforces border gate
 > > >
 > >
@@ -73,16 +73,17 @@ party: Material Plane
 > > - Diane and Weary tell Arthur's adoptive father what happened at Helm. Sprout's survival raises doubts; they agree to a magical contract to find Arthur if he survives.
 > > ---
 > > **The well and the stranger**
-> > - A radiant octopus heals Veldrin and responds to Arthur's name. Triple B arrives unexpectedly and joins the group. Wasabi leaves in frustration before Boofy retrieves him.
+> > - A radiant octopus heals Veldrin and responds to Arthur's name. Triple B arrives unexpectedly and joins the group. Wasabi leaves in frustration before Boofie retrieves him.
 > > ---
 > > **The western gate**
 > > - Captain Richard permits the travelers to cross. The party breaks another scrying sensor, and Qhira reinforces the gate.
 > > ---
 > > **Parley and an unseen follower**
-> > - Veldrin receives a magical hat from a skeletal envoy of Xerac and Skeletor. Boofy reveals that a creature has been following them since town; Weary's surge restrains him in plants.
+> > - Veldrin receives a magical hat from a skeletal envoy of Xerac and Skeletor. Boofie reveals that a creature has been following them since town; Weary's surge restrains him in plants.
 >
 > > [!footer]
 > > **Previous Session:** [[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]]
+> > **Next main session:** [[Campaigns/Sands of Desolation/Session Journal/Penny in the Air...|Penny in the Air...]] · **Private mini-session:** [[Campaigns/Sands of Desolation/Session Journal/A Voice in the Void|A Voice in the Void]]
 
 ## Log
 
@@ -90,11 +91,11 @@ party: Material Plane
 
 The party continues west from [[Sparrow]], detouring to Arthur's family farm. [[Phoebe]] becomes cart-sick and seeks fresh air among the branches of [[Leshy]]. [[Veldrin]] says he is approximately 400 years old. The countryside consists of wheat fields, scattered trees and dirt roads leading to a small cabin.
 
-Veldrin demonstrates his archery with a **27 attack roll**, striking a squirrel in a tree and killing it. He falls into a cow pie while dismounting the cart, then attempts to bury the squirrel and grow flowers over the grave. Repeated natural 1s scatter manure over the grave, Boofy and [[Wasabi Meowgi]], who tries to assist. Wasabi is also struck by the squirrel's severed head and falls into the grave himself. A brief flare near the manure deals **1 fire damage** to Wasabi. The two return toward the cabin in disarray.
+Veldrin demonstrates his archery with a **27 attack roll**, striking a squirrel in a tree and killing it. He falls into a cow pie while dismounting the cart, then attempts to bury the squirrel and grow flowers over the grave. Repeated natural 1s scatter manure over the grave, Boofie and [[Wasabi Meowgi]], who tries to assist. Wasabi is also struck by the squirrel's severed head and falls into the grave himself. A brief flare near the manure deals **1 fire damage** to Wasabi. The two return toward the cabin in disarray.
 
 ### Arthur's family
 
-At the farm, [[Diane]] and [[Weary]] introduce themselves to Arthur's adoptive father, Stan Callahan-Morgan <span class="new-tag">new</span>. His wife is in town collecting supplies and is not met directly. Stan recognizes them from his son's accounts. A **[[Nature]] check of 15** places the farm at approximately twenty acres. Stan recalls Arthur working the fields with extraordinary strength and explains that the couple took him in during a storm; he considers Arthur his son regardless of blood or ancestry.
+At the farm, [[Diane]] and [[Weary]] introduce themselves to Arthur's adoptive father, [[Stan Callahan-Morgan]] <span class="new-tag">new</span>. His wife is in town collecting supplies and is not met directly. Stan recognizes them from his son's accounts. A **[[Nature]] check of 15** places the farm at approximately twenty acres. Stan recalls Arthur working the fields with extraordinary strength and explains that the couple took him in during a storm; he considers Arthur his son regardless of blood or ancestry.
 
 Diane recounts the attack at [[Helm]] during the attempt to reunify Sirvana, explaining that the Pirate King shot [[Arthur Morgan|Arthur]]. She attempts to describe the separate consciousnesses of Arthur, Damien and Soren and their shared history, but Stan struggles to reconcile this with the boy he raised. He regards his son as kind and peaceful and does not believe the account of Arthur killing an enemy. The Material Plane party does not yet know what became of Damien and Soren in the Shadowfell.
 
@@ -110,7 +111,7 @@ A brick falls from the well rim and hits Veldrin. He blames Wasabi, who denies r
 
 ### A promise to bring Arthur home
 
-The questions raised by Sprout prompt [[Diane]] to promise Stan that if Arthur can still be alive, she will do everything in her power to find him and bring him home. Stan requests a written contract rather than relying only on her word. A **[[Arcana]] check of 21** establishes that this is not a fiendish contract. The document is plainly written. Diane signs and [[Weary]] signs as collateral; the agreement is revealed to be magical. No penalty for breach or detailed binding mechanics are stated.
+The questions raised by Sprout prompt [[Diane]] to promise Stan that if Arthur can still be alive, she will do everything in her power to find him and bring him home. Stan requests a written contract rather than relying only on her word. A **[[Arcana]] check of 21** establishes that this is not a fiendish contract. The document is plainly written. Diane signs and [[Weary]] signs as collateral; the agreement is revealed to be magical. No penalty for breach or detailed binding mechanics are stated. This establishes [[Find and Return Arthur]].
 
 After hearing of the radiant octopus, Diane seeks to investigate the possibility that it might be connected to Arthur. [[Phoebe]] enters the well, finds clear water, and returns on a platform formed with [[Shape Water]]. She repeatedly insists she saw nothing. Diane recognizes that something is off but does not press further. No private result of Phoebe's investigation is established in the public scene, and the party is not known to have learned what she saw.
 
@@ -118,13 +119,13 @@ After hearing of the radiant octopus, Diane seeks to investigate the possibility
 
 [[Wasabi Meowgi]] retreats to the cart to meditate, frustrated by his treatment at the well and privately questioning whether his companions are good people. He recalls rescuing people from a burning boat and being pursued by a warlord. Unable to concentrate, he notices that a turquoise-skinned, humanoid stranger in a yellow scout uniform and hat has appeared inside the cart. The stranger introduces himself as Triple B <span class="new-tag">new</span>, claims to have entered through a door expecting a tavern, and produces colorful magical confetti. He gives his age as 45. His full name is Bartemous Barry Bardington. He identifies himself as a Wizard.
 
-Wasabi leaves the cart under magical darkness, crosses the wheat field and heads toward the expedition's destination alone. A **[[Survival]] check of 23 at disadvantage** helps him find his way. Boofy remains with him, initially unnoticed. Triple B meets the others, agrees to join their dangerous expedition and is briefed about the merging planes and the undead emerging from the Necropolis. [[Phoebe]] and Triple B discuss a promise of **50 blueberry pies** at a future city; no delivery occurs this session.
+Wasabi leaves the cart under magical darkness, crosses the wheat field and heads toward the expedition's destination alone. A **[[Survival]] check of 23 at disadvantage** helps him find his way. Boofie remains with him, initially unnoticed. Triple B meets the others, agrees to join their dangerous expedition and is briefed about the merging planes and the undead emerging from the Necropolis. [[Phoebe]] and Triple B discuss a promise of **50 blueberry pies** at a future city; no delivery occurs this session.
 
-The party resumes its journey toward the border. Wasabi reports **6 arcane smokes** remaining. Boofy carries him back toward the cart. While being carried, Wasabi experiences a vision of a wall of skulls resembling his companions. An **[[Insight]] check of 15** reveals that his own skull is absent. He interprets the vision as a warning that the others face destruction and resolves to protect them. He does not disclose the vision in full to the group at that time.
+The party resumes its journey toward the border. Wasabi reports **6 arcane smokes** remaining. Boofie carries him back toward the cart. While being carried, Wasabi experiences a vision of a wall of skulls resembling his companions. An **[[Insight]] check of 15** reveals that his own skull is absent. He interprets the vision as a warning that the others face destruction and resolves to protect them. He does not disclose the vision in full to the group at that time.
 
 ### The western gate
 
-After several hours, the adventurers reach the fortified border between the [[Griffin Empire]] and the [[Gilded Lands]]. Ruined buildings surround the gate; battle-worn paladins hold the line against waves of undead. [[Qhira]] explains that she seeks rare steel for the Dwarven Forge. The party discusses its plan to confront [[Xerac]], hoping that defeating him will disrupt the Necropolis and its undead forces, before addressing other planar disturbances.
+After several hours, the adventurers reach the fortified border between the [[Griffin Empire]] and the [[Gilded Lands]]. Ruined buildings surround the gate; battle-worn paladins hold the line against waves of undead. [[Qhira]] explains that she seeks rare steel for the Dwarven Forge. The party discusses its plan to [[Defeat the Necropolis|confront Xerac]], hoping that defeating him will disrupt the Necropolis and its undead forces, before addressing other planar disturbances.
 
 The night-shift guard captain, Richard <span class="new-tag">new</span> (Dick), grants permission to cross following a **[[Persuasion]] check of 20**, despite the group lacking official documentation. He chooses to remain with his soldiers to protect the innocent. The border has a solid iron gate approximately **10 feet tall**, a secondary portcullis, and a wall approximately **50 feet or higher**. The outer face is battered and gouged; the interior is in better condition. Beyond it lie desert, dead trees, bones and corpses.
 
@@ -144,16 +145,16 @@ Qhira's **[[Perception]] check of 21** confirms she overheard the conversation. 
 
 ### Third watch — An unseen follower
 
-During the third watch, Wasabi hears about the parley and wants to investigate where the skeleton went. Veldrin notices unfamiliar writing in his journal. A **[[Perception]] check of 23** confirms the handwriting is smaller and thinner than his own. Boofy reveals that a creature has been following them since town and was responsible for the brick that hit Veldrin at the well. Boofy had assumed Wasabi was directing it. Veldrin calls after Wasabi to tell him that he was not responsible, but Wasabi continues over the hill before Veldrin reaches it. The creature is not identified and Wasabi's disappearance beyond the hill is not yet explained.
+During the third watch, Wasabi hears about the parley and wants to investigate where the skeleton went. Veldrin notices unfamiliar writing in his journal. A **[[Perception]] check of 23** confirms the handwriting is smaller and thinner than his own. Boofie reveals that a creature has been following them since town and was responsible for the brick that hit Veldrin at the well. Boofie had assumed Wasabi was directing it. Veldrin calls after Wasabi to tell him that he was not responsible, but Wasabi continues over the hill before Veldrin reaches it. The creature is not identified and Wasabi's disappearance beyond the hill is not yet explained.
 
 Back near the wall, [[Weary]] demonstrates his unpredictable magic to Triple B. A **wild magic surge of 97** causes plants to grow around him, leaving him **Restrained** as the session ends.
 
 ## ✧ Questions & Mysteries
 
-- How is Arthur manifesting as a radiant octopus in his family's well, and what does this mean for his apparent death?
+- [[The Separation of Arthur, Damien and Soren]] — How is Arthur manifesting as a radiant octopus in his family's well, and what does this mean for his apparent death?
 - Why does Sprout remain present despite Arthur's apparent death?
 - Who continues to scry on the party? See [[Who Is Scrying on the Party]].
-- What is the magical hat given to Veldrin, and can the skeleton's offer of passage be trusted?
-- What is the creature following the party since Sparrow, and why is it interfering with Veldrin?
+- What is the [[Unidentified Magical Tricorn Hat|magical hat]] given to Veldrin, and can the skeleton's offer of passage be trusted? See also [[The Emptying Necropolis]] and [[Xerac's Iterations]].
+- [[Who Is Following Veldrin]] — What is the creature following the party since Sparrow, and why is it interfering with Veldrin?
 - What does Wasabi's vision mean, and what lies beyond the hill he crossed?
 - How did Triple B arrive in the cart?

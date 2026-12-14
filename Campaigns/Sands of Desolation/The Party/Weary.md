@@ -11,9 +11,9 @@ subclass: '[[Wild Magic - Revised]]'
 level: 16
 startingLevel: 9
 status: Active
-statusAsOf: '[[Old Friends, New Allies|Old Friends, New Allies]]'
+statusAsOf: '[[The Penny Drops]]'
 home: '[[Tangambalanga]]'
-location: '[[Sparrow]]'
+location: '[[Gilded Lands]]'
 affiliations: []
 relations:
 - person: '[[Ernon Quest]]'
@@ -46,8 +46,8 @@ relations:
 aliases:
 - Weary Quest
 - Weary Consistently Chaotic Oddball Quest
-summary: Tiefling Wild Magic sorcerer, husband of Diane and Lord Quest of Tangambalanga; reunited with his parents
-  and reclaimed his keep.
+summary: Tiefling Wild Magic sorcerer, husband of Diane and Lord Quest of Tangambalanga; reunited with his parents and reclaimed
+  his keep.
 image: '[[z_Assets/Sands of Desolation/Weary Quest.jpg]]'
 tags: []
 party: Material Plane
@@ -475,6 +475,12 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 - **[[Telephone with Emily (Missed Session)]] (Session 71):** Accompanies Diane and Isabelle by narrative arrangement; no individual action confirmed.
 
 - **[[Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Helps extract the Hell Knight brothers. A wild surge permanently swaps his **[[Strength]] and [[Intelligence]] scores**; exact pre/post values unverified. A separate insult surge ends at the next long rest. [[Mordenkainen's Private Sanctum]] disrupts an active scrying effect.
+
+- **[[All's Well That Ends Well]] (Session 80):** Presents [[Sprout]] to [[Stan Callahan-Morgan]] and signs the magical promise as collateral. His protective magic disrupts another scrying sensor.
+
+- **[[Penny in the Air...]] (Session 81):** Creates basket and fabric using **5th- and 7th-level Creation**. A surge gives him gills; Diane and Phoebe reverse the danger. Transforms into a hostile adult green dragon during the fall.
+
+- **[[The Penny Drops]] (Session 82):** Dragon form ends after Qhira and her servants defeat it. Avoids memory loss by rerolling a surge; daylight blindness removed by Diane. Reaches safety using his Astral Shard. Temporary rhyming/singing benefit, probably until next long rest; not a permanent feature.
 
 ## Additional Details
 

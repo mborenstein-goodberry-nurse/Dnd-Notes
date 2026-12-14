@@ -4,21 +4,21 @@ subtype: PC
 date: 04-03-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Genasi monk with blue tattoos and a fungal condition; follower of the God of the Deep.
+summary: Water Genasi Way of Mercy monk with blue tattoos and a fungal condition; follower of the God of the Deep.
 status: Active
 aliases:
 - Phoebe Thalasso
 tags: []
 attitude: Helpful
 alignment: Chaotic Neutral
-statusAsOf: '[[Old Friends, New Allies|Old Friends, New Allies]]'
+statusAsOf: '[[The Penny Drops]]'
 player: Emily
-race: Genasi
+race: Water Genasi
 class: '[[Monk]]'
 subclass: '[[Way of Mercy]]'
 level: 16
 home: null
-location: '[[Sparrow]]'
+location: '[[Gilded Lands]]'
 affiliations: []
 relations:
 - person: '[[Leshy]]'
@@ -74,7 +74,7 @@ startingLevel: 16
 
 
 
-Genasi monk with blue tattoos and a fungal condition; follower of the God of the Deep.
+Water Genasi monk with blue tattoos and a fungal condition; follower of the God of the Deep.
 
 ## Background & History
 
@@ -344,7 +344,13 @@ if (mysteries.length) {
 
 - **[[Telephone with Emily (Missed Session)]] (Session 71):** Leaps through the castle window onto a manticore, helps clear hostiles, removes a spine from BearCrest along with a fragment of bone, and investigates it with Isabelle.
 
-- **[[Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Helps the cursed brothers escape Griffin Home and travels to Sparrow. OOC correction: Phoebe is a genasi; the earlier Sea Elf label was an archival error, not a transformation. Exact subtype unconfirmed.
+- **[[Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Helps the cursed brothers escape Griffin Home and travels to Sparrow. OOC correction: Phoebe is a genasi; the earlier Sea Elf label was an archival error, not a transformation. Subtype was not yet established at Session 79; confirmed in Session 81.
+
+- **[[All's Well That Ends Well]] (Session 80):** Investigates the family farm well and insists she saw nothing; her actual discovery is unknown to the party.
+
+- **[[Penny in the Air...]] (Session 81):** Water Genasi explicitly identified; removes the water bubble around Weary’s head. Scouts ruined settlements and reaches a dune overlooking the Necropolis with Leshy. Privately consults her deity; the response indicates slow progress by an unspecified individual.
+
+- **[[The Penny Drops]] (Session 82):** Supports the falling party from below with Leshy.
 
 ## Additional Details
 

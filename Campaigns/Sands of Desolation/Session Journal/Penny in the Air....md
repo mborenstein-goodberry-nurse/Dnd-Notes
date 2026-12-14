@@ -38,27 +38,27 @@ party: Material Plane
 > > >
 > > > > [!todo|brown no-title no-icon]
 > > > > ### Locations
-> > > > - Western border gate, [[Gilded Lands]]
+> > > > - [[Western Border Gate|Western border gate]], [[Gilded Lands]]
 > > > > - Ruined settlements <span class="new-tag">new</span>, [[Hallowed Bastion]]
 > > >
 > >
 > > > [!grid|col-2]
 > > > > [!todo|green no-title no-icon]
 > > > > ### People & Encounters
-> > > > - Boofy, [[Leshy]]
+> > > > - [[Boofie]], [[Leshy]]
 > > > > - Goddess of smoke <span class="new-tag">new</span> (discussed)
 > > > > - Air elemental myrmidon <span class="new-tag">new</span>, three tiny wooden soldiers
 > > >
 > > > > [!todo|purple no-title no-icon]
 > > > > ### Gains
 > > > > - Temporary air balloon (damaged at close)
-> > > > - Tricorn hat: harmful mental effect identified
+> > > > - [[Unidentified Magical Tricorn Hat|Tricorn hat]]: harmful mental effect identified
 > > >
 > >
 > > > [!todo|red no-title no-icon]
 > > > ### Conditions
 > > > - [[Wasabi Meowgi]]: absent; believed safe
-> > > - [[Veldrin]]: permanently relinquishes air elemental summon; Boofy swept away
+> > > - [[Veldrin]]: permanently relinquishes air elemental summon; Boofie swept away
 > > > - [[Weary]]: hostile adult green dragon; Triple B falling beside him
 > > > - [[Phoebe]] and [[Leshy]]: concealed near Necropolis
 > >
@@ -86,19 +86,20 @@ party: Material Plane
 > > - A sand funnel forms; three travelers are thrown overboard.
 > > ---
 > > **The rescue attempt**
-> > - Veldrin and Qhira save Diane; Boofy is swept away; Triple B falls through the basket.
+> > - Veldrin and Qhira save Diane; Boofie is swept away; Triple B falls through the basket.
 > > ---
 > > **From bad to Weary**
 > > - Weary briefly returns Triple B to the basket, then collides with him. A surge transforms Weary into a hostile adult green dragon.
 >
 > > [!footer]
 > > **Previous Session:** [[Campaigns/Sands of Desolation/Session Journal/A Voice in the Void|A Voice in the Void]] · **Previous main session:** [[Campaigns/Sands of Desolation/Session Journal/All's Well That Ends Well|All's Well That Ends Well]]
+> > **Next Session:** [[Campaigns/Sands of Desolation/Session Journal/The Penny Drops|The Penny Drops]]
 
 ## Log
 
 ### Gone in a puff of smoke
 
-At the western border of the [[Gilded Lands]], [[Veldrin]] crests the hill and witnesses [[Wasabi Meowgi]] disappear in a puff of smoke. He runs back and encounters [[Phoebe]], reporting the disappearance and his earlier parley with the skeleton. He initially fears Wasabi has died. A **[[Religion]] check of 20** leads him to believe that Aerdrie Faenya, his goddess of the wind, has taken Wasabi to see a goddess of smoke <span class="new-tag">new</span>, described as a demigod or disciple beneath her. A breeze brushes his cheek, reassuring him that Wasabi is safe. A subsequent **[[History]] check of 2** leaves him unable to recall the information Boofy provided about the unseen follower. Veldrin and Phoebe return to the gate as the others prepare to leave. Diane confirms the logistics of returning through the gate with the guards.
+At the western border of the [[Gilded Lands]], [[Veldrin]] crests the hill and witnesses [[Wasabi Meowgi]] disappear in a puff of smoke. He runs back and encounters [[Phoebe]], reporting the disappearance and his earlier parley with the skeleton. He initially fears Wasabi has died. A **[[Religion]] check of 20** leads him to believe that Aerdrie Faenya, his goddess of the wind, has taken Wasabi to see a goddess of smoke <span class="new-tag">new</span>, described as a demigod or disciple beneath her. A breeze brushes his cheek, reassuring him that Wasabi is safe. A subsequent **[[History]] check of 2** leaves him unable to recall the information Boofie provided about the unseen follower. Veldrin and Phoebe return to the gate as the others prepare to leave. Diane confirms the logistics of returning through the gate with the guards.
 
 > [!note]- OOC — Player absence
 > Wasabi’s disappearance in a puff of smoke was the narrative explanation for Daniel’s temporary absence. The divine explanation remains part of the in-world account.
@@ -109,7 +110,7 @@ Triple B casts [[Identify]] on the magical tricorn hat Veldrin received from the
 
 ### An ingenious alternative
 
-Diane reiterates the expedition's objective: enter the [[Hallowed Bastion]], defeat [[Xerac]], and thereby disrupt his undead forces before Qhira retrieves the steel she seeks. The party discusses avoiding unnecessary engagements. Concerned about the danger to Dawn and Dusk, Diane considers leaving the reinforced wagon and horses at the border. Boofy's **[[Perception]] check of 6** reveals only sand, dust and ruined buildings in the distance. Diane casts Find Familiar and reports having Moana again. The party discusses how to recall the horses later.
+Diane reiterates the expedition's objective ([[Defeat the Necropolis]], part of [[Oppose the Undead in the Material Plane]]): enter the [[Hallowed Bastion]], defeat [[Xerac]], and thereby disrupt his undead forces before Qhira retrieves the steel she seeks. The party discusses avoiding unnecessary engagements. Concerned about the danger to Dawn and Dusk, Diane considers leaving the reinforced wagon and horses at the border. Boofie's **[[Perception]] check of 6** reveals only sand, dust and ruined buildings in the distance. Diane casts Find Familiar and reports having Moana again. The party discusses how to recall the horses later.
 
 Veldrin proposes building an air balloon and using his air elemental companion to lift it, bypassing the undead on the ground. After considering the weight of the wagon and Leshy, the party decides to build a separate basket and balloon. Diane acknowledges her usual caution but agrees to try the plan. Triple B plays spoons and recalls his hometown (name unclear in the transcript).
 
@@ -142,9 +143,9 @@ The airborne party decides to land near Phoebe rather than leave her behind. Vel
 
 ### The rescue attempt
 
-Veldrin calls for an emergency landing and ties himself to the basket with **50 feet of rope**, making a **[[Sleight of Hand]] check of 11**. With Boofy assisting, he jumps to catch Diane. The knot slips loose under tension, but Qhira catches the rope using Flash of Genius to achieve a **[[Strength]] saving throw of 20**. Veldrin catches Diane with a **[[Sleight of Hand]] check of 19**. His **[[Athletics]] check of 13** falls short of swinging her fully back inside, but she grabs the basket with a **[[Dexterity]] saving throw of 19**.
+Veldrin calls for an emergency landing and ties himself to the basket with **50 feet of rope**, making a **[[Sleight of Hand]] check of 11**. With Boofie assisting, he jumps to catch Diane. The knot slips loose under tension, but Qhira catches the rope using Flash of Genius to achieve a **[[Strength]] saving throw of 20**. Veldrin catches Diane with a **[[Sleight of Hand]] check of 19**. His **[[Athletics]] check of 13** falls short of swinging her fully back inside, but she grabs the basket with a **[[Dexterity]] saving throw of 19**.
 
-Qhira casts [[Vortex Warp]] to return Veldrin to the basket; his **[[Constitution]] saving throw of 18** fails against **DC 19**. Boofy is separated from him and swept away in the violent wind after failing a Dexterity save. Qhira directs her tiny soldiers into her adventurer's pack for safety. Veldrin resumes steering.
+Qhira casts [[Vortex Warp]] to return Veldrin to the basket; his **[[Constitution]] saving throw of 18** fails against **DC 19**. Boofie is separated from him and swept away in the violent wind after failing a Dexterity save. Qhira directs her tiny soldiers into her adventurer's pack for safety. Veldrin resumes steering.
 
 Triple B casts Thunder Step and [[Misty Step]] to teleport above the basket. His falling momentum carries him straight through its wicker floor, leaving a large hole and sending him falling again. Diane holds on with a **[[Strength]] saving throw of 22**. As Triple B falls past Weary, Weary avoids a collision with an **[[Acrobatics]] check of 19**. Diane climbs back into the basket with a **natural 20 on a [[Strength]] check (22 total)** and spots the damaged floor with a **[[Perception]] check of 20**.
 
@@ -160,8 +161,8 @@ Weary then teleports himself upward using his astral shard, intending to reach t
 ## ✧ Questions & Mysteries
 
 - Where has Wasabi gone, and what does the goddess of smoke want with him?
-- What are the exact properties of the tricorn hat identified by Triple B? (The full Identify result is not available in the recording.)
-- Who or what is responsible for the violent weather over the Necropolis?
+- What are the exact properties of the [[Unidentified Magical Tricorn Hat|tricorn hat]] identified by Triple B? (The full Identify result is not available in the recording.)
+- [[The Emptying Necropolis]] — Who or what is responsible for the violent weather over the Necropolis?
 - Whom was Phoebe's deity referring to when discussing slow progress on her mission?
-- Where has Boofy been swept, and can the party reunite with him?
+- Where has Boofie been swept, and can the party reunite with him?
 - Can the party survive the aerial emergency and restore Weary's control?

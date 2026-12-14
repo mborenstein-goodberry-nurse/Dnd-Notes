@@ -293,6 +293,8 @@ No verified encounter through Session 42; see the subsequent Session 57 encounte
 
 - **[[Skull and Bones|Skull and Bones]] (July 9, 2026):** A demilich speaks favorably of Skeletor, claims he has retreated and refers to a prophesied reclamation. Testimony only; no direct sighting or verified new location.
 
+- **[[All's Well That Ends Well]] (Session 80):** A [[Nameless Tricorn Skeleton]] outside the western gate professes devotion to Skeletor and names Xerac as master. This is the skeleton’s testimony, not evidence establishing a formal alliance or hierarchy between the two.
+
 ## Additional Details
 
 **Artwork:** Dalton’s depiction of Skeletor shows a four-armed horned skeleton with dark wings, robes, a book and luminous magical effects. These are visual reference details, not proof of specific powers or equipment in play. *Source: [[2026-12-11 Batch 21 Dalton Supplemental Clarifications]].*

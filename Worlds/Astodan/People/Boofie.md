@@ -6,9 +6,9 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Alive
-statusAsOf: '[[Telephone with Emily (Missed Session)]]'
+statusAsOf: '[[The Penny Drops]]'
 attitude: Helpful
-location: '[[Griffin Home]]'
+location: '[[Gilded Lands]]'
 home: null
 origin: null
 affiliations: []
@@ -16,7 +16,8 @@ relations:
 - person: '[[Veldrin]]'
   type: Companion
   certainty: Confirmed
-aliases: []
+aliases:
+- Boofy
 summary: Veldrin's enlarging moth companion.
 portrait: null
 tags: []
@@ -55,7 +56,7 @@ tags: []
 
 ## Description
 
-A moth companion of [[Veldrin]], found lonely in an abandoned castle. Veldrin has cared for earlier generations of his companions. Boofy can increase in size and appears to try to heal wounds; the precise familiar, summoning and healing mechanics are unknown.
+A moth companion of [[Veldrin]], found lonely in an abandoned castle. Veldrin has cared for earlier generations of his companions. Boofie can increase in size and appears to try to heal wounds; the precise familiar, summoning and healing mechanics are unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -296,4 +297,12 @@ if (mysteries.length) {
 
 - **[[Telephone with Emily (Missed Session)]] (Session 71):** Flees down the castle stairs; BearCrest and Veldrin follow.
 
+- **[[All's Well That Ends Well]] (Session 80):** Retrieves Wasabi and reports an unseen follower responsible for dropping a brick on Veldrin; identity unknown.
+
+- **[[Penny in the Air...]] (Session 81):** Swept away during the balloon rescue attempt.
+
+- **[[The Penny Drops]] (Session 82):** Returns to Veldrin on the storm winds after a **[[Survival]] check of 18**; shrinks and rides in his pocket to safety.
+
 ## Additional Details
+
+*Canonical spelling: Boofie (owner confirmed). Boofy is a historical misspelling retained solely for backward link compatibility.*

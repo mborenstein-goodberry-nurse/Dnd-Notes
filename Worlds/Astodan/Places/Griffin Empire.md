@@ -685,6 +685,8 @@ if (results.length) {
 
 - **[[Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Capital restoration continues; Queen Isabel reports imperial and Dwarven Forge assistance against the Necropolis undead.
 
+- **[[All's Well That Ends Well]] (Session 80):** The adventurers reach the [[Western Border Gate]], held by battle-worn defenders against undead incursions. Qhira strengthens the gate.
+
 ## Additional Details
 
 

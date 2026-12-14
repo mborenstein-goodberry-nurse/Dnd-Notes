@@ -399,3 +399,6 @@ Independent abilities not yet verified.
 ### Inventory
 
 Independent inventory not yet verified. See [[Shared Body]] for former shared equipment.
+
+> [!note]- Private character knowledge / reconstruction context
+> [[A Voice in the Void]] (Session 80.5): Zayn tells Arthur that Soren and his brother are physically present but badly damaged and spiritually absent, and that Arthur is key to restoring them. This is Zayn’s account heard by Arthur, not independent confirmation of their state, nor either traveling party’s knowledge.

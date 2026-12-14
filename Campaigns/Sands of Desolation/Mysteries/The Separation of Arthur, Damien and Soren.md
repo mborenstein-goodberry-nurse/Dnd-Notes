@@ -4,16 +4,24 @@ date: 12-13-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: What happened to the three souls when the shared body was destroyed? Private character discoveries raise further questions about their fate and the means of separation.
+summary: What happened to the three consciousnesses when the shared body was destroyed, how do Arthur’s radiant manifestation and subsequent private
+  restoration relate to their separate awakenings, and what are the recall mechanism and origins of the shared existence?
 people:
 - '[[Arthur Morgan]]'
 - '[[Damien Castellanos]]'
 - '[[Soren]]'
+- '[[Zayn Elrash]]'
+- '[[Graves Hellborne]]'
+- '[[Sylas]]'
+- '[[Quoth]]'
+- '[[Veldrin]]'
 organizations: []
 places:
 - '[[Shadowfell (Astodan)]]'
+- '[[New Phyrexia]]'
+- '[[Arthur''s Family Farm]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/A Voice in the Void|A Voice in the Void]]'
 tags: []
 ---
 # [[The Separation of Arthur, Damien and Soren]]
@@ -38,6 +46,17 @@ tags: []
 > - Soren awakens chained in the sixth layer of the Abyss before an unidentified demonic being.
 > - Arthur awakens somewhere he recognizes as home, with pale metallic hands; he senses he is being watched and resolves to find his brothers.
 > - They cannot hear their former companions as before. The means of separation, their exact physical forms and the identities or intentions of the beings are not established. No later-session information is imported.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/All's Well That Ends Well|All's Well That Ends Well]] (Session 80):** Veldrin encounters a radiant octopus at the family well. Player clarification confirms it is Arthur; the nature of the manifestation, relation to the shared body, and the extent of each character's knowledge remain unclear. Sprout persists despite the presumed death. The promise to find and bring Arthur home is tracked separately in [[Find and Return Arthur]].
+
+> [!note]- Private character discoveries — Session 80.5 (not shared party knowledge)
+> - **[[Campaigns/Sands of Desolation/Session Journal/A Voice in the Void|A Voice in the Void]]:** Arthur experiences intermittent consciousness without clear bodily sensation, eventually recovering limited sight, hearing and smell. [[Zayn Elrash]] says that Damien and Soren are physically present, badly damaged and spiritually absent, and that Arthur is essential to restoring them. This is Zayn's account, not independent verification of their bodies or souls.
+> - Zayn describes a recall mechanism used on the trio to account for their presence in [[New Phyrexia]]. The mechanism, operator, trigger and relation to their separate Session 78 awakenings remain unknown.
+> - Zayn describes an accident that killed a woman and nearly killed Damien, and an intervention by [[Sylas]] to save him. The relationship to their shared existence remains unexplained. Emily's theories are preserved in the private journal, not established lore.
+> - [[Graves Hellborne]] apologizes to Arthur for forcibly separating him from Damien and Soren; Zayn sends [[Quoth]] to locate Arthur's parents. No reunion or restoration of all three is established.
+
+The traveling parties' Presumed Dead roster status remains unchanged. Do not infer that the private experiences occurred simultaneously or settle the apparent contradictions.
+
 
 ## Discoveries
 

@@ -14,7 +14,7 @@ fc-date:
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
-summary: Oppose the spreading undead; imperial and Dwarven Forge assistance is reported, and the party is traveling toward the Necropolis.
+summary: Oppose the spreading undead; imperial and Dwarven Forge assistance is reported, and the party has reached the outskirts of the Necropolis.
 tags: []
 questGiver: []
 assigned: '[[The Gay Clicker]]'
@@ -75,6 +75,9 @@ Narci assigns the Material Plane group to oppose the undead in the Gilded Lands 
 - **[[What Goes Up, Must Come Down]]–[[Telephone with Emily (Missed Session)]] (Sessions 70–71):** Queen Isabel promises imperial support; the liberation is completed. Isabel reports the dead spilling from the Necropolis and the party agrees to address it first. See [[Defeat the Necropolis]]. Wider undead threat remains active.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Queen Isabel confirms that imperial forces and the Dwarven Forge have helped contain the undead, but the Gilded Lands remain overwhelmed. The party prioritizes [[Defeat the Necropolis]] and reaches Sparrow. The wider objective remains active.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/All's Well That Ends Well|All's Well That Ends Well]]–[[Campaigns/Sands of Desolation/Session Journal/The Penny Drops|The Penny Drops]] (Sessions 80–82):** The party crosses the western border of the Gilded Lands and reaches the dune overlooking Hallowed Bastion. An undead envoy identifies Xerac as its master and professes devotion to Skeletor. The expedition remains ongoing; the larger undead threat is not defeated.
+
 
 #### Rewards
 

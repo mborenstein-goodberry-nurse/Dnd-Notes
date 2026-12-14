@@ -336,3 +336,6 @@ if (mysteries.length) {
 >
 > **Later cybernetic appearance (OOC)**
 > ![[z_Assets/Sands of Desolation/Graves Hellborne (Cybernetic Form).png|240]]
+
+> [!note]- Private character knowledge / reconstruction context
+> [[A Voice in the Void]] (80.5): Arthur hears Graves worry about his boys and insist on seeing his son. Graves later apologizes to Arthur for forcibly separating him from Damien and Soren. The exact timing and relationship details remain unestablished; this does not establish a new public attitude or parentage.

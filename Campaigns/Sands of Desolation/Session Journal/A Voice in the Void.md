@@ -43,7 +43,7 @@ party: null
 > > > > ### People & Encounters
 > > > > - [[Graves Hellborne]], [[Zayn Elrash]]
 > > > > - [[Damien Castellanos|Damien]], [[Soren]] (discussed)
-> > > > - Quoth <span class="new-tag">new</span>, [[Sylas]] (discussed)
+> > > > - [[Quoth]] <span class="new-tag">new</span>, [[Sylas]] (discussed)
 > > >
 > > > > [!todo|purple no-title no-icon]
 > > > > ### Gains
@@ -74,7 +74,8 @@ party: null
 > >
 >
 > > [!footer]
-> > **Previous Session:** [[All's Well That Ends Well]]
+> > **Previous Session:** [[Campaigns/Sands of Desolation/Session Journal/All's Well That Ends Well|All's Well That Ends Well]]
+> > **Next main session:** [[Campaigns/Sands of Desolation/Session Journal/Penny in the Air...|Penny in the Air...]]
 
 ## Log
 
@@ -99,7 +100,7 @@ When Arthur awakens again, he can smell, hear and see. His sight extends only to
 
 ### Finding Arthur's family
 
-At the end of the conversation, [[Arthur Morgan|Arthur]] loses his sight again but retains his hearing. He hears [[Zayn Elrash|Zayn]] instruct Quoth <span class="new-tag">new</span> to locate Arthur's parents and discover where they live. Quoth is Zayn's returning raven companion. The mini-session ends there.
+At the end of the conversation, [[Arthur Morgan|Arthur]] loses his sight again but retains his hearing. He hears [[Zayn Elrash|Zayn]] instruct [[Quoth]] <span class="new-tag">new</span> to locate Arthur's parents and discover where they live. Quoth is Zayn's returning raven companion. The mini-session ends there.
 
 [[Graves Hellborne|Graves]] also personally apologizes to Arthur for his actions in forcibly separating him from Damien and Soren. Emily's account does not establish when the apology occurred within the scene sequence.
 
@@ -115,6 +116,7 @@ At the end of the conversation, [[Arthur Morgan|Arthur]] loses his sight again b
 > [!note]- Private character questions
 > - [[The Separation of Arthur, Damien and Soren]] — What is Arthur's present physical and spiritual form, and why is he the key to restoring the others?
 > - What was the recall mechanism, who used it, and what triggered it?
+> - [[Graves’s Son]] — Who is the son Graves referred to?
 > - What did Sylas do to save Damien, and who was the woman killed in the accident?
 > - Why does Zayn wish to locate Arthur's parents?
 > - How do Zayn's claims about the brothers relate to the separate awakenings in Session 78?

@@ -304,6 +304,8 @@ if (mysteries.length) {
 
 - **[[Skull and Bones|Skull and Bones]] (July 9, 2026):** The party destroys a demilich identified in the table discussion as an iteration of Xerac; multiple copies are discussed. Mason tentatively concurs, having arrived late. The event does not establish Xerac’s permanent death or the mechanism of the copies.
 
+- **[[All's Well That Ends Well]] (Session 80):** A [[Nameless Tricorn Skeleton]] outside the western gate professes devotion to Skeletor and names Xerac as master. This is the skeleton’s testimony, not evidence establishing a formal alliance or hierarchy between the two.
+
 ## Additional Details
 
 

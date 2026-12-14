@@ -603,3 +603,160 @@ BBB loses his illusory disguise, and is revealed to be a metallic skeleton
 - **Filename:** Keep Session 86.md in the import patch; owner will rename it in Obsidian to The Penny Drops.md after importing the revision.
 
 **Patch scope:** Session 82 journal and cumulative reconstruction record only. Earlier session journals retain Triple B as the identity known at the time. No permanent profile or mystery updates applied yet.
+
+
+## Worldbuilding review — Batch 24 (December 13, 2026)
+
+Owner confirms “Magic” may have been a table joke; Grayson is the true identity. BBB is an alias, not a separate character. The owner deliberately avoids looking up Wild Magic outcomes; retain unrevealed rolls as deferred, no lookup or spoilers in player-facing or OOC records. The owner placed the source PDF in SOD/Other. Session 80.5 title A Voice in the Void and numbering approved; 81 Penny in the Air... and 82 The Penny Drops paired. Owner requested immediate Obsidian renames; S82 rename not independently confirmed.
+
+### Decisions
+
+- Grayson Active, Material Plane, group checkpoint 16; historical human Warlock build preserved in prose, current race/class/subclass unknown. No Magic alias.
+- ADS party-facing status remains Presumed Dead; preserve private accounts and avoid resolving contradictory body experiences.
+- New records Stan, Richard, nameless skeletal envoy, Quoth, family farm, western gate and tricorn hat. No new NPC for Arthur’s manifestation or unidentifiable follower. Boofie filename preserved with Boofy alias.
+- Qhira Artificer / Gunblade (Homebrew); Phoebe Water Genasi. Other active PCs remain level 16. No inferred elemental name or hidden item mechanics.
+- Last known location is the Gilded Lands, specifically the dune overlooking Hallowed Bastion; entry into the city not established.
+- Quest, mystery and Deferred Evidence files unchanged pending separate review. Handbook policy queued for the next revision; not editing universal standards without review. Journals not overwritten in this patch; reconcile links to newly created notes and renamed journals at integration.
+
+### Overlay files
+- `Campaigns/Sands of Desolation/Other/Arcane Smokes.md`
+- `Campaigns/Sands of Desolation/Other/Arthur Morgan.md`
+- `Campaigns/Sands of Desolation/Other/Damien Castellanos.md`
+- `Campaigns/Sands of Desolation/Other/Soren.md`
+- `Campaigns/Sands of Desolation/Other/Unidentified Magical Tricorn Hat.md`
+- `Campaigns/Sands of Desolation/Other/Wild Magic - Revised.md`
+- `Campaigns/Sands of Desolation/The Party/Diane.md`
+- `Campaigns/Sands of Desolation/The Party/Grayson.md`
+- `Campaigns/Sands of Desolation/The Party/Phoebe.md`
+- `Campaigns/Sands of Desolation/The Party/Qhira.md`
+- `Campaigns/Sands of Desolation/The Party/Shared Body.md`
+- `Campaigns/Sands of Desolation/The Party/Veldrin.md`
+- `Campaigns/Sands of Desolation/The Party/Wasabi Meowgi.md`
+- `Campaigns/Sands of Desolation/The Party/Weary.md`
+- `Worlds/Astodan/People/Boofie.md`
+- `Worlds/Astodan/People/Captain Richard.md`
+- `Worlds/Astodan/People/Graves Hellborne.md`
+- `Worlds/Astodan/People/Leshy.md`
+- `Worlds/Astodan/People/Nameless Tricorn Skeleton.md`
+- `Worlds/Astodan/People/Quoth.md`
+- `Worlds/Astodan/People/Skeletor.md`
+- `Worlds/Astodan/People/Sprout.md`
+- `Worlds/Astodan/People/Stan Callahan-Morgan.md`
+- `Worlds/Astodan/People/Sylas.md`
+- `Worlds/Astodan/People/Xerac.md`
+- `Worlds/Astodan/People/Zayn Elrash.md`
+- `Worlds/Astodan/Places/Arthur's Family Farm.md`
+- `Worlds/Astodan/Places/Gilded Lands.md`
+- `Worlds/Astodan/Places/Griffin Empire.md`
+- `Worlds/Astodan/Places/Hallowed Bastion.md`
+- `Worlds/Astodan/Places/Sparrow.md`
+- `Worlds/Astodan/Places/Western Border Gate.md`
+
+
+### Owner worldbuilding clarifications (December 13, 2026)
+
+1. Grayson remains human and is level 16; owner does not recall whether his class build changed. Current class/subclass remain unknown; historical Warlock retained.
+2. Grey Roots correspondence with Arthur’s family farm is not recalled. Keep descriptive farm title, no asserted alias.
+3. Stan’s wife’s name is not recalled. No new named profile.
+4. Boofie is canonical; Boofy was the owner’s misspelling. Correct current profile prose and links, retain misspelling as a compatibility alias until journal integration; preserve verbatim evidence.
+5. Captain Richard is probably Old Guard (tentative recollection); mark affiliation Probable and membership status Unknown.
+
+Revised worldbuilding overlay supersedes the review ZIP. Session journals, quests, mysteries and deferred evidence are not changed by this overlay. Canonical spelling will be applied to reconstructed journal prose and links during integration without rewriting original source evidence.
+
+
+### Owner worldbuilding follow-up (December 13, 2026)
+
+- Owner approves remaining worldbuilding and requests Friendly attitude for Arthur’s Family Farm; updated place metadata from Indifferent to Friendly. Stan’s individual attitude is unchanged.
+- Owner requests the Shared Body image be shown. Existing character reference artwork callout is expanded by default; original image and historical interpretation are unchanged.
+- Zayn attitude discussion: recommend Helpful toward Arthur privately, retain general Unknown pending owner decision / party-facing evidence; no Zayn metadata change in this patch.
+
+
+## Quest and mystery review — Batch 24 (December 13, 2026)
+
+Proposed for owner review; not final approval.
+
+- New quest #29 Find and Return Arthur, Active, priority 4 (personal side quest alongside the urgent undead expedition). Diane's conditional promise and Weary signing as collateral are preserved. No inferred breach penalty, no private knowledge assigned to Diane or Weary.
+- Defeat the Necropolis: travel milestone complete at the overlooking dune, not city entry or defeat. Parent Oppose the Undead remains active.
+- What Became of Grayson: recommend Partially Answered because the original summary asks what actually happened during the exchange; his return resolves the disappearance but not its cause. Owner may choose to close if the intended primary question was survival/whereabouts. No additional Grayson mystery created.
+- Separation remains Partially Answered. Integrate the octopus and private recall/restoration/origins evidence without resolving contradictory experiences or promoting private knowledge. Do not split origins into a redundant new mystery. Graves’s Son remains Unresolved; his statements do not name the son.
+- Who Is Scrying on the Party remains Unresolved; second interruption and later absence of a sensor do not identify observer. New Who Is Following Veldrin, Unresolved, distinct physical follower; authorship of journal entries is a question, not fact. No linkage established to Qhira’s pursuit or scrying.
+- Emptying Necropolis and Xerac’s Iterations remain Partially Answered; envoy and storm are evidence, not proof of hierarchy or causal link. What Became of Havoc remains Partially Answered; Grayson’s return does not answer Havoc’s fate.
+- No new quest for temporary balloon emergency, Wasabi’s absence, Boofie’s rescue, or speculation about Zayn’s intentions. Unrevealed surge remains deferred with no lookup or spoilers; missing item properties and other minor details left for separate evidence review.
+- No journal replacements or dashboard edits; reciprocal journal links and manual rename verification deferred to integration. Zayn general attitude unchanged.
+
+### Review overlay
+- `Campaigns/Sands of Desolation/Quest Board/Defeat the Necropolis.md`
+- `Campaigns/Sands of Desolation/Quest Board/Oppose the Undead in the Material Plane.md`
+- `Campaigns/Sands of Desolation/Quest Board/Find and Return Arthur.md`
+- `Campaigns/Sands of Desolation/Mysteries/What Became of Grayson.md`
+- `Campaigns/Sands of Desolation/Mysteries/The Separation of Arthur, Damien and Soren.md`
+- `Campaigns/Sands of Desolation/Mysteries/Who Is Scrying on the Party.md`
+- `Campaigns/Sands of Desolation/Mysteries/The Emptying Necropolis.md`
+- `Campaigns/Sands of Desolation/Mysteries/Graves’s Son.md`
+- `Campaigns/Sands of Desolation/Mysteries/Xerac's Iterations.md`
+- `Campaigns/Sands of Desolation/Mysteries/What Became of Havoc.md`
+- `Campaigns/Sands of Desolation/Mysteries/Who Is Following Veldrin.md`
+
+
+### Owner quest and mystery decisions (December 13, 2026)
+
+- **What Became of Grayson:** Resolved. Mason explicitly approves closing the mystery on the strength of Grayson's confirmed return in Session 82. Retain the unanswered historical details in the existing note, incorporate future evidence there, and reopen if warranted. The prior Partially Answered proposal above is superseded; no additional Grayson mystery created.
+- **Find and Return Arthur:** Approved as an Active priority 4 (Side Quest) quest. No change to the conditional magical agreement or its progression.
+- **Who Is Following Veldrin:** Approved as a separate Unresolved mystery. Do not merge with Qhira's pursuer or the scrying investigation absent evidence.
+
+All three requested decisions are applied. The remaining reviewed quest/mystery notes are preserved unchanged. This approved overlay supersedes the review ZIP; journal files and Deferred Evidence remain untouched. Reciprocal links and local filename verification remain for integration.
+
+## Deferred Evidence review — Batch 24 (December 13, 2026)
+
+Checkpoint: normalized S82, August 28, 2026, including private S80.5 on August 15. Baseline: Batch 24 Initial, approved session and worldbuilding overlays (including follow-up), approved quests/mysteries overlay. Reopened prior ledger, latest cumulative reconstruction record, approved profiles, targeted A42–44 TXT excerpts, and the August 15 entry in Emily’s Hints 2026 Q3. Physical TXT line numbers include blank lines. No future-session recordings or unrevealed surge-table entries consulted for this pass. Preserve every earlier disposition not explicitly superseded. Count at most one meaningful follow-up opportunity per question per batch, not per session or mere party presence.
+
+### Carryover review
+
+| Origin / question | Count / disposition | Evidence and decision |
+|---|---|---|
+| B16 axes / B17–18 Veldrin deity and domain | Prior resolutions / nonblocking | A43 35–39 and A44 63 corroborate the wind goddess; deity and War Domain already registered from Dalton, no duplicate resolution. Axe properties/location unchanged. |
+| B17 A16 Fox soul-separation addressee | Owner extension remains | Arthur’s private account concerns a different event; Shadowfell arc not established as concluded. No attribution or spoiler outreach. |
+| B18 Goose subclass/acceptance; cursed skull custody | 1/2 each, unchanged | No identifiable new evidence; Wasabi’s skull vision is not the cursed skull item. |
+| B18 concealed surges, additional resurrection consequence, BearCrest gaps | Existing Low Priority / unrevealed effect | No disclosed answer. Apply spoiler-safe policy; no lookup or outreach. |
+| B19 Caspian race/subclass/attendance; Shadowfell time | Prior Low Priority / qualified partial answer | Unchanged. No River outreach. |
+| B19 Beaconer Plant activation/custody; Ozzy orb; dragon whistle/five scrolls | 1/2 each, unchanged | No identified item-specific evidence. |
+| B19 Thornwick pact/efreeti | Previous 2/2; optional Dalton clarification | No new identified terms or patron name; no repeat outreach. |
+| B19 Raven Queen marks on Jonks/JJ | Campaign Mystery | No new disclosed evidence. |
+| B20 shadow weapon distribution/properties; infernal contract wording/penalty/Insight; Capitolium spelling | 0/2; 1/2; 0/2, unchanged | No relevant evidence; Arthur's new magical contract is distinct from the earlier infernal contract. |
+| B21 duplicate Weary essence; Broken-Heart Locket; Garth promotion | 0/2 each, unchanged | No new identified evidence. |
+| B21 queen’s sources | 1/2, unchanged | A42 early discussion of retirement/previous queen does not address the intelligence sources; no second meaningful opportunity. |
+| B21 Veldrin bow | 1/2; partial advance | A44 497–499: fires toward ground from approximately 575 ft, states 600 ft range with Sharpshooter, and blinks beside Leshy. Corroborates prior bow blinking, not the item’s independent range, charges, name, rarity or full rules. Preserve prior profile and journal evidence. |
+| B22 Necroegg properties/custody; remaining Light Bomb custody; genie challenge | 1/2 each, unchanged | No relevant Shadowfell evidence; previously confirmed bomb survival remains resolved. |
+| B22 demilich phylactery | Optional Ask Now, unchanged | No identifiable new evidence. No repeat request. |
+| B23 Damien / Phantom Blades | 1/2 | S80.5 Q3 entry discusses Damien’s history and restoration, a relevant opportunity but does not identify guild membership. Suspected only; no disclosure inferred from private lore. |
+| B23 Frell/Krell; Slick; Jonks transformation mechanics | 0/2 each, unchanged | No new identifiable evidence; retain previously supported spellings and transformation descriptions. |
+| B23 Qhira race and Gunblade | Classification resolved; other details 1/2 | Owner confirms Artificer with homebrew Gunblade subclass; A43 373 and A44 223 corroborate Flash of Genius. Race and full subclass mechanics not established; no substitute rules. Already integrated in approved profile. |
+| B23 Phoebe genasi subtype | Resolved | A43 TXT 239 explicitly refers to the Water Genasi with white paint beside the walking tree. Context corroborates Phoebe and Leshy; approved profile already updated. |
+| B23 Weary STR/INT swap numerical values | 0/2, unchanged | No identified before/after scores tied to the swap. Other ability checks/stat chatter are not sufficient; no later sheet inference. |
+| B23 horse companion levels/arcane ram details | 1/2; partial evidence | A42 13 confirms Dawn and Dusk and existing sheets; A43 125–133 discusses their leveled stats (reported WIS 12, INT 2, STR 20; level 17 mentioned in a question). Exact individual levels, sheet values and arcane ram mechanics not verified. Do not infer level from party checkpoint or assign complete statblocks. |
+| B23 Potion of Polychromide source/rules | 0/2, unchanged | No identifiable new evidence. |
+
+### New questions and dispositions
+
+- **Await Evidence (0/2):** Grayson’s current class/subclass. Human and level 16 owner-confirmed; historical Warlock preserved, BBB’s Wizard/Bard claims unreliable as class identification. A44 00:31 contains a possible Artificer exchange, but speaker/meaning and actual build are not established; no metadata change. Veldrin’s child is newly disclosed character history; identity/fate unknown, retain journal/profile context and review if relevant rather than force outreach.
+- **Unrevealed Wild Magic / arcane smoke:** S82, A44 approximately 03:21, Wasabi roll 69; no observable effect, Wiley privately records something; column and outcome unknown to players. Deferred until disclosed in play; no deadline forcing lookup or inquiry. Earlier unrevealed surges receive the same treatment. Owner explicitly prefers not to look up unrevealed surges; PDF in SOD/Other is a reference for already revealed mechanics if needed, not a source for decoding secrets. No inferred outcome in OOC notes, journals, profiles or ledger. Handbook policy queued.
+- **Low Priority / evidence unavailable:** exact tricorn hat properties (privately messaged, owner does not recall), forgotten air elemental name, Grey Roots correspondence, Stan’s wife’s name, exact historical Zayn healing amount/date, Quoth’s current AC (prior-campaign values not current), precise temporary rhyming duration. Captain Richard probably Old Guard, not confirmed; Sprout likely remains with Stan, not certain. No repeated player requests for these gaps.
+- **Campaign Mysteries / journal questions:** Grayson’s return resolves What Became of Grayson by owner decision; retain unanswered historical details there, reopen only if warranted. Do not count that campaign-mystery resolution in the separate retrospective factual register. ADS separation, Graves’s son, Havoc, surveillance, Qhira pursuit, new Veldrin follower, Necropolis coordination and spires retain approved mystery dispositions. Phoebe’s well discovery remains unknown to party; Wasabi’s skull vision remains potential foreshadowing; no new notes or speculative connections in this pass.
+- **Dated sources:** August 15 Q3 private mini-session now integrated as S80.5, A Voice in the Void, between S80 and S81. Preserve Emily’s original account and distinguish her theories, Arthur’s personal knowledge and party knowledge. September–November flashback and other later source collections remain deferred until their chronology is reached. Do not backdate revelations.
+- **Ask Now:** no new mandatory questions. Earlier optional Ben, Emily and Dalton clarifications remain nonblocking; no assumed responses, repeat outreach or River contact.
+
+### Register and handoff
+
+31 counted retrospective resolutions (29 prior + 2): Phoebe’s Water Genasi subtype and Qhira’s Artificer/Gunblade classification. Qhira’s race and complete subclass mechanics remain open; bow and horse evidence are partial, not additional counted resolutions. Same-batch clarifications, Grayson’s campaign-mystery resolution and speculative lore are not register increments. No quest/mystery, profile, journal or original source edits in this evidence-only patch. Final integration, reciprocal links, journal renames and static audit still pending; local import/render and Git synchronization unverified.
+
+
+## Final audit and closeout
+
+**December 13, 2026 — final export: `Batch 24 Final.zip`.**
+
+- Input archive integrity passed; 2,673 files excluding directory entries. All 49 ordered approved patch files match the actual export exactly after mapping the three renamed journals. No duplicate legacy S84/S86 or private placeholder. Main journal numbers 0–90 are unique and consecutive, plus five fractional journals.
+- Closeout corrects 13 stale path-qualified tracker link occurrences (including the extra dot in the Penny filename), adds S80.5 to live chronology tables, corrects Boofie spelling in reconstructed journals, adds reciprocal journal links and fixes the PDF reference to the actual `Wild Magic System PDF.pdf` filename. Original source recordings and historical batch snapshots retained.
+- Grayson Active, Human, level 16, current class unknown; mystery Resolved. Arthur contract active priority 4. Veldrin follower separate unresolved mystery. Farm Friendly; Zayn general attitude Unknown. Spoiler-safe Wild Magic policy retained; no secret effects decoded for closeout. Deferred Evidence register 31, no evidence windows advanced twice.
+- Scoped YAML and new link checks, and static dashboard nesting checks for the four reviewed journals. Local Obsidian rendering of closeout edits, import and Git synchronization unverified.
+
+**Closeout:** 82/90 main sessions (91.1%); 82/88 original archive (93.2%); 24/27 batches (88.9%). Eight main sessions and three batches remaining. Batch 25: Sessions 83–85, A45–49. S80.5 excluded from main-session count.

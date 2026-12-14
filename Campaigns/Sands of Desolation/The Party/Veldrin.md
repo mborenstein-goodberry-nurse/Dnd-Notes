@@ -4,14 +4,14 @@ subtype: PC
 date: 04-03-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Elf adventurer, devotee of Aerdrie Faenya (wind goddess) and companion of Boofy.
+summary: Elf adventurer, devotee of Aerdrie Faenya (wind goddess) and companion of Boofie.
 status: Active
 aliases:
 - Veldrin Demos
 tags: []
 attitude: Helpful
 alignment: Lawful Good
-statusAsOf: '[[Telephone with Emily (Missed Session)]]'
+statusAsOf: '[[The Penny Drops]]'
 player: Dalton
 race: '[[Elf]]'
 class:
@@ -22,10 +22,10 @@ subclass:
 - '[[War Domain]]'
 level: 16
 home: null
-location: '[[Griffin Home]]'
+location: '[[Gilded Lands]]'
 affiliations: []
 relations:
-- person: '[[Boofy]]'
+- person: '[[Boofie]]'
   type: Companion
   certainty: Confirmed
 image: '[[z_Assets/Sands of Desolation/Veldrin.jpg]]'
@@ -76,13 +76,13 @@ startingLevel: 16
 
 
 
-Elf adventurer, Champion Fighter and War Domain Cleric (one Cleric level, confirmed by Dalton), devoted to **Aerdrie Faenya**, the goddess of the wind as described by Dalton, and companion of [[Boofy]].
+Elf adventurer, Champion Fighter and War Domain Cleric (one Cleric level, confirmed by Dalton), devoted to **Aerdrie Faenya**, the goddess of the wind as described by Dalton, and companion of [[Boofie]].
 
 ## Background & History
 
 
 
-Returns from Shadows Over Mourn; survived a Fey battle, spent time in a cave and has experience of warfare. Found Boofy in an abandoned castle; has cared for earlier generations of his companions.
+Returns from Shadows Over Mourn; survived a Fey battle, spent time in a cave and has experience of warfare. Found Boofie in an abandoned castle; has cared for earlier generations of his companions.
 
 ## Personality & Motivations
 
@@ -90,7 +90,7 @@ Returns from Shadows Over Mourn; survived a Fey battle, spent time in a cave and
 
 Encourages Thornwick to seek his son.
 
-He urges swift action to unite the Griffin Empire against the planar threat, pressing onward despite Diane’s caution. His companion [[Boofy]] helps guide the horses.
+He urges swift action to unite the Griffin Empire against the planar threat, pressing onward despite Diane’s caution. His companion [[Boofie]] helps guide the horses.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -330,7 +330,7 @@ if (mysteries.length) {
 
 - **[[All the Homies love Garth the Guild Guard]] (Session 58):** Travels with the Material Plane party to the Griffin Empire and stops in Bloomsburrow.
 
-- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Introduces [[Boofy]], who attempts to heal Diane’s scars and later helps her descend safely after Reverse Gravity.
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Introduces [[Boofie]], who attempts to heal Diane’s scars and later helps her descend safely after Reverse Gravity.
 
 - **[[What the hell happened at Tangambalanga]] (Session 60):** Explores the tower and is possessed by a spectral tiefling; initial party awareness uncertain.
 
@@ -338,11 +338,17 @@ if (mysteries.length) {
 
 - **[[Hit the Ground Running]] (Session 68):** Advocates haste, suffers red-moon hallucinations and disadvantage on ability checks; [[Weary]]’s [[True Seeing]] removes both. Corroborates the Red Queen’s concealed appearance.
 
-- **[[Corrupted Castle Calamity]] (Session 69):** Uses bow blinking and explicitly invokes War Priest for a bonus attack; his bow’s exact properties remain unknown. Dalton subsequently confirms the War Domain Cleric multiclass. Biara’s Chainshot hits him and [[Boofy]].
+- **[[Corrupted Castle Calamity]] (Session 69):** Uses bow blinking and explicitly invokes War Priest for a bonus attack; his bow’s exact properties remain unknown. Dalton subsequently confirms the War Domain Cleric multiclass. Biara’s Chainshot hits him and [[Boofie]].
 
 - **[[What Goes Up, Must Come Down]] (Session 70):** Uses Action Surge and bow attacks to deal **166 damage**, defeating Biara. Takes Jimminey’s exoskeleton head and banjo, gives Biara’s locket to Diane, and offers Goose a vacant place in the party.
 
-- **[[Telephone with Emily (Missed Session)]] (Session 71):** Feels watched on the castle stairs with BearCrest; follows Boofy as the moth flees. Joins the street battle.
+- **[[Telephone with Emily (Missed Session)]] (Session 71):** Feels watched on the castle stairs with BearCrest; follows Boofie as the moth flees. Joins the street battle.
+
+- **[[All's Well That Ends Well]] (Session 80):** States he is approximately 400 years old. Encounters a radiant octopus in Arthur’s family well, receives a temporary blessing, and parleys with a skeleton serving Xerac and devoted to Skeletor. Receives the [[Unidentified Magical Tricorn Hat]]. Boofie reports an unseen follower.
+
+- **[[Penny in the Air...]] (Session 81):** Permanently gives up the ability to summon his air elemental myrmidon in exchange for Aerdrie Faenya’s assistance with the balloon. The elemental’s name is forgotten. Retains the identified tricorn hat; Boofie is swept away.
+
+- **[[The Penny Drops]] (Session 82):** Reunites with Boofie and uses his bow teleport to land safely. Mentions an image involving his child from roughly 400 years earlier; this was new information to the party. Details unestablished.
 
 ## Additional Details
 
@@ -356,3 +362,4 @@ if (mysteries.length) {
 
 **Subclass and deity:** Dalton confirms one level of War Domain Cleric (his wording: “Warpriest cleric”), corroborating War Priest in A33 and A34. He names the goddess “Aerdrie Faynea”; conventional spelling Aerdrie Faenya used here, campaign-specific spelling not separately verified. Exact Fighter level allocation not separately confirmed. *Source: [[2026-12-11 Batch 21 Dalton Supplemental Clarifications]].* **Inventory additions:** Jimminey’s discarded head and banjo (S70).
 
+**Inventory / ability change (S81):** [[Unidentified Magical Tricorn Hat]] retained; ability to summon the air elemental myrmidon permanently relinquished. Exact name and hat properties unknown.

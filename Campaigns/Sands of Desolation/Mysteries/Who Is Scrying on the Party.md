@@ -4,7 +4,7 @@ date: 12-13-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Unresolved
-summary: Who has been watching or magically spying on the adventurers over the course of their journeys, why, and are the recurring incidents connected?
+summary: Who is behind the recurring surveillance of the adventurers, why, and are the active scrying effects and other observations connected?
 people:
 - '[[Diane]]'
 - '[[Weary]]'
@@ -20,8 +20,9 @@ places:
 - '[[Tower of Icarus]]'
 - '[[Sun Home]]'
 - '[[Shadowfell]]'
+- '[[Western Border Gate]]'
 firstSeen: '[[Battle for the Bulge]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Penny in the Air...|Penny in the Air...]]'
 tags: []
 ---
 # [[Who Is Scrying on the Party]]
@@ -55,6 +56,12 @@ The recurring observations warrant a shared investigation, but they do not estab
 
 > [!note]- Supplemental player recollection (December 13, 2026)
 > Mason estimates 90% certainty that the Session 5 golden eye was Gideon’s. Treat this as a strong suspicion, not established identification or evidence that Gideon was responsible for any later surveillance. See [[The Golden Eye of Icarus]] and [[Gideons Golden Eye Theory|the existing player theory]].
+
+- **[[Campaigns/Sands of Desolation/Session Journal/All's Well That Ends Well|All's Well That Ends Well]] (Session 80):** Protective magic again interrupts an active scrying effect at the western border gate, the second consecutive night with a detected interruption. The observer remains unidentified.
+- **[[Campaigns/Sands of Desolation/Session Journal/Penny in the Air...|Penny in the Air...]] (Session 81):** Weary recasts Mordenkainen's Private Sanctum; no sensor shatters on this occasion. This does not establish that surveillance has ended.
+
+Boofie's report of a creature physically following the group is tracked in [[Who Is Following Veldrin]]. A connection with magical surveillance or Qhira's pursuer is possible but not established.
+
 
 ## Discoveries
 

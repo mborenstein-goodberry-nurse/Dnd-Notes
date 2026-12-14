@@ -4,7 +4,8 @@ subtype: PC
 date: 03-29-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Changeling paladin; extracted and killed at Helm in Session 46. Presumed Dead in the party roster; later private awakening not known to companions.
+summary: Changeling paladin; extracted and killed at Helm in Session 46. Presumed Dead in the party roster; later private
+  awakening not known to companions.
 status: Presumed Dead
 aliases:
 - Arthur
@@ -32,6 +33,9 @@ relations:
 - person: '[[Sprout]]'
   type: Former warlock familiar (adopted by Soren after Arthur’s death)
   certainty: Confirmed by player review (Session 34)
+- person: '[[Stan Callahan-Morgan]]'
+  type: Adoptive father
+  certainty: Confirmed
 image: '[[z_Assets/Sands of Desolation/Arthur - Character Portrait.png]]'
 party: null
 sharedBody: '[[Shared Body]]'
@@ -339,6 +343,8 @@ if (mysteries.length) {
 > [!note]- Private character knowledge — Arthur
 > Arthur awakens separately in an empty place he recognizes as home, with pale metallic hands. He senses an observer and resolves to find his brothers. The location, nature of his body and individual level remain unknown. This awakening is not established as knowledge of the surviving party.
 
+- **[[All's Well That Ends Well]] (Session 80):** Diane and Weary meet his adoptive father and promise to find and return him if he survives. Sprout is presented to Stan. A radiant octopus appears in the family well; Veldrin suspects Arthur. The party does not know the full explanation.
+
 ## Additional Details
 
 **Class build (OOC, Emily, November 2026):** Oath of Redemption paladin. See [[Shared Body]] for historical common experiences and mechanics. The three builds do not establish which person controlled an ambiguous historical scene.
@@ -360,3 +366,6 @@ Independent abilities not yet verified.
 ### Inventory
 
 Independent inventory not yet verified; see [[Shared Body]] for historical equipment.
+
+> [!note]- Private character knowledge / reconstruction context
+> Owner confirms the radiant octopus is Arthur; the mechanism and party certainty are unresolved. In [[A Voice in the Void]] (80.5), Arthur intermittently regains consciousness and sensory perception. Zayn says he was recalled to New Phyrexia and is essential to restoring Damien and Soren. Arthur gives false names for his parents; Quoth is tasked to locate them. Graves apologizes for the forced separation. The relation to the S78 awakening and S80 manifestation remains unknown. Party-facing Presumed Dead status remains unchanged.

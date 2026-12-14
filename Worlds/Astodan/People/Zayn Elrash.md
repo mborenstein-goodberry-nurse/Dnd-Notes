@@ -16,13 +16,20 @@ affiliations:
   role: Historical member
   status: Unknown (present day)
   certainty: Confirmed (retrospective OOC)
-relations: []
+relations:
+- person: '[[Quoth]]'
+  type: Companion
+  certainty: Confirmed
+- person: '[[Arthur Morgan]]'
+  type: Previously healed by Arthur
+  certainty: Owner retrospective account
 aliases:
 - Zayn
 - Zayine
 - Zayne
 - Zaiyne
-summary: Historical Arcana Unleashed member identified in the existing portrait record; later history retained separately as OOC lore.
+summary: Historical Arcana Unleashed member identified in the existing portrait record; later history retained separately
+  as OOC lore.
 portrait: '[[z_Assets/Sands of Desolation/Zayn Elrash (Arcana Unleashed).png]]'
 tags: []
 ---
@@ -296,6 +303,8 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** The group discovers the Arcana Unleashed portrait. The existing painting note names Zayn (originally spelled Zayine), but Zach’s account does not document the party identifying him at the ball.
 
+- **Earlier encounter (undated):** Arthur and Thornwick, while drunk, discover Zayn severely injured and on life support beneath the Pirate King’s castle. Quoth tends him; Arthur uses substantial Lay on Hands to help him, unaware of his past. The exact date and healing amount remain unverified.
+
 ## Additional Details
 
 > [!warning]- ✧ Arcana Unleashed — retrospective artwork and lore
@@ -306,3 +315,6 @@ if (mysteries.length) {
 >
 > **Later cybernetic appearance**
 > ![[z_Assets/Sands of Desolation/Zayn Elrash (Cybernetic Form).png|240]]
+
+> [!note]- Private character knowledge / reconstruction context
+> [[A Voice in the Void]] (80.5): Zayn addresses Arthur as his former savior and promises to restore him. He describes the recall mechanism, Damien and Soren’s condition, and Sylas’s past intervention, then instructs Quoth to find Arthur’s parents. This is private to Arthur. Zayn’s alive status and location in this scene are not promoted to general party knowledge; his profile retains the earlier public-facing metadata. The previous-campaign antagonist history remains in its existing OOC callout.

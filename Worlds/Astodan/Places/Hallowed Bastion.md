@@ -9,7 +9,7 @@ status: Active
 campaigns:
 - Sands of Desolation
 locationType: Large Town
-statusAsOf: '[[We Give a Celestial a Piss Kink]]'
+statusAsOf: '[[The Penny Drops]]'
 parentLocation: '[[Gilded Lands]]'
 map: null
 location: null
@@ -679,6 +679,10 @@ if (results.length) {
 - **[[We Give a Celestial a Piss Kink|Session 4]]:** After the Blood Games, [[Falatir]] accepted [[Xerac]]'s after-death soul-and-service bargain in exchange for a shard. Xerac offered the survivors release if they took [[Grayson]], [[Krieg]], and [[Cain]] with them; the company recovered its belongings and departed the crumbling Hallowed Bastion at dawn. Xerac claimed he had been confined there for centuries, but his account and the site's ultimate fate were not independently verified.
 
 - **[[What Goes Up, Must Come Down]] (Session 70):** Discussed as the first of three urgent objectives in the queen’s briefing. The group recalls its history and reports concerning the undead.
+
+- **[[Penny in the Air...]] (Session 81):** Phoebe and Leshy reach a dune overlooking the sunken Necropolis. A storm of sand and dust forms above it; party is still outside the city.
+
+- **[[The Penny Drops]] (Session 82):** The adventurers reunite on a dune overlooking the Necropolis; neither the cause of the storm nor the state of the city interior is established.
 
 ## Additional Details
 

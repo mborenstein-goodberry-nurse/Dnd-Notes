@@ -9,14 +9,14 @@ status: Active
 aliases:
 - Wisabi Meowbi
 tags: []
-statusAsOf: '[[Old Friends, New Allies|Old Friends, New Allies]]'
+statusAsOf: '[[The Penny Drops]]'
 player: Daniel
 race: '[[Tabaxi]]'
 class: '[[Monk]]'
 subclass: '[[Way of Shadow]]'
 level: 16
 home: null
-location: '[[Sparrow]]'
+location: '[[Gilded Lands]]'
 affiliations: []
 relations: []
 image: null
@@ -302,6 +302,12 @@ if (mysteries.length) {
 - **[[Telephone with Emily (Missed Session)]] (Session 71):** Introduced after Jimminey’s banishment. Attacks a [[Manticore]] outside the castle; several adventurers join him in smoking an unspecified substance. No backstory or subclass feature established.
 
 - **[[Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Befriends the cursed Hell Knight brothers and helps conceal them with [[Pass Without Trace]]. Communicates in Abyssal through monk ability; Way of Shadow subclass confirmed. Buys 12 arcane smokes and one tonic for **175 gp** with party assistance. Repeated use causes temporary exhaustion and wild effects; lasting mechanics unknown.
+
+- **[[All's Well That Ends Well]] (Session 80):** Temporarily leaves the group after the well incident. Boofie retrieves him. Privately experiences a vision of his companions’ skulls and interprets it as a duty to protect them. Reports **6 arcane smokes** remaining.
+
+- **[[Penny in the Air...]] (Session 81):** Disappears in a puff of smoke; Veldrin believes his goddess has taken him to a smoke deity. OOC: Daniel’s temporary absence.
+
+- **[[The Penny Drops]] (Session 82):** Returns during the falling emergency and survives using Shadow Step. Uses an arcane smoke, rolls **69**, and Wiley records an unrevealed effect. No outcome is inferred.
 
 ## Additional Details
 

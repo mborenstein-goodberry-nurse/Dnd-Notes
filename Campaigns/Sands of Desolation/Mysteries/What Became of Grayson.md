@@ -3,17 +3,18 @@ type: Mystery
 date: 11-19-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Unresolved
-summary: "Grayson disappeared into black smoke during the Hero's Bane exchange; what actually happened to him?"
+status: Resolved
+summary: Grayson’s disappearance is resolved by his return to the Material Plane party under the false identity Triple B, revealed in metallic skeletal form in Session 82.
+  The exchange, return mechanism, changed appearance and disguise remain unexplained historical details.
 people:
-  - "[[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]]"
-  - "[[Campaigns/Sands of Desolation/The Party/Weary|Weary]]"
-  - "[[Worlds/Astodan/People/Havoc|Havoc]]"
+- '[[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]]'
+- '[[Campaigns/Sands of Desolation/The Party/Weary|Weary]]'
+- '[[Worlds/Astodan/People/Havoc|Havoc]]'
 organizations: []
 places:
-  - "[[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]"
-firstSeen: "[[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]]"
-lastSeen: "[[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]]"
+- '[[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]'
+firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Penny Drops|The Penny Drops]]'
 tags: []
 ---
 # [[Campaigns/Sands of Desolation/Mysteries/What Became of Grayson|What Became of Grayson]]
@@ -34,6 +35,12 @@ tags: []
 - In [[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]], [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] picked up [[Campaigns/Sands of Desolation/Other/Havoc's Sword|Hero's Bane]], disappeared during an exchange and was not seen afterward. [[Worlds/Astodan/People/Havoc|Havoc]] manifested and [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] regained his missing soul.
 - Companions referred to Grayson as dead in the next session; **Presumed Dead** is the appropriate party status at this checkpoint.
 - No direct recording preserves Grayson's destination, the mechanics of the exchange, or confirmation of permanent death.
+
+
+- **[[Campaigns/Sands of Desolation/Session Journal/All's Well That Ends Well|All's Well That Ends Well]]–[[Campaigns/Sands of Desolation/Session Journal/Penny in the Air...|Penny in the Air...]] (Sessions 80–81):** A stranger calling himself Bartemous Barry Bardington (Triple B) joins the Material Plane party and gives conflicting Wizard and Bard claims. The identity is not yet revealed to the characters.
+- **[[Campaigns/Sands of Desolation/Session Journal/The Penny Drops|The Penny Drops]] (Session 82):** Triple B's illusory appearance falls away, revealing a metallic skeleton recognized as [[Grayson]]. The player confirms this identification; "Magic" in the transcript may be a table joke, not an established alias. Grayson is no longer Presumed Dead and is active with the Material Plane group.
+
+**Resolution (Session 82):** Grayson has returned and is active with the Material Plane party. His disappearance and fate are sufficiently answered to close this mystery. The events during and after the Hero’s Bane exchange, his return mechanism, metallic skeletal form and motives for the disguise remain unexplained historical details. Additional discoveries can be incorporated into this resolved note; reopen it if later evidence warrants further investigation. His current class is a separate reconstruction detail.
 
 
 ## Discoveries
@@ -177,5 +184,5 @@ if (!hasAssociations) {
 - [[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]]
 - [[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]
 
-> [!warning]- Do not prematurely resolve
-> Do not assert that Grayson is definitely dead, imprisoned, or otherwise located without confirming session evidence.
+> [!note]- Remaining historical questions
+> Grayson’s return resolves his disappearance; it does not establish what happened during the exchange or explain his changed form. Preserve new evidence here and reopen only if further investigation is warranted.

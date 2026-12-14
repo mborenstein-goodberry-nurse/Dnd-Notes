@@ -56,7 +56,7 @@ Arthur's final historical working level was 13 at S46; Damien and Soren share th
 - [[Damien Castellanos]] — modified Oath of Treachery paladin; survives S46 with Soren; presumed dead after S78 from the party perspective.
 - [[Soren]] — Oathbreaker paladin; survives S46 with Damien; presumed dead after S78 from the party perspective.
 
-> [!info]- Character reference artwork (December 2026)
+> [!info]+ Character reference artwork (December 2026)
 > ![[z_Assets/Sands of Desolation/Arthur Damien Soren - Character Reference.png|600]]
 > Depicted independently for reference; artwork alone does not establish historical simultaneous bodies.
 
@@ -119,3 +119,6 @@ Before S46, named historical appearances may refer to Arthur as presented or to 
 ## Reconstruction Notes
 
 The old Arthur roster record combined his biography and the body's mechanics. It is superseded by these four records. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 23 - Reconstruction Record|Batch 23 reconstruction record]] for the original text and decisions.
+
+> [!note]- Private account, Session 80.5
+> In [[A Voice in the Void]], Zayn describes the brothers as physically present but spiritually absent. This does not establish that the destroyed shared body was restored, nor that they have separate permanent bodies. Retain the historical roster anchor and party-facing Presumed Dead status.

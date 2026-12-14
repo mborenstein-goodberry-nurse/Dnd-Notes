@@ -6,19 +6,20 @@ campaign: Sands of Desolation
 world: Astodan
 player: Ben
 race: null
-class: Gunblade (Homebrew)
+class: '[[Artificer]]'
 level: 16
 status: Active
-statusAsOf: '[[Old Friends, New Allies|Old Friends, New Allies]]'
+statusAsOf: '[[The Penny Drops]]'
 home: null
-location: '[[Sparrow]]'
+location: '[[Gilded Lands]]'
 affiliations: []
 relations: []
 aliases: []
-summary: Returning companion of Diane and Weary; Gunblade pursuing a year-long experiment involving the Necropolis.
+summary: Returning Artificer (homebrew Gunblade subclass) pursuing a year-long experiment involving the Necropolis.
 image: null
 tags: []
 party: Material Plane
+subclass: Gunblade (Homebrew)
 ---
 # Qhira
 
@@ -60,7 +61,7 @@ party: Material Plane
 
 
 
-Qhira is a returning adventurer played by Ben. She now uses a homebrew Gunblade class; race, earlier class and detailed class mechanics are not established. Her working level is **16** with the Material Plane party.
+Qhira is a returning adventurer played by Ben. She is an Artificer with the homebrew Gunblade subclass (owner-confirmed); race, earlier class and full subclass mechanics are not established. Her working level is **16** with the Material Plane party.
 
 ## Background & History
 
@@ -304,5 +305,11 @@ if (mysteries.length) {
 ## Campaign History & Knowledge
 
 - **[[Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Reunites with Diane and Weary in Sparrow and joins their expedition. Offers lodging through a mining clan near the wall and mountain.
+
+- **[[All's Well That Ends Well]] (Session 80):** Seeks rare steel for the Dwarven Forge. Reinforces the border gate with a **tools check of 22**; overhears Veldrin’s parley and informs Diane.
+
+- **[[Penny in the Air...]] (Session 81):** Oversees balloon construction, uses Flash of Genius and commands three tiny wooden servants.
+
+- **[[The Penny Drops]] (Session 82):** Her attacks and those of her three servants end Weary’s hostile dragon form. Flies to safety.
 
 ## Additional Details

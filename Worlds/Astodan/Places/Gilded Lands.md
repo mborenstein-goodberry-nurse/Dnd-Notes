@@ -9,7 +9,7 @@ status: Active
 campaigns:
 - Sands of Desolation
 locationType: Kingdom
-statusAsOf: '[[All the Homies love Garth the Guild Guard]]'
+statusAsOf: '[[The Penny Drops]]'
 parentLocation: '[[The Grand Eye]]'
 map: null
 location: null
@@ -682,6 +682,12 @@ if (results.length) {
 - **[[What Goes Up, Must Come Down]] (Session 70):** Queen Isabel reports dead spilling forth from the [[Hallowed Bastion|Necropolis]], reinforcing earlier reports of undead incursion. No current settlement survey or government status established.
 
 - **[[Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Queen Isabel reports the region is overwhelmed by undead from the Necropolis, with imperial and Dwarven Forge assistance. Northern attacks appear more organized than western attacks.
+
+- **[[All's Well That Ends Well]] (Session 80):** Party crosses the fortified western border and observes desert, dead trees and remains.
+
+- **[[Penny in the Air...]] (Session 81):** Phoebe and Leshy pass multiple ruined settlements en route to the sunken Necropolis. A funnel of sand and dust forms above the city.
+
+- **[[The Penny Drops]] (Session 82):** The party survives the aerial emergency and reunites on a dune overlooking the city. Cause of the storm unknown.
 
 ## Additional Details
 

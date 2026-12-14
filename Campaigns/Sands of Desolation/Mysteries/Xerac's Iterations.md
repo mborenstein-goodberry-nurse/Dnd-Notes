@@ -4,16 +4,17 @@ date: 12-12-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: How do Xerac’s multiple iterations exist, what does destroying one accomplish,
-  and is he the lich the Fox claims directs planar convergence?
+summary: How do Xerac’s multiple iterations exist, what does destroying one accomplish, and is he the lich the Fox claims directs planar convergence?
 people:
 - '[[Worlds/Astodan/People/Xerac|Xerac]]'
 - '[[Worlds/Astodan/People/Skeletor|Skeletor]]'
 - '[[Worlds/Astodan/People/The Fox|The Fox]]'
+- '[[Nameless Tricorn Skeleton]]'
 organizations: []
-places: []
+places:
+- '[[Gilded Lands]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Skull and Bones|Skull and Bones]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Skull and Bones|Skull and Bones]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/All''s Well That Ends Well|All''s Well That Ends Well]]'
 tags: []
 ---
 # Xerac's Iterations
@@ -33,6 +34,9 @@ tags: []
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]] (Session 75):** The Fox claims an unnamed lich above the Shadowfell directs the merger. This is context, not identification of Xerac.
 - **[[Campaigns/Sands of Desolation/Session Journal/Skull and Bones|Skull and Bones]] (Session 76):** The party destroys a demilich identified at the table as an iteration of Xerac and discusses multiple copies. The skull speaks favorably of Skeletor and reports his retreat. Its destruction does not establish Xerac’s permanent death, the nature of the copies, the role of a phylactery, or the identity of the lich above. Mason tentatively corroborates the demilich identification; he arrived late.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/All's Well That Ends Well|All's Well That Ends Well]] (Session 80):** The nameless skeletal envoy in the Material Plane identifies Xerac as its master and professes devotion to Skeletor. This is additional evidence of ongoing undead allegiance to Xerac, but does not identify which iteration is involved or prove he directs the merger.
+
 
 ## Discoveries
 

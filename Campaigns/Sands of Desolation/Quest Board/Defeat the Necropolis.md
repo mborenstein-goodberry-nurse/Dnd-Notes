@@ -15,18 +15,22 @@ pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
 reconstructionOriginalStatus: Active
-summary: Travel to Hallowed Bastion and stop the lich and the undead outbreak in the Gilded Lands; Queen Isabel reiterates this as the primary regional objective in Session 79.
+summary: The party has reached a dune overlooking Hallowed Bastion after crossing the Gilded Lands and surviving an aerial emergency; investigate
+  and stop Xerac and the undead threat. Entry into the city is not yet established.
 tags: []
 questGiver: '[[Queen Isabel]]'
 assigned: '[[What Goes Up, Must Come Down]]'
 people:
 - '[[Xerac]]'
 - '[[Qhira]]'
+- '[[Nameless Tricorn Skeleton]]'
+- '[[Skeletor]]'
 places:
 - '[[Gilded Lands]]'
 - '[[Hallowed Bastion]]'
 - '[[Griffin Home]]'
 - '[[Sparrow]]'
+- '[[Western Border Gate]]'
 organizations: []
 mysteries:
 - '[[The Emptying Necropolis]]'
@@ -61,7 +65,7 @@ Queen Isabel reports that the dead are spilling from the Necropolis, identified 
 
 #### Progression
 
-- [ ] Travel to the Necropolis
+- [x] Travel to the Necropolis (reached the overlooking dune; not yet inside the city)
 - [ ] Investigate the source and extent of the undead threat
 - [ ] Defeat or otherwise stop the threat
 
@@ -70,6 +74,10 @@ Queen Isabel reports that the dead are spilling from the Necropolis, identified 
 - **[[What Goes Up, Must Come Down]] (Session 70):** The queen reports the undead outbreak, and the party agrees to address this first.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Queen Isabel reports that the Gilded Lands are overwhelmed and northern undead are more organized than western attackers. She reiterates the Necropolis and its resident lich as the priority. The party leaves Griffin Home, reaches Sparrow to resupply, and Qhira joins seeking experimental materials. They have not yet reached the Necropolis.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/All's Well That Ends Well|All's Well That Ends Well]] (Session 80):** At the western border gate, a skeletal envoy identifying Xerac as its master offers conditional passage and threatens retaliation against aggression. Veldrin requests a meeting, but does not accept the condition that the party surrender their flesh and join the undead. No alliance or safe entry is secured.
+- **[[Campaigns/Sands of Desolation/Session Journal/Penny in the Air...|Penny in the Air...]]–[[Campaigns/Sands of Desolation/Session Journal/The Penny Drops|The Penny Drops]] (Sessions 81–82):** Phoebe and Leshy scout to a dune overlooking the sunken city. The rest of the party survives the storm and aerial battle and reunites there. The approach is complete, but they have not entered the Necropolis or stopped the outbreak.
+
 
 #### Rewards
 

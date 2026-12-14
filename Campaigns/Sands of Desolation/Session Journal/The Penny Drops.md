@@ -6,7 +6,7 @@ campaign: Sands of Desolation
 world: Astodan
 fc-calendar: Sands of Desolation
 fc-category: Sessions
-summary: The party battles Weary in his hostile dragon form while falling toward the Necropolis. All survive the descent, Boofy reunites with Veldrin, and Triple B is revealed to be Grayson in a metallic skeletal form.
+summary: The party battles Weary in his hostile dragon form while falling toward the Necropolis. All survive the descent, Boofie reunites with Veldrin, and Triple B is revealed to be Grayson in a metallic skeletal form.
 tags: []
 gameDate: Unknown (historical date not verified)
 party: Material Plane
@@ -44,7 +44,7 @@ party: Material Plane
 > > > [!grid|col-2]
 > > > > [!todo|green no-title no-icon]
 > > > > ### People & Encounters
-> > > > - Boofy, [[Leshy]], three tiny wooden soldiers
+> > > > - [[Boofie]], [[Leshy]], three tiny wooden soldiers
 > > >
 > > > > [!todo|purple no-title no-icon]
 > > > > ### Gains
@@ -54,7 +54,7 @@ party: Material Plane
 > > > [!todo|red no-title no-icon]
 > > > ### Conditions
 > > > - [[Weary]]: dragon form ended; blindness removed
-> > > - [[Veldrin]]: reunited with Boofy
+> > > - [[Veldrin]]: reunited with Boofie
 > > > - [[Wasabi Meowgi]]: unidentified smoke effect
 > > > - [[Grayson]]: disguise dropped; identity revealed
 > >
@@ -72,8 +72,8 @@ party: Material Plane
 > > **Surfing the storm**
 > > - Veldrin surfs on his animated shield and Leshy approaches the landing zone.
 > > ---
-> > **Boofy returns**
-> > - Boofy rides the storm back to Veldrin, who teleports to the ground.
+> > **Boofie returns**
+> > - Boofie rides the storm back to Veldrin, who teleports to the ground.
 > > ---
 > > **Weary awakens**
 > > - Qhira and her tiny servants end the dragon form; Weary is conscious.
@@ -88,7 +88,7 @@ party: Material Plane
 > > - Triple B's disguise falls away, revealing a metallic skeleton recognized as [[Grayson]].
 >
 > > [!footer]
-> > **Previous Session:** [[Penny in the Air...]]
+> > **Previous Session:** [[Campaigns/Sands of Desolation/Session Journal/Penny in the Air...|Penny in the Air...]]
 
 ## Log
 
@@ -120,9 +120,9 @@ party: Material Plane
 
 [[Veldrin]] places his animated shield beneath his feet and surfs through the air toward Leshy. An **[[Acrobatics]] check of 22** allows him to slow his fall by **10 feet**. [[Qhira]], Triple B and Wasabi continue engaging the dragon as Diane falls. The dragon uses poison breath and continues trying to fend off the adventurers. Wasabi repeatedly targets one eye; a failed Constitution save eventually blinds that eye temporarily.
 
-### Boofy returns
+### Boofie returns
 
-Boofy, swept away in the previous session, makes a **[[Survival]] check of 18**. He appears limp but is riding the winds and returns to [[Veldrin]]. Veldrin has him shrink down and places him in his pocket. At approximately **575 feet** above the ground, Veldrin shoots an arrow toward the ground and teleports to its destination, arriving beside Leshy and Phoebe. He subsequently explains that his desire to fly in the balloon was associated with an image involving his child from approximately 400 years ago. This is new information to the party; the details of the experience remain unclear.
+Boofie, swept away in the previous session, makes a **[[Survival]] check of 18**. He appears limp but is riding the winds and returns to [[Veldrin]]. Veldrin has him shrink down and places him in his pocket. At approximately **575 feet** above the ground, Veldrin shoots an arrow toward the ground and teleports to its destination, arriving beside Leshy and Phoebe. He subsequently explains that his desire to fly in the balloon was associated with an image involving his child from approximately 400 years ago. This is new information to the party; the details of the experience remain unclear.
 
 ### Weary awakens
 
@@ -136,7 +136,7 @@ The party reasons that destroying the dragon form should restore Weary's ability
 
 [[Wasabi Meowgi]] smokes while falling and rolls **69**. Nothing visibly changes, but the DM records an undisclosed effect. Wasabi accelerates toward the ground, eventually reaching safety using Shadow Step. [[Diane]] falls onto Bigby's Hand, taking substantial bludgeoning damage but surviving. Qhira is able to fly to the ground. Diane casts Lesser Restoration to remove Weary's blindness and Death Ward on him before being carried down to safety. The blindness does not persist beyond this encounter. Weary moves the hand downward until its duration is nearly exhausted. From approximately **150 feet** up, he repeatedly uses subtle [[Silent Image]] to trigger the Astral Shard's **30-foot teleportation**, making five surge checks. The final casting triggers a surge after reaching the ground. The adjudicated effect grants advantage on the next action relevant to a rhyme or song he speaks or sings. The effect is temporary, probably lasting until the next [[Long Rest]]; the exact duration and repetition rules are not independently established.
 
-All adventurers reach the ground alive. The party reunites on a dune overlooking the Necropolis as sand and dust continue to sweep over the city.
+All adventurers reach the ground alive. The party reunites on a dune overlooking the Necropolis, completing the travel objective of [[Defeat the Necropolis]] and advancing [[Oppose the Undead in the Material Plane]], as sand and dust continue to sweep over the city.
 
 ### The penny drops
 
@@ -144,7 +144,7 @@ The illusion concealing Triple B falls away, revealing a metallic skeleton. He g
 
 ## ✧ Questions & Mysteries
 
-- How did [[Grayson]] survive or return after his disappearance, and why did he use the identity of Triple B?
+- [[What Became of Grayson]] — Resolved by his return; how he returned and why he used the identity of Triple B remain unexplained. See also [[What Became of Havoc]].
 - What effect did Wasabi's smoke roll of **69** produce?
-- What is causing the storm over the Necropolis?
+- [[The Emptying Necropolis]] — What is causing the storm over the Necropolis?
 - What did Veldrin experience involving his child and the balloon?

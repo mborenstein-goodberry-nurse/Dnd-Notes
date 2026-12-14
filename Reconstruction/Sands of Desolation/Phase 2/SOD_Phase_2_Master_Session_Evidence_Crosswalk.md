@@ -145,7 +145,7 @@ Legend: **A** = existing numbered phone recording, **B** = early unidentified-ba
 | 82 | [[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky]] | 07-24-2026 | A39, A40 | — | — | — | Audio candidate |
 | 83 | [[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]] | 07-31-2026 | A41; approved in B23 | — | — | — | Audio candidate |
 | 84 | [[All's Well That Ends Well]] | 08-14-2026 | A42 | — | — | — | Audio candidate |
-| 85 | [[Campaigns/Sands of Desolation/Session Journal/Penny in the Air....]] | 08-21-2026 | A43 | — | — | — | Audio candidate |
+| 85 | [[Campaigns/Sands of Desolation/Session Journal/Penny in the Air...]] | 08-21-2026 | A43 | — | — | — | Audio candidate |
 | 86 | [[The Penny Drops]] | 08-28-2026 | A44 | — | — | — | Audio candidate |
 | 87 | [[Campaigns/Sands of Desolation/Session Journal/Daniel's Last Session]] | 09-04-2026 | A45, A46 | — | — | — | Audio candidate |
 | 88 | [[Campaigns/Sands of Desolation/Session Journal/Session 88]] | 09-11-2026 | A47 | — | — | — | Audio candidate |
@@ -184,9 +184,10 @@ The June 12 and June 25, 2026 sessions were recovered from contemporaneous playe
 | 77 | 81 | 07-17-2026 | [[Campaigns/Sands of Desolation/Session Journal/A Change of Feathers|A Change of Feathers]] | Emily Q3 July 17 + A39 recap; partial, approved in B23 |
 | 78 | 82 | 07-24-2026 | [[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]] | A39–40; approved in B23 |
 | 79 | 83 | 07-31-2026 | [[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]] | A41; approved in B23 |
-| 80 | 84 | 08-14-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 84|Session 84]] | A42 |
-| 81 | 85 | 08-21-2026 | [[Campaigns/Sands of Desolation/Session Journal/Penny in the Air....|Penny in the Air...]] | A43 |
-| 82 | 86 | 08-28-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 86|Session 86]] | A44 |
+| 80 | 84 | 08-14-2026 | [[Campaigns/Sands of Desolation/Session Journal/All's Well That Ends Well|All's Well That Ends Well]] | A42 |
+| 80.5 | — | 08-15-2026 | [[Campaigns/Sands of Desolation/Session Journal/A Voice in the Void|A Voice in the Void]] | Emily Q3 private written account |
+| 81 | 85 | 08-21-2026 | [[Campaigns/Sands of Desolation/Session Journal/Penny in the Air...|Penny in the Air...]] | A43 |
+| 82 | 86 | 08-28-2026 | [[Campaigns/Sands of Desolation/Session Journal/The Penny Drops|The Penny Drops]] | A44 |
 | 83 | 87 | 09-04-2026 | [[Campaigns/Sands of Desolation/Session Journal/Daniel's Last Session|Daniel's Last Session]] | A45–46 |
 | 84 | 88 | 09-11-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 88|Session 88]] | A47 |
 | 85 | 89 | 09-18-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 89|Session 89]] | A48–49 |

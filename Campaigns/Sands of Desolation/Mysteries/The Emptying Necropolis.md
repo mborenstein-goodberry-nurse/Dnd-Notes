@@ -4,19 +4,23 @@ date: 12-10-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: Xerac and the Wastes are aligned, and undead are spilling from the Necropolis as the planes merge. Is the emptying part of a coordinated effort to conquer the Material Plane, and what are its timing, command structure and relationship to convergence?
+summary: Xerac and the Wastes are aligned, and undead are spilling from the Necropolis as the planes merge. Is the emptying part of a coordinated
+  effort to conquer the Material Plane, and what are its timing, command structure, relationship to convergence and the storm above the city?
 people:
 - '[[Diane]]'
 - '[[Weary]]'
 - '[[Queen Isabel]]'
 - '[[Xerac]]'
+- '[[Skeletor]]'
+- '[[Nameless Tricorn Skeleton]]'
+- '[[Phoebe]]'
 organizations: []
 places:
 - '[[Gilded Lands]]'
 - '[[Hallowed Bastion]]'
 - '[[The Wastes]]'
 firstSeen: '[[Omnomicon Question Session]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Penny Drops|The Penny Drops]]'
 tags: []
 ---
 # [[The Emptying Necropolis]]
@@ -43,6 +47,10 @@ tags: []
 - **Established campaign knowledge (player clarification, December 13, 2026):** [[Xerac]] and [[The Wastes]] are aligned. The exact session in which this alignment was established is not yet identified in this review; it is not a new Session 79 discovery.
 
 - **Working interpretation (player inference):** The timing of the Necropolis emptying and undead offensive may be intended to help conquer the Material Plane while the planes merge. The known alignment, ongoing [[The Necrotic Spires|planar convergence]] and undead offensive support this possibility. The precise strategy, causal relationship, command structure and reason for the timing are not independently confirmed. The knowledge question remains **Partially Answered**; the operational response remains [[Defeat the Necropolis]] and [[Oppose the Undead in the Material Plane]].
+
+- **[[Campaigns/Sands of Desolation/Session Journal/All's Well That Ends Well|All's Well That Ends Well]] (Session 80):** A skeletal envoy names Xerac as its master, professes devotion to Skeletor and offers conditional passage through the undead-held lands. The exchange provides a lead about overlapping allegiances, not proof of the full command hierarchy or the strategic purpose of the emptying.
+- **[[Campaigns/Sands of Desolation/Session Journal/Penny in the Air...|Penny in the Air...]]–[[Campaigns/Sands of Desolation/Session Journal/The Penny Drops|The Penny Drops]] (Sessions 81–82):** Phoebe scouts the sunken Necropolis; the party witnesses violent winds and a funnel of sand above it. They reunite on an overlooking dune. The storm's origin and any connection with the undead outbreak or planar convergence remain unknown. The expedition itself is tracked in [[Defeat the Necropolis]].
+
 
 ## Discoveries
 

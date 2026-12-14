@@ -6,21 +6,21 @@ tags:
 # Sands of Desolation — Remaining Migration Roadmap
 
 > [!info] Current planning snapshot — December 13, 2026
-> Batch 23 reviewed through normalized Session 79 (July 31); final vault export verified December 13, 2026. Batch 24 is next. Original recording and legacy labels remain unchanged; three approved journal titles reconciled in the closeout overlay. Import and Git synchronization remain unverified.
+> Batch 24 reviewed through normalized Session 82 (August 28); final vault export verified December 13, 2026. Batch 25 is next. Original recording and legacy labels remain unchanged; approved journal titles and Session 80.5 reconciled in the closeout overlay. Import and Git synchronization remain unverified.
 
 ## Progress at a glance
 
 | Milestone | Status |
 |---|---|
-| Last completed batch | 23 — Sessions 77–79 |
-| Next work | 24 — Sessions 80–82 |
-| Reviewed historical checkpoint | 79 of 90 main sessions (87.8%); 11 remaining |
-| Original archive milestone | 88 (legacy 92); 79 of 88 (89.8%); 9 remaining |
+| Last completed batch | 24 — Sessions 80–82 + 80.5 |
+| Next work | 25 — Sessions 83–85 |
+| Reviewed historical checkpoint | 82 of 90 main sessions (91.1%); 8 remaining |
+| Original archive milestone | 88 (legacy 92); 82 of 88 (93.2%); 6 remaining |
 | Latest dated live journal | 90 (legacy 94), December 11, 2026 |
-| Next batch | 24 — Sessions 80–82 (proposed) |
-| Planned batches | 27 through the current live target; 23 closed, four remaining; boundaries provisional |
+| Next batch | 25 — Sessions 83–85 (proposed) |
+| Planned batches | 27 through the current live target; 24 closed, three remaining; boundaries provisional |
 
-Counts exclude Session 0 and four fractional journals. The recovered June 12 and June 25 sessions add two main sessions relative to the original normalized archive projection. The latest legacy label is not the current canonical number. See dated reconciliation in the [[SOD_Phase_2_Master_Session_Evidence_Crosswalk|Evidence Crosswalk]].
+Counts exclude Session 0 and five fractional journals. The recovered June 12 and June 25 sessions add two main sessions relative to the original normalized archive projection. The latest legacy label is not the current canonical number. See dated reconciliation in the [[SOD_Phase_2_Master_Session_Evidence_Crosswalk|Evidence Crosswalk]].
 
 ## Batch 12 — Finish the handwritten evidence
 
@@ -278,9 +278,10 @@ The June 12 and June 25, 2026 sessions were recovered from contemporaneous playe
 | 77 | 81 | 07-17-2026 | [[Campaigns/Sands of Desolation/Session Journal/A Change of Feathers|A Change of Feathers]] | Emily Q3 July 17 + A39 recap; partial, approved in B23 |
 | 78 | 82 | 07-24-2026 | [[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]] | A39–40; approved in B23 |
 | 79 | 83 | 07-31-2026 | [[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]] | A41; approved in B23 |
-| 80 | 84 | 08-14-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 84|Session 84]] | A42 |
-| 81 | 85 | 08-21-2026 | [[Campaigns/Sands of Desolation/Session Journal/Penny in the Air....|Penny in the Air...]] | A43 |
-| 82 | 86 | 08-28-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 86|Session 86]] | A44 |
+| 80 | 84 | 08-14-2026 | [[Campaigns/Sands of Desolation/Session Journal/All's Well That Ends Well|All's Well That Ends Well]] | A42 |
+| 80.5 | — | 08-15-2026 | [[Campaigns/Sands of Desolation/Session Journal/A Voice in the Void|A Voice in the Void]] | Emily Q3 private written account |
+| 81 | 85 | 08-21-2026 | [[Campaigns/Sands of Desolation/Session Journal/Penny in the Air...|Penny in the Air...]] | A43 |
+| 82 | 86 | 08-28-2026 | [[Campaigns/Sands of Desolation/Session Journal/The Penny Drops|The Penny Drops]] | A44 |
 | 83 | 87 | 09-04-2026 | [[Campaigns/Sands of Desolation/Session Journal/Daniel's Last Session|Daniel's Last Session]] | A45–46 |
 | 84 | 88 | 09-11-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 88|Session 88]] | A47 |
 | 85 | 89 | 09-18-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 89|Session 89]] | A48–49 |
@@ -324,3 +325,8 @@ Final export reviewed through Session 76. 76/90 main sessions (84.4%); 14 remain
 ## Batch 23 final closeout — December 13, 2026
 
 Final export reviewed through Session 79 (July 31). 79/90 main sessions (87.8%); 11 remaining. Original archive milestone 79/88 (89.8%); 9 remaining. 23/27 planned batches complete (85.2%); four remaining, subject to additional sessions and evidence. Next Batch 24: Sessions 80–82 (A42–44); assess Emily’s August 15 private Arthur mini-session for fractional-journal treatment without increasing the main-session denominator prematurely. Deferred Evidence resolutions: 29. S77 remains partial. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 23 - Reconstruction Record#Final audit and closeout|Batch 23 closeout]]. Earlier snapshots retain their historical status. Closeout overlay import and Git synchronization unverified.
+
+
+## Batch 24 final closeout — December 13, 2026
+
+Final export reviewed through Session 82 (August 28). **82/90 main sessions (91.1%)**, eight remaining; original archive milestone 82/88 (93.2%), six remaining; 24/27 planned batches complete (88.9%), three remaining. S80.5 is an additional private mini-session, excluded from main counts. Deferred Evidence register: 31. Next Batch 25: S83–85 (legacy 87–89, A45–49). Earlier planning snapshots are historical. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 24 - Reconstruction Record#Final audit and closeout|Batch 24 closeout]]. Closeout overlay import, live rendering and local Git synchronization remain unverified.

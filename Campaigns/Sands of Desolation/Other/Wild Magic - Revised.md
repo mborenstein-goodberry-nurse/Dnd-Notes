@@ -99,3 +99,9 @@ See [[Weary - Character Reference]] for the character-specific quick reference a
 ### Session 69–70 adjudication: duplicate
 
 [[Weary]] rolls Good 55 (duplicate mundane shoe) and Neutral 54 (independently acting duplicate). A33–A34 establish shared damage and spell slots, separate hit point tracking, doubled healing and antimagic containment for this instance. When the duplicate expires, its residual essence merges with the original; future effects unknown. This records the campaign ruling, not a general rule for all future surges. See [[Corrupted Castle Calamity]] and [[What Goes Up, Must Come Down]].
+
+## Source reference and spoiler-safe reconstruction
+
+*DC Wild Magic Bundle v2.0*, The Dungeon Coach, pp. 5–9 (surge table), p. 17 (subclass): [[Campaigns/Sands of Desolation/Other/Wild Magic System PDF.pdf|source PDF]]. The original reference is stored in the campaign Other folder.
+
+Document only rolls, observable effects and DM-disclosed mechanics. Do not consult the table for unrevealed outcomes or record speculative results in OOC callouts. Delayed effects remain deferred until they manifest; use the reference for previously revealed mechanics only as needed, or when the owner explicitly requests an exception.

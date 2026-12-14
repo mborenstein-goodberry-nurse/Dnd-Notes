@@ -6,9 +6,9 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Alive
-statusAsOf: '[[All the Homies love Garth the Guild Guard]]'
+statusAsOf: '[[The Penny Drops]]'
 attitude: Helpful
-location: '[[Bloomsburrow]]'
+location: '[[Gilded Lands]]'
 home: null
 origin: null
 affiliations: []
@@ -17,7 +17,7 @@ relations:
   type: Companion
   certainty: Confirmed
 aliases: []
-summary: "Phoebe's large tree-creature companion, identified in the recording as a treant."
+summary: Phoebe's large tree-creature companion, identified in the recording as a treant.
 portrait: null
 tags: []
 ---
@@ -289,5 +289,9 @@ if (mysteries.length) {
 
 
 - **[[All the Homies love Garth the Guild Guard]] (Session 58):** Formerly a small shrub, now a large tree creature; rides atop the cart. Precise companion mechanics unknown.
+
+- **[[Penny in the Air...]] (Session 81):** Scouts the Gilded Lands with Phoebe, reaching a dune overlooking the Necropolis.
+
+- **[[The Penny Drops]] (Session 82):** Throws rubble toward the hostile dragon and advances toward the landing zone; reunites with the surviving party.
 
 ## Additional Details

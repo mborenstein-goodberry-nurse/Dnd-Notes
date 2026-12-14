@@ -4,7 +4,8 @@ date: 11-05-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: "What happened to Havoc after the sword was recovered, and what became of Weary's missing soul? The soul was restored in Session 23; Havoc's subsequent path remains open."
+summary: What happened to Havoc after his release from the sword? Weary’s soul was restored and Havoc later appeared independently; Grayson has
+  returned, but Havoc’s current whereabouts and the exchange’s consequences remain unknown.
 people:
 - '[[Weary]]'
 - '[[Diane]]'
@@ -12,12 +13,13 @@ people:
 - '[[Havoc]]'
 - '[[Warrick]]'
 - '[[Jonks]]'
+- '[[Grayson]]'
 organizations: []
 places:
 - '[[Resurgence]]'
 - '[[Luciferian Caldera]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]'
-lastSeen: "[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]]"
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Penny Drops|The Penny Drops]]'
 tags: []
 ---
 # [[What Became of Havoc]]
@@ -49,6 +51,9 @@ tags: []
 - **[[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]]:** [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] took the blade and vanished as Havoc manifested before the party. Weary's soul was restored. The bargain's mechanics and Grayson's ultimate fate are unresolved; Havoc's subsequent intentions and whereabouts are not established. **Status stays Partially Answered**, not Resolved.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27):** Havoc reappears independently at the Caldera campsite and offers escape assistance after the Sovereign is defeated. His fiendish disguise appears active during the next day's departure. His final freedom, conditions, motives and future path remain unclear.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Penny Drops|The Penny Drops]] (Session 82):** [[Grayson]] is revealed alive and active under the false identity Triple B. His return does not explain the bargain, establish what happened to Havoc, or prove any ongoing relationship with him. See [[What Became of Grayson]].
+
 
 ## Discoveries
 

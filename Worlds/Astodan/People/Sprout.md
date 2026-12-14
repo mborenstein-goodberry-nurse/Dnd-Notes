@@ -4,24 +4,27 @@ subtype: NPC
 date: 11-30-2026
 world: Astodan
 campaigns:
-  - Sands of Desolation
+- Sands of Desolation
 status: Alive
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]]'
+statusAsOf: '[[All''s Well That Ends Well]]'
 attitude: Helpful
-location: '[[Worlds/Astodan/Places/Renline|Renline]]'
-home:
-origin:
+location: '[[Arthur''s Family Farm]]'
+home: null
+origin: null
 affiliations: []
 relations:
-  - person: "[[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]]"
-    type: Former warlock familiar of
-    certainty: Confirmed by player review (Session 34)
-  - person: '[[Campaigns/Sands of Desolation/Other/Soren|Soren]]'
-    type: Adopted by
-    certainty: Reported by Soren (Session 50)
+- person: '[[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]]'
+  type: Former warlock familiar of
+  certainty: Confirmed by player review (Session 34)
+- person: '[[Campaigns/Sands of Desolation/Other/Soren|Soren]]'
+  type: Adopted by
+  certainty: Reported by Soren (Session 50)
+- person: '[[Stan Callahan-Morgan]]'
+  type: Likely current caretaker
+  certainty: Probable
 aliases: []
-summary: Carrot golem formerly familiar to Arthur Morgan; Soren reports adopting him after Arthur’s death.
-portrait:
+summary: Carrot golem formerly familiar to Arthur; presented to his adoptive father Stan in Session 80.
+portrait: null
 tags: []
 ---
 # Sprout
@@ -293,6 +296,8 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]]:** Owlbear finds Sprout hidden in the cart; primarily a humorous rediscovery, not a new introduction.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** Suffers fire damage in the coach; later carried away by [[Campaigns/Sands of Desolation/Other/Soren|Soren]], who states he adopted Sprout following Arthur’s death. Later reunion and precise location unconfirmed.
+
+- **[[All's Well That Ends Well]] (Session 80):** Weary presents Sprout to Stan as a remembrance of Arthur. Owner believes Sprout remained with Stan; last known location is the family farm. Continued existence raises questions about Arthur but does not establish the mechanism.
 
 ## Additional Details
 

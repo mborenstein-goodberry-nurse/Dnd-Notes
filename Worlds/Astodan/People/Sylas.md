@@ -306,3 +306,6 @@ if (mysteries.length) {
 ## Additional Details
 
 *Source: [[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] and Batch 13 player review.*
+
+> [!note]- Private character knowledge / reconstruction context
+> [[A Voice in the Void]] (80.5): Zayn tells Arthur that Sylas intervened to save Damien after an accident that nearly killed him and killed a woman. The mechanism, woman’s identity and chronology are not established.
