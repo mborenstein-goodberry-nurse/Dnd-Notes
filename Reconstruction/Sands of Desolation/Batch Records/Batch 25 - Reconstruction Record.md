@@ -302,7 +302,7 @@ These decisions supersede the pending interpretations above; the initial evidenc
 | First gem | A49 57–105 | Sphere and two hits 14+15; souls freed, command ends. |
 | Second gem | A49 109–145 | Second circle/button, stored duergar corpse, 22 damage, radiant damage 31 doubled to 62, souls explicitly headed toward Elysium; fragment custody unresolved. |
 | Bridge | A49 145–179 | Phoebe struck; Veldrin arrow teleport and Boofie; Grayson transports Diane and Weary, four Fingers of Death negated by immunity. Qhira method unclear. |
-| Shrine / old campaign | A49 179–189 | Watchers greet and point to stairs; Phoebe and Veldrin descend. Original identifies statue as Xerac; initial transcript description less certain. Herac-Kane spelling from original, Qhira history 26 and magic signature, not proof of survival/presence. |
+| Shrine / old campaign | A49 179–189 | Watchers greet and point to stairs; Phoebe and Veldrin descend. Original identifies statue as Xerac; initial transcript description less certain. Original spelling Herac-Kane; subsequently corrected by Mason to Herc'Kane. Qhira history 26 and magic signature, not proof of survival/presence. |
 | Library | A49 189–225 | Nat 20 trap search, three Common scrolls and old Undercommon banshee scroll; Grayson custody, Qhira masonry book unread. Abjuration already triggered, outcome unknown. |
 | Blood and scale | A49 223–225 | Medicine 23; Grayson takes vial; Perception 34 shows shifted scale, causal connection uncertain. |
 | Rules | A49 77, 187, 223 | Full-turn stun in this situation; outside guider on simultaneous checks; Guidance two-use rule reiterated. Not generalized beyond evidence. |
@@ -499,8 +499,13 @@ December 13, 2026 (local date).
 1. **The Scales Tip** approved as canonical title. Rename legacy `Session 89.md` to `The Scales Tip.md`; retain canonical sessionNum 85 and the original snapshot above.
 2. Experimental zombie name unknown to Mason. Keep descriptive name experimental zombie; transcript rendering “rafting zombies” and proposed Grafting Zombie remain unconfirmed.
 3. Mason recalls that Phoebe’s Charm of Animal Conjuring expires at the next long rest, but is not certain. Treat as likely, not definitive; three uses and aquatic/amphibious restriction unchanged.
-4. Mason tentatively accepts Herac-Kane, especially if sourced from the notes. The spelling is indeed present in the original Session 85 journal preserved above; retain it as the journal-supported spelling, not independently verified against earlier campaign records.
+4. Mason tentatively accepts Herac-Kane, especially if sourced from the notes. The spelling is indeed present in the original Session 85 journal preserved above; retain it as the journal-supported spelling, not independently verified against earlier campaign records. This tentative spelling was subsequently superseded by the owner correction below.
 5. Mason does not think anyone collected fragments of the destroyed death crystals. No fragment acquisition established; do not create an inventory gain or assert confirmed non-collection.
 6. Mason confirms the statue is Xerac. Update narrative identification, without inferring the shrine’s function or cause of the shifted scales.
 
 Session reconstruction approved. Permanent worldbuilding, quests and Deferred Evidence remain unchanged pending their dedicated passes. Dashboard nesting unchanged; live Obsidian rendering not independently verified.
+
+
+### Session 85 — Subsequent spelling correction
+
+Mason explicitly corrects the canonical name to **Herc'Kane** (not Herac-Kane). The reconstructed journal uses the corrected spelling throughout. Original journal wording and historical clarification exchanges are preserved as evidence. Use Herc'Kane in subsequent worldbuilding and cross-references. No other decisions changed.

@@ -134,7 +134,7 @@ Grayson attempts to consume the released souls. They resist and burn him with **
 
 Anyone and Everyone greet Phoebe and Veldrin beyond the bridge, saying that they have been waiting for them and indicating the stairs. The area contains a candlelit shrine with a large skeletal statue of [[Xerac]] holding balanced scales, a library with a cauldron, and a spiral stairway descending farther into the dungeon. The statue is identified as Xerac. Phoebe, focused on reaching her son, descends the stairs with Veldrin before the other four arrive.
 
-[[Qhira]] rolls a **[[History]] check of 26** with her knowledge of the earlier expedition to the Wastes. She recognizes the runes and magical signature of Herac-Kane. He was defeated at the Grand Pyramid but was not conclusively killed; he became part of his lair, his army was banished, and the adventurers escaped as the pyramid collapsed. His ultimate fate was not established. Qhira senses his familiar magic in the Necropolis. Weary senses unfamiliar magic but cannot identify its source. This does not establish Herac-Kane's physical presence.
+[[Qhira]] rolls a **[[History]] check of 26** with her knowledge of the earlier expedition to the Wastes. She recognizes the runes and magical signature of Herc'Kane. He was defeated at the Grand Pyramid but was not conclusively killed; he became part of his lair, his army was banished, and the adventurers escaped as the pyramid collapsed. His ultimate fate was not established. Qhira senses his familiar magic in the Necropolis. Weary senses unfamiliar magic but cannot identify its source. This does not establish Herc'Kane's physical presence.
 
 ### Books, scrolls and boiling blood
 
@@ -162,6 +162,6 @@ Grayson suspects that the red bubbling liquid is blood. Diane confirms this with
 - How did Charles VII return in another undead form, and how did the patrol cross the trapped bridge?
 - Why are the experimental zombies operating above their usual level, and what threat was subdued?
 - Why are holy souls trapped inside the death crystals, and what is the larger purpose of the Danse Macabre chambers?
-- What is the connection between Herac-Kane's magic and the Necropolis?
+- What is the connection between Herc'Kane's magic and the Necropolis?
 - What is the purpose of the boiling blood, the shrine and its shifting scales? What did the shelving's abjuration effect do?
 - What spell is recorded on the old Undercommon scroll?
