@@ -14,7 +14,8 @@ fc-date:
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
-summary: Find a means to give the imprisoned souls rest.
+summary: Find a means to give the imprisoned souls in Phoebe’s own gems rest; destruction of separate Death Gems at the
+  Necropolis provides a possible lead, not completion.
 tags: []
 questGiver: []
 assigned: '[[Diamonds are a Girl''s Best Friend]]'
@@ -23,8 +24,10 @@ people:
 - '[[Sir Alabaster]]'
 places:
 - '[[Griffin Home]]'
+- '[[Hallowed Bastion]]'
 organizations: []
-mysteries: []
+mysteries:
+- '[[The Necropolis Death Gems]]'
 party: Material Plane
 ---
 ### [[Free the Souls in Phoebe’s Gems]]
@@ -66,6 +69,8 @@ Phoebe tells Zonk she wants to help the souls rather than trade them. Zonk sugge
 
 
 - **[[Diamonds are a Girl's Best Friend]]:** Objective established.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]] (Session 85):** Two embedded Death Gems in the Necropolis are shattered; the second releases holy souls that resist Grayson and depart toward Elysium, as recognized by Diane. This is a possible lead on freeing imprisoned souls, but the gems are not established as equivalent to Phoebe’s own gems, and none of her stored souls are confirmed freed.
 
 #### Rewards
 

@@ -6,7 +6,8 @@ campaign: Sands of Desolation
 world: Astodan
 rarity: Legendary
 attunement: null
-summary: Thornwick's original cursed legendary axe, displaced during a Deck of Many Things draw; current whereabouts unknown.
+summary: Thornwick’s original cursed axe, recovered in altered form in S83 and transformed again by Wasabi in S84;
+  Grayson holds it.
 tags: []
 ---
 # Axe of the Dwarven Lords
@@ -19,6 +20,12 @@ tags: []
 - The guild altered the axe to hover beside Thornwick (Session 11). [[Thrax]] claimed it chooses worthy wielders (Session 38); exact mechanism not established.
 - Full published statistics and any campaign modifications are not established by these sources.
 
+### Recovered magmatic form (Session 83)
+- **+3 battleaxe**, additional **2d6 fire**; partially melted blade. Poison immunity, increased darkvision (50 ft. stated in transcript), artisan-tool proficiencies, earth elemental conjuration and underground teleportation described. Two minor and one major beneficial, two minor detrimental properties discussed; exact final rolls, activation and limits not fully established. These are historical properties of the S83 form, not verified for the later transformed axe.
+
+### Feline form (Session 84)
+Wasabi becomes smoke and transforms into the axe; its appearance changes and Wiley says it is no longer the prior Axe of the Dwarven Lords. Grayson retrieves it, but attunement fails; DM describes it as not cursed in this form. New name and full statistics unknown. Do not assume the earlier rarity, curse or properties carry over. Retain this note as the chain-of-custody record until a distinct item identity is confirmed.
+
 ## Campaign History & Knowledge
 
 - **[[Falatir's Sacrifice]] (Session 9):** Acquisition before Session 10 is supported by the next session's recap; exact circumstances unverified.
@@ -28,4 +35,9 @@ tags: []
 - **[[Zach Dies Again]] (Session 47):** Displaced to an unknown location rather than destroyed; Wiley confirms it was the axe, and Dalton identifies the weapon by name. Dalton describes it as a legendary item with a curse. Whether the campaign used any specific published version unchanged is unknown.
 - **[[Let us Battle!]] (Session 53):** Thornwick receives [[Fairy Avenger|Thorn's Wick]], a distinct replacement weapon.
 
-*Sources: historical journals, [[Thornwick]], [[2026-12-07 Batch 14 Supplemental Clarifications]], and [[2026-12-11 Batch 21 Dalton Supplemental Clarifications]]. The original axe's current whereabouts remain unknown.*
+*Sources: historical journals, [[Thornwick]], [[2026-12-07 Batch 14 Supplemental Clarifications]], and [[2026-12-11 Batch 21 Dalton Supplemental Clarifications]]. Current custody and changed form documented below; earlier uncertainty preserved in the Session 47 entry.*
+
+- **[[Daniel's Last Session]] (Session 83):** Appeared in Grayson’s casino according to him; he gives it to Weary, who lends it to Wasabi intending its eventual return to Thornwick.
+- **[[Anyone and Everyone]] (Session 84):** Wasabi transforms into the axe; Grayson retrieves the changed weapon but cannot attune. No known new name (owner recollection).
+
+*Source: A45–47 and player clarifications; [[Batch 25 - Reconstruction Record]].*

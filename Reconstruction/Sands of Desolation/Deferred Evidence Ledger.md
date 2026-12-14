@@ -291,6 +291,9 @@ Initial retrospective register, seeded from documented reconstruction review rec
 | B23 / Phoebe profile | What is Phoebe’s genasi subtype? | S81 / B24 | Water Genasi | A43 TXT 239; approved worldbuilding profile and [[Reconstruction/Sands of Desolation/Batch Records/Batch 24 - Reconstruction Record#Deferred Evidence review — Batch 24 (December 13, 2026)|B24 review]] |
 | B23 / Qhira profile | How is Gunblade classified? | S81 / B24 owner confirmation | Artificer, homebrew Gunblade subclass; race and full mechanics open | Owner S81 supplemental answer 3; Flash of Genius A43 373, A44 223; [[Reconstruction/Sands of Desolation/Batch Records/Batch 24 - Reconstruction Record#Deferred Evidence review — Batch 24 (December 13, 2026)|B24 review]] |
 
+| B16 / S47 original axe; B21 Dalton follow-up | Where did Thornwick’s lost Axe of the Dwarven Lords turn up? | S83 / B25 | Appeared at Grayson’s casino; returned to Weary, then lent to Wasabi; transformed and retrieved by Grayson in S84. Original displacement mechanism unknown. | A45 TXT 37–41; A47 opening; [[Reconstruction/Sands of Desolation/Batch Records/Batch 25 - Reconstruction Record#Deferred Evidence review — Batch 25 (December 14, 2026)|B25 review]] |
+| B24 / S82 temporary rhyming benefit | When does Weary’s rhyming/singing benefit expire? | S85 / B25 | Both rhyming/singing and underwater breathing effects are confirmed gone after the long rest. Exact elapsed hours not established. | A49 TXT 163; [[Reconstruction/Sands of Desolation/Batch Records/Batch 25 - Reconstruction Record#Deferred Evidence review — Batch 25 (December 14, 2026)|B25 review]] |
+
 Initial seed: eight individually tracked answers; three added in Batch 20 and eight in the initial Batch 21 review and four in the late Dalton clarification (twenty-three total). B21 additions include three historical evidence resolutions and five prior player-clarification answers; not a count of complete multi-part investigations or a resolution-rate denominator. Same-batch clarifications (Wasabi, Jimminey status, queen briefing), within-batch clone mechanics, and already registered treaty chronology are documented separately, not double-counted. Add new rows as questions resolve, preserving original context and knowledge boundaries.
 
 Batch 22 adds three distinct resolutions (26 total). The prior twenty-three entries and historical tally explanation remain intact. Batch 23 adds three distinct resolutions (29 total): two separately tracked spire/inventory confirmations, plus the B21 Wasabi subclass question. Custody remains open; no same-batch character corrections, theories or partial advances counted.
@@ -314,8 +317,8 @@ The June 12 and June 25, 2026 sessions were recovered from contemporaneous playe
 | 81 | 85 | 08-21-2026 | [[Campaigns/Sands of Desolation/Session Journal/Penny in the Air...|Penny in the Air...]] | A43 |
 | 82 | 86 | 08-28-2026 | [[Campaigns/Sands of Desolation/Session Journal/The Penny Drops|The Penny Drops]] | A44 |
 | 83 | 87 | 09-04-2026 | [[Campaigns/Sands of Desolation/Session Journal/Daniel's Last Session|Daniel's Last Session]] | A45–46 |
-| 84 | 88 | 09-11-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 88|Session 88]] | A47 |
-| 85 | 89 | 09-18-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 89|Session 89]] | A48–49 |
+| 84 | 88 | 09-11-2026 | [[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]] | A47 |
+| 85 | 89 | 09-18-2026 | [[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]] | A48–49 |
 | 86 | 90 | 09-25-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 90|Session 90]] | A50 |
 | 87 | 91 | 11-14-2026 | [[Campaigns/Sands of Desolation/Session Journal/Dying for Pie|Dying for Pie]] | Later backlog |
 | 88 | 92 | 11-20-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 92|Session 92]] | Original archive endpoint (legacy 92) |
@@ -423,3 +426,50 @@ Checkpoint: normalized S82, August 28, 2026, including private S80.5 on August 1
 ### Register and handoff
 
 31 counted retrospective resolutions (29 prior + 2): Phoebe’s Water Genasi subtype and Qhira’s Artificer/Gunblade classification. Qhira’s race and complete subclass mechanics remain open; bow and horse evidence are partial, not additional counted resolutions. Same-batch clarifications, Grayson’s campaign-mystery resolution and speculative lore are not register increments. No quest/mystery, profile, journal or original source edits in this evidence-only patch. Final integration, reciprocal links, journal renames and static audit still pending; local import/render and Git synchronization unverified.
+
+## Deferred Evidence review — Batch 25 (December 14, 2026)
+
+Checkpoint: normalized S85, September 18, 2026. Sources: Batch 25 Initial ledger and targeted A45–49 TXT passages, approved journals and cumulative reconstruction record through Quest & Mystery Patch 2; approved worldbuilding and Hallowed Bastion attitude patch. Physical TXT lines include blank lines. Review is targeted rather than a second complete read of every transcript. Dated Q3 source headings checked through August 15; the next private flashback begins September 27, after this checkpoint. No later narrative or unrevealed surge outcomes consulted. Owner directive: retain current two-relevant-batch workflow through the final reconstructed session; decide the disposition of remaining evidence in relation to the campaign-wide audit only after catch-up.
+
+### Carryover review
+
+| Origin / question | Count / disposition | Evidence and decision |
+|---|---|---|
+| B16 lost original axe; B21 Dalton follow-up | Resolved — whereabouts | A45 37–41: Grayson produces the Dwarven axe, says it appeared in his casino and asks Weary to return it to Thornwick. A47 opening and approved S84 establish subsequent transformation and Grayson custody. Mechanism of initial displacement and full current item rules remain unknown. Existing item note already preserves the chain; no second item created. Thorn’s Wick full rules remain unchanged/nonblocking. |
+| B17–18 Veldrin deity/domain | Previously resolved | No duplicate count; no newly established deity or class details. |
+| B17 A16 Fox soul-separation addressee | Owner extension unchanged | Material Plane dungeon evidence does not establish conclusion of Shadowfell arc or identify addressee. No spoiler outreach. |
+| B18 Goose subclass/acceptance; cursed skull custody | 1/2 each, unchanged | No identifiable new relevant evidence. Grayson’s removable skull is not the cursed skull item. |
+| B18 concealed surges; extra resurrection consequence; BearCrest | Existing Low Priority / unrevealed | No disclosed answer. S84 STR/CON swap is a distinct revealed effect, not evidence resolving the earlier soul-scar consequence. |
+| B19 Caspian gaps; Shadowfell time | Existing Low Priority / qualified partial | Unchanged; no River outreach. |
+| B19 Beaconer Plant, Ozzy orb, dragon whistle/five scrolls | 1/2 each, unchanged | No identified item-specific evidence. Grayson’s orb is his personal life force, not established as Ozzy’s orb or the stolen assembled orb. |
+| B19 Thornwick pact/efreeti; Raven Queen marks | Prior optional / Campaign Mystery | No new terms or marks disclosed; no repeated outreach. |
+| B20 shadow weapon distribution/properties; infernal contract wording/penalty/Insight; Capitolium | 0/2; 1/2; 0/2, unchanged | No relevant evidence; Waffles’s current reference correction is not historical weapon distribution evidence. |
+| B21 duplicate Weary essence; Broken-Heart Locket; Garth promotion | 0/2 each, unchanged | No identifiable evidence; do not conflate with the new ability-score swap. |
+| B21 queen’s sources | 1/2, unchanged | No new intelligence-source discussion. |
+| B21 Veldrin bow | 2/2 — partial; optional Ask Now | A47 309–317: shoots floor, blinks out of cube, Boofie accompanies after correction. A49 161–163: shoots across bridge (29), blinks to safety; DM reiterates Boofie always accompanies. Prior A44 range testimony retained, not proof of magic item range. Exact name, rarity, charges, activation/limitations remain unknown. Optional Dalton question, nonblocking; no repeat outreach. |
+| B22 Necroegg; Light Bomb custody; genie challenge | 1/2 each, unchanged | No relevant Shadowfell evidence. Bomb survival remains resolved. |
+| B22 demilich phylactery | Existing optional Ask Now | No new evidence or repeat outreach. |
+| B23 Damien / Phantom Blades | 1/2, unchanged | No relevant trio evidence. Flashback deferred to chronological checkpoint. |
+| B23 Frell/Krell; Slick; Jonks transformation | 0/2 each, unchanged | No identifiable relevant follow-up. |
+| B23 Qhira race and Gunblade | Classification resolved; subclass details 2/2, optional Ask Now; race 1/2 unchanged | A49 69–71 confirms use of fourth-level Artificer spell Resilient Sphere and A49 213–223 documents masonry research, not full Gunblade rules. Relevant subclass follow-up; race not discussed, so its separate clock is not advanced. Optional Ben question for actual subclass features, no invented rules. |
+| B23 Weary STR/INT swap values | 0/2, unchanged | A47 and owner clarify a later STR/CON swap (10/14 to 14/10). Does not establish numerical values before/after the earlier STR/INT swap. No later-sheet inference. |
+| B23 horse levels/arcane ram | 1/2 unchanged | No new companion-sheet evidence. |
+| B23 Potion of Polychromide rules | 0/2 unchanged | No new evidence. |
+| B24 Grayson current class/subclass | 1/2 — partial | A45 221 explicitly reports Devil’s Sight and an adjacent Warlock reference; A46 13 describes severed patron ties. A48 117 has a first-person Warlock comment in a mixed-speaker rest discussion, but speaker not securely attributed. Warlock features remain supported; current full class/subclass and distribution unverified. No metadata change. |
+| B24 Veldrin child | Journal/profile question, unchanged | No relevant new history. |
+| B24 Wasabi unrevealed surge 69 and other concealed surges | Unrevealed / no clock-forced lookup | No disclosed outcome tied to the roll. Wasabi’s departure does not establish what the surge did. Preserve spoiler safeguard. |
+| B24 temporary rhyming duration | Resolved | A49 163: explicit confirmation that rhyming/singing and underwater breathing both ended after the long rest. Resolve the older rhyming gap; underwater breathing originated in B25, so not a separate retrospective count. Exact elapsed hours unknown. Update Weary and S85 OOC mechanics. |
+| Other prior low-priority gaps and optional outreach | Unchanged | No new identifiable answer. No repeated player requests, no assumed answers. |
+
+### New questions and dispositions
+
+- **Await Evidence (0/2):** full properties and attunement conditions of the Wasabi-transformed axe, including any established later name; no assumption that old artifact properties persist. Grayson remains custodian at S85. Phoebe’s charm exact expiry remains qualified (likely next long rest); watch for use/expiration if it becomes relevant, without repeated same-batch outreach. Qhira’s exact crossing method is incidental and Low Priority unless later consequential.
+- **Campaign Mysteries / journal-level:** approved Watchers and Four Tombs, Necropolis Death Gems, Herc'Kane’s Magic, Xerac’s Shifting Scales; retain earlier Necropolis and Xerac mysteries. Wasabi’s existence within the axe, Charles VII’s apparent second return, orb restoration and Qhira’s masonry remain journal/profile questions; no new separate mystery or forced outreach. Unidentified Undercommon scroll remains unidentified; await disclosure in play, no spell lookup. Scales detecting missing books remains player theory. Phoebe’s intended collection of a Death Gem is prospective, not inventory evidence. Her ‘son’ refers to Leshy; no separate child or quest.
+- **Low Priority:** exact experimental zombie name/statblock (no general Bestiary entry for homebrew/incomplete creature), Wasabi’s temporary Barbarian subclass, additional deity name (Fury plausible but unconfirmed), incidental fragment custody (no known acquisition). Preserve original source wording and tentative answers. No additional character sheet inference.
+- **Ask Now:** two optional, nonblocking questions at the ordinary review threshold: Dalton — bow name/full mechanics; Ben — Gunblade subclass details if readily available. Previous optional Ben/Emily/Dalton follow-ups remain unchanged, no repeated outreach. No mandatory questions, no River contact, no spoilers.
+- **Dated sources:** Q3 July 9, July 17 and August 15 headings already integrated in preceding batches. Trio flashback begins 9/27/2026, after S85; retain for B26 chronological review. Other unreviewed hints stay deferred. No future narrative inspected for integration.
+
+### Register and handoff
+
+33 counted retrospective resolutions (31 prior + 2): original axe whereabouts and S82 rhyming/singing expiry. Axe name was previously counted, not counted again; temporary S83 underwater breathing is a same-batch clarification. Veldrin’s bow and Grayson’s current build remain partial, not increments. Qhira’s classification and Wasabi’s subclass previously counted; no duplicate. No quest/mystery status changes; no source snapshots edited. Targeted S85 OOC note and Weary/Veldrin profile evidence updates only, preserving approved dashboards and metadata. Final static audit requires fresh imported vault export; live Obsidian render, import and Git sync unverified.
+

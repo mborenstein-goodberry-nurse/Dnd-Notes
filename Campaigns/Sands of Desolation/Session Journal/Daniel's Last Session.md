@@ -45,7 +45,7 @@ party: Material Plane
 > > > > [!todo|green no-title no-icon]
 > > > > ### People & Encounters
 > > > > - [[Leshy]], [[Boofie]]
-> > > > - Will-o'-wisps, Charles VII (undead)
+> > > > - Will-o'-wisps, [[Charles VII]] <span class="new-tag">new</span>
 > > > > - Goddess of wrath and madness <span class="new-tag">new</span>
 > > >
 > > > > [!todo|purple no-title no-icon]
@@ -118,7 +118,7 @@ Wasabi hears the party's voices and grapples Grayson, demanding answers. Grayson
 
 [[Wasabi Meowgi]] encounters the wisps again. They urgently warn him to run, saying that the Butcher is coming. Exhausted by being pursued and determined to oppose evil, he refuses to leave and calls on his companions to help him, whether in spirit or in person.
 
-A large, horned undead creature attacks him with a battleaxe. The confrontation is resolved through opposed d20 rolls rather than normal initiative. Wasabi sustains severe injuries to his arm and ribs, but disables one of the creature's arms and continues fighting. His Coiling Grasp Tattoo fails to restrain it against its **Strength save of 23**. He refuses an opportunity to escape and commits to ending the battle. Using Inspiration, he delivers a decisive blow and defeats the undead minotaur. The opponent is Charles VII, the former adventurer, returned as an undead minotaur. Wasabi takes a bite of the creature's brain.
+A large, horned undead creature attacks him with a battleaxe. The confrontation is resolved through opposed d20 rolls rather than normal initiative. Wasabi sustains severe injuries to his arm and ribs, but disables one of the creature's arms and continues fighting. His Coiling Grasp Tattoo fails to restrain it against its **Strength save of 23**. He refuses an opportunity to escape and commits to ending the battle. Using Inspiration, he delivers a decisive blow and defeats the undead minotaur. The opponent is [[Charles VII]], the former adventurer, returned as an undead minotaur. Wasabi takes a bite of the creature's brain.
 
 ### Freedom
 

@@ -3,13 +3,14 @@ type: Place
 date: 04-23-2026
 world: Astodan
 tags: []
-attitude: Unhelpful
-summary: A guarded necropolis of pale stone, purple roofs, and an underground arena
+attitude: Hostile
+summary: Guarded sunken necropolis with apparent planar boundary, self-repairing multi-level dungeon, undead experiments
+  and soul-powered apparatus.
 status: Active
 campaigns:
 - Sands of Desolation
 locationType: Large Town
-statusAsOf: '[[The Penny Drops]]'
+statusAsOf: '[[The Scales Tip]]'
 parentLocation: '[[Gilded Lands]]'
 map: null
 location: null
@@ -71,6 +72,18 @@ A large, guarded necropolis in the [[Gilded Lands]], notable for pale stonework,
 Beneath the necropolis lay a magically enclosed arena used for the Blood Games. Its apparent orderliness during the party's first visit contrasted with the damaged, crumbling condition described as the adventurers left after the tournament. This does **not** independently establish the destruction or abandonment of the entire settlement.
 
 The party identifies this place as the Necropolis in Session 70, describes Xerac as its ruler and recalls body-part replacement practices. Queen Isabel reports undead spilling from it; this is reported rather than a new visit.
+
+The current expedition finds a magically sustained sandstorm around the city, an existing Forbiddance and an apparent planar boundary: inside, the sky remains dark and the exterior is no longer visible. Exact planar arrangement is unknown. Ordinary wisps guide visitors; [[Anyone]] and [[Everyone]] are distinct unidentified watchers. Grayson recalls the first-level grave guides and fourth-level undead laboratory; the party explores level 2, not the lower laboratory.
+
+### Level 2 — observed areas
+- Pristine crossroads and concealed gelatinous-cube cleaner room; magical doors can switch between Knock and Arcane Lock with raw energy. Walls and doors regenerate in place, but detached fragments do not.
+- Four labelled tombs: Heart, Mind, Body, Soul; inscription Anyone. Contents unknown.
+- Organ Storage/Collection: blast door and raised walkway flanked by enormous purple crystals; their function and relationship to the death gems unknown.
+- Two Danse Macabre chambers with spires bearing [[Death Gem]]s; commands can control undead and direct them to the arena. Both embedded gems destroyed; holy souls released from the second.
+- Trapped bridge, shrine with Xerac’s statue holding scales, library, boiling-blood cauldron and spiral stairs downward. Shelving abjuration appears triggered; scales shift for unknown reasons.
+
+### Lower levels — testimony
+Grayson knows levels 3–4 from past service, usually reached via Xerac’s teleportation. Level 4 contains an undead laboratory and is the usual location of experimental zombies, described by Grayson as having pulsating greenish pustules and protruding bones. They are designed to explode near a threat and spread material that gradually takes over a host and creates additional zombies. Their exact name and mechanics remain unknown; these are campaign-specific observations, not a verified bestiary statblock. No direct exploration of those levels by the group in this batch.
 
 ## Notable Locations
 ```dataviewjs
@@ -683,6 +696,10 @@ if (results.length) {
 - **[[Penny in the Air...]] (Session 81):** Phoebe and Leshy reach a dune overlooking the sunken Necropolis. A storm of sand and dust forms above it; party is still outside the city.
 
 - **[[The Penny Drops]] (Session 82):** The adventurers reunite on a dune overlooking the Necropolis; neither the cause of the storm nor the state of the city interior is established.
+
+- **[[Daniel's Last Session]] (Session 83):** Approaches through magical storm, encounters active Forbiddance and apparent planar boundary; Wasabi fights the Butcher.
+- **[[Anyone and Everyone]] (Session 84):** Explores level 2, meets watchers, encounters cleaner cube and finds four tombs and Organ Storage/Collection.
+- **[[The Scales Tip]] (Session 85):** Finds regenerative architecture, patrol, death crystals, trapped bridge, shrine and library; Qhira recognizes Herc'Kane’s magic.
 
 ## Additional Details
 

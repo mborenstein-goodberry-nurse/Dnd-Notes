@@ -67,8 +67,8 @@ The June 12 and June 25, 2026 sessions were recovered from contemporaneous playe
 | 81 | 85 | 08-21-2026 | [[Campaigns/Sands of Desolation/Session Journal/Penny in the Air...|Penny in the Air...]] | A43 |
 | 82 | 86 | 08-28-2026 | [[Campaigns/Sands of Desolation/Session Journal/The Penny Drops|The Penny Drops]] | A44 |
 | 83 | 87 | 09-04-2026 | [[Campaigns/Sands of Desolation/Session Journal/Daniel's Last Session|Daniel's Last Session]] | A45–46 |
-| 84 | 88 | 09-11-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 88|Session 88]] | A47 |
-| 85 | 89 | 09-18-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 89|Session 89]] | A48–49 |
+| 84 | 88 | 09-11-2026 | [[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]] | A47 |
+| 85 | 89 | 09-18-2026 | [[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]] | A48–49 |
 | 86 | 90 | 09-25-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 90|Session 90]] | A50 |
 | 87 | 91 | 11-14-2026 | [[Campaigns/Sands of Desolation/Session Journal/Dying for Pie|Dying for Pie]] | Later backlog |
 | 88 | 92 | 11-20-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 92|Session 92]] | Original archive endpoint (legacy 92) |
@@ -103,3 +103,11 @@ Final export reviewed through Session 82 (August 28). **82/90 main sessions (91.
 | Batch | Sessions | Review state | Evidence and handoff |
 |---|---|---|---|
 | 24 | 80–82 + 80.5 | Player reviewed; final export verified; closeout overlay prepared | [[Reconstruction/Sands of Desolation/Batch Records/Batch 24 - Reconstruction Record#Final audit and closeout|Batch 24 closeout]] |
+
+## Batch 25 final closeout — December 14, 2026
+
+Final export reviewed through Session 85 (September 18). **85/90 main sessions (94.4%)**, five remaining; original archive milestone 85/88 (96.6%), three remaining; 25/27 planned batches complete (92.6%), two remaining. Deferred Evidence register: 33. Next Batch 26: S86–88 (legacy 90–92); review Emily’s September–November trio flashback chronologically, starting with September 27, without backdating revelations. Batch 27 provisionally covers S89–90 (legacy 93–94). Preserve existing Deferred Evidence workflow through the last reconstructed session; decide audit sequencing together afterward. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 25 - Reconstruction Record#Final audit and closeout|Batch 25 closeout]]. Earlier snapshots remain historical. Closeout overlay import, live rendering and local Git synchronization unverified.
+
+| Batch | Sessions | Review state | Evidence and handoff |
+|---|---|---|---|
+| 25 | 83–85 | Player reviewed; actual final export verified; static closeout overlay prepared | [[Reconstruction/Sands of Desolation/Batch Records/Batch 25 - Reconstruction Record#Final audit and closeout|Batch 25 closeout]] |

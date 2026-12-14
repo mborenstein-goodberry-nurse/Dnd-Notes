@@ -48,8 +48,9 @@ world: Astodan
 | Lay on Hands | Action; touch | Heal from a pool of **5 × paladin level**; spend **5 HP** of the pool per disease or poison cured. Replenishes on a long rest; no effect on undead or constructs. |
 | Divine Smite | On a melee weapon hit | Spend a spell slot: **2d8** radiant for 1st level, +1d8 per slot level above 1st (max **5d8**); +1d8 against fiends or undead (max **6d8**). |
 | Divine Health | Passive | Immune to disease. |
-| Extra Attack | Attack action | Two attacks when taking the Attack action; see Thirsting Blade for the campaign-specific ruling. |
+| Extra Attack | Attack action | Two attacks normally; **three with the pact weapon** under the confirmed [[Thirsting Blade - Waffles|custom Thirsting Blade ruling]]. |
 | Aura of Protection | Passive while conscious | You and friendly creatures within **10 ft.** add your CHA modifier to saving throws (sheet: **+4**). |
+| Aura of Courage | Passive while conscious | You and friendly creatures within **10 ft.** cannot be frightened while you are conscious. Standard Paladin 10 feature, player-confirmed; omitted accidentally from the supplied sheet. |
 | Divine Allegiance | Reaction | When a creature within **5 ft.** takes damage, take that damage instead. The transferred damage cannot be reduced or prevented. |
 | Improved Divine Smite | Melee weapon hit | Additional **1d8 radiant** damage; no slot required. |
 | Blind Fighting | Passive | **10 ft. blindsight**; can perceive nearby invisible creatures unless they successfully hide, subject to total cover. |
@@ -59,7 +60,7 @@ world: Astodan
 | Hex Warrior | After long rest / passive | May use CHA for attack and damage with an eligible selected weapon; also applies to pact weapons. DEX remains an option for the Shadow Sword where specified. |
 | Pact of the Blade | Action; 1-hour binding ritual for eligible magic weapon | Create/dismiss pact weapon; summoned weapon counts as magical. A bound weapon can be stored and recalled; artifact/sentient weapons excluded by the printed feature. |
 | Armor of Shadows | At will | Cast [[Mage Armor]] on yourself without a slot or material components. |
-| Thirsting Blade | Attack action with pact weapon | One of two invocations (with Armor of Shadows). Player confirms a custom ruling permits it despite Warlock 4; ordinary 2014 rules require Warlock 5 and do not stack it with Extra Attack. Exact attack count under the custom ruling awaits confirmation. |
+| Thirsting Blade | Attack action with pact weapon | One of two invocations (with Armor of Shadows). Custom ruling permits it despite Warlock 4 and stacks with Extra Attack for **three attacks per Attack action with the pact weapon**. |
 
 ### Racial Traits, Feats & Other Abilities
 
@@ -176,6 +177,6 @@ Selected from the supplied spell-page screenshot; preparation may change. Crown 
 > [!note]- Reference sources & pending verification
 > Player-supplied Waffles Character Sheet (PDF, pp. 1–6 for stats, features and equipment; pp. 7–12 and separate spell screenshot for spells), December 13, 2026. Character lore: [[Waffles]], [[Waffles' Affliction]], and the Batch 19–20 supplemental clarifications. Weapon details: [[Shadow Sword]] and [[Shadow Dagger]].
 >
-> Player clarifications: Paladin 13 / Warlock 4; two invocations; custom Thirsting Blade ruling (exact attack count still to confirm); reconstructed Shadow Dagger mechanics authoritative; Snake Bite uses DEX for hit and damage; source of Strength saving throw proficiency unknown; Shadow Sword likely replaced rapier as pact weapon; no greater steed yet; Type 1 Malison is a homebrew playable variant but does not warrant its own note; no additional Fox mechanics known beyond Warlock features and established lore. Preserve Strength save as listed on the live sheet pending verification. The sheet is a current snapshot, not a historical progression update.
+> Player clarifications: Paladin 13 / Warlock 4; two invocations; custom Thirsting Blade ruling (three attacks per Attack action with pact weapon); reconstructed Shadow Dagger mechanics authoritative; Snake Bite uses DEX for hit and damage; unexplained Strength saving throw proficiency to be removed by player; Shadow Sword likely replaced rapier as pact weapon; no greater steed yet; Type 1 Malison is a homebrew playable variant but does not warrant its own note; no additional Fox mechanics known beyond Warlock features and established lore. Saving throw proficiencies: Constitution (Resilient), Wisdom and Charisma; Strength is not proficient. Aura of Courage is confirmed by the player; its absence from the sheet was accidental. The sheet is a current snapshot, not a historical progression update.
 
 *For broad campaign context, visit [[Campaigns/Sands of Desolation/Sands of Desolation|the campaign home]]. For universal game rules, visit [[DM Screen/DM Screen|the DM Screen]].*

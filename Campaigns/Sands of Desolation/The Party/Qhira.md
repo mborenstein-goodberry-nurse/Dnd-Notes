@@ -9,9 +9,9 @@ race: null
 class: '[[Artificer]]'
 level: 16
 status: Active
-statusAsOf: '[[The Penny Drops]]'
+statusAsOf: '[[The Scales Tip]]'
 home: null
-location: '[[Gilded Lands]]'
+location: '[[Hallowed Bastion]]'
 affiliations: []
 relations: []
 aliases: []
@@ -69,11 +69,13 @@ Qhira is a returning adventurer played by Ben. She is an Artificer with the home
 
 Previously accompanied [[Diane]] and [[Weary]] on the adventure involving [[Warrick]]’s ritual (Mason’s confirmation); the exact earlier roster chronology is not yet established.
 
+She participated in an earlier expedition to the Wastes and recognizes [[Herc'Kane]]’s magic in the Necropolis. This does not establish his presence.
+
 ## Personality & Motivations
 
 
 
-Pursues a year-long experiment requiring something from the Necropolis, and seeks materials associated with the dark spires. Warns companions that an unidentified pursuer could kill those traveling with her, but declines to identify that person.
+Pursues a year-long experiment requiring something from the Necropolis, and seeks materials associated with the dark spires. She investigates the Necropolis’s self-repairing masonry, hoping to reproduce it for her work, including ammunition. Warns companions that an unidentified pursuer could kill those traveling with her, but declines to identify that person.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -312,4 +314,8 @@ if (mysteries.length) {
 
 - **[[The Penny Drops]] (Session 82):** Her attacks and those of her three servants end Weary’s hostile dragon form. Flies to safety.
 
+- **[[The Scales Tip]] (Session 85):** Tests detached brick fragments, contains stunned Grayson in Resilient Sphere, recognizes Herc'Kane’s magical signature with a **History check of 26**, and obtains a stonemasonry book.
+
 ## Additional Details
+
+**Inventory (S85):** Stonemasonry book, unread; obtained to research regenerative architecture. No confirmed death crystal fragments.

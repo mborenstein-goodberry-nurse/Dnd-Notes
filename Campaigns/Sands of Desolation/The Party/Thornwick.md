@@ -72,7 +72,7 @@ party: Shadowfell
 
 ## Description
 
-Thornwick Nightshade is a **fairy and exiled king** whose face bears a **skull fused to it by a curse**. His family's signet ring is a personal reminder of his lost kingdom and son. His original cursed legendary [[Axe of the Dwarven Lords]] was displaced by a Deck of Many Things draw; he later received [[Fairy Avenger|Thorn's Wick]], the Fairy Avenger, through an efreeti's wish. The original axe's whereabouts and the replacement's complete properties remain unknown. He wears a ring around his neck associated with an open-ended efreeti pact; the terms and the source of his dark aura remain unresolved.
+Thornwick Nightshade is a **fairy and exiled king** whose face bears a **skull fused to it by a curse**. His family's signet ring is a personal reminder of his lost kingdom and son. His original cursed legendary [[Axe of the Dwarven Lords]] was displaced by a Deck of Many Things draw; he later received [[Fairy Avenger|Thorn's Wick]], the Fairy Avenger, through an efreeti's wish. The original axe was recovered by the Material Plane group in Session 83 and transformed in Session 84; Thornwick has not regained it. The replacement’s complete properties remain unknown. He wears a ring around his neck associated with an open-ended efreeti pact; the terms and the source of his dark aura remain unresolved.
 
 ## Background & History
 
@@ -420,3 +420,5 @@ if (mysteries.length) {
 > **Thornwick's attack sheet** — undated player reference; not a complete character sheet or a dated rules adjudication.
 > ![[z_Assets/Sands of Desolation/Thornwick - Attack Sheet - Dalton.png|360]]
 > See [[2026-12-11 Batch 21 Dalton Supplemental Clarifications]] for a transcription summary and build evidence. Do not assign exact multiclass levels or backdate the listed features from this sheet alone.
+
+**Original axe update (S83–84, other party):** [[Axe of the Dwarven Lords]] recovered by Grayson, handed to Weary for eventual return, loaned to Wasabi and subsequently transformed. Grayson has custody; Thornwick’s knowledge of these developments is unestablished. Thorn’s Wick remains his distinct replacement weapon.

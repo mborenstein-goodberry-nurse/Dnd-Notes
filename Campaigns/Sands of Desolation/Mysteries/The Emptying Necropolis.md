@@ -4,8 +4,9 @@ date: 12-10-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: Xerac and the Wastes are aligned, and undead are spilling from the Necropolis as the planes merge. Is the emptying part of a coordinated
-  effort to conquer the Material Plane, and what are its timing, command structure, relationship to convergence and the storm above the city?
+summary: Xerac and the Wastes are aligned; Grayson reports a former service hierarchy involving Skeletor and Xerac. The
+  Necropolis exhibits an apparent planar boundary and organized undead operations. What drives its emptying, timing,
+  wider command and relationship to convergence?
 people:
 - '[[Diane]]'
 - '[[Weary]]'
@@ -14,13 +15,15 @@ people:
 - '[[Skeletor]]'
 - '[[Nameless Tricorn Skeleton]]'
 - '[[Phoebe]]'
+- '[[Grayson]]'
+- '[[Charles VII]]'
 organizations: []
 places:
 - '[[Gilded Lands]]'
 - '[[Hallowed Bastion]]'
 - '[[The Wastes]]'
 firstSeen: '[[Omnomicon Question Session]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Penny Drops|The Penny Drops]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]]'
 tags: []
 ---
 # [[The Emptying Necropolis]]
@@ -51,6 +54,9 @@ tags: []
 - **[[Campaigns/Sands of Desolation/Session Journal/All's Well That Ends Well|All's Well That Ends Well]] (Session 80):** A skeletal envoy names Xerac as its master, professes devotion to Skeletor and offers conditional passage through the undead-held lands. The exchange provides a lead about overlapping allegiances, not proof of the full command hierarchy or the strategic purpose of the emptying.
 - **[[Campaigns/Sands of Desolation/Session Journal/Penny in the Air...|Penny in the Air...]]–[[Campaigns/Sands of Desolation/Session Journal/The Penny Drops|The Penny Drops]] (Sessions 81–82):** Phoebe scouts the sunken Necropolis; the party witnesses violent winds and a funnel of sand above it. They reunite on an overlooking dune. The storm's origin and any connection with the undead outbreak or planar convergence remain unknown. The expedition itself is tracked in [[Defeat the Necropolis]].
 
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Daniel's Last Session|Daniel's Last Session]] (Session 83):** Grayson describes Skeletor as his former master's master and identifies former service to the local lich. This supports a possible Skeletor–Xerac hierarchy, but is Grayson’s testimony, not independent confirmation of its current structure. Wasabi experiences an apparent planar boundary at the city wall and the group detects pre-existing Forbiddance. The relation to the larger merger is unknown.
+- **[[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]]–[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]] (Sessions 84–85):** Grayson describes Xerac’s experiments on Level 4. A Level 2 patrol demands Xerac’s signet and includes unusual infectious undead normally found below; it reports an unspecified threat above subdued. The party finds local undead-control circles and Death Gems holding souls. These establish organized activity within the Necropolis but do not establish the scale, cause, strategic purpose or destination of the reported emptying.
 
 ## Discoveries
 
@@ -191,3 +197,6 @@ if (!hasAssociations) {
 ## Related Notes
 
 - [[Omnomicon]]
+
+- [[The Necropolis Death Gems]]
+- [[The Watchers and the Four Tombs]]

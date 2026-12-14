@@ -44,7 +44,7 @@ party: Material Plane
 > > > > [!todo|green no-title no-icon]
 > > > > ### People & Encounters
 > > > > - [[Boofie]]
-> > > > - Anyone <span class="new-tag">new</span>, Everyone <span class="new-tag">new</span>
+> > > > - [[Anyone]] <span class="new-tag">new</span>, [[Everyone]] <span class="new-tag">new</span>
 > > > > - [[Gelatinous Cube]]
 > > >
 > > > > [!todo|purple no-title no-icon]
@@ -97,7 +97,7 @@ The table establishes that [[Guidance]] cannot be cast on oneself; another chara
 
 ### Everyone
 
-The passage opens onto a pristine stone crossroads with left, central and right routes. [[Weary]] rolls **[[Perception]] 18** and [[Diane]] **29**; the party notices a medium-sized orb resembling a will-o'-wisp and a second faint glow farther away. The nearer entity repeatedly asks their identities. Veldrin, Weary and Diane introduce themselves; Grayson and Phoebe give false names. Grayson claims to be Meowgi and Phoebe gives the name Daisy. The entity calls itself Everyone <span class="new-tag">new</span> and follows as the adventurers choose the left corridor. Its form and behavior are unusual for a will-o'-wisp; its nature remains uncertain.
+The passage opens onto a pristine stone crossroads with left, central and right routes. [[Weary]] rolls **[[Perception]] 18** and [[Diane]] **29**; the party notices a medium-sized orb resembling a will-o'-wisp and a second faint glow farther away. The nearer entity repeatedly asks their identities. Veldrin, Weary and Diane introduce themselves; Grayson and Phoebe give false names. Grayson claims to be Meowgi and Phoebe gives the name Daisy. The entity calls itself [[Everyone]] <span class="new-tag">new</span> and follows as the adventurers choose the left corridor. Its form and behavior are unusual for a will-o'-wisp; its nature remains uncertain.
 
 [[Boofie]] spots a hidden door on the right. Grayson examines its magical mechanism, which is configured to cast Arcane Lock but can be switched to Knock with raw arcane energy. The table establishes another house rule: the caster of Guidance rolls the d4 rather than its recipient. Weary channels magic into the mechanism with a **[[Constitution]] check of 25**, opening the door. His revealed neutral surge extinguishes light sources within **60 feet**. Everyone remains visible. Diane casts Light on her breastplate. The space beyond appears empty and exceptionally clean.
 
@@ -129,7 +129,7 @@ The adventurers find another spotless room. Diane's second **[[Perception]] chec
 
 ### Heart, Mind, Body and Soul
 
-Beyond the door stand four large tombs. Grayson reads their labels, from left to right: **Heart, Mind, Body, Soul**. The inscription above a doorway reads **Anyone**. The second medium-sized orb approaches the adventurers outside and confirms that it is Anyone <span class="new-tag">new</span>. Everyone communicates with Anyone, including relaying names. The entities indicate that the party's arrival was expected.
+Beyond the door stand four large tombs. Grayson reads their labels, from left to right: **Heart, Mind, Body, Soul**. The inscription above a doorway reads **Anyone**. The second medium-sized orb approaches the adventurers outside and confirms that it is [[Anyone]] <span class="new-tag">new</span>. Everyone communicates with Anyone, including relaying names. The entities indicate that the party's arrival was expected.
 
 The adventurers speculate that the tombs might contain parts of an amalgamation, or be related to Anyone's composition. They do not open the tombs or establish their contents. Discussion recalls the body-grafting practices of the [[Gilded Lands]]: people traveled to the Necropolis arena, where enslaved combatants fought, and took parts of the fallen to graft onto themselves. The distinction between the Necropolis arena and an arena elsewhere in the Gilded Lands is clarified. The party leaves the tomb room without testing its theory.
 
@@ -146,8 +146,8 @@ Inside, two enormous dark purple crystals rise from the sides of a chasm, flanki
 ## ✧ Questions & Mysteries
 
 - What happened to [[Wasabi Meowgi]] when he became smoke and the axe changed? Can he return to his prior form?
-- What are Anyone and Everyone, and why did Everyone glow during Diane's healing? Who or what do they watch for, and how did they anticipate the party's arrival?
-- What is the purpose of the four tombs labelled Heart, Mind, Body and Soul, and their association with Anyone?
+- [[The Watchers and the Four Tombs]] — What are Anyone and Everyone, and why did Everyone glow during Diane's healing? Who or what do they watch for, and how did they anticipate the party's arrival?
+- [[The Watchers and the Four Tombs]] — What is the purpose of the four tombs labelled Heart, Mind, Body and Soul, and their association with Anyone?
 - What are the dark purple crystals beyond Organ Storage/Collection, and how are the blast doors controlled?
 - Can Grayson restore the integrity of his life-force orb, or is the eight-year cost irreversible?
 

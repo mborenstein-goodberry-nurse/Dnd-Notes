@@ -11,14 +11,14 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Chaotic Neutral
-statusAsOf: '[[The Penny Drops]]'
+statusAsOf: '[[The Scales Tip]]'
 player: Emily
 race: Water Genasi
 class: '[[Monk]]'
 subclass: '[[Way of Mercy]]'
 level: 16
 home: null
-location: '[[Gilded Lands]]'
+location: '[[Hallowed Bastion]]'
 affiliations: []
 relations:
 - person: '[[Leshy]]'
@@ -82,11 +82,13 @@ Water Genasi monk with blue tattoos and a fungal condition; follower of the God 
 
 Describes an underwater community destroyed in a conflict with a genie claiming to be their ancestor; the aftermath spread fungus across her body. She encountered her deity later, and says his protection now prevents the fungus killing her.
 
+Her deity continues to communicate through her amulet, directs her deeper into the Necropolis and reports Alathrax’s activities at sea.
+
 ## Personality & Motivations
 
 
 
-Seeks to give imprisoned souls rest.
+Seeks to give imprisoned souls rest and cares deeply for her treant companion [[Leshy]], whom she affectionately calls her son. She presses deeper into the Necropolis to reach him.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -352,6 +354,9 @@ if (mysteries.length) {
 
 - **[[The Penny Drops]] (Session 82):** Supports the falling party from below with Leshy.
 
+- **[[Anyone and Everyone]] (Session 84):** Escapes the Gelatinous Cube; uses the alias Daisy when speaking to Everyone.
+- **[[The Scales Tip]] (Session 85):** Receives a temporary Charm of Animal Conjuring from the God of the Deep; stuns controlled Grayson and proceeds down the shrine stairs with Veldrin.
+
 ## Additional Details
 
 
@@ -363,3 +368,5 @@ if (mysteries.length) {
 - [[Phoebe's Elemental Bracers]] — unnamed elemental gauntlets incorporated into Bracers of Defense; mechanics incomplete.
 - **Ring of Free Action** and **one pint of refined beholder fluid** (Session 59).
 - Soul gems; precise historical quantity not established.
+
+**Temporary blessing (S85):** [[Charm of Animal Conjuring]] — three uses of 3rd-level Conjure Animals as an action, limited to amphibious or sea life. Likely expires at the next long rest; precise duration unconfirmed.

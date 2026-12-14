@@ -295,6 +295,8 @@ No verified encounter through Session 42; see the subsequent Session 57 encounte
 
 - **[[All's Well That Ends Well]] (Session 80):** A [[Nameless Tricorn Skeleton]] outside the western gate professes devotion to Skeletor and names Xerac as master. This is the skeleton’s testimony, not evidence establishing a formal alliance or hierarchy between the two.
 
+- **[[Daniel's Last Session]] (Session 83):** Grayson identifies Skeletor as his former master’s master, supporting a possible hierarchy with Xerac. Testimony only, no new sighting.
+
 ## Additional Details
 
 **Artwork:** Dalton’s depiction of Skeletor shows a four-armed horned skeleton with dark wings, robes, a book and luminous magical effects. These are visual reference details, not proof of specific powers or equipment in play. *Source: [[2026-12-11 Batch 21 Dalton Supplemental Clarifications]].*

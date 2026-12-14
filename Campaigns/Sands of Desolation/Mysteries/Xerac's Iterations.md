@@ -4,17 +4,22 @@ date: 12-12-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: How do Xerac’s multiple iterations exist, what does destroying one accomplish, and is he the lich the Fox claims directs planar convergence?
+summary: How do Xerac’s multiple iterations exist, what does destroying one accomplish, and is he the lich directing
+  planar convergence? Grayson reports former service, and the Necropolis contains undead experimentation and control
+  systems; no link to the creation of Xerac’s iterations is proven.
 people:
 - '[[Worlds/Astodan/People/Xerac|Xerac]]'
 - '[[Worlds/Astodan/People/Skeletor|Skeletor]]'
 - '[[Worlds/Astodan/People/The Fox|The Fox]]'
 - '[[Nameless Tricorn Skeleton]]'
+- '[[Grayson]]'
+- '[[Charles VII]]'
 organizations: []
 places:
 - '[[Gilded Lands]]'
+- '[[Hallowed Bastion]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Skull and Bones|Skull and Bones]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/All''s Well That Ends Well|All''s Well That Ends Well]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]]'
 tags: []
 ---
 # Xerac's Iterations
@@ -37,6 +42,9 @@ tags: []
 
 - **[[Campaigns/Sands of Desolation/Session Journal/All's Well That Ends Well|All's Well That Ends Well]] (Session 80):** The nameless skeletal envoy in the Material Plane identifies Xerac as its master and professes devotion to Skeletor. This is additional evidence of ongoing undead allegiance to Xerac, but does not identify which iteration is involved or prove he directs the merger.
 
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Daniel's Last Session|Daniel's Last Session]] (Session 83):** Grayson reports former service to the local lich and describes Skeletor as his former master’s master. Charles VII is defeated and partially consumed by Grayson.
+- **[[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]]–[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]] (Sessions 84–85):** Grayson describes Xerac’s experiments to improve undead durability and usefulness. An intelligent skeleton resembling Charles VII appears again in a patrol. Its identity and return mechanism remain uncertain. Local Danse Macabre apparatus controls Grayson; a statue of Xerac is found in the shrine. These discoveries concern undead control and possible repeated reanimation, but do not establish the origin of Xerac’s iterations, their relationship to Charles VII, or which iteration currently operates the Necropolis.
 
 ## Discoveries
 
@@ -178,3 +186,5 @@ if (!hasAssociations) {
 
 - [[The Fox's Rise to Power]]
 - [[The Necrotic Spires]]
+
+- [[The Necropolis Death Gems]]

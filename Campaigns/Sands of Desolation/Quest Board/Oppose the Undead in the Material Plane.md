@@ -14,21 +14,25 @@ fc-date:
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
-summary: Oppose the spreading undead; imperial and Dwarven Forge assistance is reported, and the party has reached the outskirts of the Necropolis.
+summary: Oppose the spreading undead; imperial and Dwarven Forge assistance is reported, and the party has infiltrated
+  the Necropolis and disabled two local control devices. The wider threat persists.
 tags: []
 questGiver: []
 assigned: '[[The Gay Clicker]]'
 people:
 - '[[Narci]]'
+- '[[Xerac]]'
 places:
 - '[[Gilded Lands]]'
 - '[[The Wastes]]'
 - '[[Tangambalanga]]'
 - '[[Weary''s Keep]]'
+- '[[Hallowed Bastion]]'
 organizations: []
 mysteries:
 - '[[The Necrotic Spires]]'
 - '[[The Corruption of Weary''s Keep]]'
+- '[[The Emptying Necropolis]]'
 party: Material Plane
 ---
 ### [[Oppose the Undead in the Material Plane]]
@@ -63,7 +67,8 @@ Narci assigns the Material Plane group to oppose the undead in the Gilded Lands 
 
 
 - [x] Seek alliances (Griffin Empire support secured)
-- [ ] Determine how to oppose the undead threat
+- [x] Identify and pursue the Necropolis expedition as the first regional response
+- [ ] Determine how to stop the wider undead threat
 
 #### Developments
 
@@ -78,6 +83,8 @@ Narci assigns the Material Plane group to oppose the undead in the Gilded Lands 
 
 - **[[Campaigns/Sands of Desolation/Session Journal/All's Well That Ends Well|All's Well That Ends Well]]–[[Campaigns/Sands of Desolation/Session Journal/The Penny Drops|The Penny Drops]] (Sessions 80–82):** The party crosses the western border of the Gilded Lands and reaches the dune overlooking Hallowed Bastion. An undead envoy identifies Xerac as its master and professes devotion to Skeletor. The expedition remains ongoing; the larger undead threat is not defeated.
 
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Daniel's Last Session|Daniel's Last Session]]–[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]] (Sessions 83–85):** The expedition enters Hallowed Bastion and discovers organized patrols, experimental infectious undead and magically controlled undead. Two Death Gems are destroyed, releasing imprisoned souls and ending Grayson’s immediate control effect. These are local successes within [[Defeat the Necropolis]]; no wider reduction in the undead offensive is confirmed.
 
 #### Rewards
 

@@ -6,15 +6,15 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Alive
-statusAsOf: '[[Diamonds are a Girl''s Best Friend]]'
+statusAsOf: '[[The Scales Tip]]'
 attitude: Helpful
-location: '[[Crownsburrow]]'
+location: null
 home: null
 origin: null
 affiliations: []
 relations: []
 aliases: []
-summary: "Deep Scion and temporary traveling companion following a divine summons to Astofen."
+summary: Deep Scion following divine summons; reportedly dealing with skeletal creatures at sea.
 portrait: null
 tags: []
 ---
@@ -52,7 +52,7 @@ tags: []
 
 ## Description
 
-A **Deep Scion** who says he drowned at sea and was restored by his lord. His trident carries the same divine presence as [[Phoebe]]'s amulet. He traveled briefly with the adventurers before departing from [[Crownsburrow]] to pursue a divine summons in [[Astofen]] via the whirlpool near the [[Dwarven Forge]]. The ritual's purpose and his subsequent whereabouts are unknown.
+A **Deep Scion** who says he drowned at sea and was restored by his lord. His trident carries the same divine presence as [[Phoebe]]'s amulet. He traveled briefly with the adventurers before departing from [[Crownsburrow]] to pursue a divine summons in [[Astofen]] via the whirlpool near the [[Dwarven Forge]]. The ritual’s purpose and precise subsequent whereabouts remain unknown. Phoebe’s deity reports he is dealing with skeletal creatures at sea (Session 85); no direct sighting.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -286,5 +286,7 @@ if (mysteries.length) {
 
 
 - **[[Diamonds are a Girl's Best Friend]] (Session 59):** Deep Scion, originally recruited with [[Phoebe]]. Reveals his aquatic form in Bloomsburrow. Says he drowned at sea and was restored by his lord. His trident carries the same divine presence as Phoebe’s amulet. Leaves in Crownsburrow to travel toward Astofen via the Dwarven Forge whirlpool; ritual unknown.
+
+- **[[The Scales Tip]] (Session 85):** The God of the Deep tells Phoebe that Alathrax is dealing with skeletal creatures at sea; exact location unknown.
 
 ## Additional Details

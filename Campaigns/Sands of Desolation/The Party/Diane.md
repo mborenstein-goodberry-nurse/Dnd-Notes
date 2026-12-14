@@ -15,9 +15,9 @@ subclass:
 level: 16
 startingLevel: 9
 status: Active
-statusAsOf: '[[The Penny Drops]]'
+statusAsOf: '[[The Scales Tip]]'
 home: '[[Helm]]'
-location: '[[Gilded Lands]]'
+location: '[[Hallowed Bastion]]'
 affiliations: []
 relations:
 - person: '[[Weary]]'
@@ -35,7 +35,8 @@ relations:
 aliases:
 - Diane Aceso Quest
 - Diane Quest
-summary: Devotee of Apollo and Life Domain cleric with two Circle of Stars druid levels; Weary's wife and traveling companion.
+summary: Devotee of Apollo and Life Domain cleric with two Circle of Stars druid levels; Weary's wife and traveling
+  companion.
 image: '[[z_Assets/Sands of Desolation/Diane Quest.png]]'
 tags: []
 party: Material Plane
@@ -466,6 +467,10 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 
 - **[[The Penny Drops]] (Session 82):** Recognizes Weary within the hostile dragon and refuses to attack him. Removes his blindness using Lesser Restoration; survives the descent.
 
+- **[[Daniel's Last Session]] (Session 83):** Finds existing Forbiddance, establishes Private Sanctum; Regenerate fails to save Wasabi as dark tendrils envelop him.
+- **[[Anyone and Everyone]] (Session 84):** Uses Aura of Vitality scroll and Goodberry to heal companions; observes Everyone glowing faint blue each time she heals. The table clarifies Blessed Healer and Guidance.
+- **[[The Scales Tip]] (Session 85):** Recognizes holy souls departing for Elysium, investigates library and shrine, confirms boiling blood and notices the shifting scales.
+
 ## Additional Details
 
 > [!warning]- ✧ Out-of-Character Knowledge
@@ -486,3 +491,5 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 **New custody (S70):** [[Broken-Heart Locket]] and [[Isabel’s Family Tree]]; neither item’s full significance is yet established.
 
 **Session 79 inventory update:** 30 iron spikes (**3 gp**), arcane portable ram (**10 gp**), two flasks of holy water, shovel, sledgehammer and cheese wheel; two sets of horse armor acquired by barter, velvet cloak and silver dagger surrendered. Cart spikes installed. Weary retrieves one **100 gp** patch from a Robe of Useful Items; ownership of the robe used in this scene is not independently established here, so no specific patch count is decremented. Horse companion progression approved; exact level pending.
+
+**S84–85 inventory:** Aura of Vitality scroll consumed. Acquires scrolls of [[Inflict Wounds]], [[Harm]], and [[Gentle Repose]]; fourth unidentified scroll given to Grayson. See [[Blessed Healer - Active Spell Healing]] for the campaign ruling.

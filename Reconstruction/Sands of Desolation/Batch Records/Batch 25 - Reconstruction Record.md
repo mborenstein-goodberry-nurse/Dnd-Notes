@@ -509,3 +509,100 @@ Session reconstruction approved. Permanent worldbuilding, quests and Deferred Ev
 ### Session 85 — Subsequent spelling correction
 
 Mason explicitly corrects the canonical name to **Herc'Kane** (not Herac-Kane). The reconstructed journal uses the corrected spelling throughout. Original journal wording and historical clarification exchanges are preserved as evidence. Use Herc'Kane in subsequent worldbuilding and cross-references. No other decisions changed.
+
+## Batch 25 — Worldbuilding pass (December 14, 2026)
+
+- Reviewed existing permanent profiles, metadata, description, background, motivation and history against approved S83–85 journals and the consolidated evidence above. Updated Material Plane party locations; preserved unverified class/subclass and race metadata. Wasabi Player Departed, Monk/Way of Shadow retained; divine name and permanent form unresolved. Grayson Human (owner-confirmed earlier), current class unknown; historical patron relationship changed by his testimony. Charles VII’s S85 return remains apparent rather than proven.
+- Added People notes for Anyone, Everyone, Charles VII and Herc'Kane; no separate deity note for unconfirmed Fury or separate race note for Malison. Herc'Kane’s spelling owner-confirmed; source snapshots unchanged. Alathrax’s exact whereabouts remain unknown. No new organization or discrete place subnotes for dungeon rooms; level details consolidated into Hallowed Bastion.
+- Updated original Axe of the Dwarven Lords as one provenance chain; S83 mechanics not assumed to apply to S84 transformed form. No additional item name established. Added Death Gem and temporary Charm of Animal Conjuring; no death gem fragments in inventory. Experimental Zombie is a provisional descriptive bestiary entry with no fabricated stat block. Ordinary Gelatinous Cube note unchanged.
+- Campaign rules added separately from general rules: Guidance, Blessed Healer, Waffles-specific Thirsting Blade. Weary's subclass and reference clarify cantrip Metamagic does not cause ordinary spellcasting surge checks. No hidden surge lookup. Current Waffles reference incorporates owner-confirmed 13/4 split, three pact-weapon attacks and removal of unexplained Strength save proficiency; no historical level retcon. Added standard Aura of Courage reminder marked for verification because sheet omits it.
+- Journals updated only to link new notes; existing dashboard markup retained. Quests, Mysteries and Deferred Evidence unchanged. No source snapshots altered. No live Obsidian render available; exact spell, duration, identities and unknown mechanics remain provisional.
+
+## Batch 25 — Worldbuilding approval and corrections (December 14, 2026)
+
+- Mason approves retaining all forms of the Axe of the Dwarven Lords in one note and consolidating the Necropolis rooms under Hallowed Bastion.
+- Mason rejects the provisional Experimental Zombie Bestiary entry. Do not create entries without adequate creature details, and exclude campaign homebrew creatures from the general Bestiary. Preserve the observed creature description and uncertain name in the session journal and Hallowed Bastion note instead. Remove the standalone entry and its live wikilinks; the earlier worldbuilding decision above remains as audit history. If the original Worldbuilding ZIP was applied, manually delete `The Wanderer's Guide to the Multiverse/Bestiary/Experimental Zombie.md`.
+- Mason confirms Waffles has standard Aura of Courage; its omission from the sheet was accidental. Updated character reference and profile.
+- Quests, Mysteries and Deferred Evidence remain unchanged. Worldbuilding approved subject to these corrections.
+
+## Batch 25 — Quest & Mystery review (December 14, 2026; pending approval)
+
+- Worldbuilding follow-up: owner requested Hallowed Bastion attitude Hostile and confirmed deletion of the Experimental Zombie Bestiary note; the approved attitude patch is retained.
+- Updated existing active quests Defeat the Necropolis, Oppose the Undead in the Material Plane and Free the Souls in Phoebe’s Gems. The latter is a possible comparative lead only: no souls in Phoebe’s own gems are confirmed freed. No existing quest status or priority changed. No new Outcome field introduced.
+- Proposed personal quest Find Phoebe's Son (quest 30, priority 2, Investigation, Active; S85 first clear objective in reconstructed journals reviewed). No assumption about the child’s whereabouts or condition. Qhira’s masonry research remains in her profile and S85 journal, not a new quest yet.
+- Updated The Emptying Necropolis and Xerac's Iterations (both Partially Answered), and appended to the resolved What Became of Grayson without reopening it. Grayson’s testimony is not independent verification of the hierarchy. No direct confirmation of Karnet/Skeletor identity, orb location, global severance or the God of Undeath's identity.
+- Proposed four Unresolved mystery notes: The Watchers and the Four Tombs; The Necropolis Death Gems; Herc'Kane's Magic in the Necropolis; Xerac's Shifting Scales. Keep apparent Charles VII return, Wasabi's axe existence, exact scroll, masonry and unidentified patrol threat as journal/profile questions pending further evidence, rather than creating separate entries for each. No hidden spell or surge lookup.
+- Added mystery and quest links in S84–85 without changing the dashboard markup or source snapshots. Deferred Evidence ledger and workflow untouched. No live Obsidian render performed.
+
+
+### Quest & Mystery review — owner clarification (December 14, 2026)
+
+- Mason clarifies that Phoebe’s reference to her son means Leshy, her treant companion, as an affectionate term. No separate son is known or recorded in the vault. Do not infer a biological or legally adopted child.
+- Withdraw the proposed Find Phoebe's Son quest (quest 30); it was based on a mistaken interpretation, not a genuine newly established quest. Preserve her immediate desire to reach Leshy in the session journal and both profiles, without creating a replacement quest or assuming Leshy’s precise whereabouts. If the original quest ZIP was applied, manually delete the withdrawn quest note.
+- Other quest and mystery proposals remain pending review. Deferred Evidence unchanged. Earlier evidence and proposed decisions above remain intact for audit history.
+
+### Quest & Mystery review — final owner approval (December 14, 2026)
+
+- Mason approves the Death Gems as a possible comparative lead for Free the Souls in Phoebe’s Gems. He intends to collect a death crystal during the next live session if able. This is a prospective player intention, not a historical character action, confirmed acquisition or proven solution; no inventory, quest status or historical session changes.
+- Mason approves combining Anyone, Everyone and the four tombs in one mystery, and keeping Herc'Kane's Magic in the Necropolis as an independent mystery.
+- Mason approves keeping the shrine, scales, boiling blood and library abjuration together. His current player theory is that the scales detect missing books. The specific mechanism and connections to the other features remain unconfirmed. Recorded in a collapsed OOC callout, separate from established evidence.
+- Find Phoebe's Son remains withdrawn; Leshy is the affectionate referent. All other quest and mystery decisions approved. Deferred Evidence untouched; retain the existing workflow through the final reconstructed session. No live Obsidian render performed.
+
+## Deferred Evidence review — Batch 25 (December 14, 2026)
+
+Checkpoint: normalized S85, September 18, 2026. Sources: Batch 25 Initial ledger and targeted A45–49 TXT passages, approved journals and cumulative reconstruction record through Quest & Mystery Patch 2; approved worldbuilding and Hallowed Bastion attitude patch. Physical TXT lines include blank lines. Review is targeted rather than a second complete read of every transcript. Dated Q3 source headings checked through August 15; the next private flashback begins September 27, after this checkpoint. No later narrative or unrevealed surge outcomes consulted. Owner directive: retain current two-relevant-batch workflow through the final reconstructed session; decide the disposition of remaining evidence in relation to the campaign-wide audit only after catch-up.
+
+### Carryover review
+
+| Origin / question | Count / disposition | Evidence and decision |
+|---|---|---|
+| B16 lost original axe; B21 Dalton follow-up | Resolved — whereabouts | A45 37–41: Grayson produces the Dwarven axe, says it appeared in his casino and asks Weary to return it to Thornwick. A47 opening and approved S84 establish subsequent transformation and Grayson custody. Mechanism of initial displacement and full current item rules remain unknown. Existing item note already preserves the chain; no second item created. Thorn’s Wick full rules remain unchanged/nonblocking. |
+| B17–18 Veldrin deity/domain | Previously resolved | No duplicate count; no newly established deity or class details. |
+| B17 A16 Fox soul-separation addressee | Owner extension unchanged | Material Plane dungeon evidence does not establish conclusion of Shadowfell arc or identify addressee. No spoiler outreach. |
+| B18 Goose subclass/acceptance; cursed skull custody | 1/2 each, unchanged | No identifiable new relevant evidence. Grayson’s removable skull is not the cursed skull item. |
+| B18 concealed surges; extra resurrection consequence; BearCrest | Existing Low Priority / unrevealed | No disclosed answer. S84 STR/CON swap is a distinct revealed effect, not evidence resolving the earlier soul-scar consequence. |
+| B19 Caspian gaps; Shadowfell time | Existing Low Priority / qualified partial | Unchanged; no River outreach. |
+| B19 Beaconer Plant, Ozzy orb, dragon whistle/five scrolls | 1/2 each, unchanged | No identified item-specific evidence. Grayson’s orb is his personal life force, not established as Ozzy’s orb or the stolen assembled orb. |
+| B19 Thornwick pact/efreeti; Raven Queen marks | Prior optional / Campaign Mystery | No new terms or marks disclosed; no repeated outreach. |
+| B20 shadow weapon distribution/properties; infernal contract wording/penalty/Insight; Capitolium | 0/2; 1/2; 0/2, unchanged | No relevant evidence; Waffles’s current reference correction is not historical weapon distribution evidence. |
+| B21 duplicate Weary essence; Broken-Heart Locket; Garth promotion | 0/2 each, unchanged | No identifiable evidence; do not conflate with the new ability-score swap. |
+| B21 queen’s sources | 1/2, unchanged | No new intelligence-source discussion. |
+| B21 Veldrin bow | 2/2 — partial; optional Ask Now | A47 309–317: shoots floor, blinks out of cube, Boofie accompanies after correction. A49 161–163: shoots across bridge (29), blinks to safety; DM reiterates Boofie always accompanies. Prior A44 range testimony retained, not proof of magic item range. Exact name, rarity, charges, activation/limitations remain unknown. Optional Dalton question, nonblocking; no repeat outreach. |
+| B22 Necroegg; Light Bomb custody; genie challenge | 1/2 each, unchanged | No relevant Shadowfell evidence. Bomb survival remains resolved. |
+| B22 demilich phylactery | Existing optional Ask Now | No new evidence or repeat outreach. |
+| B23 Damien / Phantom Blades | 1/2, unchanged | No relevant trio evidence. Flashback deferred to chronological checkpoint. |
+| B23 Frell/Krell; Slick; Jonks transformation | 0/2 each, unchanged | No identifiable relevant follow-up. |
+| B23 Qhira race and Gunblade | Classification resolved; subclass details 2/2, optional Ask Now; race 1/2 unchanged | A49 69–71 confirms use of fourth-level Artificer spell Resilient Sphere and A49 213–223 documents masonry research, not full Gunblade rules. Relevant subclass follow-up; race not discussed, so its separate clock is not advanced. Optional Ben question for actual subclass features, no invented rules. |
+| B23 Weary STR/INT swap values | 0/2, unchanged | A47 and owner clarify a later STR/CON swap (10/14 to 14/10). Does not establish numerical values before/after the earlier STR/INT swap. No later-sheet inference. |
+| B23 horse levels/arcane ram | 1/2 unchanged | No new companion-sheet evidence. |
+| B23 Potion of Polychromide rules | 0/2 unchanged | No new evidence. |
+| B24 Grayson current class/subclass | 1/2 — partial | A45 221 explicitly reports Devil’s Sight and an adjacent Warlock reference; A46 13 describes severed patron ties. A48 117 has a first-person Warlock comment in a mixed-speaker rest discussion, but speaker not securely attributed. Warlock features remain supported; current full class/subclass and distribution unverified. No metadata change. |
+| B24 Veldrin child | Journal/profile question, unchanged | No relevant new history. |
+| B24 Wasabi unrevealed surge 69 and other concealed surges | Unrevealed / no clock-forced lookup | No disclosed outcome tied to the roll. Wasabi’s departure does not establish what the surge did. Preserve spoiler safeguard. |
+| B24 temporary rhyming duration | Resolved | A49 163: explicit confirmation that rhyming/singing and underwater breathing both ended after the long rest. Resolve the older rhyming gap; underwater breathing originated in B25, so not a separate retrospective count. Exact elapsed hours unknown. Update Weary and S85 OOC mechanics. |
+| Other prior low-priority gaps and optional outreach | Unchanged | No new identifiable answer. No repeated player requests, no assumed answers. |
+
+### New questions and dispositions
+
+- **Await Evidence (0/2):** full properties and attunement conditions of the Wasabi-transformed axe, including any established later name; no assumption that old artifact properties persist. Grayson remains custodian at S85. Phoebe’s charm exact expiry remains qualified (likely next long rest); watch for use/expiration if it becomes relevant, without repeated same-batch outreach. Qhira’s exact crossing method is incidental and Low Priority unless later consequential.
+- **Campaign Mysteries / journal-level:** approved Watchers and Four Tombs, Necropolis Death Gems, Herc'Kane’s Magic, Xerac’s Shifting Scales; retain earlier Necropolis and Xerac mysteries. Wasabi’s existence within the axe, Charles VII’s apparent second return, orb restoration and Qhira’s masonry remain journal/profile questions; no new separate mystery or forced outreach. Unidentified Undercommon scroll remains unidentified; await disclosure in play, no spell lookup. Scales detecting missing books remains player theory. Phoebe’s intended collection of a Death Gem is prospective, not inventory evidence. Her ‘son’ refers to Leshy; no separate child or quest.
+- **Low Priority:** exact experimental zombie name/statblock (no general Bestiary entry for homebrew/incomplete creature), Wasabi’s temporary Barbarian subclass, additional deity name (Fury plausible but unconfirmed), incidental fragment custody (no known acquisition). Preserve original source wording and tentative answers. No additional character sheet inference.
+- **Ask Now:** two optional, nonblocking questions at the ordinary review threshold: Dalton — bow name/full mechanics; Ben — Gunblade subclass details if readily available. Previous optional Ben/Emily/Dalton follow-ups remain unchanged, no repeated outreach. No mandatory questions, no River contact, no spoilers.
+- **Dated sources:** Q3 July 9, July 17 and August 15 headings already integrated in preceding batches. Trio flashback begins 9/27/2026, after S85; retain for B26 chronological review. Other unreviewed hints stay deferred. No future narrative inspected for integration.
+
+### Register and handoff
+
+33 counted retrospective resolutions (31 prior + 2): original axe whereabouts and S82 rhyming/singing expiry. Axe name was previously counted, not counted again; temporary S83 underwater breathing is a same-batch clarification. Veldrin’s bow and Grayson’s current build remain partial, not increments. Qhira’s classification and Wasabi’s subclass previously counted; no duplicate. No quest/mystery status changes; no source snapshots edited. Targeted S85 OOC note and Weary/Veldrin profile evidence updates only, preserving approved dashboards and metadata. Final static audit requires fresh imported vault export; live Obsidian render, import and Git sync unverified.
+
+## Final audit and closeout
+
+**December 14, 2026 — final export: `Batch 25 Final.zip`.**
+
+- Input archive integrity passed; 2,688 files excluding directories, no duplicate paths. All 50 final ordered patch targets accounted for: 45 byte-identical, two superseded legacy journal paths removed, two rejected entries removed, one owner-local Grayson metadata edit preserved (player Zach, formatting/null representation). No narrative differences in that profile.
+- Canonical session numbers 0–90 unique and consecutive, plus five fractional journals and the separate nonnumbered journal/checkpoint entries. Approved S83–85 titles present; obsolete legacy S88/S89 files absent. All three reviewed journals pass the supplied static dashboard checker.
+- Hallowed Bastion Hostile; Experimental Zombie and Find Phoebe’s Son notes absent. Phoebe’s affectionate reference to Leshy, Wasabi Player Departed/Monk, Herc'Kane spelling, Waffles’s confirmed Aura of Courage and three pact-weapon attacks, and revised Guidance/Wild Magic rulings retained. Existing axe note and consolidated dungeon rooms retained. Four approved mysteries and existing quest updates present; no separate child or collected Death Gem inferred.
+- Deferred Evidence register 33; no new review window advanced during closeout. Existing holds and spoiler safeguards retained, including no lookup of unrevealed Wild Magic outcomes. Original source archive preserved; comparison to initial export found broad newline-only normalization (511 Markdown files and four non-Markdown files), not source-content revisions. Seven templater frontmatter placeholders fail generic YAML parsing in both baseline and final; all other detected frontmatter parses.
+- Closeout overlay corrects 11 stale journal-link occurrences in live navigation and tracking files following S84/S85 renames, and resolves the existing Herc Kane link in S86 with a canonical target while retaining its displayed wording. No future session narrative reconstructed. Progress tracker and roadmap updated; historical reconstruction records retained. Existing unrelated unresolved links are outside this scoped closeout and remain for campaign-wide review.
+- Live Obsidian rendering, overlay import, Git commit and branch synchronization are unverified.
+
+**Closeout:** 85/90 main sessions (94.4%); 85/88 original archive milestone (96.6%); 25/27 batches (92.6%). Five main sessions and two batches remaining. Batch 26: S86–88 (legacy 90–92); Emily’s dated trio flashback begins September 27. Batch 27: S89–90 provisionally. Deferred Evidence procedures remain unchanged until reconstruction is complete; audit sequencing to be decided together afterward.

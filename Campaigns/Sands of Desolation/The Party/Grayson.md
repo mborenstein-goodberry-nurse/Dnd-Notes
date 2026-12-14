@@ -4,33 +4,32 @@ subtype: PC
 date: 04-20-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Returning adventurer revealed beneath the Triple B disguise in Session 82; historically a human warlock of Xerac.
-  Current class and subclass unverified.
+summary: Returning human adventurer in a metallic skeletal body; sustained by a personal life-force orb and seeking freedom from former patron Xerac.
 status: Active
 aliases:
-- Grayson Underwood
-- Underwood
-- Bartemous Barry Bardington
-- Triple B
-- BBB
+  - Grayson Underwood
+  - Underwood
+  - Bartemous Barry Bardington
+  - Triple B
+  - BBB
 tags: []
 attitude: Friendly
 alignment: Neutral Evil
-statusAsOf: '[[The Penny Drops]]'
-player: Zach Glass
-race: '[[Human]]'
-class: null
-subclass: null
+statusAsOf: "[[The Scales Tip]]"
+player: Zach
+race: "[[Human]]"
+class:
+subclass:
 level: 16
 startingLevel: 9
-home: null
-location: '[[Gilded Lands]]'
+home:
+location: "[[Hallowed Bastion]]"
 affiliations: []
 relations:
-- person: '[[Xerac]]'
-  type: Historical warlock patron; current pact status unknown
-  certainty: Confirmed historically
-image: '[[z_Assets/Sands of Desolation/Grayson.jpg]]'
+  - person: "[[Xerac]]"
+    type: Former patron and master; reportedly severed ties and is pursued by him
+    certainty: Historical pact confirmed; current separation and pursuit self-reported
+image: "[[z_Assets/Sands of Desolation/Grayson.jpg]]"
 party: Material Plane
 ---
 # Grayson
@@ -74,17 +73,21 @@ party: Material Plane
 
 **Level history (OOC):** Starting level 9 (Session 4); historical level 13 at the earlier reconstruction checkpoint, based on shared party progression. Present in Session 21; disappeared by Session 23.
 
-Grayson Underwood entered the story as a **human warlock** carrying a staff and a deck of cards, with a small imp described near him. His original appearance should not be confused with his **later skeletal body**, documented by the Caldera expedition; the transformation's exact cause and timing remain incompletely reconstructed. His historical patron was [[Worlds/Astodan/People/Xerac|Xerac]], though their bargain and present relationship are not known in full.
+Grayson Underwood entered the story as a **human warlock** carrying a staff and a deck of cards, with a small imp described near him. His original appearance should not be confused with his **later skeletal body**, documented by the Caldera expedition; the transformation's exact cause and timing remain incompletely reconstructed. His historical patron was [[Worlds/Astodan/People/Xerac|Xerac]], whose service Grayson says he has left. His metallic skeleton reforms around a personal life-force orb; he says he needs to consume magical beings to sustain himself. His original race remains Human (owner-confirmed); current class and subclass are unverified.
 
 ## Background & History
 
 Grayson met the company after [[Worlds/Astodan/People/Xerac|Xerac]] released him and other captives from the [[Worlds/Astodan/Places/Hallowed Bastion|Hallowed Bastion]]. By [[Campaigns/Sands of Desolation/Session Journal/Falatir's Sacrifice|Session 9]], Xerac was identified as his warlock patron. Grayson subsequently traveled apart from the group with Creed, departed the Pirate King's court, and later **won his freedom in a dice contest** with [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]], returning to the party by approximately Session 16. The bargain's precise terms, Creed's death, and several intervening events remain unclear.
 
+After returning in Session 82, he reports running a casino in [[Dwarven Forge]] and separating from Xerac. He describes Skeletor as his former master’s master. His account is testimony, not independent verification of the hierarchy.
+
 ## Personality & Motivations
 
 Grayson repeatedly takes **high-stakes gambles and experiments with questionable magical objects**. He purchased an alleged Deck of Many Things from [[Worlds/Astodan/People/Zorth|Zorth]] despite its untested provenance; the deck proved fake. His habit of swallowing or incorporating unusual objects includes Isabelle's Ring of Mind Shielding (player-confirmed) and an unidentified coin embedded in his skeletal body during [[Campaigns/Sands of Desolation/Session Journal/A Mound of Flesh|Session 21]]. Winning his freedom was a demonstrated immediate aim, but his broader loyalties, the purpose of his dealings with Xerac, and the meaning of his coins remain unresolved. His risk-taking is observable; do not assume a particular hidden agenda from it.
 
-By [[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]] (Session 23), Grayson took [[Campaigns/Sands of Desolation/Other/Havoc's Sword|Hero's Bane]] during a witnessed exchange, then vanished into black smoke as [[Worlds/Astodan/People/Havoc|Havoc]] appeared. The companions subsequently spoke of Grayson as dead. **Status: Presumed Dead as of Session 23**, since the disappearance and presumed loss were witnessed but his final fate was not established.
+By [[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]] (Session 23), Grayson took [[Campaigns/Sands of Desolation/Other/Havoc's Sword|Hero's Bane]] during a witnessed exchange, then vanished into black smoke as [[Worlds/Astodan/People/Havoc|Havoc]] appeared. The companions subsequently spoke of Grayson as dead. **Historical status: Presumed Dead as of Session 23**, since the disappearance and presumed loss were witnessed but his final fate was not established.
+
+In the confrontation with [[Wasabi Meowgi]], Grayson swears by his orb that he seeks freedom rather than power. His consumption of the fallen undead and later attempted consumption of holy souls demonstrate tension between his survival and his companions’ moral boundaries. He alters Wasabi’s memory to redirect his anger toward Xerac.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -339,6 +342,10 @@ if (mysteries.length) {
 
 - **[[The Penny Drops]] (Session 82):** His illusion drops after the aerial emergency, revealing a metallic skeleton recognized as Grayson. Returns to Active status with the Material Plane group; how he returned is unknown. Owner confirms that Grayson remains human and is level 16; his current class and subclass are unverified.
 
+- **[[Daniel's Last Session]] (Session 83):** Returns Thornwick’s axe to Weary, explains his personal life-force orb and alleged break with Xerac; consumes Charles VII’s remains and reforms at 1 HP on four occasions. Casts eighth-level Modify Memory on Wasabi.
+- **[[Anyone and Everyone]] (Session 84):** Retrieves the transformed axe but cannot attune; seals the cleaner’s door with raw magic at a cost of **eight years of orb integrity**. Explains that his soul supplies personality and the orb handles much of his thinking. Describes past work on levels 3–4.
+- **[[The Scales Tip]] (Session 85):** Falls under a modified Danse Macabre command until the death crystal is destroyed. Attempts to consume freed souls and takes **62 radiant damage**; carries Diane and Weary through necrotic traps safely, collects an unidentified scroll and a vial of blood.
+
 ## Additional Details
 
 ### Homebrew curse (player confirmed)
@@ -352,3 +359,7 @@ Grayson has a special curse that **reverses the rolled face on a die for 24 hour
 ### Inventory
 
 **Current build (OOC):** Human Warlock was his historical build. Owner confirms his race remains human and his current level is 16. His current class and subclass remain unverified; whether his class build changed is unknown. “Magic” may have been a table joke or transcription artifact; it is not a canonical alias.
+
+**Current physiology (S83–85):** personal life-force orb distinct from the assembled orb stolen by Skeletor; reassembly via revealed surges, necrotic immunity, radiant vulnerability, Devil’s Sight, removable skull containing Bag of Holding. Restoration of orb integrity and exact class mechanics remain unknown.
+
+**Custody:** [[Axe of the Dwarven Lords]] (transformed; attunement unsuccessful), unidentified old Undercommon scroll (banshee reference; up to ten targets), vial of boiling blood from Xerac’s shrine. No death crystal fragments acquired. *Source: A45–49 and approved Sessions 83–85; [[Batch 25 - Reconstruction Record]].*

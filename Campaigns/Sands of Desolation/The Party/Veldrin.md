@@ -11,7 +11,7 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Lawful Good
-statusAsOf: '[[The Penny Drops]]'
+statusAsOf: '[[The Scales Tip]]'
 player: Dalton
 race: '[[Elf]]'
 class:
@@ -22,7 +22,7 @@ subclass:
 - '[[War Domain]]'
 level: 16
 home: null
-location: '[[Gilded Lands]]'
+location: '[[Hallowed Bastion]]'
 affiliations: []
 relations:
 - person: '[[Boofie]]'
@@ -349,6 +349,10 @@ if (mysteries.length) {
 - **[[Penny in the Air...]] (Session 81):** Permanently gives up the ability to summon his air elemental myrmidon in exchange for Aerdrie Faenya’s assistance with the balloon. The elemental’s name is forgotten. Retains the identified tricorn hat; Boofie is swept away.
 
 - **[[The Penny Drops]] (Session 82):** Reunites with Boofie and uses his bow teleport to land safely. Mentions an image involving his child from roughly 400 years earlier; this was new information to the party. Details unestablished.
+
+- **[[Daniel's Last Session]] (Session 83):** Questions Grayson’s allegiances after his return.
+- **[[Anyone and Everyone]] (Session 84):** Escapes the cleaner with his bow-linked teleportation; discovers the wind is blocked from this level.
+- **[[The Scales Tip]] (Session 85):** Helps deceive the patrol, destroys both death crystals and crosses the bridge with Boofie using his arrow-linked teleportation; descends with Phoebe. The DM reiterates that Boofie accompanies his teleportation (A49 TXT 161–163; also A47 TXT 309–317). Exact bow name and complete mechanics remain unknown.
 
 ## Additional Details
 

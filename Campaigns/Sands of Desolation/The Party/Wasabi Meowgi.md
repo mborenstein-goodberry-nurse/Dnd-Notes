@@ -4,19 +4,20 @@ subtype: PC
 date: 05-08-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Bald Tabaxi monk introduced during the liberation of Griffin Home.
-status: Active
+summary: Tabaxi Way of Shadow monk; died and returned as a barbarian, then transformed into smoke and the axe. Player
+  Departed; not confirmed dead at departure.
+status: Player Departed
 aliases:
 - Wisabi Meowbi
 tags: []
-statusAsOf: '[[The Penny Drops]]'
+statusAsOf: '[[Anyone and Everyone]]'
 player: Daniel
 race: '[[Tabaxi]]'
 class: '[[Monk]]'
 subclass: '[[Way of Shadow]]'
 level: 16
 home: null
-location: '[[Gilded Lands]]'
+location: '[[Hallowed Bastion]]'
 affiliations: []
 relations: []
 image: null
@@ -63,11 +64,15 @@ startingLevel: 16
 
 A bald [[Tabaxi]] monk, played by Daniel. Mason confirms the race, class and existing profile spelling; [[Way of Shadow]] is explicitly confirmed during the Shadow Arts discussion in [[Old Friends, New Allies|Old Friends, New Allies]] (Session 79). Level 16 is carried from the Material Plane party checkpoint, not an independently inspected sheet.
 
+After his death in Session 83, he briefly returns with red fur and visible veins of magic as a Barbarian. This is a narrative transformation, not a permanent replacement of his Monk/Way of Shadow metadata; Barbarian subclass unknown.
+
 ## Background & History
 
+His full early backstory is unknown. During his confrontation with Grayson, he relates his distrust of powerful figures to past experiences. He dies following severe injuries in battle with [[Charles VII]], is restored by an unidentified Dark Six goddess of wrath and madness, and continues his assault on the Necropolis. At the next recap he is gone, having become smoke and transformed into the axe. Whether he remains conscious or could return is unknown.
 
 ## Personality & Motivations
 
+Protects his companions and is deeply suspicious of those who abuse power. Refuses to flee the Butcher despite grievous wounds. Following divine rebirth, his anger is redirected toward Xerac by Grayson’s Modify Memory, not by a truthful discovery that Xerac caused their earlier confrontation.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -309,9 +314,17 @@ if (mysteries.length) {
 
 - **[[The Penny Drops]] (Session 82):** Returns during the falling emergency and survives using Shadow Step. Uses an arcane smoke, rolls **69**, and Wiley records an unrevealed effect. No outcome is inferred.
 
+- **[[Daniel's Last Session]] (Session 83):** Defeats Charles VII, confronts Grayson, dies of injuries and returns alive as a Barbarian. Grayson alters his recent memory; Weary lends him Thornwick’s axe.
+- **[[Anyone and Everyone]] (Session 84):** Wiley confirms he is gone, not dead; becomes smoke and transforms into the axe. Daniel’s departure is recorded as **Player Departed** (owner confirmed).
+
 ## Additional Details
 
 
 ### Unique Abilities
 
 ### Inventory
+
+> [!note]- Private experience and unresolved identity
+> The goddess of wrath and madness belongs to the Dark Six. The Fury is a plausible identification but Mason is unsure; no confirmed proper name. No additional mechanical effects inferred.
+
+**Former custody:** Borrowed [[Axe of the Dwarven Lords]] in Session 83; Grayson retrieves its transformed form in Session 84. *Source: A45–47; owner clarifications; [[Batch 25 - Reconstruction Record]].*

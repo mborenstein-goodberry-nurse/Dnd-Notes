@@ -79,7 +79,7 @@ startingLevel: 16
 
 *Artwork by Dalton: Waffles casting Spirit Guardians during Shadows Over Mourn, likely in a fight against Chitines.*
 
-A [[Yuan Ti]] adventurer who can assume a snake form or a humanoid form. He is an [[Oath of the Crown]] paladin and [[Hexblade Warlock]] whose patron is [[The Fox]]. His Crown tenets were warped by the Fox (character-specific lore confirmed by the player; wider party disclosure unverified). Thornwick detects unusual magic around him, and Frail Grim senses the lingering taint of [[The Fox]], suspecting a curse without conclusively identifying its nature. A private DM clarification supports that Waffles is cursed and bound to the Fox’s will; the exact mechanism is unknown, and the full account remains private.
+A [[Yuan Ti]] adventurer of the homebrew Type 1 Malison variant, with a humanoid body and snake head; can assume a snake form. He is an [[Oath of the Crown]] paladin and [[Hexblade Warlock]] whose patron is [[The Fox]]. His Crown tenets were warped by the Fox (character-specific lore confirmed by the player; wider party disclosure unverified). Thornwick detects unusual magic around him, and Frail Grim senses the lingering taint of [[The Fox]], suspecting a curse without conclusively identifying its nature. A private DM clarification supports that Waffles is cursed and bound to the Fox’s will; the exact mechanism is unknown, and the full account remains private.
 
 ## Background & History
 
@@ -365,3 +365,5 @@ if (mysteries.length) {
 - [[Cloak of Displacement]] — Thornwick removes a strip; no loss of magical function established.
 
 **Artwork:** Dalton’s `Waffles Fight.jpg` depicts a Shadows Over Mourn encounter, probably against Chitines. The winged serpents depict Waffles’s Spirit Guardians. Asset is embedded in this profile; local rendering remains unverified.
+
+**Current build (OOC, owner-confirmed):** Level 17, Crown Paladin 13 / Hexblade Warlock 4. Two invocations: Armor of Shadows and Thirsting Blade. Under the custom campaign ruling, Thirsting Blade stacks with Extra Attack for **three attacks per Attack action with his pact weapon**, despite Warlock 4. Shadow Sword is likely the current pact weapon (formerly rapier). Snake Bite uses Dexterity for attack and damage. Proficient in Constitution (Resilient), Wisdom and Charisma saves; unexplained Strength proficiency removed by player. Aura of Courage is confirmed (standard Paladin 10 feature). No Greater Steed summoned yet. See [[Waffles - Character Reference]]. No separate Malison race note or additional Fox mechanics established.

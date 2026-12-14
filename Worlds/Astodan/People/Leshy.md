@@ -55,7 +55,7 @@ tags: []
 
 ## Description
 
-A large tree creature accompanying [[Phoebe]], formerly a small shrub. Identified as a treant in the recording; precise companion mechanics remain unknown.
+A large tree creature accompanying [[Phoebe]], formerly a small shrub. Identified as a treant in the recording; precise companion mechanics remain unknown. Phoebe affectionately refers to Leshy as her son.
 
 ## Relationships & Affiliations
 ```dataviewjs

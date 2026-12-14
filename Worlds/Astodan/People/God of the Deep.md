@@ -6,7 +6,7 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Unknown
-statusAsOf: '[[Collin Fucks Me In-Game]]'
+statusAsOf: '[[The Scales Tip]]'
 attitude: Unknown
 location: null
 home: null
@@ -53,6 +53,8 @@ tags: []
 ## Description
 
 The divine patron of [[Phoebe]], who credits him with protecting her from the fungus that afflicted her after her community's destruction. [[Isabelle]] senses the same presence in [[Alathrax]]'s trident and Phoebe's amulet and judges it neither benevolent nor malevolent at that moment. The public interaction with [[Zorth]] suggests he recognizes the patron's significance; the deity's identity and relationship to Zorth's master remain unknown to the party.
+
+In Session 85 he converses with Phoebe through her amulet, reports that Alathrax is dealing with skeletal creatures at sea, and tells her to go deeper. He offers her a temporary [[Charm of Animal Conjuring]]. His true identity remains unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -288,5 +290,7 @@ if (mysteries.length) {
 - **[[All the Homies love Garth the Guild Guard]] (Session 58):** Phoebe credits this deity with protecting her from a fungal condition. Isabelle senses the same divine presence in both items; it seems neither benevolent nor malevolent at that moment. The deity’s identity and nature are not established as shared party knowledge.
 
 - **[[Collin Fucks Me In-Game]] (Session 62):** Phoebe receives assurance that help is coming. A massive tentacled entity intervenes, causing Collin to retreat. Table attribution is to Phoebe’s deity; the player tentatively recalls the god himself, but exact manifestation remains uncertain.
+
+- **[[The Scales Tip]] (Session 85):** Communicates through Phoebe’s amulet and grants a temporary three-use aquatic Conjure Animals charm.
 
 ## Additional Details

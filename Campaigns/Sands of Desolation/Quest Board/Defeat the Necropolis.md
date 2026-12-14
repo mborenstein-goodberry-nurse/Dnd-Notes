@@ -15,8 +15,8 @@ pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
 reconstructionOriginalStatus: Active
-summary: The party has reached a dune overlooking Hallowed Bastion after crossing the Gilded Lands and surviving an aerial emergency; investigate
-  and stop Xerac and the undead threat. Entry into the city is not yet established.
+summary: The party has entered Hallowed Bastion and explored its second level, disabling two soul-powered control crystals;
+  Xerac and the wider undead threat remain undefeated.
 tags: []
 questGiver: '[[Queen Isabel]]'
 assigned: '[[What Goes Up, Must Come Down]]'
@@ -25,6 +25,10 @@ people:
 - '[[Qhira]]'
 - '[[Nameless Tricorn Skeleton]]'
 - '[[Skeletor]]'
+- '[[Grayson]]'
+- '[[Anyone]]'
+- '[[Everyone]]'
+- '[[Charles VII]]'
 places:
 - '[[Gilded Lands]]'
 - '[[Hallowed Bastion]]'
@@ -34,6 +38,11 @@ places:
 organizations: []
 mysteries:
 - '[[The Emptying Necropolis]]'
+- '[[The Watchers and the Four Tombs]]'
+- '[[The Necropolis Death Gems]]'
+- '[[Herc''Kane''s Magic in the Necropolis]]'
+- '[[Xerac''s Shifting Scales]]'
+- '[[Xerac''s Iterations]]'
 party: Material Plane
 ---
 ### [[Defeat the Necropolis]]
@@ -65,8 +74,10 @@ Queen Isabel reports that the dead are spilling from the Necropolis, identified 
 
 #### Progression
 
-- [x] Travel to the Necropolis (reached the overlooking dune; not yet inside the city)
-- [ ] Investigate the source and extent of the undead threat
+- [x] Travel to the Necropolis
+- [x] Enter the city and its dungeon
+- [x] Disable two undead-control crystals on Level 2
+- [ ] Investigate the source and extent of the undead threat (in progress; Level 2 apparatus and patrols identified)
 - [ ] Defeat or otherwise stop the threat
 
 #### Developments
@@ -78,6 +89,10 @@ Queen Isabel reports that the dead are spilling from the Necropolis, identified 
 - **[[Campaigns/Sands of Desolation/Session Journal/All's Well That Ends Well|All's Well That Ends Well]] (Session 80):** At the western border gate, a skeletal envoy identifying Xerac as its master offers conditional passage and threatens retaliation against aggression. Veldrin requests a meeting, but does not accept the condition that the party surrender their flesh and join the undead. No alliance or safe entry is secured.
 - **[[Campaigns/Sands of Desolation/Session Journal/Penny in the Air...|Penny in the Air...]]–[[Campaigns/Sands of Desolation/Session Journal/The Penny Drops|The Penny Drops]] (Sessions 81–82):** Phoebe and Leshy scout to a dune overlooking the sunken city. The rest of the party survives the storm and aerial battle and reunites there. The approach is complete, but they have not entered the Necropolis or stopped the outbreak.
 
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Daniel's Last Session|Daniel's Last Session]] (Session 83):** Wasabi enters the city, observes apparent planar separation and is warned away by wisps. The party confronts an undead former opponent; Grayson reports former service to Xerac. The existing Forbiddance and sandstorm impede the approach.
+- **[[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]] (Session 84):** The group enters the dungeon, explores Level 2, encounters the watchers Anyone and Everyone, and learns of Xerac’s lower-level undead laboratory from Grayson.
+- **[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]] (Session 85):** The group encounters a patrol bearing Xerac’s allegiance, destroys two embedded Death Gems controlling undead, frees Grayson from a magical command and releases holy souls from the second gem. The group crosses the trapped bridge and reaches Xerac’s shrine, library and descending stairs. No confrontation with Xerac or end to the outbreak is established.
 
 #### Rewards
 

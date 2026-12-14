@@ -9,7 +9,7 @@ status: Active
 campaigns:
 - Sands of Desolation
 locationType: Kingdom
-statusAsOf: '[[The Penny Drops]]'
+statusAsOf: '[[The Scales Tip]]'
 parentLocation: '[[The Grand Eye]]'
 map: null
 location: null
@@ -688,6 +688,9 @@ if (results.length) {
 - **[[Penny in the Air...]] (Session 81):** Phoebe and Leshy pass multiple ruined settlements en route to the sunken Necropolis. A funnel of sand and dust forms above the city.
 
 - **[[The Penny Drops]] (Session 82):** The party survives the aerial emergency and reunites on a dune overlooking the city. Cause of the storm unknown.
+
+- **[[Daniel's Last Session]] (Session 83):** Magical sandstorm surrounds the Necropolis; group reaches the walls.
+- **[[Anyone and Everyone]] (Session 84):** Party recalls historical body-grafting practices: people traveled to the Necropolis arena and took parts from fallen enslaved combatants. No broader present-day survey.
 
 ## Additional Details
 

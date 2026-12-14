@@ -4,17 +4,20 @@ date: 11-19-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Resolved
-summary: Grayson’s disappearance is resolved by his return to the Material Plane party under the false identity Triple B, revealed in metallic skeletal form in Session 82.
-  The exchange, return mechanism, changed appearance and disguise remain unexplained historical details.
+summary: Resolved by Grayson’s return in Session 82. Sessions 83–84 clarify his former service, self-reported loss of
+  patron sustenance and life-force orb; the original exchange and transformation remain unexplained.
 people:
 - '[[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]]'
 - '[[Campaigns/Sands of Desolation/The Party/Weary|Weary]]'
 - '[[Worlds/Astodan/People/Havoc|Havoc]]'
+- '[[Xerac]]'
+- '[[Skeletor]]'
 organizations: []
 places:
 - '[[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]'
+- '[[Hallowed Bastion]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Penny Drops|The Penny Drops]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]]'
 tags: []
 ---
 # [[Campaigns/Sands of Desolation/Mysteries/What Became of Grayson|What Became of Grayson]]
@@ -42,6 +45,9 @@ tags: []
 
 **Resolution (Session 82):** Grayson has returned and is active with the Material Plane party. His disappearance and fate are sufficiently answered to close this mystery. The events during and after the Hero’s Bane exchange, his return mechanism, metallic skeletal form and motives for the disguise remain unexplained historical details. Additional discoveries can be incorporated into this resolved note; reopen it if later evidence warrants further investigation. His current class is a separate reconstruction detail.
 
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Daniel's Last Session|Daniel's Last Session]] (Session 83):** Grayson reports that the being associated with his release wants chaos and war; he operated a casino, served Xerac and claims to have severed his patron connection. He now consumes magical beings to sustain himself and is pursued by the local lich. His personal life-force orb is distinct from the stolen assembled orb. The exact release and transformation mechanism remain unknown.
+- **[[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]] (Session 84):** Grayson says his soul supplies his personality while his orb handles much of his thinking. He sacrifices eight years of the orb’s integrity to seal a cleaner’s door. His disappearance remains resolved; these are additional details about his current form, not grounds to reopen the original fate question.
 
 ## Discoveries
 

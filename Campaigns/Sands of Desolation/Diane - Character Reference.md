@@ -77,7 +77,7 @@ world: Astodan
 
 | Spell / Power | Quick reminder |
 | :--- | :--- |
-| *Goodberry* | A known part of Diane's Life Domain / druid healing strategy. Confirm exact home-table mechanics and any rulings before adding numeric details. |
+| *Goodberry* | Disciple of Life: **4 HP per berry** as used in Session 84. Consuming a previously created berry does not trigger Blessed Healer. See [[Blessed Healer - Active Spell Healing]]. |
 
 ### Prepared or Known Spells (Optional)
 
@@ -119,3 +119,5 @@ world: Astodan
 ---
 
 *For broad campaign context, visit [[Campaigns/Sands of Desolation/Sands of Desolation|the campaign home]]. For universal game rules, visit [[DM Screen/DM Screen|the DM Screen]].*
+
+**Campaign rulings (S84):** [[Guidance - Two Uses]]; [[Blessed Healer - Active Spell Healing]] (each active 3rd-level Aura of Vitality heal of another creature restores **5 HP** to Diane).

@@ -81,7 +81,7 @@ world: Astodan
 
 | Spell / Power | Quick reminder |
 | :--- | :--- |
-| Surge Check | A spell of level 1+ triggers a check once per turn; use your **current Surge Die**. Metamagic raises the trigger threshold by +1 for each Sorcery Point spent. |
+| Surge Check | A spell of level 1+ triggers a check once per turn; use your **current Surge Die**. Metamagic raises the trigger threshold by +1 for each Sorcery Point spent on a leveled spell. Cantrips do not trigger an ordinary surge check, even with Metamagic (S84 player-confirmed). |
 | d300 Surge Table | When a surge triggers, roll **d100 for the row** and **d20 for the outcome**: 1-5 Bad, 6-15 Neutral, 16-20 Good (unless a feature specifies otherwise). |
 | Instability tracking | Note the current Surge Die in the character sheet; a long rest restores one die stage. |
 

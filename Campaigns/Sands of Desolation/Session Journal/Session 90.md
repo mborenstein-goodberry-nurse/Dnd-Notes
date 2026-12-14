@@ -50,7 +50,7 @@ gameDate: Unknown (historical date not verified)
 > 
 > > [!footer] 
 > > ## Previous Session 
-> > [[Campaigns/Sands of Desolation/Session Journal/Session 89|Session 85]]
+> > [[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|Session 85]]
 
 ## Log
 [[Hisirdoux]] is back!!! Give her the [[Lucky]] feat to keep her! 
@@ -59,7 +59,7 @@ The scales are still unbalanced
 She holds the statue and becomes not [[Frightened]] 
 [[Veldrin]] begins to fall down the stairs 
 [[Phoebe]] fails to catch him and falls with him 
-[[Qhira]] remembers [[Herc Kane]] and the fight she had with him in the first campaign, a long time back. She fought him in a collapsing pyramid 
+[[Qhira]] remembers [[Herc'Kane|Herc Kane]] and the fight she had with him in the first campaign, a long time back. She fought him in a collapsing pyramid 
 We make our way to the party, and was are (almost) reunited! 
 The blood in the cauldron is [[Anyone]] and [[Everyone]]'s nectar 
 **There is a path to the left, right, and middle** 

@@ -5,25 +5,29 @@ date: 04-23-2026
 world: Astodan
 status: Undead
 attitude: Mixed
-summary: An undead lich encountered at the Hallowed Bastion; party knowledge also identifies him as Grayson's patron and holder of Falatir's soul-service bargain.
+summary: Ancient lich associated with the Necropolis, Falatir’s soul-service bargain and Grayson’s former pact;
+  oversees undead experiments according to Grayson.
 alignment: Unaligned
 aliases: []
 tags: []
 campaigns:
-  - Sands of Desolation
-statusAsOf: "[[We Give a Celestial a Piss Kink]]"
-location: "[[Hallowed Bastion]]"
-home:
-origin:
+- Sands of Desolation
+statusAsOf: '[[We Give a Celestial a Piss Kink]]'
+location: '[[Hallowed Bastion]]'
+home: null
+origin: null
 affiliations: []
 relations:
-- person: "[[Falatir]]"
-  type: "Bound by soul-service contract; Falatir owes posthumous service"
+- person: '[[Falatir]]'
+  type: Bound by soul-service contract; Falatir owes posthumous service
   certainty: Confirmed
-- person: "[[Grayson]]"
-  type: "Patron of Grayson Underwood"
-  certainty: Confirmed
-portrait:
+- person: '[[Grayson]]'
+  type: Former patron and master
+  certainty: Historical pact confirmed; separation self-reported
+- person: '[[Skeletor]]'
+  type: Reported superior (Grayson’s former master’s master)
+  certainty: Grayson’s testimony
+portrait: null
 ---
 # Xerac
 
@@ -64,6 +68,8 @@ portrait:
 An ancient lich seen at the conclusion of the Blood Games. He killed a hydra with *[[The Wanderer's Guide to the Multiverse/Spells/Finger of Death|Finger of Death]]*, possessed a shard important to [[Falatir]], and referred to [[Duke Ingrail]] as a source of corpses. He said he had been confined there for centuries. This does not independently establish his leadership or ownership of the Hallowed Bastion. In [[Skull and Bones|Skull and Bones]], a defeated demilich is identified in table discussion as an iteration of Xerac; multiple copies are discussed. The mechanism and Xerac’s ultimate fate remain unconfirmed.
 
 - **Session 9 disclosure (not a physical appearance):** Grayson Underwood's patron was identified as **Xerac** ([[Campaigns/Sands of Desolation/Session Journal/Falatir's Sacrifice|Session 9]]). The group did not meet Xerac again during that session, so the prior last-seen metadata is retained. His confirmed **lich** nature supports the newly formalized `Undead` NPC status.
+
+Grayson describes a former master’s hierarchy involving Skeletor, claims Xerac pursues him, and recalls Xerac experimenting on undead in the fourth-level laboratory. The signet required by an undead patrol, statue and Danse Macabre commands establish ongoing influence in the Necropolis, not a direct sighting of Xerac in these sessions.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -305,6 +311,10 @@ if (mysteries.length) {
 - **[[Skull and Bones|Skull and Bones]] (July 9, 2026):** The party destroys a demilich identified in the table discussion as an iteration of Xerac; multiple copies are discussed. Mason tentatively concurs, having arrived late. The event does not establish Xerac’s permanent death or the mechanism of the copies.
 
 - **[[All's Well That Ends Well]] (Session 80):** A [[Nameless Tricorn Skeleton]] outside the western gate professes devotion to Skeletor and names Xerac as master. This is the skeleton’s testimony, not evidence establishing a formal alliance or hierarchy between the two.
+
+- **[[Daniel's Last Session]] (Session 83):** Grayson claims to have left his service and describes Skeletor as his former master’s master.
+- **[[Anyone and Everyone]] (Session 84):** Grayson recalls the fourth-level undead laboratory and teleportation between levels during his service.
+- **[[The Scales Tip]] (Session 85):** Patrol demands his signet. Party destroys two death crystals powering Danse Macabre circles and finds his statue with shifting scales; cause unknown.
 
 ## Additional Details
 

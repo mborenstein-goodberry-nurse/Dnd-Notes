@@ -100,6 +100,10 @@ See [[Weary - Character Reference]] for the character-specific quick reference a
 
 [[Weary]] rolls Good 55 (duplicate mundane shoe) and Neutral 54 (independently acting duplicate). A33–A34 establish shared damage and spell slots, separate hit point tracking, doubled healing and antimagic containment for this instance. When the duplicate expires, its residual essence merges with the original; future effects unknown. This records the campaign ruling, not a general rule for all future surges. See [[Corrupted Castle Calamity]] and [[What Goes Up, Must Come Down]].
 
+### Session 84 adjudication: Metamagic on cantrips
+
+Weary’s ordinary spellcasting surge checks apply only to **leveled spells**. Spending Sorcery Points on Metamagic for a cantrip does not trigger a surge. The table debated this during subtle Prestidigitation; Mason confirms no surge occurred. This does not alter the separate Bend Magic feature. *Source: A47 and Mason’s clarification; [[Batch 25 - Reconstruction Record]].*
+
 ## Source reference and spoiler-safe reconstruction
 
 *DC Wild Magic Bundle v2.0*, The Dungeon Coach, pp. 5–9 (surge table), p. 17 (subclass): [[Campaigns/Sands of Desolation/Other/Wild Magic System PDF.pdf|source PDF]]. The original reference is stored in the campaign Other folder.

@@ -11,9 +11,9 @@ subclass: '[[Wild Magic - Revised]]'
 level: 16
 startingLevel: 9
 status: Active
-statusAsOf: '[[The Penny Drops]]'
+statusAsOf: '[[The Scales Tip]]'
 home: '[[Tangambalanga]]'
-location: '[[Gilded Lands]]'
+location: '[[Hallowed Bastion]]'
 affiliations: []
 relations:
 - person: '[[Ernon Quest]]'
@@ -46,8 +46,8 @@ relations:
 aliases:
 - Weary Quest
 - Weary Consistently Chaotic Oddball Quest
-summary: Tiefling Wild Magic sorcerer, husband of Diane and Lord Quest of Tangambalanga; reunited with his parents and reclaimed
-  his keep.
+summary: Tiefling Wild Magic sorcerer, husband of Diane and Lord Quest of Tangambalanga; reunited with his parents
+  and reclaimed his keep.
 image: '[[z_Assets/Sands of Desolation/Weary Quest.jpg]]'
 tags: []
 party: Material Plane
@@ -480,7 +480,11 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 
 - **[[Penny in the Air...]] (Session 81):** Creates basket and fabric using **5th- and 7th-level Creation**. A surge gives him gills; Diane and Phoebe reverse the danger. Transforms into a hostile adult green dragon during the fall.
 
-- **[[The Penny Drops]] (Session 82):** Dragon form ends after Qhira and her servants defeat it. Avoids memory loss by rerolling a surge; daylight blindness removed by Diane. Reaches safety using his Astral Shard. Temporary rhyming/singing benefit, probably until next long rest; not a permanent feature.
+- **[[The Penny Drops]] (Session 82):** Dragon form ends after Qhira and her servants defeat it. Avoids memory loss by rerolling a surge; daylight blindness removed by Diane. Reaches safety using his Astral Shard. Temporary rhyming/singing benefit; its expiration after a long rest is confirmed in Session 85 (A49 TXT 163).
+
+- **[[Daniel's Last Session]] (Session 83):** Receives Thornwick’s recovered axe from Grayson and loans it to Wasabi; temporary underwater breathing surge.
+- **[[Anyone and Everyone]] (Session 84):** Permanent Strength/Constitution swap leaves **STR 14, CON 10, max HP 103** at the level-16 checkpoint (32 HP lost). Uses Astral Shard with subtle Prestidigitation; no surge from the cantrip.
+- **[[The Scales Tip]] (Session 85):** Crosses the trapped bridge inside Grayson’s Bag of Holding; investigates the shrine cauldron. The temporary rhyming/singing and underwater breathing effects are both confirmed ended after the long rest (A49 TXT 163).
 
 ## Additional Details
 
@@ -512,3 +516,5 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 > A34 02:47–02:56: a fraction of the Veil / residual essence of the temporary duplicate merges into Weary. Wiley explicitly leaves the consequences unknown. Track as a continuing unresolved condition, separate from previous soul scar, Constitution loss and memory loss. No separate People note.
 
 **Session 79 inventory:** Potion of Polychromide consumed (divided between the two brothers by DM adjudication). Permanent Strength/Intelligence swap; numerical values pending original sheet verification.
+
+**Lasting surge (S84):** Strength 10 → 14; Constitution 14 → 10. **32 maximum HP lost** at level 16. Confirmed permanent; distinct from earlier soul-scar losses and the temporary S83 underwater breathing. *Source: A47 and Mason’s clarification; [[Batch 25 - Reconstruction Record]].*
