@@ -412,7 +412,7 @@ if (sessions.length) {
 ## People
 
 ### Character Reference
-[[Diane - Character Reference|☀️ Diane]] · [[Weary - Character Reference|✨ Weary]]
+[[Diane - Character Reference|☀️ Diane]] · [[Weary - Character Reference|✨ Weary]] · [[Waffles - Character Reference|🐍 Waffles]]
 
 ### [[The Party]]
 ```button
