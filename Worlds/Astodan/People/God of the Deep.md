@@ -6,7 +6,7 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Unknown
-statusAsOf: '[[Mother''s Wrath]]'
+statusAsOf: '[[Krack a Lackin]]'
 attitude: Unknown
 location: null
 home: null
@@ -14,7 +14,7 @@ origin: null
 affiliations: []
 relations: []
 aliases: []
-summary: Divine patron associated with Phoebe's amulet and Alathrax's trident.
+summary: Phoebe’s unnamed divine patron; transferred into a transformed undead kraken in the Necropolis.
 portrait: null
 tags: []
 ---
@@ -57,6 +57,8 @@ The divine patron of [[Phoebe]], who credits him with protecting her from the fu
 In Session 85 he converses with Phoebe through her amulet, reports that Alathrax is dealing with skeletal creatures at sea, and tells her to go deeper. He offers her a temporary [[Charm of Animal Conjuring]]. His true identity remains unknown.
 
 Phoebe is privately told the deity’s power wanes as she descends farther from the ocean.
+
+In S89 the patron transfers from Phoebe’s amulet into an undead kraken, transforming it into a much larger entity resembling himself. He thanks her and announces that he will begin rebuilding. The body breaks its containment; its subsequent location, identity and long-term plans remain unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -297,5 +299,7 @@ if (mysteries.length) {
 
 - **[[Part of the Ship, Part of the Crew]]** — Discusses waning influence privately through Phoebe’s amulet.
 - **[[Mother's Wrath]]** — Priest recognizes Phoebe’s connection to her sea god. A separate private impression of a caged force is reported; the speaker is not established and must not be attributed to this deity yet.
+
+- **[[Krack a Lackin]] (Session 89):** Phoebe uses her amulet on the undead kraken, which fails a **DC 19 Wisdom save (15)**. The deity enters the transformed body at least temporarily and breaks out of the aquatic exhibit.
 
 ## Additional Details

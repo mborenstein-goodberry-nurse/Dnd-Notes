@@ -3,18 +3,18 @@ type: Mystery
 date: 12-14-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Unresolved
-summary: How does the Necropolis stone repair itself, what is the containment metal, and how are these materials
-  produced or enchanted?
+status: 'Partially Answered'
+summary: 'The stone draws on undead regenerative rebirth and repairs only connected material of the same type and origin. How the infusion ritual can be reproduced, what the damaged scroll lost and how the alloy or weapon applications work remain open.'
 people:
 - '[[Qhira]]'
 - '[[Weary]]'
 - '[[Everyone]]'
+- '[[Grayson]]'
 organizations: []
 places:
 - '[[Hallowed Bastion]]'
 firstSeen: '[[Part of the Ship, Part of the Crew]]'
-lastSeen: '[[Mother''s Wrath]]'
+lastSeen: '[[Krack a Lackin]]'
 tags: []
 ---
 # [[The Regenerative Material of the Necropolis]]
@@ -35,6 +35,8 @@ tags: []
 - **[[Part of the Ship, Part of the Crew]] (Session 86):** Qhira and Weary investigate self-repairing stone. Qhira samples the containment metal, which does not visibly regenerate; Everyone identifies the forge as its source. Damaging a post opens the magical barrier.
 - **[[Dying for Pie]] (Session 87):** Qhira reaches the forge and Great Pit, finds warm metal and apparently nonmagical tools. The table recalls that Qhira and Weary each possess half the regenerative brick. Everyone promises an explanation in exchange for her return to the group.
 - **[[Mother's Wrath]] (Session 88):** Qhira asks for the promised explanation; the conversation is deferred to next session. No production method or weapon application has been established.
+
+- **[[Krack a Lackin]] (Session 89):** A **26 check** identifies necrotic means drawing on undead regenerative rebirth. Detached samples cannot regenerate independently. At the forge, Qhira obtains the [[Necrotic Infusion Hammer]] and [[Necrotic Infusion Scroll]]; only the hammer requires attunement, and the scroll has **15 charges** with **1d12** regained at dawn. Activation destroys the samples and erases some text apparently concerning greater undead aberrations. Suitable dead or infused material, a ritual setup and substantial magic are required; full procedure and independent reproduction remain unknown. The containment alloy is not established as regenerative. Qhira’s practical objective is tracked in [[Develop a Necrotic Weapon Module]].
 
 ## Discoveries
 
@@ -176,3 +178,4 @@ if (!hasAssociations) {
 
 - [[Hallowed Bastion]]
 - [[Defeat the Necropolis]]
+- [[Develop a Necrotic Weapon Module]]

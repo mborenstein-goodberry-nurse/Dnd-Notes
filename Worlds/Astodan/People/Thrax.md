@@ -24,7 +24,7 @@ affiliations:
 - organization: '[[Worlds/Astodan/Organizations/Arcana Unleashed]]'
   role: Historical member
   status: Unknown (present day)
-  certainty: Confirmed (retrospective OOC; Wiley)
+  certainty: Confirmed (retrospective OOC; Wiley and Mason)
 relations:
 - person: '[[Worlds/Astodan/People/Karnet|Karnet]]'
   type: Reported patron is

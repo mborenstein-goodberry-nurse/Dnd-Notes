@@ -15,7 +15,7 @@ pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
 reconstructionOriginalStatus: Active
-summary: 'The party has disabled two Level 2 control crystals, explored the Level 3 gladiatorial grounds, freed Leshy and defeated the arena opponents; Xerac and the wider threat remain undefeated.'
+summary: 'The party has cleared the Level 3 arena, removed Leshy’s parasite, disabled the Level 4 disinfection chamber and defeated Experiment No. 3; Xerac and the wider threat remain undefeated.'
 tags: []
 questGiver: '[[Queen Isabel]]'
 assigned: '[[What Goes Up, Must Come Down]]'
@@ -44,6 +44,8 @@ mysteries:
 - '[[Xerac''s Iterations]]'
 - '[[Leshy''s Affliction]]'
 - '[[The Regenerative Material of the Necropolis]]'
+- '[[The Necropolis Experiments]]'
+- '[[The Rebuilding of the God of the Deep]]'
 party: Material Plane
 ---
 ### [[Defeat the Necropolis]]
@@ -80,7 +82,10 @@ Queen Isabel reports that the dead are spilling from the Necropolis, identified 
 - [x] Disable two undead-control crystals on Level 2
 - [x] Explore the Level 3 gladiatorial grounds
 - [x] Free Leshy and defeat the arena opponents
-- [ ] Investigate the source and extent of the undead threat (in progress; Levels 2–3 apparatus, patrols and arena operations identified)
+- [x] Remove Leshy’s parasite (recovery unverified)
+- [x] Reach Level 4 and disable the disinfection chamber
+- [x] Defeat Experiment No. 3
+- [ ] Investigate the source and extent of the undead threat (in progress; Levels 2–4 infrastructure and experiments identified)
 - [ ] Defeat or otherwise stop the threat
 
 #### Developments
@@ -98,6 +103,9 @@ Queen Isabel reports that the dead are spilling from the Necropolis, identified 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]] (Session 85):** The group encounters a patrol bearing Xerac’s allegiance, destroys two embedded Death Gems controlling undead, frees Grayson from a magical command and releases holy souls from the second gem. The group crosses the trapped bridge and reaches Xerac’s shrine, library and descending stairs. No confrontation with Xerac or end to the outbreak is established.
 
 - **[[Part of the Ship, Part of the Crew]]–[[Mother's Wrath]] (Sessions 86–88):** The party explores the third level, including the pastures, forge, Great Pit and coliseum. Ol' Betsy’s shadow is dispersed; Phoebe frees Leshy from six chains, and the group defeats the arena beasts and undead priest. Leshy’s internal affliction persists. The lower laboratory is not directly explored, and Xerac is not confronted.
+
+- **[[Krack a Lackin]] (Session 89):** Phoebe removes and kills Leshy’s parasite, though the wound remains unresolved. The group learns the regenerative masonry principle and investigates the forge. Phoebe’s deity takes the kraken as a host and escapes, flooding the area. The party reaches the stairs to Level 4 and rests.
+- **[[Experimental Gloryholes]] (Session 90):** The party investigates corrupted-faith shrines, destroys the disinfection chamber’s attacking crystals, defeats Experiment No. 3 and reaches a sacred statue associated with an Eidolon. Five experiment rooms remain unopened; no confrontation with Xerac or the guardian occurs.
 
 #### Rewards
 

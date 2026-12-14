@@ -6,7 +6,7 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Alive
-statusAsOf: '[[Mother''s Wrath]]'
+statusAsOf: '[[Krack a Lackin]]'
 attitude: Helpful
 location: '[[Hallowed Bastion]]'
 home: null
@@ -17,7 +17,7 @@ relations:
   type: Companion
   certainty: Confirmed
 aliases: []
-summary: 'Phoebe’s Treant companion, using the Animal Companions module; wounded and withering after captivity.'
+summary: Phoebe’s Treant companion; parasite removed, with necrotized core tissue and 26 maximum HP lost (recovery unverified).
 portrait: null
 tags: []
 ---
@@ -57,7 +57,7 @@ tags: []
 
 A large tree creature accompanying [[Phoebe]], formerly a small shrub. Identified as a treant in the recording; uses the Animal Companions module (player-confirmed). Phoebe affectionately refers to Leshy as her son.
 
-Approximately 24–25 feet tall; uses the **Animal Companions module** (owner confirmed). In S88 an unidentified entity is moving within his chest and consuming him internally. He exhibits withered, undead-like characteristics; no definitive undead transformation or cure established.
+Approximately 24–25 feet tall; uses the **Animal Companions module** (owner confirmed). In S88 an unidentified entity is moving within his chest and consuming him internally. He exhibits withered, undead-like characteristics; no definitive undead transformation established. In S89 the parasite is removed and killed; remaining necrosis and HP recovery are unverified.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -298,6 +298,8 @@ if (mysteries.length) {
 
 - **[[Dying for Pie]]** — Found chained in the larger coliseum, badly wounded; Phoebe begins freeing him.
 - **[[Mother's Wrath]]** — Freed after taking 50 damage; fights alongside Phoebe, temporarily stabilizes his wound with a Constitution save of 28, suffers exhaustion, and throws Phoebe to the priest’s platform. Internal threat remains unresolved.
+
+- **[[Krack a Lackin]] (Session 89):** Phoebe extracts and kills a bony termite-like undead parasite attempting to replace his core. **26 current and maximum HP** lost. Removed tissue was necrotized; reinsertion not possible. Residual necrosis removal and subsequent maximum HP restoration unverified.
 
 ## Additional Details
 

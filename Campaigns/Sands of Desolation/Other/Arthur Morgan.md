@@ -4,16 +4,15 @@ subtype: PC
 date: 03-29-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Changeling paladin; extracted and killed at Helm in Session 46. Presumed Dead in the party roster; later private
-  awakening not known to companions.
-status: Presumed Dead
+summary: Changeling paladin extracted and killed in S46; reportedly alive and imprisoned in the Pirate Kingdom as of S89.
+status: Missing
 aliases:
 - Arthur
 - Arthur Morgan
 tags: []
 attitude: Helpful
 alignment: Unaligned
-statusAsOf: '[[Perserverance]]'
+statusAsOf: '[[Krack a Lackin]]'
 player: Emily
 race: '[[Changeling]]'
 class: '[[Paladin]]'
@@ -21,7 +20,7 @@ subclass: '[[Oath of Redemption]]'
 level: 13
 startingLevel: 9
 home: '[[Sparrow]]'
-location: '[[Worlds/Astodan/Places/Helm|Helm]]'
+location: null
 affiliations: []
 relations:
 - person: '[[Damien Castellanos]]'
@@ -85,7 +84,7 @@ sharedBody: '[[Shared Body]]'
 
 Arthur Morgan was a **changeling paladin who presented as human**, originally from [[Sparrow]]. He has deliberately presented a **disguised appearance** to others; in a private conversation with [[Thornwick]], he explained that people perceived as different had been mistreated. The appearance underneath that disguise has not been securely documented. Arthur and [[Damien Castellanos]] were distinct people sharing the same body, a secret first explicitly discussed with only selected companions. [[Soren]] is documented separately; do not assign a particular scene to him without evidence.
 
-**Historical individual status at Session 46: Dead.** Graves extracted Arthur from the [[Shared Body]]; Damien and Soren survived. **Current status: Presumed Dead** from the traveling party’s perspective; the private awakening does not establish their knowledge of his survival. His metadata records his confirmed changeling ancestry and last party-known location, Helm; the details of his independent awakened form and mechanics remain unverified.
+**Historical individual status at Session 46: Dead.** Graves extracted Arthur from the [[Shared Body]]; Damien and Soren survived. **Current status: Missing (S89).** Damien reports Arthur alive and imprisoned with him and Soren in the Pirate Kingdom; precise location and independent confirmation remain unavailable. Helm was the earlier last party-known location. His confirmed ancestry and historical level are retained; independent awakened form and mechanics remain unverified.
 
 ## Background & History
 
@@ -344,6 +343,8 @@ if (mysteries.length) {
 > Arthur awakens separately in an empty place he recognizes as home, with pale metallic hands. He senses an observer and resolves to find his brothers. The location, nature of his body and individual level remain unknown. This awakening is not established as knowledge of the surviving party.
 
 - **[[All's Well That Ends Well]] (Session 80):** Diane and Weary meet his adoptive father and promise to find and return him if he survives. Sprout is presented to Stan. A radiant octopus appears in the family well; Veldrin suspects Arthur. The party does not know the full explanation.
+
+- **[[Krack a Lackin]] (Session 89):** Damien contacts Diane through her sending stone and reports that Arthur, Damien and Soren are imprisoned in the Pirate Kingdom. Requests rescue and secrecy; no reply to Diane’s follow-up. This is reported survival, not verified individual physical whereabouts.
 
 ## Additional Details
 

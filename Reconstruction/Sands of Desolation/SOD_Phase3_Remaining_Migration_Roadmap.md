@@ -6,19 +6,19 @@ tags:
 # Sands of Desolation — Remaining Migration Roadmap
 
 > [!info] Current planning snapshot — December 14, 2026
-> Batch 26 reviewed through normalized Session 88 (November 20); final vault export verified December 14, 2026. Batch 27 is next. Original recording and legacy labels remain unchanged; approved journal titles reconciled in the closeout overlay. Import and Git synchronization remain unverified.
+> Batch 27 reviewed through normalized Session 90 (December 11); final imported vault export verified December 14, 2026. Historical catch-up complete. Original recording and legacy labels remain unchanged. Campaign-wide review is separate; final closeout overlay import and Git synchronization remain unverified.
 
 ## Progress at a glance
 
 | Milestone | Status |
 |---|---|
-| Last completed batch | 26 — Sessions 86–88 + private 86.5 |
-| Next work | 27 — Sessions 89–90 |
-| Reviewed historical checkpoint | 88 of 90 main sessions (97.8%); 2 remaining |
+| Last completed batch | 27 — Sessions 89–90 |
+| Next work | Separate campaign-wide review (not begun) |
+| Reviewed historical checkpoint | 90 of 90 main sessions (100%); 0 remaining |
 | Original archive milestone | 88 (legacy 92); 88 of 88 (100%); complete |
 | Latest dated live journal | 90 (legacy 94), December 11, 2026 |
-| Next batch | 27 — Sessions 89–90 (provisional) |
-| Planned batches | 27 through the current live target; 26 closed, one remaining; boundaries provisional |
+| Next batch | None within the current historical scope |
+| Planned batches | 27 of 27 closed (100%); zero remaining |
 
 Counts exclude Session 0 and six fractional journals. The recovered June 12 and June 25 sessions add two main sessions relative to the original normalized archive projection. The latest legacy label is not the current canonical number. See dated reconciliation in the [[SOD_Phase_2_Master_Session_Evidence_Crosswalk|Evidence Crosswalk]].
 
@@ -288,8 +288,8 @@ The June 12 and June 25, 2026 sessions were recovered from contemporaneous playe
 | 86 | 90 | 09-25-2026 | [[Campaigns/Sands of Desolation/Session Journal/Part of the Ship, Part of the Crew|Part of the Ship, Part of the Crew]] | A50 |
 | 87 | 91 | 11-14-2026 | [[Campaigns/Sands of Desolation/Session Journal/Dying for Pie|Dying for Pie]] | Later backlog |
 | 88 | 92 | 11-20-2026 | [[Campaigns/Sands of Desolation/Session Journal/Mother's Wrath|Mother's Wrath]] | Original archive endpoint (legacy 92) |
-| 89 | 93 | 12-04-2026 | [[Campaigns/Sands of Desolation/Session Journal/Krack a Lackin|Krack a Lackin]] | Later backlog |
-| 90 | 94 | 12-11-2026 | [[Campaigns/Sands of Desolation/Session Journal/Experimental Gloryholes|Experimental Gloryholes]] | December 11 live journal and transcript; pending reconstruction |
+| 89 | 93 | 12-04-2026 | [[Campaigns/Sands of Desolation/Session Journal/Krack a Lackin|Krack a Lackin]] | Reviewed; Batch 27 final export verified |
+| 90 | 94 | 12-11-2026 | [[Campaigns/Sands of Desolation/Session Journal/Experimental Gloryholes|Experimental Gloryholes]] | Reviewed; Batch 27 final export verified |
 
 Original archive target: 88 main sessions (legacy 92). Current inventory: 90 main sessions (legacy 94), plus four fractional journals and Session 0. Batch 22 covers 72–76, including the two recovered sessions; 76/90 (84.4%) through the drafted/previously reviewed historical checkpoint, 14 main sessions remaining. Original archive milestone: 76/88 (86.4%), 12 remaining. Batch 22 is not closed; import, recovered journal approval and final QA remain pending.
 
@@ -338,3 +338,7 @@ Final export reviewed through Session 85 (September 18). **85/90 main sessions (
 ## Batch 26 final closeout — December 14, 2026
 
 Final export reviewed through Session 88 (November 20). **88/90 main sessions (97.8%)**, two remaining; original archive milestone **88/88 (100%)**; 26/27 planned batches complete (96.3%), one remaining. S86.5 is an additional private mini-session (September 27 report date, play date unverified), excluded from main counts. Deferred Evidence register: 34. Next Batch 27: S89–90 (legacy 93–94), December 4 and 11, plus Emily’s December 3 evidence in chronological order. Pending supplemental responses and recording gaps are nonblocking. Retain the two-relevant-batch workflow through B27; decide campaign-wide audit sequencing together afterward. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 26 - Reconstruction Record#Final audit and closeout|Batch 26 closeout]]. Earlier snapshots remain historical. Closeout overlay import, live rendering and local Git synchronization unverified.
+
+## Batch 27 final closeout — December 14, 2026
+
+Final export reviewed through Session 90 (December 11). **90/90 main sessions (100%)**, zero remaining; original archive milestone **88/88 (100%)**; **27/27 planned batches (100%)**, zero remaining. Session 0 and six fractional journals are excluded from main-session counts. Deferred Evidence register: 36 (34 prior + 2). Pending supplemental responses and documented evidence gaps remain nonblocking. The historical catch-up is complete at the December 11 checkpoint; campaign-wide review, source reconciliation and transition to live-session documentation remain separate, not begun here. Existing evidence clocks and knowledge restrictions remain in force. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 27 - Reconstruction Record#Final audit and closeout|Batch 27 closeout]]. Earlier dated snapshots remain historical. Final closeout overlay import and local Git synchronization remain unverified.

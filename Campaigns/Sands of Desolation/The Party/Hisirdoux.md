@@ -10,7 +10,7 @@ aliases: []
 tags: []
 attitude: Indifferent
 alignment: Chaotic Neutral
-statusAsOf: '[[Mother''s Wrath]]'
+statusAsOf: '[[Experimental Gloryholes]]'
 player: Vanessa
 race: Cloud Goliath
 class: '[[Wizard]]'
@@ -329,6 +329,8 @@ if (mysteries.length) {
 - **[[Telephone with Emily (Missed Session)]] (Session 71):** Heads to the wizard’s tower during the queen’s feast; outcome of the visit not recorded.
 
 - **[[Mother's Wrath]]** — Returns in S86, receives the [[Lucky]] feat, studies the shrine and identifies Anyone as a greater undead. S87 attendance unconfirmed. In S88 eats a croissant granting one free Slow with random targets, fights the beasts, and destroys the flaming skull with Shatter. Advances to **level 17** with the Material Plane party.
+
+- **[[Experimental Gloryholes]] (Session 90):** Learns the Undercommon security incantation with Grayson’s assistance and crosses the disinfection chamber. Instruction applied to the passage only, not permanent Undercommon proficiency.
 
 ## Additional Details
 

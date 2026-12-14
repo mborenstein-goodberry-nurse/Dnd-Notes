@@ -9,13 +9,13 @@ race: null
 class: '[[Artificer]]'
 level: 17
 status: Active
-statusAsOf: '[[Mother''s Wrath]]'
+statusAsOf: '[[Experimental Gloryholes]]'
 home: null
 location: '[[Hallowed Bastion]]'
 affiliations: []
 relations: []
 aliases: []
-summary: Returning Artificer (homebrew Gunblade subclass) pursuing a year-long experiment involving the Necropolis.
+summary: Returning Gunblade Artificer researching the Necropolis’s regenerative materials and infusion methods.
 image: null
 tags: []
 party: Material Plane
@@ -61,7 +61,7 @@ subclass: Gunblade (Homebrew)
 
 
 
-Qhira is a returning adventurer played by Ben. She is an Artificer with the homebrew Gunblade subclass (owner-confirmed); race, earlier class and full subclass mechanics are not established. Her working level is **16** with the Material Plane party.
+Qhira is a returning adventurer played by Ben. She is an Artificer with the homebrew Gunblade subclass (owner-confirmed); race, earlier class and full subclass mechanics are not established. Her working level is **17** (since S88) with the Material Plane party.
 
 ## Background & History
 
@@ -320,6 +320,11 @@ if (mysteries.length) {
 
 - **[[Mother's Wrath]]** — Recalls [[Herc'Kane]]’s apparent reality manipulation in S86; harvests roughly an ingot of containment metal and a section of a broken post. In S87 crosses the lake, reaches the forge and Great Pit after a recording gap, and returns to help the arena group. In S88 shields Grayson, repositions Diane with Vortex Warp, and asks [[Everyone]] for the promised explanation of regenerative material. Advances to **level 17** with the Material Plane party.
 
+- **[[Krack a Lackin]] (Session 89):** Learns why detached masonry does not regenerate. Attunes to the recovered [[Necrotic Infusion Hammer]] and retains its associated [[Necrotic Infusion Scroll]]. Forge activation erases part of the scroll. Proposes a necrotic weapon module; successful fabrication remains unconfirmed.
+- **[[Experimental Gloryholes]] (Session 90):** Accompanies the group into the Level 4 laboratory.
+
 ## Additional Details
 
 **Inventory (S85):** Stonemasonry book, unread; obtained to research regenerative architecture. No confirmed death crystal fragments.
+
+**S89 inventory:** [[Necrotic Infusion Hammer]] and [[Necrotic Infusion Scroll]]; official names unknown. Proposed weapon module is not confirmed equipment.

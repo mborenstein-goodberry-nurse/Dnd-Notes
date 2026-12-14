@@ -92,6 +92,8 @@ In Session 52, [[Worlds/Astodan/People/Narci|Narci]] describes [[Worlds/Astodan/
 
 An adventuring party that existed and disbanded before the [[Equalizer War]], represented in a historical painting encountered at the royal ball. A retrospective dating clue places the war roughly a millennium before the present, raising the unresolved question of how former members or their influence persist today. The exact chronology and individual fates remain uncertain.
 
+Historical roster check (Batch 27): Mason confirms **Thrax**, not Drax, was a member. This corroborates the existing retrospective identification, not a new in-character revelation.
+
 ## Purpose & Activities
 
 Wiley confirms the group was an adventuring party before the war. Its purpose, founding date and activities remain unknown. Retrospective lore establishes that the party disbanded before the war; the cause is not known.

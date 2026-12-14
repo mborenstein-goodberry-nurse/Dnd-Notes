@@ -11,7 +11,7 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Chaotic Neutral
-statusAsOf: '[[Mother''s Wrath]]'
+statusAsOf: '[[Experimental Gloryholes]]'
 player: Emily
 race: Water Genasi
 class: '[[Monk]]'
@@ -75,6 +75,8 @@ startingLevel: 16
 
 
 Water Genasi monk with blue tattoos and a fungal condition; follower of the God of the Deep.
+
+Her deity temporarily transfers from her amulet into the body of the undead kraken in S89; the transformed entity departs its containment. Continued function of the amulet and the deity’s ultimate form are unknown.
 
 ## Background & History
 
@@ -361,6 +363,9 @@ if (mysteries.length) {
 
 - **[[Mother's Wrath]]** — Frees [[Leshy]] from six chains across S87–88, heals Veldrin, discovers Leshy is being consumed internally (Medicine 27), and fights the priest after Leshy throws her toward its platform. Its death produces a flaming skull; Hisirdoux finishes it. Advances to **level 17** with the Material Plane party.
 
+- **[[Krack a Lackin]] (Session 89):** Extracts and kills Leshy’s parasite, then transfers her deity into the undead kraken. The entity thanks her and begins its rebuilding, destroying its enclosure.
+- **[[Experimental Gloryholes]] (Session 90):** Pulls Grayson back from the disinfection chamber, suffers **113 necrotic damage** crossing it and aids Diane against Experiment No. 3.
+
 ## Additional Details
 
 
@@ -374,3 +379,5 @@ if (mysteries.length) {
 - Soul gems; precise historical quantity not established.
 
 **Temporary blessing (S85):** [[Charm of Animal Conjuring]] — three uses of 3rd-level Conjure Animals as an action, limited to amphibious or sea life. Likely expires at the next long rest; precise duration unconfirmed.
+
+**Amulet (S89):** Still unnamed; deity transferred into the kraken at least temporarily. Do not assume the amulet was destroyed or that its remaining abilities are known.

@@ -6,7 +6,7 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Unknown
-statusAsOf: '[[Mother''s Wrath]]'
+statusAsOf: '[[Experimental Gloryholes]]'
 attitude: Indifferent
 location: '[[Hallowed Bastion]]'
 home: null
@@ -17,7 +17,7 @@ relations:
   type: Fellow watcher
   certainty: Observed
 aliases: []
-summary: 'Will-o’-wisp-like watcher who guides Qhira toward the Necropolis forge.'
+summary: Will-o’-wisp-like watcher at the Necropolis; Veldrin discovers its concealed teeth.
 portrait: null
 tags: []
 ---
@@ -58,6 +58,11 @@ tags: []
 A medium-sized glowing orb resembling an unusually large will-o’-wisp. Repeatedly asks the party’s identities. Glows faint blue whenever Diane heals a creature; no evidence establishes that it actually regains HP. Communicates with [[Anyone]], understands Undercommon and describes its role as watching. Has triple-digit HP (exact value unknown). Origin, creature type, allegiance and full abilities unknown.
 
 Anyone reports a composite origin involving Xerac; whether every detail applies equally to Everyone is not independently established. Everyone guides the forge expedition and promises an explanation of regenerative material.
+
+In S90 Veldrin touches Everyone, revealing many tiny teeth beneath its shimmering appearance to him alone. His finger is bitten; the creature’s exact nature remains unknown.
+
+> [!note]- OOC — Healing observations (Session 90)
+> Mason confirms that Wiley has been counting the HP Diane heals while Everyone observes. In Session 90 the DM explicitly asks for Diane's healing amount, corrected to **74 HP**. The table connects the question to earlier healing observations; the cumulative total, whether Everyone receives any healing, and the purpose of the tracking are not established.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -295,6 +300,9 @@ if (mysteries.length) {
 - **[[Part of the Ship, Part of the Crew]]** — Leads the forge-bound group toward the pasture and explains the metal came from the forge.
 - **[[Dying for Pie]]** — Crosses the underground lake and reaches the forge; later alerts Qhira to the arena battle.
 - **[[Mother's Wrath]]** — Qhira asks for the promised explanation; discussion deferred.
+
+- **[[Krack a Lackin]] (Session 89):** Guides the forge investigation, reports the master is present, moves away during the flood and reappears at the stairs.
+- **[[Experimental Gloryholes]] (Session 90):** Veldrin discovers the teeth beneath its shimmering appearance; other observers’ perceptions are not established.
 
 ## Additional Details
 

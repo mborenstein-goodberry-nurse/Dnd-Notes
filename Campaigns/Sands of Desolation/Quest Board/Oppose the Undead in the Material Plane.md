@@ -14,7 +14,7 @@ fc-date:
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
-summary: 'Oppose the spreading undead; the party has infiltrated the Necropolis, disabled local control devices and defeated the Level 3 arena opponents. The wider threat persists.'
+summary: 'Oppose the spreading undead; the party has reached the Necropolis laboratories and defeated local threats, but the wider outbreak persists.'
 tags: []
 questGiver: []
 assigned: '[[The Gay Clicker]]'
@@ -86,6 +86,8 @@ Narci assigns the Material Plane group to oppose the undead in the Gilded Lands 
 - **[[Campaigns/Sands of Desolation/Session Journal/Daniel's Last Session|Daniel's Last Session]]–[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]] (Sessions 83–85):** The expedition enters Hallowed Bastion and discovers organized patrols, experimental infectious undead and magically controlled undead. Two Death Gems are destroyed, releasing imprisoned souls and ending Grayson’s immediate control effect. These are local successes within [[Defeat the Necropolis]]; no wider reduction in the undead offensive is confirmed.
 
 - **[[Part of the Ship, Part of the Crew]]–[[Mother's Wrath]] (Sessions 86–88):** The party disperses Ol' Betsy’s shadow, frees Leshy and defeats the arena priest and gladiatorial opponents within [[Defeat the Necropolis]]. The priest uses gathered souls to revive undead. No wider reduction in the outbreak or victory over Xerac is established.
+
+- **[[Krack a Lackin]] (Session 89)–[[Experimental Gloryholes]] (Session 90):** The expedition investigates the infusion forge and Level 4 laboratory, identifies stored corrupted faith used for rituals, infusion and experimentation, destroys security crystals and defeats a local experiment. These are local developments within [[Defeat the Necropolis]], not confirmation that the wider offensive has ended.
 
 #### Rewards
 

@@ -3,9 +3,8 @@ type: Mystery
 date: 12-13-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Partially Answered
-summary: What happened to the three consciousnesses when the shared body was destroyed, how do Arthur’s radiant manifestation and subsequent private
-  restoration relate to their separate awakenings, and what are the recall mechanism and origins of the shared existence?
+status: 'Partially Answered'
+summary: 'Damien reports that all three survive and are imprisoned in the Pirate Kingdom. Their present forms, precise whereabouts, recall mechanism, separation and original shared existence remain unexplained.'
 people:
 - '[[Arthur Morgan]]'
 - '[[Damien Castellanos]]'
@@ -15,13 +14,14 @@ people:
 - '[[Sylas]]'
 - '[[Quoth]]'
 - '[[Veldrin]]'
+- '[[Diane]]'
 organizations: []
 places:
 - '[[Shadowfell (Astodan)]]'
 - '[[New Phyrexia]]'
 - '[[Arthur''s Family Farm]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]]'
-lastSeen: '[[The Unforgetting]]'
+lastSeen: '[[Krack a Lackin]]'
 tags: []
 ---
 # [[The Separation of Arthur, Damien and Soren]]
@@ -55,11 +55,13 @@ tags: []
 > - Zayn describes an accident that killed a woman and nearly killed Damien, and an intervention by [[Sylas]] to save him. The relationship to their shared existence remains unexplained. Emily's theories are preserved in the private journal, not established lore.
 > - [[Graves Hellborne]] apologizes to Arthur for forcibly separating him from Damien and Soren; Zayn sends [[Quoth]] to locate Arthur's parents. No reunion or restoration of all three is established.
 
-The traveling parties' Presumed Dead roster status remains unchanged. Do not infer that the private experiences occurred simultaneously or settle the apparent contradictions.
+At the Session 80.5 checkpoint, the traveling parties' Presumed Dead roster status remained unchanged. Do not infer that the private experiences occurred simultaneously or settle the apparent contradictions.
 
 
 > [!note]- Private character evidence — Session 86.5 (not shared party knowledge)
-> - **[[The Unforgetting]]:** Soren reports visions of an ailing young man, an operation in which two souls descend into a body and displace an existing blue soul, and a later family farewell. The apparent participants include Graves, Zayn, Karnet, Godric and a tentatively identified Drax. The three soul identities, purpose and date of the procedure, relationship to Sylas’s intervention and actual historical reliability remain unresolved. See [[Trio Origin Theory]]; no party-facing status or recovery objective changes.
+> - **[[The Unforgetting]]:** Soren reports visions of an ailing young man, an operation in which two souls descend into a body and displace an existing blue soul, and a later family farewell. The apparent participants include Graves, Zayn, Karnet, Godric and a tentatively identified Drax. The three soul identities, purpose and date of the procedure, relationship to Sylas’s intervention and actual historical reliability remain unresolved. See [[Trio Origin Theory]]; no party-facing status or recovery objective changes at that checkpoint.
+
+- **[[Krack a Lackin]] (Session 89):** Damien sends Diane a plea for help, reporting that Arthur, Soren and he are locked in the Pirate Kingdom and warning her not to reveal that she knows they are there. Diane replies asking for their whereabouts and promising help. No response follows. This is party-facing evidence of reported survival, not independent confirmation of the trio’s physical state, location or captors. Their status is now Missing; the original body remains destroyed. See [[Find and Return Arthur]].
 
 ## Discoveries
 

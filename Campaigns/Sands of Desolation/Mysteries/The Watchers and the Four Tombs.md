@@ -4,18 +4,19 @@ date: 12-14-2026
 campaign: Sands of Desolation
 world: Astodan
 status: 'Partially Answered'
-summary: 'Anyone reports being made by Xerac from multiple individuals; what are the watchers’ assigned roles, why did they expect the party, and how do the four tombs and possible freedom relate?'
+summary: 'Anyone reports being made by Xerac from multiple individuals; both resemble modified will-o’-wisps. Their assigned roles, concealed forms, expectation of the party and relationship to the four tombs remain uncertain.'
 people:
 - '[[Anyone]]'
 - '[[Everyone]]'
 - '[[Diane]]'
 - '[[Grayson]]'
 - '[[Xerac]]'
+- '[[Veldrin]]'
 organizations: []
 places:
 - '[[Hallowed Bastion]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]]'
-lastSeen: '[[Dying for Pie]]'
+lastSeen: '[[Experimental Gloryholes]]'
 tags: []
 ---
 # [[The Watchers and the Four Tombs]]
@@ -38,6 +39,12 @@ tags: []
 
 - **[[Part of the Ship, Part of the Crew]] (Session 86):** Hisirdoux identifies Anyone as an unusual greater undead in will-o'-wisp form. Anyone says Xerac made them from many individuals and that fulfilling their role may free part of them. Whether Everyone has the same origin and whether the four tombs are related remain unknown.
 - **[[Dying for Pie]] (Session 87):** Anyone says they listen and their master listens through them. A natural 20 Insight check finds no deception in their claim not to know Leshy’s location. Everyone guides Qhira and offers information about the forge; neither watcher’s complete purpose is established.
+
+- **[[Krack a Lackin]] (Session 89):** Grayson’s **Arcana check of 18** identifies the pair as resembling modified will-o’-wisps. They move away during the flooding and reappear at the staircase. Everyone reports that the master knows the infusion process and is present in the dungeon.
+- **[[Experimental Gloryholes]] (Session 90):** Veldrin touches Everyone and withdraws an injured finger marked with tiny bites. The shimmering concealment changes for Veldrin specifically; the other characters’ view is not established. Anyone describes the experiments as altering life, without giving their individual purposes. The four tombs and the watchers’ exact roles remain unexplained.
+
+> [!note]- OOC — Healing observations (Session 90)
+> Mason confirms that Wiley has been counting the HP Diane heals while Everyone observes. In Session 90 the DM explicitly asks for Diane's healing amount, corrected to **74 HP**. The table connects the question to earlier healing observations; the cumulative total, whether Everyone receives any healing, and the purpose of the tracking are not established.
 
 ## Discoveries
 
@@ -179,3 +186,4 @@ if (!hasAssociations) {
 
 - [[The Emptying Necropolis]]
 - [[The Necropolis Death Gems]]
+- [[The Necropolis Experiments]]

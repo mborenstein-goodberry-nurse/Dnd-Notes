@@ -6,7 +6,7 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Undead
-statusAsOf: '[[Mother''s Wrath]]'
+statusAsOf: '[[Experimental Gloryholes]]'
 attitude: Indifferent
 location: '[[Hallowed Bastion]]'
 home: null
@@ -295,6 +295,9 @@ if (mysteries.length) {
 - **[[Part of the Ship, Part of the Crew]]** — Explains arena fights and says death is the most direct way to meet their master; discusses their composite origin.
 - **[[Dying for Pie]]** — Accompanies Phoebe, Veldrin and Grayson; indicates their master listens through them.
 - **[[Mother's Wrath]]** — Present during the arena rescue.
+
+- **[[Krack a Lackin]] (Session 89):** Discusses the dead returning as part of the dungeon. Moves away during the flooding, then reappears at the Level 4 stairs; no death established.
+- **[[Experimental Gloryholes]] (Session 90):** Explains that the experiments are intended to alter life; their individual purposes remain unknown.
 
 ## Additional Details
 

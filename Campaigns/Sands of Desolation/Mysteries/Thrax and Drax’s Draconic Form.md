@@ -49,6 +49,9 @@ tags: []
 > [!warning]- OOC supplemental evidence — December 11, 2026
 > Mason reports that while showing the notes and artwork, Zach asked which Thrax was depicted, then said “Oh, that’s right, that’s when Thrax and Drax were one person.” Wiley replied “Yep.” This strongly supports a shared-person interpretation for the period being discussed, beyond the already documented twin-headed form, but does not establish which period, the original identity, chronology, mechanism, or whether the statement describes Cerax. See [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Drax and Thrax Shared Identity Theory|Drax and Thrax Shared Identity Theory]]. Keep the two NPC records and existing Arcana Unleashed membership attribution separate. No new in-character discovery date.
 
+> [!warning]- OOC supplemental evidence — December 3 and 14, 2026
+> Emily affirmed that the suggested soul separation was similar to the trio’s and said she helped Wiley develop that story. She tentatively identified Thrax as the Arcana Unleashed member; Mason confirmed Thrax’s membership on December 14. These statements and the December 11 exchange strengthen the existing shared-identity theory, but do not establish original identity, procedure, chronology, transformation or new character knowledge. See [[Drax and Thrax Shared Identity Theory]]. No change to the in-character discovery date or mystery status.
+
 ## Discoveries
 
 ### Sessions Referencing This Mystery

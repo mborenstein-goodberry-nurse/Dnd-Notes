@@ -3,10 +3,8 @@ type: Mystery
 date: 12-10-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Partially Answered
-summary: Xerac and the Wastes are aligned; Grayson reports a former service hierarchy involving Skeletor and Xerac. The
-  Necropolis exhibits an apparent planar boundary and organized undead operations. What drives its emptying, timing,
-  wider command and relationship to convergence?
+status: 'Partially Answered'
+summary: 'Xerac and the Wastes are aligned; Grayson reports a former service hierarchy involving Skeletor and Xerac. Organized undead operations and laboratories are established, but the cause, timing, destination and relationship of the emptying to convergence remain unknown.'
 people:
 - '[[Diane]]'
 - '[[Weary]]'
@@ -23,7 +21,7 @@ places:
 - '[[Hallowed Bastion]]'
 - '[[The Wastes]]'
 firstSeen: '[[Omnomicon Question Session]]'
-lastSeen: '[[Mother''s Wrath]]'
+lastSeen: '[[Experimental Gloryholes]]'
 tags: []
 ---
 # [[The Emptying Necropolis]]
@@ -59,6 +57,9 @@ tags: []
 - **[[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]]–[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]] (Sessions 84–85):** Grayson describes Xerac’s experiments on Level 4. A Level 2 patrol demands Xerac’s signet and includes unusual infectious undead normally found below; it reports an unspecified threat above subdued. The party finds local undead-control circles and Death Gems holding souls. These establish organized activity within the Necropolis but do not establish the scale, cause, strategic purpose or destination of the reported emptying.
 
 - **[[Dying for Pie]]–[[Mother's Wrath]] (Sessions 87–88):** Grayson recalls that the gladiatorial grounds would normally contain guards, vendors, bookmakers and spectators; the deserted stalls and absence of normal personnel are unusual. Ethereal spectators and an undead priest remain in the arena, and some metal at the forge is still warm. These are further observations of abnormal occupancy, not proof of where the missing undead went or why.
+
+- **[[Krack a Lackin]] (Session 89):** The forge and regenerative infrastructure remain functional; Everyone reports the master is in the dungeon. Phoebe’s deity escapes the aquatic enclosure, flooding the area.
+- **[[Experimental Gloryholes]] (Session 90):** The party finds stored corrupted faith, an active security chamber and numbered experiments. Anyone says the experiments are intended to alter life. These demonstrate ongoing infrastructure and local activity, not the destination or strategic reason for the earlier emptying.
 
 ## Discoveries
 
@@ -202,3 +203,4 @@ if (!hasAssociations) {
 
 - [[The Necropolis Death Gems]]
 - [[The Watchers and the Four Tombs]]
+- [[The Necropolis Experiments]]

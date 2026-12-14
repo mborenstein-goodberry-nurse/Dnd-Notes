@@ -11,7 +11,7 @@ subclass: '[[Wild Magic - Revised]]'
 level: 17
 startingLevel: 9
 status: Active
-statusAsOf: '[[Mother''s Wrath]]'
+statusAsOf: '[[Experimental Gloryholes]]'
 home: '[[Tangambalanga]]'
 location: '[[Hallowed Bastion]]'
 affiliations: []
@@ -46,8 +46,7 @@ relations:
 aliases:
 - Weary Quest
 - Weary Consistently Chaotic Oddball Quest
-summary: Tiefling Wild Magic sorcerer, husband of Diane and Lord Quest of Tangambalanga; reunited with his parents
-  and reclaimed his keep.
+summary: Tiefling Wild Magic sorcerer, husband of Diane and Lord Quest of Tangambalanga; currently reptilian in appearance after a surge.
 image: '[[z_Assets/Sands of Desolation/Weary Quest.jpg]]'
 tags: []
 party: Material Plane
@@ -103,6 +102,8 @@ Weary uses the campaign-specific sorcerer subclass **[[Wild Magic - Revised|Wild
 
 *Rules source: DC Wild Magic Bundle, v2.0, pp. 3, 5-9, 17 (user-provided PDF). These rules describe increasing instability during casting; Weary's childhood experience of suppressed, pent-up magic is player-established backstory rather than a feature specified by this PDF.*
 
+
+At the S90 checkpoint, a Wild Magic surge changes his outward appearance to red scales, reptilian eyes retaining their original colors, a snout and a subtle lisp. No observed mechanical alteration or definitive duration; his Tiefling ancestry remains unchanged.
 
 ## Appearance & Personal Details
 
@@ -491,6 +492,9 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 
 - **[[Mother's Wrath]]** — In S86, Ol’ Betsy assimilates him and uses his magic; Phoebe disperses the shadow and he collapses unconscious (not a death). Receives [[Lunitari's Opal Pendant]] in a private audience. In S88, overloads it, falls 100 feet for 39 damage and suffers a mobile antimagic field and mimicked-speech restriction until a long rest. See the item for storage history. Advances to **level 17** with the Material Plane party.
 
+- **[[Krack a Lackin]] (Session 89):** His mobile antimagic field causes Grayson to collapse and reassemble outside it. Both the field and restricted speech end with the long rest.
+- **[[Experimental Gloryholes]] (Session 90):** Discharges the pendant to empower Counterspell and shatter a death crystal; a later surge permanently increases Dexterity by **2**, to **19**. A neutral surge changes his appearance without a known mechanical effect.
+
 ## Additional Details
 
 [[Aceso Aid]] — Weary and Diane's shared caravan, drawn in and described by the original character notes (p. 9). The player tentatively dates receiving it to after their marriage.
@@ -524,4 +528,5 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 
 **Lasting surge (S84):** Strength 10 → 14; Constitution 14 → 10. **32 maximum HP lost** at level 16. Confirmed permanent; distinct from earlier soul-scar losses and the temporary S83 underwater breathing. *Source: A47 and Mason’s clarification; [[Batch 25 - Reconstruction Record]].*
 
-- [[Lunitari's Opal Pendant]] — obtained S86; one bad surge (8) stored and unrevealed at S88 end. Speech restriction and mobile 10-foot antimagic field (up to fifth-level magic) remain until a long rest. The released Delayed Blast Fireball is believed suppressed by the field; interaction uncertain. Do not consult unrevealed outcomes.
+- [[Lunitari's Opal Pendant]] — obtained S86; stored Bad 8 discharged as raw energy in S90, pendant now **empty**. S88 speech restriction and mobile antimagic field ended at the S89 long rest. The earlier Delayed Blast Fireball was probably suppressed by the field. No unrevealed outcome consulted.
+- **Permanent surge (S90): +2 Dexterity (19, +4 modifier).** Reptilian appearance has no observed mechanical effect.

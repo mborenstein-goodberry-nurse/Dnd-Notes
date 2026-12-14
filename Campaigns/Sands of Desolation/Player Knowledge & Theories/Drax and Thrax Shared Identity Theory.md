@@ -42,6 +42,9 @@ Drax and Thrax may have shared an identity at some point, beyond or possibly inc
 >
 > This is explicit verbal assent to the statement in that context, stronger than circumstantial reaction. The exact historical period and meaning of “one person” remain unclear.
 
+> [!warning]- Additional OOC evidence — December 3, 2026 / Batch 27
+> Emily believed Thrax was the Arcana Unleashed member, and corroborated Mason’s comparison of the Drax/Thrax split with Arthur/Damien/Soren, saying she helped Wiley develop that story. Mason later confirmed Thrax, not Drax, was the historical member. This strengthens the soul-split interpretation without establishing the original person, exact procedure, chronology or character knowledge.
+
 ## Alternative Explanations
 
 A formerly single individual, temporary shared physical form, or the known Cerax combination are possibilities. Do not infer an original identity, separation mechanism or timeline.

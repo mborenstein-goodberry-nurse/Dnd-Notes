@@ -3,9 +3,8 @@ type: Mystery
 date: 12-14-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Unresolved
-summary: Why are souls imprisoned in Death Gems, how do the modified Danse Macabre chambers control undead, and what
-  is their role in the Necropolis?
+status: 'Partially Answered'
+summary: 'Embedded Death Gems have been observed controlling undead and releasing trapped souls when broken; laboratory death crystals serve security functions. Their equivalence, soul-binding process, and relationship to other Necropolis apparatus remain uncertain.'
 people:
 - '[[Grayson]]'
 - '[[Diane]]'
@@ -13,11 +12,13 @@ people:
 - '[[Veldrin]]'
 - '[[Phoebe]]'
 - '[[Xerac]]'
+- '[[Hisirdoux]]'
+- '[[Weary]]'
 organizations: []
 places:
 - '[[Hallowed Bastion]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]]'
-lastSeen: '[[Mother''s Wrath]]'
+lastSeen: '[[Experimental Gloryholes]]'
 tags: []
 ---
 # [[The Necropolis Death Gems]]
@@ -39,6 +40,8 @@ tags: []
 - The source of the holy souls, how they are bound, the full scope of the apparatus and its connection to other Necropolis crystals or global spires are unknown. The much larger inaccessible purple crystals seen in [[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]] are a possible comparison only, not confirmed to be the same devices.
 
 - **[[Mother's Wrath]] (Session 88):** The arena priest gathers the souls of 50 ethereal skeletons to revive a fallen beast. The effect is not treated as a spell. This is another observed use of souls within the Necropolis; no connection to the Death Gems, the spires or Phoebe’s own gems is established.
+
+- **[[Experimental Gloryholes]] (Session 90):** The Level 4 disinfection chamber uses death crystals to attack unauthorized entrants; Grayson’s former permission has been revoked. Hisirdoux crosses using an Undercommon incantation learned for the chamber. Weary destroys a crystal by discharging stored surge energy through Counterspell and the others destroy the remaining crystals. No souls are reported released and no crystal is known collected. Whether these are equivalent to the earlier Death Gems or Phoebe’s gems is unconfirmed. Nearby statues store corrupted faith for rituals and experimentation; a connection to the crystals is not established.
 
 ## Discoveries
 
@@ -181,3 +184,4 @@ if (!hasAssociations) {
 - [[Death Gem]]
 - [[The Emptying Necropolis]]
 - [[Xerac's Iterations]]
+- [[The Necropolis Experiments]]

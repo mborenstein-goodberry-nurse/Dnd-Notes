@@ -10,7 +10,7 @@ status: Active
 campaigns:
 - Sands of Desolation
 locationType: Large Town
-statusAsOf: '[[Mother''s Wrath]]'
+statusAsOf: '[[Experimental Gloryholes]]'
 parentLocation: '[[Gilded Lands]]'
 map: null
 location: null
@@ -73,7 +73,7 @@ Beneath the necropolis lay a magically enclosed arena used for the Blood Games. 
 
 The party identifies this place as the Necropolis in Session 70, describes Xerac as its ruler and recalls body-part replacement practices. Queen Isabel reports undead spilling from it; this is reported rather than a new visit.
 
-The current expedition finds a magically sustained sandstorm around the city, an existing Forbiddance and an apparent planar boundary: inside, the sky remains dark and the exterior is no longer visible. Exact planar arrangement is unknown. Ordinary wisps guide visitors; [[Anyone]] and [[Everyone]] are distinct unidentified watchers. Grayson recalls the first-level grave guides and fourth-level undead laboratory; the party explores level 2, not the lower laboratory.
+The current expedition finds a magically sustained sandstorm around the city, an existing Forbiddance and an apparent planar boundary: inside, the sky remains dark and the exterior is no longer visible. Exact planar arrangement is unknown. Ordinary wisps guide visitors; [[Anyone]] and [[Everyone]] are distinct unidentified watchers. Grayson recalls the first-level grave guides and fourth-level undead laboratory; the party explores Level 2 and Level 3 before reaching the lower laboratory in S90.
 
 ### Level 2 — observed areas
 - Pristine crossroads and concealed gelatinous-cube cleaner room; magical doors can switch between Knock and Arcane Lock with raw energy. Walls and doors regenerate in place, but detached fragments do not.
@@ -82,15 +82,26 @@ The current expedition finds a magically sustained sandstorm around the city, an
 - Two Danse Macabre chambers with spires bearing [[Death Gem]]s; commands can control undead and direct them to the arena. Both embedded gems destroyed; holy souls released from the second.
 - Trapped bridge, shrine with Xerac’s statue holding scales, library, boiling-blood cauldron and spiral stairs downward. Shelving abjuration appears triggered; scales shift for unknown reasons.
 
-### Level 3 — gladiatorial grounds (observed S86–88)
+### Level 3 — gladiatorial grounds (observed S86–89)
 - Cavern with abandoned western-style settlement, three routes and three inscribed obelisk-like buildings. Fenced pastures with green-flamed metal posts generate a containment barrier; breaking a post opens it. Harvested metal does not visibly regenerate. Ol’ Betsy reappears as a shadow amalgamation and assimilates Weary before radiant damage disperses it.
-- Underground lake with deteriorating bridges and unstable central support; enormous movement beneath the surface remains unidentified. Qhira reaches the forge after a recording gap.
-- Forge with warm metal, mining tools, transport equipment, chain elevator and Great Pit (approximately 500 feet deep); the manufacturing process remains unknown. Everyone promises an explanation of regenerative stone.
+- Underground lake with deteriorating bridges and unstable central support; the undead kraken is identified and later transformed by Phoebe’s deity. Qhira reaches the forge after a recording gap.
+- Forge with warm metal, mining tools, transport equipment, chain elevator and Great Pit (approximately 500 feet deep); the manufacturing process is partially understood after S89. Everyone promises an explanation of regenerative stone.
 - Two coliseums connected to underground beast storage, per Grayson. Former guards, spectators, vendors and bookmakers largely absent. Fresh pie and croissant among spoiled goods; empty [[Elixir of Undeath]] bottle discovered. Pie contamination suspected, not confirmed.
 - Larger coliseum: metal walls and elevated platforms above stone and sand, ethereal skeleton audience, six black-metal restraints holding Leshy. Radiant attacks break restraints and release necrotic vapor. Modified bear-like beast (Blitzcore) and basilisk (Deathgazer Goon), provisional names. Undead priest uses gathered skeleton souls to revive them (50 and 34 reported), inflicts paralysis with soul blades, and becomes a flaming skull on death. All three defeated by S88; no verified statblocks.
 
+- **Regenerative masonry:** A check of **26** establishes necrotic regeneration based on undead rebirth; contiguous material of the same type and origin can repair itself. Detached pieces cannot regenerate on their own.
+- **Infusion Forge:** Suspended hammer, anvil, quarry, tanks supplied by aquarium, essence-infusing runes and lever. The recovered [[Necrotic Infusion Hammer]] and [[Necrotic Infusion Scroll]] work together; the large forge emits a shockwave on activation, destroys the bone/wood samples and erases some scroll inscriptions. The lever operator is protected by an aura. A **20 Investigation** check indicates dead or infused material, ritual setup and substantial magic are needed. Complete manufacturing process unverified.
+- **Aquatic exhibit:** Phoebe’s deity enters and transforms the undead kraken, which shatters the containment structure. Flooding blocks the previous route to the unexplored portions, including the second arena and obelisks. No conclusion that the entire floor is destroyed.
+- **Rest area:** Ordinary repair smithy, medical station (six healing potions recovered), junction with freight elevator and spiral stairs down to Level 4.
+
+### Level 4 — laboratories (observed S90)
+- **Entrance:** Iron locked door with Xerac and Skeletor shrines. Statues contain magical energy derived from corrupted faith of deceased souls, used for ritual, infusion and experimentation. Grayson infuses his flintlock.
+- **Disinfection chamber:** 45-foot by 5-foot bridge across a pit, large purple death crystals and wall apertures. Unauthorized passage triggers necrotic magic resembling Finger of Death and an unidentified bright light requiring a Wisdom save in Grayson’s case. Grayson’s former authorization is revoked. Undercommon runes permit passage; party destroys the crystals. Freight elevator route unverified.
+- **Containment corridor:** Six numbered experiment cells and an unmarked exit. No. 3 contains blood, bones, torture implements, spent Revivify scrolls and an undead/ooze-like experiment that mimics a loved one (Gavin in Diane’s case); defeated. Anyone says experiments alter life. Five other rooms remain unopened; exact purposes unknown.
+- **Hexagonal chamber:** Huge skeletal stone-armored statue with green gemstone eyes and swords. A **30 Arcana** check identifies it as a sacred statue associated with an Eidolon. Neither animation nor combat had occurred at session end.
+
 ### Lower levels — testimony
-Grayson knows levels 3–4 from past service, usually reached via Xerac’s teleportation. Level 4 contains an undead laboratory and is the usual location of experimental zombies, described by Grayson as having pulsating greenish pustules and protruding bones. They are designed to explode near a threat and spread material that gradually takes over a host and creates additional zombies. Their exact name and mechanics remain unknown; these are campaign-specific observations, not a verified bestiary statblock. Level 3 is directly explored in Sessions 86–88; level 4 remains testimony only at this checkpoint.
+Grayson knows levels 3–4 from past service, usually reached via Xerac’s teleportation. Level 4 contains an undead laboratory and is the usual location of experimental zombies, described by Grayson as having pulsating greenish pustules and protruding bones. They are designed to explode near a threat and spread material that gradually takes over a host and creates additional zombies. Their exact name and mechanics remain unknown; these are campaign-specific observations, not a verified bestiary statblock. Level 3 is directly explored in Sessions 86–89 and Level 4 in S90; the experimental zombies specifically described above have not been verified as a standard statblock.
 
 ## Notable Locations
 ```dataviewjs
@@ -711,6 +722,9 @@ if (results.length) {
 - **[[Part of the Ship, Part of the Crew]]** — Explores shrine and level-three settlement; uncovers pasture containment and fights Ol’ Betsy.
 - **[[Dying for Pie]]** — Qhira reaches forge; companions find Leshy in the coliseum.
 - **[[Mother's Wrath]]** — Frees Leshy and defeats the arena combatants; discovery of suspicious elixir bottle.
+
+- **[[Krack a Lackin]] (Session 89):** Investigates regenerative material, activates the forge and sees the aquatic exhibit flood; reaches Level 4 stairs.
+- **[[Experimental Gloryholes]] (Session 90):** Investigates corrupted faith shrines, disables disinfection security, defeats Experiment No. 3 and reaches sacred statue chamber.
 
 ## Additional Details
 

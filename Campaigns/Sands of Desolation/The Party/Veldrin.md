@@ -11,7 +11,7 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Lawful Good
-statusAsOf: '[[Mother''s Wrath]]'
+statusAsOf: '[[Experimental Gloryholes]]'
 player: Dalton
 race: '[[Elf]]'
 class:
@@ -77,6 +77,8 @@ startingLevel: 16
 
 
 Elf adventurer, Champion Fighter and War Domain Cleric (one Cleric level, confirmed by Dalton), devoted to **Aerdrie Faenya**, the goddess of the wind as described by Dalton, and companion of [[Boofie]].
+
+At the S89 checkpoint his deity grants him the **[[Chef]] feat** following a near-death experience. He can communicate mentally with Boofie; the source of apparent telepathy with other party members remains unconfirmed.
 
 ## Background & History
 
@@ -358,6 +360,9 @@ if (mysteries.length) {
 
 - **[[Mother's Wrath]]** — In S87 eats a fresh blueberry-blackberry pie that restores HP, then enters the arena, uses two Arrows of Slaying (probably [[Arrows of Undead Slaying]]), and is downed. Phoebe heals him for 15 HP in S88. Exposed skin still appears elvish; consequences of the possibly contaminated pie remain unknown. Advances to **level 17** with the Material Plane party.
 
+- **[[Krack a Lackin]] (Session 89):** Gains Chef; investigates suspected elixir exposure with Diane. No active transformation detected, precautions taken; future effects unverified.
+- **[[Experimental Gloryholes]] (Session 90):** Touches Everyone and alone sees its many tiny teeth; crosses the security chamber using his bow’s teleportation and defeats Experiment No. 3.
+
 ## Additional Details
 
 
@@ -371,3 +376,5 @@ if (mysteries.length) {
 **Subclass and deity:** Dalton confirms one level of War Domain Cleric (his wording: “Warpriest cleric”), corroborating War Priest in A33 and A34. He names the goddess “Aerdrie Faynea”; conventional spelling Aerdrie Faenya used here, campaign-specific spelling not separately verified. Exact Fighter level allocation not separately confirmed. *Source: [[2026-12-11 Batch 21 Dalton Supplemental Clarifications]].* **Inventory additions:** Jimminey’s discarded head and banjo (S70).
 
 **Inventory / ability change (S81):** [[Unidentified Magical Tricorn Hat]] retained; ability to summon the air elemental myrmidon permanently relinquished. Exact name and hat properties unknown.
+
+**S89–90 abilities / inventory:** [[Chef]] feat confirmed; separate mental link with Boofie. [[Belt of Giant Strength|Belt of Stone Giant Strength]] recovered by the party; Veldrin is only a suspected recipient, not confirmed inventory. No Telepathic feat assigned.

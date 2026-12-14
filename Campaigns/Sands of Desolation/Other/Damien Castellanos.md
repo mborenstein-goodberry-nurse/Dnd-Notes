@@ -4,15 +4,15 @@ subtype: PC
 date: 11-14-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Paladin formerly sharing a body with Soren; the body was destroyed in Session 78.
-status: Presumed Dead
+summary: Changeling paladin; contacts Diane in S89 to report the trio imprisoned in the Pirate Kingdom.
+status: Missing
 aliases:
 - Damien
 - Damian
 tags: []
 attitude: Helpful
 alignment: null
-statusAsOf: '[[Quicky Licky Thornwicky]]'
+statusAsOf: '[[Krack a Lackin]]'
 player: Emily
 race: '[[Changeling]]'
 class: '[[Paladin]]'
@@ -20,7 +20,7 @@ subclass: Modified Oath of Treachery (Unearthed Arcana; homebrew)
 level: 17
 startingLevel: 9
 home: null
-location: '[[Shadowfell (Astodan)]]'
+location: null
 affiliations:
 - organization: '[[Worlds/Astodan/Organizations/Phantom Blades|Phantom Blades]]'
   role: Member
@@ -396,7 +396,7 @@ Historical physical and mechanical details are tracked in [[Shared Body]]. Perso
 
 After Session 46 the [[Shared Body]] survived with Damien and Soren; Arthur was individually dead as of S46; see his own profile for private later developments. Do not attribute the other occupants’ histories to Arthur.
 
-**Roster checkpoint:** Presumed Dead from the traveling party’s perspective following S78. The private awakening is not common party knowledge. Former group assignment and last party-known location: Shadowfell. Starting level **9** and final historical working level **17** at the destruction of the body in S78; race metadata is Changeling as confirmed by the campaign note-taker. Independent post-awakening mechanics, precise whereabouts and inventory remain unverified. See [[Shared Body]] for historical statistics.
+**Roster checkpoint:** Presumed Dead following S78, now **Missing (S89)** after Damien’s message to Diane reporting the trio imprisoned in the Pirate Kingdom. Exact site and independent confirmation remain unavailable. Shadowfell was the former group assignment and last party-known region; private awakening details remain restricted. Starting level **9** and final historical working level **17** at the destruction of the body in S78; race metadata is Changeling as confirmed by the campaign note-taker. Independent post-awakening mechanics, precise whereabouts and inventory remain unverified. See [[Shared Body]] for historical statistics.
 
 
 ### Unique Abilities
@@ -409,6 +409,8 @@ Independent inventory not yet verified. See [[Shared Body]] for former shared eq
 
 > [!note]- Private character knowledge / reconstruction context
 > [[A Voice in the Void]] (Session 80.5): Zayn tells Arthur that Damien and his brother are physically present but badly damaged and spiritually absent, and that Arthur is key to restoring them. This is Zayn’s account heard by Arthur, not independent confirmation of their state, nor either traveling party’s knowledge. Zayn also reports a past accident that nearly killed Damien and killed an unidentified woman, and an intervention by Sylas. The mechanism is unknown.
+
+- **[[Krack a Lackin]] (Session 89):** Damien contacts Diane through her sending stone and reports that Arthur, Damien and Soren are imprisoned in the Pirate Kingdom. Requests rescue and secrecy; no reply to Diane’s follow-up. This is reported survival, not verified individual physical whereabouts.
 
 ## Additional Details
 

@@ -4,14 +4,14 @@ subtype: PC
 date: 11-15-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Oathbreaker paladin formerly sharing a body with Damien; the body was destroyed in Session 78.
-status: Presumed Dead
+summary: Changeling Oathbreaker paladin; reportedly alive and imprisoned in the Pirate Kingdom as of S89.
+status: Missing
 aliases:
 - Soren Hellborne
 tags: []
 attitude: Helpful
 alignment: null
-statusAsOf: '[[Quicky Licky Thornwicky]]'
+statusAsOf: '[[Krack a Lackin]]'
 player: Emily
 race: '[[Changeling]]'
 class: '[[Paladin]]'
@@ -19,7 +19,7 @@ subclass: '[[Oathbreaker]]'
 level: 17
 startingLevel: 9
 home: null
-location: '[[Shadowfell (Astodan)]]'
+location: null
 affiliations: []
 relations:
 - person: '[[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]]'
@@ -385,11 +385,13 @@ Arthur died in Session 46; the surviving shared-body anchor remained active unti
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Surviving shared-body roster advances with the party; Damien is the identified speaker in the discussion with Narci. Do not attribute all shared-body actions or knowledge to Soren independently.
 
+- **[[Krack a Lackin]] (Session 89):** Damien contacts Diane through her sending stone and reports that Arthur, Damien and Soren are imprisoned in the Pirate Kingdom. Requests rescue and secrecy; no reply to Diane’s follow-up. This is reported survival, not verified individual physical whereabouts.
+
 ## Additional Details
 > [!warning]- ✧ Session 21 possible appearance — unconfirmed
 > Zach's note uses "third personality" during [[Campaigns/Sands of Desolation/Session Journal/A Mound of Flesh|A Mound of Flesh]], and the player believes **Soren** would be the explanation if someone other than Arthur and Damien was involved. No independent recording or in-character introduction confirms Soren appeared at that moment. Do **not** assign his actions or motives based on this uncertain scene.
 
-**Roster checkpoint:** Presumed Dead from the traveling party’s perspective following S78. The private awakening is not common party knowledge. Former group assignment and last party-known location: Shadowfell. Starting level **9** and final historical working level **17** at the destruction of the body in S78; race metadata is Changeling as confirmed by the campaign note-taker. Independent post-awakening mechanics, precise whereabouts and inventory remain unverified. See [[Shared Body]] for historical statistics.
+**Roster checkpoint:** Presumed Dead following S78, now **Missing (S89)** after Damien’s message to Diane reporting the trio imprisoned in the Pirate Kingdom. Exact site and independent confirmation remain unavailable. Shadowfell was the former group assignment and last party-known region; private awakening details remain restricted. Starting level **9** and final historical working level **17** at the destruction of the body in S78; race metadata is Changeling as confirmed by the campaign note-taker. Independent post-awakening mechanics, precise whereabouts and inventory remain unverified. See [[Shared Body]] for historical statistics.
 
 
 ### Unique Abilities

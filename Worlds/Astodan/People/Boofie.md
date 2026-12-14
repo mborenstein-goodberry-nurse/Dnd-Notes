@@ -6,7 +6,7 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Alive
-statusAsOf: '[[Mother''s Wrath]]'
+statusAsOf: '[[Experimental Gloryholes]]'
 attitude: Helpful
 location: '[[Hallowed Bastion]]'
 home: null
@@ -57,6 +57,8 @@ tags: []
 ## Description
 
 A moth companion of [[Veldrin]], found lonely in an abandoned castle. Veldrin has cared for earlier generations of his companions. Boofie can increase in size and appears to try to heal wounds; the precise familiar, summoning and healing mechanics are unknown.
+
+In S89–90 Veldrin hears Boofie’s voice through their mental connection. The link’s mechanics and origin are not established as a feat.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -305,6 +307,8 @@ if (mysteries.length) {
 
 - **[[Dying for Pie]]** — Discovers Veldrin’s mysterious pie and participates in the coliseum rescue; barely alive at the recording’s end.
 - **[[Mother's Wrath]]** — Still present in carried-over initiative; no further injury or recovery confirmed.
+
+- **[[Krack a Lackin]] / [[Experimental Gloryholes]]:** Communicates mentally with Veldrin and accompanies him through the Necropolis.
 
 ## Additional Details
 

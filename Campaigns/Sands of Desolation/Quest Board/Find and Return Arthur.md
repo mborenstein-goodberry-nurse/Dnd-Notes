@@ -14,8 +14,7 @@ fc-date:
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
-summary: Diane promises Stan Callahan-Morgan to do everything in her power to find Arthur and bring him home if he survives; Weary signs the magical
-  agreement as collateral.
+summary: 'Damien reports that Arthur, Damien and Soren are alive but imprisoned in the Pirate Kingdom; Diane promises aid. The exact location, captors and rescue route remain unverified.'
 tags: []
 questGiver: '[[Stan Callahan-Morgan]]'
 assigned: '[[Campaigns/Sands of Desolation/Session Journal/All''s Well That Ends Well|All''s Well That Ends Well]]'
@@ -24,6 +23,8 @@ people:
 - '[[Diane]]'
 - '[[Weary]]'
 - '[[Sprout]]'
+- '[[Damien Castellanos]]'
+- '[[Soren]]'
 places:
 - '[[Arthur''s Family Farm]]'
 - '[[Sparrow]]'
@@ -62,12 +63,16 @@ At Arthur's family farm, [[Diane]] and [[Weary]] tell [[Stan Callahan-Morgan]] a
 #### Progression
 
 - [x] Make the agreement with Stan
-- [ ] Establish whether Arthur survives in a form that can be returned
-- [ ] Find Arthur and bring him home if possible
+- [x] Obtain a credible report of Arthur’s survival (Damien’s message; physical state not verified)
+- [ ] Establish the trio’s precise whereabouts, captors and a safe rescue route
+- [ ] Rescue Arthur, Damien and Soren if possible
+- [ ] Bring Arthur home to Stan if possible
 
 #### Developments
 
 - **[[Campaigns/Sands of Desolation/Session Journal/All's Well That Ends Well|All's Well That Ends Well]] (Session 80):** Contract accepted by Diane and Weary. The radiant octopus at the well raises questions about Arthur; its identity is confirmed in player reconstruction, but the characters' knowledge and the manifestation's nature remain uncertain.
+
+- **[[Krack a Lackin]] (Session 89):** Damien contacts Diane through her sending stone, asks for discreet help and reports that all three are locked in the Pirate Kingdom. Diane promises to come and asks for details; no reply follows. The party discusses resolving the Necropolis threat before leaving. No rescue route is chosen. The original agreement with Stan remains active; the rescue now concerns all three.
 
 #### Rewards
 

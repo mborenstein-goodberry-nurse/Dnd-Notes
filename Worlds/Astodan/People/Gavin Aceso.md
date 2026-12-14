@@ -298,6 +298,8 @@ Before the original Astodan-series campaign, Gavin adopted and raised Diane. The
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** Reunites with Diane, recounts the dragon attack, identifies her missing biological father’s initial as J, and helps repair her memories. Joseph introduces himself at the summit; recognition is unverified.
 
+- **[[Experimental Gloryholes]] (Session 90):** A hostile experiment mimics Gavin; this was not Gavin himself. Diane sends him a message after the encounter; response pending. No new evidence of Gavin’s actual condition or whereabouts.
+
 ## Additional Details
 
 

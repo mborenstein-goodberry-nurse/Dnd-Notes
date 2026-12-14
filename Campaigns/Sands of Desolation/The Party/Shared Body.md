@@ -3,12 +3,12 @@ type: Other
 date: 12-13-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Former shared physical body of Arthur, Damien and Soren; destroyed in Session 78. Historical roster placeholder.
+summary: Historical body destroyed S78; roster anchor for Arthur, Damien and Soren, reportedly alive and imprisoned in S89.
 aliases:
 - Arthur/Damien/Soren
 - Damien/Soren
 tags: []
-status: Presumed Dead
+status: Missing
 rosterAnchor: true
 player: Emily
 party: Shadowfell
@@ -18,7 +18,7 @@ attitude: Helpful
 image: '[[z_Assets/Sands of Desolation/Arthur Damien Soren - Character Reference.png]]'
 race: '[[Changeling]]'
 location: '[[Shadowfell (Astodan)]]'
-statusAsOf: '[[Quicky Licky Thornwicky]]'
+statusAsOf: '[[Krack a Lackin]]'
 startingLevel: 9
 level: 17
 occupants:
@@ -30,6 +30,8 @@ occupants:
 
 > [!note] Historical physical record
 > This note preserves the former single roster slot, not a fourth person. Individual profiles: [[Arthur Morgan]], [[Damien Castellanos]], [[Soren]]. The body was destroyed in Session 78; roster status is **Presumed Dead** from the party’s perspective. Private individual developments belong on the individual profiles.
+
+**Roster status applies to the three individuals, not the destroyed body.** As of [[Krack a Lackin]] (S89), Damien reports all three imprisoned in the Pirate Kingdom. The former body remains destroyed; its historical location, party assignment and mechanics below are not their present whereabouts or statistics. See individual profiles.
 
 ## Physical Statistics & Mechanics
 
@@ -53,8 +55,8 @@ Arthur's final historical working level was 13 at S46; Damien and Soren share th
 ## Occupants & Identity Reference
 
 - [[Arthur Morgan]] — Oath of Redemption paladin; extracted and dies S46; individual profile records subsequent private developments.
-- [[Damien Castellanos]] — modified Oath of Treachery paladin; survives S46 with Soren; presumed dead after S78 from the party perspective.
-- [[Soren]] — Oathbreaker paladin; survives S46 with Damien; presumed dead after S78 from the party perspective.
+- [[Damien Castellanos]] — modified Oath of Treachery paladin; survives S46 with Soren; presumed dead after S78; reported alive and missing in S89.
+- [[Soren]] — Oathbreaker paladin; survives S46 with Damien; presumed dead after S78; reported alive and missing in S89.
 
 > [!info]+ Character reference artwork (December 2026)
 > ![[z_Assets/Sands of Desolation/Arthur Damien Soren - Character Reference.png|600]]

@@ -15,7 +15,7 @@ subclass:
 level: 17
 startingLevel: 9
 status: Active
-statusAsOf: '[[Mother''s Wrath]]'
+statusAsOf: '[[Experimental Gloryholes]]'
 home: '[[Helm]]'
 location: '[[Hallowed Bastion]]'
 affiliations: []
@@ -475,6 +475,9 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 
 - **[[Mother's Wrath]]** — Warns the party after identifying an empty [[Elixir of Undeath]] bottle by Veldrin’s pie; the contamination remains suspected. Uses seventh-level Spirit Guardians and Starry Form (Dragon), but the priest repeatedly paralyzes her. Recovers before the final victory. Advances to **level 17** with the Material Plane party.
 
+- **[[Krack a Lackin]] (Session 89):** Receives Damien’s plea through her sending stone; Arthur, Damien and Soren are reportedly held in the Pirate Kingdom. Promises to come as soon as possible; no location within the kingdom or rescue route established.
+- **[[Experimental Gloryholes]] (Session 90):** Attempts to heal and resurrect a creature mimicking Gavin; survives its attack. Sends Gavin a message expressing her love and asking how he is doing; no reply yet.
+
 ## Additional Details
 
 > [!warning]- ✧ Out-of-Character Knowledge
@@ -497,3 +500,5 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 **Session 79 inventory update:** 30 iron spikes (**3 gp**), arcane portable ram (**10 gp**), two flasks of holy water, shovel, sledgehammer and cheese wheel; two sets of horse armor acquired by barter, velvet cloak and silver dagger surrendered. Cart spikes installed. Weary retrieves one **100 gp** patch from a Robe of Useful Items; ownership of the robe used in this scene is not independently established here, so no specific patch count is decremented. Horse companion progression approved; exact level pending.
 
 **S84–85 inventory:** Aura of Vitality scroll consumed. Acquires scrolls of [[Inflict Wounds]], [[Harm]], and [[Gentle Repose]]; fourth unidentified scroll given to Grayson. See [[Blessed Healer - Active Spell Healing]] for the campaign ruling.
+
+**S89 inventory:** Six healing potions from the Necropolis medical station; exact potency unspecified.

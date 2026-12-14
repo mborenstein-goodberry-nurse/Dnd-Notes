@@ -15,7 +15,7 @@ aliases:
 tags: []
 attitude: Friendly
 alignment: Neutral Evil
-statusAsOf: '[[Mother''s Wrath]]'
+statusAsOf: '[[Experimental Gloryholes]]'
 player: Zach
 race: "[[Human]]"
 class: "[[Warlock]]"
@@ -74,6 +74,8 @@ party: Material Plane
 **Level history (OOC):** Starting level 9 (Session 4); historical level 13 at the earlier reconstruction checkpoint, based on shared party progression. Present in Session 21; disappeared by Session 23.
 
 Grayson Underwood entered the story as a **human warlock** carrying a staff and a deck of cards, with a small imp described near him. His original appearance should not be confused with his **later skeletal body**, documented by the Caldera expedition; the transformation's exact cause and timing remain incompletely reconstructed. His historical patron was [[Worlds/Astodan/People/Xerac|Xerac]], whose service Grayson says he has left. His metallic skeleton reforms around a personal life-force orb; he says he needs to consume magical beings to sustain himself. His original race remains Human (owner-confirmed); current Warlock class is supported by S87 table discussion. Current subclass, other class levels and patron remain unverified.
+
+His skeletal body collapses within Weary’s temporary antimagic field and reforms when removed; extradimensional storage ejects its contents. The limits of this vulnerability remain unknown.
 
 ## Background & History
 
@@ -350,6 +352,9 @@ if (mysteries.length) {
 
 - **[[Mother's Wrath]]** — Guides companions using knowledge of the two coliseums, underground beast storage, and former vendors, guards and spectators. Attempts to blend with the audience in S87; is paralyzed and protected by Qhira’s Resilient Sphere in S88. Advances to **level 17** with the Material Plane party.
 
+- **[[Krack a Lackin]] (Session 89):** Collapses in antimagic; reforms and repacks ejected possessions. Identifies the forge hammer and scroll; likely receives two pieces of necrotic alloy, custody unconfirmed.
+- **[[Experimental Gloryholes]] (Session 90):** Infuses his flintlock using corrupted faith; discovers his former security authorization has been revoked, for an unknown reason. Teaches Hisirdoux the runes and helps destroy the death crystals.
+
 ## Additional Details
 
 ### Homebrew curse (player confirmed)
@@ -367,3 +372,5 @@ Grayson has a special curse that **reverses the rolled face on a die for 24 hour
 **Current physiology (S83–85):** personal life-force orb distinct from the assembled orb stolen by Skeletor; reassembly via revealed surges, necrotic immunity, radiant vulnerability, Devil’s Sight, removable skull containing Bag of Holding. Restoration of orb integrity and exact class mechanics remain unknown.
 
 **Custody:** [[Axe of the Dwarven Lords]] (transformed; attunement unsuccessful), unidentified old Undercommon scroll (banshee reference; up to ten targets), vial of boiling blood from Xerac’s shrine. No death crystal fragments acquired. *Source: A45–49 and approved Sessions 83–85; [[Batch 25 - Reconstruction Record]].*
+
+**S89–90 inventory and physiology:** Antimagic expelled contents of his Bag of Holding and glove, including a corpse, [[Counterfeit Deck of Many Things]], two Potions of Hill Giant Strength, a Potion of Growth, Rod of the Pact Keeper and firearm; no permanent loss established. His infused flintlock gained **3 charges**, each for **1d10 additional necrotic damage** (Zach clarification; recharge/duration unknown). Two pieces of alloy are likely but not confirmed in his custody.

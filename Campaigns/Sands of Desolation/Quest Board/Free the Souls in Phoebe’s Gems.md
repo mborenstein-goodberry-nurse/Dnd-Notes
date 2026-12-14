@@ -73,6 +73,8 @@ Phoebe tells Zonk she wants to help the souls rather than trade them. Zonk sugge
 
 - **[[Dying for Pie]]–[[Mother's Wrath]] (Sessions 87–88):** An undead priest is discussed as capable of trapping souls; it visibly gathers the souls of 50 ethereal skeletons to revive a fallen arena beast. This shows additional local soul manipulation, not a safe release method or equivalence with Phoebe’s gems. None of her stored souls are confirmed freed.
 
+- **[[Experimental Gloryholes]] (Session 90):** The group destroys death crystals used in laboratory security and discovers stored energy from corrupted faith. Neither the equivalence of these crystals to Phoebe’s gems nor a safe release method is established. No crystal or fragment is confirmed collected; none of her stored souls are confirmed freed.
+
 #### Rewards
 
 

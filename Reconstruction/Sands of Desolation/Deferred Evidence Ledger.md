@@ -4,7 +4,7 @@ Collect sanitized source dialogue now; integrate only when the historical knowle
 
 | Source | Topics | Earliest relevance | Status |
 |---|---|---|---|
-| [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/Deferred Evidence/2026-12-03 Drax and Thrax - Soul Split.txt\|Drax and Thrax — Dec 3]] | Membership conflict; soul-split theory | Membership: Session 40; mechanism: unknown | Thrax historical membership confirmed; theory deferred |
+| [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/Deferred Evidence/2026-12-03 Drax and Thrax - Soul Split.txt\|Drax and Thrax — Dec 3]] | Membership conflict; soul-split theory | Membership: Session 40; mechanism: unknown | Thrax historical membership reaffirmed by owner in B27; Dec 3 OOC corroboration integrated, exact mechanism unrevealed |
 | [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-01 Arcana Unleashed Clarification.txt\|Arcana Unleashed — Dec 1]] | Portraits, Zayn and Graves cybernetics, Soren | Portrait: Session 40; later lore undated | Historical portrait reference integrated; later lore deferred |
 | [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Clarification_Ledger\|Batch 12 player clarifications]] | Anuberath, Skeletor, Asriel; Sorcerer Kingdom and Mausoleum | Session 42 notes; later OOC clarification | Kingdom identity and colony connection confirmed; brothers’ precise roles and chamber nature unresolved |
 | [[Campaigns/Sands of Desolation/Session Journal/We Forget Consent\|We Forget Consent]] (2025-09-12; legacy 48) | Gyles McCreedy; Gork | When this session is reconstructed | Review original journal; likely Giles spelling variant; later developments deferred |
@@ -17,7 +17,7 @@ Collect sanitized source dialogue now; integrate only when the historical knowle
 | [[Emily's Discord Hints 2024.txt\|Emily's Discord Hints 2024]] | Source collection; contents not yet classified | Undetermined; assess against relevant session | Deferred — unreviewed for lore integration |
 | [[Emily's Hints 2026 Q2.txt\|Emily's Hints 2026 Q2]] | Dated source collection; May 8 notes corroborate S71 journal | May 8, 2026 / S71 for lines 18–118; other entries individually | May 8 portion reviewed in B21; other dated entries remain deferred |
 | [[Emily's Hints 2026 Q3\|Emily's Hints 2026 Q3]] | Dated source collection; July 9 and July 17 notes | S76 and S77 respectively; later entries individually | July entries reviewed in B22–23; August 15 private mini-session queued for chronological review, not imported into S78 |
-| [[Emily's Trio Flashback 2026 Sep to Nov.txt\|Emily's Trio Flashback 2026 Sep to Nov]] | Dated private character account and OOC theories | September 27 report / S86.5; December 3 exchange held for B27 | September account integrated as The Unforgetting in B26; actual play date unknown; December exchange remains deferred |
+| [[Emily's Trio Flashback 2026 Sep to Nov.txt\|Emily's Trio Flashback 2026 Sep to Nov]] | Dated private character account and OOC theories | September 27 report / S86.5; December 3 exchange held for B27 | September account integrated as The Unforgetting in B26; actual play date unknown; December exchange reviewed in B27, OOC theory updated |
 | [[Emily's VM 5.12.2026 (transcribed on 03-Dec-2026 18-12-43).txt\|Emily's VM 5.12.2026 (transcribed on 03-Dec-2026 18-12-43)]] and [[Emily's VM 5.12.2026 (transcribed on 03-Dec-2026 18-12-43).srt\|timestamped SRT]] | Voice message; TXT and SRT are paired formats of one source | Session 71 / May 8, 2026 (message May 12) | Integrated in B21; liberation, Phoebe’s actions and BearCrest’s death corroborated; queen briefing supplied separately by Ben |
 
 New conversations gathered later can be added with date, source, entities, knowledge boundary and integration status.
@@ -296,6 +296,9 @@ Initial retrospective register, seeded from documented reconstruction review rec
 
 | B24 / Grayson current build | What class is Grayson currently using? | S87 / B26 | Warlock component supported explicitly; subclass, other class levels and current patron unverified | Legacy S91 Part 3 TXT lines 567, 579–583; prior A45 221 and A46 13 corroboration; [[Reconstruction/Sands of Desolation/Batch Records/Batch 26 - Reconstruction Record#Deferred Evidence review — Batch 26 (December 14, 2026)|B26 review]] |
 
+| B26 / S87–88 regenerative masonry | What makes the stone regenerate? | S89 / B27 | Undead regenerative rebirth, restricted to connected material of the same type and origin; complete manufacturing and enchantment process remains open | Legacy S93 TXT 155–157; [[Reconstruction/Sands of Desolation/Batch Records/Batch 27 - Reconstruction Record#Deferred Evidence review — Batch 27 (December 14, 2026)|B27 review]] |
+| B26 / S88 pendant | Can a stored surge be voluntarily expended or redirected? | S90 / B27 | Negative surge discharged as raw energy through Counterspell, destroying a death crystal; negative effect on counterspelled target offered as an alternative | Legacy S94 TXT 181, 203–205; owner confirmation; [[Reconstruction/Sands of Desolation/Batch Records/Batch 27 - Reconstruction Record#Deferred Evidence review — Batch 27 (December 14, 2026)|B27 review]] |
+
 Initial seed: eight individually tracked answers; three added in Batch 20 and eight in the initial Batch 21 review and four in the late Dalton clarification (twenty-three total). B21 additions include three historical evidence resolutions and five prior player-clarification answers; not a count of complete multi-part investigations or a resolution-rate denominator. Same-batch clarifications (Wasabi, Jimminey status, queen briefing), within-batch clone mechanics, and already registered treaty chronology are documented separately, not double-counted. Add new rows as questions resolve, preserving original context and knowledge boundaries.
 
 Batch 22 adds three distinct resolutions (26 total). The prior twenty-three entries and historical tally explanation remain intact. Batch 23 adds three distinct resolutions (29 total): two separately tracked spire/inventory confirmations, plus the B21 Wasabi subclass question. Custody remains open; no same-batch character corrections, theories or partial advances counted.
@@ -521,3 +524,56 @@ Checkpoint: normalized S88, November 20, 2026, and private S86.5 (September 27 r
 ### Register and handoff
 
 34 counted retrospective resolutions (33 prior + 1): Grayson's current Warlock component. His complete build remains open. Lunitari's purpose is a partial advance to a broader older question; Jimminey's fate, the trio visions, watchers and scales are campaign-mystery developments; no count for them, same-batch clarifications, or previously counted answers. Preserve prior entries and evidence windows. Only ledger, cumulative record and Grayson profile updated in this pass. Quest/mystery overlay approved without changes; no new status changes, journal edits or original source modifications. Continue two-relevant-batch process through B27; review unresolved questions during campaign-wide consolidation after catch-up, not automatically close them. Fresh imported vault audit, live Obsidian render and Git synchronization unverified.
+
+## Deferred Evidence review — Batch 27 (December 14, 2026)
+
+Checkpoint: normalized S90 (December 11, 2026). Sources: incoming Batch 27 Initial Deferred Evidence Ledger, exact archived legacy S93–94 TXT recordings (targeted passages; line numbers include blank lines), December 3 sanitized dialogue, cumulative Batch 27 record, approved worldbuilding and quest/mystery overlays, and owner confirmations in this review. Standard two-relevant-opportunity rule retained. This is a normal batch review, not the campaign-wide retrospective or live-workflow transition. No hidden surge lookup or future encounter statistics.
+
+### Carryover review
+
+| Origin / question | Count / disposition | Evidence and decision |
+|---|---|---|
+| B13 Lunitari purpose / reasons | Prior partial; unchanged | S90 TXT 181–205 demonstrates pendant use and a beneficial surge, not why Lunitari originally chose or warned Weary. |
+| B16 axes / B17–18 Veldrin deity and domain | Prior resolutions / optional | No duplicate count. |
+| B17 A16 Fox soul-separation addressee | Owner extension unchanged | No relevant Shadowfell conclusion or addressee; Drax/Thrax comparison and trio's imprisonment are distinct. |
+| B18 Goose subclass/acceptance; cursed skull custody | 1/2 each unchanged | No relevant evidence. |
+| B18 concealed surges, extra resurrection consequence, BearCrest | Prior Low Priority / concealed | No new disclosure; no lookup. |
+| B19 Caspian gaps; Shadowfell time | Prior Low Priority / qualified | No relevant evidence; no River outreach. |
+| B19 Beaconer Plant, Ozzy orb, whistle/five scrolls | 1/2 each unchanged | No identifiable item-specific evidence. |
+| B19 Thornwick pact/efreeti; Raven Queen marks | Prior optional / Campaign Mystery | No new terms or marks. |
+| B20 shadow weapons, infernal contract, Capitolium | 0/2; 1/2; 0/2 unchanged | No relevant follow-up. |
+| B21 duplicate Weary essence, Broken-Heart Locket, Garth promotion | 0/2 unchanged | No identified evidence; pendant is distinct. |
+| B21 queen's sources | 1/2 unchanged | No intelligence-source discussion. |
+| B21 Veldrin bow | Prior 2/2; partial, optional Dalton | Bow use does not establish item name or full teleport rules. No repeat outreach. |
+| B22 Necroegg, Light Bomb custody, genie challenge | 1/2 each unchanged | No relevant Shadowfell evidence; prior inventory resolution retained. |
+| B22 demilich phylactery | Prior optional Ask Now | No relevant evidence; no repeat request. |
+| B23 Damien / Phantom Blades | Prior 2/2, optional | Damien's message concerns imprisonment, not guild membership; no new confirmation. |
+| B23 Frell/Krell, Slick, Jonks transformation | 0/2 unchanged | No identified follow-up. |
+| B23 Qhira race/Gunblade details | Race 1/2; subclass prior 2/2, optional Ask Now | S93 155–157, 371–377 supports material research and intended crafting, not race or complete subclass. Await existing Ben outreach. |
+| B23 Weary STR/INT swap values | 0/2 unchanged | New Dexterity increase is a separate effect. |
+| B23 horse levels/arcane ram | 1/2 unchanged | No companion-specific follow-up; Leshy and Boofie are distinct. |
+| B23 Potion of Polychromide | 0/2 unchanged | No identified rules. |
+| B24 Grayson current build | Prior narrow Warlock resolution; full build optional | S94 Eldritch Blast and rod discussion corroborate Warlock use; no subclass/patron or full multiclass inference. Zach's 3 charges / +1d10 necrotic firearm clarification is same-batch, not an additional retrospective count. |
+| B24 Veldrin child | Journal/profile question unchanged | No new identity or fate. |
+| B24 Wasabi unrevealed surge 69 / other hidden surges | Unrevealed; no forced lookup | No new disclosure. |
+| B25 transformed axe properties/name/attunement | 1/2 unchanged | No new relevant axe evidence. |
+| B25 Phoebe charm expiry | 0/2 unchanged | Amulet transfer does not establish original charm expiration. |
+| Earlier Soren patron, Graves's son and apparatus | Campaign mysteries / private evidence | Damien reports all three imprisoned in the Pirate Kingdom; no patron or apparatus identification. Keep chronology and private knowledge restrictions. |
+| B26 Veldrin's contaminated pie | 1/2; partial | S93 TXT 125–141: elixir generally takes effect on death; precautions taken, but no definitive cure or consequence. Dalton question already sent/planned; no duplicate outreach. |
+| B26 caged presence | No identified relevant opportunity; 0/2 unchanged | No confirmed identification or follow-up. Do not conflate the laboratory experiment with this presence. |
+| B26 voluntary pendant release / redirection | Narrow resolution | S94 TXT 181, 203–205 and owner confirm negative stored surge voluntarily expended as raw energy with Counterspell; crystal destroyed and pendant emptied. Alternative negative effect on counterspelled target offered. Positive/neutral effects and transfer of ownership untested; do not count separate answers for those. |
+| B26 Everyone's promised regenerative-material explanation | Narrow knowledge resolution; broader mystery partial | S93 TXT 59–61, 155–157: the party pursues the question and learns from examination of the brick that undead regenerative rebirth extends only to material of matching type/origin. Do not attribute the explanation to Everyone personally or declare the promise fully discharged. Complete ritual and weapon application unknown. |
+| B26 speech restriction / mobile antimagic expiry | Already answered in B26; corroborated | S93 TXT 483–489 explicitly confirms both end with long rest. Already owner-confirmed in B26, no additional retrospective increment. |
+| Dec 3 Drax / Thrax | Membership reaffirmed; theory advanced | Exact sanitized source identifies Thrax tentatively and corroborates similar soul splitting. Owner explicitly confirms Thrax; existing ledger had already marked historical membership confirmed. No duplicate count; exact procedure, original person and reveal boundary unknown. |
+
+### New questions and dispositions
+
+- Await Evidence (0/2, next relevant opportunity): reptilian transformation duration/any actual mechanical effect; further uses of positive/neutral stored surges and ownership transfer (unresolved portions of older question remain distinct); Veldrin's party-directed telepathy source (separate from Boofie); Grayson's revoked authorization if disclosed in play; consequences of Diane's Sending and the impending sacred statue encounter. No forced disclosure or lookups. Maintain the usual evidence clocks until the separate campaign review.
+- Ask Now / nonblocking pending responses: Ben — module completion, tool names/mechanics, alloy recipient; Dalton — belt custody, telepathy source, elixir consequences; Emily — Leshy recovery, amulet name and revealed deity name. Owner intends to send these; Zach already answered firearm question; owner settled Thrax membership. B26 Ben/Wiley/Emily outreach previously reported sent; no repeated questions. No new mandatory outreach. Do not ask about hidden story mechanics.
+- Campaign Mysteries: approved B27 status advances and new mysteries retained. In particular, Everyone's observation of Diane's healing and the purpose of any accumulated total remain open. Owner reports Wiley has been counting HP healed by Diane while Everyone observes. S94 TXT 401–403 corroborates a specific corrected 74 HP total, explicitly requested by the DM; table discussion associates this with earlier healing mechanics, not proof of HP transfer or what the total is used for. Add this only as collapsed OOC evidence to the existing Watchers mystery and Everyone profile. Do not calculate an unsupported cumulative total, assert a causal mechanism or change the mystery status.
+- Low Priority: incidental item custody/amounts if not answered, minor combat attributions and exact unknown reagent names. Existing optional outreach remains available; no new standalone notes.
+- Dated evidence: December 3 Drax/Thrax source integrated in approved restricted theory and collapsed mystery evidence. September trio account already integrated in B26; other unreviewed hints collections retain their prior dispositions. No reclassification or wholesale source reconciliation in this batch.
+
+### Register and handoff
+
+36 counted retrospective resolutions (34 prior + 2): regenerative material's operating principle and demonstrated voluntary pendant discharge. These are separately tracked narrow answers, not complete resolutions of the manufacturing or pendant mysteries. Thrax membership was already marked confirmed in incoming ledger, and speech/antimagic duration was previously answered; no duplicate counts. Zach's firearm, other same-batch clarifications, trio survival lead and mystery developments do not add to the factual register. No outstanding evidence clocks closed merely because S90 is the current endpoint. Preserve all earlier dispositions and sources. Only ledger, cumulative record, Watchers mystery and Everyone profile changed in this patch; no journal edits, no quest changes, no new mystery status changes. Final static audit requires a fresh imported vault export; live Obsidian render, import and Git synchronization remain unverified. Campaign-wide review and workflow transition explicitly reserved for later.
