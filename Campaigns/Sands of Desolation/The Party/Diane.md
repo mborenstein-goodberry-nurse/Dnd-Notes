@@ -12,10 +12,10 @@ class:
 subclass:
 - '[[Life Domain]]'
 - '[[Circle of Stars]]'
-level: 16
+level: 17
 startingLevel: 9
 status: Active
-statusAsOf: '[[The Scales Tip]]'
+statusAsOf: '[[Mother''s Wrath]]'
 home: '[[Helm]]'
 location: '[[Hallowed Bastion]]'
 affiliations: []
@@ -113,6 +113,8 @@ Before the original Astodan-series campaign, Diane met [[Weary]] at a tavern. Th
 Diane begins this history with a sheltered perspective and fear rooted in her experience of the dragon attack. Her faith and desire to heal are important to her identity. The old character description portrays her as kindly and straight-laced, with a comforting bedside manner, an unease around fire, and a sense of humor brought out by Weary. These are undated design notes, not a claim about her character growth in Session 1. Her relationship with Weary develops from companionship into a mutual commitment to protect each other. Do not assume her later confidence, beliefs, or healing from trauma were already established at the start of the campaign.
 
 She advocates caution before approaching the Red Queen, attempts to contact [[Queen Isabel]] through [[Sending]], and assesses her companions’ illness and the horses’ distress.
+
+Continues prioritizing her companions’ safety and healing even when the arena layout prevents her from reaching them.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -470,6 +472,8 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 - **[[Daniel's Last Session]] (Session 83):** Finds existing Forbiddance, establishes Private Sanctum; Regenerate fails to save Wasabi as dark tendrils envelop him.
 - **[[Anyone and Everyone]] (Session 84):** Uses Aura of Vitality scroll and Goodberry to heal companions; observes Everyone glowing faint blue each time she heals. The table clarifies Blessed Healer and Guidance.
 - **[[The Scales Tip]] (Session 85):** Recognizes holy souls departing for Elysium, investigates library and shrine, confirms boiling blood and notices the shifting scales.
+
+- **[[Mother's Wrath]]** — Warns the party after identifying an empty [[Elixir of Undeath]] bottle by Veldrin’s pie; the contamination remains suspected. Uses seventh-level Spirit Guardians and Starry Form (Dragon), but the priest repeatedly paralyzes her. Recovers before the final victory. Advances to **level 17** with the Material Plane party.
 
 ## Additional Details
 

@@ -15,8 +15,7 @@ pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
 reconstructionOriginalStatus: Active
-summary: The party has entered Hallowed Bastion and explored its second level, disabling two soul-powered control crystals;
-  Xerac and the wider undead threat remain undefeated.
+summary: 'The party has disabled two Level 2 control crystals, explored the Level 3 gladiatorial grounds, freed Leshy and defeated the arena opponents; Xerac and the wider threat remain undefeated.'
 tags: []
 questGiver: '[[Queen Isabel]]'
 assigned: '[[What Goes Up, Must Come Down]]'
@@ -43,6 +42,8 @@ mysteries:
 - '[[Herc''Kane''s Magic in the Necropolis]]'
 - '[[Xerac''s Shifting Scales]]'
 - '[[Xerac''s Iterations]]'
+- '[[Leshy''s Affliction]]'
+- '[[The Regenerative Material of the Necropolis]]'
 party: Material Plane
 ---
 ### [[Defeat the Necropolis]]
@@ -77,7 +78,9 @@ Queen Isabel reports that the dead are spilling from the Necropolis, identified 
 - [x] Travel to the Necropolis
 - [x] Enter the city and its dungeon
 - [x] Disable two undead-control crystals on Level 2
-- [ ] Investigate the source and extent of the undead threat (in progress; Level 2 apparatus and patrols identified)
+- [x] Explore the Level 3 gladiatorial grounds
+- [x] Free Leshy and defeat the arena opponents
+- [ ] Investigate the source and extent of the undead threat (in progress; Levels 2–3 apparatus, patrols and arena operations identified)
 - [ ] Defeat or otherwise stop the threat
 
 #### Developments
@@ -93,6 +96,8 @@ Queen Isabel reports that the dead are spilling from the Necropolis, identified 
 - **[[Campaigns/Sands of Desolation/Session Journal/Daniel's Last Session|Daniel's Last Session]] (Session 83):** Wasabi enters the city, observes apparent planar separation and is warned away by wisps. The party confronts an undead former opponent; Grayson reports former service to Xerac. The existing Forbiddance and sandstorm impede the approach.
 - **[[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]] (Session 84):** The group enters the dungeon, explores Level 2, encounters the watchers Anyone and Everyone, and learns of Xerac’s lower-level undead laboratory from Grayson.
 - **[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]] (Session 85):** The group encounters a patrol bearing Xerac’s allegiance, destroys two embedded Death Gems controlling undead, frees Grayson from a magical command and releases holy souls from the second gem. The group crosses the trapped bridge and reaches Xerac’s shrine, library and descending stairs. No confrontation with Xerac or end to the outbreak is established.
+
+- **[[Part of the Ship, Part of the Crew]]–[[Mother's Wrath]] (Sessions 86–88):** The party explores the third level, including the pastures, forge, Great Pit and coliseum. Ol' Betsy’s shadow is dispersed; Phoebe frees Leshy from six chains, and the group defeats the arena beasts and undead priest. Leshy’s internal affliction persists. The lower laboratory is not directly explored, and Xerac is not confronted.
 
 #### Rewards
 

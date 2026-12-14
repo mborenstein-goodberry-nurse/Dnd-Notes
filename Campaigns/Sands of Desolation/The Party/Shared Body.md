@@ -122,3 +122,9 @@ The old Arthur roster record combined his biography and the body's mechanics. It
 
 > [!note]- Private account, Session 80.5
 > In [[A Voice in the Void]], Zayn describes the brothers as physically present but spiritually absent. This does not establish that the destroyed shared body was restored, nor that they have separate permanent bodies. Retain the historical roster anchor and party-facing Presumed Dead status.
+
+
+## Private origin evidence (OOC)
+
+> [!warning]- [[The Unforgetting]] (Session 86.5)
+> Soren reports a vision of a young man undergoing a procedure in which a weak blue soul is displaced by red and green souls, and the body becomes milky white. Emily interprets this as the change to Changeling ancestry; the identities of the souls, mechanism, reason, chronological relation to Sylas, and accuracy of the visions remain unresolved. See [[Trio Origin Theory]]. No changes to the historical roster slot, levels, location or Presumed Dead status.

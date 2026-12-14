@@ -23,7 +23,7 @@ places:
 - '[[Hallowed Bastion]]'
 - '[[The Wastes]]'
 firstSeen: '[[Omnomicon Question Session]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]]'
+lastSeen: '[[Mother''s Wrath]]'
 tags: []
 ---
 # [[The Emptying Necropolis]]
@@ -57,6 +57,8 @@ tags: []
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Daniel's Last Session|Daniel's Last Session]] (Session 83):** Grayson describes Skeletor as his former master's master and identifies former service to the local lich. This supports a possible Skeletor–Xerac hierarchy, but is Grayson’s testimony, not independent confirmation of its current structure. Wasabi experiences an apparent planar boundary at the city wall and the group detects pre-existing Forbiddance. The relation to the larger merger is unknown.
 - **[[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]]–[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]] (Sessions 84–85):** Grayson describes Xerac’s experiments on Level 4. A Level 2 patrol demands Xerac’s signet and includes unusual infectious undead normally found below; it reports an unspecified threat above subdued. The party finds local undead-control circles and Death Gems holding souls. These establish organized activity within the Necropolis but do not establish the scale, cause, strategic purpose or destination of the reported emptying.
+
+- **[[Dying for Pie]]–[[Mother's Wrath]] (Sessions 87–88):** Grayson recalls that the gladiatorial grounds would normally contain guards, vendors, bookmakers and spectators; the deserted stalls and absence of normal personnel are unusual. Ethereal spectators and an undead priest remain in the arena, and some metal at the forge is still warm. These are further observations of abnormal occupancy, not proof of where the missing undead went or why.
 
 ## Discoveries
 

@@ -3,9 +3,8 @@ type: Mystery
 date: 12-14-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Unresolved
-summary: What are Anyone and Everyone, what do they watch, why did they expect the party, and what is the purpose of
-  the Heart, Mind, Body and Soul tombs?
+status: 'Partially Answered'
+summary: 'Anyone reports being made by Xerac from multiple individuals; what are the watchers’ assigned roles, why did they expect the party, and how do the four tombs and possible freedom relate?'
 people:
 - '[[Anyone]]'
 - '[[Everyone]]'
@@ -16,7 +15,7 @@ organizations: []
 places:
 - '[[Hallowed Bastion]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]]'
+lastSeen: '[[Dying for Pie]]'
 tags: []
 ---
 # [[The Watchers and the Four Tombs]]
@@ -36,6 +35,9 @@ tags: []
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]] (Session 84):** Two unusual orbs identify themselves as watchers. Everyone glows when Diane heals someone; whether healing actually transfers is unknown. Anyone is associated with four labelled tombs (Heart, Mind, Body, Soul). Both have unusually substantial life force and say they expected the party. Grayson remembers their names but did not see Xerac create or experiment on them. The group speculates that the tombs might contain parts of an amalgamation; contents were not inspected.
 - **[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]] (Session 85):** Both appear beyond the trapped bridge, greet Phoebe and Veldrin as expected arrivals and indicate the descending stairs. Their loyalty, purpose and knowledge remain unknown.
+
+- **[[Part of the Ship, Part of the Crew]] (Session 86):** Hisirdoux identifies Anyone as an unusual greater undead in will-o'-wisp form. Anyone says Xerac made them from many individuals and that fulfilling their role may free part of them. Whether Everyone has the same origin and whether the four tombs are related remain unknown.
+- **[[Dying for Pie]] (Session 87):** Anyone says they listen and their master listens through them. A natural 20 Insight check finds no deception in their claim not to know Leshy’s location. Everyone guides Qhira and offers information about the forge; neither watcher’s complete purpose is established.
 
 ## Discoveries
 

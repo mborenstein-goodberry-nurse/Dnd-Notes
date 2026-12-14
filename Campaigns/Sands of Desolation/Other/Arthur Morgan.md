@@ -369,3 +369,6 @@ Independent inventory not yet verified; see [[Shared Body]] for historical equip
 
 > [!note]- Private character knowledge / reconstruction context
 > Owner confirms the radiant octopus is Arthur; the mechanism and party certainty are unresolved. In [[A Voice in the Void]] (80.5), Arthur intermittently regains consciousness and sensory perception. Zayn says he was recalled to New Phyrexia and is essential to restoring Damien and Soren. Arthur gives false names for his parents; Quoth is tasked to locate them. Graves apologizes for the forced separation. The relation to the S78 awakening and S80 manifestation remains unknown. Party-facing Presumed Dead status remains unchanged.
+
+> [!warning]- Player theory — The Unforgetting
+> Emily suspects Arthur may be the original blue soul displaced during the procedure witnessed by Soren, possibly associated with the name Xander. She also suspects Arthur’s later body could be mechanical. Neither identity, soul color nor body composition is confirmed. See [[Trio Origin Theory]]; not party knowledge.

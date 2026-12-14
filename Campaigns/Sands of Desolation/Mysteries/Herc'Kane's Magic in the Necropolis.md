@@ -15,7 +15,7 @@ organizations: []
 places:
 - '[[Hallowed Bastion]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]]'
+lastSeen: '[[Part of the Ship, Part of the Crew]]'
 tags: []
 ---
 # [[Herc'Kane's Magic in the Necropolis]]
@@ -35,6 +35,8 @@ tags: []
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]] (Session 85):** Qhira recognizes Herc'Kane’s magical signature and runes with a History check of 26. Weary senses unfamiliar magic but cannot identify it. Qhira recalls that Herc'Kane was defeated at the Grand Pyramid, his army banished, and that he became part of his lair before the adventurers escaped its collapse. His death was not established.
 - Recognition establishes a magical connection, not Herc'Kane’s survival, physical presence, allegiance or authorship of the dungeon. Canonical spelling confirmed by Mason.
+
+- **[[Part of the Ship, Part of the Crew]] (Session 86):** Qhira recalls Herc'Kane’s apparent ability to reshape reality after a natural 20 History check. This expands the description of his magic, but does not establish why his signature appears in the Necropolis or whether he survives.
 
 ## Discoveries
 

@@ -7,9 +7,9 @@ world: Astodan
 player: Ben
 race: null
 class: '[[Artificer]]'
-level: 16
+level: 17
 status: Active
-statusAsOf: '[[The Scales Tip]]'
+statusAsOf: '[[Mother''s Wrath]]'
 home: null
 location: '[[Hallowed Bastion]]'
 affiliations: []
@@ -76,6 +76,8 @@ She participated in an earlier expedition to the Wastes and recognizes [[Herc'Ka
 
 
 Pursues a year-long experiment requiring something from the Necropolis, and seeks materials associated with the dark spires. She investigates the Necropolis’s self-repairing masonry, hoping to reproduce it for her work, including ammunition. Warns companions that an unidentified pursuer could kill those traveling with her, but declines to identify that person.
+
+Continues prioritizing her year-long research but returns to assist her endangered companions.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -315,6 +317,8 @@ if (mysteries.length) {
 - **[[The Penny Drops]] (Session 82):** Her attacks and those of her three servants end Weary’s hostile dragon form. Flies to safety.
 
 - **[[The Scales Tip]] (Session 85):** Tests detached brick fragments, contains stunned Grayson in Resilient Sphere, recognizes Herc'Kane’s magical signature with a **History check of 26**, and obtains a stonemasonry book.
+
+- **[[Mother's Wrath]]** — Recalls [[Herc'Kane]]’s apparent reality manipulation in S86; harvests roughly an ingot of containment metal and a section of a broken post. In S87 crosses the lake, reaches the forge and Great Pit after a recording gap, and returns to help the arena group. In S88 shields Grayson, repositions Diane with Vortex Warp, and asks [[Everyone]] for the promised explanation of regenerative material. Advances to **level 17** with the Material Plane party.
 
 ## Additional Details
 

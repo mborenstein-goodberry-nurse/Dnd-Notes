@@ -6,7 +6,7 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Unknown
-statusAsOf: '[[The Scales Tip]]'
+statusAsOf: '[[Mother''s Wrath]]'
 attitude: Unknown
 location: null
 home: null
@@ -55,6 +55,8 @@ tags: []
 The divine patron of [[Phoebe]], who credits him with protecting her from the fungus that afflicted her after her community's destruction. [[Isabelle]] senses the same presence in [[Alathrax]]'s trident and Phoebe's amulet and judges it neither benevolent nor malevolent at that moment. The public interaction with [[Zorth]] suggests he recognizes the patron's significance; the deity's identity and relationship to Zorth's master remain unknown to the party.
 
 In Session 85 he converses with Phoebe through her amulet, reports that Alathrax is dealing with skeletal creatures at sea, and tells her to go deeper. He offers her a temporary [[Charm of Animal Conjuring]]. His true identity remains unknown.
+
+Phoebe is privately told the deity’s power wanes as she descends farther from the ocean.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -292,5 +294,8 @@ if (mysteries.length) {
 - **[[Collin Fucks Me In-Game]] (Session 62):** Phoebe receives assurance that help is coming. A massive tentacled entity intervenes, causing Collin to retreat. Table attribution is to Phoebe’s deity; the player tentatively recalls the god himself, but exact manifestation remains uncertain.
 
 - **[[The Scales Tip]] (Session 85):** Communicates through Phoebe’s amulet and grants a temporary three-use aquatic Conjure Animals charm.
+
+- **[[Part of the Ship, Part of the Crew]]** — Discusses waning influence privately through Phoebe’s amulet.
+- **[[Mother's Wrath]]** — Priest recognizes Phoebe’s connection to her sea god. A separate private impression of a caged force is reported; the speaker is not established and must not be attributed to this deity yet.
 
 ## Additional Details

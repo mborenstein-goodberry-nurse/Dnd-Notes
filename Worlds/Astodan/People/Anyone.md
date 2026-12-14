@@ -5,8 +5,8 @@ date: 12-14-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Unknown
-statusAsOf: '[[The Scales Tip]]'
+status: Undead
+statusAsOf: '[[Mother''s Wrath]]'
 attitude: Indifferent
 location: '[[Hallowed Bastion]]'
 home: null
@@ -17,8 +17,7 @@ relations:
   type: Fellow watcher
   certainty: Observed
 aliases: []
-summary: Unidentified will-o’-wisp-like watcher in the Necropolis; expected the party’s
-  arrival.
+summary: 'Greater undead watcher in the Necropolis; reports Xerac created them from many individuals.'
 portrait: null
 tags: []
 ---
@@ -56,7 +55,9 @@ tags: []
 
 ## Description
 
-A medium-sized glowing orb resembling an unusually large will-o’-wisp. Associated with a doorway labelled Anyone in the chamber of four tombs marked Heart, Mind, Body and Soul; their contents are unknown. Communicates with [[Everyone]], understands Undercommon and describes its role as watching. Has triple-digit HP (exact value unknown). Origin, creature type, allegiance and full abilities unknown.
+A medium-sized glowing orb resembling an unusually large will-o’-wisp. Associated with a doorway labelled Anyone in the chamber of four tombs marked Heart, Mind, Body and Soul; their contents are unknown. Communicates with [[Everyone]], understands Undercommon and describes its role as watching. Has triple-digit HP (exact value unknown). Exact origin, allegiance and full abilities are not independently established.
+
+Hisirdoux identifies Anyone as an unusual greater undead in will-o’-wisp form. Anyone says Xerac made them from many individuals and that fulfilling their role may free part of them. Their ultimate fate, precise allegiance and full abilities remain unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -290,6 +291,10 @@ if (mysteries.length) {
 
 - **[[Anyone and Everyone]] (Session 84):** Encounters the party, describes gelatinous cubes as cleaners and indicates their arrival was expected; travels beyond Organ Storage/Collection.
 - **[[The Scales Tip]] (Session 85):** Greets Phoebe and Veldrin beyond the bridge and indicates the stairs.
+
+- **[[Part of the Ship, Part of the Crew]]** — Explains arena fights and says death is the most direct way to meet their master; discusses their composite origin.
+- **[[Dying for Pie]]** — Accompanies Phoebe, Veldrin and Grayson; indicates their master listens through them.
+- **[[Mother's Wrath]]** — Present during the arena rescue.
 
 ## Additional Details
 

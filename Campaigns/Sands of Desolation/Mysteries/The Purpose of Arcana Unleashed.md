@@ -16,7 +16,7 @@ organizations:
 - '[[Arcana Unleashed]]'
 places: []
 firstSeen: '[[Highlander Rules]]'
-lastSeen: '[[We Go Under Mourn]]'
+lastSeen: '[[The Unforgetting]]'
 tags: []
 ---
 # [[The Purpose of Arcana Unleashed]]
@@ -43,6 +43,9 @@ tags: []
 > Mason reports that Wiley and Emily directed his attention to the question of the party's purpose, saying most parties have one. Mason also reports that the group broke up before the Equalizer War and one member left. The departing member, cause of disbandment, exact chronology and original mission remain unknown. The full portrait confirms the group artwork but not the figure positions. These are retrospective clues, not knowledge automatically shared by the characters at the sessions above. First/latest journal references are evidence anchors; the explicit purpose question was raised out of character during reconstruction.
 
 - **Open questions:** What brought the members together? What goal did they share? Was it fulfilled? Who left, and was the departure connected to the mission? Did their individual wartime activities relate to that mission? No theory is established.
+
+> [!note]- Private character evidence — Session 86.5 (not shared party knowledge)
+> - **[[The Unforgetting]]:** Soren’s vision places Graves, Zayn, Karnet, Godric and a tentatively identified Drax at an apparent soul-transfer procedure. Emily wonders whether this event contributed to the group’s dissolution. Neither their original collective mission nor the event’s chronology or causal relation to disbandment is established. The September identification does not change the historical roster.
 
 ## Discoveries
 

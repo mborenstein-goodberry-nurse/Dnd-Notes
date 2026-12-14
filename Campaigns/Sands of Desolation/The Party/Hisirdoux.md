@@ -4,20 +4,20 @@ subtype: PC
 date: 04-14-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Goliath wizard, seven feet eight inches tall.
+summary: 'Cloud Goliath Evocation Wizard; returned at the Necropolis and granted the Lucky feat.'
 status: Active
 aliases: []
 tags: []
 attitude: Indifferent
 alignment: Chaotic Neutral
-statusAsOf: '[[Telephone with Emily (Missed Session)]]'
+statusAsOf: '[[Mother''s Wrath]]'
 player: Vanessa
-race: Goliath
+race: Cloud Goliath
 class: '[[Wizard]]'
 subclass: '[[School of Evocation]]'
-level: 16
+level: 17
 home: null
-location: '[[Griffin Home]]'
+location: '[[Hallowed Bastion]]'
 affiliations: []
 relations: []
 image: null
@@ -68,6 +68,8 @@ startingLevel: 16
 
 Goliath wizard, seven feet eight inches tall.
 
+Cloud Goliath ancestry confirmed in Session 88; **Lucky** granted in Session 86. No additional ancestry traits or spell choices inferred.
+
 ## Background & History
 
 
@@ -79,6 +81,8 @@ His family was murdered; he learned to value magic through his father.
 
 
 Pursues magic.
+
+Investigates arcane objects and experiments with the magically unusual food.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -323,6 +327,8 @@ if (mysteries.length) {
 - **[[What Goes Up, Must Come Down]] (Session 70):** Enters the throne room during the fall as the battle with Biara continues.
 
 - **[[Telephone with Emily (Missed Session)]] (Session 71):** Heads to the wizard’s tower during the queen’s feast; outcome of the visit not recorded.
+
+- **[[Mother's Wrath]]** — Returns in S86, receives the [[Lucky]] feat, studies the shrine and identifies Anyone as a greater undead. S87 attendance unconfirmed. In S88 eats a croissant granting one free Slow with random targets, fights the beasts, and destroys the flaming skull with Shatter. Advances to **level 17** with the Material Plane party.
 
 ## Additional Details
 

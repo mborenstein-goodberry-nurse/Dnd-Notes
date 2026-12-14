@@ -76,7 +76,7 @@ action QuickAdd: Macro - New Note
 
 ## Dual-party campaign
 
-The formal split occurs in [[The Gay Clicker|Session 57]]. Both groups begin at **level 16**. See [[The Party|active party rosters]] and [[Campaigns/Sands of Desolation/Quest Board/Quest Board|quest assignments]]. See [[SOD Multi-Party Tracking]] for the campaign-local standard.
+The formal split occurs in [[The Gay Clicker|Session 57]]. Both groups begin at **level 16**. The Material Plane party catches up to the Shadowfell party at **level 17** in [[Mother's Wrath]] (Session 88). See [[The Party|active party rosters]] and [[Campaigns/Sands of Desolation/Quest Board/Quest Board|quest assignments]]. See [[SOD Multi-Party Tracking]] for the campaign-local standard.
 
 ## [[Campaigns/Sands of Desolation/Quest Board/Quest Board|Quest Board]]
 ### Main Quest 
@@ -1448,3 +1448,8 @@ if (ordered.length) {
 ## Historical Campaign Pointers
 
 Confirmed player characters for the present reconstruction: [[Weary]] and [[Diane]]. Both now use the v2 **PC** schema. Mason also confirms [[Waffles]] as his character, joining the Shadowfell party in Session 57. See [[The Party]] for the two rosters and [[SOD_Phase3_Party_Level_Progression|progression ledger]] for the historical level milestones.
+
+
+## Campaign house rules
+
+- [[Vital Hit]] — called attacks against vital points.

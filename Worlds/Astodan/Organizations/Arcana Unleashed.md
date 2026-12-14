@@ -334,6 +334,9 @@ if (quests.length) {
 > [!warning]- ✧ Batch 19 retrospective evidence
 > Full five-member portrait supplied by Mason on December 10, 2026. One member left and the party broke up before the Equalizer War; the departing member and causal sequence are unknown. Wiley and Emily encouraged asking what the party’s original purpose was. This is an OOC hint, not a revealed answer or evidence of what the party knew at Session 65. Original incomplete portrait is retained in [[Painting - Arcana Unleashed]].
 
+> [!warning]- Private evidence — [[The Unforgetting]]
+> Soren sees Graves, Zayn, Karnet, Godric and a fifth figure (called Drax in the September report) present at a procedure involving three souls. Emily identifies the group as Arcana Unleashed. The historical roster remains Thrax as original fifth member; this scene’s identity and date remain unresolved. Emily theorizes the procedure contributed to the group’s dissolution; neither purpose nor causal connection is confirmed. See [[Trio Origin Theory]]. December 3 exchange reserved for Batch 27.
+
 ## Related Mysteries
 
 - [[The Purpose of Arcana Unleashed]]

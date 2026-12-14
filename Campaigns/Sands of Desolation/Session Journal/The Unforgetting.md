@@ -1,0 +1,130 @@
+---
+sessionNum: 86.5
+type: Session Journal
+date: 09-27-2026
+campaign: Sands of Desolation
+world: Astodan
+fc-calendar: Sands of Desolation
+fc-category: Sessions
+summary: Soren undergoes an ordeal in Hell and witnesses visions of a family crisis, the joining of three souls, and his mother's departure.
+tags: []
+gameDate: Unknown (historical date not verified)
+party: null
+---
+<div class="session-hero">
+  <img class="session-hero-frame" src="z_Assets/System/Medieval-Banner.png" alt="">
+</div>
+
+## ✧ Session Notes
+> [!fas-infobox|full-width no-title session-dashboard] Session Overview
+> ## ✧ Session Overview ✧
+> | ✦ Session | ✦ Date | ✦ In-game date |
+> |:---|:---|:---|
+> | *Session `=this.sessionNum`* | *`=this.date`* | *`=this.gameDate`* |
+>
+> *`=this.summary`*
+>
+> **Party:** Private mini-session — Soren only (level unverified)
+>
+> > [!note|session-cards no-icon]+ Session details — Party · Locations · People · Gains · Conditions
+> >
+> > > [!grid|col-2]
+> > > > [!todo|cyan no-title no-icon]
+> > > > ### Party
+> > > > - [[Soren]]
+> > >
+> > > > [!todo|brown no-title no-icon]
+> > > > ### Locations
+> > > > - Hell (reported; precise location unknown)
+> > > > - Unidentified family home and mirror-filled room (visions)
+> > >
+> >
+> > > [!grid|col-2]
+> > > > [!todo|green no-title no-icon]
+> > > > ### People & Encounters
+> > > > - Quintex, the Unforgetting; [[Jimminey]] (ice devil; OOC identification)
+> > > > - [[Graves Hellborne]], [[Zayn Elrash]], [[Karnet]], [[Godric Griffith]], Drax (reported identification; unverified for this vision)
+> > > > - Unidentified mother, young man and sister (visions)
+> > > > - [[Damien Castellanos|Damien]] (discussed)
+> > >
+> > > > [!todo|purple no-title no-icon]
+> > > > ### Gains
+> > > > - No confirmed present-day treasure or mechanical gain
+> > >
+> >
+> > > [!todo|red no-title no-icon]
+> > > ### Conditions
+> > > - [[Soren]]: permanent chest scar; unconscious from blood loss at close
+> >
+>
+> > [!tip|session-scenes]- Detailed scene overview (expand)
+> > **The King of Hell**
+> > - Soren submits to a devil's ordeal to recover memories.
+> > ---
+> > **A family dinner**
+> > - A young man collapses; Soren recognizes the woman attempting to save him as his mother.
+> > ---
+> > **Three souls**
+> > - Five figures witness an operation in which two souls enter the body and displace the existing soul.
+> > ---
+> > **A mother's farewell**
+> > - A masked woman departs after giving Soren a coin bearing a name in Druidic.
+> > ---
+> > **The Unforgetting**
+> > - Quintex identifies himself and speaks of Damien; Soren loses consciousness.
+> >
+>
+> > [!footer]
+> > **Previous Session:** [[Campaigns/Sands of Desolation/Session Journal/Part of the Ship, Part of the Crew|Part of the Ship, Part of the Crew]]
+> > **Next main session:** [[Campaigns/Sands of Desolation/Session Journal/Dying for Pie|Dying for Pie]]
+
+## Log
+
+> [!note] Private character knowledge
+> Based on Emily's written account sent September 27, 2026; the actual play date and in-game date are unverified. No direct recording is available. The visions are experiences reported from Soren's perspective, not independently verified historical events. Soren cannot hear the dialogue in the visions. Neither traveling party is established to know this account. The September account calls the fifth figure Drax; the existing roster identifies Thrax as the original fifth member, so the identity in this vision is unresolved. The December 3 exchange is reserved for Batch 27. Dialogue is paraphrased except for short phrases explicitly reported.
+
+### The King of Hell
+
+[[Soren]] awakens suspended in chains against a wall in Hell. An ice devil expresses dislike of him and leaves. The remaining imposing devil calls himself the King of Hell, saying Soren's patron persuaded him not to torture and maim Soren for pleasure. To help Soren out of his predicament, he needs Soren to remember what made him who he is. He offers a painless process if Soren submits, or suffering if he resists. An Insight check convinces Soren that resistance is fruitless.
+
+The devil holds Soren's face and drives a large needle mounted in his other claw deep into his chest. Soren feels no pain but sees an extraordinary amount of blood, laughs maniacally and passes out. A successful saving throw permits him to see the ensuing visions; further successful checks allow him to focus on details or conceal aspects of what he sees from the devil. The account calls these future visions at first, but the scenes themselves appear to depict earlier events; their exact nature is not verified.
+
+### A family dinner
+
+Soren observes a reddish-brown-haired young man, whom he assumes to be himself despite the unfamiliar appearance, dining peacefully with [[Graves Hellborne|Graves]] and a woman he does not initially remember. The young man collapses as a purple viscous substance seeps from his stomach and chest. Graves holds him tearfully while the woman attempts to stabilize him with magic.
+
+Soren focuses on the woman: dark hair resembling Damien's, blue eyes, a dark rose tattoo beneath her left eye, a crack down her face glowing blue and pulsating as she casts, and tears that turn to steam. He recognizes her as his mother and hides her appearance from the devil. He can see but cannot hear the events.
+
+### Three souls
+
+Soren experiences the young man's viewpoint while strapped to a table in a room filled with mirrors. Graves appears to argue with [[Zayn Elrash]], who seems to be trying to dissuade him. [[Karnet]] appears worn and unhappy; [[Godric Griffith]] kneels in prayer. A fifth figure stands apart in thought, identified in Emily's September account as Drax. Emily identifies the group as [[Arcana Unleashed]]; the exact identity of the fifth figure in this scene remains unverified.
+
+Zayn eventually gestures for Graves to pull a lever. Graves does so. Pain floods Soren's body, the room shakes, and the mirrors shatter. A weak blue glow is visible in his chest. The heavens appear to open and two glowing orbs, red and green, descend into the body. The blue soul is pushed deep within, almost as though erased, while the other two fight for control. The skin becomes milky white. Emily interprets this as the change into a Changeling. The mother bursts in, apparently shouting and striking Graves in anger. Soren conceals the entry of the two souls from the devil. None of the colors is reliably assigned to a named individual.
+
+### A mother's farewell
+
+In a later vision, Soren sees his mother, father and a young girl identified as his sister. His mother puts on a mask, lovingly touches Graves's cheek and embraces the girl. Her tears turn to steam. She embraces Soren, says something he cannot hear, and gives him a small coin. One face bears a blue-purple spiral; the other bears the name **Xander** in Druidic. Black ichor seeps through the mask over her tattoo. She leaves, and Soren feels she will never return.
+
+Graves puts the girl to bed. Soren realizes he is attached to a machine at his chest. Graves destroys the room in grief and rage, then notices Soren and rushes to embrace him. The vision fades. The coin is witnessed in the vision only; present possession is not established.
+
+### The Unforgetting
+
+Soren awakens covered in blood but without pain. The devil withdraws the needle, leaving a massive permanent scar across his chest. He identifies himself as **Quintex, the Unforgetting**. Quintex says the other part of Soren's patron is with [[Damien Castellanos|Damien]], seeking information. Soren's successful Insight check reassures him that Damien is all right. Quintex touches his cheek and tells him to rest; Soren passes out from blood loss.
+
+> [!note]- OOC source context, separate Omnomicon evidence and player theories
+> Emily recognized Quintex as an aspect of the patron and described a possible three-in-one relationship. Mason clarifies that Arthur, Damien and Soren each have a different patron; Soren's patron's name is not established, and Quintex's precise relationship to that patron remains unresolved. Emily identifies the ice devil as Daniel's former character, and Mason confirms that this is [[Jimminey]] (Jiminey Frickit). These identifications are player knowledge, not established recognitions by Soren. Mason does not recall a prior encounter with Quintex. Damien's own scene is not supplied in this September account; Mason will check whether a separate account exists.
+>
+> Emily's separate notes of Damien's earlier Omnomicon inquiry report that Graves had two recorded wives: Sanica Priest of the Isles of Dreams, who died before having children, and Evangeline Tempest of the old kingdoms of Sirvana, who had a son and daughter and died of an unknown disease. Graves reportedly withdrew in guilt following Sanica's death. Sanica is identified by Emily as the masked head priestess from Shadows Over Mourn. Mason recalls an island shaman who helped the previous campaign's party remove their slugs, but has withdrawn his attribution to Sanica and suspects the recollection may instead refer to Evangeline; the identity remains unconfirmed. Sanica and Evangeline are to remain separate person profiles; Emily's theory that they were one individual remains unconfirmed. The original inquiry's date and exact wording are not established. A fragment reads “Iron Tempestial”; its context is unknown.
+>
+> Emily theorizes that Arthur is the original soul and could have been called Xander; that the mother could be Sanica or a robotic being; that the two recorded wives may actually have been one person; and that Arthur may now occupy a robotic body while the other souls have been separated. She also wonders whether the operation began the breakup of Arcana Unleashed and how Sylas created or affected the amalgamation. These are unresolved hypotheses, not established lore. Her account reiterates Arthur's connection to Zayn and Graves and the report that they have Soren and Damien's physical body; see [[A Voice in the Void]].
+
+## ✧ Questions & Mysteries
+
+> [!note]- Private character questions
+> - [[The Separation of Arthur, Damien and Soren]] — Who were the original blue soul and the two arriving souls? Why was the procedure performed, and how does it relate to Sylas's reported intervention and the later separation?
+> - [[Graves’s Son]] — What is the relationship between the young man, Graves, Xander and the trio? Who is the sister?
+> - [[The Identity of Soren’s Mother]] — Who is Soren's mother, what was afflicting her, and why did she leave? What is the significance of her tattoo, mask and steam-like tears?
+> - [[The Purpose of Arcana Unleashed]] — Why were these figures present for the procedure, and what is its relationship, if any, to the party's dissolution?
+> - Who is Soren's patron, how (if at all) are the three distinct patrons connected, what is Quintex's role, and what happened during Damien's separate experience?
+> - What does the coin's name and spiral signify, and does the coin still exist?
+> - [[Graves's Concealed Apparatus]] — What is the relationship, if any, between the chest machine in the vision and Graves's later apparatus?

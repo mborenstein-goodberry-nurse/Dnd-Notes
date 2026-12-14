@@ -329,3 +329,6 @@ if (mysteries.length) {
 
 > [!warning]- Batch 22 player theory (OOC)
 > Zach’s statement that Drax and Thrax were one person at the time depicted received Wiley’s verbal assent; exact period and mechanism remain uncertain. See [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Drax and Thrax Shared Identity Theory|Drax and Thrax Shared Identity Theory]].
+
+> [!warning]- Private evidence — [[The Unforgetting]]
+> Emily’s September account identifies the fifth figure as Drax, standing apart in thought. The existing roster names Thrax as original fifth member; identity in this vision is unresolved. No membership or shared-identity conclusion inferred. Reported vision from Soren’s perspective, not independently verified historical fact or party knowledge.

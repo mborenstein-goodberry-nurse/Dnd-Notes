@@ -11,7 +11,7 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Lawful Good
-statusAsOf: '[[The Scales Tip]]'
+statusAsOf: '[[Mother''s Wrath]]'
 player: Dalton
 race: '[[Elf]]'
 class:
@@ -20,7 +20,7 @@ class:
 subclass:
 - '[[Champion]]'
 - '[[War Domain]]'
-level: 16
+level: 17
 home: null
 location: '[[Hallowed Bastion]]'
 affiliations: []
@@ -91,6 +91,8 @@ Returns from Shadows Over Mourn; survived a Fey battle, spent time in a cave and
 Encourages Thornwick to seek his son.
 
 He urges swift action to unite the Griffin Empire against the planar threat, pressing onward despite Diane’s caution. His companion [[Boofie]] helps guide the horses.
+
+His enthusiasm for pastries overcomes his caution at the deserted stalls.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -353,6 +355,8 @@ if (mysteries.length) {
 - **[[Daniel's Last Session]] (Session 83):** Questions Grayson’s allegiances after his return.
 - **[[Anyone and Everyone]] (Session 84):** Escapes the cleaner with his bow-linked teleportation; discovers the wind is blocked from this level.
 - **[[The Scales Tip]] (Session 85):** Helps deceive the patrol, destroys both death crystals and crosses the bridge with Boofie using his arrow-linked teleportation; descends with Phoebe. The DM reiterates that Boofie accompanies his teleportation (A49 TXT 161–163; also A47 TXT 309–317). Exact bow name and complete mechanics remain unknown.
+
+- **[[Mother's Wrath]]** — In S87 eats a fresh blueberry-blackberry pie that restores HP, then enters the arena, uses two Arrows of Slaying (probably [[Arrows of Undead Slaying]]), and is downed. Phoebe heals him for 15 HP in S88. Exposed skin still appears elvish; consequences of the possibly contaminated pie remain unknown. Advances to **level 17** with the Material Plane party.
 
 ## Additional Details
 

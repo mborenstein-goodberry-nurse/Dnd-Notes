@@ -12,7 +12,7 @@ organizations: []
 places:
   - "[[Worlds/Astodan/Places/New Phyrexia]]"
 firstSeen: "[[Campaigns/Sands of Desolation/Session Journal/A Nice Chat with the Pirate King|A Nice Chat with the Pirate King]]"
-lastSeen: "[[Campaigns/Sands of Desolation/Session Journal/A Nice Chat with the Pirate King|A Nice Chat with the Pirate King]]"
+lastSeen: '[[The Unforgetting]]'
 tags: []
 ---
 
@@ -37,6 +37,9 @@ tags: []
 
 
 - **Scope:** Weary privately recognized life support as one function. This is a partial answer; why Graves requires it and any other functions remain unknown.
+
+> [!note]- Private character evidence — Session 86.5 (not shared party knowledge)
+> - **[[The Unforgetting]]:** In a vision of the family farewell, Soren observes that he is connected to a machine through his chest. This provides a possible comparison with Graves’s later life-support apparatus, not evidence that they are the same machine or use the same technology.
 
 ## Discoveries
 

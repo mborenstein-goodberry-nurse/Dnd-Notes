@@ -10,7 +10,7 @@ status: Active
 campaigns:
 - Sands of Desolation
 locationType: Large Town
-statusAsOf: '[[The Scales Tip]]'
+statusAsOf: '[[Mother''s Wrath]]'
 parentLocation: '[[Gilded Lands]]'
 map: null
 location: null
@@ -82,8 +82,15 @@ The current expedition finds a magically sustained sandstorm around the city, an
 - Two Danse Macabre chambers with spires bearing [[Death Gem]]s; commands can control undead and direct them to the arena. Both embedded gems destroyed; holy souls released from the second.
 - Trapped bridge, shrine with Xerac’s statue holding scales, library, boiling-blood cauldron and spiral stairs downward. Shelving abjuration appears triggered; scales shift for unknown reasons.
 
+### Level 3 — gladiatorial grounds (observed S86–88)
+- Cavern with abandoned western-style settlement, three routes and three inscribed obelisk-like buildings. Fenced pastures with green-flamed metal posts generate a containment barrier; breaking a post opens it. Harvested metal does not visibly regenerate. Ol’ Betsy reappears as a shadow amalgamation and assimilates Weary before radiant damage disperses it.
+- Underground lake with deteriorating bridges and unstable central support; enormous movement beneath the surface remains unidentified. Qhira reaches the forge after a recording gap.
+- Forge with warm metal, mining tools, transport equipment, chain elevator and Great Pit (approximately 500 feet deep); the manufacturing process remains unknown. Everyone promises an explanation of regenerative stone.
+- Two coliseums connected to underground beast storage, per Grayson. Former guards, spectators, vendors and bookmakers largely absent. Fresh pie and croissant among spoiled goods; empty [[Elixir of Undeath]] bottle discovered. Pie contamination suspected, not confirmed.
+- Larger coliseum: metal walls and elevated platforms above stone and sand, ethereal skeleton audience, six black-metal restraints holding Leshy. Radiant attacks break restraints and release necrotic vapor. Modified bear-like beast (Blitzcore) and basilisk (Deathgazer Goon), provisional names. Undead priest uses gathered skeleton souls to revive them (50 and 34 reported), inflicts paralysis with soul blades, and becomes a flaming skull on death. All three defeated by S88; no verified statblocks.
+
 ### Lower levels — testimony
-Grayson knows levels 3–4 from past service, usually reached via Xerac’s teleportation. Level 4 contains an undead laboratory and is the usual location of experimental zombies, described by Grayson as having pulsating greenish pustules and protruding bones. They are designed to explode near a threat and spread material that gradually takes over a host and creates additional zombies. Their exact name and mechanics remain unknown; these are campaign-specific observations, not a verified bestiary statblock. No direct exploration of those levels by the group in this batch.
+Grayson knows levels 3–4 from past service, usually reached via Xerac’s teleportation. Level 4 contains an undead laboratory and is the usual location of experimental zombies, described by Grayson as having pulsating greenish pustules and protruding bones. They are designed to explode near a threat and spread material that gradually takes over a host and creates additional zombies. Their exact name and mechanics remain unknown; these are campaign-specific observations, not a verified bestiary statblock. Level 3 is directly explored in Sessions 86–88; level 4 remains testimony only at this checkpoint.
 
 ## Notable Locations
 ```dataviewjs
@@ -700,6 +707,10 @@ if (results.length) {
 - **[[Daniel's Last Session]] (Session 83):** Approaches through magical storm, encounters active Forbiddance and apparent planar boundary; Wasabi fights the Butcher.
 - **[[Anyone and Everyone]] (Session 84):** Explores level 2, meets watchers, encounters cleaner cube and finds four tombs and Organ Storage/Collection.
 - **[[The Scales Tip]] (Session 85):** Finds regenerative architecture, patrol, death crystals, trapped bridge, shrine and library; Qhira recognizes Herc'Kane’s magic.
+
+- **[[Part of the Ship, Part of the Crew]]** — Explores shrine and level-three settlement; uncovers pasture containment and fights Ol’ Betsy.
+- **[[Dying for Pie]]** — Qhira reaches forge; companions find Leshy in the coliseum.
+- **[[Mother's Wrath]]** — Frees Leshy and defeats the arena combatants; discovery of suspicious elixir bottle.
 
 ## Additional Details
 

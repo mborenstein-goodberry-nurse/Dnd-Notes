@@ -109,3 +109,8 @@ Weary’s ordinary spellcasting surge checks apply only to **leveled spells**. S
 *DC Wild Magic Bundle v2.0*, The Dungeon Coach, pp. 5–9 (surge table), p. 17 (subclass): [[Campaigns/Sands of Desolation/Other/Wild Magic System PDF.pdf|source PDF]]. The original reference is stored in the campaign Other folder.
 
 Document only rolls, observable effects and DM-disclosed mechanics. Do not consult the table for unrevealed outcomes or record speculative results in OOC callouts. Delayed effects remain deferred until they manifest; use the reference for previously revealed mechanics only as needed, or when the owner explicitly requests an exception.
+
+
+## Campaign item interaction
+
+[[Lunitari's Opal Pendant]] (S86 onward) stores up to three rolled but unrevealed surges; the fourth discharges the previous three. See the item for known mechanics. No changes to the base subclass are inferred.

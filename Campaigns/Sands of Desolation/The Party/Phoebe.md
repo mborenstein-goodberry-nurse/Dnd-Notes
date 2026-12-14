@@ -11,12 +11,12 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Chaotic Neutral
-statusAsOf: '[[The Scales Tip]]'
+statusAsOf: '[[Mother''s Wrath]]'
 player: Emily
 race: Water Genasi
 class: '[[Monk]]'
 subclass: '[[Way of Mercy]]'
-level: 16
+level: 17
 home: null
 location: '[[Hallowed Bastion]]'
 affiliations: []
@@ -89,6 +89,8 @@ Her deity continues to communicate through her amulet, directs her deeper into t
 
 
 Seeks to give imprisoned souls rest and cares deeply for her treant companion [[Leshy]], whom she affectionately calls her son. She presses deeper into the Necropolis to reach him.
+
+Treats Leshy as her beloved son (an affectionate description of her companion, not a separate child). Protecting him motivates her immediate charge into the arena.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -356,6 +358,8 @@ if (mysteries.length) {
 
 - **[[Anyone and Everyone]] (Session 84):** Escapes the Gelatinous Cube; uses the alias Daisy when speaking to Everyone.
 - **[[The Scales Tip]] (Session 85):** Receives a temporary Charm of Animal Conjuring from the God of the Deep; stuns controlled Grayson and proceeds down the shrine stairs with Veldrin.
+
+- **[[Mother's Wrath]]** — Frees [[Leshy]] from six chains across S87–88, heals Veldrin, discovers Leshy is being consumed internally (Medicine 27), and fights the priest after Leshy throws her toward its platform. Its death produces a flaming skull; Hisirdoux finishes it. Advances to **level 17** with the Material Plane party.
 
 ## Additional Details
 

@@ -16,6 +16,7 @@ banner: "z_Assets/Sands of Desolation/Sands of Desolation.png"
 banner-height: 380
 content-start-position: 380
 tags:
+party: Material Plane
 ---
 <div class="session-hero">
   <img class="session-hero-frame" src="z_Assets/System/Medieval-Banner.png" alt="">
@@ -65,7 +66,7 @@ tags:
 > > -
 >
 > > [!footer]
-> > **Previous Session:** [[Campaigns/Sands of Desolation/Session Journal/Session 92|Session 88]]
+> > **Previous Session:** [[Campaigns/Sands of Desolation/Session Journal/Mother's Wrath|Session 88]]
 
 ## Log
 Veldrin has [[chef]] feat fr fr 

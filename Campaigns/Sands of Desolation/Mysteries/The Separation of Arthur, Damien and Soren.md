@@ -21,7 +21,7 @@ places:
 - '[[New Phyrexia]]'
 - '[[Arthur''s Family Farm]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/A Voice in the Void|A Voice in the Void]]'
+lastSeen: '[[The Unforgetting]]'
 tags: []
 ---
 # [[The Separation of Arthur, Damien and Soren]]
@@ -57,6 +57,9 @@ tags: []
 
 The traveling parties' Presumed Dead roster status remains unchanged. Do not infer that the private experiences occurred simultaneously or settle the apparent contradictions.
 
+
+> [!note]- Private character evidence — Session 86.5 (not shared party knowledge)
+> - **[[The Unforgetting]]:** Soren reports visions of an ailing young man, an operation in which two souls descend into a body and displace an existing blue soul, and a later family farewell. The apparent participants include Graves, Zayn, Karnet, Godric and a tentatively identified Drax. The three soul identities, purpose and date of the procedure, relationship to Sylas’s intervention and actual historical reliability remain unresolved. See [[Trio Origin Theory]]; no party-facing status or recovery objective changes.
 
 ## Discoveries
 

@@ -6,9 +6,9 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Alive
-statusAsOf: '[[The Penny Drops]]'
+statusAsOf: '[[Mother''s Wrath]]'
 attitude: Helpful
-location: '[[Gilded Lands]]'
+location: '[[Hallowed Bastion]]'
 home: null
 origin: null
 affiliations: []
@@ -302,6 +302,9 @@ if (mysteries.length) {
 - **[[Penny in the Air...]] (Session 81):** Swept away during the balloon rescue attempt.
 
 - **[[The Penny Drops]] (Session 82):** Returns to Veldrin on the storm winds after a **[[Survival]] check of 18**; shrinks and rides in his pocket to safety.
+
+- **[[Dying for Pie]]** — Discovers Veldrin’s mysterious pie and participates in the coliseum rescue; barely alive at the recording’s end.
+- **[[Mother's Wrath]]** — Still present in carried-over initiative; no further injury or recovery confirmed.
 
 ## Additional Details
 

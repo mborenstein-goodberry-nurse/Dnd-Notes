@@ -6,9 +6,9 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Alive
-statusAsOf: '[[The Penny Drops]]'
+statusAsOf: '[[Mother''s Wrath]]'
 attitude: Helpful
-location: '[[Gilded Lands]]'
+location: '[[Hallowed Bastion]]'
 home: null
 origin: null
 affiliations: []
@@ -17,7 +17,7 @@ relations:
   type: Companion
   certainty: Confirmed
 aliases: []
-summary: Phoebe's large tree-creature companion, identified in the recording as a treant.
+summary: 'Phoebe’s Treant companion, using the Animal Companions module; wounded and withering after captivity.'
 portrait: null
 tags: []
 ---
@@ -55,7 +55,9 @@ tags: []
 
 ## Description
 
-A large tree creature accompanying [[Phoebe]], formerly a small shrub. Identified as a treant in the recording; precise companion mechanics remain unknown. Phoebe affectionately refers to Leshy as her son.
+A large tree creature accompanying [[Phoebe]], formerly a small shrub. Identified as a treant in the recording; uses the Animal Companions module (player-confirmed). Phoebe affectionately refers to Leshy as her son.
+
+Approximately 24–25 feet tall; uses the **Animal Companions module** (owner confirmed). In S88 an unidentified entity is moving within his chest and consuming him internally. He exhibits withered, undead-like characteristics; no definitive undead transformation or cure established.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -294,4 +296,20 @@ if (mysteries.length) {
 
 - **[[The Penny Drops]] (Session 82):** Throws rubble toward the hostile dragon and advances toward the landing zone; reunites with the surviving party.
 
+- **[[Dying for Pie]]** — Found chained in the larger coliseum, badly wounded; Phoebe begins freeing him.
+- **[[Mother's Wrath]]** — Freed after taking 50 damage; fights alongside Phoebe, temporarily stabilizes his wound with a Constitution save of 28, suffers exhaustion, and throws Phoebe to the priest’s platform. Internal threat remains unresolved.
+
 ## Additional Details
+
+### Companion progression
+
+| Property | Known value |
+| --- | --- |
+| Base creature | Treant |
+| System | Animal Companions module |
+| Attacks | Four |
+| Critical range | 19–20 |
+| Known feat | [[Skill Expert]] |
+| Height | Approx. 24–25 feet |
+
+Full statblock, feature levels and exact module version are not established. No separate general Bestiary entry.

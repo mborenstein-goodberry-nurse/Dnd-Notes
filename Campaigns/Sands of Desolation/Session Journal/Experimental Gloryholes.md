@@ -16,6 +16,7 @@ banner: "z_Assets/Sands of Desolation/Sands of Desolation.png"
 banner-height: 380
 content-start-position: 380
 tags:
+party: Material Plane
 ---
 <div class="session-hero">
   <img class="session-hero-frame" src="z_Assets/System/Medieval-Banner.png" alt="">

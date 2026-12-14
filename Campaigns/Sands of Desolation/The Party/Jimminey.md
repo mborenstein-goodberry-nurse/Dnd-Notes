@@ -351,3 +351,5 @@ if (mysteries.length) {
 
 **Retirement:** Involuntary end to the character’s adventuring career, not a confirmed death. The location of his other belongings and the infernal contract’s continuing enforceability remain unknown. Player decision: Retired.
 
+> [!warning]- Private appearance — [[The Unforgetting]]
+> Mason identifies the ice devil who expresses dislike of Soren in Hell as Jimminey. The form is consistent with his earlier transformation. Whether Soren recognizes him is unknown. Last privately observed location: Hell; Retired status and party-facing location/statusAsOf unchanged.

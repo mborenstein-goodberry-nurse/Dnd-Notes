@@ -71,6 +71,8 @@ An ancient lich seen at the conclusion of the Blood Games. He killed a hydra wit
 
 Grayson describes a former master’s hierarchy involving Skeletor, claims Xerac pursues him, and recalls Xerac experimenting on undead in the fourth-level laboratory. The signet required by an undead patrol, statue and Danse Macabre commands establish ongoing influence in the Necropolis, not a direct sighting of Xerac in these sessions.
 
+Anyone attributes their composite undead creation to Xerac. The party’s exploration exposes the shrine’s reaction to library books, the magical containment infrastructure and arena soul-powered revival; exact responsibility for every mechanism remains unproven.
+
 ## Relationships & Affiliations
 ```dataviewjs
 const current = dv.current();
@@ -315,6 +317,9 @@ if (mysteries.length) {
 - **[[Daniel's Last Session]] (Session 83):** Grayson claims to have left his service and describes Skeletor as his former master’s master.
 - **[[Anyone and Everyone]] (Session 84):** Grayson recalls the fourth-level undead laboratory and teleportation between levels during his service.
 - **[[The Scales Tip]] (Session 85):** Patrol demands his signet. Party destroys two death crystals powering Danse Macabre circles and finds his statue with shifting scales; cause unknown.
+
+- **[[Part of the Ship, Part of the Crew]]** — Anyone credits Xerac with making them from multiple individuals. Library books appear connected to his statue and shifting scales.
+- **[[Mother's Wrath]]** — Priest expends ethereal skeleton souls to revive beasts within his Necropolis; Xerac is not personally encountered.
 
 ## Additional Details
 

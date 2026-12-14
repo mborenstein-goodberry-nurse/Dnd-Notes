@@ -339,3 +339,6 @@ if (mysteries.length) {
 
 > [!note]- Private character knowledge / reconstruction context
 > [[A Voice in the Void]] (80.5): Arthur hears Graves worry about his boys and insist on seeing his son. Graves later apologizes to Arthur for forcibly separating him from Damien and Soren. The exact timing and relationship details remain unestablished; this does not establish a new public attitude or parentage.
+
+> [!warning]- Private family and procedure evidence (The Unforgetting)
+> Emily reports that Damien’s earlier Omnomicon inquiry names two deceased wives: [[Sanica Priest]], who reportedly died without children, and [[Evangeline Tempest]], who reportedly had a son and daughter and died of an unknown disease. These are reported research findings, not general party knowledge. In Soren’s visions Graves comforts a stricken youth, argues with Zayn, pulls a lever during a soul-transfer procedure, receives an angry reaction from the mother, and later grieves after her departure. Exact identities, chronology and purpose remain unknown. See [[Graves Wives Shared Identity Theory]] and [[Trio Origin Theory]].

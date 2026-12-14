@@ -15,15 +15,15 @@ aliases:
 tags: []
 attitude: Friendly
 alignment: Neutral Evil
-statusAsOf: "[[The Scales Tip]]"
+statusAsOf: '[[Mother''s Wrath]]'
 player: Zach
 race: "[[Human]]"
-class:
+class: "[[Warlock]]"
 subclass:
-level: 16
+level: 17
 startingLevel: 9
 home:
-location: "[[Hallowed Bastion]]"
+location: '[[Hallowed Bastion]]'
 affiliations: []
 relations:
   - person: "[[Xerac]]"
@@ -73,7 +73,7 @@ party: Material Plane
 
 **Level history (OOC):** Starting level 9 (Session 4); historical level 13 at the earlier reconstruction checkpoint, based on shared party progression. Present in Session 21; disappeared by Session 23.
 
-Grayson Underwood entered the story as a **human warlock** carrying a staff and a deck of cards, with a small imp described near him. His original appearance should not be confused with his **later skeletal body**, documented by the Caldera expedition; the transformation's exact cause and timing remain incompletely reconstructed. His historical patron was [[Worlds/Astodan/People/Xerac|Xerac]], whose service Grayson says he has left. His metallic skeleton reforms around a personal life-force orb; he says he needs to consume magical beings to sustain himself. His original race remains Human (owner-confirmed); current class and subclass are unverified.
+Grayson Underwood entered the story as a **human warlock** carrying a staff and a deck of cards, with a small imp described near him. His original appearance should not be confused with his **later skeletal body**, documented by the Caldera expedition; the transformation's exact cause and timing remain incompletely reconstructed. His historical patron was [[Worlds/Astodan/People/Xerac|Xerac]], whose service Grayson says he has left. His metallic skeleton reforms around a personal life-force orb; he says he needs to consume magical beings to sustain himself. His original race remains Human (owner-confirmed); current Warlock class is supported by S87 table discussion. Current subclass, other class levels and patron remain unverified.
 
 ## Background & History
 
@@ -88,6 +88,8 @@ Grayson repeatedly takes **high-stakes gambles and experiments with questionable
 By [[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]] (Session 23), Grayson took [[Campaigns/Sands of Desolation/Other/Havoc's Sword|Hero's Bane]] during a witnessed exchange, then vanished into black smoke as [[Worlds/Astodan/People/Havoc|Havoc]] appeared. The companions subsequently spoke of Grayson as dead. **Historical status: Presumed Dead as of Session 23**, since the disappearance and presumed loss were witnessed but his final fate was not established.
 
 In the confrontation with [[Wasabi Meowgi]], Grayson swears by his orb that he seeks freedom rather than power. His consumption of the fallen undead and later attempted consumption of holy souls demonstrate tension between his survival and his companions’ moral boundaries. He alters Wasabi’s memory to redirect his anger toward Xerac.
+
+Describes Xerac as comparatively fair to undead servants (Grayson’s perspective, not independent confirmation).
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -346,6 +348,8 @@ if (mysteries.length) {
 - **[[Anyone and Everyone]] (Session 84):** Retrieves the transformed axe but cannot attune; seals the cleaner’s door with raw magic at a cost of **eight years of orb integrity**. Explains that his soul supplies personality and the orb handles much of his thinking. Describes past work on levels 3–4.
 - **[[The Scales Tip]] (Session 85):** Falls under a modified Danse Macabre command until the death crystal is destroyed. Attempts to consume freed souls and takes **62 radiant damage**; carries Diane and Weary through necrotic traps safely, collects an unidentified scroll and a vial of blood.
 
+- **[[Mother's Wrath]]** — Guides companions using knowledge of the two coliseums, underground beast storage, and former vendors, guards and spectators. Attempts to blend with the audience in S87; is paralyzed and protected by Qhira’s Resilient Sphere in S88. Advances to **level 17** with the Material Plane party.
+
 ## Additional Details
 
 ### Homebrew curse (player confirmed)
@@ -358,7 +362,7 @@ Grayson has a special curse that **reverses the rolled face on a die for 24 hour
 
 ### Inventory
 
-**Current build (OOC):** Human Warlock was his historical build. Owner confirms his race remains human and his current level is 16. His current class and subclass remain unverified; whether his class build changed is unknown. “Magic” may have been a table joke or transcription artifact; it is not a canonical alias.
+**Current build (OOC):** Human Warlock was his historical build. Owner confirms his race remains human; the Material Plane party advanced to level 17 in S88. S87 Part 3 TXT 567, 579–583 explicitly discusses his AC as a Warlock, metallic skeleton/light armor proficiency and a Warlock reaction spell; supports a current Warlock component alongside prior Devil’s Sight evidence. Other class levels, subclass and current patron remain unverified; this does not establish an exclusive single-class build. “Magic” may have been a table joke or transcription artifact; it is not a canonical alias. *Source: [[Dying for Pie]]; [[Batch 26 - Reconstruction Record]].*
 
 **Current physiology (S83–85):** personal life-force orb distinct from the assembled orb stolen by Skeletor; reassembly via revealed surges, necrotic immunity, radiant vulnerability, Devil’s Sight, removable skull containing Bag of Holding. Restoration of orb integrity and exact class mechanics remain unknown.
 

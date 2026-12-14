@@ -307,3 +307,6 @@ if (mysteries.length) {
 
 > [!warning]- Batch 22 player theory (OOC)
 > Mason strongly suspects Karnet is Skeletor following Emily’s attempted explanation and Wiley’s smile. This is not established identity. See [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Karnet Is Skeletor Theory|Karnet Is Skeletor Theory]].
+
+> [!warning]- Private evidence — [[The Unforgetting]]
+> Appears worn and unhappy during the procedure; no specific action or motive established. Reported vision from Soren’s perspective, not independently verified historical fact or party knowledge.

@@ -17,7 +17,7 @@ organizations: []
 places:
 - '[[Hallowed Bastion]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]]'
+lastSeen: '[[Mother''s Wrath]]'
 tags: []
 ---
 # [[The Necropolis Death Gems]]
@@ -37,6 +37,8 @@ tags: []
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]] (Session 85):** Arcana identifies embedded Death Gems and Danse Macabre circles. Grayson enters the first circle and is ordered to return to the arena; breaking the first gem ends the control and releases souls. The second gem releases further souls, which resist Grayson's consumption and burn him with radiant damage. Diane identifies their destination as Elysium. No fragments are known collected.
 - The source of the holy souls, how they are bound, the full scope of the apparatus and its connection to other Necropolis crystals or global spires are unknown. The much larger inaccessible purple crystals seen in [[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]] are a possible comparison only, not confirmed to be the same devices.
+
+- **[[Mother's Wrath]] (Session 88):** The arena priest gathers the souls of 50 ethereal skeletons to revive a fallen beast. The effect is not treated as a spell. This is another observed use of souls within the Necropolis; no connection to the Death Gems, the spires or Phoebe’s own gems is established.
 
 ## Discoveries
 

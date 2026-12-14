@@ -6,7 +6,7 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Unknown
-statusAsOf: '[[The Scales Tip]]'
+statusAsOf: '[[Mother''s Wrath]]'
 attitude: Indifferent
 location: '[[Hallowed Bastion]]'
 home: null
@@ -17,8 +17,7 @@ relations:
   type: Fellow watcher
   certainty: Observed
 aliases: []
-summary: Unidentified will-o’-wisp-like watcher in the Necropolis; expected the party’s
-  arrival.
+summary: 'Will-o’-wisp-like watcher who guides Qhira toward the Necropolis forge.'
 portrait: null
 tags: []
 ---
@@ -57,6 +56,8 @@ tags: []
 ## Description
 
 A medium-sized glowing orb resembling an unusually large will-o’-wisp. Repeatedly asks the party’s identities. Glows faint blue whenever Diane heals a creature; no evidence establishes that it actually regains HP. Communicates with [[Anyone]], understands Undercommon and describes its role as watching. Has triple-digit HP (exact value unknown). Origin, creature type, allegiance and full abilities unknown.
+
+Anyone reports a composite origin involving Xerac; whether every detail applies equally to Everyone is not independently established. Everyone guides the forge expedition and promises an explanation of regenerative material.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -290,6 +291,10 @@ if (mysteries.length) {
 
 - **[[Anyone and Everyone]] (Session 84):** Encounters the party, describes gelatinous cubes as cleaners and indicates their arrival was expected; travels beyond Organ Storage/Collection.
 - **[[The Scales Tip]] (Session 85):** Greets Phoebe and Veldrin beyond the bridge and indicates the stairs.
+
+- **[[Part of the Ship, Part of the Crew]]** — Leads the forge-bound group toward the pasture and explains the metal came from the forge.
+- **[[Dying for Pie]]** — Crosses the underground lake and reaches the forge; later alerts Qhira to the arena battle.
+- **[[Mother's Wrath]]** — Qhira asks for the promised explanation; discussion deferred.
 
 ## Additional Details
 

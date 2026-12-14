@@ -150,7 +150,7 @@ Legend: **A** = existing numbered phone recording, **B** = early unidentified-ba
 | 87 | [[Campaigns/Sands of Desolation/Session Journal/Daniel's Last Session]] | 09-04-2026 | A45, A46 | — | — | — | Audio candidate |
 | 88 | [[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]] | 09-11-2026 | A47 | — | — | — | Audio candidate |
 | 89 | [[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]] | 09-18-2026 | A48, A49 | — | — | — | Audio candidate |
-| 90 | [[Campaigns/Sands of Desolation/Session Journal/Session 90]] | 09-25-2026 | A50 | — | — | — | Audio candidate |
+| 90 | [[Campaigns/Sands of Desolation/Session Journal/Part of the Ship, Part of the Crew|Session 90]] | 09-25-2026 | A50 | — | — | — | Audio candidate |
 
 ## Investigation priorities
 
@@ -191,9 +191,9 @@ The June 12 and June 25, 2026 sessions were recovered from contemporaneous playe
 | 83 | 87 | 09-04-2026 | [[Campaigns/Sands of Desolation/Session Journal/Daniel's Last Session|Daniel's Last Session]] | A45–46 |
 | 84 | 88 | 09-11-2026 | [[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]] | A47 |
 | 85 | 89 | 09-18-2026 | [[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]] | A48–49 |
-| 86 | 90 | 09-25-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 90|Session 90]] | A50 |
+| 86 | 90 | 09-25-2026 | [[Campaigns/Sands of Desolation/Session Journal/Part of the Ship, Part of the Crew|Part of the Ship, Part of the Crew]] | A50 |
 | 87 | 91 | 11-14-2026 | [[Campaigns/Sands of Desolation/Session Journal/Dying for Pie|Dying for Pie]] | Later backlog |
-| 88 | 92 | 11-20-2026 | [[Campaigns/Sands of Desolation/Session Journal/Session 92|Session 92]] | Original archive endpoint (legacy 92) |
+| 88 | 92 | 11-20-2026 | [[Campaigns/Sands of Desolation/Session Journal/Mother's Wrath|Mother's Wrath]] | Original archive endpoint (legacy 92) |
 | 89 | 93 | 12-04-2026 | [[Campaigns/Sands of Desolation/Session Journal/Krack a Lackin|Krack a Lackin]] | Later backlog |
 | 90 | 94 | 12-11-2026 | [[Campaigns/Sands of Desolation/Session Journal/Experimental Gloryholes|Experimental Gloryholes]] | December 11 live journal and transcript; pending reconstruction |
 

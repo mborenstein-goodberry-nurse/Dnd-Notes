@@ -55,6 +55,8 @@ tags: []
 
 Defeated in the Grand Pyramid during an earlier campaign. His army was banished and he became part of his lair; the adventurers escaped as the pyramid collapsed. Death was not conclusively established. Current whereabouts and nature unknown.
 
+Qhira describes his earlier capabilities as approaching reality manipulation; this is her recollection, not a verified rules description.
+
 ## Relationships & Affiliations
 ```dataviewjs
 const current = dv.current();
@@ -286,6 +288,8 @@ if (mysteries.length) {
 ## Campaign History & Knowledge
 
 - **[[The Scales Tip]] (Session 85):** Qhira recognizes his magical signature with History 26. Presence of his magic is not proof that he is alive or physically present.
+
+- **[[Part of the Ship, Part of the Crew]]** — Qhira recalls the collapsing pyramid and reality-altering magic after a natural 20 History check. Its connection to regenerative stone remains unresolved.
 
 ## Additional Details
 

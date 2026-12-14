@@ -18,7 +18,7 @@ places:
 - '[[Worlds/Astodan/Places/Helm|Helm]]'
 - '[[New Phyrexia]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/A Voice in the Void|A Voice in the Void]]'
+lastSeen: '[[The Unforgetting]]'
 tags: []
 ---
 
@@ -46,6 +46,9 @@ tags: []
 > [!note]- Private character discovery — Session 80.5
 > - **[[Campaigns/Sands of Desolation/Session Journal/A Voice in the Void|A Voice in the Void]]:** Arthur hears Graves ask whether his boys will be all right and insist on seeing his son. Emily also reports that Graves apologizes directly to Arthur for forcibly separating him from Damien and Soren. These provide new evidence of concern and regret, but do not identify the son or establish the nature of the relationship between Graves and all three. Not shared party knowledge.
 
+
+> [!note]- Private character evidence — Session 86.5 (not shared party knowledge)
+> - **[[The Unforgetting]]:** Soren recognizes the woman in his visions as his mother and a young girl as his sister. Graves is present as a father figure. A coin bears the name Xander in Druidic; the bearer’s original identity is not confirmed. Emily’s separately reported Omnomicon inquiry describes a son and daughter of Evangeline Tempest. None establishes which soul Graves meant by his son. See [[The Identity of Soren’s Mother]] and [[Trio Origin Theory]].
 
 ## Discoveries
 

@@ -10,10 +10,10 @@ aliases:
 - Lunatir
 - Lunatari
 tags: []
-summary: Goddess of magic and illusions who acts as Weary’s patron; warned him of a coming crossroads and potential dragon attack.
+summary: 'Goddess of magic and illusions; chooses Weary as champion and privately grants him an opal pendant.'
 campaigns:
 - Sands of Desolation
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]]'
+statusAsOf: '[[Part of the Ship, Part of the Crew]]'
 location: null
 home: null
 origin: null
@@ -61,6 +61,9 @@ portrait: null
 
 
 **Lunitari** (spelled **L-U-N-I-T-A-R-I aloud by the DM** in Session 6) identified herself as a goddess associated with magic, illusions, knowledge, and trickery. She first appeared to [[Weary]] through a personalized vision, presenting herself as an older Diane before revealing a tall woman in red robes with gold-orange trim. Weary disliked her using Diane's face. A neutral wild-magic surge gave Weary the **influence of a neutral patron**, not proof of a long-standing worship relationship.
+
+> [!note]- Private knowledge (Weary)
+> Calls Weary her champion, tasked with bringing order to chaos and allowing chaos to burn itself into something greater. Her exact divine mechanics remain unverified.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -301,6 +304,8 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]] (Session 32):** Reprimanded Weary for neglecting devotion, granted a second chance, instructed him to cultivate magic and demonstrate his best spell at their next meeting.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Warns Weary of a crossroads and potential dragon attack, suggesting Joseph Caldwell’s presence may alter the outcome. No guarantee or exact instruction beyond this is established.
+
+- **[[Part of the Ship, Part of the Crew]]** — Privately reprimands Weary after his collapse, requests greater devotion and use of Wild Magic, and grants [[Lunitari's Opal Pendant]]. No specific mission is assigned.
 
 ## Additional Details
 

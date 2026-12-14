@@ -313,3 +313,6 @@ if (mysteries.length) {
 
 > [!warning]- ✧ Batch 19 retrospective lore
 > Mason reports Godric disappeared after the Equalizer War. Exact timing, fate and whereabouts are unknown. This does not imply death, contradict Wynn’s patron testimony, or establish when the adventurers learned the disappearance. The Session 63 journal’s ambiguous Griffin Empire reference likely concerns Godric but is not independently attributable in A24.
+
+> [!warning]- Private evidence — [[The Unforgetting]]
+> Kneels in prayer during the procedure; object and purpose of prayer unknown. Reported vision from Soren’s perspective, not independently verified historical fact or party knowledge.

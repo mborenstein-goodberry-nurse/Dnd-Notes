@@ -8,10 +8,10 @@ player: Mason
 race: '[[Tiefling]]'
 class: '[[Sorcerer]]'
 subclass: '[[Wild Magic - Revised]]'
-level: 16
+level: 17
 startingLevel: 9
 status: Active
-statusAsOf: '[[The Scales Tip]]'
+statusAsOf: '[[Mother''s Wrath]]'
 home: '[[Tangambalanga]]'
 location: '[[Hallowed Bastion]]'
 affiliations: []
@@ -130,6 +130,9 @@ Before meeting Diane, Weary enjoyed travel but feared taking responsibility. His
 His experience with [[Havoc]] made him reconsider how he lived. Marrying Diane marked a commitment to mutual protection, not the resolution of all his fears or family troubles.
 
 The changes to the [[Griffin Empire]], where he grew up, trouble him. He seeks an audience with its queen and uses his magic to expose concealed markings and illusions.
+
+> [!note]- Private obligation to Lunitari (S86)
+> Demonstrate greater devotion, resume long-rest Religion checks, make greater use of Wild Magic, make her proud and stop dying. No specific mission assigned. See [[Part of the Ship, Part of the Crew]].
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -486,6 +489,8 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 - **[[Anyone and Everyone]] (Session 84):** Permanent Strength/Constitution swap leaves **STR 14, CON 10, max HP 103** at the level-16 checkpoint (32 HP lost). Uses Astral Shard with subtle Prestidigitation; no surge from the cantrip.
 - **[[The Scales Tip]] (Session 85):** Crosses the trapped bridge inside Grayson’s Bag of Holding; investigates the shrine cauldron. The temporary rhyming/singing and underwater breathing effects are both confirmed ended after the long rest (A49 TXT 163).
 
+- **[[Mother's Wrath]]** — In S86, Ol’ Betsy assimilates him and uses his magic; Phoebe disperses the shadow and he collapses unconscious (not a death). Receives [[Lunitari's Opal Pendant]] in a private audience. In S88, overloads it, falls 100 feet for 39 damage and suffers a mobile antimagic field and mimicked-speech restriction until a long rest. See the item for storage history. Advances to **level 17** with the Material Plane party.
+
 ## Additional Details
 
 [[Aceso Aid]] — Weary and Diane's shared caravan, drawn in and described by the original character notes (p. 9). The player tentatively dates receiving it to after their marriage.
@@ -518,3 +523,5 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 **Session 79 inventory:** Potion of Polychromide consumed (divided between the two brothers by DM adjudication). Permanent Strength/Intelligence swap; numerical values pending original sheet verification.
 
 **Lasting surge (S84):** Strength 10 → 14; Constitution 14 → 10. **32 maximum HP lost** at level 16. Confirmed permanent; distinct from earlier soul-scar losses and the temporary S83 underwater breathing. *Source: A47 and Mason’s clarification; [[Batch 25 - Reconstruction Record]].*
+
+- [[Lunitari's Opal Pendant]] — obtained S86; one bad surge (8) stored and unrevealed at S88 end. Speech restriction and mobile 10-foot antimagic field (up to fifth-level magic) remain until a long rest. The released Delayed Blast Fireball is believed suppressed by the field; interaction uncertain. Do not consult unrevealed outcomes.

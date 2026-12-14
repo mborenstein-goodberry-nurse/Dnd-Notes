@@ -15,7 +15,7 @@ organizations:
 places:
 - '[[Isabel''s Castle]]'
 firstSeen: '[[Hit the Ground Running]]'
-lastSeen: '[[What Goes Up, Must Come Down]]'
+lastSeen: '[[The Unforgetting]]'
 tags: []
 ---
 # [[Jimminey's Infernal Contract]]
@@ -37,6 +37,9 @@ tags: []
 
 - **[[Corrupted Castle Calamity]] (Session 69):** Absolute Damnation progressively petrifies Jimminey. Death during the process would send his soul to the Hells as a merregon; survival yields a different infernal transformation.
 - **[[What Goes Up, Must Come Down]] (Session 70):** He accepts the transformation, becomes an Ice Devil with an ice spear, and seeks to protect Biara. After Biara falls he is banished from the Material Plane; destination and means of release are unverified. See [[Absolute Damnation]]. Jimminey is Retired, not confirmed dead. Keep Partially Answered for exact terms, reversibility and enforcement; no recovery quest has been adopted.
+
+> [!note]- Private character evidence — Session 86.5 (not shared party knowledge)
+> - **[[The Unforgetting]]:** Soren encounters an ice devil in Hell, identified out of character by Mason as Jimminey. This supports his continued infernal existence after banishment but does not establish the contract’s exact terms, enforcement or reversibility. Soren’s recognition of the devil and the traveling parties’ knowledge are not established. Jimminey remains Retired.
 
 ## Discoveries
 

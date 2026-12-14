@@ -3,9 +3,8 @@ type: Mystery
 date: 12-14-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Unresolved
-summary: What is the function of Xerac's shrine, boiling blood and shifting scales, and does the library’s activated
-  abjuration relate to them?
+status: 'Partially Answered'
+summary: 'The library books affect Xerac’s shrine scales; what exactly do the scales measure, what happens at full imbalance, and how do the blood and abjuration relate?'
 people:
 - '[[Xerac]]'
 - '[[Diane]]'
@@ -16,7 +15,7 @@ organizations: []
 places:
 - '[[Hallowed Bastion]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]]'
+lastSeen: '[[Part of the Ship, Part of the Crew]]'
 tags: []
 ---
 # [[Xerac's Shifting Scales]]
@@ -39,6 +38,8 @@ tags: []
 
 > [!note]- OOC — Player theory
 > Mason suspects that the statue's scales detect missing books. The removal of library materials and the apparent activation of the shelving's abjuration are possible evidence for this interpretation, but the detection mechanism, whether it responds to books or other materials, and the relationship to the blood and other shrine features remain unconfirmed.
+
+- **[[Part of the Ship, Part of the Crew]] (Session 86):** Hisirdoux observes that removing a book alters the balance; holding it above the cauldron causes the scales to waver, and returning it prompts apparent reassessment. Magical energies of the books appear tied to the statue. Anyone and Everyone describe the blood as nourishment. The exact trigger, threshold, consequences and blood’s role are unknown.
 
 ## Discoveries
 

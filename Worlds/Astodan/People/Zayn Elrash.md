@@ -318,3 +318,6 @@ if (mysteries.length) {
 
 > [!note]- Private character knowledge / reconstruction context
 > [[A Voice in the Void]] (80.5): Zayn addresses Arthur as his former savior and promises to restore him. He describes the recall mechanism, Damien and Soren’s condition, and Sylas’s past intervention, then instructs Quoth to find Arthur’s parents. This is private to Arthur. Zayn’s alive status and location in this scene are not promoted to general party knowledge; his profile retains the earlier public-facing metadata. The previous-campaign antagonist history remains in its existing OOC callout.
+
+> [!warning]- Private evidence — [[The Unforgetting]]
+> Appears to dissuade Graves, then gestures for him to pull the lever. No dialogue is audible. Reported vision from Soren’s perspective, not independently verified historical fact or party knowledge.
