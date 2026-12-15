@@ -1,0 +1,119 @@
+# Master Review Register
+
+> [!warning] Restricted review workspace
+> Contains audit references and potentially private player/DM evidence. Keep under the excluded Reconstruction folder; do not export to players.
+
+Stage 1 intake register. Stable IDs are for review tracking, not new canon or a count of outstanding questions. One historical row can contain multiple topics. Preserve historical clocks/dispositions; first supplemental pass will reconcile against later evidence, second pass after substantive review will revisit remaining gaps. No new outreach or status changes at intake.
+
+## Review commitments and known discrepancies
+
+| ID | Commitment / issue | Baseline disposition | Review action / gate |
+| --- | --- | --- | --- |
+| C01 | Freeze cutoff at S90 (legacy 94), Dec 11 | Approved plan; baseline confirmed | Keep later gameplay out; later evidence about historical events allowed |
+| C02 | Baseline Git commit hash | Not available in export | Owner records local SOD-Migration commit; preserve ZIP SHA-256 |
+| C03 | Protect Production / SOD-Migration separation | Approved plan | Do not merge historical work into live campaign until reviewed |
+| C04 | S39 and S41 missing journals | Documented gaps; Batch 12 roadmap | Keep placeholders; search existing evidence before considering outreach |
+| C05 | Batch 03 standalone record absent | Documented in Batch 22 consolidation | Retain original provenance; no fabricate record |
+| C06 | Latest supplemental evidence | Emily Dec 14 TXT/SRT present; text/DM/player replies may be separate | One consolidated supplemental patch after direct source reconciliation; do not assume other replies archived |
+| C07 | Deferred Evidence workflow transition | 36 retrospective resolutions; no forced closures | Retire Await Evidence only at approved review transition, preserve ledger |
+| C08 | Knowledge boundaries | Historical journal perspective and restricted OOC evidence | Later knowledge supersedes earlier errors in current-state profiles; no backdating character knowledge |
+| C09 | Quest v3 redesign and system changes | Deferred | No new features or schema overhaul in this review |
+| C10 | No hidden surge/creature-stat lookup | Existing approved constraint | Use only already revealed mechanics and approved evidence |
+| C11 | Legacy vs canonical session labels | Crosswalk present | Preserve original filenames and distinguish both numbering systems |
+| C12 | Structural candidates | See Baseline Technical Findings | Routine unambiguous corrections only; defer substantive issues to approval |
+| C13 | Prior commitments / questions in batch history | See Historical Question and Commitment Index | Reconcile original statements before closing or asking again |
+| C14 | Final QA / import / branch | Local Obsidian and Git unverified | Require owner-side validation and approved final export |
+
+## Current inherited Deferred Evidence carryover (B27)
+
+Exact baseline dispositions retained, including resolved and optional entries. The final column refers to physical lines in the baseline ledger.
+
+| ID | Origin / question | Count / disposition | Evidence and decision | Source line |
+| --- | --- | --- | --- | --- |
+| D001 | B13 Lunitari purpose / reasons | Prior partial; unchanged | S90 TXT 181–205 demonstrates pendant use and a beneficial surge, not why Lunitari originally chose or warned Weary. | 536 |
+| D002 | B16 axes / B17–18 Veldrin deity and domain | Prior resolutions / optional | No duplicate count. | 537 |
+| D003 | B17 A16 Fox soul-separation addressee | Owner extension unchanged | No relevant Shadowfell conclusion or addressee; Drax/Thrax comparison and trio's imprisonment are distinct. | 538 |
+| D004 | B18 Goose subclass/acceptance; cursed skull custody | 1/2 each unchanged | No relevant evidence. | 539 |
+| D005 | B18 concealed surges, extra resurrection consequence, BearCrest | Prior Low Priority / concealed | No new disclosure; no lookup. | 540 |
+| D006 | B19 Caspian gaps; Shadowfell time | Prior Low Priority / qualified | No relevant evidence; no River outreach. | 541 |
+| D007 | B19 Beaconer Plant, Ozzy orb, whistle/five scrolls | 1/2 each unchanged | No identifiable item-specific evidence. | 542 |
+| D008 | B19 Thornwick pact/efreeti; Raven Queen marks | Prior optional / Campaign Mystery | No new terms or marks. | 543 |
+| D009 | B20 shadow weapons, infernal contract, Capitolium | 0/2; 1/2; 0/2 unchanged | No relevant follow-up. | 544 |
+| D010 | B21 duplicate Weary essence, Broken-Heart Locket, Garth promotion | 0/2 unchanged | No identified evidence; pendant is distinct. | 545 |
+| D011 | B21 queen's sources | 1/2 unchanged | No intelligence-source discussion. | 546 |
+| D012 | B21 Veldrin bow | Prior 2/2; partial, optional Dalton | Bow use does not establish item name or full teleport rules. No repeat outreach. | 547 |
+| D013 | B22 Necroegg, Light Bomb custody, genie challenge | 1/2 each unchanged | No relevant Shadowfell evidence; prior inventory resolution retained. | 548 |
+| D014 | B22 demilich phylactery | Prior optional Ask Now | No relevant evidence; no repeat request. | 549 |
+| D015 | B23 Damien / Phantom Blades | Prior 2/2, optional | Damien's message concerns imprisonment, not guild membership; no new confirmation. | 550 |
+| D016 | B23 Frell/Krell, Slick, Jonks transformation | 0/2 unchanged | No identified follow-up. | 551 |
+| D017 | B23 Qhira race/Gunblade details | Race 1/2; subclass prior 2/2, optional Ask Now | S93 155–157, 371–377 supports material research and intended crafting, not race or complete subclass. Await existing Ben outreach. | 552 |
+| D018 | B23 Weary STR/INT swap values | 0/2 unchanged | New Dexterity increase is a separate effect. | 553 |
+| D019 | B23 horse levels/arcane ram | 1/2 unchanged | No companion-specific follow-up; Leshy and Boofie are distinct. | 554 |
+| D020 | B23 Potion of Polychromide | 0/2 unchanged | No identified rules. | 555 |
+| D021 | B24 Grayson current build | Prior narrow Warlock resolution; full build optional | S94 Eldritch Blast and rod discussion corroborate Warlock use; no subclass/patron or full multiclass inference. Zach's 3 charges / +1d10 necrotic firearm clarification is same-batch, not an additional retrospective count. | 556 |
+| D022 | B24 Veldrin child | Journal/profile question unchanged | No new identity or fate. | 557 |
+| D023 | B24 Wasabi unrevealed surge 69 / other hidden surges | Unrevealed; no forced lookup | No new disclosure. | 558 |
+| D024 | B25 transformed axe properties/name/attunement | 1/2 unchanged | No new relevant axe evidence. | 559 |
+| D025 | B25 Phoebe charm expiry | 0/2 unchanged | Amulet transfer does not establish original charm expiration. | 560 |
+| D026 | Earlier Soren patron, Graves's son and apparatus | Campaign mysteries / private evidence | Damien reports all three imprisoned in the Pirate Kingdom; no patron or apparatus identification. Keep chronology and private knowledge restrictions. | 561 |
+| D027 | B26 Veldrin's contaminated pie | 1/2; partial | S93 TXT 125–141: elixir generally takes effect on death; precautions taken, but no definitive cure or consequence. Dalton question already sent/planned; no duplicate outreach. | 562 |
+| D028 | B26 caged presence | No identified relevant opportunity; 0/2 unchanged | No confirmed identification or follow-up. Do not conflate the laboratory experiment with this presence. | 563 |
+| D029 | B26 voluntary pendant release / redirection | Narrow resolution | S94 TXT 181, 203–205 and owner confirm negative stored surge voluntarily expended as raw energy with Counterspell; crystal destroyed and pendant emptied. Alternative negative effect on counterspelled target offered. Positive/neutral effects and transfer of ownership untested; do not count separate answers for those. | 564 |
+| D030 | B26 Everyone's promised regenerative-material explanation | Narrow knowledge resolution; broader mystery partial | S93 TXT 59–61, 155–157: the party pursues the question and learns from examination of the brick that undead regenerative rebirth extends only to material of matching type/origin. Do not attribute the explanation to Everyone personally or declare the promise fully discharged. Complete ritual and weapon application unknown. | 565 |
+| D031 | B26 speech restriction / mobile antimagic expiry | Already answered in B26; corroborated | S93 TXT 483–489 explicitly confirms both end with long rest. Already owner-confirmed in B26, no additional retrospective increment. | 566 |
+| D032 | Dec 3 Drax / Thrax | Membership reaffirmed; theory advanced | Exact sanitized source identifies Thrax tentatively and corroborates similar soul splitting. Owner explicitly confirms Thrax; existing ledger had already marked historical membership confirmed. No duplicate count; exact procedure, original person and reveal boundary unknown. | 567 |
+
+## B27 new question and evidence dispositions
+
+- **D033** — Ledger line 571: Await Evidence (0/2, next relevant opportunity): reptilian transformation duration/any actual mechanical effect; further uses of positive/neutral stored surges and ownership transfer (unresolved portions of older question remain distinct); Veldrin's party-directed telepathy source (separate from Boofie); Grayson's revoked authorization if disclosed in play; consequences of Diane's Sending and the impending sacred statue encounter. No forced disclosure or lookups. Maintain the usual evidence clocks until the separate campaign review.
+- **D034** — Ledger line 572: Ask Now / nonblocking pending responses: Ben — module completion, tool names/mechanics, alloy recipient; Dalton — belt custody, telepathy source, elixir consequences; Emily — Leshy recovery, amulet name and revealed deity name. Owner intends to send these; Zach already answered firearm question; owner settled Thrax membership. B26 Ben/Wiley/Emily outreach previously reported sent; no repeated questions. No new mandatory outreach. Do not ask about hidden story mechanics.
+- **D035** — Ledger line 573: Campaign Mysteries: approved B27 status advances and new mysteries retained. In particular, Everyone's observation of Diane's healing and the purpose of any accumulated total remain open. Owner reports Wiley has been counting HP healed by Diane while Everyone observes. S94 TXT 401–403 corroborates a specific corrected 74 HP total, explicitly requested by the DM; table discussion associates this with earlier healing mechanics, not proof of HP transfer or what the total is used for. Add this only as collapsed OOC evidence to the existing Watchers mystery and Everyone profile. Do not calculate an unsupported cumulative total, assert a causal mechanism or change the mystery status.
+- **D036** — Ledger line 574: Low Priority: incidental item custody/amounts if not answered, minor combat attributions and exact unknown reagent names. Existing optional outreach remains available; no new standalone notes.
+- **D037** — Ledger line 575: Dated evidence: December 3 Drax/Thrax source integrated in approved restricted theory and collapsed mystery evidence. September trio account already integrated in B26; other unreviewed hints collections retain their prior dispositions. No reclassification or wholesale source reconciliation in this batch.
+
+## Supplemental source queue
+
+Inventory entries are source pointers, not assertions that the evidence is unreviewed. Stage 2 determines previously integrated versus new, reconciles exact statements and knowledge boundaries, then proposes one patch. Paired TXT/SRT count as one source event; duplicate copies are not independent evidence.
+
+| Source path | Intake disposition |
+| --- | --- |
+| `Reconstruction/Sands of Desolation/Sources/Batch 10 Clarification Sessions/2026-11-27 22-35-03 (transcribed on 27-Nov-2026 23-19-11).srt` | Check prior integration and provenance; no assumed new answer |
+| `Reconstruction/Sands of Desolation/Sources/Batch 10 Clarification Sessions/2026-11-27 22-35-03 (transcribed on 27-Nov-2026 23-19-11).txt` | Check prior integration and provenance; no assumed new answer |
+| `Reconstruction/Sands of Desolation/Sources/Batch 10 Clarification Sessions/2026-11-27 23-05-18 (transcribed on 27-Nov-2026 23-39-48).srt` | Check prior integration and provenance; no assumed new answer |
+| `Reconstruction/Sands of Desolation/Sources/Batch 10 Clarification Sessions/2026-11-27 23-05-18 (transcribed on 27-Nov-2026 23-39-48).txt` | Check prior integration and provenance; no assumed new answer |
+| `Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/12-4-26 Champaign Clarifications (transcribed on 04-Dec-2026 23-16-32).srt` | Check prior integration and provenance; no assumed new answer |
+| `Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/12-4-26 Champaign Clarifications (transcribed on 04-Dec-2026 23-16-32).txt` | Check prior integration and provenance; no assumed new answer |
+| `Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-11-27 22-35-03 (transcribed on 27-Nov-2026 23-19-11).srt` | Check prior integration and provenance; no assumed new answer |
+| `Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-11-27 22-35-03 (transcribed on 27-Nov-2026 23-19-11).txt` | Check prior integration and provenance; no assumed new answer |
+| `Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-11-27 23-05-18 (transcribed on 27-Nov-2026 23-39-48).srt` | Check prior integration and provenance; no assumed new answer |
+| `Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-11-27 23-05-18 (transcribed on 27-Nov-2026 23-39-48).txt` | Check prior integration and provenance; no assumed new answer |
+| `Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-01 Arcana Unleashed Clarification.txt` | Check prior integration and provenance; no assumed new answer |
+| `Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications.md` | Check prior integration and provenance; no assumed new answer |
+| `Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-07 Batch 14 Supplemental Clarifications.md` | Check prior integration and provenance; no assumed new answer |
+| `Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-08 Batch 15 Supplemental Clarifications.md` | Check prior integration and provenance; no assumed new answer |
+| `Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-10 Batch 19 Waffles Supplemental Clarification.md` | Check prior integration and provenance; no assumed new answer |
+| `Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-10 Batch 20 Session 66 Player Clarification.md` | Check prior integration and provenance; no assumed new answer |
+| `Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-10 Batch 20 Session 67 Player Clarification.md` | Check prior integration and provenance; no assumed new answer |
+| `Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-10 Batch 20 Waffles Pre-Session 66 DM Clarification.md` | Check prior integration and provenance; no assumed new answer |
+| `Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-10 Batch 21 Supplemental Clarifications.md` | Check prior integration and provenance; no assumed new answer |
+| `Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-11 Batch 21 Dalton Supplemental Clarifications.md` | Check prior integration and provenance; no assumed new answer |
+| `Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/Deferred Evidence/2026-12-03 Drax and Thrax - Soul Split.txt` | Check prior integration and provenance; no assumed new answer |
+| `Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/Emily's Discord Hints 2024.txt` | Check prior integration and provenance; no assumed new answer |
+| `Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/Emily's Hints 2026 Q2.txt` | Check prior integration and provenance; no assumed new answer |
+| `Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/Emily's Hints 2026 Q3.md` | Check prior integration and provenance; no assumed new answer |
+| `Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/Emily's Trio Flashback 2026 Sep to Nov.txt` | Check prior integration and provenance; no assumed new answer |
+| `Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/Emily's VM 5.12.2026 (transcribed on 03-Dec-2026 18-12-43).srt` | Check prior integration and provenance; no assumed new answer |
+| `Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/Emily's VM 5.12.2026 (transcribed on 03-Dec-2026 18-12-43).txt` | Check prior integration and provenance; no assumed new answer |
+| `Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/Emily’s Answers 12.14.2026 (transcribed on 14-Dec-2026 17-05-19).srt` | New December 14 voice evidence; reconcile exact wording and other replies |
+| `Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/Emily’s Answers 12.14.2026 (transcribed on 14-Dec-2026 17-05-19).txt` | New December 14 voice evidence; reconcile exact wording and other replies |
+| `Reconstruction/Sands of Desolation/Sources/DM Clarifications/2026-11-27 22-35-03 (transcribed on 27-Nov-2026 23-19-11).srt` | Check prior integration and provenance; no assumed new answer |
+| `Reconstruction/Sands of Desolation/Sources/DM Clarifications/2026-11-27 22-35-03 (transcribed on 27-Nov-2026 23-19-11).txt` | Check prior integration and provenance; no assumed new answer |
+| `Reconstruction/Sands of Desolation/Sources/DM Clarifications/2026-11-27 23-05-18 (transcribed on 27-Nov-2026 23-39-48).srt` | Check prior integration and provenance; no assumed new answer |
+| `Reconstruction/Sands of Desolation/Sources/DM Clarifications/2026-11-27 23-05-18 (transcribed on 27-Nov-2026 23-39-48).txt` | Check prior integration and provenance; no assumed new answer |
+
+## Stage 1 status
+
+- Existing 36-count factual register unchanged.
+- No question answered, mystery closed, or evidence clock advanced by this intake.
+- Existing Ben, Dalton, Emily and earlier outreach preserved; actual delivery/reply status must be verified from supplied evidence or owner.
+- All raw source content preserved in baseline; private evidence stays restricted.
