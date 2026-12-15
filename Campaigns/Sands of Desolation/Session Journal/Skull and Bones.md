@@ -6,7 +6,7 @@ campaign: Sands of Desolation
 world: Astodan
 fc-calendar: Sands of Desolation
 fc-category: Sessions
-summary: The Shadowfell party defeats a demilich identified as an iteration of Xerac, recovers intelligence about the remaining spires and travels north. Damien acquires the Avoidance trait through Reap.
+summary: The Shadowfell party escapes a cave through tunnels into an ancient battlefield, defeats an iteration of Xerac, recovers intelligence about the spires and travels north. Damien acquires Avoidance through Reap.
 tags: []
 gameDate: Unknown (historical date not verified)
 party: Shadowfell
@@ -55,11 +55,14 @@ party: Shadowfell
 > >
 > > > [!todo|red no-title no-icon]
 > > > ### Conditions
-> > > - [[Jonks]]: two hands on one arm and ongoing fox-like transformation
+> > > - [[Jonks]]: two hands on one arm; fur, whiskers and fox-like limb reported in contemporaneous notes
 > > > - [[Waffles]]: mobility remains impaired
 > >
 >
 > > [!tip|session-scenes]- Detailed scene overview (expand)
+> > **The cave and battlefield**
+> > - The group escapes unusual grave-dirt terrain and vampiric mist, shelters in a cave and finds tunnels to an ancient battlefield (Emily’s contemporaneous account).
+> > ---
 > > **Intelligence from the skull**
 > > - A demilich discusses spire defenses and Skeletor; the surviving recording begins during the exchange.
 > > ---
@@ -78,7 +81,14 @@ party: Shadowfell
 ## Log
 
 > [!note]- Reconstruction context
-> The original journal states that Mason missed this session, but the recording includes Waffles' actions and a roll addressed to Mason. Mason recalls likely arriving late; his exact arrival time and attendance for the full session are not established. A37 starts mid-conversation and records the end of the session; A38 is predominantly out-of-character conversation, with a brief reference to travel through tunnels. Events before the excerpt cannot be reconstructed in detail.
+> The original journal states that Mason missed this session, but the recording includes Waffles' actions and a roll addressed to Mason. Mason recalls likely arriving late; his exact arrival time and attendance for the full session are not established. A37 starts mid-conversation and records the end of the session; A38 is predominantly out-of-character conversation, with a brief reference to travel through tunnels. Emily’s contemporaneous July 9 Discord notes recover a portion of the earlier events below; exact sequence and all attendees remain uncertain.
+
+### Grave dirt, the cave and the ancient battlefield
+
+From Emily’s contemporaneous account, the group leaves the burning forest and crater, encountering terrain with gradually formed spikes of grave dirt and a vampiric mist described as eating away at its life. The party shelters in a cave for a long rest but becomes blocked in. They find a way out through tunnels leading to an ancient battlefield. [[Jonks]] grows fur and whiskers, and his arm stump develops into a fox-like limb. [[Wynn]] attempts to resurrect a battlefield leader, but Jonks counters the spell; no successful resurrection is established.
+
+> [!note]- Reconstruction source and OOC boundary
+> Emily’s July 9, 2026 Discord notes record these events contemporaneously; the surviving A37 recording starts later, and A38 briefly refers to tunnel travel. The exact cause of the cave blockage and identity of the battlefield leader are not supplied. Emily speculates that this may be Skeletor’s former army and that the area mirrors the Wastes on the Material Plane; these are player hypotheses, not confirmed faction or geography. She reports having designed a banner; this is not proof of its in-world association. The subsequently recorded Cult of Bones banner identification remains controlling.
 
 ### Intelligence about the spires
 

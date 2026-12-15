@@ -380,7 +380,7 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 - **[[The Session of Surge]] (Session 15):** Helped keep [[Weary]] alive when a Wild Magic surge gave him gills and prevented him from breathing air. She cast [[Cure Wounds]] during the emergency in [[New Phyrexia]].
 
 - **[[A Deal Broken]] — First message in New Phyrexia:** As Diane and the party left [[Graves Hellborne|Graves]]’s meeting room, [[Pleasure]] approached to meet him and **Pleasure personally slipped a physical note into Diane’s pocket** (player-confirmed clarification). It referred to her home, [[Sun Home]], and suggested a future encounter. Diane alone could read its contents; it appeared blank to [[Noisy Owlbear]]. Pleasure is the known **deliverer**, but whether she authored the note remains unconfirmed.
-- **[[A Deal Broken]] — Second message at the Foo Fighter boundary:** Diane received a **direct, Sending-like warning** not to trespass as the storm failed to cross into Foo Fighter territory. The warning was distinct from the physical note; its sender and actual spell remain unknown in-character.
+- **[[A Deal Broken]] — Second message at the Foo Fighter boundary:** Diane received a **direct mental warning** not to trespass as the storm failed to cross into Foo Fighter territory. The warning was distinct from the physical note; its sender and actual spell remain unknown in-character.
 - **[[Session of Nat 20s]]:** Traveled into Foo Fighter territory and encountered the aftermath of the Outskirts settlement massacre; the attacker’s identity was not established by the party.
 
 > [!warning]- ✧ Player-only lead about the boundary warning
@@ -502,3 +502,9 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 **S84–85 inventory:** Aura of Vitality scroll consumed. Acquires scrolls of [[Inflict Wounds]], [[Harm]], and [[Gentle Repose]]; fourth unidentified scroll given to Grayson. See [[Blessed Healer - Active Spell Healing]] for the campaign ruling.
 
 **S89 inventory:** Six healing potions from the Necropolis medical station; exact potency unspecified.
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Retrospective clarification: the warning at the Foo Fighter border was direct mental communication and **not** the spell Sending. It is distinct from Pleasure’s physical letter; sender and precise mechanism remain unknown.
+
+> [!warning]- Private supplemental evidence — Diane
+> Emily’s Discord response dated October 5, 2025 records Diane’s **Insight check of 20** regarding Rose’s remarks about sins and helping her friends. Diane believed Rose referred to losing her companions to slavery under Ingrail, but sensed an undertone that made her question whether Rose was digging into something deeper. This is Diane’s private impression, not proof Rose knew her earlier history. The source date is not necessarily the original encounter date.

@@ -310,3 +310,6 @@ if (mysteries.length) {
 
 > [!warning]- Private evidence — [[The Unforgetting]]
 > Appears worn and unhappy during the procedure; no specific action or motive established. Reported vision from Soren’s perspective, not independently verified historical fact or party knowledge.
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Emily’s May 13, 2026 description identifies Karnet as a tiefling, widely traveled and highly knowledgeable, and characterizes him as somewhat suspicious. This is retrospective player testimony, not evidence of allegiance or confirmation that Karnet is Skeletor. Her old group roster named Drax; Wiley’s later correction confirms Thrax.

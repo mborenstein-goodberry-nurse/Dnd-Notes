@@ -24,13 +24,13 @@ location: null
 affiliations: []
 relations:
 - person: '[[Damien Castellanos]]'
-  type: Formerly shared physical body (Arthur died Session 46)
+  type: Formerly shared physical body (Arthur extracted Session 46; believed dead at the time)
   certainty: Confirmed
 - person: '[[Soren]]'
-  type: Formerly shared physical body (Arthur died Session 46)
+  type: Formerly shared physical body (Arthur extracted Session 46; believed dead at the time)
   certainty: Confirmed
 - person: '[[Sprout]]'
-  type: Former warlock familiar (adopted by Soren after Arthur’s death)
+  type: Former warlock familiar (adopted by Soren after Arthur’s apparent death)
   certainty: Confirmed by player review (Session 34)
 - person: '[[Stan Callahan-Morgan]]'
   type: Adoptive father
@@ -84,7 +84,7 @@ sharedBody: '[[Shared Body]]'
 
 Arthur Morgan was a **changeling paladin who presented as human**, originally from [[Sparrow]]. He has deliberately presented a **disguised appearance** to others; in a private conversation with [[Thornwick]], he explained that people perceived as different had been mistreated. The appearance underneath that disguise has not been securely documented. Arthur and [[Damien Castellanos]] were distinct people sharing the same body, a secret first explicitly discussed with only selected companions. [[Soren]] is documented separately; do not assign a particular scene to him without evidence.
 
-**Historical individual status at Session 46: Dead.** Graves extracted Arthur from the [[Shared Body]]; Damien and Soren survived. **Current status: Missing (S89).** Damien reports Arthur alive and imprisoned with him and Soren in the Pirate Kingdom; precise location and independent confirmation remain unavailable. Helm was the earlier last party-known location. His confirmed ancestry and historical level are retained; independent awakened form and mechanics remain unverified.
+**Historical individual status at Session 46: believed Dead following extraction.** Graves extracted Arthur from the [[Shared Body]]; Damien and Soren survived. **Current status: Missing (S89).** Damien reports Arthur alive and imprisoned with him and Soren in the Pirate Kingdom; precise location and independent confirmation remain unavailable. Helm was the earlier last party-known location. His confirmed ancestry and historical level are retained; independent awakened form and mechanics remain unverified.
 
 ## Background & History
 
@@ -335,7 +335,7 @@ if (mysteries.length) {
 
 - **[[A Whole Thang]] (Session 34):** [[Sprout]], his carrot golem warlock familiar, is rediscovered by [[Noisy Owlbear|Owlbear]] in the cart.
 
-- **[[Perserverance]] (Session 46):** Arthur is extracted and dies. See [[Shared Body]] for the physical injuries and surviving occupants.
+- **[[Perserverance]] (Session 46):** Arthur is extracted and believed dead at the time. See [[Shared Body]] for the physical injuries and surviving occupants.
 
 - **[[Quicky Licky Thornwicky]] (Session 78):** Former body destroyed; presumed dead by the traveling party. See the private scene below.
 
@@ -369,7 +369,10 @@ Independent abilities not yet verified.
 Independent inventory not yet verified; see [[Shared Body]] for historical equipment.
 
 > [!note]- Private character knowledge / reconstruction context
-> Owner confirms the radiant octopus is Arthur; the mechanism and party certainty are unresolved. In [[A Voice in the Void]] (80.5), Arthur intermittently regains consciousness and sensory perception. Zayn says he was recalled to New Phyrexia and is essential to restoring Damien and Soren. Arthur gives false names for his parents; Quoth is tasked to locate them. Graves apologizes for the forced separation. The relation to the S78 awakening and S80 manifestation remains unknown. Party-facing Presumed Dead status remains unchanged.
+> Owner confirms the radiant octopus is Arthur; the mechanism and party certainty are unresolved. In [[A Voice in the Void]] (80.5), Arthur intermittently regains consciousness and sensory perception. Zayn says he was recalled to New Phyrexia and is essential to restoring Damien and Soren. Arthur gives false names for his parents; Quoth is tasked to locate them. Graves apologizes for the forced separation. The relation to the S78 awakening and S80 manifestation remains unknown. Party-facing status remained Presumed Dead at that checkpoint; S89 supersedes it with Missing.
 
 > [!warning]- Player theory — The Unforgetting
-> Emily suspects Arthur may be the original blue soul displaced during the procedure witnessed by Soren, possibly associated with the name Xander. She also suspects Arthur’s later body could be mechanical. Neither identity, soul color nor body composition is confirmed. See [[Trio Origin Theory]]; not party knowledge.
+> Emily’s earlier blue-soul/Xander hypothesis is superseded: she checked with Wiley and confirmed there was no blue soul in the procedure; Soren (red) and Damien (green) entered Xander’s body. Arthur’s origin remains unknown. The later private account establishes Arthur trapped within a war construct and unable to control it, not that he was originally a robot or has a separate permanent body. See [[Trio Origin Theory]] and [[Reconstruction/Sands of Desolation/Grand Campaign Review/Private Encounter - The Trio in the Pirate Kingdom|restricted private encounter]].
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Latest reported private circumstances: see [[Reconstruction/Sands of Desolation/Grand Campaign Review/Private Encounter - The Trio in the Pirate Kingdom|restricted private encounter]]. The trio share one patron, [[Intrix]], manifesting in three forms; the association is retrospective/restricted, not assumed party knowledge. As of S89 the exact Sending reports all three alive and imprisoned, and the approved status is Missing. The old shared body remains destroyed. Independent post-separation mechanics remain unknown.

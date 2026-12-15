@@ -194,3 +194,6 @@ if (!hasAssociations) {
 - [[Worlds/Astodan/People/Drax|Drax]]
 - [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]
 - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]]
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> The shared-person interpretation is strongly corroborated by the December 3/11 accounts; the transformation, chronology, original identity and corruption remain open. Compare the restricted Intrix/Iferit and trio cases without equating mechanisms. Cerax is a combined form, provisional spelling, not a separate soul. No status change.

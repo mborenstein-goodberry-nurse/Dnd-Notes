@@ -5,7 +5,7 @@ date: 04-30-2026
 world: Astodan
 status: Alive
 attitude: Hostile
-alignment: Unaligned
+alignment: Unknown
 aliases: []
 tags: []
 summary: Thrax, Founder of Mechanical Wonders and brother of Drax; retrospectively identified as part of the twin-headed
@@ -341,3 +341,6 @@ if (mysteries.length) {
 
 > [!warning]- Batch 22 player theory (OOC)
 > Zach’s statement that Thrax and Drax were one person at the time depicted received Wiley’s verbal assent; exact period and mechanism remain uncertain. See [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Drax and Thrax Shared Identity Theory|Drax and Thrax Shared Identity Theory]].
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> December 3 Emily corroborates a similar soul split and says she helped develop that story; December 11 Zach states the two were one person and Wiley replies “Yep.” Strong restricted evidence of earlier shared identity, not an exact timeline, original identity, split mechanism or confirmation of identical processes. Compare the separate Intrix/Iferit and trio cases. Thrax is the confirmed historical member of Arcana Unleashed; no additional membership for Drax. The September Soren vision identifies the figure as Drax, which is retained as reported, not definitively corrected. See [[Drax and Thrax Shared Identity Theory]].

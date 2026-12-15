@@ -68,7 +68,7 @@ tags: []
 
 Cinderfang is an enormous **red dragon** formerly served by [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]]. Jonks identified the abandoned volcanic lair as Cinderfang's and recalled the death of his wife, [[Worlds/Astodan/People/Ursula|Ursula]], whom the dragon crushed. Cinderfang admitted causing her death but claimed it was accidental; Jonks had no reason to trust his explanation.
 
-In [[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]], the dragon was found **embedded and restrained in an unnatural hill of flesh**, suffering prolonged demonic corruption. Jonks attacked him with a blast from a Wand of Fireballs. Cinderfang endured the attack and seemed to want release from his imprisonment. The party questioned him, then ultimately freed him; neither the method nor the terms of any agreement survive in the available recording.
+In [[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]], the dragon was found **embedded and restrained in an unnatural hill of flesh**, suffering prolonged demonic corruption. Jonks attacked him with a blast from a Wand of Fireballs. Cinderfang endured the attack and seemed to want release from his imprisonment. The party questioned him, then ultimately freed him; Wiley later confirms the party cut his bindings; the terms of their agreement remain unknown.
 
 Cinderfang announced an intention to **kill the Sovereign and burn the Caldera**. This is his stated goal, not confirmation that he became a dependable ally. The party next saw him enter the Caldera, but he had not returned by [[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]].
 
@@ -303,7 +303,7 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]]: **DM retrospective clarification:** the party cut Cinderfang's bindings and reached an agreement based on Jonks's prior relationship; its terms are unknown.** Jonks recognizes the old lair and the place Ursula died. The party finds Cinderfang bound in a flesh-covered hill. Jonks attacks; Cinderfang reveals his hatred of the Sovereign and the party frees him (method unclear).
+- **[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]]:** DM retrospective clarification: the party cut Cinderfang’s bindings and reached an agreement based on Jonks’s prior relationship; its terms are unknown. Jonks recognizes the old lair and the place Ursula died. The party finds Cinderfang bound in a flesh-covered hill. Jonks attacks; Cinderfang reveals his hatred of the Sovereign and the party frees him by cutting his bindings (retrospective DM clarification).
 - **[[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]]:** Later recap places Cinderfang entering the Caldera after being freed.
 - **[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]:** The group reports that he has not reappeared.
 
@@ -312,7 +312,7 @@ if (mysteries.length) {
 ## Additional Details
 
 > [!warning]- Source and naming uncertainty
-> The speech-to-text alternates between Cinderfang, Cinderfame and Cinderfane; **Cinderfang** follows the reviewed journals. Confirm the spelling with the DM if possible. His release is confirmed by the later recap, but the process is not recorded.
+> The speech-to-text alternates between Cinderfang, Cinderfame and Cinderfane; **Cinderfang** follows the reviewed journals. Confirm the spelling with the DM if possible. His release is confirmed by the later recap, but the recording does not record the precise process; Wiley later confirms the bindings were cut.
 
 
 > [!warning]- ✧ Out-of-Character Knowledge — later than Session 24

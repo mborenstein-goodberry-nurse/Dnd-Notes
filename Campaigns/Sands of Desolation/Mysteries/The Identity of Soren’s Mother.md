@@ -177,3 +177,6 @@ if (!hasAssociations) {
 - [[Graves Wives Shared Identity Theory]]
 - [[Graves’s Son]]
 - [[Trio Origin Theory]]
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> The latest private account identifies the arriving souls as Damien and Soren in Xander’s body. A sister assists Damien in the Pirate Kingdom, unnamed. No new identification of the mother, wives or identity of the original body’s family is established. See [[Reconstruction/Sands of Desolation/Grand Campaign Review/Private Encounter - The Trio in the Pirate Kingdom|restricted private encounter]].

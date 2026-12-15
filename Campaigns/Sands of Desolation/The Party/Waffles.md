@@ -367,3 +367,6 @@ if (mysteries.length) {
 **Artwork:** Dalton’s `Waffles Fight.jpg` depicts a Shadows Over Mourn encounter, probably against Chitines. The winged serpents depict Waffles’s Spirit Guardians. Asset is embedded in this profile; local rendering remains unverified.
 
 **Current build (OOC, owner-confirmed):** Level 17, Crown Paladin 13 / Hexblade Warlock 4. Two invocations: Armor of Shadows and Thirsting Blade. Under the custom campaign ruling, Thirsting Blade stacks with Extra Attack for **three attacks per Attack action with his pact weapon**, despite Warlock 4. Shadow Sword is likely the current pact weapon (formerly rapier). Snake Bite uses Dexterity for attack and damage. Proficient in Constitution (Resilient), Wisdom and Charisma saves; unexplained Strength proficiency removed by player. Aura of Courage is confirmed (standard Paladin 10 feature). No Greater Steed summoned yet. See [[Waffles - Character Reference]]. No separate Malison race note or additional Fox mechanics established.
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Mason confirms the adventurer Waffles formerly accompanied was Mason’s previous Shadows Over Mourn PC. Preserve the relationship without assigning a name, creating another PC record or assuming an exact sacrifice chronology beyond the supplied account.

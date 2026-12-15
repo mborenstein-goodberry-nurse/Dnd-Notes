@@ -19,7 +19,7 @@ tags: []
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Let us Battle!|Let us Battle!]] (Session 53):** [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] awakens with the Fairy Avenger in place of his previous axe. The DM confirms this is the third wish from [[Campaigns/Sands of Desolation/Other/Jonks's Efreeti Bottle|Jonks's Efreeti Bottle]]. He uses the new axe in the siege according to the original journal. Dalton identifies Thornwick's lost original axe as the [[Axe of the Dwarven Lords]] and confirms the Fairy Avenger is named **Thorn's Wick**. The original weapon's destination remains unknown; any intervening weapon is unverified.
+- **[[Campaigns/Sands of Desolation/Session Journal/Let us Battle!|Let us Battle!]] (Session 53):** [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] awakens with the Fairy Avenger in place of his previous axe. The DM confirms this is the third wish from [[Campaigns/Sands of Desolation/Other/Jonks's Efreeti Bottle|Jonks's Efreeti Bottle]]. He uses the new axe in the siege according to the original journal. Dalton identifies Thornwick's lost original axe as the [[Axe of the Dwarven Lords]] and confirms the Fairy Avenger is named **Thorn's Wick**. At S47 its destination was unknown. The original weapon reappeared at Grayson’s casino in S83, passed via Weary to Wasabi, and was transformed by Wasabi in S84; Grayson recovered the transformed form. These events concern the distinct [[Axe of the Dwarven Lords]], not Thorn’s Wick; any intervening weapon remains unverified.
 
 ## Player combat reference (OOC)
 

@@ -303,3 +303,6 @@ if (mysteries.length) {
 - **[[Krack a Lackin]] (Session 89):** Phoebe uses her amulet on the undead kraken, which fails a **DC 19 Wisdom save (15)**. The deity enters the transformed body at least temporarily and breaks out of the aquatic exhibit.
 
 ## Additional Details
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Emily confirms that the God of the Deep associated with Phoebe’s amulet is Cthulhu. His name was spoken in character but was not recognized by the party; the scene and individual recognition are not precisely anchored. Retain this historical identity note and its links; do not assume the party understands his nature, his rebuilding, his host or his future relationship to Phoebe. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-14 Supplemental Text Clarifications - Owner Relay|December 14 owner-relayed clarifications]].

@@ -301,3 +301,6 @@ if (mysteries.length) {
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > This is a form/identity reference, not an additional individual or separate soul. The original journal spells the name Serrax; automated transcript has Zarax. Wiley supplies Cerax provisionally on December 8, 2026, pending a check of his notes; earlier spellings are retained as search aliases only, not in-world aliases. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-08 Batch 15 Supplemental Clarifications|December 8 supplemental clarifications]].
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Strong retrospective corroboration of Drax and Thrax’s earlier shared identity does not establish that the earlier identity was Cerax, their exact separation, or their corruption. Retain the combined-form reference (not a third individual) and provisional spelling.

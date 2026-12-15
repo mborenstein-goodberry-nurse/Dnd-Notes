@@ -113,4 +113,7 @@ The historical session journal and original Google Docs subsequently record that
 > **Drax’s insignia:** Diane later recalled that the sigil was meant to help her find Drax again. Its exact function was not established in this session.
 >
 > **Identity caution:** The early PDF lists “Pleasure” and “Rose Lady” as potentially connected but asks if they are the same. Diane’s name “Rose” is the nickname known at the time. Her identification as Pleasure only comes later, in a private Session 11 conversation; preserve the Session 3 knowledge boundary. Do not use later current status fields on NPC notes to infer knowledge at Session 3. In particular, do not yet assign Xerac ownership or leadership of the Hallowed Bastion; that has not yet appeared in the notes. Note that Sevrath is a note taking error and that Xerac is the proper name to use. 
-> 
+>
+
+> [!warning]- Private supplemental evidence — Diane
+> Emily’s Discord response dated October 5, 2025 records Diane’s **Insight check of 20** regarding Rose’s remarks about sins and helping her friends. Diane believed Rose referred to losing her companions to slavery under Ingrail, but sensed an undertone that made her question whether Rose was digging into something deeper. This is Diane’s private impression, not proof Rose knew her earlier history. The source date is not necessarily the original encounter date.

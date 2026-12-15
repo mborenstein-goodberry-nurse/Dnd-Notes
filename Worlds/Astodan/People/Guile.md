@@ -304,7 +304,7 @@ if (mysteries.length) {
 
 No Guile encounter is documented in reconstructed Sands of Desolation Sessions 0-21. The player recalls meeting Guile in an earlier Astodan-series campaign; its precise date and circumstances have not been recovered.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Kona apparently receives communication; content unknown. Intrix is identified as the dream visitor and one of Guile’s associated arch-beings; exact subtype remains uncertain.
+- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Kona apparently receives communication; content unknown. Intrix is identified as the dream visitor and one of Guile’s associated arch-beings; exact subtype was not known from the Session 43 encounter.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci describes Guile as operating in the shadows and says his relative age is uncertain (A12, 01:34:55-01:35:15). This does not establish that he is the oldest, youngest, or leader.
 
@@ -325,8 +325,11 @@ No Guile encounter is documented in reconstructed Sands of Desolation Sessions 0
 >
 > **Standing among the Five (player clarification, November 18, 2026):** Guile is **not the eldest** and is **not an established leader** of the Five. The player tentatively recalls that Guile listens carefully to the other creators before making decisions; this behavior is not a formal rank. The recording opening is too fragmented to establish a separate in-world creator; its unnamed-creator reference may have been out-of-universe.
 >
-> **Chosen and arch-beings (player/fellow-player account):** Guile reportedly has **two Chosen**, associated with his preference for considering more than one mind before deciding. The exact identities are not confirmed; a prior discussion floated **Jordi** as a possibility, not a fact. Guile has two associated arch-beings: [[Worlds/Astodan/People/Iferit|Iferit]] and [[Worlds/Astodan/People/Intrix|Intrix]]; identities are based on earlier player notes, and Intrix's type remains unverified.
+> **Chosen and arch-beings (player/fellow-player account):** Guile reportedly has **two Chosen**, associated with his preference for considering more than one mind before deciding. The exact identities are not confirmed; a prior discussion floated **Jordi** as a possibility, not a fact. Guile has two associated arch-beings: [[Worlds/Astodan/People/Iferit|Iferit]] and [[Worlds/Astodan/People/Intrix|Intrix]]; identities are based on earlier player notes, and Intrix’s type was unverified in these earlier notes; see the restricted later evidence.
 >
 > **DM-confirmed background:** DM Wiley confirmed during the November 18, 2026 PEAK conversation (05:51-06:45) that the Five made the arch-beings roughly 20-50 years after their own origins; this was an approximate estimate, not an exact date. Each arch-being is the eldest of its type. Chosen arose later from sentient beings. At 34:11-35:44, Wiley explained that the Five created other gods as buffers for mortal devotion, avoiding the additional power and competition that directly receiving worship might create. Nothing before the Five is established by recorded history (03:00-03:40).
 >
 > **Reference:** [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Five Creators - Retrospective Working Notes|The Five Creators - Retrospective Working Notes]].
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Emily identifies [[Intrix]] as the Archdevil of Guile and ruler of Hell, paired with [[Iferit]] in a purposeful balance. Intrix is described as the less-good counterpart, not a confirmed D&D alignment. Intrix and Iferit’s earlier fused-soul history is explicitly unknown to characters. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-14 Supplemental Text Clarifications - Owner Relay|December 14 owner-relayed clarifications]] and the December 14 voice report. The two Chosen question remains unresolved.

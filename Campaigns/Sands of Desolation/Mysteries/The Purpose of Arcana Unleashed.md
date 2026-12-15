@@ -189,3 +189,6 @@ if (!hasAssociations) {
 - [[Godric Griffith's Ascension]]
 - [[Equalizer War]]
 - [[Painting - Arcana Unleashed]]
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Emily (May 13, 2026) reports something occurred among the group’s members that led to the breakup; the nature, cause, chronology and connection to the soul-transfer procedure remain unknown. The roster at that time was recalled with Drax; Thrax is confirmed by Wiley and Mason.

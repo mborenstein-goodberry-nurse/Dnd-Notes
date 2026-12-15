@@ -390,3 +390,6 @@ if (mysteries.length) {
 > [!note]- Additional character art
 > **Character sketch**
 > ![[z_Assets/Sands of Desolation/Jonks Sketch.jpg|360]]
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> July 9, 2026 contemporaneous notes for [[Skull and Bones]] report growing fur, whiskers and a fox-like limb at his arm stump; he countered Wynn’s attempted resurrection of a battlefield leader. Exact transformation mechanism and leader’s identity remain unknown. These are historical changes, not the current raven-like form.

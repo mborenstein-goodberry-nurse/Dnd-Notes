@@ -345,3 +345,6 @@ Each hit triggers random Wild Magic. Smoking three times in a day introduces a r
 
 > [!warning]- ✧ OOC Class Clarification
 > Player confirms both incarnations used Path of the Totem Warrior; first believed pure Barbarian, second Druid/Barbarian. Druid subclass and level split unknown.
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Globby Glore was the crossed-out signage; Machaimia is the replacement lettering and is tentatively recalled by Wiley as an Owlbear-founded religion. Meshites is what the residents called themselves. No confirmed official settlement name or equivalence of these terms.

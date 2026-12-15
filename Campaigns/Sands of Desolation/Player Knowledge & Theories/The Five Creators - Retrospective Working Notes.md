@@ -50,7 +50,7 @@ Wiley confirmed in the November 18 recording that the gods **embody the concepts
 
 | Creator | Chosen (retrospective knowledge) | Associated arch-being(s) | Evidence |
 | --- | --- | --- | --- |
-| [[Worlds/Astodan/People/Guile\|Guile]] | Two; identities unverified (Jordi only suggested) | [[Worlds/Astodan/People/Iferit\|Iferit]] (Arch Fiend); [[Worlds/Astodan/People/Intrix\|Intrix]] (type unknown) | Old player reference + fellow-player account |
+| [[Worlds/Astodan/People/Guile\|Guile]] | Two; identities unverified (Jordi only suggested) | [[Worlds/Astodan/People/Iferit\|Iferit]] (Arch Fiend); [[Worlds/Astodan/People/Intrix\|Intrix]] (Archdevil, later restricted clarification) | Old player reference + fellow-player account; December 14 owner-relayed clarification |
 | [[Worlds/Astodan/People/Dread\|Dread]] | Jodie, a previous-campaign party member | [[Worlds/Astodan/People/Withengar\|Withengar]] (Arch Devil) | Previous-campaign testimony / old reference |
 | [[Worlds/Astodan/People/Hostility\|Hostility]] | Unknown / not encountered | [[Worlds/Astodan/People/Havoc\|Havoc]] (Arch Demon; relationship high-confidence player account; Wiley confirms demon) | Old reference + DM type confirmation |
 | [[Worlds/Astodan/People/Vigor\|Vigor]] | [[Worlds/Astodan/People/Narci\|Narci]], blind monk | **[[Worlds/Astodan/People/Bastion\|Bastion]] (Arch Elemental)** | **Wiley confirmed Bastion** 08:39-08:50; Narci from player |
@@ -96,11 +96,11 @@ Bastion is explicitly introduced as an ancient Arch Elemental (01:07:30-01:08:10
 
 ### Private Session 50 encounter
 
-A09, 02:04-02:13: Soren's unnamed patron calls him a child of change, directs him to the Woods of Wonder, and mentions Havoc, Withengar (transcribed), and Solaris (transcribed). Soren is explicitly asked not to reveal the source. The identity of the patron remains unresolved; neither Intrix nor Iferit is assigned. Solaris is not equated with Solas or any other known entity. The party does not know the patron's identity (player clarification).
+A09, 02:04-02:13: Soren's unnamed patron calls him a child of change, directs him to the Woods of Wonder, and mentions Havoc, Withengar (transcribed), and Solaris (transcribed). Soren is explicitly asked not to reveal the source. The identity of the patron was unresolved in this recording; the later restricted clarification identifies Intrix. Solaris is not equated with Solas or any other known entity. The party does not know the patron's identity (player clarification).
 
 ## Follow-up questions (for Wiley, preferably in writing)
 
-- Confirm Guile's two Chosen and Intrix's correct name/type, if non-spoiler.
+- Guile’s two Chosen remain unknown; Intrix’s type is now resolved in restricted evidence. Do not seek unrevealed identities.
 - Identify Purity's arch-being, and resolve the legacy Aureal/Arch Angel references when appropriate.
 - Confirm the exact status of Hostility's Chosen and the circumstances of Havoc's binding, if safe to disclose.
 - Recover the major historical eras, Equalizer War and Wastes chronology, City of Brass/City of Rust history, planar framework and Luciferian Caldera cause without revealing future campaign events.
@@ -111,3 +111,6 @@ A09, 02:04-02:13: Soren's unnamed patron calls him a child of change, directs hi
 - **Player/fellow-player recollections:** November 17-18, 2026 post-Batch 7 conversations.
 - **Legacy independent list:** [[Campaigns/Sands of Desolation/Other/Arch Demon Notes|Arch Demon Notes]] (valuable as original evidence, not a final taxonomy).
 - **Sands evidence cutoff:** Session 52 checkpoint; earlier journals retain only the knowledge available at their historical dates. Session 50 private testimony is not promoted to shared knowledge.
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Later evidence supersedes prior uncertainty about Intrix’s subtype and Soren’s patron. Emily identifies Intrix as Archdevil of Guile, ruler of Hell and the trio’s one patron manifesting in three forms. Quintex is a concealment alias. Intrix and Iferit’s shared-body history is restricted OOC, unknown to any character. Iferit’s subtype, Guile’s Chosen identities and the exact balance/mechanism are not established. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-14 Supplemental Text Clarifications - Owner Relay|December 14 owner-relayed clarifications]]; Emily’s December 14, 2026 voice report (paired TXT/SRT; one source).

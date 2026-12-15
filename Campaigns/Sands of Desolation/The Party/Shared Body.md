@@ -29,7 +29,7 @@ occupants:
 # Shared Body
 
 > [!note] Historical physical record
-> This note preserves the former single roster slot, not a fourth person. Individual profiles: [[Arthur Morgan]], [[Damien Castellanos]], [[Soren]]. The body was destroyed in Session 78; roster status is **Presumed Dead** from the party’s perspective. Private individual developments belong on the individual profiles.
+> This note preserves the former single roster slot, not a fourth person. Individual profiles: [[Arthur Morgan]], [[Damien Castellanos]], [[Soren]]. The body was destroyed in Session 78; roster status was **Presumed Dead** after S78 and is **Missing** after S89’s Sending. Private individual developments belong on the individual profiles.
 
 **Roster status applies to the three individuals, not the destroyed body.** As of [[Krack a Lackin]] (S89), Damien reports all three imprisoned in the Pirate Kingdom. The former body remains destroyed; its historical location, party assignment and mechanics below are not their present whereabouts or statistics. See individual profiles.
 
@@ -54,7 +54,7 @@ Arthur's final historical working level was 13 at S46; Damien and Soren share th
 
 ## Occupants & Identity Reference
 
-- [[Arthur Morgan]] — Oath of Redemption paladin; extracted and dies S46; individual profile records subsequent private developments.
+- [[Arthur Morgan]] — Oath of Redemption paladin; extracted and believed dead S46; reported alive S89; individual profile records subsequent private developments.
 - [[Damien Castellanos]] — modified Oath of Treachery paladin; survives S46 with Soren; presumed dead after S78; reported alive and missing in S89.
 - [[Soren]] — Oathbreaker paladin; survives S46 with Damien; presumed dead after S78; reported alive and missing in S89.
 
@@ -88,7 +88,7 @@ Before S46, named historical appearances may refer to Arthur as presented or to 
 
 - **[[We Invent Consent]] (Session 42):** Engages in unspecified covert activity with [[Ozzy]].
 
-- **[[Perserverance]] (Session 46):** [[Graves Hellborne]] describes Arthur as something resembling a virus and demands his son back before shooting off the shared body’s leg and extracting Arthur with a device. Arthur dies as a separate consciousness; Damien and Soren are knocked unconscious and Isabelle gets them toward safety. The identity of Graves’s son and operation of the device remain unknown.
+- **[[Perserverance]] (Session 46):** [[Graves Hellborne]] describes Arthur as something resembling a virus and demands his son back before shooting off the shared body’s leg and extracting Arthur with a device. Arthur was believed dead following extraction; Damien and Soren are knocked unconscious and Isabelle gets them toward safety. The identity of Graves’s son and operation of the device remain unknown.
 
 - **[[Zach Dies Again]] (Session 47):** **Shared-body record only:** Damien and Soren receive a peg leg seared onto the stump; Arthur remains individually dead.
 
@@ -123,10 +123,13 @@ Before S46, named historical appearances may refer to Arthur as presented or to 
 The old Arthur roster record combined his biography and the body's mechanics. It is superseded by these four records. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 23 - Reconstruction Record|Batch 23 reconstruction record]] for the original text and decisions.
 
 > [!note]- Private account, Session 80.5
-> In [[A Voice in the Void]], Zayn describes the brothers as physically present but spiritually absent. This does not establish that the destroyed shared body was restored, nor that they have separate permanent bodies. Retain the historical roster anchor and party-facing Presumed Dead status.
+> In [[A Voice in the Void]], Zayn describes the brothers as physically present but spiritually absent. This does not establish that the destroyed shared body was restored, nor that they have separate permanent bodies. At that checkpoint the historical roster anchor remained Presumed Dead; S89 supersedes the roster status with Missing.
 
 
 ## Private origin evidence (OOC)
 
 > [!warning]- [[The Unforgetting]] (Session 86.5)
-> Soren reports a vision of a young man undergoing a procedure in which a weak blue soul is displaced by red and green souls, and the body becomes milky white. Emily interprets this as the change to Changeling ancestry; the identities of the souls, mechanism, reason, chronological relation to Sylas, and accuracy of the visions remain unresolved. See [[Trio Origin Theory]]. No changes to the historical roster slot, levels, location or Presumed Dead status.
+> Soren reports a vision of a young man undergoing a procedure. The earlier account described a weak blue glow and two descending souls. Emily’s later check with Wiley confirms only Soren (red) and Damien (green) entered Xander’s body; there was no blue soul. The glow’s significance and Arthur’s origins remain unknown. See [[Trio Origin Theory]] and [[Reconstruction/Sands of Desolation/Grand Campaign Review/Private Encounter - The Trio in the Pirate Kingdom|restricted private encounter]]. The historical physical record remains destroyed; S89 roster status is Missing.
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Emily's September 28, 2024 message confirms a custom Changeling mechanic agreed with Wiley: unconsciousness retains the appearance of the personality controlling the body at the time instead of reverting to its original form. Damien was the controlling personality when he fell unconscious in Session 2. This applies to the historical shared body, not all Changelings or their later untested forms.

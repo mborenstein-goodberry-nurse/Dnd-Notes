@@ -359,3 +359,6 @@ if (mysteries.length) {
 
 > [!warning]- Reconstruction provenance (OOC)
 > Class/subclass explicitly recorded in the later original journal *Pong Lenis* (November 14, 2025; canonical Session 51); metadata only, not earlier in-character knowledge. Working starting level 14 inferred from party progression. The placeholder’s earlier “banished” summary is not established at introduction; Wynn explicitly identifies the Fox as the entity that banished him in Session 52. Further circumstances remain unknown.
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Emily’s July 9, 2026 notes for [[Skull and Bones]] record Wynn attempting to resurrect a leader found at the ancient battlefield; Jonks countered the attempt. No successful restoration or leader identification is established.

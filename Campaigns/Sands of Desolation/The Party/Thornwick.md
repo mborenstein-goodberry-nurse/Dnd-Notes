@@ -422,3 +422,6 @@ if (mysteries.length) {
 > See [[2026-12-11 Batch 21 Dalton Supplemental Clarifications]] for a transcription summary and build evidence. Do not assign exact multiclass levels or backdate the listed features from this sheet alone.
 
 **Original axe update (S83–84, other party):** [[Axe of the Dwarven Lords]] recovered by Grayson, handed to Weary for eventual return, loaned to Wasabi and subsequently transformed. Grayson has custody; Thornwick’s knowledge of these developments is unestablished. Thorn’s Wick remains his distinct replacement weapon.
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Dalton’s feature/attack reference and historical clarifications support Fighter (Rune Knight), Rogue (Swashbuckler), Barbarian (subclass unknown), and Warlock (The Genie) components. Exact level split, complete current build and the weapon’s intrinsic properties cannot be established from the feature sheet alone. Preserve confirmed Fighter metadata; do not assign unsupported numerical levels or extra class/subclass values.

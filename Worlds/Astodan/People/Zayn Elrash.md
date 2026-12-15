@@ -321,3 +321,6 @@ if (mysteries.length) {
 
 > [!warning]- Private evidence — [[The Unforgetting]]
 > Appears to dissuade Graves, then gestures for him to pull the lever. No dialogue is audible. Reported vision from Soren’s perspective, not independently verified historical fact or party knowledge.
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Emily's October 1, 2024 hint in the discussion about Ingrail and Elrash suggests a friendship rather than subordination. The referred individual is not unambiguously identified because the original image is absent. No formal hierarchy, orders or original homeland is established.

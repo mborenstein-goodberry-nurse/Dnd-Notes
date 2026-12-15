@@ -4,20 +4,19 @@ date: 04-23-2026
 world: Astodan
 tags: []
 attitude: Hostile
-summary: Guarded sunken necropolis with apparent planar boundary, self-repairing multi-level dungeon, undead experiments
-  and soul-powered apparatus.
+summary: Guarded sunken necropolis with apparent planar boundary, self-repairing multi-level dungeon, undead experiments and soul-powered apparatus.
 status: Active
 campaigns:
-- Sands of Desolation
-locationType: Large Town
-statusAsOf: '[[Experimental Gloryholes]]'
-parentLocation: '[[Gilded Lands]]'
-map: null
-location: null
-mapmarker: null
+  - Sands of Desolation
+locationType: Large City
+statusAsOf: "[[Experimental Gloryholes]]"
+parentLocation: "[[Gilded Lands]]"
+map:
+location:
+mapmarker:
 aliases:
-- Necropolis
-image: null
+  - Necropolis
+image:
 ---
 # Hallowed Bastion
 
@@ -87,7 +86,7 @@ The current expedition finds a magically sustained sandstorm around the city, an
 - Underground lake with deteriorating bridges and unstable central support; the undead kraken is identified and later transformed by Phoebe’s deity. Qhira reaches the forge after a recording gap.
 - Forge with warm metal, mining tools, transport equipment, chain elevator and Great Pit (approximately 500 feet deep); the manufacturing process is partially understood after S89. Everyone promises an explanation of regenerative stone.
 - Two coliseums connected to underground beast storage, per Grayson. Former guards, spectators, vendors and bookmakers largely absent. Fresh pie and croissant among spoiled goods; empty [[Elixir of Undeath]] bottle discovered. Pie contamination suspected, not confirmed.
-- Larger coliseum: metal walls and elevated platforms above stone and sand, ethereal skeleton audience, six black-metal restraints holding Leshy. Radiant attacks break restraints and release necrotic vapor. Modified bear-like beast (Blitzcore) and basilisk (Deathgazer Goon), provisional names. Undead priest uses gathered skeleton souls to revive them (50 and 34 reported), inflicts paralysis with soul blades, and becomes a flaming skull on death. All three defeated by S88; no verified statblocks.
+- Larger coliseum: metal walls and elevated platforms above stone and sand, ethereal skeleton audience, six black-metal restraints holding Leshy. Radiant attacks break restraints and release necrotic vapor. Modified bear-like beast (Blitzbone) and basilisk (Death Gazer Gore). Undead priest uses gathered skeleton souls to revive them (50 and 34 reported), inflicts paralysis with soul blades, and becomes a flaming skull on death. All three defeated by S88; no verified statblocks.
 
 - **Regenerative masonry:** A check of **26** establishes necrotic regeneration based on undead rebirth; contiguous material of the same type and origin can repair itself. Detached pieces cannot regenerate on their own.
 - **Infusion Forge:** Suspended hammer, anvil, quarry, tanks supplied by aquarium, essence-infusing runes and lever. The recovered [[Necrotic Infusion Hammer]] and [[Necrotic Infusion Scroll]] work together; the large forge emits a shockwave on activation, destroys the bone/wood samples and erases some scroll inscriptions. The lever operator is protected by an aura. A **20 Investigation** check indicates dead or infused material, ritual setup and substantial magic are needed. Complete manufacturing process unverified.
@@ -732,3 +731,6 @@ if (results.length) {
 > [!warning]- ✧ Out-of-Character Knowledge
 > Keep player-only information separate from what the party knows.
 > Link the original OOC source note here when applicable.
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Wiley confirms the gladiatorial beasts' names **Blitzbone** and **Death Gazer Gore**. The priest's name/title and interval since the arena’s last use remain undetermined. The earlier spellings remain in original sources; no complete creature statblocks are known or added. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-14 Supplemental Text Clarifications - Owner Relay|December 14 owner-relayed clarifications]].

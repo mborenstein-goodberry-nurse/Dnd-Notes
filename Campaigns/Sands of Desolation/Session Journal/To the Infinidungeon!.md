@@ -152,3 +152,6 @@ At the entrance the enormous doors present a word puzzle. The DM gives the group
 > **Scope and chronology:** This is a journal-only reconstruction and does not change worldbuilding notes, party status, inventories, place metadata, or mystery status. The shared body's identities are kept distinct. In-character effects and OOC table joking are not interchangeable. Session 29's historical exploration is not imported into Session 28.
 
 <!-- Phase 3 / Batch 9 / Session 28 - player review integrated; final link QA after Party and item note creation. -->
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Globby Glore was the crossed-out signage; Machaimia is the replacement lettering and is tentatively recalled by Wiley as an Owlbear-founded religion. Meshites is what the residents called themselves. No confirmed official settlement name or equivalence of these terms.

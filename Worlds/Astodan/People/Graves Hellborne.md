@@ -342,3 +342,6 @@ if (mysteries.length) {
 
 > [!warning]- Private family and procedure evidence (The Unforgetting)
 > Emily reports that Damien’s earlier Omnomicon inquiry names two deceased wives: [[Sanica Priest]], who reportedly died without children, and [[Evangeline Tempest]], who reportedly had a son and daughter and died of an unknown disease. These are reported research findings, not general party knowledge. In Soren’s visions Graves comforts a stricken youth, argues with Zayn, pulls a lever during a soul-transfer procedure, receives an angry reaction from the mother, and later grieves after her departure. Exact identities, chronology and purpose remain unknown. See [[Graves Wives Shared Identity Theory]] and [[Trio Origin Theory]].
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> December 1 retrospective conversation attributes both Zayn's and Graves’s cybernetic modifications to Zayn’s work. The contributor tentatively describes substantial bodily replacements and fluids used to enhance him. Graves conceals the changes by illusion; Weary’s private Truesight observations remain separately sourced. Do not infer exact anatomy, the purpose of every part, or combat mechanics. The Bane analogy is a player comparison, not in-world lore.

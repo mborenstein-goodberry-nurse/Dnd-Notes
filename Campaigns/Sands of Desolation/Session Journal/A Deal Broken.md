@@ -82,7 +82,7 @@ gameDate: Unknown (historical date not verified)
 > > ---
 > > **After the recording — preserved written testimony**
 > > - The original journal and Zach's dated notes report that a **Wild Magic surge from Weary deafens the party** and **Thornwick uses an Immovable Rod** to delay the skeletal pursuer long enough for the company to escape. They reach the Foo Fighters' boundary; the storm strikes it and goes no farther.
-> > - Near the Foo Fighters’ boundary, Diane receives a **Sending-like message** warning the company not to trespass (player recollection). It is a direct communication, **not the physical note** she found near Pleasure. The sender, exact wording, and whether the spell *Sending* was actually used remain unknown.
+> > - Near the Foo Fighters’ boundary, Diane receives a **direct mental message** warning the company not to trespass (player recollection). It is a direct communication, **not the physical note** she found near Pleasure. The sender, exact wording, and the exact mechanism remain unknown; later clarification excludes the spell *Sending*.
 > > - Both written sources also recount **Grayson winning a dice game against Graves**, obtaining his freedom, and **Creed's death**; Grayson reportedly celebrates with the group. The player believes Grayson has rejoined the party by this point. The terms of the deal, the cause of Creed’s death, and the precise chronology remain unclear. A separate shorthand **likely** refers to Grayson consuming **Isabelle’s Ring of Mind Shielding**.
 >
 > > [!footer]
@@ -135,7 +135,7 @@ The same handwritten and journal accounts preserve a **separate Grayson developm
 > - **Skeletal pursuer:** The recording describes an enormous skeletal head, undead-laden lightning and necrotic breath, but the transcription does not confirm an exact monster name or creature type. In particular, do not conflate it with the distant Nightwalkers seen near the Spires in the written sources.
 > - **Noisy Owlbear:** The recording and player confirmation establish his death in Session 16. His Party note now records `status: Dead` as of this session; do not change his state in earlier chronological records or assume future resurrection.
 > - **Grayson and Creed:** Both dated sources support the dice game, Grayson’s freedom, Creed's death, and toast. The player believes Grayson has returned by this session (`Active` provisionally as of Session 16). The ring shorthand almost certainly refers to **Grayson consuming Isabelle’s Ring of Mind Shielding**; the terms and exact chronology remain uncertain.
-> - **Second warning:** The original journal describes a no-trespassing warning at the Foo Fighter border; the player remembers it as **Sending-like direct communication**, not a second physical note. Preserve it separately from Diane’s earlier, physically delivered note. Do not identify the speaker from this evidence or assume *Sending* specifically.
+> - **Second warning:** The original journal describes a no-trespassing warning at the Foo Fighter border; the player remembers it as **direct mental communication**, not a second physical note. Preserve it separately from Diane’s earlier, physically delivered note. The later clarification excludes *Sending*; the speaker and actual mechanism remain unknown.
 > - **Graves continuity:** Weary's Session 15.5 conversation with Graves, his knowledge that **Warrick** performed the Spire ritual, and Graves's concealed life-support apparatus are already character-specific knowledge. This session does not reveal those private details to the party.
 
 > [!info]- DM retrospective clarification (OOC; November 2026)
@@ -148,3 +148,6 @@ The same handwritten and journal accounts preserve a **separate Grayson developm
 - What drives the **unnatural storm** and the skeletal pursuer, and why does the storm stop at the boundary of [[Worlds/Astodan/Places/Foo Fighters|Foo Fighter territory]]? Is it connected to [[Campaigns/Sands of Desolation/Mysteries/The Necrotic Spires|the Necrotic Spires]]?
 - Who sent the **thought-piercing mental warning (not Sending)** to Diane at the Foo Fighter boundary, and why was Diane addressed? Did the sender observe the group, control the boundary, or merely know they were approaching? These are open questions, not established facts.
 - What terms allowed **Grayson** to win his freedom from Graves, what happened to **Creed**, and why did Grayson consume **Isabelle’s Ring of Mind Shielding**? The death of **Noisy Owlbear** is established as of this session.
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Retrospective clarification: the warning at the Foo Fighter border was direct mental communication and **not** the spell Sending. It is distinct from Pleasure’s physical letter; sender and precise mechanism remain unknown.

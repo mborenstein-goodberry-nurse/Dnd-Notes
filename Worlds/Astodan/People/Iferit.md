@@ -59,7 +59,7 @@ tags: []
 
 ## Description
 
-Iferit is a powerful being named in the earlier-campaign arch-being notes as one of [[Worlds/Astodan/People/Guile|Guile]]’s two arch-beings. The Session 43 dream encounter was with [[Worlds/Astodan/People/Intrix|Intrix]], not Iferit, according to Emily. Soren’s patron identity remains unverified. The extent of Iferit’s powers, current physical location and exact nature remain unresolved.
+Iferit is a powerful being named in the earlier-campaign arch-being notes as one of [[Worlds/Astodan/People/Guile|Guile]]’s two arch-beings. The Session 43 dream encounter was with [[Worlds/Astodan/People/Intrix|Intrix]], not Iferit, according to Emily. Soren’s patron was not identified in that historical encounter; see the restricted clarification below. The extent of Iferit’s powers, current physical location and exact nature remain unresolved.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -304,10 +304,13 @@ No Iferit encounter is documented in Sands of Desolation Sessions 0-21. The play
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Retrospective world lore and earlier-campaign testimony. Not established as knowledge of the Sands party through Session 21.*
 >
-> **Creator association:** [[Worlds/Astodan/People/Guile|Guile]] (earlier arch-being list, seconded by retrospective player discussion). [[Worlds/Astodan/People/Intrix|Intrix]] is the other reported Guile arch-being; their comparative roles are not settled.
+> **Creator association:** [[Worlds/Astodan/People/Guile|Guile]] (earlier arch-being list, seconded by retrospective player discussion). [[Worlds/Astodan/People/Intrix|Intrix]] is the other reported Guile arch-being; their comparative roles were not established by the earlier evidence.
 >
 > **Divine-origin context (DM Wiley, 05:51-06:45):** The Five created the arch-beings as the eldest examples of their types, approximately 20-50 years after the Five came into being (approximate estimate). This establishes the category's general origin, not specific scenes involving Iferit.
 >
 > **Earlier campaign:** Meeting and freeing Iferit are confirmed player recollections. The November 18 transcript (10:45-11:25) discusses names and categories but is too garbled to conclusively reclassify this individual.
 >
 > **Source:** [[Campaigns/Sands of Desolation/Other/Arch Demon Notes|Arch Demon Notes]]; [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Five Creators - Retrospective Working Notes|The Five Creators - Retrospective Working Notes]].
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Emily's December 14 account establishes that Iferit and Intrix formerly shared a body containing their fused souls and later separated into distinct bodies. No character knows this history. Intrix is the less-good counterpart in purposeful balance with Iferit; neither specific D&D alignment nor a different subtype for Iferit is established. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-14 Supplemental Text Clarifications - Owner Relay|December 14 owner-relayed clarifications]] and Emily’s December 14, 2026 voice report (paired TXT/SRT; one source); compare the restricted Drax/Thrax and trio evidence without assuming identical mechanisms.

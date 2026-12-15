@@ -180,3 +180,6 @@ if (!hasAssociations) {
 ## Related Notes
 
 - **[[Campaigns/Sands of Desolation/Session Journal/A Nice Chat with the Pirate King|A Nice Chat with the Pirate King]]:** First recognized by Weary. Compare [[Worlds/Astodan/People/Graves Hellborne]] and [[Campaigns/Sands of Desolation/The Party/Weary|Weary]].
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> December 1 retrospective conversation attributes Graves’s cybernetic modifications to Zayn Elrash. Extensive replacements and enhancement fluids are qualified player recollection; Weary privately recognized life support but the complete purpose, necessity, construction and additional functions remain unresolved. No mechanical vulnerability established.

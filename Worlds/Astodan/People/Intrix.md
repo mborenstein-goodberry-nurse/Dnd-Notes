@@ -4,24 +4,25 @@ subtype: NPC
 date: 11-18-2026
 world: Astodan
 campaigns:
-- Sands of Desolation
+  - Sands of Desolation
 status: Unknown
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]]'
+statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]]"
 attitude: Unknown
-location: null
-home: null
-origin: null
+location:
+home:
+origin:
 affiliations: []
 relations:
-- person: '[[Worlds/Astodan/People/Guile|Guile]]'
-  type: Associated Creator
-  certainty: Player account (retrospective)
-- person: '[[Worlds/Astodan/People/Iferit|Iferit]]'
-  type: Fellow arch-being of Guile
-  certainty: Player account (retrospective)
-aliases: []
+  - person: "[[Worlds/Astodan/People/Guile|Guile]]"
+    type: Associated Creator
+    certainty: Player account (retrospective)
+  - person: "[[Worlds/Astodan/People/Iferit|Iferit]]"
+    type: Fellow arch-being of Guile
+    certainty: Player account (retrospective)
+aliases:
+  - Quintex
 summary: Arch-being associated with Guile; appeared in a dream in Session 43 and described the shared system as a weapon unaware of its purpose.
-portrait: null
+portrait:
 tags: []
 ---
 # Intrix
@@ -58,7 +59,7 @@ tags: []
 
 ## Description
 
-Intrix is a named entity associated with [[Worlds/Astodan/People/Guile|Guile]] in the surviving arch-being notes. In Session 43 Intrix appears in a dream as a multi-armed, multi-eyed being, addresses the Arthur/Damien/Soren collective as a weapon unaware of its nature, and offers to bring Graves to Helm. Exact subtype, powers and physical whereabouts remain unknown.
+Intrix is a named entity associated with [[Worlds/Astodan/People/Guile|Guile]] in the surviving arch-being notes. In Session 43 Intrix appears in a dream as a multi-armed, multi-eyed being, addresses the Arthur/Damien/Soren collective as a weapon unaware of its nature, and offers to bring Graves to Helm. His exact powers and the extent of his authority were not established at that encounter.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -290,21 +291,26 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Dream encounter, corrected from Iferit by Emily. Addresses the collective and offers to arrange the meeting with Graves. Patronage remains unverified.
+- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Dream encounter, corrected from Iferit by Emily. Addresses the collective and offers to arrange the meeting with Graves. Patronage was not established by the historical encounter itself.
 
 ## Additional Details
 
 **Spelling:** "Intrix" follows the existing Arch Demon Notes, but the precise spelling is not independently DM-confirmed.
 
-**Subtype unresolved:** The original list and the November 18 conversation do not securely identify Intrix as a fiend, devil, demon, or angel.
+**Historical classification:** The November 18 conversation was unclear; later restricted evidence resolves his subtype.
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Retrospective world lore and earlier-campaign testimony. Not established as knowledge of the Sands party through Session 21.*
 >
 > **Creator association:** One of [[Worlds/Astodan/People/Guile|Guile]]'s two reported arch-beings, alongside [[Worlds/Astodan/People/Iferit|Iferit]]; reported by players and the earlier arch-being list.
 >
-> **DM interview limits:** At 10:45-11:45 of the November 18 recording, the group mentions Intrix, Iferit, demons and devils amid overlapping dialogue, but the specific name-to-type pairing is unclear. Keep the classification unknown instead of extracting a confident answer from that exchange.
+> **DM interview limits:** At 10:45-11:45 of the November 18 recording, the group mentions Intrix, Iferit, demons and devils amid overlapping dialogue, but the specific name-to-type pairing is unclear. That exchange alone could not resolve the classification; see later restricted evidence.
 >
-> **Category origin:** Wiley said arch-beings were made by the Five and were the eldest members of their kinds (05:51-06:45). The dream encounter establishes contact with the Sands party, not physical whereabouts or patronage.
+> **Category origin:** Wiley said arch-beings were made by the Five and were the eldest members of their kinds (05:51-06:45). The dream encounter establishes contact with the Sands party, not physical whereabouts or patronage at that time.
 >
 > **Source:** [[Campaigns/Sands of Desolation/Other/Arch Demon Notes|Arch Demon Notes]]; [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Five Creators - Retrospective Working Notes|The Five Creators - Retrospective Working Notes]].
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Emily’s text clarification identifies Intrix as the Archdevil of Guile and ruler of Hell, the less-good counterpart of [[Iferit]], with the two balancing one another in purpose. Their mechanical moral alignments are unknown. Quintex, the Unforgetting is Intrix’s concealment alias; preserve the historical presentation in [[Quintex, the Unforgetting]] without exposing it in public aliases. The voice report establishes that Intrix is the single patron of Arthur, Damien and Soren, appearing in three forms for their personalities; not every manifestation is individually identified. Intrix and Iferit once shared one body with fused souls and separated into individual bodies; explicitly unknown to all characters. Comparable to, but not established as identical to, Drax and Thrax’s shared identity and the trio’s experience.
+>
+> In the [[Reconstruction/Sands of Desolation/Grand Campaign Review/Private Encounter - The Trio in the Pirate Kingdom|restricted private encounter]], Intrix reconstructs Damien and Soren’s dispersed souls and links Arthur and Damien while Arthur is imprisoned within a mechanical construct. Intrix knows their pre-Xander identities, but has not revealed them. He hints Soren previously served as a Chosen of Hostility; do not infer a name or exact history. Source: [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-14 Supplemental Text Clarifications - Owner Relay|December 14 owner-relayed clarifications]]; Emily’s December 14, 2026 voice report (paired TXT/SRT; one source).

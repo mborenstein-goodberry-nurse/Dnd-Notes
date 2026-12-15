@@ -193,3 +193,6 @@ if (!hasAssociations) {
 - [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]]
 - [[Campaigns/Sands of Desolation/Other/Soren|Soren]]
 - [[Worlds/Astodan/People/Intrix|Intrix]]
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> The December 14 report establishes the arriving souls as Damien and Soren in Xander’s body, without a blue soul. The private encounter includes an unnamed sister who assists Damien, Graves’s deception about Arthur and Arthur’s imprisonment. This does not resolve which soul Graves meant by his son, the mother’s identity or the chronology of the procedure. See [[Reconstruction/Sands of Desolation/Grand Campaign Review/Private Encounter - The Trio in the Pirate Kingdom|restricted private encounter]].

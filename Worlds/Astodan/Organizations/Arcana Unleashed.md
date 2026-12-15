@@ -337,10 +337,13 @@ if (quests.length) {
 > Full five-member portrait supplied by Mason on December 10, 2026. One member left and the party broke up before the Equalizer War; the departing member and causal sequence are unknown. Wiley and Emily encouraged asking what the party’s original purpose was. This is an OOC hint, not a revealed answer or evidence of what the party knew at Session 65. Original incomplete portrait is retained in [[Painting - Arcana Unleashed]].
 
 > [!warning]- Private evidence — [[The Unforgetting]]
-> Soren sees Graves, Zayn, Karnet, Godric and a fifth figure (called Drax in the September report) present at a procedure involving three souls. Emily identifies the group as Arcana Unleashed. The historical roster remains Thrax as original fifth member; this scene’s identity and date remain unresolved. Emily theorizes the procedure contributed to the group’s dissolution; neither purpose nor causal connection is confirmed. See [[Trio Origin Theory]]. December 3 exchange reserved for Batch 27.
+> Soren sees Graves, Zayn, Karnet, Godric and a fifth figure (called Drax in the September report) present at a procedure in which two souls entered Xander’s body. Emily identifies the group as Arcana Unleashed. The historical roster remains Thrax as original fifth member; this scene’s identity and date remain unresolved. Emily theorizes the procedure contributed to the group’s dissolution; neither purpose nor causal connection is confirmed. See [[Trio Origin Theory]]. December 3 exchange reviewed in Batch 27; later evidence confirms red Soren and green Damien entered Xander’s body, and no blue soul.
 
 ## Related Mysteries
 
 - [[The Purpose of Arcana Unleashed]]
 - [[The Longevity of Arcana Unleashed]]
 - [[Godric Griffith's Ascension]]
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Emily’s May 13, 2026 recollection named Drax and suggested an event within the group caused its breakup; her December 3 account tentatively names Thrax. Wiley’s December 4–5 clarification and Mason’s December 14 confirmation supersede the earlier conflicting roster: Thrax is the original historical member, not Drax as a sixth member. Exact identity of the person in Soren’s vision and the causal relationship to the group’s dissolution remain unresolved. Preserve the original source dialogue and artwork.

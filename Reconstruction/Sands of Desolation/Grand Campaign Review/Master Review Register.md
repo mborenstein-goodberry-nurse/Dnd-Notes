@@ -117,3 +117,13 @@ Inventory entries are source pointers, not assertions that the evidence is unrev
 - No question answered, mystery closed, or evidence clock advanced by this intake.
 - Existing Ben, Dalton, Emily and earlier outreach preserved; actual delivery/reply status must be verified from supplied evidence or owner.
 - All raw source content preserved in baseline; private evidence stays restricted.
+
+## Stage 2 — Supplemental evidence review approved
+
+Passed all five review passes (48 approved decisions, including 6 final consistency approvals). Final tally of retrospective answers: **41** (36 baseline + 5; independent from the count of review decisions). See [[Stage 2 - Supplemental Evidence Review]] and the appended Stage 2 section of [[Deferred Evidence Ledger]] for the D001–D037 dispositions. The source queue above intentionally preserves Stage 1 intake history; new review results are recorded below and in the Stage 2 record. No historical evidence clock advanced.
+
+- C06: December 14 TXT/SRT reviewed, with separately relayed text clarifications preserved as a dated paraphrase: [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-14 Supplemental Text Clarifications - Owner Relay|December 14 owner-relayed clarifications]]. Ben/Dalton responses remain pending; no new outreach.
+- C08: Historical perspectives preserved; current roster corrected to Missing from S89. Secret aliases and earlier soul history are restricted. No new public character knowledge inferred.
+- C13: First question reconciliation complete for carried items; broad historical question index remains a retrieval aid for Stage 8.
+- C07: Retain prior clocks; workflow transition deferred until approved later stage.
+- C04/C05/C09/C10/C11/C12/C14: prior scope and follow-up commitments retained. No fabricated missing journal; no source rename/deletion, feature redesign, hidden surge lookup or live branch change. The canonical transcript renaming commitment remains for the later appropriate housekeeping stage.

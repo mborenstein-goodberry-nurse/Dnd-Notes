@@ -30,7 +30,7 @@ tags: []
 
 ## What We Know
 
-- At the Foo Fighter border in [[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]], after the storm pursuit, Diane experienced a direct **Sending-like** communication warning against trespass.
+- At the Foo Fighter border in [[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]], after the storm pursuit, Diane experienced a **direct mental** communication warning against trespass.
 - The exact wording, source, whether it was the actual *Sending* spell, and the reason for the territorial boundary are **unverified**. The storm simultaneously stopped at the border, but any shared cause is an inference.
 - This warning was **not** the earlier physical note delivered by Pleasure. There is **no evidence** that they came from the same person.
 
@@ -177,3 +177,6 @@ if (!hasAssociations) {
 
 > [!warning]- ✧ Out-of-Character / Reconstruction Provenance
 > **OOC-only lead from the player (2026-11-16):** DM hints name three brothers among the major antagonist figures: **Skeletor** (principal BBEG), **Anuberath** (older brother, dragon-like), and **Asriel** (younger brother). The player *believes* the hints suggested **Anuberath sent the territorial warning**, but cannot confirm it. Do **not** write Anuberath into the in-character event, mark him the sender in metadata, or link the brothers to Pleasure’s physical note without evidence.
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Retrospective clarification: the warning at the Foo Fighter border was direct mental communication and **not** the spell Sending. It is distinct from Pleasure’s physical letter; sender and precise mechanism remain unknown.

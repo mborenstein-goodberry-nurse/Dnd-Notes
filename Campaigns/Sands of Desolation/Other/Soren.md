@@ -23,7 +23,7 @@ location: null
 affiliations: []
 relations:
 - person: '[[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]]'
-  type: Formerly shared physical body (Arthur died Session 46)
+  type: Formerly shared physical body (Arthur extracted Session 46; believed dead at the time)
   certainty: Confirmed
 - person: '[[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]]'
   type: Formerly shared physical body (destroyed Session 78)
@@ -86,7 +86,7 @@ Soren's first **significant identified involvement** in the reconstructed campai
 
 Soren is a changeling paladin and a distinct individual who formerly inhabited the same shapeshifting body as [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]], formerly shared with [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]]. The December 2026 player-supplied character reference depicts Soren with red hair, red eyes and dark adventuring attire. The former shared body had a prosthetic leg until its destruction in Session 78; the scarred, red-haired, red-eyed fighter seen in the vision of the devastated settlement is not confirmed to represent his usual form.
 
-Soren has a **direct, irreverent, and forceful** manner. He is willing to resort to extreme violence, and his confession regarding the devastated Outskirts settlement demonstrates the severity of which he is capable. Yet he also displays attachment and concern for others: he has aided companions in danger and regards [[Worlds/Astodan/People/Sprout|Sprout]] as his adopted child following Arthur's death. His fierce attachment to those he cares about exists alongside his capacity for destructive behavior. The full nature of his personal allegiances and motivations remains incompletely understood by the party.
+Soren has a **direct, irreverent, and forceful** manner. He is willing to resort to extreme violence, and his confession regarding the devastated Outskirts settlement demonstrates the severity of which he is capable. Yet he also displays attachment and concern for others: he has aided companions in danger and regards [[Worlds/Astodan/People/Sprout|Sprout]] as his adopted child following Arthur’s apparent death. His fierce attachment to those he cares about exists alongside his capacity for destructive behavior. The full nature of his personal allegiances and motivations remains incompletely understood by the party.
 
 ## Background & History
 
@@ -319,7 +319,7 @@ if (mysteries.length) {
 }
 ```
 
-Soren’s relationship with Sprout and shared-body relationship with Damien are established; his patron identity, broader allegiances and long-term goals remain unresolved. No personal animosity or general behavioral profile is inferred from a single retrospective account of violence.
+Soren’s relationship with Sprout and shared-body relationship with Damien are established; his patron’s identity was not known to the party; broader allegiances and long-term goals remain unresolved. No personal animosity or general behavioral profile is inferred from a single retrospective account of violence.
 
 ## Campaign History & Knowledge
 
@@ -329,9 +329,9 @@ Soren’s relationship with Sprout and shared-body relationship with Damien are 
 
 - **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** The shared body temporarily leaves the main company on a sidequest during the Infinite Mausoleum expedition. The individual in control and the details of the sidequest are unknown. Historical bodily presence is tracked on [[Shared Body]].
 
-- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Encounters [[Worlds/Astodan/People/Intrix|Intrix]], who addresses the collective as a weapon unaware of its nature. Exact patron identity is not established.
+- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Encounters [[Worlds/Astodan/People/Intrix|Intrix]], who addresses the collective as a weapon unaware of its nature. The patron’s identity was not established at that encounter.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Session 46):** Arthur dies within the shared body. Soren is not established dead.
+- **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Session 46):** Arthur is extracted and believed dead at the time. Soren is not established dead.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (supplemental player evidence):** Graves shoots off the shared body’s leg, extracts Arthur with a chest device and knocks the survivors unconscious through pain. Isabelle must drag them to safety. They lose access to Arthur’s abilities. Emily recalls subsequent grief and reckless disregard for their own lives; specific later actions await reconstruction. A prosthesis is obtained later, possibly Session 47; timing unverified.
 
@@ -377,9 +377,9 @@ Soren’s relationship with Sprout and shared-body relationship with Damien are 
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Shared-body presence supported by player recollection; control of individual scenes not established.
 
-Arthur died in Session 46; the surviving shared-body anchor remained active until its destruction in Session 78. Independent mechanics remain unverified; see the private awakening scene above.
+Arthur was believed dead after extraction in Session 46; the surviving shared-body anchor remained active until its destruction in Session 78. Independent mechanics remain unverified; see the private awakening scene above.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** Helps dislodge the engine from the burning coach, then leaves with [[Worlds/Astodan/People/Sprout|Sprout]], whom he says he adopted after Arthur’s death. **Private encounter:** his unnamed patron calls him a child of change, warns of a force approaching along Dragon Pass and directs him via Guildscape toward [[Worlds/Astodan/Places/Woods of Wonder|Woods of Wonder]]. Mentions Havoc, Withengar (transcription matches existing name) and Solaris (unverified). Soren seeks Arthur’s return and the Pirate King’s death. The patron asks him not to reveal the source of the information; party does not know its identity.
+- **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** Helps dislodge the engine from the burning coach, then leaves with [[Worlds/Astodan/People/Sprout|Sprout]], whom he says he adopted after Arthur’s apparent death. **Private encounter:** his unnamed patron calls him a child of change, warns of a force approaching along Dragon Pass and directs him via Guildscape toward [[Worlds/Astodan/Places/Woods of Wonder|Woods of Wonder]]. Mentions Havoc, Withengar (transcription matches existing name) and Solaris (unverified). Soren seeks Arthur’s return and the Pirate King’s death. The patron asks him not to reveal the source of the information; party does not know its identity.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Pong Lenis|Pong Lenis]] (Session 51):** Probably the companion hunting near the forest (player recollection); speaker attribution uncertain. No connection established between the observed ordinary fox and the Fox entity.
 
@@ -406,4 +406,10 @@ Independent inventory not yet verified. See [[Shared Body]] for former shared eq
 > [[A Voice in the Void]] (Session 80.5): Zayn tells Arthur that Soren and his brother are physically present but badly damaged and spiritually absent, and that Arthur is key to restoring them. This is Zayn’s account heard by Arthur, not independent confirmation of their state, nor either traveling party’s knowledge.
 
 > [!warning]- Private character knowledge — The Unforgetting
-> In [[The Unforgetting]], Soren wakes chained in Hell and undergoes a blood-extraction procedure by [[Quintex, the Unforgetting]], leaving a permanent chest scar. The reported visions show a reddish-brown-haired youth collapsing at dinner, an apparent soul-transfer procedure involving Graves and Arcana Unleashed figures, and a masked mother giving the youth a coin marked Xander in Druidic before departing. Soren recognizes the mother and a sister; identities and chronology are unresolved. He conceals the mother's appearance and arrival of two souls from Quintex. Quintex reports another aspect is with Damien; the exact patron connection is unknown. Arthur, Damien and Soren each have distinct patrons; Soren's patron name is unestablished. The ice devil is Jimminey (player confirmation, recognition by Soren unverified). Party-facing status and location remain as of S78.
+> In [[The Unforgetting]], Soren undergoes the reported memory procedure and receives a permanent chest scar. Emily’s later clarification confirms the red soul was Soren, green Damien; only these two entered Xander’s body, no blue soul. He recognizes a mother and sister; their identities remain unresolved. Quintex reports another aspect is with Damien; later restricted evidence establishes Intrix as their one patron. The ice devil is Jimminey (player confirmation, recognition by Soren unverified). Party-facing status was Presumed Dead at the earlier checkpoint and is Missing as of S89. See [[Reconstruction/Sands of Desolation/Grand Campaign Review/Private Encounter - The Trio in the Pirate Kingdom|restricted private encounter]].
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Latest reported private circumstances: see [[Reconstruction/Sands of Desolation/Grand Campaign Review/Private Encounter - The Trio in the Pirate Kingdom|restricted private encounter]]. The trio share one patron, [[Intrix]], manifesting in three forms; the association is retrospective/restricted, not assumed party knowledge. As of S89 the exact Sending reports all three alive and imprisoned, and the approved status is Missing. The old shared body remains destroyed. Independent post-separation mechanics remain unknown.
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> On June 25, 2026 Emily described Soren as technically lab-grown to be a war machine. This is player testimony about his combat-oriented history, not proof of the origin of his preexisting soul, creators or precise procedure. Intrix’s December 14 account hints that Soren was a former Chosen of Hostility and threatens him if he returns to his earlier ways; Soren does not know the former identity (Emily’s report). Keep both claims restricted, with exact history unresolved. See [[Reconstruction/Sands of Desolation/Grand Campaign Review/Private Encounter - The Trio in the Pirate Kingdom|restricted private encounter]].

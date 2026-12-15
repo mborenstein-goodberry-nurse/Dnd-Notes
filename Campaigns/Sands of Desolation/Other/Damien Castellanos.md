@@ -28,7 +28,7 @@ affiliations:
   certainty: Suspected
 relations:
 - person: '[[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]]'
-  type: Formerly shared physical body (Arthur died Session 46)
+  type: Formerly shared physical body (Arthur extracted Session 46; believed dead at the time)
   certainty: Confirmed
 - person: '[[Campaigns/Sands of Desolation/Other/Soren|Soren]]'
   type: Formerly shared physical body (destroyed Session 78)
@@ -98,7 +98,7 @@ He wants to repay [[Thornwick]]’s assistance by helping him find his son. He e
 
 ## Background & History
 
-Damien and Arthur shared many experiences but were not interchangeable people. Damien recalls enslavement and being raised by [[Graves Hellborne]]; he reports that [[Sylas]] created him. The details of his creation, upbringing and suspected programming remain unclear. Arthur died when Graves extracted him from the shared body; Damien and Soren survived and shared the prosthetic-legged body through Session 78, traveling with the Shadowfell group until its destruction. His earlier connection to Isabelle is established, but its full nature and private motivations are not common party knowledge.
+Damien and Arthur shared many experiences but were not interchangeable people. Damien recalls enslavement and being raised by [[Graves Hellborne]]; he reports that [[Sylas]] created him. The details of his creation, upbringing and suspected programming remain unclear. Arthur was believed dead when Graves extracted him from the shared body; Damien and Soren survived and shared the prosthetic-legged body through Session 78, traveling with the Shadowfell group until its destruction. His earlier connection to Isabelle is established, but its full nature and private motivations are not common party knowledge.
 
 ## Relationships & Affiliations
 
@@ -415,4 +415,10 @@ Independent inventory not yet verified. See [[Shared Body]] for former shared eq
 ## Additional Details
 
 > [!warning]- Private evidence — The Unforgetting
-> Quintex reports that another aspect is seeking information from Damien while Soren undergoes his visions. Damien’s own corresponding account is not available; no events, patron identity or state beyond this report are inferred. The trio have distinct patrons. The earlier Omnomicon inquiry into Graves’s wives is separately reported by Emily.
+> In [[The Unforgetting]], Quintex reports another aspect is seeking information from Damien. The December 14 report supplies the later private account: Damien and Soren’s souls were reassembled by Intrix, their single shared patron; Damien awakened in a magical pod with his leg restored and an ankle monitor suppressing spellcasting. His sister secretly removes it after helping him find Arthur trapped in the construct. Whether Damien and Soren can transform is untested. See [[Reconstruction/Sands of Desolation/Grand Campaign Review/Private Encounter - The Trio in the Pirate Kingdom|restricted private encounter]]. The earlier Omnomicon inquiry into Graves’s wives remains separately reported.
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Latest reported private circumstances: see [[Reconstruction/Sands of Desolation/Grand Campaign Review/Private Encounter - The Trio in the Pirate Kingdom|restricted private encounter]]. The trio share one patron, [[Intrix]], manifesting in three forms; the association is retrospective/restricted, not assumed party knowledge. As of S89 the exact Sending reports all three alive and imprisoned, and the approved status is Missing. The old shared body remains destroyed. Independent post-separation mechanics remain unknown.
+
+> [!warning]- Historical private testimony (October 2024)
+> On October 5, 2024 Emily said that, as far as Damien knew then, none of his family was dead. This is dated private character belief, not a statement about all family members’ objective fates. Her October 1, 2024 description of off-table roleplay after separation includes retrieving equipment as an example; no specific retrieval outcome or chronology is established.

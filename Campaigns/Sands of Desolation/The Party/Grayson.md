@@ -374,3 +374,6 @@ Grayson has a special curse that **reverses the rolled face on a die for 24 hour
 **Custody:** [[Axe of the Dwarven Lords]] (transformed; attunement unsuccessful), unidentified old Undercommon scroll (banshee reference; up to ten targets), vial of boiling blood from Xerac’s shrine. No death crystal fragments acquired. *Source: A45–49 and approved Sessions 83–85; [[Batch 25 - Reconstruction Record]].*
 
 **S89–90 inventory and physiology:** Antimagic expelled contents of his Bag of Holding and glove, including a corpse, [[Counterfeit Deck of Many Things]], two Potions of Hill Giant Strength, a Potion of Growth, Rod of the Pact Keeper and firearm; no permanent loss established. His infused flintlock gained **3 charges**, each for **1d10 additional necrotic damage** (Zach clarification; recharge/duration unknown). Two pieces of alloy are likely but not confirmed in his custody.
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Stage 2 reconciliation favors Zach’s contemporaneous record that Potion Mix #5 was consumed in S20 over Wiley’s tentative later conflicting recollection. Effects, exact modifiers and duration are not verified.

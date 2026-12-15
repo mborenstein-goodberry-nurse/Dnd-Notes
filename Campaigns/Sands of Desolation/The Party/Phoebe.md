@@ -381,3 +381,6 @@ if (mysteries.length) {
 **Temporary blessing (S85):** [[Charm of Animal Conjuring]] — three uses of 3rd-level Conjure Animals as an action, limited to amphibious or sea life. Likely expires at the next long rest; precise duration unconfirmed.
 
 **Amulet (S89):** Still unnamed; deity transferred into the kraken at least temporarily. Do not assume the amulet was destroyed or that its remaining abilities are known.
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Emily identifies Phoebe’s deity associated with the amulet as Cthulhu; the name was spoken in character but not recognized by the party. The amulet’s official item name and later powers remain unknown. Leshy’s 26 maximum HP loss is permanent. This does not establish full recovery from residual necrosis. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-14 Supplemental Text Clarifications - Owner Relay|December 14 owner-relayed clarifications]].

@@ -82,7 +82,7 @@ Queen Isabel reports that the dead are spilling from the Necropolis, identified 
 - [x] Disable two undead-control crystals on Level 2
 - [x] Explore the Level 3 gladiatorial grounds
 - [x] Free Leshy and defeat the arena opponents
-- [x] Remove Leshy’s parasite (recovery unverified)
+- [x] Remove Leshy’s parasite (26 maximum HP permanently lost; residual necrosis unresolved)
 - [x] Reach Level 4 and disable the disinfection chamber
 - [x] Defeat Experiment No. 3
 - [ ] Investigate the source and extent of the undead threat (in progress; Levels 2–4 infrastructure and experiments identified)

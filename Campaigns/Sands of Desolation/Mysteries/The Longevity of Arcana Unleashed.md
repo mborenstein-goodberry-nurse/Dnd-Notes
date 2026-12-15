@@ -185,3 +185,6 @@ if (!hasAssociations) {
 - [[Godric Griffith's Ascension]]
 - [[Graves's Concealed Apparatus]]
 - [[Equalizer War]]
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Wiley’s assent and Emily’s December 3 statement strongly corroborate Drax and Thrax's earlier shared identity; they do not explain the longevity of the original members. The identity of Karnet/Skeletor, exact chronology and mechanism remain open.

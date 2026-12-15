@@ -304,3 +304,6 @@ if (mysteries.length) {
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Emily’s October 1, 2024 hint, in response to discussion of whether Ingrail took orders from Elrash, says the relevant man was a friend of Elrash, not under him, and asks where Elrash originally came from. The original image and antecedent are missing; do not establish the exact relationship, overwrite the party’s historical impressions or create an employer hierarchy.

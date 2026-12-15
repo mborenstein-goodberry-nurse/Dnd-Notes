@@ -64,7 +64,7 @@ party: Material Plane
 > >
 > > > [!todo|red no-title no-icon]
 > > > ### Conditions
-> > > - [[Leshy]]: parasite removed; **26 maximum HP** lost; recovery unverified
+> > > - [[Leshy]]: parasite removed; **26 maximum HP** lost; later confirmed permanent
 > > > - [[Veldrin]]: possible elixir exposure; no active transformation detected
 > > > - [[Weary]]: mobile antimagic field and speech restriction end at long rest
 > >
@@ -144,8 +144,11 @@ The party completes a **long rest** at the staircase. Exhaustion is reduced wher
 
 ## ✧ Questions & Mysteries
 
-- [[Leshy's Affliction]] — Can the necrotized wound and lost maximum HP be restored?
+- [[Leshy's Affliction]] — Can the residual necrosis be removed? (Later clarification: loss of 26 maximum HP is permanent.)
 - What future effects, if any, will Veldrin experience from the suspected Elixir of Undeath exposure?
 - [[The Regenerative Material of the Necropolis]] — Can the infusion process be reproduced outside the forge, and what parts of the scroll were lost? See [[Develop a Necrotic Weapon Module]].
 - [[The Rebuilding of the God of the Deep]] — What is Phoebe's deity rebuilding, and what will become of its new host?
 - [[Find and Return Arthur]] — Where in the Pirate Kingdom are Arthur, Damien and Soren imprisoned, and how can the party reach them without alerting their captors?
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Later player clarification: Leshy permanently lost 26 maximum HP due to the extraction. The success of any removal of residual necrosis is not established. Emily identifies Phoebe’s deity as Cthulhu, whose name was spoken in character but not recognized by the party; no exact scene is backdated without evidence. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-14 Supplemental Text Clarifications - Owner Relay|December 14 owner-relayed clarifications]].

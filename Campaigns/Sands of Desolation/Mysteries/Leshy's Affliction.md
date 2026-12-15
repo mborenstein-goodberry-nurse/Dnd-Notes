@@ -4,7 +4,7 @@ date: 12-14-2026
 campaign: Sands of Desolation
 world: Astodan
 status: 'Partially Answered'
-summary: 'An undead termite-like parasite was consuming Leshy’s core and has been removed and killed. Why he was held in the arena, whether the residual necrosis can be removed, and whether his lost maximum HP can recover remain unknown.'
+summary: 'The undead termite-like parasite was removed and killed; Leshy permanently lost 26 maximum HP. Why he was held in the arena and whether residual necrosis can be removed remain unknown.'
 people:
 - '[[Leshy]]'
 - '[[Phoebe]]'
@@ -176,3 +176,6 @@ if (!hasAssociations) {
 
 - [[Leshy]]
 - [[Defeat the Necropolis]]
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Emily confirms 26 maximum HP loss is permanent. Residual necrosis, capture and the arena’s purpose remain unresolved; retain Partially Answered. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-14 Supplemental Text Clarifications - Owner Relay|December 14 owner-relayed clarifications]].

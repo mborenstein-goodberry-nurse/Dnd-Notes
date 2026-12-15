@@ -53,7 +53,7 @@ party: Material Plane
 > > > > [!todo|green no-title no-icon]
 > > > > ### People & Encounters
 > > > > - [[Anyone]], [[Everyone]], [[Boofie]], [[Leshy]]
-> > > > - Blitzcore, Deathgazer Goon (names provisional), undead priest, ethereal skeletons
+> > > > - Blitzbone, Death Gazer Gore, undead priest, ethereal skeletons
 > > >
 > > > > [!todo|purple no-title no-icon]
 > > > > ### Gains
@@ -140,8 +140,8 @@ Meanwhile, [[Everyone]] tells [[Qhira]] that her companions are fighting for the
 > [!summary|red] Initiative!
 > - [[Phoebe]]
 > - [[Veldrin]] and [[Boofie]]
-> - Blitzcore (modified swallowing beast; spelling provisional)
-> - Deathgazer Goon (modified basilisk; spelling provisional)
+> - Blitzbone (modified swallowing beast)
+> - Death Gazer Gore (modified basilisk)
 > - [[Grayson]]
 > - Undead priest and ethereal audience act during the encounter; [[Qhira]] is in transit, [[Leshy]] restrained.
 > - Exact later initiative slots are not reliably recoverable from this recording; carry forward to Session 88.
@@ -167,3 +167,6 @@ The session ends mid-combat. [[Leshy]] is still partially chained; [[Phoebe]] re
 - Why are the arena grounds deserted, and who provided the fresh healing pie?
 - [[Leshy's Affliction]] — Why was Leshy restrained and kept alive by the gladiatorial beasts?
 - How are the ethereal audience and priest connected to the Necropolis and its master?
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Wiley confirms the gladiatorial beasts' names **Blitzbone** and **Death Gazer Gore**. The priest's name/title and interval since the arena’s last use remain undetermined. The earlier spellings remain in original sources; no complete creature statblocks are known or added. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-14 Supplemental Text Clarifications - Owner Relay|December 14 owner-relayed clarifications]].

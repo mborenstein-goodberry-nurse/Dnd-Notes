@@ -52,7 +52,7 @@ party: Material Plane
 > > > > [!todo|green no-title no-icon]
 > > > > ### People & Encounters
 > > > > - [[Anyone]], [[Everyone]], [[Boofie]], [[Leshy]]
-> > > > - Blitzcore, Deathgazer Goon (names provisional), undead priest / flaming skull, ethereal skeletons
+> > > > - Blitzbone, Death Gazer Gore, undead priest / flaming skull, ethereal skeletons
 > > >
 > > > > [!todo|purple no-title no-icon]
 > > > > ### Gains
@@ -101,8 +101,8 @@ The arena contains [[Veldrin]], downed near the chains; [[Grayson]], paralyzed a
 > 2. [[Leshy]]
 > 3. [[Veldrin]]
 > 4. [[Boofie]]
-> 5. Blitzcore (initially down)
-> 6. Deathgazer Goon
+> 5. Blitzbone (initially down)
+> 6. Death Gazer Gore
 > 7. [[Grayson]]
 > 8. [[Qhira]]
 > 9. Ethereal skeletons and undead priest
@@ -158,3 +158,6 @@ The flaming skull revives after further attacks from Phoebe. Its successive form
 - What is the powerful force sensed in a nearby cage?
 - [[The Regenerative Material of the Necropolis]] — What will Everyone reveal about the regenerative material and forge?
 - How does Lunitari's pendant redirect stored surges? Bad surge 8 remains stored and unrevealed; do not consult the surge table.
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Wiley confirms the gladiatorial beasts' names **Blitzbone** and **Death Gazer Gore**. The priest's name/title and interval since the arena’s last use remain undetermined. The earlier spellings remain in original sources; no complete creature statblocks are known or added. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-14 Supplemental Text Clarifications - Owner Relay|December 14 owner-relayed clarifications]].
