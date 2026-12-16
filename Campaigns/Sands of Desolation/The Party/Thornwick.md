@@ -28,6 +28,9 @@ relations:
 - person: '[[Gork]]'
   type: Has sidekick
   certainty: Confirmed (December 4–5 clarification)
+- person: '[[Worlds/Astodan/People/Johnwick Nightshade|Johnwick Nightshade]]'
+  type: Son
+  certainty: Confirmed; name verified by retrospective DM clarification
 image: '[[z_Assets/Sands of Desolation/Thornwick.jpg]]'
 party: Shadowfell
 ---
@@ -336,7 +339,7 @@ if (mysteries.length) {
 - **Personal mystery:** [[Where Is Thornwick's Son|Where is Thornwick's missing son?]] This remains unresolved by the end of Session 12.
 - **[[We Meet the Fox]] (Session 12):** Learned the axe has a curse affecting non-dwarf wielders and changing their stature. [[Diane]] used *[[Greater Restoration]]* to undo the immediate physical transformation. His **separate fused skull-mask curse remained**. A dark visitor taunted him about his kingdom and son and induced him to agree to play an unclear game; no precise binding terms were established. The visitor's identity as [[The Fox|the Fox]] is confirmed only out of character.
 
-- **[[We find Thornwick's Son]] (Session 13):** [[Diane]] successfully scryed upon Thornwick's missing son, tentatively called **Johnwick Nightshade** (spelling unverified), showing him alive in an unknown castle near a winged intelligent undead figure. The figure noticed and destroyed the scrying sensor. Thornwick was relieved yet uneasy. [[The Fox]]'s connection to Thornwick's mask and [[Grayson]]'s coin remains a lead, not proof that the two objects are identical.
+- **[[We find Thornwick's Son]] (Session 13):** [[Diane]] successfully scryed upon Thornwick's missing son, [[Johnwick Nightshade]], showing him alive in an unknown castle near a winged intelligent undead figure. The figure noticed and destroyed the scrying sensor. Thornwick was relieved yet uneasy. [[The Fox]]'s connection to Thornwick's mask and [[Grayson]]'s coin remains a lead, not proof that the two objects are identical.
 - **[[The Session of Surge]] (Session 15):** While in [[New Phyrexia]], Wild Magic briefly made Thornwick miniature and imposed an ally-contact condition. These were temporary effects; their exact carryover should not be assumed.
 
 - **[[Travel & Lore for Weary]] (Session 19):** Received counsel from [[Narci]] about his missing son, responsibility, and what kind of father he would be.

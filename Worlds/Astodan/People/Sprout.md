@@ -14,13 +14,13 @@ origin: null
 affiliations: []
 relations:
 - person: '[[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]]'
-  type: Former warlock familiar of
+  type: Former warlock familiar’s summoner
   certainty: Confirmed by player review (Session 34)
 - person: '[[Campaigns/Sands of Desolation/Other/Soren|Soren]]'
-  type: Adopted by
+  type: Reported adoptive caretaker
   certainty: Reported by Soren (Session 50)
-- person: '[[Stan Callahan-Morgan]]'
-  type: Likely current caretaker
+- person: '[[Worlds/Astodan/People/Stan Callahan-Morgan|Stan Callahan-Morgan]]'
+  type: Probable caretaker
   certainty: Probable
 aliases: []
 summary: Carrot golem formerly familiar to Arthur; presented to his adoptive father Stan in Session 80.
@@ -61,7 +61,7 @@ tags: []
 
 ## Description
 
-Sprout is the carrot golem warlock familiar of [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]]. No individual statistics or additional powers are established.
+A carrot golem formerly the warlock familiar of [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]]. Soren later says he adopted Sprout after Arthur’s apparent death. Weary presents Sprout to Arthur’s adoptive father [[Stan Callahan-Morgan]] in Session 80; Stan is the probable caretaker. No individual statistics, transfer or severance of the familiar bond, or additional powers are established.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -293,9 +293,11 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
+- **[[We find Thornwick's Son]] (Session 13):** The party attempts unsuccessfully to teach Sprout a backflip.
+- **[[A Deal Broken]] (Session 16):** Introduced to Jonks as Arthur’s carrot-shaped companion.
 - **[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]]:** Owlbear finds Sprout hidden in the cart; primarily a humorous rediscovery, not a new introduction.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** Suffers fire damage in the coach; later carried away by [[Campaigns/Sands of Desolation/Other/Soren|Soren]], who states he adopted Sprout following Arthur’s death. Later reunion and precise location unconfirmed.
+- **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** Suffers fire damage in the coach; later carried away by [[Campaigns/Sands of Desolation/Other/Soren|Soren]], who states he adopted Sprout following Arthur’s death. His intervening whereabouts before the Session 80 handover are unconfirmed.
 
 - **[[All's Well That Ends Well]] (Session 80):** Weary presents Sprout to Stan as a remembrance of Arthur. Owner believes Sprout remained with Stan; last known location is the family farm. Continued existence raises questions about Arthur but does not establish the mechanism.
 

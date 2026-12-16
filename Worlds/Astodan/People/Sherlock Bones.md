@@ -288,7 +288,7 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Rest in Embers]] (Session 67):** A skeleton [[Jonks]] animates from the remains at [[Ember's Rest]] to help lift a beam pinning [[Chalar-Nali]]. Jonks retains the skeleton that assists most effectively and names it Sherlock Bones. It is briefly mistaken for an enemy by [[Waffles]] and [[Aldren]]’s Sand Soldier. Its later persistence is unknown; no permanent companion role is assumed.
+- **[[Rest in Embers]] (Session 67):** Raised to help rescue Char, retained and named; briefly mistaken for an enemy. Undead is his last established status, not a guarantee of continued animation.
 
 ## Additional Details
 

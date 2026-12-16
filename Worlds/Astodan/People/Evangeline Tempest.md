@@ -5,19 +5,16 @@ date: 12-14-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Dead
-statusAsOf: '[[The Unforgetting]]'
+status: Unknown
+statusAsOf: null
 attitude: Unknown
 location: null
 home: null
 origin: null
 affiliations: []
-relations: 
-- person: '[[Graves Hellborne]]'
-  type: Reported spouse
-  certainty: Private Omnomicon research reported by Emily
+relations: []
 aliases: []
-summary: 'Reported second wife of Graves; mother of a son and daughter.'
+summary: Historical individual; public biographical details and present condition unestablished.
 portrait: null
 tags: []
 ---
@@ -55,7 +52,7 @@ tags: []
 
 ## Description
 
-According to Emily’s report of Damien’s earlier Omnomicon inquiry, she came from the Old Kingdoms of Sirvana, married Graves after Sanica’s reported death, had a son and a daughter and died of an unknown disease. Their names are not established by that inquiry. Mason recalls an island shaman who helped the previous campaign’s adventurers remove their slugs and now suspects this may have been Evangeline rather than Sanica. This identification is unconfirmed.
+Historical individual whose publicly established biography and present condition remain unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -287,9 +284,12 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-> [!warning]- Private research and theory
-> See [[The Unforgetting]] and [[Graves Wives Shared Identity Theory]]. Relationship to the woman in Soren’s visions is unconfirmed.
+No public biographical chronology is established in the current campaign.
 
 ## Additional Details
 
-*Source: [[The Unforgetting]] and Batch 26 player clarification. Private evidence; no assumption that the traveling parties know these details.*
+> [!warning]- Private character knowledge / reconstruction evidence
+> According to Emily’s report of Damien’s earlier Omnomicon inquiry, she came from the Old Kingdoms of Sirvana, married Graves after Sanica’s reported death, had a son and a daughter and died of an unknown disease. Their names are not established by that inquiry. Mason recalls an island shaman who helped the previous campaign’s adventurers remove their slugs and now suspects this may have been Evangeline rather than Sanica. This identification is unconfirmed.
+>
+> Reported status: deceased; this is attributed to private research, not public knowledge. See [[The Unforgetting]] and [[Graves Wives Shared Identity Theory]]. Emily’s theory that Sanica and Evangeline may be one individual and any connection to the woman in Soren’s visions remain unconfirmed. Preserve separate records. Source: Batch 26 player clarification.
+

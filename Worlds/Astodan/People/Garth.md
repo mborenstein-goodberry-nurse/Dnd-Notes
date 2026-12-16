@@ -297,3 +297,6 @@ if (mysteries.length) {
 - **[[What Goes Up, Must Come Down]] (Session 70):** Mentioned in the queen’s audience: party praises his loyalty and recommends commendation. Garth is not established as present; last observed location and statusAsOf remain unchanged.
 
 ## Additional Details
+
+His recognition of the Quest family name does not establish a pre-existing personal relationship with Weary. His political testimony and Old Guard affiliation are retained for Pass 2; the recommendation of commendation is not evidence of formal promotion.
+

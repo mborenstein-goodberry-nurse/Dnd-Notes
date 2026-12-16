@@ -13,11 +13,11 @@ home: null
 origin: null
 affiliations: []
 relations:
-- person: '[[Slick]]'
-  type: Accompanied by guardian
-  certainty: Session 77–78
-- person: '[[Jonks]]'
-  type: Marks and transforms
+- person: '[[Worlds/Astodan/People/Slick|Slick]]'
+  type: Accompanying guardian
+  certainty: Sessions 77–78
+- person: '[[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]]'
+  type: Recipient of mark and transformation
   certainty: Session 77
 aliases:
 - Krell
@@ -59,7 +59,7 @@ tags: []
 
 ## Description
 
-A large raven-like creature encountered near the northern spire, accompanied by a shield guardian. Agrees to help disable the spire and provide information about a secret entrance into the [[City of Brass (Shadowfell)|City of Brass]]. Casts [[Wall of Fire]] and demonstrates a legendary action of uncertain effect. Name provisional: Emily explicitly corrected Krell to Frell in contemporary messages; the following recap uses Krell.
+A large raven-like creature encountered near the northern spire, accompanied by a shield guardian. Agrees to help disable the spire and provide information about a secret entrance into the [[City of Brass (Shadowfell)|City of Brass]]. Casts [[Wall of Fire]] and demonstrates a legendary action of uncertain effect. Canonical spelling Frell follows Emily’s contemporary correction; Krell remains a source-spelling compatibility alias, not an independently established in-world alias.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -293,5 +293,7 @@ if (mysteries.length) {
 
 - **[[A Change of Feathers|A Change of Feathers]]:** Marks and transforms [[Jonks]].
 - **[[Quicky Licky Thornwicky]]:** Accompanies the party and assists in the assault; subsequent whereabouts unknown.
+
+- **Session 78 outcome:** Destruction of the northern spire meets the condition for the promised secret city entrance. No disclosure of the route, subsequent sighting, or explanation of his precise form is established.
 
 ## Additional Details

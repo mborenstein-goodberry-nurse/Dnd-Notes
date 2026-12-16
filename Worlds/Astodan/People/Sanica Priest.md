@@ -5,19 +5,16 @@ date: 12-14-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Dead
-statusAsOf: '[[The Unforgetting]]'
+status: Unknown
+statusAsOf: null
 attitude: Unknown
 location: null
 home: null
 origin: null
 affiliations: []
-relations: 
-- person: '[[Graves Hellborne]]'
-  type: Reported spouse
-  certainty: Private Omnomicon research reported by Emily
+relations: []
 aliases: []
-summary: 'Reported first wife of Graves; identified by Emily as the masked head priestess.'
+summary: Historical individual; public biographical details and present condition unestablished.
 portrait: null
 tags: []
 ---
@@ -55,7 +52,7 @@ tags: []
 
 ## Description
 
-Emily identifies her as the masked head priestess from Shadows Over Mourn. Mason subsequently withdrew his identification of Sanica as the island shaman who helped remove the party’s slugs; that recollection may instead concern Evangeline Tempest, but remains unconfirmed. Damien’s earlier Omnomicon research, as reported by Emily, names her as a woman from the Isles of Dreams who died before having children; cause of death unknown. Graves reportedly withdrew in guilt afterward.
+Historical individual whose publicly established biography and present condition remain unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -287,9 +284,12 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-> [!warning]- Private research and theory
-> See [[The Unforgetting]] and [[Graves Wives Shared Identity Theory]]. Emily suspects Sanica and Evangeline may be one individual under different identities; not confirmed.
+No public biographical chronology is established in the current campaign.
 
 ## Additional Details
 
-*Source: [[The Unforgetting]] and Batch 26 player clarification. Private evidence; no assumption that the traveling parties know these details.*
+> [!warning]- Private character knowledge / reconstruction evidence
+> Emily identifies her as the masked head priestess from Shadows Over Mourn. Mason subsequently withdrew his identification of Sanica as the island shaman who helped remove the party’s slugs; that recollection may instead concern Evangeline Tempest, but remains unconfirmed. Damien’s earlier Omnomicon research, as reported by Emily, names her as a woman from the Isles of Dreams who died before having children; cause of death unknown. Graves reportedly withdrew in guilt afterward.
+>
+> Reported status: deceased; this is attributed to private research, not public knowledge. See [[The Unforgetting]] and [[Graves Wives Shared Identity Theory]]. Emily’s theory that Sanica and Evangeline may be one individual and any connection to the woman in Soren’s visions remain unconfirmed. Preserve separate records. Source: Batch 26 player clarification.
+

@@ -24,6 +24,7 @@ people:
 - '[[Chalar-Nali]]'
 - '[[Frell]]'
 - '[[Slick]]'
+- '[[Johnwick Nightshade]]'
 places:
 - '[[Shadowfell (Astodan)]]'
 - '[[City of Brass (Shadowfell)]]'
@@ -58,7 +59,7 @@ party: Shadowfell
 
 #### Overview
 
-Thornwick seeks a reunion with his son. Learning the son’s whereabouts and circumstances belongs to the related mystery; the quest is to achieve the reunion itself.
+Thornwick seeks a reunion with his son, [[Johnwick Nightshade]]. Learning the son’s whereabouts and circumstances belongs to the related mystery; the quest is to achieve the reunion itself.
 
 #### Progression
 

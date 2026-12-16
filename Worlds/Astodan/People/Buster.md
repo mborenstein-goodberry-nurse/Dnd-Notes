@@ -14,8 +14,8 @@ origin: null
 affiliations: []
 relations:
 - person: '[[Campaigns/Sands of Desolation/The Party/Weary|Weary]]'
-  type: Companion of
-  certainty: Confirmed by player review (Session 31)
+  type: Companion’s summoner
+  certainty: Confirmed
 aliases: []
 summary: Imp companion acquired by Weary through a Wild Magic surge.
 portrait: null
@@ -293,3 +293,6 @@ if (mysteries.length) {
 
 > [!warning]- Reconstruction provenance
 > Zach’s contemporaneous notes and November 27, 2026 player/DM clarification. Later outcomes and unobserved mechanics are not established here.
+
+Last recorded at the Infinite Mausoleum checkpoint; no documented departure, death or abandonment. Distinct from Krieg’s transformation and Grayson’s earlier imp.
+

@@ -122,7 +122,7 @@ party: Material Plane
 
 ### Boofie returns
 
-Boofie, swept away in the previous session, makes a **[[Survival]] check of 18**. He appears limp but is riding the winds and returns to [[Veldrin]]. Veldrin has him shrink down and places him in his pocket. At approximately **575 feet** above the ground, Veldrin shoots an arrow toward the ground and teleports to its destination, arriving beside Leshy and Phoebe. He subsequently explains that his desire to fly in the balloon was associated with an image involving his child from approximately 400 years ago. This is new information to the party; the details of the experience remain unclear.
+Boofie, swept away in the previous session, makes a **[[Survival]] check of 18**. She appears limp but is riding the winds and returns to [[Veldrin]]. Veldrin has her shrink down and places her in his pocket. At approximately **575 feet** above the ground, Veldrin shoots an arrow toward the ground and teleports to its destination, arriving beside Leshy and Phoebe. He subsequently explains that his desire to fly in the balloon was associated with an image involving his child from approximately 400 years ago. This is new information to the party; the details of the experience remain unclear.
 
 ### Weary awakens
 

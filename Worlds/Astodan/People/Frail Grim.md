@@ -13,11 +13,11 @@ home: '[[Castle Ravenbrook]]'
 origin: null
 affiliations: []
 relations:
-- person: '[[Raven Queen]]'
-  type: Curator of artifacts; seeks release
+- person: '[[Worlds/Astodan/People/Raven Queen|Raven Queen]]'
+  type: Sovereign whose artifacts she curates and whose release she seeks
   certainty: Confirmed
-- person: '[[Bernard]]'
-  type: Commands guardian
+- person: '[[Worlds/Astodan/People/Bernard|Bernard]]'
+  type: Guardian
   certainty: Confirmed
 aliases: []
 summary: Nagpa curator of the Raven Queen’s artifacts; researching her release.
@@ -298,3 +298,6 @@ if (mysteries.length) {
 ## Additional Details
 
 The exact effects of the marks and her ritual research are unknown. Helpful describes assistance in this encounter, not unconditional trust.
+
+Her assistance with the route, orb and Queen’s captivity is established as advice and testimony rather than a guarantee of safe passage or proof of every asserted mechanism. Bernard’s restraint is on her instruction, not evidence of his personal hostility.
+

@@ -127,3 +127,9 @@ Passed all five review passes (48 approved decisions, including 6 final consiste
 - C13: First question reconciliation complete for carried items; broad historical question index remains a retrieval aid for Stage 8.
 - C07: Retain prior clocks; workflow transition deferred until approved later stage.
 - C04/C05/C09/C10/C11/C12/C14: prior scope and follow-up commitments retained. No fabricated missing journal; no source rename/deletion, feature redesign, hidden surge lookup or live branch change. The canonical transcript renaming commitment remains for the later appropriate housekeeping stage.
+
+## Stage 3 — People and Character Continuity, Pass 1
+
+- All six internal reviews (1A–1F) approved; 37 existing character profiles reviewed and three new canonical NPC notes approved. Overlay built; owner Live Review approved the remainder with two corrections: Dawn/Dusk left at the Western Border Gate for safety, and Stan Friendly. Live Review correction overlay issued; Git checkpoint pending.
+- [[Stage 3 - Pass 1 Review]] records the dispositions and owner decisions; [[Character Continuity Register]] tracks dependencies for later passes. [[Stage 3 - Pass 1 Import Manifest]] lists exact changed and new notes.
+- Next review after correction overlay import and Git checkpoint: Pass 2 political/faction figures. The baseline inventory and prior review history remain untouched.

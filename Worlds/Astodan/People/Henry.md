@@ -16,7 +16,7 @@ relations:
 - person: '[[Fredrick]]'
   type: Father
   certainty: Confirmed
-- person: '[[Freddy Jr.]]'
+- person: '[[Worlds/Astodan/People/Freddy Jr|Freddy Jr]]'
   type: Brother
   certainty: Confirmed
 aliases: []
@@ -58,7 +58,7 @@ tags: []
 
 ## Description
 
-A cursed Hell Knight whose armor is fused to demonic flesh. Retains identity and agency, fears discovery, and wants to remove the armor or escape Griffin Home. Subsequent destination and cure are unknown.
+A cursed Hell Knight and son of [[Fredrick]]; his armor is fused to demonic flesh. He retains his identity and agency, fears discovery, and wants to remove the armor or escape Griffin Home. He and his brother initially distrust Diane; Wasabi speaks to them in Abyssal and Phoebe offers sympathy. Their subsequent destination and cure remain unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -290,6 +290,6 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Old Friends, New Allies|Old Friends, New Allies]]:** The group helps him and his brother escape Griffin Home using magical camouflage and teleportation.
+- **[[Old Friends, New Allies|Old Friends, New Allies]]:** The group helps him and his brother escape Griffin Home using a potion, magical camouflage, the party cart and Vortex Warp. The rescue does not establish that the armor curse was lifted.
 
 ## Additional Details

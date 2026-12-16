@@ -293,6 +293,8 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Rescued alongside Kris, according to the player and Wiley.
 
+- **After Session 40:** No independent evidence places Kaleb with Kris during the Session 42 conversation or establishes his subsequent whereabouts. The nine years lost to a Banshee’s Wail refer to Kris, not automatically Kaleb.
+
 ## Additional Details
 
 > [!warning]- ✧ Out-of-Character Knowledge

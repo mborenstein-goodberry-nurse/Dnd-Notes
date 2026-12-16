@@ -12,7 +12,10 @@ location: '[[Worlds/Astodan/Places/Helm|Helm]]'
 home: null
 origin: null
 affiliations: []
-relations: []
+relations:
+- person: '[[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]]'
+  type: Former queen he served
+  certainty: DM confirmed former royal guard
 aliases:
 - Gyles
 - Gyles McCreedy
@@ -54,7 +57,7 @@ tags: []
 
 ## Description
 
-A firbolg bartender at [[Worlds/Astodan/Places/Loins Tavern|Loins Tavern]] in [[Worlds/Astodan/Places/Goldsmare|Goldsmare]], recalled as having a cow-like appearance. He recognizes [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] as Queen Isabel and kneels before her. Wiley confirms Giles formerly served as Isabel’s royal guard; his exact rank and duties remain unverified. His recognition helps the party discover that Isabelle can seek the reunification of the former Kingdom of Sirvanna.
+A firbolg bartender at [[Worlds/Astodan/Places/Loins Tavern|Loins Tavern]] in [[Worlds/Astodan/Places/Goldsmare|Goldsmare]], recalled as having a cow-like appearance. He recognizes [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] as Queen Isabel and kneels before her. Wiley confirms Giles formerly served as Isabelle’s royal guard in her earlier reign (not established as guard to the present Queen Isabel); his exact rank and duties remain unverified. His recognition helps the party discover that Isabelle can seek the reunification of the former Kingdom of Sirvanna.
 
 ## Relationships & Affiliations
 ```dataviewjs

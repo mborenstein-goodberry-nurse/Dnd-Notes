@@ -71,7 +71,7 @@ party: Material Plane
 > > - Triple B identifies the tricorn hat; Veldrin retains it. No scrying sensor breaks this time.
 > > ---
 > > **An ingenious alternative**
-> > - The party decides to leave the horses and wagon behind and build an air balloon.
+> > - The party decides to leave the horses and wagon at the Western Border Gate for the horses’ safety and build a hot air balloon.
 > > ---
 > > **The trouble with gills**
 > > - Weary produces the basket and fabric; a surge gives him gills. Diane dispels them and Phoebe removes the water bubble.
@@ -110,7 +110,7 @@ Triple B casts [[Identify]] on the magical tricorn hat Veldrin received from the
 
 ### An ingenious alternative
 
-Diane reiterates the expedition's objective ([[Defeat the Necropolis]], part of [[Oppose the Undead in the Material Plane]]): enter the [[Hallowed Bastion]], defeat [[Xerac]], and thereby disrupt his undead forces before Qhira retrieves the steel she seeks. The party discusses avoiding unnecessary engagements. Concerned about the danger to Dawn and Dusk, Diane considers leaving the reinforced wagon and horses at the border. Boofie's **[[Perception]] check of 6** reveals only sand, dust and ruined buildings in the distance. Diane casts Find Familiar and reports having Moana again. The party discusses how to recall the horses later.
+Diane reiterates the expedition's objective ([[Defeat the Necropolis]], part of [[Oppose the Undead in the Material Plane]]): enter the [[Hallowed Bastion]], defeat [[Xerac]], and thereby disrupt his undead forces before Qhira retrieves the steel she seeks. The party discusses avoiding unnecessary engagements. Concerned about the danger to [[Worlds/Astodan/People/Dawn|Dawn]] and [[Worlds/Astodan/People/Dusk|Dusk]], Diane considers leaving the reinforced wagon and horses at the [[Western Border Gate]]. Boofie's **[[Perception]] check of 6** reveals only sand, dust and ruined buildings in the distance. The party discusses how to recall the horses later.
 
 Veldrin proposes building an air balloon and using his air elemental companion to lift it, bypassing the undead on the ground. After considering the weight of the wagon and Leshy, the party decides to build a separate basket and balloon. Diane acknowledges her usual caution but agrees to try the plan. Triple B plays spoons and recalls his hometown (name unclear in the transcript).
 
@@ -126,7 +126,7 @@ Veldrin proposes building an air balloon and using his air elemental companion t
 
 [[Veldrin]] summons his air elemental myrmidon, a companion granted in the previous campaign through his connection to his goddess. It manifests as a suit of plate armor but lacks sufficient strength to lift the balloon. Veldrin offers to give up his ability to summon it permanently if his goddess grants the winds needed for this flight. His **[[Religion]] check of 16** succeeds; the elemental fades and the winds become favorable. He no longer retains that summon.
 
-[[Qhira]] determines how to assemble the balloon with a **tools check of 29**, and completes the work with Diane, Weary and Triple B by about four in the afternoon. The wicker basket is approximately **5 feet across**; the stated lift capacity is **2,400 pounds**. The wagon and horses are left behind. Veldrin guides the balloon by praying and singing to his goddess, using Religion checks rather than ordinary vehicle proficiency. The adventurers spot ruined settlements ahead and see Leshy investigating one of them.
+[[Qhira]] determines how to assemble the balloon with a **tools check of 29**, and completes the work with Diane, Weary and Triple B by about four in the afternoon. The wicker basket is approximately **5 feet across**; the stated lift capacity is **2,400 pounds**. The party leaves the wagon and both horses at the Western Border Gate to keep the horses out of danger. Veldrin guides the balloon by praying and singing to his goddess, using Religion checks rather than ordinary vehicle proficiency. The adventurers spot ruined settlements ahead and see Leshy investigating one of them.
 
 ### Scouting the Necropolis
 
@@ -164,5 +164,5 @@ Weary then teleports himself upward using his astral shard, intending to reach t
 - What are the exact properties of the [[Unidentified Magical Tricorn Hat|tricorn hat]] identified by Triple B? (The full Identify result is not available in the recording.)
 - [[The Emptying Necropolis]] — Who or what is responsible for the violent weather over the Necropolis?
 - Whom was Phoebe's deity referring to when discussing slow progress on her mission?
-- Where has Boofie been swept, and can the party reunite with him?
+- Where has Boofie been swept, and can the party reunite with her?
 - Can the party survive the aerial emergency and restore Weary's control?

@@ -14,10 +14,10 @@ origin: null
 affiliations: []
 relations:
 - person: '[[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]'
-  type: Sidekick to
+  type: Leader and companion
   certainty: Confirmed (December 4–5 clarification)
 aliases: []
-summary: Gnome sidekick to Thornwick; his soul was exchanged to bring Ozzy back. His soulless body remains with the Material Plane party; his soul and ultimate fate are unknown.
+summary: Gnome sidekick to Thornwick; soul exchanged to bring Ozzy back. His comatose body was last seen in the party cart at Crownsburrow; ultimate fate unknown.
 portrait: null
 tags: []
 ---
@@ -304,4 +304,4 @@ if (mysteries.length) {
 ## Additional Details
 
 > [!warning]- ✧ Out-of-Character Knowledge
-> The player recalls that [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] later became particularly attached to Gork. Vanessa clarifies that the attachment was partly Ozzy teasing Thornwick. The soul exchange is now anchored to Session 47 by Emily’s contemporary recap. Mason recalls proposing resurrection and being told it would not work; timing, reason and whether recovery is permanently impossible remain unconfirmed. Warrick was not involved in the recruitment account. The Session 68 cart encounter is now integrated; later references remain deferred.
+> The player recalls that [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] later became particularly attached to Gork. Vanessa clarifies that the attachment was partly Ozzy teasing Thornwick. The soul exchange is now anchored to Session 47 by Emily’s contemporary recap. Mason recalls proposing resurrection and being told it would not work; timing, reason and whether recovery is permanently impossible remain unconfirmed. Warrick was not involved in the recruitment account. The Session 68 cart encounter is now integrated; subsequent disposition remains unknown. The exchange does not establish consent or his attitude toward Ozzy.

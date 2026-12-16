@@ -19,9 +19,18 @@ relations:
 - person: '[[Weary]]'
   type: Brother-in-law
   certainty: Confirmed
-- person: "[[Worlds/Astodan/People/Gideon|Gideon]]"
-  type: "Named as her patron; helped attempt to restore her body"
-  certainty: "Wonder testimony (Session 27)"
+- person: '[[Campaigns/Sands of Desolation/The Party/Diane|Diane]]'
+  type: Sister-in-law
+  certainty: Confirmed
+- person: '[[Worlds/Astodan/People/Ernon Quest|Ernon Quest]]'
+  type: Father-in-law
+  certainty: Confirmed
+- person: '[[Worlds/Astodan/People/Divari Quest|Divari Quest]]'
+  type: Mother-in-law
+  certainty: Confirmed
+- person: '[[Worlds/Astodan/People/Gideon|Gideon]]'
+  type: Reported patron; attempted to restore her body
+  certainty: Wonder testimony (Session 27); not independently confirmed
 aliases:
   - Luz
 summary: "Warrick's wife; her luminous disembodied self was called Luz until she regained her body in Session 27 and reunited with Warrick after leaving the Caldera."
@@ -62,7 +71,7 @@ tags: []
 
 ## Description
 
-A blue female tiefling; the original person-of-interest entry identifies her as a **Celestial Warlock** (patron **not known at that earlier checkpoint**). In Session 27 she names [[Worlds/Astodan/People/Gideon|Gideon]] as her patron, a claim not independently confirmed. The player's later retrospective account identifies her as married to [[Warrick]], while the original notes more cautiously describe their relationship as that of companions. This difference in certainty is preserved for later corroboration. She traveled with the adventuring party during the original Astodan-series campaign, concealing her role as an accomplice.
+A blue female tiefling; the original person-of-interest entry identifies her as a **Celestial Warlock** (patron **not known at that earlier checkpoint**). In Session 27 she names [[Worlds/Astodan/People/Gideon|Gideon]] as her patron, a claim not independently confirmed. She is married to [[Warrick]], as she identifies herself in Session 27, consistent with the player’s retrospective account. Earlier notes called them companions; that historical wording is superseded. She traveled with the adventuring party during the original Astodan-series campaign, concealing her role as an accomplice.
 
 
 ## Relationships & Affiliations

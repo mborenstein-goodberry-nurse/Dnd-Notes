@@ -13,18 +13,18 @@ home: null
 origin: null
 affiliations: []
 relations:
-- person: '[[Vigor]]'
-  type: Chosen of
-  certainty: Confirmed (Session 52; servant in Session 19)
 - person: '[[Bastion]]'
   type: Ally; grants sight within the Bauble
   certainty: Confirmed (Session 52)
 - person: '[[Worlds/Astodan/People/Bane|Bane]]'
   type: Former apparent co-guardian; allegiance uncertain after S57
   certainty: Confirmed (Session 52)
-- person: '[[Warrick]]'
-  type: Prospective successor
-  certainty: Intended succession; Session 57
+- person: '[[Worlds/Astodan/People/Vigor|Vigor]]'
+  type: Divine patron; Creator served as Chosen
+  certainty: Confirmed (S52; servant in S19)
+- person: '[[Worlds/Astodan/People/Warrick|Warrick]]'
+  type: Pupil; proposed successor
+  certainty: Mentorship confirmed; intended succession (Session 57)
 aliases: []
 summary: Blind monk and shaman; Vigor's Chosen, protector of the continent and mentor to Warrick.
 portrait: null
@@ -64,7 +64,7 @@ tags: []
 
 ## Description
 
-Narci is a **blind monk and shaman**, the Chosen of [[Vigor]]. Calm, reflective and advisory, she guides others through personal uncertainty and can restore memories, though not necessarily a missing soul. Trained by her predecessor, she is bound to the continent and ordinarily acts as protector and guide within the limits of her divine role. [[Bastion]] grants her sight within [[The Bauble]]. She survived grievous injury during the theft of the orb from the [[Tree of Life]] and intends to pass her mantle to [[Warrick]]; the succession is not established as complete. She also directs the Shadowfell expedition against the Fox and communicates with the adventurers through an illusory firefly. The limits of that remote communication are unknown.
+Narci is a **blind monk and shaman**, the Chosen of [[Vigor]]. Calm, reflective and advisory, she guides others through personal uncertainty and can restore memories, though not necessarily a missing soul. Trained by her predecessor, she is bound to the continent and ordinarily acts as protector and guide within the limits of her divine role. [[Bastion]] grants her sight within [[The Bauble]]. Warrick reports that her mentorship helped him change and that she is helping Wonder. She survived grievous injury during the theft of the orb from the [[Tree of Life]] and intends to pass her mantle to [[Warrick]]; the succession is not established as complete. She also directs the Shadowfell expedition against the Fox and communicates with the adventurers through an illusory firefly. The limits of that remote communication are unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -308,7 +308,7 @@ if (mysteries.length) {
 
 - **[[The Gay Clicker]] (Session 57):** Grievously wounded when the orb is stolen, but stabilized and healed. Explains her conclusion that the guardians were protecting the orb halves from the undead. Writes to Warrick intending to pass her mantle; no succession occurs.
 
-- **[[We Go Under Mourn]] (Session 63):** Tasks Shadowfell expedition with severing planar connection, provides emergency Beaconer Plant and guide. Original portal closes early; communicates through illusory firefly. Defers question about Arcana Unleashed.
+- **[[We Go Under Mourn]] (Session 63):** Has scars and traces of necrosis following her injuries; recovering. Tasks Shadowfell expedition with severing planar connection, provides emergency Beaconer Plant and guide. Original portal closes early; communicates through illusory firefly. Defers question about Arcana Unleashed.
 
 ## Additional Details
 

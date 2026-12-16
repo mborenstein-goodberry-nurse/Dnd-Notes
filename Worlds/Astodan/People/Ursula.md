@@ -294,6 +294,7 @@ if (mysteries.length) {
 - **Before the campaign:** Ursula dies in Cinderfang's lair. The date and precise circumstances remain unverified beyond Jonks's account.
 - **[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]]:** Jonks recognizes the site of her death and revisits his grief.
 
+- **[[Rest in Embers]] (Session 67):** Jonks relives his past and grief for Ursula during the rescue at Ember’s Rest. Her death was part of the history that led him to escape servitude; Cinderfang’s intent remains disputed.
 
 ## Additional Details
 

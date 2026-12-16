@@ -6,15 +6,21 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Alive
-statusAsOf: '[[The Scales Tip]]'
+statusAsOf: '[[Diamonds are a Girl''s Best Friend]]'
 attitude: Helpful
-location: null
+location: '[[Crownsburrow]]'
 home: null
 origin: null
 affiliations: []
-relations: []
+relations:
+- person: '[[Campaigns/Sands of Desolation/The Party/Phoebe|Phoebe]]'
+  type: Spouse (reported)
+  certainty: Couple confirmed by Emily (S57); marriage recalled by Mason, not independently verified
+- person: '[[Worlds/Astodan/People/God of the Deep|God of the Deep]]'
+  type: Divine patron
+  certainty: Shared divine presence and Alathrax’s testimony
 aliases: []
-summary: Deep Scion following divine summons; reportedly dealing with skeletal creatures at sea.
+summary: Deep Scion and companion from the previous campaign; departed Crownsburrow on a divine summons toward Astofen.
 portrait: null
 tags: []
 ---
@@ -52,7 +58,7 @@ tags: []
 
 ## Description
 
-A **Deep Scion** who says he drowned at sea and was restored by his lord. His trident carries the same divine presence as [[Phoebe]]'s amulet. He traveled briefly with the adventurers before departing from [[Crownsburrow]] to pursue a divine summons in [[Astofen]] via the whirlpool near the [[Dwarven Forge]]. The ritual’s purpose and precise subsequent whereabouts remain unknown. Phoebe’s deity reports he is dealing with skeletal creatures at sea (Session 85); no direct sighting.
+A **Deep Scion** who says he drowned at sea and was restored by his lord. His trident carries the same divine presence as [[Phoebe]]'s amulet. He and Phoebe return from the previous campaign as a couple; Mason recalls that they are married. He traveled briefly with the adventurers before departing from [[Crownsburrow]] to pursue a divine summons in [[Astofen]] via the whirlpool near the [[Dwarven Forge]]. The ritual’s purpose and precise subsequent whereabouts remain unknown. His last directly observed departure is from Crownsburrow in Session 59; subsequent whereabouts are unverified.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -284,9 +290,14 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
+- **[[The Gay Clicker]] (Session 57):** Returns with Phoebe, introduced as a couple from the prior campaign.
+
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** The party identifies him as the person who informed Queen Isabel about the orb, but not its locations.
 
 - **[[Diamonds are a Girl's Best Friend]] (Session 59):** Deep Scion, originally recruited with [[Phoebe]]. Reveals his aquatic form in Bloomsburrow. Says he drowned at sea and was restored by his lord. His trident carries the same divine presence as Phoebe’s amulet. Leaves in Crownsburrow to travel toward Astofen via the Dwarven Forge whirlpool; ritual unknown.
 
-- **[[The Scales Tip]] (Session 85):** The God of the Deep tells Phoebe that Alathrax is dealing with skeletal creatures at sea; exact location unknown.
-
 ## Additional Details
+
+> [!warning]- Private character knowledge and reconstruction provenance
+> In [[The Scales Tip]] (Session 85), the God of the Deep tells Phoebe that Alathrax is dealing with skeletal creatures at sea. This is a report to Phoebe, not a direct sighting or precise location. Emily explicitly describes them as a couple in legacy Session 63 / Recording 16 (A16, approx. 01:38:57–01:39:07); Batch 17 notes refer to Phoebe’s later marriage, and Mason recalls the marriage during Stage 3. Spouse is recorded as reported pending an unambiguous source.
+

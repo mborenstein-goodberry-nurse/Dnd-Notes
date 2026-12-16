@@ -18,11 +18,11 @@ home: '[[Ember''s Rest]]'
 origin: null
 affiliations: []
 relations:
-- person: '[[Raven Queen]]'
-  type: Personal guard
+- person: '[[Worlds/Astodan/People/Raven Queen|Raven Queen]]'
+  type: Sovereign served as personal guard
   certainty: Confirmed
-- person: '[[Wynn]]'
-  type: Oversaw banishment
+- person: '[[Campaigns/Sands of Desolation/The Party/Wynn|Wynn]]'
+  type: Former resident whose banishment she oversaw
   certainty: Confirmed
 portrait: null
 ---
@@ -60,7 +60,7 @@ portrait: null
 
 ## Description
 
-Chalar-Nali, called **Char**, leads the [[Shadar-Kai]] encampment of [[Ember's Rest]] and serves in the [[Raven Queen]]’s personal guard. She wears elegant dark armor and uses meditation to endure severe pain. Rescued from the ruins by [[Jonks]] and his skeletons, she recognizes his mark and asks for assistance. She oversaw [[Wynn]]’s exile, which she describes as arising from pain rather than punishment, but leaves its explanation for Wynn to discover. She reports that the Fox and [[Nightwalker|Nightwalkers]] attacked her people in reprisal for a hunting-ground fire. With approximately ten survivors, she offers salvaged weapons, [[Light Bomb]], a map of the spires and possible future assistance in return for disrupting the beacons. Her account is testimony, not independent proof of every cause.
+Chalar-Nali, called **Char**, leads the [[Shadar-Kai]] encampment of [[Ember's Rest]] and serves in the [[Raven Queen]]’s personal guard. She wears elegant dark armor and uses meditation to endure severe pain. Rescued from the ruins by [[Jonks]] and his skeletons, she recognizes his mark and asks for assistance. She is glad that Wynn and Tessa survived and believes their parents are most likely dead, without confirming their remains. She oversaw [[Wynn]]’s exile, which she describes as arising from pain rather than punishment, but leaves its explanation for Wynn to discover. She reports that the Fox and [[Nightwalker|Nightwalkers]] attacked her people in reprisal for a hunting-ground fire. With approximately ten survivors, she offers salvaged weapons, [[Light Bomb]], a map of the spires and possible future assistance in return for disrupting the beacons. Her account is testimony, not independent proof of every cause.
 
 ## Relationships & Affiliations
 ```dataviewjs

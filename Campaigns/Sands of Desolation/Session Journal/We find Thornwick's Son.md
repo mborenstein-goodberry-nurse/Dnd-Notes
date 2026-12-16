@@ -48,7 +48,7 @@ gameDate: Unknown (historical date not verified)
 > > > [!grid|col-2]
 > > > > [!todo|green no-title no-icon]
 > > > > ### People
-> > > > - **Thornwick's son (possibly Johnwick Nightshade; spelling pending)** <span class="new-tag">new</span> — alive, apparently in his early twenties, seen in a castle with undead inhabitants
+> > > > - [[Johnwick Nightshade|Thornwick's son]] <span class="new-tag">new</span> — alive, apparently in his early twenties, seen in a castle with undead inhabitants
 > > > > - **Unidentified winged undead** <span class="new-tag">new</span> — intelligent, white-boned figure with angelic-looking wings and a large blade; destroyed the scrying sensor
 > > >
 > > > > [!todo|purple no-title no-icon]
@@ -140,7 +140,7 @@ The bone golem's dreadful laughter **frightened two characters** whose identitie
 > [!warning]- ✧ Out-of-Character / Reconstruction Provenance — Batch 5
 > **Source base:** Original Session 13 journal, **`We find Thornwick's Son.md`**, dated **December 27, 2024**; **B24 (`Recording 24`)**, which opens with the group's camp departure and the successful scry; **B25 (`Recording 25`)**, which begins directly after B24's break and continues into the Wastes ambush. The Phase 2 evidence ledger labels B24 **high-confidence Session 13** and B25 **Session 13–14 boundary, medium confidence**. The original Session 13 journal's final note about familiar augmentations strongly supports keeping B25's **opening ambush** with Session 13. The battle's conclusion is not in B25 and is mentioned in the original Session 14 journal.
 >
-> **Scrying name:** The recording alternates among forms that sound like “Thornwick Nightshade Jr.,” “John Wick Nightshade,” and “John Thornwick Nightshade”; the original journal writes **“Johnwick Nightshade.”** The player believes the original spelling is correct but will verify later. Use **Johnwick Nightshade (provisional)**; no separate canonical Person note yet.
+> **Scrying name:** The recording alternates among forms that sound like “Thornwick Nightshade Jr.,” “John Wick Nightshade,” and “John Thornwick Nightshade”; the original journal writes **“Johnwick Nightshade.”** The player initially believed the original spelling correct. Retrospective November 23 DM clarification confirms **Johnwick Nightshade**; see [[Johnwick Nightshade]]. The original recording variants remain preserved.
 >
 > **Power and ancestry:** The fairy's apparent age, position, possible oath, and comfort around the undead are observations/inferences in the scene. The group's speculation about how time flows across planes is **not an established explanation** for the child's apparent age. The castle's location and the winged undead's identity remain unknown.
 >

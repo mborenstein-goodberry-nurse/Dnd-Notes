@@ -32,8 +32,8 @@ tags: []
 **Interior:** Warm red decor and a worn rug give the otherwise crowded space a homey feeling. Crates and foraged supplies sit under the front window. A tail-friendly couch, blanket, coat rack, shelves of jars and keepsakes, a bookcase, writing supplies, and a wall-mounted bunk provide living and working space.
 
 **Horses:**
-- **Dawn** — [[Diane]]'s pinto horse.
-- **Dusk** — [[Weary]]'s dark bay horse.
+- **[[Worlds/Astodan/People/Dawn|Dawn]]** — [[Diane]]'s pinto horse.
+- **[[Worlds/Astodan/People/Dusk|Dusk]]** — [[Weary]]'s dark bay horse.
 
 #### Stats
 
@@ -53,7 +53,9 @@ The source provides **no mechanical vehicle statistics**, carrying capacity, spe
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** Fire and Fireball damage the cart; the orb consumes part of a wall and KJ. Diane frees Dawn and Dusk. A wish transports the damaged cart outside Renline; it is later returned to the Drinkie Pad.
 - **[[Campaigns/Sands of Desolation/Session Journal/Pong Lenis|Pong Lenis]] (Session 51):** Pong Lenis is commissioned to repair the cart, replace wheels and rims, add a metal roof, extend it by five feet and fit a fireplace and chimney for **10 GP**. Additional grounding anchor (**2 GP**), bedding/couch refurbishment (**7 SP**) and provisions are ordered. Resin-contaminated flooring is to be removed; a glass-covered sample case is commissioned for **3 GP, 5 SP**. Dawn and Dusk are located nearby but retrieval is not explicitly shown in this session.
-- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Original journal confirms the repaired/upgraded cart is collected and travels to Gilbert's Guild Gate and then the Woods of Wonder. Bastion carries it into the Bauble. Last confirmed location: [[Worlds/Astodan/Places/Gaia's Cradle|Gaia's Cradle]]. Individual completion of each commissioned extra is not independently verified.
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Original journal confirms the repaired/upgraded cart is collected and travels to Gilbert's Guild Gate and then the Woods of Wonder. Bastion carries it into the Bauble. At this checkpoint the cart was at [[Worlds/Astodan/Places/Gaia's Cradle|Gaia's Cradle]]. Individual completion of each commissioned extra is not independently verified.
+
+- **[[Penny in the Air...]] (Session 81):** The party leaves the caravan and Dawn and Dusk at the [[Western Border Gate]] to keep the horses out of danger while traveling by hot air balloon. This is the last documented location at the review cutoff; later retrieval remains unconfirmed.
 
 ## Inventory & Shelf of Oddities
 

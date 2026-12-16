@@ -291,6 +291,8 @@ if (mysteries.length) {
 
 - **[[Rest in Embers]] (Session 67):** Rescued by [[Wynn]] and treated by the adventurers; remains in the settlement while they depart toward the spires.
 
+- **Session 67, continued:** Ozzy asks Tessa about Wynn’s banishment but does not obtain its explanation. Wynn spends time with Tessa before rejoining the expedition; she remains with Char and the survivors.
+
 ## Additional Details
 
 

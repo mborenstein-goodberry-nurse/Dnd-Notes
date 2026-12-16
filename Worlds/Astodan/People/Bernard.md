@@ -13,8 +13,8 @@ home: null
 origin: null
 affiliations: []
 relations:
-- person: '[[Frail Grim]]'
-  type: Guardian serving
+- person: '[[Worlds/Astodan/People/Frail Grim|Frail Grim]]'
+  type: Master
   certainty: Confirmed
 aliases: []
 summary: Shield guardian serving Frail Grim; guards and magically seals the castle.
@@ -292,3 +292,6 @@ if (mysteries.length) {
 - **[[Castlevania]] (Session 65):** Admits the visitors, secures the castle and restrains Wynn and Waffles on Frail Grim’s orders.
 
 ## Additional Details
+
+Indifferent remains appropriate to the demonstrated conduct; his response to Wynn and Waffles follows Frail Grim’s orders, not independently established animosity.
+

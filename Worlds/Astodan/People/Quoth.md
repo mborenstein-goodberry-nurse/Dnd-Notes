@@ -13,9 +13,9 @@ home: null
 origin: null
 affiliations: []
 relations:
-- person: '[[Zayn Elrash]]'
-  type: Companion
-  certainty: Confirmed
+- person: '[[Worlds/Astodan/People/Zayn Elrash|Zayn Elrash]]'
+  type: Long-standing companion and former animal-companion caretaker
+  certainty: Prior campaign and retrospective owner confirmation
 aliases: []
 summary: Returning raven companion of Zayn Elrash; current form not confirmed.
 portrait: null
@@ -287,7 +287,7 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-Earlier undated encounter: Arthur and Thornwick found Quoth tending the badly injured Zayn. Exact session remains unverified.
+Earlier undated encounter: Arthur and Thornwick found Quoth tending the badly injured Zayn on life support in the Pirate King’s castle basement. Arthur used Lay on Hands to help Zayn. Exact session remains unverified.
 
 ## Additional Details
 

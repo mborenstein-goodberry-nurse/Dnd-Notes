@@ -13,8 +13,8 @@ home: null
 origin: null
 affiliations: []
 relations:
-- person: '[[Phoebe]]'
-  type: Companion
+- person: '[[Campaigns/Sands of Desolation/The Party/Phoebe|Phoebe]]'
+  type: Companion’s caretaker
   certainty: Confirmed
 aliases: []
 summary: Phoebe’s Treant companion; parasite removed, with necrotized core tissue and permanent loss of 26 maximum HP.
@@ -55,9 +55,7 @@ tags: []
 
 ## Description
 
-A large tree creature accompanying [[Phoebe]], formerly a small shrub. Identified as a treant in the recording; uses the Animal Companions module (player-confirmed). Phoebe affectionately refers to Leshy as her son.
-
-Approximately 24–25 feet tall; uses the **Animal Companions module** (owner confirmed). In S88 an unidentified entity is moving within his chest and consuming him internally. He exhibits withered, undead-like characteristics; no definitive undead transformation established. In S89 the parasite is removed and killed; remaining necrosis is unresolved; later clarification confirms the 26 maximum HP loss is permanent.
+A **treant** companion of [[Phoebe]], formerly a small shrub, now approximately 24–25 feet tall. He uses the Animal Companions module (player-confirmed). Phoebe affectionately calls him her son; this is not evidence of a separate child. In S88 he exhibits withered, undead-like characteristics as a parasite consumes him internally. In S89 Phoebe removes and kills the parasite, leaving unresolved necrotized tissue and a permanent loss of **26 maximum HP**, confirmed by Emily. No definitive undead transformation or further cure is established.
 
 ## Relationships & Affiliations
 ```dataviewjs
