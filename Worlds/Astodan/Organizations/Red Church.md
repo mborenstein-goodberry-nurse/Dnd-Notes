@@ -89,6 +89,8 @@ alignment: Unaligned
 
 An emerging religious movement centered on the Red Queen in the [[Griffin Empire]]. [[Garth]] and [[Zonk]] reported red bishops and paladins, increasing influence and exclusion of nonhumans. [[Alaric]], the Red Bishop, is a priest and established [[Grand Arbiters|Grand Arbiter]]. In [[Hit the Ground Running|Session 68]] red-robed scribes spread the queen’s gospel in the capital and [[Biara]] is exposed. The organization’s wider membership, true purpose and members’ knowledge of the deception remain unresolved.
 
+Alaric’s historical role remains confirmed; his individual office and the surviving movement’s standing after Biara’s defeat are unknown, not presumed dissolution or dismissal.
+
 ## Purpose & Activities
 
 Spreads the Red Queen’s gospel and exercises religious influence in the capital. [[Alaric]] requires a contract of servitude before a royal audience. The degree to which all church members participate knowingly is unknown.
@@ -312,4 +314,3 @@ if (quests.length) {
 **Metadata scope:** [[Griffin Empire]] is the broad geographic base; no exact headquarters building is confirmed. The parent link records the movement’s allegiance to the Red Queen, exposed as [[Biara]] in [[Hit the Ground Running]]. Its formal legal standing and operational chain of command remain unknown.
 
 The previous hostile orientation describes the encountered movement; its post-defeat organization and attitude remain unverified.
-

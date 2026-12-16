@@ -67,6 +67,8 @@ summary: Former constituent of Sirvana, named as a reunification objective.
 
 A successor sub-kingdom of [[Worlds/Astodan/Places/Sirvanna|Sirvanna]], named by the party as a potential target for recognition of Isabel in Session 42. Current leadership and boundaries remain unverified.
 
+The original pre-session world overview (pp. 41, 46) names [[Worlds/Astodan/People/Alberic de Bordeleaux|Alberic de Bordeleaux]] as its monarch (King Albert in the raw notes, possible spelling variant), describes efforts toward peaceful separation with Heralds of Draconia and Griffin Empire support, and names alliances with Sun Home and the Arbiters of Reason. These historical claims are not confirmation of present leadership, successful separation or attendance at the Helm summit.
+
 ## Notable Locations
 ```dataviewjs
 const current = dv.current();

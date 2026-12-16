@@ -64,6 +64,8 @@ A cleric associated with the stolen charm previously found on [[Campaigns/Sands 
 
 The pendant may be connected to [[Worlds/Astodan/People/Auriel Tabbris|Auriel Tabbris]] and [[Campaigns/Sands of Desolation/The Party/Diane|Diane]]. Joseph is Diane’s biological father, confirmed by Wiley; Gavin’s earlier recollection that her missing father’s name began with J is consistent with this identification. Marriage to Auriel, the pendant’s identity and the exact revelation scene are not established. See [[Campaigns/Sands of Desolation/Mysteries/Diane’s Biological Father|Diane’s Biological Father]].
 
+In Session 43 Lunitari suggests calling someone from the court, giving Joseph as an example. This supports a possible court connection but identifies neither the court nor an official office or delegation. His attendance and survival of the summit do not establish that he signed as a political representative.
+
 ## Relationships & Affiliations
 ```dataviewjs
 const current = dv.current();
@@ -313,4 +315,3 @@ if (mysteries.length) {
 
 > [!warning]- Reconstruction lead — not established
 > Diane’s childhood flashback may have included a second adult, per Mason’s tentative recollection. Available evidence does not establish the person as Joseph or establish a previous acquaintance with Gavin. See [[Auriel Tabbris]].
-

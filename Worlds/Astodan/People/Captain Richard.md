@@ -59,6 +59,8 @@ tags: []
 
 Night-shift captain commanding battle-worn defenders against undead incursions. Remains to protect civilians and his soldiers. Possibly affiliated with the [[Old Guard]], per tentative owner recollection; not confirmed.
 
+At the fortified Western Border Gate he chooses to stay with his defenders rather than follow the company into undead territory. His cooperation does not establish membership in the Old Guard or responsibility for Dawn and Dusk when the horses are later left at the gate.
+
 ## Relationships & Affiliations
 ```dataviewjs
 const current = dv.current();

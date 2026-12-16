@@ -89,6 +89,8 @@ alignment: Unaligned
 
 An identified military group or rank within the [[Griffin Empire]], encountered at [[Crownsburrow]] and in the capital. They wear ornate armor, some with concealed Infernal markings. [[Vandur Hillcrest]] identifies himself as a Vindicator. Their formal chain of command and relationship to the [[Red Templars]] remain uncertain.
 
+Vandur’s historical membership is confirmed; neither his later affiliation nor his personal transformation or death is established by the group’s involvement in the castle.
+
 ## Purpose & Activities
 
 Inspect travelers, enforce restrictions, and escort the party to the Red Queen. Eight transform into half-devil hybrids when [[Biara]] is exposed. The [[Omnomicon]] subsequently describes the transformative reinforcement runes; not all Vindicators are proven to bear them.
@@ -306,4 +308,3 @@ if (quests.length) {
 ## Additional Details
 
 **Metadata scope:** [[Griffin Empire]] is the broad geographic base; no exact headquarters building is confirmed. The parent link records broad affiliation with the [[Griffin Empire]] as a state; the encountered Vindicators serve the Red Queen, but their precise reporting hierarchy remains unknown.
-

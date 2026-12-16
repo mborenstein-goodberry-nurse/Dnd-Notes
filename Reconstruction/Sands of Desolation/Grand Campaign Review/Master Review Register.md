@@ -133,3 +133,10 @@ Passed all five review passes (48 approved decisions, including 6 final consiste
 - All six internal reviews (1A–1F) approved; 37 existing character profiles reviewed and three new canonical NPC notes approved. Overlay built; owner Live Review approved the remainder with two corrections: Dawn/Dusk left at the Western Border Gate for safety, and Stan Friendly. Live Review correction overlay issued; Git checkpoint pending.
 - [[Stage 3 - Pass 1 Review]] records the dispositions and owner decisions; [[Character Continuity Register]] tracks dependencies for later passes. [[Stage 3 - Pass 1 Import Manifest]] lists exact changed and new notes.
 - Next review after correction overlay import and Git checkpoint: Pass 2 political/faction figures. The baseline inventory and prior review history remain untouched.
+
+## Stage 3 — People and Character Continuity, Pass 2
+
+- Owner approved 2A–2E, including the later revision to defer Scarro and Damascus standalone profiles. Seventeen existing NPCs reviewed/amended (four targeted after Pass 1), five new historical NPC profiles approved; political continuity corrections limited to related notes.
+- Standalone character profile threshold adopted: meaningful value beyond associated records, not a name and title alone. Preserve scarce or ambiguous evidence in existing relevant notes. Distinguish historical office, current affiliation, sovereignty, cooperation and individual allegiance.
+- [[Stage 3 - Pass 2 Review]] records decisions and disposition; [[Character Continuity Register]] now includes CC039–053 plus updated prior rows. [[Stage 3 - Pass 2 Import Manifest]] lists exact patch paths. Baseline inventory and historical sources retained.
+- Overlay built on both Pass 1 layers; owner import, Live Review and Git checkpoint pending. Pass 3 (antagonists and major powers) follows successful Live Review.

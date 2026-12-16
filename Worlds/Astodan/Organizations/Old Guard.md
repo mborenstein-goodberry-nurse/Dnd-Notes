@@ -5,7 +5,7 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Active
-statusAsOf: '[[All the Homies love Garth the Guild Guard]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Session 79]]'
 attitude: Friendly
 organizationType: Military
 parentOrganization: '[[Queen Isabel]]'
@@ -306,7 +306,8 @@ if (quests.length) {
 
 - **[[What Goes Up, Must Come Down]] (Session 70):** Queen Isabel rescued and loyal followers acknowledged; Garth recommended for commendation. No new chain of command established.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Session 79]]:** The order helps contain residual resistance as the capital rebuilds. Garth is not independently observed; no rank or specific new command is established.
+
 ## Additional Details
 
 **Metadata scope:** [[Griffin Empire]] is the broad geographic base; no exact headquarters building is confirmed. The parent link records the order’s allegiance to [[Queen Isabel]] herself, not a claim that she personally directs its daily operations. Its operational leadership remains unknown.
-

@@ -93,6 +93,7 @@ tags: []
 
 The Waveland family is associated with [[Worlds/Astodan/Places/Waveland|Waveland]]. The Omnomicon names [[Worlds/Astodan/People/Dimitri Waveland|Dimitri Waveland]] and [[Worlds/Astodan/People/Kalder Waveland|Kalder Waveland]] as founders of Waveland; Wiley believes they founded the house. Their exact kinship and present leadership are unknown. Wiley confirms Waveland is a house with a fiefdom.
 
+The two founders are recorded with reciprocal co-founder relationships; no specific family relationship or current office is established.
 
 ## Purpose & Activities
 

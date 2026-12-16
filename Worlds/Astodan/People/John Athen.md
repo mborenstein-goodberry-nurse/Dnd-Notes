@@ -54,6 +54,8 @@ tags: []
 
 A guard in [[Tangambalanga]] who recognizes [[Weary]] as Lord Quest and reports the suffering of the settlement.
 
+He approaches with the local militia and recognizes Weary as Lord Quest, lord of the keep overlooking the town. That estate derives from the Throne draw from the Deck of Many Things, not Weary’s former family home. Recognition of the title does not establish a personal vassalage or employment relationship.
+
 ## Relationships & Affiliations
 ```dataviewjs
 const current = dv.current();
@@ -284,6 +286,6 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[What the hell happened at Tangambalanga]] (Session 60):** Approaches the arriving cart with the militia; describes hunger, disappearances and monsters. BearCrest repairs his armor. Spelling supported by tentative player recollection.
+- **[[What the hell happened at Tangambalanga]] (Session 60):** Approaches the arriving cart with the militia; reports hunger, disappearances and monsters emerging from the corrupted keep. Weary promises to investigate and help; BearCrest repairs his armor with Mending. Spelling supported by tentative player recollection.
 
 ## Additional Details

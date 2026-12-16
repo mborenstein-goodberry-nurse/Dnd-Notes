@@ -87,7 +87,7 @@ tags: []
 
 ## Description
 
-The **Phantom Blades** are one of five named guilds operating in [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]] under the authority of [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]], the Pirate King. They are identified in [[Campaigns/Sands of Desolation/Session Journal/Blueberry Weary|Session 14]]. Their reported leader is **Damascus**, whose name spelling remains provisional; no separate person note is created yet.
+The **Phantom Blades** are one of five named guilds operating in [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]] under the authority of [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]], the Pirate King. They are identified in [[Campaigns/Sands of Desolation/Session Journal/Blueberry Weary|Session 14]]. Their reported leader is **Damascus**, whose name spelling remains provisional; his name and reported office remain recorded here; the Session 15 recap does not establish a separate personal history or documented interaction. A standalone profile is deferred unless later evidence adds meaningful character information.
 
 
 

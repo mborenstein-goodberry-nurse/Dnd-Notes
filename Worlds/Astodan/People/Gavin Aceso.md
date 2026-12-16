@@ -66,6 +66,8 @@ Gavin used Modify Memory to seal Diane’s traumatic childhood memories and late
 
 *Sources: original character information sheet, p. 38; [[Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood|Touching Kona's Wood]]; [[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]]. Meridian was the original background name for Helm (DM naming clarification).*
 
+His mayoral office and council membership are distinct from the Knight of Justice title. He describes Helm’s walls, ballistae, additional paladins supplied by the Templars and the clerics’ protective Sanctuary aura; none establishes his personal design role, Templar membership or supreme authority over Sun Home. He recognizes Isabelle’s claim and hosts the gathering; his participation in the second dragon attack is unverified.
+
 ## Relationships & Affiliations
 ```dataviewjs
 const current = dv.current();
@@ -310,4 +312,3 @@ Before the original Astodan-series campaign, Gavin adopted and raised Diane. The
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
 
 His last established living status is retained. The S90 imitation and unanswered Sending do not independently establish a change in his condition.
-

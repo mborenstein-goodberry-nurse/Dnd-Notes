@@ -68,7 +68,7 @@ image:
 
 ### Pre-session setting background (player-provided)
 
-The **Foo Fighters** are described in the player's original worldbuilding as an **orc-claimed empire**, despite the vault's `locationType: Kingdom`. Its orc groups formerly fought frequent wars against one another but are now **united under a green banner**. Law and centralized order are said to be limited; the existence of an overarching chieftain is **reported, not confirmed**. The kingdom is said to wage war against nearby nations **roughly once every three years**; this is an approximate reputation, not a verified schedule.
+The **Foo Fighters** are described in the player's original worldbuilding as an **orc-claimed empire**, despite the vault's `locationType: Kingdom`. Its orc groups formerly fought frequent wars against one another but are now **united under a green banner**. Law and centralized order are said to be limited; the original source reports a reputed overarching chieftain. The Session 19 encounter confirms Grimgor’s stated title of Grand Chieftain and practical authority to grant passage, not the extent of his jurisdiction over all clans. The kingdom is said to wage war against nearby nations **roughly once every three years**; this is an approximate reputation, not a verified schedule.
 
 ### What the party encountered (Sessions 16–17)
 

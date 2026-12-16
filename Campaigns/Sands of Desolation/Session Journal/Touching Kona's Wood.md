@@ -76,7 +76,7 @@ gameDate: Unknown (historical date not verified)
 > > - Damien observes metallic-looking moving platforms near a distant Necrotic Spire. The party passes [[Worlds/Astodan/Places/Waveland|Waveland]]; Kona prepares pamphlets supporting Isabelle but agrees to delay distribution.
 > > ---
 > > **Questions for the [[Campaigns/Sands of Desolation/Other/Omnomicon|Omnomicon]]**
-> > - Five charges reveal [[Worlds/Astodan/Places/Waveland|Waveland]]'s founders, lack of fealty and known alliance to the Greymonts despite their funding of its charter, and an imprecise description of its wealth distribution.
+> > - Five charges reveal [[Worlds/Astodan/Places/Waveland|Waveland]]'s founders, lack of fealty and absence of a known alliance with the Greymonts despite their funding of its charter, and an imprecise description of its wealth distribution.
 > > ---
 > > **Surveillance and personal revelations**
 > > - Isabelle discovers the party is being watched. The notes identify [[Worlds/Astodan/People/Joseph Caldwell|Joseph Caldwell]] and Diane's biological mother, [[Worlds/Astodan/People/Auriel Tabbris|Auriel Tabbris]]. Weary invites Joseph to [[Worlds/Astodan/Places/Helm|Helm]] and Diane warns Gavin.

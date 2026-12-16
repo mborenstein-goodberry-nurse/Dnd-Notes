@@ -55,6 +55,8 @@ tags: []
 
 A paladin of the [[Worlds/Astodan/Places/Templars of Fate|Templars of Fate]] and guard captain encountered in [[Worlds/Astodan/Places/Helm|Helm]]. Janus greets the party at the entrance to [[Worlds/Astodan/Places/Gavin’s Manor|Gavin’s Manor]] after their raven arrives; the hosts are surprised by the party’s quick arrival. The paladins in Helm serve the people and support the city’s defenses. His exact command, residence and later fate are not established.
 
+His Templar service and civic guard captaincy are confirmed; his jurisdiction concerns Helm’s defense. Greeting the party at Gavin’s manor establishes civic cooperation, not a specific personal reporting chain or friendship with Gavin. His participation in the Session 46 battle and later whereabouts remain unconfirmed.
+
 ## Relationships & Affiliations
 ```dataviewjs
 const current = dv.current();

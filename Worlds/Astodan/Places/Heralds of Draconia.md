@@ -73,6 +73,8 @@ An independent kingdom to the east, with a population described as predominantly
 
 In [[Worlds/Astodan/Places/Renline|Renline]], the party observes many dragon-descended inhabitants and learns that Draconian society uses a caste system, emphasizing being oneself; changelings are regarded as offensive. People without dragon blood occupy lower castes. Changelings are hunted because their ability to impersonate people of any social status allows them to circumvent the hierarchy for their own purposes. Exact caste ranks and other rules remain unknown.
 
+Original pre-session notes (p. 46) describe subservience to the Draconian Empire and include the phrase “led by Scarro.” It is unclear which political entity this refers to; Scarro’s office, species, whereabouts and later standing are unestablished. Retain this attributed reference here rather than creating a standalone character profile.
+
 ## Notable Locations
 ```dataviewjs
 const current = dv.current();
@@ -685,4 +687,3 @@ if (results.length) {
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > Wiley confirms the dragon-blood caste distinction and changeling persecution; no additional caste ranks are established. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-07 Batch 14 Supplemental Clarifications|December 7 supplemental clarifications]].
-

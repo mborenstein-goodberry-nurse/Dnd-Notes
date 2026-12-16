@@ -69,9 +69,11 @@ tags: []
 
 A walled settlement in [[Worlds/Astodan/Places/Sun Home|Sun Home]] and the hometown of [[Campaigns/Sands of Desolation/The Party/Diane|Diane]]. Many temples and clerics are devoted to Apollo. Paladins of the [[Worlds/Astodan/Places/Templars of Fate|Templars of Fate]] serve the people, including guard captain [[Worlds/Astodan/People/Janus Lightworth|Janus Lightworth]]. [[Worlds/Astodan/People/Gavin Aceso|Gavin Aceso]] is mayor of Helm, sits on the theocracy’s council and lives in [[Worlds/Astodan/Places/Gavin’s Manor|Gavin’s Manor]]; the party is provided accommodation at the [[Worlds/Astodan/Places/Prancing Pegasus|Prancing Pegasus]].
 
-Helm was devastated by a dragon attack in Diane’s childhood. Since then, its defenses have included walls, ballistae, additional paladins provided by the Templars, and a recently established protective aura of Sanctuary maintained by clerics, intended as a model for other cities. The summit in Sessions 45–46 is interrupted by a twin-headed dragon, which kills the assembled leaders. The defenses reportedly begin to activate; the extent of destruction and later condition of the town remain uncertain.
+Helm was devastated by a dragon attack in Diane’s childhood. Since then, its defenses have included walls, ballistae, additional paladins provided by the Templars, and a recently established protective aura of Sanctuary maintained by clerics, intended as a model for other cities. The summit in Sessions 45–46 is interrupted by a twin-headed dragon, which kills the assembled vassal-state leaders, whose individual identities are incompletely recorded. The defenses reportedly begin to activate; the extent of destruction and later condition of the town remain uncertain.
 
 *Naming (OOC): Meridian was the original character-background name (information sheets, pp. 38 and 43); Wiley revised it to Helm. Meridian remains a historical alias, not a second settlement.*
+
+Isabelle and Joseph survive; Giles later secures the signed contract. Gavin’s and Janus’s personal participation or fate in the attack is not established, nor is the attendance of the rulers named in the original worldbuilding.
 
 ## Notable Locations
 ```dataviewjs
@@ -681,7 +683,7 @@ At the beginning of Sands of Desolation, the settlement is part of Diane's estab
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** Gavin recounts the childhood dragon attack and protection of the town; the political summit is interrupted by a twin-headed dragon.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Session 46):** The dragon kills the assembled leaders. The city’s defenses reportedly activate; their effectiveness and the extent of damage remain uncertain.
+- **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Session 46):** The dragon kills the assembled vassal-state leaders, not all signatories or all named political figures. The city’s defenses reportedly activate; their effectiveness and the extent of damage remain uncertain.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]] (Session 47):** While the party remains in Helm after the summit, guards mistakenly blame [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona Threeman]] for a demon summoned by [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]]; a paladin kills Kona. [[Worlds/Astodan/People/Giles McCreedy|Giles McCreedy]] takes custody of the signed contract; its implementation remains unresolved.
 

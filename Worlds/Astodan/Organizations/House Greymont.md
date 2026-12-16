@@ -95,7 +95,7 @@ tags: []
 
 The ruling noble house of [[Worlds/Astodan/Places/Sirvanna Proper|Sirvanna Proper]], reported as the current rulers of Sirvana in the party’s earlier accounts, succeeding [[Worlds/Astodan/Organizations/House Belladonna|House Belladonna]]. The Greymonts reportedly practice unusual rituals based on status. Their precise nature and the circumstances of the change in rule are unresolved.
 
-The party’s conflict with the Greymonts escalates at the royal ball, where [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] is captured. [[Worlds/Astodan/People/Sylas|Sylas]] is believed to be the king associated with the house; the leadership field reflects that tentative identification, not independently confirmed title. The party explicitly proposes unseating him at the Helm summit. [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] and her supporters challenge the Greymonts’ rule; the pamphlets accuse them of taking her throne wrongfully, a political claim rather than independently verified history.
+The party’s conflict with the Greymonts escalates at the royal ball, where [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] is captured. [[Worlds/Astodan/People/Sylas|Sylas]] is the confirmed head of the house and last established reigning king of Sirvana Proper (Session 43; DM clarification). The leadership field is not confirmation he remained on the throne after the summit. The party explicitly proposes unseating him at the Helm summit. [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] and her supporters challenge the Greymonts’ rule; the pamphlets accuse them of taking her throne wrongfully, a political claim rather than independently verified history.
 
 ## Purpose & Activities
 
@@ -320,6 +320,3 @@ if (quests.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** The party proposes unseating Sylas at the summit. The house’s status after the dragon attack is not independently established.
 
 ## Additional Details
-
-
-

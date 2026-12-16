@@ -59,6 +59,8 @@ tags: []
 
 A firbolg bartender at [[Worlds/Astodan/Places/Loins Tavern|Loins Tavern]] in [[Worlds/Astodan/Places/Goldsmare|Goldsmare]], recalled as having a cow-like appearance. He recognizes [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] as Queen Isabel and kneels before her. Wiley confirms Giles formerly served as Isabelle’s royal guard in her earlier reign (not established as guard to the present Queen Isabel); his exact rank and duties remain unverified. His recognition helps the party discover that Isabelle can seek the reunification of the former Kingdom of Sirvanna.
 
+His support is grounded in personal loyalty to Isabelle’s former reign. Goldsmare’s public support and the signed Helm agreement matter to her reunification effort; Giles’s custody of the agreement does not establish a new government office, royal recognition by absent states, delivery of the treaty or its implementation. The intended Syndicalist Republic is not a confirmed current government.
+
 ## Relationships & Affiliations
 ```dataviewjs
 const current = dv.current();
@@ -303,4 +305,3 @@ if (mysteries.length) {
 > The spelling Giles McCreedy comes from the Session 42 handwritten account; the next original journal uses Gyles McCreedy. The alias Gyles is retained as a likely spelling variant. Wiley corrects the historical name Dallas to Giles and confirms he took the contract. Earlier player recollections of separate people and a possible sibling relationship are superseded; Dallas is a source-name error, not an established alias. Helm is the contextual last known location of the handoff. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-07 Batch 14 Supplemental Clarifications|December 7 supplemental clarifications]].
 
 Ben confirms retrospectively that all signatories including Isabelle signed and the Helm contract remained safe. This complements Wiley’s correction identifying Giles as its custodian; implementation remains unknown. *Source: [[2026-12-10 Batch 21 Supplemental Clarifications]].*
-

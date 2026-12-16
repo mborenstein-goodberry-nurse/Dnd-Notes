@@ -55,6 +55,8 @@ tags: []
 
 Kenneth Stormjaw was identified as the **goblin chieftain of the Outskirts clan**, encountered in Foo Fighter territory during [[Campaigns/Sands of Desolation/Session Journal/Session of Nat 20s|Session of Nat 20s]]. The party discovered the settlement devastated, with two reported survivors: Kenneth and a child. Kenneth’s position as a clan chief **does not establish him as ruler of the entire Foo Fighters kingdom**. His exact standing among the other clans and his disposition toward the party are not certain.
 
+Session 17 reports roughly 20–30 clans within Foo Fighter territory; no direct relationship or reporting hierarchy with Grand Chieftain Grimgor is established. No later survival or recovery checkpoint is documented.
+
 ## Relationships & Affiliations
 ```dataviewjs
 const current = dv.current();
@@ -292,4 +294,3 @@ if (mysteries.length) {
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
-

@@ -67,7 +67,7 @@ tags: []
 
 ## Description
 
-The original pre-session world overview describes the **Sun Home Theocracy** as a sub-kingdom of [[Sirvanna]] devoted to Apollo. It is led by **Aurelia the Divine**, described as an angel of Apollo. Its military and religious institutions favor clerics, paladins, and monks; the source describes an alliance with the Templars of Fate.
+The original pre-session world overview describes the **Sun Home Theocracy** as a sub-kingdom of [[Sirvanna]] devoted to Apollo. It was described in that source as led by [[Worlds/Astodan/People/Aurelia the Divine|Aurelia the Divine]], said to be one of Apollo’s highest angels. No later confirmation of her office or summit attendance is established. Its military and religious institutions favor clerics, paladins, and monks; the source describes an alliance with the Templars of Fate.
 
 *Source: original Google Docs worldbuilding, pp. 40 and 46.*
 

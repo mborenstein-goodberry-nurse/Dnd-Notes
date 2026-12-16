@@ -89,6 +89,8 @@ alignment: Unaligned
 
 A collective office of the [[Griffin Empire]], not necessarily a separate organization or part of the [[Red Church]]. According to the [[Omnomicon]], two to four Grand Arbiters serve at once; [[Alaric]] was already one before the leadership change. Other officeholders and their loyalties are unknown.
 
+Alaric’s pre-existing office and reported military role are established; his standing following Session 70 is unknown. The formal office is not thereby dissolved.
+
 ## Purpose & Activities
 
 Build faith, commune with angels, or bolster troops. The book associates [[Alaric]] with the latter role. Exact reporting hierarchy, leader and specific headquarters are not established.
@@ -306,4 +308,3 @@ if (quests.length) {
 ## Additional Details
 
 **Metadata scope:** [[Griffin Empire]] is the broad geographic base; no exact headquarters building is confirmed. The parent link records the established religious office’s affiliation with the [[Griffin Empire]] as a state, not a confirmed direct reporting chain or membership in the [[Red Church]].
-
