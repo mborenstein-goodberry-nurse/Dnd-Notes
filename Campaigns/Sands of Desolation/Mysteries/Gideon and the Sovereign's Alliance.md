@@ -41,6 +41,9 @@ tags: []
 
 - **[[The Gay Clicker]]:** Narci concludes the guardians were protecting the orb halves from the undead. This answers the central question of their alliance. Their means of return, the mechanics of the breach and the origin of the alliance remain historical loose ends, not reasons to keep the central mystery open.
 
+> [!warning]- Contemporaneous corroboration — January 9, 2026 (OOC)
+> Emily described the opponents as “the good guys” in a Discord exchange during Session 56, before Narci’s Session 57 explanation. Mason identifies the likely referents as Gideon and the Sovereign. This supports the already established protective purpose but is not a separate in-world disclosure or moral-alignment determination. The central mystery remains resolved and the historical loose ends remain open. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/Emily's Hints 2026 Q1.txt|Emily’s Q1 2026 Discord hints]]; [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-15 - Production Supplemental Update|December 15 Production supplemental update]].
+
 ## Discoveries
 
 ### Sessions Referencing This Mystery

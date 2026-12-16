@@ -5,8 +5,7 @@ date: 04-23-2026
 world: Astodan
 status: Undead
 attitude: Mixed
-summary: Ancient lich associated with the Necropolis, Falatir’s soul-service bargain and Grayson’s former pact;
-  oversees undead experiments according to Grayson.
+summary: 'Ancient Necropolis lich associated with Falatir’s soul-service bargain and Grayson’s former pact; oversees undead experiments according to Grayson. A younger incarnation was resurrected and defeated in the Shadowfell.'
 alignment: Unaligned
 aliases: []
 tags: []
@@ -65,7 +64,7 @@ portrait: null
 
 
 
-An ancient lich seen at the conclusion of the Blood Games. He killed a hydra with *[[The Wanderer's Guide to the Multiverse/Spells/Finger of Death|Finger of Death]]*, possessed a shard important to [[Falatir]], and referred to [[Duke Ingrail]] as a source of corpses. He said he had been confined there for centuries. This does not independently establish his leadership or ownership of the Hallowed Bastion. In [[Skull and Bones|Skull and Bones]], a defeated demilich is identified in table discussion as an iteration of Xerac; multiple copies are discussed. The mechanism and Xerac’s ultimate fate remain unconfirmed.
+An ancient lich seen at the conclusion of the Blood Games. He killed a hydra with *[[The Wanderer's Guide to the Multiverse/Spells/Finger of Death|Finger of Death]]*, possessed a shard important to [[Falatir]], and referred to [[Duke Ingrail]] as a source of corpses. He said he had been confined there for centuries. This does not independently establish his leadership or ownership of the Hallowed Bastion. In [[Skull and Bones]], a younger Xerac is resurrected at a ruined Shadowfell battlefield and subsequently defeated as a demilich iteration. The original and younger incarnations are not reliably distinguishable in later encounters. The player-only explanation of their origin and survival is recorded below.
 
 - **Session 9 disclosure (not a physical appearance):** Grayson Underwood's patron was identified as **Xerac** ([[Campaigns/Sands of Desolation/Session Journal/Falatir's Sacrifice|Session 9]]). The group did not meet Xerac again during that session, so the prior last-seen metadata is retained. His confirmed **lich** nature supports the newly formalized `Undead` NPC status.
 
@@ -310,7 +309,7 @@ if (mysteries.length) {
 
 - **[[What Goes Up, Must Come Down]] (Session 70):** Not seen. During the audience, the adventurers describe him as ruler of the [[Hallowed Bastion|Necropolis]] and recall its practices of replacing body parts with those of defeated creatures. Isabel reports undead spilling into the Gilded Lands; precise current operations unverified.
 
-- **[[Skull and Bones|Skull and Bones]] (July 9, 2026):** The party destroys a demilich identified in the table discussion as an iteration of Xerac; multiple copies are discussed. Mason tentatively concurs, having arrived late. The event does not establish Xerac’s permanent death or the mechanism of the copies.
+- **[[Skull and Bones]] (Session 76, July 9, 2026):** Wynn resurrects the corpse of a high-ranking battlefield commander after Jonks counters his Speak with Dead attempt. The commander is a younger Xerac. The party later destroys a demilich identified as his iteration. Multiple copies are discussed; Mason arrived late. Wiley later clarifies the origin and survival of the younger incarnation, recorded separately below.
 
 - **[[All's Well That Ends Well]] (Session 80):** A [[Nameless Tricorn Skeleton]] outside the western gate professes devotion to Skeletor and names Xerac as master. This is the skeleton’s testimony, not evidence establishing a formal alliance or hierarchy between the two.
 
@@ -326,3 +325,10 @@ if (mysteries.length) {
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
+
+> [!warning]- December 15, 2026 — restricted player knowledge
+> Wiley confirms that the resurrection produced a distinct incarnation in Xerac’s younger body with knowledge and mindset from the earlier period, while the original continued independently. The younger incarnation’s destruction returned it to its associated phylactery. Wiley describes this as a copy, not the straightforward extraction of the entire original soul from its phylactery. Two Xeracs exist as of this conversation; how their souls are related, how many phylacteries exist, whether they communicate, and which incarnation is directing which operations are not established. The location of the phylactery is unknown.
+>
+> Wiley explains that a lich’s phylactery provides a location at which it can form a new body after destruction; in this campaign it may be concealed in a person or augmentation, but must be physical and complete. His suggestion that Xerac may be with Skeletor in the Sands/Wastes is tentative, not an established sighting or phylactery location. Grayson was never told the location.
+>
+> Keep one profile unless separate identities, interactions or roles are established in play. Do not treat the explanation as shared character knowledge. See [[Xerac's Iterations]] and [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-15 - Production Supplemental Update|December 15 Production supplemental update]].

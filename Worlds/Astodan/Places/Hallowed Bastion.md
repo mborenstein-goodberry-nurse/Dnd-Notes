@@ -4,8 +4,7 @@ date: 04-23-2026
 world: Astodan
 tags: []
 attitude: Hostile
-summary: Guarded sunken necropolis with apparent planar boundary, self-repairing multi-level dungeon, undead experiments
-  and soul-powered apparatus.
+summary: 'Guarded sunken necropolis with a planar-boundary anomaly, self-repairing dungeon, undead experiments and soul-powered apparatus; sparsely occupied relative to historical corpse collection.'
 status: Active
 campaigns:
 - Sands of Desolation
@@ -75,6 +74,8 @@ The party identifies this place as the Necropolis in Session 70, describes Xerac
 
 The current expedition finds a magically sustained sandstorm around the city, an existing Forbiddance and an apparent planar boundary: inside, the sky remains dark and the exterior is no longer visible. Exact planar arrangement is unknown. Ordinary wisps guide visitors; [[Anyone]] and [[Everyone]] are distinct unidentified watchers. Grayson recalls the first-level grave guides and fourth-level undead laboratory; the party explores Level 2 and Level 3 before reaching the lower laboratory in S90.
 
+The expedition encounters organized patrols, experimental undead, isolated opponents and functioning infrastructure, but surprisingly few inhabitants compared with the site’s historical corpse collection and Grayson’s recollections of a normally staffed arena. Xerac has not personally confronted the party by S90; Everyone’s S89 report that the master is present in the dungeon remains testimony. The scale, destination and purpose of the apparent emptying remain unresolved; see [[The Emptying Necropolis]].
+
 ### Level 2 — observed areas
 - Pristine crossroads and concealed gelatinous-cube cleaner room; magical doors can switch between Knock and Arcane Lock with raw energy. Walls and doors regenerate in place, but detached fragments do not.
 - Four labelled tombs: Heart, Mind, Body, Soul; inscription Anyone. Contents unknown.
@@ -90,7 +91,7 @@ The current expedition finds a magically sustained sandstorm around the city, an
 - Larger coliseum: metal walls and elevated platforms above stone and sand, ethereal skeleton audience, six black-metal restraints holding Leshy. Radiant attacks break restraints and release necrotic vapor. Modified bear-like beast (Blitzcore) and basilisk (Deathgazer Goon), provisional names. Undead priest uses gathered skeleton souls to revive them (50 and 34 reported), inflicts paralysis with soul blades, and becomes a flaming skull on death. All three defeated by S88; no verified statblocks.
 
 - **Regenerative masonry:** A check of **26** establishes necrotic regeneration based on undead rebirth; contiguous material of the same type and origin can repair itself. Detached pieces cannot regenerate on their own.
-- **Infusion Forge:** Suspended hammer, anvil, quarry, tanks supplied by aquarium, essence-infusing runes and lever. The recovered [[Necrotic Infusion Hammer]] and [[Necrotic Infusion Scroll]] work together; the large forge emits a shockwave on activation, destroys the bone/wood samples and erases some scroll inscriptions. The lever operator is protected by an aura. A **20 Investigation** check indicates dead or infused material, ritual setup and substantial magic are needed. Complete manufacturing process unverified.
+- **Infusion Forge:** Suspended hammer, anvil, quarry, tanks supplied by aquarium, essence-infusing runes and lever. Later player clarification identifies an additional arcane contribution from the undead kraken to the forge, besides the water supplied by the aquarium; its exact nature, transmission and necessity remain unknown. The recovered [[Necrotic Infusion Hammer]] and [[Necrotic Infusion Scroll]] work together; the large forge emits a shockwave on activation, destroys the bone/wood samples and erases some scroll inscriptions. The lever operator is protected by an aura. A **20 Investigation** check indicates dead or infused material, ritual setup and substantial magic are needed. Complete manufacturing process unverified.
 - **Aquatic exhibit:** Phoebe’s deity enters and transforms the undead kraken, which shatters the containment structure. Flooding blocks the previous route to the unexplored portions, including the second arena and obelisks. No conclusion that the entire floor is destroyed.
 - **Rest area:** Ordinary repair smithy, medical station (six healing potions recovered), junction with freight elevator and spiral stairs down to Level 4.
 
@@ -732,3 +733,6 @@ if (results.length) {
 > [!warning]- ✧ Out-of-Character Knowledge
 > Keep player-only information separate from what the party knows.
 > Link the original OOC source note here when applicable.
+
+> [!warning]- December 15–16, 2026 — supplemental player knowledge
+> Wiley emphasizes that the site has collected corpses of the kingdom’s dead (victors, losers and beasts) throughout its history, yet the expected major undead force is not visible to the party. The reason for its absence and Xerac’s lack of intervention are not disclosed. The apparent absence does not mean no undead remain or that the site is abandoned. Mason subsequently confirms the aquatic exhibit’s creature was an undead kraken and contributed something arcane to the forge in addition to the aquarium supplying water. No exact process, effect of losing the kraken or subsequent destination is established. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-15 - Production Supplemental Update|December 15 Production supplemental update]].

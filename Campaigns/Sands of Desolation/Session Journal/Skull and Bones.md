@@ -6,7 +6,7 @@ campaign: Sands of Desolation
 world: Astodan
 fc-calendar: Sands of Desolation
 fc-category: Sessions
-summary: The Shadowfell party defeats a demilich identified as an iteration of Xerac, recovers intelligence about the remaining spires and travels north. Damien acquires the Avoidance trait through Reap.
+summary: 'The Shadowfell party resurrects a younger Xerac at an ancient battlefield encampment, defeats his demilich iteration, recovers information about the spires and travels north. Damien gains Avoidance through Reap.'
 tags: []
 gameDate: Unknown (historical date not verified)
 party: Shadowfell
@@ -42,7 +42,7 @@ party: Shadowfell
 > > > [!grid|col-2]
 > > > > [!todo|green no-title no-icon]
 > > > > ### People & Encounters
-> > > > - [[Xerac]] (demilich iteration)
+> > > > - [[Xerac]] (younger incarnation; demilich iteration)
 > > > > - [[Skeletor]] (mentioned)
 > > > > - [[Worlds/Astodan/Organizations/Cult of Bones|Cult of Bones]] <span class="new-tag">new</span>
 > > > > - [[Shadar-Kai]] (bodies)
@@ -60,6 +60,9 @@ party: Shadowfell
 > >
 >
 > > [!tip|session-scenes]- Detailed scene overview (expand)
+> > **The resurrected commander**
+> > - At an ancient battlefield encampment, Jonks counters Wynn’s attempt to question a corpse. Wynn resurrects the commander instead; the commander is a younger Xerac.
+> > ---
 > > **Intelligence from the skull**
 > > - A demilich discusses spire defenses and Skeletor; the surviving recording begins during the exchange.
 > > ---
@@ -78,7 +81,14 @@ party: Shadowfell
 ## Log
 
 > [!note]- Reconstruction context
-> The original journal states that Mason missed this session, but the recording includes Waffles' actions and a roll addressed to Mason. Mason recalls likely arriving late; his exact arrival time and attendance for the full session are not established. A37 starts mid-conversation and records the end of the session; A38 is predominantly out-of-character conversation, with a brief reference to travel through tunnels. Events before the excerpt cannot be reconstructed in detail.
+> The original journal states that Mason missed this session, but the recording includes Waffles' actions and a roll addressed to Mason. Mason recalls likely arriving late; his exact arrival time and attendance for the full session are not established. A37 starts mid-conversation and records the end of the session; A38 is predominantly out-of-character conversation, with a brief reference to travel through tunnels. The opening battlefield encounter is partially recovered by Wiley’s later clarification, recorded below. The surviving recording still begins mid-conversation.
+
+### The resurrected commander
+
+At a ruined battlefield encampment in the [[Shadowfell (Astodan)|Shadowfell]], the party inspects ancient corpses and finds a high-ranking individual bearing a significant insignia in the commander's tent. [[Wynn]] attempts to cast *[[Speak with Dead]]* to learn more, but [[Jonks]] counters the attempt with *[[Counterspell]]*. Wynn instead casts *[[Resurrection]]* on the commander, who returns in a younger version of [[Xerac]]'s body. The exact dialogue and the transition to the floating skull are not preserved.
+
+> [!warning]- Later clarification — source and knowledge boundary
+> Wiley reconstructs this opening on December 15, 2026 (approximately 00:30–02:31 in the recording). His account identifies the countered spell as Speak with Dead followed by successful Resurrection, superseding the incomplete wording in [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/Emily's Hints 2026 Q3|Emily’s July 9 Discord notes]]. The party’s precise recognition and understanding of the duplication mechanism are not established; the later explanation remains restricted to player knowledge in [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-15 - Production Supplemental Update|December 15 Production supplemental update]].
 
 ### Intelligence about the spires
 
@@ -86,7 +96,7 @@ At a camp in the [[Shadowfell (Astodan)|Shadowfell]], near the [[City of Brass (
 
 ### The demilich falls
 
-As the skull moves away, the party attacks. The fighting includes a **natural 20**, an attack using hidden arm blades and a final **78 radiant damage**. The skull is destroyed. The table identifies the [[The Wanderer's Guide to the Multiverse/Bestiary/Demilich|demilich]] as an iteration of [[Xerac]] and discusses the existence of multiple copies. The defeat of this iteration does not establish Xerac's final destruction.
+As the skull moves away, the party attacks. The fighting includes a **natural 20**, an attack using hidden arm blades and a final **78 radiant damage**. The skull is destroyed. The table identifies the [[The Wanderer's Guide to the Multiverse/Bestiary/Demilich|demilich]] as an iteration of [[Xerac]] and discusses the existence of multiple copies. The defeat of this iteration does not establish Xerac's final destruction. The later explanation of its survival is recorded below as player-only knowledge.
 
 [[Damien Castellanos|Damien]] uses Reap on the fallen demilich and acquires **Avoidance**: when subjected to an effect that allows a saving throw for half damage, he instead takes **no damage on a successful save and half damage on a failed save**. A remark about gaining a phylactery is not established as an actual item award. [[Jonks]] expresses frustration that he was prevented from raising the lich. His two hands remain attached to the same arm.
 
@@ -107,3 +117,6 @@ The session ends with the party approximately **half a day's journey** from the 
 - [[The Necrotic Spires]] — How reliable is the demilich's account of the remaining defenses and Skeletor's involvement?
 - [[The Fox's Rise to Power]] — What is the relationship between Xerac's iterations, Skeletor and the Cult of Bones?
 - [[Campaigns/Sands of Desolation/Mysteries/Xerac's Iterations|Xerac's Iterations]] — How do Xerac’s iterations work, and what does destroying one accomplish?
+
+> [!warning]- December 15, 2026 — player-only clarification
+> Wiley confirms that resurrecting the younger Xerac created a distinct incarnation with an earlier mindset and that its later destruction returned it to its associated phylactery. The original Xerac continued independently; there were two Xeracs as of the clarification. Neither the precise soul mechanism nor the number or location of phylacteries is established. The later recorded remark about Jonks wanting to raise a lich is retained as recorded, not equated with the earlier counterspell. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-15 - Production Supplemental Update|December 15 Production supplemental update]].

@@ -693,3 +693,6 @@ The legacy status was “Restored”. The settlement remains active; recovery ha
 > [!warning]- ✧ Out-of-Character Knowledge
 > Keep player-only information separate from what the party knows.
 > Link the original OOC source note here when applicable.
+
+> [!warning]- February 5, 2026 — contemporaneous player corroboration (OOC)
+> Mason recollects Wiley’s prior hint about a feudal lord or someone running Tangambalanga since Weary left; Emily recalls a lord coming into the area and taking over. This conversation occurred after Session 59 and before Session 60, corroborating the existing reports of a new lord. It does not independently establish that a different lord existed or identify who caused the corruption. In Session 60 the town recognized Weary as Lord Quest; see [[Weary's Keep]]. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/Emily's Hints 2026 Q1.txt|Emily’s Q1 2026 Discord hints]]; [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-15 - Production Supplemental Update|December 15 Production supplemental update]].
