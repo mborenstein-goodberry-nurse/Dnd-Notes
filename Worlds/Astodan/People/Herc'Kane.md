@@ -14,8 +14,7 @@ origin: null
 affiliations: []
 relations: []
 aliases: []
-summary: Antagonist from an earlier Wastes expedition; magical signature recognized
-  in the Necropolis.
+summary: Antagonist from an earlier Wastes expedition; magical signature recognized in the Necropolis.
 portrait: null
 tags: []
 ---
@@ -292,5 +291,7 @@ if (mysteries.length) {
 - **[[Part of the Ship, Part of the Crew]]** — Qhira recalls the collapsing pyramid and reality-altering magic after a natural 20 History check. Its connection to regenerative stone remains unresolved.
 
 ## Additional Details
+
+The historical defeat at the Grand Pyramid is not a confirmed death. The recognition of magical signatures in S85 and earlier reality-altering power recalled in S86 do not establish his agency in the Necropolis, his current existence or any cooperation with Xerac and Skeletor.
 
 *Source: A45–49, approved journals and player review; [[Batch 25 - Reconstruction Record]].*

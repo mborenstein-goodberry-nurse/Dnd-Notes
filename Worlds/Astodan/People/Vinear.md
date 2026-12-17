@@ -12,9 +12,12 @@ location: null
 home: null
 origin: null
 affiliations: []
-relations: []
+relations:
+- person: '[[Worlds/Astodan/People/God of Undeath|God of Undeath]]'
+  type: Entity whose intended revival and remaking of the world Vinear proclaims
+  certainty: Vinear’s testimony S57
 aliases: []
-summary: "Messenger proclaiming the God of Undeath's intended revival and remaking of the world."
+summary: Messenger proclaiming the God of Undeath's intended revival and remaking of the world.
 portrait: null
 tags: []
 ---
@@ -288,3 +291,5 @@ if (mysteries.length) {
 - **[[The Gay Clicker]] (Session 57):** Identifies himself as the messenger through converging flaming skulls, proclaiming the God of Undeath’s intended revival and remaking of the world. Distinct from the four-armed skeletal orb thief; location and physical form unknown.
 
 ## Additional Details
+
+No physical appearance beyond the skull-mediated proclamation, confirmed location, survival or identity with Skeletor or the God of Undeath is established. The deity receives a dedicated Pass 4 review.

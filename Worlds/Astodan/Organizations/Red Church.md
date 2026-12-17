@@ -8,7 +8,7 @@ status: Unknown
 statusAsOf: '[[What Goes Up, Must Come Down]]'
 attitude: Hostile
 organizationType: Religious
-parentOrganization: '[[Biara]]'
+parentOrganization: null
 relations: []
 headquarters: '[[Griffin Empire]]'
 leader: null
@@ -311,6 +311,6 @@ if (quests.length) {
 
 ## Additional Details
 
-**Metadata scope:** [[Griffin Empire]] is the broad geographic base; no exact headquarters building is confirmed. The parent link records the movement’s allegiance to the Red Queen, exposed as [[Biara]] in [[Hit the Ground Running]]. Its formal legal standing and operational chain of command remain unknown.
+**Metadata scope:** [[Griffin Empire]] is the broad geographic base; no exact headquarters building is confirmed. The movement historically followed the Red Queen, exposed as [[Biara]] in [[Hit the Ground Running]]. Biara was its figurehead, not a parent organization; current leadership unknown. Its formal legal standing and operational chain of command remain unknown.
 
 The previous hostile orientation describes the encountered movement; its post-defeat organization and attitude remain unverified.

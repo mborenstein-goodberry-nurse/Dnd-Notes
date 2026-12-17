@@ -6,9 +6,10 @@ world: Astodan
 status: Dead
 attitude: Hostile
 alignment: Lawful Evil
-aliases: []
+aliases:
+- Gideon the Judge
 tags: []
-summary: "Empyrean guardian of the destructive hemisphere, allied with the Sovereign to protect the orb; killed in Session 56."
+summary: Empyrean guardian of the destructive hemisphere; returned to reclaim it alongside the Sovereign; killed in S56.
 campaigns:
 - Sands of Desolation
 statusAsOf: '[[Thornwick Fingered Gideon... TO DEATH!!!]]'
@@ -17,12 +18,12 @@ home: null
 origin: null
 affiliations: []
 relations:
-- person: '[[Wonder]]'
-  type: Named as patron by Wonder; attempted to restore her body
-  certainty: Wonder testimony (Session 27); not independently corroborated
-- person: '[[The Sovereign]]'
-  type: Allied guardian; protective purpose explained by Narci
-  certainty: Observed in Session 52; explanation in Session 57
+- person: '[[Worlds/Astodan/People/Wonder|Wonder]]'
+  type: Individual who named Gideon as her patron and received help restoring her body
+  certainty: Wonder’s testimony S27; no class inferred
+- person: '[[Worlds/Astodan/People/The Sovereign|The Sovereign]]'
+  type: Allied guardian of the complementary hemisphere
+  certainty: Observed S52–56; protective purpose explained by Narci S57
 portrait: null
 ---
 # Gideon
@@ -59,7 +60,7 @@ portrait: null
 
 ## Description
 
-Gideon the Judge was a massive, once-radiant **Empyrean**, a celestial who held the destructive hemisphere embedded in his chest at the [[Tower of Icarus]]. After the party took it, he later reappeared bearing a healed wound and allied with the fiend [[The Sovereign]]. Their forces sought the return of the orb halves they claimed to have safeguarded for millennia. [[Narci]] concludes that both guardians were protecting the world and the orb from the undead. Gideon was killed by [[Thornwick]] at [[Gaia's Cradle]] in [[Thornwick Fingered Gideon... TO DEATH!!!|Session 56]]; unfamiliar ancient magic surrounded his wound. His means of return and the origin of his guardianship remain unknown.
+Gideon the Judge was a massive, once-radiant **Empyrean**, a celestial who held the destructive hemisphere embedded in his chest at the [[Tower of Icarus]]. After the party took it, he later reappeared bearing a healed wound and cracks in his chest, and allied with the fiend [[The Sovereign]]. Their forces sought the return of the orb halves they claimed to have safeguarded for millennia. [[Narci]] concludes that both guardians were protecting the world and the orb from the undead. Gideon was killed by [[Thornwick]] at [[Gaia's Cradle]] in [[Thornwick Fingered Gideon... TO DEATH!!!|Session 56]]; unfamiliar ancient magic surrounded his wound. His means of return and the origin of his guardianship remain unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -298,8 +299,9 @@ if (mysteries.length) {
 - **Session 5 — [[Battle for the Bulge]]:** The party reached Gideon's chamber after encountering two imprisoned [[Radiant Idol|Radiant Idols]] and a [[The Golden Eye of Icarus|golden eye]] visible only to Diane. Gideon condemned the party and fought them, apparently protecting the hemisphere in his chest. The written journal records **AC 22** and **magic resistance**; the missing combat recording cannot independently verify those values. Thornwick's player later confirmed that he succeeded on a Strength check and tore the hemisphere free during the final stretch of this fight.
 - **Session 6 — [[A Second Session has Hit the Towers]] (aftermath only):** Recording B09 starts after the fight, with Gideon absent, the hemisphere recovered, and the surrounding land beginning to regenerate. Gideon does **not** reappear in this session. The legacy note marked him Dead; the supplied audio does not independently establish his fate at that historical checkpoint. Session 52 confirms his return.
 
-**Related open questions:** [[The Hemisphere of Gideon|What is the hemisphere?]] Why were the idols imprisoned, and what authority did Gideon possess? Diane's [[The Golden Eye of Icarus|golden-eye mystery]] has a separate [[Gideons Golden Eye Theory|player theory]] implicating Gideon, but the link is **unconfirmed**, not established lore.
+**Later evidence:** [[The Hemisphere of Gideon]] is Resolved as to the engine’s identity. Why the idols were imprisoned and Gideon’s authority remain unexplained. Diane's [[The Golden Eye of Icarus|golden-eye mystery]] has a separate [[Gideons Golden Eye Theory|player theory]] implicating Gideon, but the link is **unconfirmed**, not established lore.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Amorphous Dreams|Amorphous Dreams]] (Session 11 — discovery):** Drax identifies the recovered orb half as the destructive component of the ancient Rejuvenation Engine. This does not establish Gideon’s original appointment or his method of surviving its effects.
 - **[[Leaving the Battlefield]] (Session 27 — testimony, not physical appearance):** [[Wonder]] names Gideon as her patron and says he helped attempt to restore her body. Gideon does not appear and his **Presumed Dead** status remained unchanged at that checkpoint.
 
 
@@ -311,7 +313,10 @@ if (mysteries.length) {
 
 - **[[The Gay Clicker]] (Session 57):** Body examined; unfamiliar ancient magic surrounds the wound. Narci concludes he and the Sovereign had protected the orb halves from the undead. Exact survival mechanism unknown.
 
+
 ## Additional Details
+
+Narci’s explanation answers the central alliance mystery; the origins of guardianship, survival after earlier defeat and the motives behind the siege remain unresolved. The guardians’ hostility toward the adventurers is distinct from their protective purpose.
 
 
 > [!warning]- ✧ Out-of-Character Knowledge

@@ -698,3 +698,5 @@ if (results.length) {
 > [!warning]- ✧ Out-of-Character Knowledge
 > Keep player-only information separate from what the party knows.
 > Link the original OOC source note here when applicable.
+
+**Historical leadership reference:** The original world overview (p. 42) names [[Pleasure]] as leader of Hydra’s Heart, one of five Gilded Lands leadership figures. This is an attributed historical office, not confirmed current leadership or evidence linking Hydra’s Heart to the Pirate King’s five guilds. Session 16 separately calls her leader of the Guild of Legends.

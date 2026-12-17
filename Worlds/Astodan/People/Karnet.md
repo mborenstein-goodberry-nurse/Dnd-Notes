@@ -12,14 +12,14 @@ location: '[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]'
 home: null
 origin: null
 affiliations:
-- organization: '[[Worlds/Astodan/Organizations/Arcana Unleashed]]'
+- organization: '[[Worlds/Astodan/Organizations/Arcana Unleashed|Arcana Unleashed]]'
   role: Historical member
-  status: Unknown (present day)
-  certainty: Confirmed (retrospective OOC)
+  status: Former
+  certainty: Confirmed retrospective roster; group disbanded
 relations:
 - person: '[[Worlds/Astodan/People/Thrax|Thrax]]'
-  type: Reported patron of
-  certainty: Reported (Session 37; nature unknown)
+  type: Individual who reports Karnet as patron
+  certainty: S37 reported patronage; exact class and arrangement unknown
 aliases:
 - Kharnet
 summary: Historical Arcana Unleashed member, reported patron of Thrax, and inviter to the royal ball.
@@ -301,6 +301,8 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** The party recognizes Karnet in the [[Campaigns/Sands of Desolation/Other/Painting - Arcana Unleashed|Painting - Arcana Unleashed]] above the hearth at the ball. His presence in the painting is not evidence that he attended the ball.
 
 ## Additional Details
+
+An invitation demonstrates access to the royal gathering but not personal attendance, political office or military authority. No direct later sighting displaces the S38 public checkpoint; the S86.5 vision remains private. Neither his reported tiefling ancestry nor shared historical affiliations establish the Skeletor theory.
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > The December 1 conversation confirms the historical roster and spelling Karnet. His individual portrait was still unfinished. The nature of his patronage and the royal unveiling remain questions for the DM. Source: [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 05|Arcana Unleashed supplemental evidence]].

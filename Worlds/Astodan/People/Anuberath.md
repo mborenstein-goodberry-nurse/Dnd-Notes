@@ -15,7 +15,7 @@ affiliations: []
 relations: []
 aliases:
 - Enuberath
-summary: Provisional identity from Session 42’s historical notes; possible connection to the Sorcerer Kingdom and Equalizer War.
+summary: Provisional historical figure named in Session 42; relationship to Sorcerer Kingdom and Equalizer War unconfirmed.
 portrait: null
 tags: []
 ---
@@ -288,6 +288,8 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** The original journal records the name “Enuberath” alongside historical leads. The player later suggests Anuberath is the intended name and that the Sorcerer Kingdom may be associated with him and his brothers. Neither the precise relationship nor what the party learned about him is established.
 
 ## Additional Details
+
+No direct appearance is established through S90. Session 42 provides a tenuous historical lead, not a title, location, current allegiance or status. The theory linking him to Diane’s warning remains unverified.
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > Anuberath is the eldest brother of [[Worlds/Astodan/People/Skeletor|Skeletor]] and [[Worlds/Astodan/People/Asriel|Asriel]]. Earlier player-reported DM hints describe him as dragon-like and name the brothers among major antagonist figures. The later lore contributor describes him as “wise and can be reasoned with”. This does not establish his attitude toward the party.

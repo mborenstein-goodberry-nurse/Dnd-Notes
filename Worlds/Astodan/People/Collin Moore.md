@@ -8,11 +8,20 @@ campaigns:
 status: Alive
 statusAsOf: '[[Collin Fucks Me In-Game]]'
 attitude: Hostile
-location: Unknown
+location: '[[Worlds/Astodan/Places/Weary''s Keep|Weary''s Keep]]'
 home: null
 origin: null
 affiliations: []
-relations: []
+relations:
+- person: '[[Campaigns/Sands of Desolation/The Party/Weary|Weary]]'
+  type: Adventurer deliberately lured into the corrupted keep
+  certainty: Observed S60/62
+- person: '[[Worlds/Astodan/People/Ernon Quest|Ernon Quest]]'
+  type: Captive Collin boasts of tormenting
+  certainty: Collin’s claim; Ernon did not report seeing a child
+- person: '[[Worlds/Astodan/People/Divari Quest|Divari Quest]]'
+  type: Captive Collin boasts of tormenting
+  certainty: Collin’s claim; Divari did not report seeing a child
 aliases:
 - Collin
 summary: Deceptive childlike adversary who lured the adventurers into Weary’s Keep and escaped.
@@ -290,3 +299,5 @@ if (mysteries.length) {
 - **[[Collin Fucks Me In-Game]] (Session 62):** Confronts the adventurers with undead allies, casts powerful magic, and retreats when the tentacled entity intervenes. Destination unknown. His earlier family/merchant story is unverified.
 
 ## Additional Details
+
+Collin’s apparent injury and frightened childlike manner made his story persuasive; the later deception is established but his true nature remains unknown. He accompanied undead attackers and cast Maddening Darkness; the tentacled entity interrupted the fight. Collin said that Weary’s death was not really his plan and left. Last witnessed location is the keep, destination unknown. The ghost-possession of Jimminey and Weary’s death do not establish Collin directly controlled Jimminey. No employer is identified, nor is a formal chain of command with the Wraith King proven.

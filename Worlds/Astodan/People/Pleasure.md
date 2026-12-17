@@ -4,8 +4,8 @@ subtype: NPC
 date: 04-23-2026
 world: Astodan
 status: Alive
-attitude: Unknown
-summary: Influential Gilded Lands figure, known to Diane as the rose-masked woman Rose and privately identified by Thrax as Pleasure in Session 11.
+attitude: Hostile
+summary: Influential rose-masked figure from the Gilded Lands; reported leader of the Guild of Legends, hostile toward the party.
 alignment: Unaligned
 aliases:
 - Rose
@@ -14,16 +14,22 @@ aliases:
 tags: []
 campaigns:
 - Sands of Desolation
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]]"
-location: "[[Worlds/Astodan/Places/New Phyrexia]]"
-home:
-origin:
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]]'
+location: '[[Worlds/Astodan/Places/New Phyrexia]]'
+home: null
+origin: null
 affiliations: []
 relations:
-- person: '[[Duke Ingrail]]'
-  type: Exerts authority over; precise position unknown
-  certainty: Confirmed
-portrait:
+- person: '[[Worlds/Astodan/People/Duke Ingrail|Duke Ingrail]]'
+  type: Subordinate who visibly deferred to her authority
+  certainty: Observed S3; precise office unknown
+- person: '[[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]'
+  type: Previous business associate
+  certainty: Graves’s statement and S16 visit
+- person: '[[Worlds/Astodan/People/Biara|Biara]]'
+  type: Reported recipient of manticores she supplied
+  certainty: Queen Isabel’s testimony S70
+portrait: null
 ---
 # Pleasure
 
@@ -303,7 +309,11 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]] — New Phyrexia:** Pleasure, in pink armor, came to meet [[Worlds/Astodan/People/Graves Hellborne]]; Graves indicated they had previous business dealings. **Pleasure personally slipped a note into Diane’s pocket** during the brief encounter (player confirmation). The note invoked [[Sun Home]] and was readable by Diane but appeared blank to Noisy Owlbear. Pleasure’s act of **delivery is confirmed**; its author and magical mechanism have not been identified. The DM characterized Pleasure as leader of the **Guild of Legends**. This guild is **not established** as one of the five guilds operating under the Pirate King.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/What Goes Up, Must Come Down|What Goes Up, Must Come Down]] (Session 70 — report only):** Queen Isabel reports Rose was present and supplied Biara with manticores. This is not a later direct appearance or independent proof of the full nature of their arrangement.
+
 ## Additional Details
+
+The original world overview (p. 42) describes Pleasure as leader of Hydra’s Heart, one of five Gilded Lands leadership figures. Session 16 separately names her as leader of the Guild of Legends. These are attributed historical roles; their relationship and her current offices are unknown. Neither is established as one of the Pirate King’s five guilds. No formal affiliation inferred without a resolved organization record.
 - **Historical alias:** “Rose” / “Rose Lady” reflects Diane’s Session 3 descriptive nickname. In early-session journals, link as `[[Pleasure|Rose]]` (or `[[Pleasure|the rose-masked woman]]`) to **retain the name the party used at the time**.
 - **Historical identity note:** The separate `Rose (Masked Woman).md` note has been merged into this one. No second individual is implied.
 - **Sources:** Original Session 3 recording (B03), original Google Docs (Session 3 and Rose Lady entry), and Session 11 private Thrax conversation (B17). Identity first confirmed **to Diane**, not necessarily the rest of the party.

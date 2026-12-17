@@ -12,24 +12,26 @@ location: null
 home: null
 origin: null
 affiliations:
-- organization: '[[Worlds/Astodan/Organizations/Arcana Unleashed]]'
+- organization: '[[Worlds/Astodan/Organizations/Arcana Unleashed|Arcana Unleashed]]'
   role: Historical member
-  status: Unknown (present day)
-  certainty: Confirmed (retrospective OOC)
+  status: Former
+  certainty: Confirmed retrospective roster; group disbanded
 relations:
-- person: '[[Quoth]]'
-  type: Companion
-  certainty: Confirmed
-- person: '[[Arthur Morgan]]'
-  type: Previously healed by Arthur
-  certainty: Owner retrospective account
+- person: '[[Worlds/Astodan/People/Quoth|Quoth]]'
+  type: Long-standing companion
+  certainty: Owner confirmation of historical animal companion
+- person: '[[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]]'
+  type: Adventurer who previously helped stabilize him
+  certainty: Owner retrospective account; later encounter restricted
+- person: '[[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]'
+  type: Former comrade in Arcana Unleashed
+  certainty: Corroborated historical roster
 aliases:
 - Zayn
 - Zayine
 - Zayne
 - Zaiyne
-summary: Historical Arcana Unleashed member identified in the existing portrait record; later history retained separately
-  as OOC lore.
+summary: Historical Arcana Unleashed member identified in the existing portrait record; later history retained separately as OOC lore.
 portrait: '[[z_Assets/Sands of Desolation/Zayn Elrash (Arcana Unleashed).png]]'
 tags: []
 ---
@@ -307,8 +309,10 @@ if (mysteries.length) {
 
 ## Additional Details
 
+The undated encounter with Arthur and Thornwick does not establish dates of recovery or a current publicly known location. Quoth’s previous animal-companion statistics and current form are not interchangeable.
+
 > [!warning]- ✧ Arcana Unleashed — retrospective artwork and lore
-> The player confirms that Elrash is his surname and that he was the major antagonist of the previous campaign. The lore contributor describes a fight that severely injured him; he was kept in stasis until [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]] stabilized him and then rebuilt himself with mechanical parts. The contributor attributes both his own and [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]’s cybernetic alterations to Zayn’s work. The suggestion that Heat Metal would affect him is OOC commentary, not a demonstrated or adjudicated result. His return, the fight, stabilization and later appearance are not dated to Session 40.
+> The player confirms that Elrash is his surname and that he was a major antagonist of Shadows Over Mourn. The lore contributor describes a fight that severely injured him; he was kept in stasis until [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]] stabilized him and then rebuilt himself with mechanical parts. The contributor attributes both his own and [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]’s cybernetic alterations to Zayn’s work. The suggestion that Heat Metal would affect him is OOC commentary, not a demonstrated or adjudicated result. His return, the fight, stabilization and later appearance are not dated to Session 40.
 > Source: [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 05|Arcana Unleashed supplemental evidence]].
 >
 > The historical artwork is displayed in the overview.
@@ -324,3 +328,6 @@ if (mysteries.length) {
 
 > [!warning]- Stage 2 — restricted supplemental evidence
 > Emily's October 1, 2024 hint in the discussion about Ingrail and Elrash suggests a friendship rather than subordination. The referred individual is not unambiguously identified because the original image is absent. No formal hierarchy, orders or original homeland is established.
+
+> [!warning]- Restricted character knowledge / retrospective evidence
+> See [[Reconstruction/Sands of Desolation/Grand Campaign Review/Private Encounter - The Trio in the Pirate Kingdom|Private Encounter — The Trio in the Pirate Kingdom]] for the later restricted report: an imitation Arthur programmed by Zayn, a reported sister helping Damien, and Arthur’s consciousness trapped without control in a large ape-like construct. Do not infer that the original Arthur is a robot, identify the sister, or change Zayn’s public status/location. Earlier rescue, cybernetic reconstruction and private S80.5 promises retain their separate evidence boundaries.

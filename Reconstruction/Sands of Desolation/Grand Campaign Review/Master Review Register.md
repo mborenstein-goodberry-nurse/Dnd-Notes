@@ -139,4 +139,10 @@ Passed all five review passes (48 approved decisions, including 6 final consiste
 - Owner approved 2A–2E, including the later revision to defer Scarro and Damascus standalone profiles. Seventeen existing NPCs reviewed/amended (four targeted after Pass 1), five new historical NPC profiles approved; political continuity corrections limited to related notes.
 - Standalone character profile threshold adopted: meaningful value beyond associated records, not a name and title alone. Preserve scarce or ambiguous evidence in existing relevant notes. Distinguish historical office, current affiliation, sovereignty, cooperation and individual allegiance.
 - [[Stage 3 - Pass 2 Review]] records decisions and disposition; [[Character Continuity Register]] now includes CC039–053 plus updated prior rows. [[Stage 3 - Pass 2 Import Manifest]] lists exact patch paths. Baseline inventory and historical sources retained.
-- Overlay built on both Pass 1 layers; owner import, Live Review and Git checkpoint pending. Pass 3 (antagonists and major powers) follows successful Live Review.
+- Overlay built on both Pass 1 layers; owner confirmed Live Review approved. Local Git checkpoint not independently verified. Pass 3 (antagonists and major powers) follows.
+
+## Stage 3 — People and Character Continuity, Pass 3
+
+- Owner approved 3A–3F. Reviewed 25 existing profiles, including combined-form reference Cerax; zero new People profiles. Targeted organization/place and reciprocal continuity amendments only.
+- [[Stage 3 - Pass 3 Review]] records decisions and baseline dispositions; [[Character Continuity Register]] includes CC054–076 and updates prior dispositions. [[Stage 3 - Pass 3 Import Manifest]] lists exact paths and verification.
+- Owner Live Review pending, then Pass 4 divine powers and patrons. Freeze S90 / legacy S94 remains unchanged; no new Production gameplay, source edits, quest/mystery status changes or schema changes.

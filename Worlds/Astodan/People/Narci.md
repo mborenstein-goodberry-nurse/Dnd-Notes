@@ -25,6 +25,9 @@ relations:
 - person: '[[Worlds/Astodan/People/Warrick|Warrick]]'
   type: Pupil; proposed successor
   certainty: Mentorship confirmed; intended succession (Session 57)
+- person: '[[Worlds/Astodan/People/Skeletor|Skeletor]]'
+  type: Adversary who grievously wounded her and stole the orb
+  certainty: Observed S57; name retrospectively identified
 aliases: []
 summary: Blind monk and shaman; Vigor's Chosen, protector of the continent and mentor to Warrick.
 portrait: null

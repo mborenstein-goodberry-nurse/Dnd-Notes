@@ -5,8 +5,7 @@ date: 04-23-2026
 world: Astodan
 status: Undead
 attitude: Mixed
-summary: Ancient lich associated with the Necropolis, Falatir’s soul-service bargain and Grayson’s former pact;
-  oversees undead experiments according to Grayson.
+summary: Ancient lich associated with the Necropolis, Falatir’s soul-service bargain and Grayson’s former pact; oversees undead experiments according to Grayson.
 alignment: Unaligned
 aliases: []
 tags: []
@@ -18,15 +17,24 @@ home: null
 origin: null
 affiliations: []
 relations:
-- person: '[[Falatir]]'
-  type: Bound by soul-service contract; Falatir owes posthumous service
-  certainty: Confirmed
-- person: '[[Grayson]]'
-  type: Former patron and master
-  certainty: Historical pact confirmed; separation self-reported
-- person: '[[Skeletor]]'
-  type: Reported superior (Grayson’s former master’s master)
-  certainty: Grayson’s testimony
+- person: '[[Campaigns/Sands of Desolation/The Party/Falatir|Falatir]]'
+  type: Signatory bound to posthumous service by soul contract
+  certainty: Confirmed S4; successor clause not assigned to a known person
+- person: '[[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]]'
+  type: Former warlock and servant
+  certainty: Historical pact confirmed; separation reported by Grayson
+- person: '[[Worlds/Astodan/People/Skeletor|Skeletor]]'
+  type: Reported superior
+  certainty: Grayson’s testimony S83; no formal hierarchy independently established
+- person: '[[Worlds/Astodan/People/Duke Ingrail|Duke Ingrail]]'
+  type: Reported supplier of corpses
+  certainty: Xerac’s testimony S4
+- person: '[[Worlds/Astodan/People/Anyone|Anyone]]'
+  type: Composite undead who credits Xerac as creator
+  certainty: Anyone’s testimony S86
+- person: '[[Worlds/Astodan/People/Nameless Tricorn Skeleton|Nameless Tricorn Skeleton]]'
+  type: Self-professed servant
+  certainty: Skeleton testimony S80
 portrait: null
 ---
 # Xerac
@@ -69,7 +77,7 @@ An ancient lich seen at the conclusion of the Blood Games. He killed a hydra wit
 
 - **Session 9 disclosure (not a physical appearance):** Grayson Underwood's patron was identified as **Xerac** ([[Campaigns/Sands of Desolation/Session Journal/Falatir's Sacrifice|Session 9]]). The group did not meet Xerac again during that session, so the prior last-seen metadata is retained. His confirmed **lich** nature supports the newly formalized `Undead` NPC status.
 
-Grayson describes a former master’s hierarchy involving Skeletor, claims Xerac pursues him, and recalls Xerac experimenting on undead in the fourth-level laboratory. The signet required by an undead patrol, statue and Danse Macabre commands establish ongoing influence in the Necropolis, not a direct sighting of Xerac in these sessions.
+Grayson describes a reported hierarchy involving Skeletor, claims Xerac pursues him, and recalls the fourth-level laboratory and experiments on undead; he did not witness the creation of Anyone or Everyone. The signet required by an undead patrol, statue and Danse Macabre commands establish ongoing influence in the Necropolis, not a direct sighting of Xerac in these sessions.
 
 Anyone attributes their composite undead creation to Xerac. The party’s exploration exposes the shrine’s reaction to library books, the magical containment infrastructure and arena soul-powered revival; exact responsibility for every mechanism remains unproven.
 
@@ -306,22 +314,30 @@ if (mysteries.length) {
 
 
 - **Session 3 / Session 4 recap:** Appeared after the arena battle and killed an approaching hydra.
-- **Session 4:** Made a contract binding Falatir's soul and future service in exchange for a shard. The contract states that the claim passes to a successor if the lich dies; no current successor is known. Released the party after they accepted responsibility for three newcomers. He remained alive when they left.
+- **Session 4:** Made a contract binding Falatir's soul and future service in exchange for a shard. The contract states that the claim passes to a successor if the lich dies; no current successor is known. Released the party after they accepted responsibility for three newcomers. The lich continued to exist when they left.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Falatir's Sacrifice|Falatir's Sacrifice]] (Session 9 — disclosure):** Grayson’s patron is identified as Xerac.
+- **[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]] (Session 16 — reported outcome):** Wiley clarifies Grayson won his soul back from a lich, whereas the written notes describe a dice contest with Graves. Exact relationship of the two accounts is unresolved.
 - **[[What Goes Up, Must Come Down]] (Session 70):** Not seen. During the audience, the adventurers describe him as ruler of the [[Hallowed Bastion|Necropolis]] and recall its practices of replacing body parts with those of defeated creatures. Isabel reports undead spilling into the Gilded Lands; precise current operations unverified.
 
 - **[[Skull and Bones|Skull and Bones]] (July 9, 2026):** The party destroys a demilich identified in the table discussion as an iteration of Xerac; multiple copies are discussed. Mason tentatively concurs, having arrived late. The event does not establish Xerac’s permanent death or the mechanism of the copies.
 
-- **[[All's Well That Ends Well]] (Session 80):** A [[Nameless Tricorn Skeleton]] outside the western gate professes devotion to Skeletor and names Xerac as master. This is the skeleton’s testimony, not evidence establishing a formal alliance or hierarchy between the two.
+- **[[All's Well That Ends Well]] (Session 80):** A [[Nameless Tricorn Skeleton]] outside the western gate professes devotion to Skeletor and names Xerac as master. This is the skeleton’s testimony, distinct from Grayson’s later reported hierarchy; neither independently proves the entire chain of command.
 
 - **[[Daniel's Last Session]] (Session 83):** Grayson claims to have left his service and describes Skeletor as his former master’s master.
 - **[[Anyone and Everyone]] (Session 84):** Grayson recalls the fourth-level undead laboratory and teleportation between levels during his service.
 - **[[The Scales Tip]] (Session 85):** Patrol demands his signet. Party destroys two death crystals powering Danse Macabre circles and finds his statue with shifting scales; cause unknown.
 
 - **[[Part of the Ship, Part of the Crew]]** — Anyone credits Xerac with making them from multiple individuals. Library books appear connected to his statue and shifting scales.
+- **[[Campaigns/Sands of Desolation/Session Journal/Dying for Pie|Dying for Pie]] (Session 87):** Grayson recalls comparatively good treatment of Xerac’s undead. Anyone says their master listens through them; the arena audience is ethereal. No personal sighting of Xerac.
 - **[[Mother's Wrath]]** — Priest expends ethereal skeleton souls to revive beasts within his Necropolis; Xerac is not personally encountered.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Krack a Lackin|Krack a Lackin]] (Session 89):** Everyone reports the master is present; the group does not directly encounter Xerac.
+- **[[Campaigns/Sands of Desolation/Session Journal/Experimental Gloryholes|Experimental Gloryholes]] (Session 90):** The fourth-level laboratory entrance is flanked by shrines depicting Xerac and Skeletor. Laboratory and ritual infrastructure is found; individual responsibility for every experiment and mechanism remains unknown.
+
 ## Additional Details
+
+The original lich has not been personally encountered again after Session 4 within the frozen cutoff. Session 76 establishes the destruction of a reported iteration, not the destruction of every iteration or the original. No separate demilich NPC; the Fox’s unnamed lich above the Shadowfell in S75 is not securely identified as Xerac. Preserve the Necropolis’s observed facilities versus attributed creation, ownership and hierarchy.
 
 
 > [!warning]- ✧ Out-of-Character Knowledge

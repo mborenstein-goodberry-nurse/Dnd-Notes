@@ -8,8 +8,7 @@ attitude: Hostile
 alignment: Unknown
 aliases: []
 tags: []
-summary: Drax, Founder of Mechanical Wonders and brother of Thrax; retrospectively identified as part of the twin-headed
-  dragon that attacked the summit.
+summary: Drax, Founder of Mechanical Wonders and brother of Thrax; retrospectively identified as part of the twin-headed dragon that attacked the summit.
 campaigns:
 - Sands of Desolation
 statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]]'
@@ -17,17 +16,20 @@ location: '[[Worlds/Astodan/Places/Helm|Helm]]'
 home: null
 origin: null
 affiliations:
-- organization: '[[Mechanical Wonders]]'
+- organization: '[[Worlds/Astodan/Organizations/Mechanical Wonders|Mechanical Wonders]]'
   role: Founder
-  status: Active
-  certainty: Confirmed
+  status: Unknown
+  certainty: Founder confirmed S7; current standing after S46 unknown
 relations:
 - person: '[[Worlds/Astodan/People/Thrax|Thrax]]'
-  type: Brother; shared draconic form
-  certainty: Brotherhood confirmed in earlier sessions; shared form confirmed retrospectively
+  type: Presented as brother; co-constituent of combined draconic form
+  certainty: Earlier presentation and retrospective combined-form identification
 - person: '[[Worlds/Astodan/People/Cerax|Cerax]]'
-  type: Constituent of shared draconic form
-  certainty: Confirmed retrospective; name provisional
+  type: Combined form in which Drax is a constituent
+  certainty: Corroborated retrospective; name provisional
+- person: '[[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]'
+  type: Associate observed departing Helm with combined form
+  certainty: S46; wider arrangement unknown
 portrait: null
 ---
 
@@ -68,7 +70,7 @@ portrait: null
 At his first recorded appearance in Session 3, Drax presented as an imposing **red dragonborn**, wearing armor beneath his clothing and carrying two swords. His true draconic nature was **not known to the party then**. Later records establish other aspects of his identity, but those were not known at this first encounter.
 
 - **Session 7:** Diane reunited with Drax at the [[Worlds/Astodan/Organizations/Mechanical Wonders|Mechanical Wonders]]' forge in [[Worlds/Astodan/Places/Anvil's Flame|Anvil's Flame]]. He and his brother [[Worlds/Astodan/People/Thrax|Thrax]] were introduced as Founders. Drax judged the hemisphere extraordinarily old (possibly from the Equalizer War), fitted a protective metal plate, and **returned it to the party**.
-- The brothers offered further analysis in exchange for help against the duergar raids. Drax accepted **300 gp** for three commissioned effects: +1 scale mail for Diane (100 gp), +1 bloodwell vial for Weary (50 gp), and *[[The Wanderer's Guide to the Multiverse/Spells/Hex|Hex]]* once per long rest added to the vial (150 gp). A companion supplied 10 gp toward the total; the payer's identity is unknown. **Drax took the equipment for work; completion or delivery was not witnessed** ([[Campaigns/Sands of Desolation/Session Journal/Cave Divers be Like|Session 7]]).
+- The brothers offered further analysis in exchange for help against the duergar raids. Drax accepted **300 gp** for three commissioned effects: +1 scale mail for Diane (100 gp), +1 bloodwell vial for Weary (50 gp), and *[[The Wanderer's Guide to the Multiverse/Spells/Hex|Hex]]* once per long rest added to the vial (150 gp). A companion supplied 10 gp toward the total; the payer's identity is unknown. **Drax took the equipment for work; completion by S12 was later confirmed, but exact delivery was not witnessed** ([[Campaigns/Sands of Desolation/Session Journal/Cave Divers be Like|Session 7]]).
 - `location` is the **last confirmed meeting place**, not a claim Drax remains there permanently.
 
 ## Relationships & Affiliations
@@ -319,6 +321,8 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci recognizes the two-headed dragon, identified in the original journal as Serrax (now provisionally standardized to [[Worlds/Astodan/People/Cerax|Cerax]] per Wiley); she does not know its intentions. No new sighting. Exact spelling and mechanism of the combined form remain unresolved. A12 01:56.
 
 ## Additional Details
+
+The combined form’s earlier attack on Diane’s childhood home is a supported identification theory rather than exact confirmed chronology; its apparent confusion, corruption or pain does not establish its motive. The deliberate Helm summit attack is a separate event. The guild’s collective involvement is not established.
 
 
 > [!warning]- ✧ Out-of-Character Knowledge

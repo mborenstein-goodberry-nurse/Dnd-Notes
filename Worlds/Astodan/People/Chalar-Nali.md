@@ -24,6 +24,9 @@ relations:
 - person: '[[Campaigns/Sands of Desolation/The Party/Wynn|Wynn]]'
   type: Former resident whose banishment she oversaw
   certainty: Confirmed
+- person: '[[Worlds/Astodan/People/The Fox|The Fox]]'
+  type: Adversary whom Char blames for the destruction of Ember’s Rest
+  certainty: Char’s testimony S67
 portrait: null
 ---
 # Chalar-Nali

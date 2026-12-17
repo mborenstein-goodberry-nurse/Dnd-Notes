@@ -28,6 +28,12 @@ relations:
 - person: '[[Worlds/Astodan/People/Wonder|Wonder]]'
   type: Daughter-in-law
   certainty: Confirmed
+- person: '[[Worlds/Astodan/People/Wraith King|Wraith King]]'
+  type: Probable former captor
+  certainty: Matching S60/62 descriptions; identity inferred
+- person: '[[Worlds/Astodan/People/Collin Moore|Collin Moore]]'
+  type: Adversary who claims to have tormented the captives
+  certainty: Collin’s claim S62; parents deny seeing a child
 aliases: []
 summary: Weary's mother; found alive and freed from Weary's Keep.
 portrait: null

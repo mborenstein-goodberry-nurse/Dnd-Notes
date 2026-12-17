@@ -8,19 +8,22 @@ attitude: Mixed
 alignment: Unknown
 aliases: []
 tags: []
-summary: "Former overseer for Duke Ingrail, encountered alive in New Phyrexia and apparently connected with the Pirate King's court."
+summary: Former overseer for Duke Ingrail, encountered alive in New Phyrexia and apparently connected with the Pirate King's court.
 campaigns:
-  - Sands of Desolation
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/The Session of Surge|The Session of Surge]]"
-location: "[[Worlds/Astodan/Places/New Phyrexia]]"
-home:
-origin:
+- Sands of Desolation
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Session of Surge|The Session of Surge]]'
+location: '[[Worlds/Astodan/Places/New Phyrexia]]'
+home: null
+origin: null
 affiliations: []
 relations:
-  - person: "[[Duke Ingrail]]"
-    type: "Employer / superior"
-    certainty: Confirmed
-portrait:
+- person: '[[Worlds/Astodan/People/Duke Ingrail|Duke Ingrail]]'
+  type: Former employer and superior
+  certainty: Confirmed S2.5–3
+- person: '[[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]'
+  type: Claimed employer / sender of emissary
+  certainty: Joey’s claim S15; office unknown
+portrait: null
 ---
 
 # Joey
@@ -297,7 +300,9 @@ if (mysteries.length) {
 
 ## Additional Details
 
-**Associated unresolved thread:** Billy's apparent familiarity with [[Arthur Morgan|Arthur]] remains covered by [[Who Is Billy]]. Joey's acquaintance with Billy does not independently establish Billy's identity.
+The bandages and scars observed in New Phyrexia are not evidence of how he was injured. His earlier role under Ingrail and reported service to Graves are separate historical associations; no Brutalizers membership or current formal office established.
+
+**Associated historical thread:** Joey worked with Billy. The private identity resolution is preserved in [[Who Is Billy]]; Joey’s knowledge of that identity is not established.
 
 **Source:** Original Session 2.5 journal/Google Docs and Session 3 recordings B02/B03.
 

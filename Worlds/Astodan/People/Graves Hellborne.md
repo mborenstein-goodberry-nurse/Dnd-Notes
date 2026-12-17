@@ -4,8 +4,7 @@ subtype: NPC
 date: 04-21-2026
 world: Astodan
 status: Alive
-summary: Pirate King of New Phyrexia; reportedly raised Damien, extracted and killed Arthur in Session 46, and departed
-  with the twin-headed dragon.
+summary: Pirate King of New Phyrexia; reportedly raised Damien, extracted and killed Arthur in Session 46, and departed with the twin-headed dragon.
 attitude: Hostile
 alignment: Unaligned
 aliases:
@@ -18,14 +17,35 @@ location: '[[Worlds/Astodan/Places/Helm|Helm]]'
 home: null
 origin: null
 affiliations:
-- organization: '[[Worlds/Astodan/Organizations/Arcana Unleashed]]'
+- organization: '[[Worlds/Astodan/Organizations/Arcana Unleashed|Arcana Unleashed]]'
   role: Historical member
-  status: Unknown (present day)
-  certainty: Confirmed (retrospective OOC)
+  status: Former
+  certainty: Confirmed retrospective roster; group disbanded
 relations:
+- person: '[[Worlds/Astodan/People/Pleasure|Pleasure]]'
+  type: Previous business associate
+  certainty: Confirmed S16; nature of arrangements unknown
+- person: '[[Worlds/Astodan/People/Joey|Joey]]'
+  type: Reported emissary sent to retrieve the company
+  certainty: Joey’s testimony S15
+- person: '[[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]]'
+  type: Business contact; subject of reported dice wager
+  certainty: S15 conversation and S16 written accounts; precise wager disputed
+- person: '[[Campaigns/Sands of Desolation/The Party/Amorpha|Amorpha]]'
+  type: Adventurer who recognized him as a dream figure
+  certainty: S15 recognition; reason unknown
 - person: '[[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]]'
-  type: Reported upbringing of Damien
-  certainty: Historical character account; unverified
+  type: Person Graves reportedly raised following enslavement
+  certainty: Damien’s historical account S43; no established parentage
+- person: '[[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]]'
+  type: Individual forcibly extracted from the shared body and killed
+  certainty: Confirmed S46
+- person: '[[Worlds/Astodan/People/Cerax|Cerax]]'
+  type: Combined dragon with whom Graves departed Helm
+  certainty: Observed S46
+- person: '[[Worlds/Astodan/People/Zayn Elrash|Zayn Elrash]]'
+  type: Former comrade in Arcana Unleashed
+  certainty: Historical roster corroborated
 portrait: '[[z_Assets/Sands of Desolation/Graves Hellborne (Arcana Unleashed).png]]'
 ---
 
@@ -305,12 +325,13 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Blueberry Weary|Session 14]]:** The company reaches his kingdom, learns of the five guilds, and encounters his court; **Damascus** is reported as the Phantom Blades' leader (spelling provisional).
 - **[[Campaigns/Sands of Desolation/Session Journal/The Session of Surge|Session 15]]:** Speaks to Grayson about undisclosed business; Grayson then leaves by magic with Creed. Graves identifies or confirms the name of his dog, Spore, and estimates a stolen Brutalizers necklace at 50–100 gp. Amorpha directly recognizes him as her dream visitor.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/A Nice Chat with the Pirate King|A Nice Chat with the Pirate King]] — Weary’s private audience:** [[Campaigns/Sands of Desolation/Session Journal/A Nice Chat with the Pirate King|A Nice Chat with the Pirate King]] records Graves recognizing Weary’s long-standing curse and describing the Necrotic Spires as the result of a warlock’s use of an **uncorrupted living soul**, which Graves said could no longer be undone. He also reported worsening seas, nocturnal undead, golems gathering bodies, and action by the Dominion and Sirvanna. These are **Graves’s claims**, not independently verified explanations. Weary, using Truesight, recognized Graves’s hidden apparatus as life support; Graves did not say so, and no purpose beyond that observed function is established.
-- **[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]]:** Asked the company to leave his meeting room to make way for [[Worlds/Astodan/People/Pleasure]], with whom he reportedly had prior arrangements. Separate written sources report that Grayson **won his freedom** from Graves in a dice contest; the terms and exact chronology are not established.
+- **[[Campaigns/Sands of Desolation/Session Journal/A Nice Chat with the Pirate King|A Nice Chat with the Pirate King]] (Session 15.5):** Weary has a private audience with Graves; see the restricted account below.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]]:** Asked the company to leave his meeting room to make way for [[Worlds/Astodan/People/Pleasure]], with whom he reportedly had prior arrangements. Separate written sources (original journal and Zach’s notes) report a dice contest against Graves, with Grayson winning freedom. Wiley’s retrospective clarification describes Grayson winning his soul back from a lich. Do not equate the opponents or infer an intermediary; exact terms, chronology and relationship between the accounts remain uncertain.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Identified in the historical [[Campaigns/Sands of Desolation/Other/Painting - Arcana Unleashed|portrait]] at the royal ball; not physically present.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Damien recounts being raised by Graves after enslavement; Graves is believed responsible for mind-control programming.
+- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Damien recounts being raised by Graves after enslavement; Graves is suspected of responsibility for mind-control programming; exact mechanism and involvement unverified.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** Attends the summit physically while concealing himself among the crowd; privately beckons Damien.
 
@@ -321,12 +342,17 @@ if (mysteries.length) {
 
 ## Additional Details
 
+> [!warning]- Private audience — Session 15.5
+> **[[Campaigns/Sands of Desolation/Session Journal/A Nice Chat with the Pirate King|A Nice Chat with the Pirate King]] — Weary’s private audience:** [[Campaigns/Sands of Desolation/Session Journal/A Nice Chat with the Pirate King|A Nice Chat with the Pirate King]] records Graves recognizing an existing curse on Weary, later identified as Grayson’s 24-hour die-reversal curse and describing the Necrotic Spires as the result of a warlock’s use of an **uncorrupted living soul**, which Graves said could no longer be undone. He also reported worsening seas, nocturnal undead, golems gathering bodies, and action by the Dominion and Sirvanna. These are **Graves’s claims**, not independently verified explanations. Weary, using Truesight, recognized Graves’s hidden apparatus as life support; Graves did not say so, and no purpose beyond that observed function is established.
+
+Spore remains documented here, not as a separate creature profile. Damascus remains a provisional leader in the Phantom Blades note.
+
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
 
 > [!warning]- ✧ Private observation — Session 15
-> A temporary 60-foot [[The Wanderer's Guide to the Multiverse/Dictionary/Truesight|Truesight]] effect allows [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] to see beyond Graves' outward illusion: scars, tubing containing reddish liquid, mechanical apparatus, and concealed weapons. Graves notices the reaction and gives a subtle acknowledgment. **Only Weary is confirmed to have seen these details; the apparatus' purpose is unknown.**
+> A temporary 60-foot [[The Wanderer's Guide to the Multiverse/Dictionary/Truesight|Truesight]] effect allows [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] to see beyond Graves' outward illusion: scars, tubing containing reddish liquid, mechanical apparatus, and concealed weapons. Graves notices the reaction and gives a subtle acknowledgment. **Only Weary is confirmed to have seen these details.** In his private Session 15.5 audience he recognized it as life support, but Graves did not confirm this aloud; the condition it sustains and other functions remain unknown.
 
 > [!warning]- ✧ Arcana Unleashed — retrospective artwork and lore
 > The Pirate King is named in the Session 40 portrait. Later OOC dialogue describes an illusion concealing his cybernetic appearance; extent and timing of changes remain uncertain. Earlier private observations remain separately sourced.
@@ -345,3 +371,8 @@ if (mysteries.length) {
 
 > [!warning]- Stage 2 — restricted supplemental evidence
 > December 1 retrospective conversation attributes both Zayn's and Graves’s cybernetic modifications to Zayn’s work. The contributor tentatively describes substantial bodily replacements and fluids used to enhance him. Graves conceals the changes by illusion; Weary’s private Truesight observations remain separately sourced. Do not infer exact anatomy, the purpose of every part, or combat mechanics. The Bane analogy is a player comparison, not in-world lore.
+
+> [!warning]- Restricted character knowledge / retrospective evidence
+> Graves’s claim about a living, uncorrupted soul used to raise the spires is testimony. Weary privately knew Warrick performed the ritual but did not disclose this to Graves; the soul’s identity is not established. 
+>
+> The later Arthur-only encounter and December 14 supplemental account are retained in [[Reconstruction/Sands of Desolation/Grand Campaign Review/Private Encounter - The Trio in the Pirate Kingdom|Private Encounter — The Trio in the Pirate Kingdom]]. Graves’s apology, restrictions, and reported family connections remain private; no new public status/location, precise parentage, or inferred mechanics. His former wives and the procedure in Soren’s visions remain distinct from public-facing relationships.

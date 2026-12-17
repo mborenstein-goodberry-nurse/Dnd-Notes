@@ -12,7 +12,13 @@ location: '[[Weary''s Keep]]'
 home: null
 origin: null
 affiliations: []
-relations: []
+relations:
+- person: '[[Worlds/Astodan/People/Ernon Quest|Ernon Quest]]'
+  type: Probable former prisoner
+  certainty: Captive description matches crowned wraith; captor inferred, not independently named
+- person: '[[Worlds/Astodan/People/Divari Quest|Divari Quest]]'
+  type: Probable former prisoner
+  certainty: Captive description matches crowned wraith; captor inferred, not independently named
 aliases:
 - Crowned wraith
 summary: Crowned undead occupant of Weary’s Keep, defeated by Veldrin.
@@ -289,4 +295,8 @@ if (mysteries.length) {
 
 - **[[Battle for Weary's Keep]] (Session 61):** Emerges from the crown, strikes Jimminey unconscious and fights alongside nine spectral knights. Veldrin delivers the finishing blow. Necrotic corruption persists after his defeat.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Collin Fucks Me In-Game|Collin Fucks Me In-Game]] (Session 62 — aftermath):** Collin refers to the earlier wraith; Ernon describes the presumed wraith captor. The keep is reclaimed and the parents freed, but neither account identifies the Wraith King’s employer or origin of its corruption.
+
 ## Additional Details
+
+The crown, nine spectral knights and throne-room confrontation are established. The captives described a crowned, shadowed figure who rarely spoke and reportedly did not harm them. Veldrin destroyed the Wraith King in S61, but the external necrotic corruption persisted. No evidence establishes his formal relationship to Collin Moore or command hierarchy.

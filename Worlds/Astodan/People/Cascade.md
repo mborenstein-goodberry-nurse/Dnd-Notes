@@ -290,5 +290,7 @@ if (mysteries.length) {
 
 ## Additional Details
 
+Session 49 establishes a reported habitat, not a witnessed location. No direct encounter through the Session 90 historical cutoff; retain Unknown status and Unknown attitude.
+
 *Exact location, disposition and nature remain unverified; no map marker or parent location inferred.*
 

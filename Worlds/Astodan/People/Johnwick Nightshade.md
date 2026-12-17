@@ -16,6 +16,9 @@ relations:
 - person: '[[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]'
   type: Father
   certainty: Confirmed
+- person: '[[Worlds/Astodan/People/Baba Eris Whitewood|Baba Eris Whitewood]]'
+  type: Alleged former caretaker who claimed to raise him against Thornwick
+  certainty: S10 reported claim; unverified
 aliases: []
 summary: Thornwick’s missing fairy son; last directly seen alive through scrying in an unidentified castle.
 portrait: null

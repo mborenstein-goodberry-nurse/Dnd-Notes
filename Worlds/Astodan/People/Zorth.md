@@ -18,7 +18,7 @@ relations:
   certainty: Confirmed
 aliases:
 - Zarth
-summary: "Long-lived, legless goblin merchant whose stationary cave shop has shifting entrances; serves an unidentified master."
+summary: Long-lived, legless goblin merchant whose stationary cave shop has shifting entrances; serves an unidentified master.
 portrait: null
 tags: []
 ---
@@ -305,6 +305,8 @@ if (mysteries.length) {
 - **[[Diamonds are a Girl's Best Friend]] (Session 59):** Recognizes the group’s association with Ozzy and says he misses her. Explains his stationary cave shop and shifting entrances. Regenerate restores his legs momentarily before they detach; he attributes this to his master. Recognizes Phoebe’s amulet and fears a tattoo could provoke conflict. Says his master is not physically present, awaits stellar alignment, and mentions a restricted mural/calendar. An Insight check of 29 reveals unusually long life and knowledge. Offers Phoebe a free ring if she does not return; speaks an unfamiliar language as the party leaves.
 
 ## Additional Details
+
+Narci later identifies the Fox as a maker of cursed coins; Zorth distributed five such coins in S52. This does not establish that he knew their effects, serves the Fox, or that the Fox is his unnamed master. Existing Mixed attitude and assistant-numbering uncertainty remain unchanged.
 
 
 **Business and merchandise:** His stationary cave shop is accessed via shifting entrances; actual cave location and wider trading connections remain unknown. The counterfeit sold to Grayson is tracked separately as [[Counterfeit Deck of Many Things]]. The second displayed deck was not acquired and its authenticity remains unknown.

@@ -4,21 +4,21 @@ subtype: NPC
 date: 11-19-2026
 world: Astodan
 campaigns:
-  - Sands of Desolation
+- Sands of Desolation
 status: Unknown
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]]"
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]]'
 attitude: Unknown
 location: null
 home: null
 origin: null
 affiliations: []
 relations:
-- person: "[[Worlds/Astodan/People/Cinderfang|Cinderfang]]"
-  type: "Displaced Cinderfang as ruling red dragon"
-  certainty: "Reported historical lore (Session 22)"
+- person: '[[Worlds/Astodan/People/Cinderfang|Cinderfang]]'
+  type: Former red-dragon ruler she reportedly displaced
+  certainty: S22 historical lore; geographic scope unknown
 aliases:
-  - "Skylia"
-summary: "Red dragon named in Session 22 as the successor who displaced Cinderfang; never encountered by the party through Session 24."
+- Skylia
+summary: Red dragon reported to have displaced Cinderfang; no direct encounter through S90.
 portrait: null
 tags: []
 ---
@@ -56,7 +56,7 @@ tags: []
 
 ## Description
 
-[[Worlds/Astodan/People/Skylia the Inferno|Skylia the Inferno]] is a red dragon named during the party's questioning of [[Worlds/Astodan/People/Cinderfang|Cinderfang]]. The history described her as the dragon who usurped or supplanted Cinderfang. The surviving record does not establish her current whereabouts, exact title, age or attitude toward the party. She has **not been personally encountered** in reconstructed Sessions 22-24.
+[[Worlds/Astodan/People/Skylia the Inferno|Skylia the Inferno]] is a red dragon named during the party's questioning of [[Worlds/Astodan/People/Cinderfang|Cinderfang]]. The history described her as the dragon who usurped or supplanted Cinderfang. The surviving record does not establish her current whereabouts, exact title, age or attitude toward the party. She has **not been personally encountered** through the historical review cutoff (Session 90).
 
 
 ## Relationships & Affiliations
@@ -295,7 +295,7 @@ if (mysteries.length) {
 ## Additional Details
 
 > [!warning]- Retrospective evidence boundary
-> Historical details were relayed by the DM / knowledge-check dialogue, not observed by the party. Do not assign a current location or assume this dragon is alive at Session 24.
+> Historical details were relayed by the DM / knowledge-check dialogue, not observed by the party. Do not assign a current location, assume present survival, or equate Cinderfang’s displacement with rule over every red dragon.
 
 
 > [!warning]- ✧ Out-of-Character Knowledge

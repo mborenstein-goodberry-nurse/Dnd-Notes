@@ -2,7 +2,7 @@
 type: Organization
 date: 04-30-2026
 world: Astodan
-summary: Specialist crafting guild led by Founders Drax and Thrax; the party was banned in Session 38.
+summary: Specialist crafting guild historically founded by Drax and Thrax; the party was banned S38, present leadership uncertain.
 status: Active
 attitude: Complicated
 alignment: Unaligned
@@ -14,7 +14,7 @@ statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn
 parentOrganization: null
 relations: []
 headquarters: '[[Anvil''s Flame]]'
-leader: '[[Drax]] and [[Thrax]]'
+leader: null
 aliases: []
 image: null
 ---
@@ -319,3 +319,5 @@ if (quests.length) {
 
 > [!warning]- ✧ Out-of-Character Knowledge
 >
+
+**Leadership checkpoint:** Drax and Thrax are confirmed historical founders; their personal standing and the guild’s present leadership after the Session 46 Helm attack are unknown. The guild itself was last documented operating at S38; the founders’ later conduct does not establish collective participation or complicity. Founder affiliations retain the historical role with current status Unknown.
