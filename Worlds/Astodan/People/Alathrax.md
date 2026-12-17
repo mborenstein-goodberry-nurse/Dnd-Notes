@@ -52,7 +52,7 @@ tags: []
 
 ## Description
 
-A **Deep Scion** who says he drowned at sea and was restored by his lord. His trident carries the same divine presence as [[Phoebe]]'s amulet. He traveled briefly with the adventurers before departing from [[Crownsburrow]] to pursue a divine summons in [[Astofen]] via the whirlpool near the [[Dwarven Forge]]. The ritual’s purpose and precise subsequent whereabouts remain unknown. Phoebe’s deity reports he is dealing with skeletal creatures at sea (Session 85); no direct sighting.
+A **Deep Scion** who says he drowned at sea and was restored by his lord. His trident carries the same divine presence as [[Phoebe]]'s amulet. He traveled briefly with the adventurers before departing from [[Crownsburrow]] to pursue a divine summons in [[Astofen]] via the whirlpool near the [[Dwarven Forge]]. The ritual’s purpose remains unknown to the wider party; his precise subsequent whereabouts remain unknown. Phoebe’s deity reports he is dealing with skeletal creatures at sea (Session 85); no direct sighting.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -290,3 +290,6 @@ if (mysteries.length) {
 - **[[The Scales Tip]] (Session 85):** The God of the Deep tells Phoebe that Alathrax is dealing with skeletal creatures at sea; exact location unknown.
 
 ## Additional Details
+
+> [!warning]- December 16, 2026 — restricted player clarification (OOC)
+> Emily explains that Alathrax was intended to be the vessel for **Cthulhu** in an earlier campaign. He wore the amulet intended to open a doorway from the deity’s imprisonment into a vessel; [[Campaigns/Sands of Desolation/The Party/Phoebe|Phoebe]] fell in love with him and helped stop the ritual. The two now intend to travel to [[Worlds/Astodan/Places/Astofen|Astofen]] to release their patron properly so that he can aid them against the coming catastrophe. This clarifies the purpose of the divine summons associated with S58–59 at player level; it does not establish Alathrax’s arrival, a completed ritual, new location, or what he has told the wider party. See [[Worlds/Astodan/People/God of the Deep|God of the Deep]] and [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].

@@ -7,7 +7,7 @@ world: Astodan
 knowledgeType: Player Theory
 status: Unconfirmed
 characterKnowledge: Unknown
-summary: 'Working hypothesis from the December 15–16 review: the bulk of Xerac’s expected undead army may have left the Necropolis for a larger strategic purpose; destination and intent are unconfirmed.'
+summary: 'Working hypothesis from the December 15–16 discussions: the bulk of Xerac’s expected undead army may have departed for a larger strategic purpose, potentially including northern operations or Astofen; destination and intent are unconfirmed.'
 people:
 - '[[Worlds/Astodan/People/Xerac|Xerac]]'
 - '[[Worlds/Astodan/People/Skeletor|Skeletor]]'
@@ -17,6 +17,12 @@ places:
 - '[[Hallowed Bastion]]'
 - '[[Gilded Lands]]'
 - '[[The Wastes]]'
+- '[[Worlds/Astodan/Places/Griffin Empire|Griffin Empire]]'
+- '[[Worlds/Astodan/Places/Dwarven Forge|Dwarven Forge]]'
+- '[[Worlds/Astodan/Places/City of Rust|City of Rust]]'
+- '[[Worlds/Astodan/Places/Astofen|Astofen]]'
+- '[[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]]'
+- '[[Worlds/Astodan/Places/Shadowfell (Astodan)|Shadowfell]]'
 organizations: []
 quests:
 - '[[Defeat the Necropolis]]'
@@ -74,6 +80,20 @@ This is a working hypothesis from discussion between Mason and the archivist aft
 
 None of these alternatives is confirmed. They are not mutually exclusive.
 
+## December 16 discussion — possible destinations (player knowledge)
+
+> [!warning]- Restricted premise: Astofen and the divine ritual
+> Emily states that Phoebe and Alathrax intend to reach Astofen to properly release their patron, **Cthulhu**, as a possible ally against the coming catastrophe. The S89 manifestation was only partial. If the antagonists know of this objective, they might have a strong incentive to prevent it. Their awareness of the ritual, intentions and actual deployment are not established. See [[Worlds/Astodan/People/God of the Deep|God of the Deep]] and [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].
+
+- **[[Worlds/Astodan/Places/Griffin Empire|Griffin Empire]]:** The broader undead offensive is reported in campaign evidence; Emily speculates that the enemy may not need to conquer the empire if the world is reset by the merger. The proportion of Xerac’s army there is unknown.
+- **[[Worlds/Astodan/Places/Dwarven Forge|Dwarven Forge]]:** Earlier reports describe assistance containing undead; Emily separately states that Drax and Thrax have overrun or taken control of the kingdom. The extent, timing, method and nature of the reported control are not corroborated. Do not equate their territorial control with a known undead deployment.
+- **[[Worlds/Astodan/Places/City of Rust|City of Rust]]:** Emily proposes that a large part of the force may be funneled there; Mason recalls reports of movement toward the north. These are a possible strategic connection, not a verified destination.
+- **[[Worlds/Astodan/Places/Astofen|Astofen]]:** Mason and Emily consider a possible concentration of troops to prevent Cthulhu’s release. Reported turmoil, the receding seas and Alathrax’s reported encounters with skeletal creatures at sea warrant investigation in play, but none establishes an army’s location, its orders, or any causal link between these phenomena.
+- **[[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]]:** Mason suspects alignment with the antagonists and therefore doubts it is an intended attack target. This is a hypothesis, not a confirmed allegiance or evidence that troops are absent there.
+- **[[Worlds/Astodan/Places/Shadowfell (Astodan)|Shadowfell (Astodan)]]:** Possible reinforcement or other deployment is raised in conversation; no force transfer or reinforcement confirmed.
+
+These are additional alternatives, not an exhaustive distribution of the army. A broader operation other than direct territorial assaults remains possible; no troop totals, orders, deployment map, or primary enemy objective for the Necropolis emptying is established.
+
 ## Counterpoints & Uncertainties
 
 - Some undead demonstrably remain in the Necropolis; widespread undead exist outside it. The discrepancy is relative scale, not total absence.
@@ -92,3 +112,5 @@ Unconfirmed player/archivist theory. Link to [[The Emptying Necropolis]]; do not
 ## Developments
 
 - **2026-12-15–16:** Initial hypothesis and alternatives recorded after the DM call and Production supplemental review; no outcome established.
+
+- **2026-12-16:** Mason and Emily expand the possible destinations and discuss Astofen’s private ritual as a potential strategic motive. All destination hypotheses remain unconfirmed. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].

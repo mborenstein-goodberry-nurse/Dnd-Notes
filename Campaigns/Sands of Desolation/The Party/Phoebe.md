@@ -369,6 +369,11 @@ if (mysteries.length) {
 ## Additional Details
 
 
+> [!warning]- December 16, 2026 — restricted player clarification (OOC)
+> Emily identifies Phoebe’s patron, [[Worlds/Astodan/People/God of the Deep|God of the Deep]], as **Cthulhu**. In the earlier Cthulhu campaign, [[Worlds/Astodan/People/Alathrax|Alathrax]] was to serve as the deity’s vessel. The necklace he wore was intended as a doorway from Cthulhu’s imprisonment in another dimension into a vessel; Emily describes it as the same amulet now used by her characters. Phoebe fell in love with Alathrax and helped the earlier party stop the ritual rather than permit an Eldritch God to emerge through him.
+>
+> Emily reports that Cthulhu foresaw a larger catastrophe, tried to force his own freedom, and later acknowledged that coercion and mind control were not the right path. Phoebe and Alathrax now intend to reach [[Worlds/Astodan/Places/Astofen|Astofen]] to release him properly so he can aid them against the coming war. The S89 transfer into the undead kraken released only a fraction of his power, according to Emily; the full release has not occurred. This is private player-supplied history and character intent, not a new session discovery or shared party knowledge. The amulet’s formal name, precise portal mechanics, current powers and the host’s ultimate fate remain unknown. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].
+
 ### Unique Abilities
 
 ### Inventory
@@ -380,4 +385,4 @@ if (mysteries.length) {
 
 **Temporary blessing (S85):** [[Charm of Animal Conjuring]] — three uses of 3rd-level Conjure Animals as an action, limited to amphibious or sea life. Likely expires at the next long rest; precise duration unconfirmed.
 
-**Amulet (S89):** Still unnamed; deity transferred into the kraken at least temporarily. Do not assume the amulet was destroyed or that its remaining abilities are known.
+**Amulet (S89):** Still unnamed; deity transferred into the kraken at least temporarily. Do not assume the amulet was destroyed or that its remaining abilities are known. See the restricted December 16 clarification above for the amulet’s historical purpose.

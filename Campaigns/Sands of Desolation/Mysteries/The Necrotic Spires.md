@@ -77,6 +77,9 @@ tags: []
 - **[[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]] (Session 78):** Paired Light Bombs destroy the northern beacon, leaving a crater and destroying the shared body. The effect on convergence and any soul-linked afflictions is not established. The assigned minimum is met; the actionable objectives remain [[Destroy the Spires]] and [[Sever the Planar Connection]].
 - **Supplemental confirmation (December 13, 2026):** Two of the three identified Shadowfell beacons have been destroyed; the third remains standing. This does not establish the number of all spires across the planes.
 
+> [!warning]- December 16, 2026 — restricted player clarification (OOC)
+> Emily reports that the purpose of the planar merger is to reset the world and that [[Worlds/Astodan/People/Skeletor|Skeletor]] seeks revenge for the destruction associated with the [[Worlds/Astodan/History/Equalizer War|Equalizer War]]: destroy the current world and rebuild it. This is an out-of-character account of the antagonistic objective, not an answer to the identity of the ritual soul, the precise spire mechanism, the Fox’s personal motive or the consequences of destroying two beacons. Mason’s hope that the planes will separate does not establish severance, either here or on the Material Plane; the in-character mystery remains Partially Answered and relevant quests unchanged. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].
+
 ## Discoveries
 
 ### Sessions Referencing This Mystery

@@ -308,3 +308,10 @@ No verified encounter through Session 42; see the subsequent Session 57 encounte
 
 > [!warning]- Batch 22 player theory (OOC)
 > Mason strongly suspects Skeletor is Karnet following Emily’s attempted explanation and Wiley’s smile. This is not established identity. See [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Karnet Is Skeletor Theory|Karnet Is Skeletor Theory]].
+
+> [!warning]- December 16, 2026 — restricted player clarification (OOC)
+> Emily explains that the purpose of merging the planes is to **reset the world**. She describes Skeletor’s motive as revenge for the destruction of his world in the [[Worlds/Astodan/History/Equalizer War|Equalizer War]]: destroy the existing world and rebuild what he considers a better one on its ruins. This is Emily’s reported lore about his overall objective, not a new encounter, confirmed current location, precise method or exhaustive account of his motivations. The exact historical relationship to Scorpinox, his identity, and the details of the intended replacement world remain undisclosed.
+>
+> Emily separately speculates that Skeletor might be trying to restore people lost in the ancient catastrophe; she explicitly says she does not know. Do not establish a spouse, children, resurrection plan, historical life span, or identify him with Karnet on the basis of the conversation. Nor does this establish that the Fox or every ally shares his goal.
+>
+> See [[Campaigns/Sands of Desolation/Mysteries/The Necrotic Spires|The Necrotic Spires]], [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Missing Army Theory|The Missing Army Theory]], and [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].

@@ -51,3 +51,6 @@ Emily suspects Arthur is the original blue soul, possibly once called Xander, an
 ## Knowledge Boundary
 
 Private visions and OOC speculation only. Preserve all three separate person profiles and the historical Shared Body roster. See [[Graves Wives Shared Identity Theory]].
+
+> [!warning]- December 16, 2026 — private player design and possible outcomes (OOC)
+> Emily imagines Xander resembling Arthur with brown hair and potentially combining characteristics of the trio. She reports that Wiley indicated multiple possible future paths, including an outcome involving a merger and choices for Emily; this is not a predetermined ending. No identity, appearance, merged personality, origin mechanism or present physical state is established. Her speculative design does not independently corroborate earlier soul-color hypotheses. The approved Grand Review reconciliation of those earlier hypotheses is pending separately in Production. See [[Campaigns/Sands of Desolation/The Party/Shared Body|Shared Body]] and [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].

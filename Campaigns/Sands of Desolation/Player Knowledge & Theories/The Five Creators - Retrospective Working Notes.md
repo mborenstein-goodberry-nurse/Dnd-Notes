@@ -98,6 +98,11 @@ Bastion is explicitly introduced as an ancient Arch Elemental (01:07:30-01:08:10
 
 A09, 02:04-02:13: Soren's unnamed patron calls him a child of change, directs him to the Woods of Wonder, and mentions Havoc, Withengar (transcribed), and Solaris (transcribed). Soren is explicitly asked not to reveal the source. The identity of the patron remains unresolved; neither Intrix nor Iferit is assigned. Solaris is not equated with Solas or any other known entity. The party does not know the patron's identity (player clarification).
 
+> [!warning]- December 16, 2026 — shared existential threat (OOC)
+> Emily reports that even gods with differing interests and usual personal ambitions are cooperating in response to a catastrophe that threatens their own existence and the world as it is known. She cites the effort by Phoebe and Alathrax to free [[Worlds/Astodan/People/God of the Deep|God of the Deep]] (**Cthulhu**) as a potential source of help and recalls Wiley warning that the party may become desperate enough to seek unlikely allies.
+>
+> This is broad player-reported setting context, consistent with Narci’s earlier statement that existential threats can permit intervention, not a formal organization, a complete list of cooperating gods or Chosen, a new hierarchy, a declaration that every deity is allied, or a confirmed commitment from any particular entity. Preserve distinctions among Creators, other gods, their Chosen and arch-beings. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].
+
 ## Follow-up questions (for Wiley, preferably in writing)
 
 - Confirm Guile's two Chosen and Intrix's correct name/type, if non-spoiler.

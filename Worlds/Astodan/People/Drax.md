@@ -332,3 +332,6 @@ if (mysteries.length) {
 
 > [!warning]- Private evidence — [[The Unforgetting]]
 > Emily’s September account identifies the fifth figure as Drax, standing apart in thought. The existing roster names Thrax as original fifth member; identity in this vision is unresolved. No membership or shared-identity conclusion inferred. Reported vision from Soren’s perspective, not independently verified historical fact or party knowledge.
+
+> [!warning]- December 16, 2026 — restricted player clarification (OOC)
+> Emily describes Drax and [[Worlds/Astodan/People/Thrax|Thrax]] as having overrun or taken control of the [[Worlds/Astodan/Places/Dwarven Forge|Dwarven Forge]], characterizing it as effectively their kingdom. This is a player-reported territorial development without independent confirmation of its date, scope, political office, military or administrative mechanism, or the brothers’ present locations. Existing location, status, attitude and affiliations remain unchanged; this is not retroactive proof that their earlier Mechanical Wonders role amounted to rule over the kingdom. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].

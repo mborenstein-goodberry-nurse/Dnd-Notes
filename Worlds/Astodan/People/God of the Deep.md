@@ -14,7 +14,7 @@ origin: null
 affiliations: []
 relations: []
 aliases: []
-summary: Phoebe’s unnamed divine patron; transferred into a transformed undead kraken in the Necropolis.
+summary: Phoebe’s divine patron, not identified by the wider party; transferred into a transformed undead kraken in the Necropolis.
 portrait: null
 tags: []
 ---
@@ -54,11 +54,11 @@ tags: []
 
 The divine patron of [[Phoebe]], who credits him with protecting her from the fungus that afflicted her after her community's destruction. [[Isabelle]] senses the same presence in [[Alathrax]]'s trident and Phoebe's amulet and judges it neither benevolent nor malevolent at that moment. The public interaction with [[Zorth]] suggests he recognizes the patron's significance; the deity's identity and relationship to Zorth's master remain unknown to the party.
 
-In Session 85 he converses with Phoebe through her amulet, reports that Alathrax is dealing with skeletal creatures at sea, and tells her to go deeper. He offers her a temporary [[Charm of Animal Conjuring]]. His true identity remains unknown.
+In Session 85 he converses with Phoebe through her amulet, reports that Alathrax is dealing with skeletal creatures at sea, and tells her to go deeper. He offers her a temporary [[Charm of Animal Conjuring]]. His true identity remains unknown to the wider party.
 
 Phoebe is privately told the deity’s power wanes as she descends farther from the ocean.
 
-In S89 the patron transfers from Phoebe’s amulet into an undead kraken, transforming it into a much larger entity resembling himself. He thanks her and announces that he will begin rebuilding. The body breaks its containment; its subsequent location, identity and long-term plans remain unknown.
+In S89 the patron transfers from Phoebe’s amulet into an undead kraken, transforming it into a much larger entity resembling himself. He thanks her and announces that he will begin rebuilding. The body breaks its containment; its subsequent location and the wider party’s knowledge of its identity and long-term plans remain unresolved.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -303,3 +303,10 @@ if (mysteries.length) {
 - **[[Krack a Lackin]] (Session 89):** Phoebe uses her amulet on the undead kraken, which fails a **DC 19 Wisdom save (15)**. The deity enters the transformed body at least temporarily and breaks out of the aquatic exhibit.
 
 ## Additional Details
+
+> [!warning]- December 16, 2026 — restricted player clarification (OOC)
+> Emily identifies this deity as **Cthulhu**. She recounts that he anticipated a larger catastrophe and attempted to escape his imprisonment in another dimension through an amulet serving as a doorway to a vessel, intended to be [[Worlds/Astodan/People/Alathrax|Alathrax]]. [[Campaigns/Sands of Desolation/The Party/Phoebe|Phoebe]] and the earlier party stopped the ritual. By Emily’s account, Wiley revealed that the impending threat was the deity’s reason for seeking freedom; Cthulhu later acknowledged that forcing his way out by coercion was not the right path.
+>
+> Emily states that the S89 transformation of the undead kraken liberated only a fraction of his power, not his full self. Phoebe and Alathrax intend to reach [[Worlds/Astodan/Places/Astofen|Astofen]] to release him properly in hopes of gaining his aid against the coming war. The deity’s imprisonment, vessel and amulet history, motive and plan are player-reported lore. Do not conclude that the wider party recognizes his name, that the amulet has ceased to work, that the transformed host is his final form, that the announced rebuilding in S89 is fully explained, or that the release or alliance is already accomplished.
+>
+> Emily also describes normally divergent gods cooperating because the crisis threatens their existence. This does not establish membership of a formal coalition or Cthulhu’s place in the Five Creators’ hierarchy. See [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Five Creators - Retrospective Working Notes|The Five Creators — retrospective working notes]] and [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].

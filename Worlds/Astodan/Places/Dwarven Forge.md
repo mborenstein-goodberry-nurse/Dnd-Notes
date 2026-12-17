@@ -689,3 +689,6 @@ if (results.length) {
 > [!warning]- ✧ Out-of-Character Knowledge
 > Keep player-only information separate from what the party knows.
 > Link the original OOC source note here when applicable.
+
+> [!warning]- December 16, 2026 — restricted player clarification (OOC)
+> Emily describes the Dwarven Forge as overrun or taken over by [[Worlds/Astodan/People/Drax|Drax]] and [[Worlds/Astodan/People/Thrax|Thrax]], effectively their kingdom. The earlier campaign reports concerning fighting and the kingdom’s assistance containing undead are not replaced by this new player-level report. No in-character discovery, date of seizure, exact territory, occupation status, formal title, rulers’ current locations or undead force assignment is established. Preserve the existing status and other place metadata pending corroboration. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].
