@@ -6,9 +6,9 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Missing
-statusAsOf: '[[Castlevania]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Rest in Embers|Rest in Embers]]'
 attitude: Unknown
-location: null
+location: '[[Worlds/Astodan/Places/Shadowfell (Astodan)|Shadowfell (Astodan)]]'
 home: null
 origin: null
 affiliations: []
@@ -19,6 +19,21 @@ relations:
 - person: '[[Frail Grim]]'
   type: Curator of artifacts; seeks her release
   certainty: Confirmed
+- person: '[[Worlds/Astodan/People/Chalar-Nali|Chalar-Nali]]'
+  type: Personal guard; reports imprisonment remains in the Shadowfell
+  certainty: Char’s S67 testimony
+- person: '[[Campaigns/Sands of Desolation/The Party/Wynn|Wynn]]'
+  type: Former subject whom she banished
+  certainty: Wynn’s S57 testimony
+- person: '[[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]]'
+  type: Devoted follower; marked via Frail Grim and later transformed via Frell
+  certainty: S65, S77–78
+- person: '[[Worlds/Astodan/People/Jonks Jr|Jonks Jr]]'
+  type: Deceased marked companion of Jonks
+  certainty: Frail’s S65 mark; S74 death
+- person: '[[Campaigns/Sands of Desolation/The Party/Jimminey|Jimminey]]'
+  type: Claims she took his brother when he was eleven
+  certainty: Jimminey’s S57 testimony; circumstances unknown
 aliases: []
 summary: Former Shadowfell ruler; reportedly imprisoned somewhere within the plane.
 portrait: null
@@ -291,14 +306,22 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[We Go Under Mourn]] (Session 63):** [[Narci]] and [[Wynn]] describe her disappearance and Wynn’s unexplained banishment.
+- **[[Lore Galore]] (S52):** Narci reports that the Fox appeared in the Shadowfell within approximately twenty years and quickly beat back the Queen, possibly with help. The circumstances and exact date of defeat are not known.
 
-- **[[Castlevania]] (Session 65):** Frail describes her captivity and seeks allies to break her chains.
+- **[[The Gay Clicker]] (S57):** Wynn describes the Fox’s branding and her banishment of him. His family’s fate and the Queen’s reasons are not established. Jimminey says she took his brother when he was eleven; the circumstances are unrecovered.
 
-- **[[Rest in Embers]] (Session 67):** [[Chalar-Nali]] reports that the queen is imprisoned within the Shadowfell, not another plane. The exact prison and condition remain unverified.
+- **[[We Go Under Mourn]] (S63):** Narci and Wynn discuss her disappearance, and the party is directed toward Castle Ravenbrook.
 
-- **[[A Change of Feathers|A Change of Feathers]]–[[Quicky Licky Thornwicky]]:** Jonks receives a raven-like transformation and is described as fully devoted to the Raven Queen. This does not establish that she has been released from imprisonment or that she acted directly.
+- **[[Castlevania]] (S65):** Frail Grim reports her captivity and seeks allies to break her chains. Frail marks both Jonks and Jonks Jr. and identifies Ozzy’s orb as a Raven Queen artifact, not proof of Ozzy’s devotion.
+
+- **[[Rest in Embers]] (S67):** Char, a member of her personal guard, reports the Queen is imprisoned within the Shadowfell, not on another plane. Exact prison and condition remain unverified.
+
+- **[[Back from the Break!]] (S75):** The Fox offers Jonks a chance to see JJ again; the connection to the Queen is revealed, but terms and JJ’s soul destination remain unknown.
+
+- **[[A Change of Feathers]] (S77) and [[Quicky Licky Thornwicky]] (S78):** Frell marks Jonks and transforms his features; he is described in the recap as fully devoted to the Raven Queen. This does not establish that she has been released or acted directly.
 
 ## Additional Details
 
 Missing denotes unavailable whereabouts, not confirmed death or proof that the imprisonment account is independently verified.
+
+The broad Shadowfell location refers to Char’s report, not a verified prison location. Frell’s association does not establish direct employment or orders from the Queen; Ozzy’s possession of her orb does not establish worship. The disappearance of fox-like features does not prove the Queen personally transformed Jonks or completely removed the Fox’s influence. See [[The Raven Queen's Imprisonment]] and [[Free the Raven Queen]].

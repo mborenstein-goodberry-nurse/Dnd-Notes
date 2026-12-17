@@ -31,6 +31,9 @@ relations:
 - person: '[[Worlds/Astodan/People/Johnwick Nightshade|Johnwick Nightshade]]'
   type: Son
   certainty: Confirmed; name verified by retrospective DM clarification
+- person: '[[Worlds/Astodan/People/Thornwick''s Genie Patron|Thornwick''s Genie Patron]]'
+  type: Efreeti pact patron
+  certainty: Thornwick testimony S64–65; S72 manifestation
 image: '[[z_Assets/Sands of Desolation/Thornwick.jpg]]'
 party: Shadowfell
 ---

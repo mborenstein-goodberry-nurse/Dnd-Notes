@@ -31,6 +31,9 @@ relations:
 - person: '[[Worlds/Astodan/People/Narci|Narci]]'
   type: Mentor; prospective predecessor
   certainty: Mentorship confirmed; intended succession (Session 57), not established as completed
+- person: '[[Worlds/Astodan/People/Havoc|Havoc]]'
+  type: Entity that reportedly spoke through his sword
+  certainty: Warrick’s S19 testimony; reported loss
 aliases: []
 summary: Weary's younger brother, repentant warlock and Narci's prospective successor.
 portrait: null
@@ -325,4 +328,3 @@ These events precede Sands of Desolation and are known from the player's retrosp
 
 > [!warning]- Private character knowledge — Weary and Graves
 > **[[A Nice Chat with the Pirate King]] — Later testimony about the earlier ritual:** During Weary’s private conversation with [[Graves Hellborne]], Graves described a warlock using an **uncorrupted living soul** to raise the Necrotic Spires and asserted that the spell could no longer be reversed. **Weary had personally witnessed Warrick perform the earlier ritual**; he deliberately concealed that knowledge from Graves. The soul’s identity is unknown, and Graves’s claimed mechanism and irreversibility remain testimony rather than verified facts.
-

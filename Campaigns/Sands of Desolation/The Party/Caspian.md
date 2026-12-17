@@ -19,7 +19,10 @@ level: null
 home: null
 location: '[[Shadowfell (Astodan)]]'
 affiliations: []
-relations: []
+relations:
+- person: '[[Worlds/Astodan/People/Helm (Deity)|Helm (Deity)]]'
+  type: Deity worshipped
+  certainty: S72
 image: null
 party: Shadowfell
 ---

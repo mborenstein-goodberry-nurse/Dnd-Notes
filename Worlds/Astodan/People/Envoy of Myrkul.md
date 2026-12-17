@@ -6,7 +6,8 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Unknown
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Here comes Trouble, and make it Double|Here comes Trouble, and make it Double]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Here comes Trouble, and make it Double|Here comes Trouble,
+  and make it Double]]'
 attitude: Unknown
 location: null
 home: null
@@ -294,6 +295,8 @@ if (mysteries.length) {
 ## Campaign History & Knowledge
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Here comes Trouble, and make it Double|Here comes Trouble, and make it Double]] (Session 72):** Accidentally summoned by [[Campaigns/Sands of Desolation/The Party/Caspian|Caspian]]; performs the partial repair and departs. No name or later whereabouts established.
+
+- In the S72 encounter, the envoy’s treatment changes Caspian’s actual height from **5 feet 11 inches to 6 feet**, though others still perceive his previous height. It partially restores one wing, leaving him unable to fly, and leaves a whitish hand-shaped mark. Its payment is **20 years** from Caspian’s lifespan. Its claim about an eternal curse and the responsible power’s standing is testimony; no general divine rank, curse law, or subsequent whereabouts is established.
 
 ## Additional Details
 

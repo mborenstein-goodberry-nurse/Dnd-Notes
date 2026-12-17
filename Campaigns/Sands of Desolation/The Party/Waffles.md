@@ -4,8 +4,7 @@ subtype: PC
 date: 03-29-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Yuan-ti Crown paladin and Hexblade warlock bound to the Fox; seeks companionship and restoration with Aldren’s
-  help.
+summary: Yuan-ti Crown paladin and Hexblade warlock; seeks companionship and restoration with Aldren’s help.
 status: Active
 aliases: []
 tags: []
@@ -25,9 +24,6 @@ home: null
 location: '[[Shadowfell (Astodan)]]'
 affiliations: []
 relations:
-- person: '[[The Fox]]'
-  type: Warlock patron (character-private; party disclosure unverified)
-  certainty: Confirmed by player
 - person: '[[Aldren]]'
   type: Romantic interest (Waffles toward Aldren; reciprocity unknown)
   certainty: Confirmed by player
@@ -79,7 +75,7 @@ startingLevel: 16
 
 *Artwork by Dalton: Waffles casting Spirit Guardians during Shadows Over Mourn, likely in a fight against Chitines.*
 
-A [[Yuan Ti]] adventurer of the homebrew Type 1 Malison variant, with a humanoid body and snake head; can assume a snake form. He is an [[Oath of the Crown]] paladin and [[Hexblade Warlock]] whose patron is [[The Fox]]. His Crown tenets were warped by the Fox (character-specific lore confirmed by the player; wider party disclosure unverified). Thornwick detects unusual magic around him, and Frail Grim senses the lingering taint of [[The Fox]], suspecting a curse without conclusively identifying its nature. A private DM clarification supports that Waffles is cursed and bound to the Fox’s will; the exact mechanism is unknown, and the full account remains private.
+A [[Yuan Ti]] adventurer of the homebrew Type 1 Malison variant, with a humanoid body and snake head; can assume a snake form. He is an [[Oath of the Crown]] paladin and [[Hexblade Warlock]]. His patron and altered tenets are preserved in the private knowledge below. Thornwick detects unusual magic around him, and Frail Grim senses the lingering taint of [[The Fox]], suspecting a curse without conclusively identifying its nature. See the private evidence below.
 
 ## Background & History
 

@@ -6,9 +6,9 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Alive
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]]"
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]]'
 attitude: Mixed
-location: "[[Worlds/Astodan/Places/Foo Fighters|Foo Fighters]]"
+location: '[[Worlds/Astodan/Places/Foo Fighters|Foo Fighters]]'
 home: null
 origin: null
 affiliations: []
@@ -31,9 +31,13 @@ relations:
 - person: '[[Worlds/Astodan/People/Gideon|Gideon]]'
   type: Reported patron; attempted to restore her body
   certainty: Wonder testimony (Session 27); not independently confirmed
+- person: '[[Worlds/Astodan/People/Havoc|Havoc]]'
+  type: Entity whose sword she removed from Weary
+  certainty: Retrospective history
 aliases:
-  - Luz
-summary: "Warrick's wife; her luminous disembodied self was called Luz until she regained her body in Session 27 and reunited with Warrick after leaving the Caldera."
+- Luz
+summary: Warrick's wife; her luminous disembodied self was called Luz until she regained her body in Session 27 and reunited
+  with Warrick after leaving the Caldera.
 portrait: null
 tags: []
 ---

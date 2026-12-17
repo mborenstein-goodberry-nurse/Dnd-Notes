@@ -146,3 +146,10 @@ Passed all five review passes (48 approved decisions, including 6 final consiste
 - Owner approved 3A–3F. Reviewed 25 existing profiles, including combined-form reference Cerax; zero new People profiles. Targeted organization/place and reciprocal continuity amendments only.
 - [[Stage 3 - Pass 3 Review]] records decisions and baseline dispositions; [[Character Continuity Register]] includes CC054–076 and updates prior dispositions. [[Stage 3 - Pass 3 Import Manifest]] lists exact paths and verification.
 - Owner Live Review pending, then Pass 4 divine powers and patrons. Freeze S90 / legacy S94 remains unchanged; no new Production gameplay, source edits, quest/mystery status changes or schema changes.
+
+## Stage 3 — People and Character Continuity, Pass 4
+
+- Owner approved Pass 3 Live Review. All five internal Pass 4 reviews (4A–4E) approved, including the revised status standard and exception handling. Twenty-one existing divine/supernatural/associated character profiles reviewed; Apollo and Aerdrie Faenya approved as two new People profiles.
+- Updated [[Review Standards and Scope]]: presume established characters alive in absence of meaningful contrary evidence; reconsider other prior NPC status assignments in Pass 9. Individual deity/patron mechanics are not automatically equivalent.
+- [[Stage 3 - Pass 4 Review]] and [[Stage 3 - Pass 4 Import Manifest]] document decisions and exact patch scope. [[Character Continuity Register]] carries CC077–090 and updated earlier dispositions.
+- Await owner Live Review; then Pass 5 minor/local/incidental NPCs. No new Production gameplay, quest/mystery state changes, source edits or schema changes.

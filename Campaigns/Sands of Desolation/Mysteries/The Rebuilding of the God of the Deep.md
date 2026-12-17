@@ -33,6 +33,9 @@ tags: []
 
 - **[[Krack a Lackin]] (Session 89):** Phoebe presents her amulet to the undead kraken. It fails a **DC 19 Wisdom saving throw (15)** and transforms into a larger entity resembling her deity. The deity is transferred into the host at least for the moment, thanks Phoebe and announces that he will begin his rebuilding. The entity breaks containment and floods the area. The nature of the host, intended rebuilding and future relationship with Phoebe remain unresolved; the name was not established by this specific encounter.
 
+> [!warning]- Retrospective identity boundary
+> December 14 owner-relayed clarification identifies the deity as Cthulhu, whose name was spoken in character but unrecognized by the party. The canonical God of the Deep profile retains that alias; neither identity nor transfer establishes his permanent form, the host’s eventual fate or his rebuilding plans.
+
 ## Discoveries
 
 ### Sessions Referencing This Mystery

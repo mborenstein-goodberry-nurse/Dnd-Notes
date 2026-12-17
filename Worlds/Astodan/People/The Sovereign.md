@@ -20,8 +20,8 @@ relations:
   type: Allied guardian of destructive hemisphere
   certainty: Observed S52–56; purpose explained S57
 - person: '[[Worlds/Astodan/People/Havoc|Havoc]]'
-  type: Archdemon who sought his defeat as part of a bid for freedom
-  certainty: Havoc’s S22 bargain and S27 testimony; exact terms unverified
+  type: Archdemon who offered assistance following his defeat
+  certainty: S27; private bargain terms remain restricted
 aliases:
 - Sovereign
 - The Unifier

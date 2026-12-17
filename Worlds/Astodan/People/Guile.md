@@ -5,7 +5,7 @@ date: 11-18-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Unknown
+status: Alive
 statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]]'
 attitude: Unknown
 location: null
@@ -32,7 +32,8 @@ relations:
   type: Associated arch-being
   certainty: Player account (retrospective)
 aliases: []
-summary: One of the Five Creators, described by Narci as operating in the shadows; Kona apparently received communication in Session 43.
+summary: One of the Five Creators, described by Narci as operating in the shadows; Kona apparently received communication
+  in Session 43.
 portrait: null
 tags: []
 ---
@@ -310,7 +311,7 @@ No Guile encounter is documented in reconstructed Sands of Desolation Sessions 0
 
 ## Additional Details
 
-**Scope:** No confirmed physical appearance, residence or character status. Kona apparently receives communication in Session 43; direct contact is not established.
+**Scope:** No confirmed physical appearance or residence. Alive is a continued-survival presumption, not a direct sighting. Kona apparently receives communication in Session 43; direct contact is not established.
 
 **Knowledge boundary:** Guile's role within the Five and the identities of his Chosen and arch-beings are retrospective knowledge, not an in-character discovery by Session 21.
 
@@ -333,3 +334,7 @@ No Guile encounter is documented in reconstructed Sands of Desolation Sessions 0
 
 > [!warning]- Stage 2 — restricted supplemental evidence
 > Emily identifies [[Intrix]] as the Archdevil of Guile and ruler of Hell, paired with [[Iferit]] in a purposeful balance. Intrix is described as the less-good counterpart, not a confirmed D&D alignment. Intrix and Iferit’s earlier fused-soul history is explicitly unknown to characters. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-14 Supplemental Text Clarifications - Owner Relay|December 14 owner-relayed clarifications]] and the December 14 voice report. The two Chosen question remains unresolved.
+
+**Status and scope (Stage 3):** Alive reflects the owner-approved continued-survival standard for an established Creator, not a new direct sighting. No unexplained location or alignment is assigned. Narci’s Session 52 testimony describes the greater forces and their Chosen; it does not establish that all gods, Chosen, vessels or patrons function identically.
+
+Kona’s apparent Session 43 communication is not evidence of patronage or conversion; [[Bahamut]] is his established deity. Guile’s two reported Chosen remain unverified as individuals.

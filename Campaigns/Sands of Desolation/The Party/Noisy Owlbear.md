@@ -23,8 +23,12 @@ relations:
 - person: '[[Worlds/Astodan/People/Evil Noisy Owlbear|Evil Noisy Owlbear]]'
   type: Original of hostile counterpart
   certainty: DM confirmed origin (Session 29)
+- person: '[[Worlds/Astodan/People/Vigor|Vigor]]'
+  type: Divine figure who granted blessing and guidance
+  certainty: S32 and S34; no Chosen designation
 aliases: []
-summary: Satyr adventurer; first incarnation Barbarian, second Druid/Barbarian; died in Session 36 and was cremated in Session 38.
+summary: Satyr adventurer; first incarnation Barbarian, second Druid/Barbarian; died in Session 36 and was cremated in
+  Session 38.
 image: '[[z_Assets/Sands of Desolation/Noisy Owlbear.png]]'
 tags: []
 ---

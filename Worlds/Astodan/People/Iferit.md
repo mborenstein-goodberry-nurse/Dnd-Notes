@@ -5,7 +5,7 @@ date: 11-18-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Unknown
+status: Alive
 statusAsOf: null
 attitude: Unknown
 location: null
@@ -20,7 +20,7 @@ relations:
   type: Fellow arch-being of Guile
   certainty: Player account (retrospective)
 aliases: []
-summary: Arch fiend associated with Guile; earlier-campaign encounter and release reported, exact current status unknown.
+summary: Arch Fiend associated with Guile; encountered and reportedly released in a previous campaign.
 portrait: '[[z_Assets/Sands of Desolation/Iferit.jpg]]'
 tags: []
 ---
@@ -299,7 +299,7 @@ No Iferit encounter is documented in Sands of Desolation Sessions 0-21. The play
 
 **Classification boundary:** Iferit is described as an **Arch Fiend** in the older reference. Do not replace that name with Arch Demon or Arch Devil, or invent statistics and abilities.
 
-**Unresolved:** Nature of earlier imprisonment, release circumstances, current status and physical appearance.
+**Unresolved:** Nature of earlier imprisonment, release circumstances, physical whereabouts and appearance. Alive is a continued-survival presumption.
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Retrospective world lore and earlier-campaign testimony. Not established as knowledge of the Sands party through Session 21.*
@@ -314,3 +314,6 @@ No Iferit encounter is documented in Sands of Desolation Sessions 0-21. The play
 
 > [!warning]- Stage 2 — restricted supplemental evidence
 > Emily's December 14 account establishes that Iferit and Intrix formerly shared a body containing their fused souls and later separated into distinct bodies. No character knows this history. Intrix is the less-good counterpart in purposeful balance with Iferit; neither specific D&D alignment nor a different subtype for Iferit is established. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-14 Supplemental Text Clarifications - Owner Relay|December 14 owner-relayed clarifications]] and Emily’s December 14, 2026 voice report (paired TXT/SRT; one source); compare the restricted Drax/Thrax and trio evidence without assuming identical mechanisms.
+
+> [!warning]- Private history — Session 22
+> In [[Away to the Caldera!]], Havoc tells Weary that Iferit escaped a prior predicament. This corroborates the earlier player recollection without identifying a release method. Session 52’s written journal lists the arch-being; the recording does not independently establish a direct appearance. Alive is presumed under the approved status standard, not a new sighting or allegiance.

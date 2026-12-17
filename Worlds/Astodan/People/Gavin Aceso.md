@@ -19,6 +19,9 @@ relations:
 - person: '[[Campaigns/Sands of Desolation/The Party/Weary|Weary]]'
   type: Son-in-law; initially wary, later trusted
   certainty: Confirmed marriage and established relationship
+- person: '[[Worlds/Astodan/People/Apollo|Apollo]]'
+  type: Deity of established religious devotion
+  certainty: S45 shrines; exact role unconfirmed
 aliases:
 - Gavin
 summary: Mayor of Helm, member of the theocracy’s council, Knight of Justice and Diane’s adoptive father.

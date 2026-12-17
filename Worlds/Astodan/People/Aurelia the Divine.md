@@ -12,7 +12,10 @@ location: null
 home: null
 origin: null
 affiliations: []
-relations: []
+relations:
+- person: '[[Worlds/Astodan/People/Apollo|Apollo]]'
+  type: Historically one of Apollo’s highest angels
+  certainty: Pre-session worldbuilding pp. 40, 46
 aliases: []
 summary: Historical leader of the Sun Home Theocracy, described as a high-ranking angel of Apollo.
 portrait: null

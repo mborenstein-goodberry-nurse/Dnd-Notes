@@ -32,7 +32,7 @@ tags: []
 
 
 
-- **[[The Gay Clicker]]:** Wynn names Godric as patron; the party recognizes the historical king and Arcana Unleashed member. Current nature and means of gaining divine power are unknown.
+- **[[The Gay Clicker]]:** Wynn names Godric as patron; the party recognizes the historical king and Arcana Unleashed member. Wynn reports researching Godric through the Templars of Fate and Arbiters of Reason with little success. His current nature and means of gaining divine power remain unknown; the patron testimony is not an independently confirmed ascension or direct sighting.
 
 
 > [!warning]- Retrospective lore — December 10, 2026

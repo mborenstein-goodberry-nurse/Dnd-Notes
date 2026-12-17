@@ -34,9 +34,9 @@ relations:
 - person: '[[Wonder]]'
   type: Sister-in-law
   certainty: Confirmed
-- person: '[[Lunitari]]'
-  type: Private encounter after Wild Magic surge; patron influence not fully understood
-  certainty: Confirmed
+- person: '[[Worlds/Astodan/People/Lunitari|Lunitari]]'
+  type: Divine patron
+  certainty: S58 public disclosure; private instructions remain private
 - person: '[[Buster]]'
   type: Has imp companion
   certainty: Confirmed by player review (Session 31)
@@ -46,7 +46,8 @@ relations:
 aliases:
 - Weary Quest
 - Weary Consistently Chaotic Oddball Quest
-summary: Tiefling Wild Magic sorcerer, husband of Diane and Lord Quest of Tangambalanga; currently reptilian in appearance after a surge.
+summary: Tiefling Wild Magic sorcerer, husband of Diane and Lord Quest of Tangambalanga; currently reptilian in appearance
+  after a surge.
 image: '[[z_Assets/Sands of Desolation/Weary Quest.jpg]]'
 tags: []
 party: Material Plane
@@ -386,7 +387,8 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 
 - **[[We Give a Celestial a Piss Kink]] (Session 4) — The hidden towers:** Weary cast *[[Dispel Magic]]* to expose the concealed [[Tower of Icarus]]. The corrupted magical wellspring triggered a harmful Wild Magic surge that summoned a hostile [[Glabrezu]]. Later, he attempted to join [[Arthur Morgan|Arthur]] and [[Cain]] in their antics around the imprisoned idol, but [[Diane]] stopped him.
 - **[[A Second Session has Hit the Towers]] (Session 6) — Hemisphere and escape:** After [[Thornwick]] recovered the [[The Hemisphere of Gideon|hemisphere]], Weary cast *[[Nystul's Magic Aura]]* to conceal its magical signature. He used *[[Vortex Warp]]* to move [[Diane]] across a gap and his [[Astral Shard]] to reposition himself. He then cast twinned *[[Polymorph]]* so that he and Diane could attempt to rescue their falling companions as giant owls. Later, his *[[Mordenkainen's Private Sanctum]]* triggered a neutral Wild Magic surge during the cave camp.
-- **Session 6 — Private encounter with [[Lunitari|Lunitari]]:** Weary experienced an apparent future life with an older [[Diane]], then recognized that the scenario was false. The visitor revealed herself as [[Lunitari]], associated with magic, illusions, knowledge and trickery, and said she had answered his magical call. Weary objected to her impersonation of his wife. The DM explained out of character that the earlier neutral surge had attracted a **neutral patron**; the exact ongoing obligations and effects were not disclosed. Weary did **not** share the encounter with the whole party at this checkpoint.
+> [!note]- Private encounter — Weary
+> - **Session 6 — Private encounter with [[Lunitari|Lunitari]]:** Weary experienced an apparent future life with an older [[Diane]], then recognized that the scenario was false. The visitor revealed herself as [[Lunitari]], associated with magic, illusions, knowledge and trickery, and said she had answered his magical call. Weary objected to her impersonation of his wife. The DM explained out of character that the earlier neutral surge had attracted a **neutral patron**; the exact ongoing obligations and effects were not disclosed. Weary did **not** share the encounter with the whole party at this checkpoint.
 
 > [!warning]- ✧ Reconstruction provenance (OOC)
 > Lunitari's name was explicitly spelled out in recording segment B10 (Session 6); the canonical filename is `Lunitari.md`. The patron outcome is OOC mechanical context rather than a publicly known party revelation. No additional spells, subclass abilities, or permanent new character powers have been inferred. Evidence: B06–B07, B09–B10 and the approved journals.
@@ -411,7 +413,8 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 - **[[Leaving the Battlefield]] (Session 27):** Witnessed [[Wonder]] regain her body in [[The Sovereign|the Sovereign]]'s chamber. After leaving the [[Luciferian Caldera|Caldera]], she reunited with his brother [[Warrick]].
 - **[[A Fucking Hydra of all Things...]] (Session 30):** Drew Throne from the genuine [[Campaigns/Sands of Desolation/Other/Deck of Many Things|Deck of Many Things]]. Standard effect grants a claim to a monster-held keep and enhanced Persuasion; location and possession not established.
 - **[[We Be Fishing]] (Session 31):** Killed the [[Aboleth]] with [[Scorching Ray]] after lifting it into the air; acquired [[Buster]] through a Wild Magic surge.
-- **[[A Rest Before Battle]] (Session 32):** Received a second chance from [[Lunitari]]: take devotion seriously, cultivate magic and show her his best spell next meeting.
+> [!note]- Private encounter — Weary
+> - **[[A Rest Before Battle]] (Session 32):** Received a second chance from [[Lunitari]]: take devotion seriously, cultivate magic and show her his best spell next meeting.
 
 - **[[A Whole Thang]] (Session 34):** Experiences a Wild Magic surge while helping [[Noisy Owlbear|Owlbear]] after he sinks into the earth.
 
@@ -428,7 +431,8 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 - **Separate Wastes expedition:** A Wild Magic surge accidentally granted Thornwick a Wish, enabling him to escape a dangerous encounter and causing a lasting inability to undress. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 11|Wastes expedition]].
 - **[[Highlander Rules]] (Session 40):** Escapes the escalating combat alongside Diane, using Dimension Door to evacuate Arthur’s shared-body companions unwillingly.
 
-- **[[We Forget Consent]] (Session 43):** Lunitari warns in a dream of a crossroads and a possible dragon attack, recommending that he bring [[Joseph Caldwell]] to the meeting.
+> [!note]- Private encounter — Weary
+> - **[[We Forget Consent]] (Session 43):** Lunitari warns in a dream of a crossroads and a possible dragon attack, recommending that he bring [[Joseph Caldwell]] to the meeting.
 
 - **[[Touching Kona's Wood]] (Session 44):** Invites Joseph to Helm; likely reveals the Omnomicon to Kona. His keep is placed in the northeastern Griffin Empire (player recalls Tangambalanga).
 
@@ -494,6 +498,8 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 
 - **[[Krack a Lackin]] (Session 89):** His mobile antimagic field causes Grayson to collapse and reassemble outside it. Both the field and restricted speech end with the long rest.
 - **[[Experimental Gloryholes]] (Session 90):** Discharges the pendant to empower Counterspell and shatter a death crystal; a later surge permanently increases Dexterity by **2**, to **19**. A neutral surge changes his appearance without a known mechanical effect.
+
+- **[[All the Homies love Garth the Guild Guard]] (S58):** Weary and Diane disclose their respective connections to Lunitari and Apollo; the private instructions and audiences are not established as shared party knowledge.
 
 ## Additional Details
 

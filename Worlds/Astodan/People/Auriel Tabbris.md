@@ -19,8 +19,12 @@ relations:
 - person: '[[Worlds/Astodan/People/Joseph Caldwell|Joseph Caldwell]]'
   type: Other biological parent of Diane
   certainty: Confirmed parentage; relationship beyond parentage unknown
+- person: '[[Worlds/Astodan/People/Apollo|Apollo]]'
+  type: Greater angel of Apollo; Solar
+  certainty: S45 evidence
 aliases: []
-summary: Solar associated with Apollo, Diane’s biological mother; died shielding her daughter during the dragon attack on Helm.
+summary: Solar associated with Apollo, Diane’s biological mother; died shielding her daughter during the dragon attack
+  on Helm.
 portrait: null
 tags: []
 ---
@@ -304,4 +308,3 @@ if (mysteries.length) {
 
 > [!warning]- Reconstruction lead — not established
 > Mason recalls a possible second adult in Diane’s childhood flashback. The available Session 45 journal and evidence do not establish that person’s identity; the Session 45 / legacy Session 50 recording is not present in this baseline. Do not infer Joseph’s presence, marriage, shared household, the pendant’s identity or Auriel’s final words.
-

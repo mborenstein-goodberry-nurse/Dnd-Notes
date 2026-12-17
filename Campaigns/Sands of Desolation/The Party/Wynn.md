@@ -4,8 +4,8 @@ subtype: PC
 date: 03-31-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Shadar-Kai Divine Soul sorcerer exiled from Ember’s Rest; bears the Fox’s curse, serves Godric Griffith
-  and has reunited with his sister Tessa.
+summary: Shadar-Kai Divine Soul sorcerer exiled from Ember’s Rest; bears the Fox’s curse, serves Godric Griffith and
+  has reunited with his sister Tessa.
 status: Active
 aliases:
 - Wynn
@@ -32,6 +32,9 @@ relations:
 - person: '[[Chalar-Nali]]'
   type: Leader of ancestral settlement; oversaw banishment
   certainty: Confirmed (Session 67)
+- person: '[[Worlds/Astodan/People/Raven Queen|Raven Queen]]'
+  type: Former sovereign who banished Wynn
+  certainty: Wynn’s S57 testimony
 image: null
 startingLevel: 14
 party: Shadowfell

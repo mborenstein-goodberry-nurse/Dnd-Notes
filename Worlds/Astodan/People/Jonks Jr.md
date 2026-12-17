@@ -16,10 +16,14 @@ relations:
 - person: '[[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]]'
   type: Creator and former commander; close companion
   certainty: DM confirmed identity and loyalty (Session 24)
+- person: '[[Worlds/Astodan/People/Raven Queen|Raven Queen]]'
+  type: Deity associated with his mark
+  certainty: S65; no established soul destination
 aliases:
 - JJ
 - Jonks Junior
-summary: Jonks’s loyal companion, formerly undead and later summoned as a tanarukk; bore a Raven Queen mark and died in Session 74.
+summary: Jonks’s loyal companion, formerly undead and later summoned as a tanarukk; bore a Raven Queen mark and died
+  in Session 74.
 portrait: null
 tags: []
 ---

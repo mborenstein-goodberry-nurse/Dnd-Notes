@@ -5,16 +5,23 @@ date: 12-09-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Unknown
+status: Alive
 statusAsOf: '[[Krack a Lackin]]'
 attitude: Unknown
-location: null
+location: '[[Worlds/Astodan/Places/Hallowed Bastion|Hallowed Bastion]]'
 home: null
 origin: null
 affiliations: []
-relations: []
-aliases: []
-summary: Phoebe’s unnamed divine patron; transferred into a transformed undead kraken in the Necropolis.
+relations:
+- person: '[[Campaigns/Sands of Desolation/The Party/Phoebe|Phoebe]]'
+  type: Disciple and bearer of associated amulet
+  certainty: Phoebe testimony and S89 encounter
+- person: '[[Worlds/Astodan/People/Alathrax|Alathrax]]'
+  type: Follower associated with trident
+  certainty: Shared presence and Alathrax’s testimony
+aliases:
+- Cthulhu
+summary: Phoebe’s divine patron; last encountered through the transformed kraken host in the Necropolis.
 portrait: null
 tags: []
 ---
@@ -52,13 +59,7 @@ tags: []
 
 ## Description
 
-The divine patron of [[Phoebe]], who credits him with protecting her from the fungus that afflicted her after her community's destruction. [[Isabelle]] senses the same presence in [[Alathrax]]'s trident and Phoebe's amulet and judges it neither benevolent nor malevolent at that moment. The public interaction with [[Zorth]] suggests he recognizes the patron's significance; the deity's identity and relationship to Zorth's master remain unknown to the party.
-
-In Session 85 he converses with Phoebe through her amulet, reports that Alathrax is dealing with skeletal creatures at sea, and tells her to go deeper. He offers her a temporary [[Charm of Animal Conjuring]]. His true identity remains unknown.
-
-Phoebe is privately told the deity’s power wanes as she descends farther from the ocean.
-
-In S89 the patron transfers from Phoebe’s amulet into an undead kraken, transforming it into a much larger entity resembling himself. He thanks her and announces that he will begin rebuilding. The body breaks its containment; its subsequent location, identity and long-term plans remain unknown.
+The divine patron of [[Phoebe]], also associated with [[Alathrax]]. In S58 Phoebe credits him with protection from the fungus that afflicted her; Isabelle senses the same presence in Phoebe’s amulet and Alathrax’s trident, neither benevolent nor malevolent at that moment. This is not evidence he personally defeated the genie or that the artifacts are identical to each other or his complete identity. Zorth’s later reaction suggests possible conflict with his master, whose identity remains unconfirmed. In S89 the patron enters a transformed undead kraken at least temporarily. The larger entity breaks containment at [[Hallowed Bastion]]; his permanent form, present location beyond that last encounter, and plans remain uncertain. Helpful toward Phoebe in specific interactions is not proof of a party-wide Helpful attitude.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -295,14 +296,20 @@ if (mysteries.length) {
 
 - **[[Collin Fucks Me In-Game]] (Session 62):** Phoebe receives assurance that help is coming. A massive tentacled entity intervenes, causing Collin to retreat. Table attribution is to Phoebe’s deity; the player tentatively recalls the god himself, but exact manifestation remains uncertain.
 
-- **[[The Scales Tip]] (Session 85):** Communicates through Phoebe’s amulet and grants a temporary three-use aquatic Conjure Animals charm.
+- **[[The Scales Tip]] (Session 85):** Says he is bored and grants Phoebe a temporary three-use aquatic/amphibian Conjure Animals charm (action, level 3). Expiration is not definitively established.
 
-- **[[Part of the Ship, Part of the Crew]]** — Discusses waning influence privately through Phoebe’s amulet.
-- **[[Mother's Wrath]]** — Priest recognizes Phoebe’s connection to her sea god. A separate private impression of a caged force is reported; the speaker is not established and must not be attributed to this deity yet.
+- **[[Mother's Wrath]] (S88):** Priest recognizes Phoebe’s connection to her sea god. The separate private impression of a caged force has uncertain attribution.
 
 - **[[Krack a Lackin]] (Session 89):** Phoebe uses her amulet on the undead kraken, which fails a **DC 19 Wisdom save (15)**. The deity enters the transformed body at least temporarily and breaks out of the aquatic exhibit.
+
+- **[[Krack a Lackin]] (S89), continued:** The patron thanks Phoebe, calling her his disciple, and announces that he will begin rebuilding. The host breaks the enclosure, flooding the area. This is the last observed manifestation, not proof of original or permanent form, a permanently undead identity, or a deliberate attack on the party. [[The Rebuilding of the God of the Deep]] remains unresolved.
 
 ## Additional Details
 
 > [!warning]- Stage 2 — restricted supplemental evidence
 > Emily confirms that the God of the Deep associated with Phoebe’s amulet is Cthulhu. His name was spoken in character but was not recognized by the party; the scene and individual recognition are not precisely anchored. Retain this historical identity note and its links; do not assume the party understands his nature, his rebuilding, his host or his future relationship to Phoebe. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-14 Supplemental Text Clarifications - Owner Relay|December 14 owner-relayed clarifications]].
+
+> [!warning]- Private communications — Phoebe
+> In S85, the deity reports Alathrax dealing with skeletal creatures at sea and tells Phoebe to go deeper; this is private testimony, not a public Alathrax status or location update. In [[Part of the Ship, Part of the Crew]] (S86), he tells Phoebe his power wanes farther from the ocean; Diane heard only Phoebe’s side.
+
+**Canonical reference:** Retain God of the Deep as filename and Cthulhu as an alias so the identified deity remains a single record. The spoken name was not recognized by the party; the identity, amulet nature, rebuilding and knowledge boundaries remain qualified in the restricted evidence above.

@@ -5,17 +5,18 @@ date: 12-12-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Unknown
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Here comes Trouble, and make it Double|Here comes Trouble, and make it Double]]'
+status: Alive
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Here comes Trouble, and make it Double|Here comes Trouble,
+  and make it Double]]'
 attitude: Unknown
 location: null
 home: null
 origin: null
 affiliations: []
 relations:
-- person: '[[Campaigns/Sands of Desolation/The Party/Thornwick]]'
-  type: Warlock patron
-  certainty: Confirmed Session 72
+- person: '[[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]'
+  type: Pact-holder; recipient of power and offered wing aid
+  certainty: Thornwick testimony S64–65; observed S72
 aliases: []
 summary: Unnamed fiery genie patron of Thornwick; offers repair or a challenge for a potential boon.
 portrait: null
@@ -290,9 +291,13 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Here comes Trouble, and make it Double|Here comes Trouble, and make it Double]] (Session 72):** Thornwick accepts the challenge; no boon is awarded yet.
-- **[[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]] (Session 75):** One wing regains function when the spire is destroyed. No known change to the challenge (Mason’s tentative recollection).
+- **[[The Shadows Loom]] (S64), [[Castlevania]] (S65):** Thornwick reports a ring associated with a pact with an efreeti that granted wishes and power in pursuit of rescuing his son, with no specific price known to him. Ozzy’s earlier wish and her stated motivation remain attributed. The pact’s precise terms and ring’s aura are not independently established.
+- **[[Here comes Trouble, and make it Double]] (S72):** The fiery genie manifests and proposes aid after two to three days or the potentially more powerful boon following a week without wings or reliance on the genie to repair them. Thornwick accepts the challenge; no boon is awarded yet.
+- **[[Back from the Break!]] (S75):** One wing regains function when the first spire is destroyed; no known change to the challenge (Mason’s tentative recollection).
+- **[[Quicky Licky Thornwicky]] (S78):** Thornwick still has impaired flight. No subsequent boon is verified by S90.
 
 ## Additional Details
 
 *Source: A35 and approved Session 72 reconstruction; campaign facts only.*
+
+Alive reflects the S72 manifestation and continued-survival presumption, not a known physical location. Attitude remains Unknown: the offer of conditional help is not proof of party-wide allegiance. S75 restoration does not prove fulfillment or breach of the agreement.

@@ -28,6 +28,9 @@ relations:
 - person: '[[Boofie]]'
   type: Companion
   certainty: Confirmed
+- person: '[[Worlds/Astodan/People/Aerdrie Faenya|Aerdrie Faenya]]'
+  type: Deity worshipped
+  certainty: S58, S81 and S89
 image: '[[z_Assets/Sands of Desolation/Veldrin.jpg]]'
 party: Material Plane
 startingLevel: 16

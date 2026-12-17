@@ -13,19 +13,19 @@ home: null
 origin: null
 affiliations:
 - organization: '[[Arcana Unleashed]]'
-  role: Historical member
-  status: Unknown (present day)
+  role: Historical core member
+  status: Former
   certainty: Confirmed (retrospective OOC)
 relations:
-- person: '[[Wynn]]'
-  type: Divine patron of
-  certainty: Confirmed by Wynn’s testimony
+- person: '[[Campaigns/Sands of Desolation/The Party/Wynn|Wynn]]'
+  type: Devotee; receives divine magic through Godric
+  certainty: Wynn’s testimony S57
 - person: '[[Queen Isabel]]'
   type: Great-great-granddaughter
   certainty: Confirmed by DM (December 2026)
 aliases: []
-summary: First king of the Griffin Empire, historical Arcana Unleashed member and Wynn’s patron; disappeared after
-  the Equalizer War (retrospective lore).
+summary: First king of the Griffin Empire, historical Arcana Unleashed member and Wynn’s patron; disappeared after the
+  Equalizer War (retrospective lore).
 portrait: '[[z_Assets/Sands of Desolation/Godric Griffith (Arcana Unleashed).png]]'
 tags: []
 ---
@@ -300,7 +300,7 @@ if (mysteries.length) {
 
 - **[[Highlander Rules]] (Session 40):** Identified by Isabelle in the historical portrait; December 4–5 clarification corrects the erroneous Charles I entry.
 
-- **[[The Gay Clicker]] (Session 57):** Wynn names Godric as his patron. Identified as the Griffin Empire’s first king and historical Arcana Unleashed member. Ascension mechanism and current form unknown.
+- **[[The Gay Clicker]] (Session 57):** Wynn names Godric as the source of his divine magic. Identified as the Griffin Empire’s first king and historical Arcana Unleashed member. Wynn’s research including inquiries through the Templars of Fate and Arbiters of Reason yielded little success. Ascension mechanism and current form unknown.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/What Goes Up, Must Come Down|What Goes Up, Must Come Down]] (Session 70):** The family tree found by BearCrest and given to Diane establishes Queen Isabel’s lineage; Wiley later confirms that she is Godric’s great-great-granddaughter. Intermediate generations remain unidentified.
 
@@ -316,3 +316,5 @@ if (mysteries.length) {
 
 > [!warning]- Private evidence — [[The Unforgetting]]
 > Kneels in prayer during the procedure; object and purpose of prayer unknown. Reported vision from Soren’s perspective, not independently verified historical fact or party knowledge.
+
+Missing is an evidence-based exception to the continued-survival presumption: his disappearance after the Equalizer War is explicitly reported. No direct modern sighting, date of disappearance, physical location, ascension, lesser-deity status or Chosen designation is independently established. [[Godric Griffith's Ascension]] remains unresolved; Wynn’s patron testimony is not a physical sighting.

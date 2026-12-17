@@ -4,32 +4,36 @@ subtype: PC
 date: 04-20-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Returning human adventurer in a metallic skeletal body; sustained by a personal life-force orb and seeking freedom from former patron Xerac.
+summary: Returning human adventurer in a metallic skeletal body; sustained by a personal life-force orb and seeking freedom
+  from former patron Xerac.
 status: Active
 aliases:
-  - Grayson Underwood
-  - Underwood
-  - Bartemous Barry Bardington
-  - Triple B
-  - BBB
+- Grayson Underwood
+- Underwood
+- Bartemous Barry Bardington
+- Triple B
+- BBB
 tags: []
 attitude: Friendly
 alignment: Neutral Evil
 statusAsOf: '[[Experimental Gloryholes]]'
 player: Zach
-race: "[[Human]]"
-class: "[[Warlock]]"
-subclass:
+race: '[[Human]]'
+class: '[[Warlock]]'
+subclass: null
 level: 17
 startingLevel: 9
-home:
+home: null
 location: '[[Hallowed Bastion]]'
 affiliations: []
 relations:
-  - person: "[[Xerac]]"
-    type: Former patron and master; reportedly severed ties and is pursued by him
-    certainty: Historical pact confirmed; current separation and pursuit self-reported
-image: "[[z_Assets/Sands of Desolation/Grayson.jpg]]"
+- person: '[[Xerac]]'
+  type: Former patron and master; reportedly severed ties and is pursued by him
+  certainty: Historical pact confirmed; current separation and pursuit self-reported
+- person: '[[Worlds/Astodan/People/Havoc|Havoc]]'
+  type: Counterparty in sword exchange; terms undisclosed
+  certainty: S23 witnessed, return S82
+image: '[[z_Assets/Sands of Desolation/Grayson.jpg]]'
 party: Material Plane
 ---
 # Grayson

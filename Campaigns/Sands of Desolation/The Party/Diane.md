@@ -32,11 +32,13 @@ relations:
 - person: '[[Joseph Caldwell]]'
   type: Biological father
   certainty: Confirmed
+- person: '[[Worlds/Astodan/People/Apollo|Apollo]]'
+  type: Deity worshipped
+  certainty: S0 background; S58 disclosure
 aliases:
 - Diane Aceso Quest
 - Diane Quest
-summary: Devotee of Apollo and Life Domain cleric with two Circle of Stars druid levels; Weary's wife and traveling
-  companion.
+summary: Devotee of Apollo and Life Domain cleric with two Circle of Stars druid levels; Weary's wife and traveling companion.
 image: '[[z_Assets/Sands of Desolation/Diane Quest.png]]'
 tags: []
 party: Material Plane

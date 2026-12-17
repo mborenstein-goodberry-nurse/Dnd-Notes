@@ -51,8 +51,8 @@ Wiley confirmed in the November 18 recording that the gods **embody the concepts
 | Creator | Chosen (retrospective knowledge) | Associated arch-being(s) | Evidence |
 | --- | --- | --- | --- |
 | [[Worlds/Astodan/People/Guile\|Guile]] | Two; identities unverified (Jordi only suggested) | [[Worlds/Astodan/People/Iferit\|Iferit]] (Arch Fiend); [[Worlds/Astodan/People/Intrix\|Intrix]] (Archdevil, later restricted clarification) | Old player reference + fellow-player account; December 14 owner-relayed clarification |
-| [[Worlds/Astodan/People/Dread\|Dread]] | Jodie, a previous-campaign party member | [[Worlds/Astodan/People/Withengar\|Withengar]] (Arch Devil) | Previous-campaign testimony / old reference |
-| [[Worlds/Astodan/People/Hostility\|Hostility]] | Unknown / not encountered | [[Worlds/Astodan/People/Havoc\|Havoc]] (Arch Demon; relationship high-confidence player account; Wiley confirms demon) | Old reference + DM type confirmation |
+| [[Worlds/Astodan/People/Dread\|Dread]] | Jodie, reportedly appointed at prior campaign conclusion; current mantle unconfirmed | [[Worlds/Astodan/People/Withengar\|Withengar]] (Arch Devil) | Previous-campaign testimony / old reference |
+| [[Worlds/Astodan/People/Hostility\|Hostility]] | Unconfirmed current Chosen; see restricted historical hint below | [[Worlds/Astodan/People/Havoc\|Havoc]] (Arch Demon; relationship high-confidence player account; Wiley confirms demon) | Old reference + DM type confirmation |
 | [[Worlds/Astodan/People/Vigor\|Vigor]] | [[Worlds/Astodan/People/Narci\|Narci]], blind monk | **[[Worlds/Astodan/People/Bastion\|Bastion]] (Arch Elemental)** | **Wiley confirmed Bastion** 08:39-08:50; Narci from player |
 | [[Worlds/Astodan/People/Purity\|Purity]] | Ghidorah, dragon reportedly in Islands of Moorne | **Unidentified**; not met in the player recollections | Fellow-player account; Aureal remains an unresolved old name |
 
@@ -64,9 +64,9 @@ Wiley confirmed in the November 18 recording that the gods **embody the concepts
 
 ## Earlier campaigns and present party
 
-The player recalls encountering **Guile, Dread, Iferit and Withengar** in a previous Astodan campaign, and perhaps briefly Purity. **Iferit and Withengar were freed**, by player recollection; no date, method or resulting status is established here. Jodie became Dread's Chosen at the conclusion of the earlier campaign. Intrix and Bastion are reported as encountered in other adventures, but their precise placement in the recovered Sands chronology is not established.
+The player recalls encountering **Guile, Dread, Iferit and Withengar** in a previous Astodan campaign, and perhaps briefly Purity. **Iferit and Withengar were freed**, by player recollection; no date or method is established; continued survival is presumed under the approved status standard, not directly witnessed. Jodie reportedly became Dread’s Chosen at the conclusion of the earlier campaign; Aldren sees Jodie in S78 without a conversation or confirmation of the current mantle. Intrix appears in the S43 dream, and Bastion is directly encountered in S52. Other earlier encounters remain unplaced.
 
-- **Session 19:** Sands party met [[Worlds/Astodan/People/Narci|Narci]], who said she served Vigor. Her Chosen identity comes from later player recollections; **Vigor himself did not appear**.
+- **Session 19:** Sands party met [[Worlds/Astodan/People/Narci|Narci]], who said she served Vigor. Her Chosen identity comes from later player recollections and S52 testimony; **Vigor himself did not appear in S19**.
 - **Session 20:** The party found [[Campaigns/Sands of Desolation/Other/Havoc's Sword|Havoc's Sword (Hero's Bane)]] in the Caldera; the arch-being association was not established then.
 - **Session 21:** Weary recovered the sword and an unspecified bargain was reported; do not treat the world hierarchy or the bargain's exact terms as known in-character.
 
@@ -88,7 +88,7 @@ The player recalls encountering **Guile, Dread, Iferit and Withengar** in a prev
 - A greater force can grant power to a prepared individual. Chosen are protectors and guides; ordinarily they should not intervene physically (01:31:50-01:33:35).
 - The forces themselves cannot ordinarily intervene unless the fabric of existence is severely threatened (01:32:45-01:33:15).
 - Each has a Chosen and a greater entity, according to Narci (01:35:10-01:35:35). Her general singular wording does not independently settle the retrospective report of two Chosen and two arch-beings for Guile.
-- Narci is tethered to the continent; some other Chosen have greater freedom of movement, and she worries about suitable replacements (01:36:30-01:37:15).
+- Narci is tethered to the continent; some other Chosen have greater freedom of movement, and she worries about suitable replacements (01:36:30-01:37:15). In S57 she intends to pass her mantle to Warrick; the transfer is not established as complete. Vigor’s survival as a force between vessels is specific reported evidence, not a universal rule for gods.
 
 ### Arch-being evidence
 
@@ -110,7 +110,14 @@ A09, 02:04-02:13: Soren's unnamed patron calls him a child of change, directs hi
 - **DM-confirmed:** Wiley's November 18, 2026 PEAK discussion, recording `2026-11-18 21-18-24`, TXT and SRT supplied by the player; see [[SOD_Divine_Lore_Source_2026-11-18|interview source register]].
 - **Player/fellow-player recollections:** November 17-18, 2026 post-Batch 7 conversations.
 - **Legacy independent list:** [[Campaigns/Sands of Desolation/Other/Arch Demon Notes|Arch Demon Notes]] (valuable as original evidence, not a final taxonomy).
-- **Sands evidence cutoff:** Session 52 checkpoint; earlier journals retain only the knowledge available at their historical dates. Session 50 private testimony is not promoted to shared knowledge.
+- **Sands evidence cutoff:** Grand Review canonical S90 / legacy S94 (December 11, 2026); the core cosmology checkpoint is S52. Earlier journals retain historical knowledge. Session 50 and later private testimony are not promoted to shared knowledge; retrospective December 14 clarification may reconcile historical evidence only.
 
 > [!warning]- Stage 2 — restricted supplemental evidence
 > Later evidence supersedes prior uncertainty about Intrix’s subtype and Soren’s patron. Emily identifies Intrix as Archdevil of Guile, ruler of Hell and the trio’s one patron manifesting in three forms. Quintex is a concealment alias. Intrix and Iferit’s shared-body history is restricted OOC, unknown to any character. Iferit’s subtype, Guile’s Chosen identities and the exact balance/mechanism are not established. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-14 Supplemental Text Clarifications - Owner Relay|December 14 owner-relayed clarifications]]; Emily’s December 14, 2026 voice report (paired TXT/SRT; one source).
+
+## Stage 3 — Pass 4 continuity
+
+The Five and established named gods/arch-beings are recorded Alive unless meaningful contrary evidence exists; this is a cataloguing presumption, not a new manifestation. Divine domains, attitudes, alignments, individual mechanics and classifications remain independent. The Five’s constraints do not automatically extend to lesser gods. A personal champion, devotee or pact-holder is not necessarily a Chosen.
+
+> [!warning]- Restricted former-Chosen evidence
+> Intrix privately hints that Soren formerly served as a Chosen of Hostility. No identity, exact history or current mantle is established. Compare the prior shared-body history of Intrix/Iferit with Drax/Thrax and the trio only as parallels, not an identical mechanism. [[Private Encounter - The Trio in the Pirate Kingdom]].

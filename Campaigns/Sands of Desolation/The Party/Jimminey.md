@@ -4,7 +4,8 @@ subtype: PC
 date: 04-07-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Thri-Keen bard transformed into an Ice Devil by Absolute Damnation and banished from the Material Plane; retired, not confirmed dead.
+summary: Thri-Keen bard transformed into an Ice Devil by Absolute Damnation and banished from the Material Plane; retired,
+  not confirmed dead.
 status: Retired
 aliases:
 - Jiminey Frickit
@@ -24,6 +25,9 @@ relations:
 - person: '[[Biara]]'
   type: Infernal contract counterparty; signed in Session 68
   certainty: Confirmed; full terms unresolved
+- person: '[[Worlds/Astodan/People/Raven Queen|Raven Queen]]'
+  type: Claims she took his brother at age eleven
+  certainty: Jimminey’s S57 testimony; circumstances unknown
 image: null
 party: Material Plane
 startingLevel: 16

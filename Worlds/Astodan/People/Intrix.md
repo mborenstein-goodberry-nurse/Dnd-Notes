@@ -4,25 +4,25 @@ subtype: NPC
 date: 11-18-2026
 world: Astodan
 campaigns:
-  - Sands of Desolation
-status: Unknown
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]]"
+- Sands of Desolation
+status: Alive
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]]'
 attitude: Unknown
-location:
-home:
-origin:
+location: null
+home: null
+origin: null
 affiliations: []
 relations:
-  - person: "[[Worlds/Astodan/People/Guile|Guile]]"
-    type: Associated Creator
-    certainty: Player account (retrospective)
-  - person: "[[Worlds/Astodan/People/Iferit|Iferit]]"
-    type: Fellow arch-being of Guile
-    certainty: Player account (retrospective)
-aliases:
-  - Quintex
-summary: Arch-being associated with Guile; appeared in a dream in Session 43 and described the shared system as a weapon unaware of its purpose.
-portrait:
+- person: '[[Worlds/Astodan/People/Guile|Guile]]'
+  type: Associated Creator
+  certainty: Player account (retrospective)
+- person: '[[Worlds/Astodan/People/Iferit|Iferit]]'
+  type: Fellow arch-being of Guile
+  certainty: Player account (retrospective)
+aliases: []
+summary: Arch-being associated with Guile; appeared in a dream in Session 43 and described the shared system as a weapon
+  unaware of its purpose.
+portrait: null
 tags: []
 ---
 # Intrix
@@ -295,7 +295,7 @@ if (mysteries.length) {
 
 ## Additional Details
 
-**Spelling:** "Intrix" follows the existing Arch Demon Notes, but the precise spelling is not independently DM-confirmed.
+**Spelling:** Intrix follows the existing Arch Demon Notes and December 14 owner-relayed clarification. Historical alias evidence remains in the separate Other-type identity reference, not in public aliases.
 
 **Historical classification:** The November 18 conversation was unclear; later restricted evidence resolves his subtype.
 
@@ -314,3 +314,6 @@ if (mysteries.length) {
 > Emily’s text clarification identifies Intrix as the Archdevil of Guile and ruler of Hell, the less-good counterpart of [[Iferit]], with the two balancing one another in purpose. Their mechanical moral alignments are unknown. Quintex, the Unforgetting is Intrix’s concealment alias; preserve the historical presentation in [[Quintex, the Unforgetting]] without exposing it in public aliases. The voice report establishes that Intrix is the single patron of Arthur, Damien and Soren, appearing in three forms for their personalities; not every manifestation is individually identified. Intrix and Iferit once shared one body with fused souls and separated into individual bodies; explicitly unknown to all characters. Comparable to, but not established as identical to, Drax and Thrax’s shared identity and the trio’s experience.
 >
 > In the [[Reconstruction/Sands of Desolation/Grand Campaign Review/Private Encounter - The Trio in the Pirate Kingdom|restricted private encounter]], Intrix reconstructs Damien and Soren’s dispersed souls and links Arthur and Damien while Arthur is imprisoned within a mechanical construct. Intrix knows their pre-Xander identities, but has not revealed them. He hints Soren previously served as a Chosen of Hostility; do not infer a name or exact history. Source: [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-14 Supplemental Text Clarifications - Owner Relay|December 14 owner-relayed clarifications]]; Emily’s December 14, 2026 voice report (paired TXT/SRT; one source).
+
+> [!warning]- Private encounter chronology
+> In [[Code Names for Gay Sex]] (S50), Soren’s unidentified patron speaks with him and requests secrecy. Later, [[The Unforgetting]] (S86.5) describes visions elicited by a figure calling himself Quintex and a permanent chest scar. The later restricted encounter clarifies the one patron, three forms, soul reconstruction and pre-Xander knowledge. The precise later encounter date and all individual manifestation identities are unconfirmed. This evidence does not change the public S43 checkpoint. Alive reflects the approved continued-survival presumption, not discovery by the party.
