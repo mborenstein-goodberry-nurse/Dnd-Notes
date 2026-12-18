@@ -15,7 +15,7 @@ aliases:
 - BBB
 tags: []
 attitude: Friendly
-alignment: Neutral Evil
+alignment: null
 statusAsOf: '[[Experimental Gloryholes]]'
 player: Zach
 race: '[[Human]]'
@@ -33,6 +33,9 @@ relations:
 - person: '[[Worlds/Astodan/People/Havoc|Havoc]]'
   type: Counterparty in sword exchange; terms undisclosed
   certainty: S23 witnessed, return S82
+- person: '[[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]'
+  type: Historical business contact and reported dice opponent
+  certainty: S15 private business; S16 written accounts; Wiley clarifies soul regained from lich, precise wager unresolved
 image: '[[z_Assets/Sands of Desolation/Grayson.jpg]]'
 party: Material Plane
 ---
@@ -83,13 +86,13 @@ His skeletal body collapses within Weary’s temporary antimagic field and refor
 
 ## Background & History
 
-Grayson met the company after [[Worlds/Astodan/People/Xerac|Xerac]] released him and other captives from the [[Worlds/Astodan/Places/Hallowed Bastion|Hallowed Bastion]]. By [[Campaigns/Sands of Desolation/Session Journal/Falatir's Sacrifice|Session 9]], Xerac was identified as his warlock patron. Grayson subsequently traveled apart from the group with Creed, departed the Pirate King's court, and later **won his freedom in a dice contest** with [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]], returning to the party by approximately Session 16. The bargain's precise terms, Creed's death, and several intervening events remain unclear.
+Grayson met the company after [[Worlds/Astodan/People/Xerac|Xerac]] released him and other captives from the [[Worlds/Astodan/Places/Hallowed Bastion|Hallowed Bastion]]. By [[Campaigns/Sands of Desolation/Session Journal/Falatir's Sacrifice|Session 9]], Xerac was identified as his warlock patron. Grayson subsequently traveled apart with Creed and departed the Pirate King’s court. Written S16 sources describe a dice wager against Graves Hellborne for freedom; Wiley clarifies that he won his soul back from the lich. Preserve both without conflating opponents or asserting exact terms. Creed’s death is reported; precise identity, circumstances and association with the imp remain unknown.
 
 After returning in Session 82, he reports running a casino in [[Dwarven Forge]] and separating from Xerac. He describes Skeletor as his former master’s master. His account is testimony, not independent verification of the hierarchy.
 
 ## Personality & Motivations
 
-Grayson repeatedly takes **high-stakes gambles and experiments with questionable magical objects**. He purchased an alleged Deck of Many Things from [[Worlds/Astodan/People/Zorth|Zorth]] despite its untested provenance; the deck proved fake. His habit of swallowing or incorporating unusual objects includes Isabelle's Ring of Mind Shielding (player-confirmed) and an unidentified coin embedded in his skeletal body during [[Campaigns/Sands of Desolation/Session Journal/A Mound of Flesh|Session 21]]. Winning his freedom was a demonstrated immediate aim, but his broader loyalties, the purpose of his dealings with Xerac, and the meaning of his coins remain unresolved. His risk-taking is observable; do not assume a particular hidden agenda from it.
+Grayson repeatedly takes **high-stakes gambles and experiments with questionable magical objects**. He purchased an alleged Deck of Many Things from [[Worlds/Astodan/People/Zorth|Zorth]] despite its untested provenance; the deck proved fake. His habit of swallowing or incorporating unusual objects includes a swallowed ring probably Isabelle's Ring of Mind Shielding and an unidentified coin embedded in his skeletal body during [[Campaigns/Sands of Desolation/Session Journal/A Mound of Flesh|Session 21]]. Winning his freedom was a demonstrated immediate aim, but his broader loyalties, the purpose of his dealings with Xerac, and the meaning of his coins remain unresolved. His risk-taking is observable; do not assume a particular hidden agenda from it.
 
 By [[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]] (Session 23), Grayson took [[Campaigns/Sands of Desolation/Other/Havoc's Sword|Hero's Bane]] during a witnessed exchange, then vanished into black smoke as [[Worlds/Astodan/People/Havoc|Havoc]] appeared. The companions subsequently spoke of Grayson as dead. **Historical status: Presumed Dead as of Session 23**, since the disappearance and presumed loss were witnessed but his final fate was not established.
 
@@ -348,9 +351,9 @@ if (mysteries.length) {
 
 - **[[Penny in the Air...]] (Session 81):** Claims to be a Bard; identifies Veldrin’s hat and joins the balloon expedition. The claims do not establish his actual class.
 
-- **[[The Penny Drops]] (Session 82):** His illusion drops after the aerial emergency, revealing a metallic skeleton recognized as Grayson. Returns to Active status with the Material Plane group; how he returned is unknown. Owner confirms that Grayson remains human and is level 16; his current class and subclass are unverified.
+- **[[The Penny Drops]] (Session 82):** His illusion drops after the aerial emergency, revealing a metallic skeleton recognized as Grayson. Returns to Active status with the Material Plane group; how he returned is not fully established. Owner confirms that Grayson remains human and was level 16 at this checkpoint; later S87 evidence supports a Warlock component, not exact distribution.
 
-- **[[Daniel's Last Session]] (Session 83):** Returns Thornwick’s axe to Weary, explains his personal life-force orb and alleged break with Xerac; consumes Charles VII’s remains and reforms at 1 HP on four occasions. Casts eighth-level Modify Memory on Wasabi.
+- **[[Daniel's Last Session]] (Session 83):** Hands Thornwick’s axe to Weary for eventual return, explains his personal life-force orb and alleged break with Xerac; consumes Charles VII’s remains and reforms at 1 HP on four occasions. Casts eighth-level Modify Memory on Wasabi.
 - **[[Anyone and Everyone]] (Session 84):** Retrieves the transformed axe but cannot attune; seals the cleaner’s door with raw magic at a cost of **eight years of orb integrity**. Explains that his soul supplies personality and the orb handles much of his thinking. Describes past work on levels 3–4.
 - **[[The Scales Tip]] (Session 85):** Falls under a modified Danse Macabre command until the death crystal is destroyed. Attempts to consume freed souls and takes **62 radiant damage**; carries Diane and Weary through necrotic traps safely, collects an unidentified scroll and a vial of blood.
 
@@ -358,6 +361,13 @@ if (mysteries.length) {
 
 - **[[Krack a Lackin]] (Session 89):** Collapses in antimagic; reforms and repacks ejected possessions. Identifies the forge hammer and scroll; likely receives two pieces of necrotic alloy, custody unconfirmed.
 - **[[Experimental Gloryholes]] (Session 90):** Infuses his flintlock using corrupted faith; discovers his former security authorization has been revoked, for an unknown reason. Teaches Hisirdoux the runes and helps destroy the death crystals.
+
+### Return, former service and physiology
+- The S21 skeletal form predates the S82 metallic skeletal revelation; cause, exact transformation and relationship between forms unknown. Bartemous Barry Bardington is an alias, not an additional person; claimed Wizard/Bard and age 45 are not verified build or age.
+- S23 disappearance following Havoc exchange, Weary's soul restored. S83 Grayson reports release by a being seeking chaos and war; no exact agreement/patron established. Former service to Xerac and pursuit are his testimony, not contemporary allegiance; Skeletor as his former master's master is not a universal hierarchy.
+- S83–84 personal orb supplies life-force and much cognition, soul supplies personality (his explanation). Distinct from assembled orb stolen by Skeletor. Consumption of magical beings sustains him by his account; four 1 HP reassemblies do not establish invincibility. Eight years of orb integrity spent sealing door, not known biological lifespan or restored. Necrotic immunity, radiant vulnerability, removable skull and antimagic disruption demonstrated; no new permanent item loss.
+- S83 conflict with Wasabi: swears he seeks freedom and alters Wasabi’s memory at eighth level to redirect blame toward Xerac. Wasabi's death/rebirth is not solely attributable to Grayson. No intent to consume allies inferred. Prior Necropolis service on levels 3–4; he does not recall seeing Anyone/Everyone created. S87 ethereal audience and S90 revoked authorization, reasons unverified.
+- S21 unidentified coin distinct from later Fox coin. Counterfeit deck retained S89; Axe of the Dwarven Lords loaned to Wasabi, transformed, returned to Grayson’s custody S84, failed attunement. No confirmed death crystals or two alloy pieces.
 
 ## Additional Details
 
@@ -381,3 +391,6 @@ Grayson has a special curse that **reverses the rolled face on a die for 24 hour
 
 > [!warning]- Stage 2 — restricted supplemental evidence
 > Stage 2 reconciliation favors Zach’s contemporaneous record that Potion Mix #5 was consumed in S20 over Wiley’s tentative later conflicting recollection. Effects, exact modifiers and duration are not verified.
+
+> [!note]- Historical character metadata (OOC)
+> Earlier alignment field: **Neutral Evil**. Unverified legacy classification, not a current confirmed alignment.

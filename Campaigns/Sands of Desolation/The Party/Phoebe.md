@@ -10,7 +10,7 @@ aliases:
 - Phoebe Thalasso
 tags: []
 attitude: Helpful
-alignment: Chaotic Neutral
+alignment: null
 statusAsOf: '[[Experimental Gloryholes]]'
 player: Emily
 race: Water Genasi
@@ -27,6 +27,9 @@ relations:
 - person: '[[God of the Deep]]'
   type: Divine patron
   certainty: Confirmed by Phoebe’s testimony
+- person: '[[Worlds/Astodan/People/Alathrax|Alathrax]]'
+  type: Spouse (reported)
+  certainty: Couple confirmed by Emily S57; marriage recalled by Mason, not independently verified
 image: '[[z_Assets/Sands of Desolation/Phoebe Sketch.jpg]]'
 party: Material Plane
 startingLevel: 16
@@ -84,7 +87,7 @@ Her deity temporarily transfers from her amulet into the body of the undead krak
 
 Describes an underwater community destroyed in a conflict with a genie claiming to be their ancestor; the aftermath spread fungus across her body. She encountered her deity later, and says his protection now prevents the fungus killing her.
 
-Her deity continues to communicate through her amulet, directs her deeper into the Necropolis and reports Alathrax’s activities at sea.
+Her deity continues to communicate through her amulet and directs her deeper into the Necropolis. Her private interactions and the reports about Alathrax are preserved below, not assumed to be group knowledge.
 
 ## Personality & Motivations
 
@@ -366,6 +369,12 @@ if (mysteries.length) {
 - **[[Krack a Lackin]] (Session 89):** Extracts and kills Leshy’s parasite, then transfers her deity into the undead kraken. The entity thanks her and begins its rebuilding, destroying its enclosure.
 - **[[Experimental Gloryholes]] (Session 90):** Pulls Grayson back from the disinfection chamber, suffers **113 necrotic damage** crossing it and aids Diane against Experiment No. 3.
 
+### Family, divine intervention and rescue
+Alathrax and Phoebe are a confirmed couple; the owner recalls their marriage, retained as reported. Alathrax departed toward Astofen in S59. Leshy is her beloved treant companion, previously shrub-like; “son” is affectionate and does not identify a separate child.
+- Her former underwater community was destroyed in conflict with a genie claiming ancestry; Cthulhu was encountered later, not established as the genie's killer. Her account attributes survival of her fungal condition to divine protection. The God of the Deep and Cthulhu are one profile (name spoken but not recognized); amulet and trident were associated with the same presence in S58.
+- S62 tentacled intervention attributed to her deity, exact manifested form unconfirmed. S85 temporary charm; S89 host transfer to kraken temporary, no assumption of permanent undead form or destruction of amulet.
+- S87–89: Leshy rescued, parasite extracted and killed; Emily confirms **26 maximum HP permanently lost**. No full recovery of necrosis proven. Zonk's attributed lead concerning casino soul coins and absolute sanctification by Sir Alabaster remains a lead, not completed soul release; death gems may assist, no acquisition confirmed.
+
 ## Additional Details
 
 
@@ -384,3 +393,11 @@ if (mysteries.length) {
 
 > [!warning]- Stage 2 — restricted supplemental evidence
 > Emily identifies Phoebe’s deity associated with the amulet as Cthulhu; the name was spoken in character but not recognized by the party. The amulet’s official item name and later powers remain unknown. Leshy’s 26 maximum HP loss is permanent. This does not establish full recovery from residual necrosis. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-14 Supplemental Text Clarifications - Owner Relay|December 14 owner-relayed clarifications]].
+
+> [!note]- Historical character metadata (OOC)
+> Earlier alignment field: **Chaotic Neutral**. Unverified legacy classification, not a current confirmed alignment.
+
+> [!warning]- Private divine knowledge (OOC / individual)
+> S85 deity reports skeletal creatures at sea in connection with Alathrax and gives instructions; his actual whereabouts and condition are not independently confirmed. S86 deity's power reportedly wanes away from the ocean. These are Phoebe's private interactions, not party-wide knowledge or universal deity mechanics. Retain the S81 private consultation and the S89 temporary transfer separately.
+
+**Current build (OOC):** level 17 Water Genasi Way of Mercy Monk. Earlier Sea Elf label was an archival error, not an actual transformation; temporary charm and demonstrated immunities do not establish extra classes or unverified permanent traits.

@@ -4,14 +4,14 @@ subtype: PC
 date: 03-29-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Kobold necromancy wizard and former slave; raven-like transformation and devotion to the Raven Queen; seeks
-  his former master.
+summary: Kobold necromancy wizard and former slave; raven-like transformation and devotion to the Raven Queen; seeks his former
+  master.
 status: Active
 aliases:
 - Jonks
 tags: []
 attitude: Friendly
-alignment: Neutral Good
+alignment: null
 statusAsOf: '[[Quicky Licky Thornwicky]]'
 player: Daniel
 race: '[[The Wanderer''s Guide to the Multiverse/Races/Kobold|Kobold]]'
@@ -29,9 +29,9 @@ relations:
 - person: '[[Cinderfang]]'
   type: Former enslaving master; killed Ursula
   certainty: Confirmed (Session 22)
-- person: '[[Jonks Jr|Jonks Jr.]]'
-  type: Creator/former master and loyal companion (died Session 74)
-  certainty: DM confirmed (Session 24)
+- person: '[[Worlds/Astodan/People/Jonks Jr|Jonks Jr]]'
+  type: Former undead servant and loyal companion (deceased)
+  certainty: S17 creation player-confirmed, S24 identity DM-confirmed, S74 death
 - person: '[[Sherlock Bones]]'
   type: Animated skeleton retained and named at Ember’s Rest; ongoing role unknown
   certainty: Confirmed (Session 67)
@@ -41,6 +41,12 @@ relations:
 - person: '[[Frell]]'
   type: Marked and transformed by
   certainty: Session 77 contemporary account
+- person: '[[Worlds/Astodan/People/Frail Grim|Frail Grim]]'
+  type: Individual whose bird-like mark he willingly accepted
+  certainty: S65 observed; effects unconfirmed
+- person: '[[Worlds/Astodan/People/The Fox|The Fox]]'
+  type: Adversary; unexplained coin and bodily manipulation
+  certainty: S17, S75–77; exact influence unresolved
 image: '[[z_Assets/Sands of Desolation/Jonks.jpg]]'
 party: Shadowfell
 ---
@@ -88,11 +94,11 @@ party: Shadowfell
 
 **Current appearance (Session 77 onward):** Raven-like wing, claw-like limb and second raven head; previous Fox-like features removed. The mark and inscription denouncing the Fox are recorded in the session. Mechanical race and abilities remain unverified; retain existing kobold metadata.
 
-Jonks is a [[The Wanderer's Guide to the Multiverse/Races/Kobold|Kobold]] [[Wizard]] of the [[School of Necromancy]]. He joined the company while avoiding an unnamed wealthy necromancer. His loyal companion [[Jonks Jr|Jonks Jr.]] returned in a demonic form after an earlier loss. Jonks bears a permanent bird-like mark from [[Frail Grim]] associated with the Raven Queen; he felt blessed after receiving it, but its actual effects are unknown. His age, birthplace and precise appearance beyond being a kobold remain poorly documented.
+Jonks is a [[The Wanderer's Guide to the Multiverse/Races/Kobold|Kobold]] [[Wizard]] of the [[School of Necromancy]]. He joined the company while avoiding an unnamed wealthy necromancer. His loyal companion [[Jonks Jr|Jonks Jr.]] returned in a demonic form after an earlier loss and died in S74. Jonks bears a permanent bird-like mark from [[Frail Grim]] associated with the Raven Queen; he felt blessed after receiving it, but its actual effects are unknown. His age, birthplace and precise appearance beyond being a kobold remain poorly documented.
 
 ## Background & History
 
-Jonks describes two periods of enslavement. The dragon [[Cinderfang]] killed his wife [[Ursula]]; he subsequently served a necromancer, learning by observing and listening before escaping with some of the master's possessions. Cinderfang has since died. Jonks believes his second master remains alive but does not know his whereabouts. Whether that former master and the wealthy necromancer pursuing him are the same individual remains unconfirmed.
+Jonks describes two periods of enslavement. The dragon [[Cinderfang]] caused the death of his wife [[Ursula]] (intent disputed); he subsequently served a necromancer, learning by observing and listening before escaping with some of the master's possessions. Cinderfang has since died. Jonks believes his second master remains alive but does not know his whereabouts. Whether that former master and the wealthy necromancer pursuing him are the same individual remains unconfirmed.
 
 Before falling into [[Cinderfang]]’s service, Jonks and [[Ursula]] fled [[Dwarven Forge]]. He recalls atrocities committed in the dragon’s name; the precise acts remain unspecified.
 
@@ -339,7 +345,7 @@ if (mysteries.length) {
 - **[[Into the Fiery Butthole]] (Session 20):** Used *[[Rope Trick]]* as a refuge during the sword-driven intraparty conflict.
 - **[[A Mound of Flesh]] (Session 21):** Extracted [[Havoc's Sword]] using a magical hand and suffered visible hand corruption. The person called "Haley" (probably [[Amorpha]]) stabbed him to interrupt the hold. Lasting harm or full reversal is unverified.
 
-- **[[Away to the Caldera!]]:** Recognized [[Cinderfang]]'s former lair and remembered his wife [[Ursula]]'s death. Drew on his necromancer master's knowledge to help bypass the gate, nearly fell onto the exposed hemisphere, and attacked Cinderfang after finding him imprisoned. The dragon survived and was later freed.
+- **[[Away to the Caldera!]]:** Recognized [[Cinderfang]]'s former lair and remembered his wife [[Ursula]]'s death. Drew on his necromancer master's knowledge to help bypass the gate, nearly fell onto the exposed hemisphere, and attacked Cinderfang after finding him imprisoned. The party freed the dragon by cutting restraints; an agreement leveraged their past relationship, terms unknown. No proof curse cleansed or loyalty established.
 - **[[A Soul of Light]]:** Investigated [[Worlds/Astodan/People/Luz|Luz]], identified her as a visibly manifested whole soul, and gave her a temporary name. Cast *[[Summon Greater Demon]]* and was reunited with [[Jonks Jr|Jonks Jr.]], whom Wiley identified as the same former companion. JJ remained loyal and apparently drew fiends away. Jonks gained a level of exhaustion; future summoning mechanics are unconfirmed.
 
 - **[[A Fucking Hydra of all Things...]] (Session 30):** Deceived by Evil Noisy Owlbear, attacked the original, and was swallowed by Mirage. Drew Vizier, Void, Knight, Rogue and Key from the genuine deck; actual effects pending Wiley’s notebook.
@@ -378,6 +384,12 @@ if (mysteries.length) {
 - **[[A Change of Feathers|A Change of Feathers]] (Session 77):** Frell marks Jonks; the Fox-like features disappear, his hands are redistributed, a raven wing replaces the nub, and he develops a second raven-like head. The next recap describes full devotion to the [[Raven Queen]]. Mason tentatively recalls the Fox’s corruption ended when this influence began; residual connections and mechanical effects are unknown.
 - **[[Quicky Licky Thornwicky]] (Session 78):** Travels with the group; player absent. Evacuation is discussed during the spire assault.
 
+### Earlier history and companions
+S16 introduces himself while fleeing a wealthy dangerous necromancer; escaped enslavement after observing and learning necromancy, stealing possessions including a spellbook. It is uncertain whether former master and pursuer are the same. S17 suspects the massacre figure is his former master, unconfirmed. No profile for unnamed pursuer.
+- Cinderfang caused Ursula’s death; grief reawakened at lair S22 and Ember’s Rest S67. After Cinderfang dies Jonks wants to find and kill former necromancer master, struggling to find purpose. Damien encourages him S64.
+- JJ created from corpse S17 (player); Wiley remembers demon source, exact initial form/timing uncertain. S24 reunion after earlier cavern collapse confirms same tanarukk, loyal and affectionate; “JJ” possible true-name handle, no unconditional resummoning rule. Separate S65 permanent mark for JJ and forehead mark for Jonks; precise effects unknown. Death S74 during Nightwalker encounter, cause unknown. Sherlock Bones retained after freeing Char S67, ongoing animation unknown; KJ/JK are Kona's reanimated body (KJ probably Kona Junior, JK expansion unknown), consumed S50, not another character.
+- S75 Fox offers opportunity to see JJ again, terms/no acceptance or soul destination unknown. Hand consumed and reattached to opposite arm; S76 grows fur/whiskers and fox-like limb, counters Wynn's resurrection of unidentified leader. S77 Frell marks neck, etches inscription denouncing Fox, replaces limb nub with raven wing, redistributes hands, second raven head. S78 now devoted to Raven Queen, but no mechanical race change, verified complete cleansing, direct Queen intervention or her release. Source is Emily's contemporaneous account and recap; exact transformation mechanics unverified.
+
 ## Additional Details
 
 
@@ -393,3 +405,8 @@ if (mysteries.length) {
 
 > [!warning]- Stage 2 — restricted supplemental evidence
 > July 9, 2026 contemporaneous notes for [[Skull and Bones]] report growing fur, whiskers and a fox-like limb at his arm stump; he countered Wynn’s attempted resurrection of a battlefield leader. Exact transformation mechanism and leader’s identity remain unknown. These are historical changes, not the current raven-like form.
+
+> [!note]- Historical character metadata (OOC)
+> Earlier alignment field: **Neutral Good**. Unverified legacy classification, not a current confirmed alignment.
+
+**Inventory and mechanics:** original S17 Fox coin effect unknown, distinct from others. S30 genuine deck draws Vizier/Void/Knight/Rogue/Key recorded but actual effects remain unresolved; continued participation not proof of specific exception. Efreeti Bottle expended S50. Necrotic Focusing Stone likely the stolen ruby, retention player recollection; exact damage/DC mechanics unknown. Necroegg acquired S74, retrieved by Ozzy S75, subsequent custody uncertain; nickname not proof an egg. Current mechanical race Kobold, level 17 Necromancy Wizard; raven-like appearance separate.

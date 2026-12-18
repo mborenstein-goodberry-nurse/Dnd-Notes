@@ -10,7 +10,7 @@ aliases:
 - Ozzy
 tags: []
 attitude: Mixed
-alignment: Unaligned
+alignment: null
 statusAsOf: '[[Quicky Licky Thornwicky]]'
 player: Vanessa
 race: '[[Tiefling]]'
@@ -25,6 +25,12 @@ relations:
 - person: '[[Zorth]]'
   type: Former employer
   certainty: Confirmed
+- person: '[[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]'
+  type: Companion; rescued from captivity
+  certainty: S43 two Wishes; S64 stated leverage motive; no additional obligation inferred
+- person: '[[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]]'
+  type: Companion and partner in Thornwick’s rescue
+  certainty: S43 rescue
 image: null
 party: Shadowfell
 ---
@@ -72,7 +78,7 @@ A mostly white- and blue-skinned [[Tiefling]] and [[Rogue]], played by Vanessa. 
 
 ## Background & History
 
-Ozzy joined the company in Sirvana after being chased from a shop for stealing. [[Zorth]] recognizes her as a former employee; a memory orb revealed earlier thefts, including from the Griffin Empire. She helped Damien rescue Thornwick from the Pit using Wish spells. A draw of Void from the Deck of Many Things later cost her soul; she returned through an exchange involving Gork's soul, with the precise mechanism and counterparty unknown.
+Ozzy joined the company in Sirvana after being chased from a shop for stealing. [[Zorth]] recognizes her as a former employee; a memory orb revealed earlier thefts, including from the Griffin Empire. She helped Damien rescue Thornwick from the Pit using Wish spells. A draw of Void from the Deck of Many Things removed her soul; she returned through an exchange involving Gork’s soul, with precise mechanism and counterparty unknown.
 
 ## Personality & Motivations
 
@@ -341,7 +347,7 @@ if (mysteries.length) {
 
 - **[[The Gay Clicker]] (Session 57):** Assigned to the Shadowfell party at the formal split; all characters advance to **level 16**.
 
-- **[[The Gay Clicker]] (Session 57):** Takes Narci’s letter to Warrick and learns of her proposed mantle transfer. No transfer yet.
+- **[[The Gay Clicker]] (Session 57):** Discovers Narci’s letter addressed to Warrick and learns of her proposed mantle transfer; subsequent delivery not independently established. No transfer yet.
 
 - **[[The Shadows Loom]] (Session 64):** Secretly takes large dull gem from abandoned cart, likely the orb examined next session.
 
@@ -351,6 +357,12 @@ if (mysteries.length) {
 
 - **[[Quicky Licky Thornwicky]] (Session 78):** Shadowfell party advancement to **Level 17** is confirmed in the opening recap (exact award timing unverified).
 
+### Employment, rescue and exchange
+S43 Zorth recognizes former employee from three years earlier; memory orb reveals thefts from merchants, bank and Griffin Empire. Notes report Ozzy killed employee “Three” with orb, destroyed in the process; mechanism unclear. S49 Zorth seeks her whereabouts from Jonks; S52 explicitly offers goods in return for surrender. Reasons for pursuing her remain incomplete.
+- S43 with Damien frees Thornwick from chains in Pit, first Wish transports Thornwick, Damien and possessions, second Ozzy. Source of Wish ability unconfirmed. S64 she describes leverage as motivation, he expresses gratitude. No assumed sole motive. S47 Void draw and Gork exchange, no consent, known counterparty, proven destruction or personal negotiation of every term. S52 burn cream applied/removed late; result unknown. Vanessa remembers some apparent attachment involved teasing Thornwick; OOC, no proof of Gork's attitude.
+- S57 covert exploration discovers Narci's private letter and Warrick's circumstances; intended succession only. No membership in Vigor's Chosen. S64 watches with Thornwick, questions whether sensed son is a trap; privately takes gem from abandoned cart. S65 Frail identifies likely same orb, detects two souls around her; no literal pregnancy established. Reported thought detection, exchange through focus and accumulating experience from deaths, troop strengthening and possible adverse effects; exact mechanics, second soul and ongoing custody unknown. Possession is not devotion.
+- S65 lockpicks chest, keeps Blue Crystal Dragon Whistle, gives Full Soul Gem to Thornwick; probably five unidentified scrolls. S67 privately takes portrait, asks Tessa about exile, no explanation. S75 aids Soren with healing potion, retrieves Necroegg; Fox attempts mouth restriction, duration/outcome unconfirmed. S78 joins assault/evacuation; exact subsequent sphere holder unknown.
+
 ## Additional Details
 
 
@@ -359,3 +371,8 @@ if (mysteries.length) {
 ### Unique Abilities
 
 ### Inventory
+
+> [!note]- Historical character metadata (OOC)
+> Earlier alignment field: **Unaligned**. Unverified legacy classification, not a current confirmed alignment.
+
+**Current build and inventory:** Tiefling Rogue level 17, subclass unknown; no confirmed additional class from Wish or Invisibility. Mixed attitude reflects assistance and sometimes antagonistic independent behavior, not moral alignment. Blue Crystal Dragon Whistle function unknown; orb, scrolls and Necroegg custody uncertain; Soul Gem given away. No confirmed custom dagger commission. S35 rat poison survival and S38 duplicate are historical effects, not proof of immunity/permanent ability.

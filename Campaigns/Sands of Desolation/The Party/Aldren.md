@@ -10,7 +10,7 @@ aliases:
 - Aldren
 tags: []
 attitude: Helpful
-alignment: Lawful Good
+alignment: null
 statusAsOf: '[[Quicky Licky Thornwicky]]'
 player: Ben
 race: Aarakocra
@@ -68,19 +68,19 @@ startingLevel: 16
 
 ## Description
 
-An Aarakocra [[Fighter]] and [[Echo Knight]], a former king whose kingdom was afflicted by a mind parasite. He travels with [[Waffles]], his friend, and is part of the Shadowfell expedition. He can summon a sand soldier.
+An Aarakocra [[Fighter]] and [[Echo Knight]], a former king whose unnamed kingdom suffered mind-altering slugs masking poverty and suffering as prosperity. He travels with [[Waffles]], his friend, and is part of the Shadowfell expedition. He can summon a sand soldier.
 
 ## Background & History
 
 Aldren returns from the earlier Shadows Over Mourn campaign. He recounts losing family members; during his Shadowfell amnesia he recalls the deaths of his father, best friend and mother, and fears a renewed invasion of his homeland. The earlier account also mentions his brother's death. The exact chronology and present condition of his kingdom remain incompletely documented.
 
-His Session 66 account describes mind-altering slugs masking poverty and suffering, betrayal involving family and trusted people, and the eventual removal of the parasites. His people are rebuilding.
+His Session 66 account describes mind-altering slugs masking poverty and suffering, betrayal involving family and trusted people, and the eventual removal of the parasites. His people are rebuilding, per his S66 account; resumption of kingship, current sovereignty and precise homeland location are unestablished.
 
 ## Personality & Motivations
 
 His homeland and the losses associated with it are deeply significant to him. During magical amnesia he fears renewed devastation, though that episode is not evidence of his ordinary personality. He works closely with Waffles and helps defend the company. His longer-term personal objectives remain unestablished.
 
-He seeks justice beyond his homeland. He promises to restore [[Waffles]] to his desired form, protect him from becoming the Fox’s minion, and keep his earlier revival private. Waffles promises to follow his lead; Aldren’s romantic feelings are not established.
+He seeks justice beyond his homeland. He promises to restore [[Waffles]] to his desired form, protect him from becoming the Fox’s minion, and keep his earlier revival private. Waffles promises to follow his lead. No reciprocal romantic feelings are established; preserve private personal knowledge in designated callouts.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -318,7 +318,8 @@ if (mysteries.length) {
 
 - **[[Castlevania]] (Session 65):** Suffers Shadowfell amnesia, relives fears about his homeland and is restored by Greater Restoration, probably cast by Wynn. Carries the Beaconer Plant only provisionally (player guess).
 
-- **[[Waffles cries after a rock]] (Session 66):** Recounts his homeland’s deception, privately confronts [[Waffles]] over his account, and promises to help him. Witnessed the Fox revive Waffles at the end of Shadows Over Mourn.
+> [!note]- Restricted S66 conversation
+> - **[[Waffles cries after a rock]] (Session 66):** Recounts his homeland’s deception, privately confronts [[Waffles]] over his account, and promises to help him. Witnessed the Fox revive Waffles at the end of Shadows Over Mourn.
 
 - **[[Rest in Embers]] (Session 67):** Investigates Ember’s Rest with Waffles and his Sand Soldier; companions aid his travel because he lacks darkvision.
 
@@ -326,9 +327,18 @@ if (mysteries.length) {
 
 - **[[Quicky Licky Thornwicky]] (Session 78):** Shadowfell party advancement to **Level 17** is confirmed in the opening recap (exact award timing unverified). Receives the Quicky Licky blessing and shared telepathic link.
 
+### History, motivations and expedition
+His S66 recollections include betrayal by family and trusted people, his mother's transformation and death, losses of his father, brother and best friend. During S65 amnesia he relives fears of invasion linked to Skeletor and the uncertain “Icar Legion” name, not a new confirmed invasion.
+- S63 sand soldier covers retreat. S72 he recognizes the spiritual injury via a natural 20 Medicine check, helps remove parasites, shapes stairs with Mold Earth, protects camp with Mordenkainen's Private Sanctum and supports Waffles' mobility. His challenge to Waffles's concealment reflects accountability, not hostility.
+- S78 temporary Quicky Licky Haste until end of day and four-person thought link. During northern spire assault proposes and uses Wall of Force, holds the barrier and drops it for extraction, then protects himself. The source of his magical abilities is not confirmed; no additional spellcasting class inferred. Sand soldier is an ability, not separate NPC. Beaconer Plant custody remains provisional.
+- The promise to restore Waffles's desired form and avoid his servitude remains unresolved: [[Restore Waffles' Form]].
+
 ## Additional Details
 
 
 ### Unique Abilities
 
 ### Inventory
+
+> [!note]- Historical character metadata (OOC)
+> Earlier alignment field: **Lawful Good**. Unverified legacy classification, not a current confirmed alignment.

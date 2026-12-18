@@ -28,6 +28,9 @@ relations:
 - person: '[[Worlds/Astodan/People/Skeletor|Skeletor]]'
   type: Adversary who grievously wounded her and stole the orb
   certainty: Observed S57; name retrospectively identified
+- person: '[[Campaigns/Sands of Desolation/The Party/Caspian|Caspian]]'
+  type: Guide she assigned to the Shadowfell expedition
+  certainty: S63 observed; no continuing employment or formal affiliation
 aliases: []
 summary: Blind monk and shaman; Vigor's Chosen, protector of the continent and mentor to Warrick.
 portrait: null

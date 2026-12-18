@@ -4,12 +4,12 @@ subtype: PC
 date: 04-17-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Firefly-like Paladin played by River; guides the Shadowfell party and seeks to bring light to the darkness.
-status: Active
+summary: Firefly-like Paladin, former guide to the Shadowfell party; player has departed.
+status: Player Departed
 aliases: []
 tags: []
 attitude: Friendly
-alignment: Lawful Good
+alignment: null
 statusAsOf: '[[Here comes Trouble, and make it Double]]'
 player: River
 race: null
@@ -23,8 +23,17 @@ relations:
 - person: '[[Worlds/Astodan/People/Helm (Deity)|Helm (Deity)]]'
   type: Deity worshipped
   certainty: S72
+- person: '[[Worlds/Astodan/People/Narci|Narci]]'
+  type: Guide assigned to Shadowfell expedition
+  certainty: S63 observed; no permanent service or organization membership
+- person: '[[Worlds/Astodan/People/The Fox|The Fox]]'
+  type: Adversary who inflicted soul-linked wing impairment
+  certainty: S72 witnessed
+- person: '[[Worlds/Astodan/People/Envoy of Myrkul|Envoy of Myrkul]]'
+  type: Provided partial supernatural treatment
+  certainty: S72 accidental invocation, twenty years payment; no ongoing patronage
 image: null
-party: Shadowfell
+party: null
 ---
 # Caspian
 
@@ -316,9 +325,18 @@ if (mysteries.length) {
 
 - **[[Here comes Trouble, and make it Double]] (Session 72):** The Fox severs his ability to use his wings. Caspian identifies [[Worlds/Astodan/People/Helm (Deity)|Helm]] as his deity; an accidental invocation summons an [[Worlds/Astodan/People/Envoy of Myrkul|envoy of Myrkul]], not the god himself. The envoy partially restores one wing, takes **20 years of his lifespan**, and leaves a whitish hand-shaped mark. He remains unable to fly. The envoy describes the injury as an eternal curse and claims it cannot lift it while the responsible being remains in the land.
 
+### Guide and injuries
+Introduced S63 after forest fire; identifies goal of bringing light to the darkness. Narci's illusory firefly is separate, not Caspian's familiar. Familiar with regional travel, chooses Ravenbrook after arm-wrestling Wynn; S66 wary of Frail's Queen allegiance, advises seeking Shadar-Kai aid. Examines occupied flail snail shell, encounter details incomplete. Route credited S67, no individual attendance inferred.
+- S72 hallucinatory parasite encounter and friendly fire, then Fox severs both wings’ spiritual connection though intact. Aid from Aldren via Mold Earth helps climb. Caspian accidentally invokes envoy of Myrkul by drawing wrong symbol while seeking Helm's help; deity remains Helm, no conversion, refusal or direct Myrkul manifestation. Actual height changes from 5 feet 11 inches to 6 feet, companions perceive earlier height; whitish hand-shaped mark remains, **20 years lifespan** taken. Partial wing movement restored, still unable to fly. Envoy's claim of eternal curse until responsible being leaves land is attributed, not universal rule. Absent at S75, no tested recovery after either spire.
+
 ## Additional Details
 
 
 ### Unique Abilities
 
 ### Inventory
+
+> [!note]- Historical character metadata (OOC)
+> Earlier alignment field: **Lawful Good**. Unverified legacy classification, not a current confirmed alignment.
+
+**Party history and status (OOC):** formerly a Shadowfell expedition member and guide. River’s departure confirmed by Mason in Pass 8 final approval; **Player Departed** and no current party assignment. S72 remains last direct appearance, Shadowfell last confirmed broad location. No fictional departure, death, subsequent flight recovery or level advancement inferred. Separate individual from Goose Wilder, also Player Departed. Paladin confirmed; race, subclass and exact level unknown.

@@ -9,7 +9,7 @@ status: Active
 aliases: []
 tags: []
 attitude: Helpful
-alignment: Lawful Neutral
+alignment: null
 statusAsOf: '[[Quicky Licky Thornwicky]]'
 player: Mason
 race: '[[Yuan Ti]]'
@@ -24,9 +24,9 @@ home: null
 location: '[[Shadowfell (Astodan)]]'
 affiliations: []
 relations:
-- person: '[[Aldren]]'
-  type: Romantic interest (Waffles toward Aldren; reciprocity unknown)
-  certainty: Confirmed by player
+- person: '[[Campaigns/Sands of Desolation/The Party/Aldren|Aldren]]'
+  type: Friend and companion
+  certainty: Confirmed S66 mutual commitments
 image: '[[z_Assets/Sands of Desolation/Waffles Fight.jpg]]'
 party: Shadowfell
 startingLevel: 16
@@ -75,18 +75,18 @@ startingLevel: 16
 
 *Artwork by Dalton: Waffles casting Spirit Guardians during Shadows Over Mourn, likely in a fight against Chitines.*
 
-A [[Yuan Ti]] adventurer of the homebrew Type 1 Malison variant, with a humanoid body and snake head; can assume a snake form. He is an [[Oath of the Crown]] paladin and [[Hexblade Warlock]]. His patron and altered tenets are preserved in the private knowledge below. Thornwick detects unusual magic around him, and Frail Grim senses the lingering taint of [[The Fox]], suspecting a curse without conclusively identifying its nature. See the private evidence below.
+A [[Yuan Ti]] adventurer of the homebrew Type 1 Malison variant, with a humanoid body and snake head; can assume a snake form. He is an [[Oath of the Crown]] paladin and [[Hexblade Warlock]]. His patron and altered tenets are preserved in restricted knowledge below. Thornwick detects unusual magic around him, and Frail Grim senses the lingering taint of [[The Fox]], suspecting a curse without conclusively identifying its nature. See the private evidence below.
 
 ## Background & History
 
-Returns from Shadows Over Mourn and joins the Shadowfell group at the party split. Once a guardsman, he recounts being transformed into a snake by [[The Fox]] during the defense of a city, left alone in the [[Shadowfell (Astodan)|Shadowfell]], and eventually finding a route to the [[Material Plane]]. He became an adventurer’s familiar before taking that adventurer’s place in the company following the companion’s sacrifice. His former companion’s name is not established in this reconstruction.
+Returns from Shadows Over Mourn and joins the Shadowfell group at the party split. Once a guardsman, he recounts being transformed into a snake by [[The Fox]] during the defense of a city, left alone in the [[Shadowfell (Astodan)|Shadowfell]], and eventually finding a route to the [[Material Plane]]. He took the place of a familiar for an adventurer who could not summon one before taking that adventurer’s place in the company following the companion’s sacrifice. His former companion asked him to accompany the group in their place. His former companion’s name is not established in this reconstruction.
 
 > [!note]- Private character history (OOC)
 > Waffles’s denial of a bargain in Session 66 was deliberately misleading. His player explains that the transformation resulted from a bargain to save his life and likely some friends; exact terms and beneficiaries are unknown. Wiley’s pre-session clarification describes Waffles as cursed and bound to the Fox’s will, repeatedly revived and sustained by him, reluctant to serve and ambivalent about his treatment. See [[2026-12-10 Batch 20 Session 66 Player Clarification]] and [[2026-12-10 Batch 20 Waffles Pre-Session 66 DM Clarification]]. The degree of magical control and party awareness remain uncertain.
 
 ## Personality & Motivations
 
-Waffles works closely with his friend [[Aldren]], helping him perceive their surroundings and accompanying him during danger. He canonically has romantic feelings for Aldren, which his player attributes to the Fox-warped tenets. Aldren's feelings are not established. These are character-specific facts, not evidence that the wider party knows them. His broader motives remain incompletely documented.
+Waffles works closely with his friend [[Aldren]], helping him perceive their surroundings and accompanying him during danger. The details of his personal affections and patronage remain in the restricted character-specific callout below. His broader motives remain incompletely documented.
 
 He fears being alone again and treasures companionship. He promises to follow [[Aldren]]’s lead when confronting [[The Fox]], whether negotiating or fighting, and does not wish to betray his companions. Aldren offers to restore his desired form and prevent him becoming a minion of the Fox.
 
@@ -330,14 +330,20 @@ if (mysteries.length) {
 
 - **[[Castlevania]] (Session 65):** Frail detects the Fox’s lingering taint and suspects a curse, without determining its precise nature. Bernard suppresses his innate magic while restraining him.
 
-- **[[Waffles cries after a rock]] (Session 66):** Shares his history with Aldren, Caspian and Damien/Soren, withholding the bargain. Aldren recalls witnessing his revival at the end of Shadows Over Mourn; Waffles promises to follow Aldren’s lead.
+> [!note]- Restricted S66 account
+> - **[[Waffles cries after a rock]] (Session 66):** Shares his history with Aldren, Caspian and Damien/Soren, withholding the bargain. Aldren recalls witnessing his revival at the end of Shadows Over Mourn; Waffles promises to follow Aldren’s lead.
 
 - **[[Rest in Embers]] (Session 67):** Investigates black flames at [[Ember's Rest]], helps [[Jonks]] and [[Thornwick]], and acquires a [[Shadow Sword]] and at least one [[Shadow Dagger]]. The company is marked in the Shadowfell. Whether the [[Light Bomb]] warning applies to him is unknown.
 
 - **[[Here comes Trouble, and make it Double]] (Session 72):** The Fox severs the connection between his soul and legs, leaving them physically intact but unusable. Snake form remains mobile. Damien constructs [[Campaigns/Sands of Desolation/Other/Makeshift Leg Braces|braces]] allowing **half speed**, requiring **1 minute to don** or **1 minute to doff**; they fall away on transformation. The retained vampiric slug is lost for good.
-- **[[Back from the Break!]] (Session 75):** Destruction of the first spire restores his right leg; left leg remains unusable.
+- **[[Back from the Break!]] (Session 75):** Destruction of the first spire coincides with restoration of his right leg; left leg remains unusable. No full recovery established at the second spire.
 
 - **[[Quicky Licky Thornwicky]] (Session 78):** Shadowfell party advancement to **Level 17** is confirmed in the opening recap (exact award timing unverified). Receives the Quicky Licky blessing and shared telepathic link.
+
+### Companionship and affliction
+- S64 inadvertently offends Aldren with a remark about a son witnessing his father's death and apologizes. S66 private account to Aldren, Caspian and Damien/Soren establishes his fear of solitude, wish not to betray companions and promise to follow Aldren in negotiating or fighting the Fox; earlier revival was witnessed by Aldren, not public.
+- S72 Fox accusation that Waffles betrayed him is not proof; the spiritual injury leaves his physical legs intact. Ordinary healing and attempted divine aid do not restore function. Aldren recognizes the spiritual injury and carries him; Damien constructs braces. His attempt to conceal a parasite conflicts with his promise of truthfulness; slug permanently lost.
+- S78 Quicky Licky grants Haste until the end of day and a shared mental link among Thornwick, Wynn, Waffles and Aldren only. The expected crash is not observed; warning about a second lick is not an experienced effect. No permanent benefit or further confirmed leg restoration.
 
 ## Additional Details
 
@@ -366,3 +372,6 @@ if (mysteries.length) {
 
 > [!warning]- Stage 2 — restricted supplemental evidence
 > Mason confirms the adventurer Waffles formerly accompanied was Mason’s previous Shadows Over Mourn PC. Preserve the relationship without assigning a name, creating another PC record or assuming an exact sacrifice chronology beyond the supplied account.
+
+> [!note]- Historical character metadata (OOC)
+> Earlier alignment field: **Lawful Neutral**. Unverified legacy classification, not a current confirmed alignment.

@@ -19,6 +19,9 @@ relations:
 - person: '[[Worlds/Astodan/People/Bernard|Bernard]]'
   type: Guardian
   certainty: Confirmed
+- person: '[[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]]'
+  type: Willing recipient of bird-like mark
+  certainty: S65 observed; distinct from S77 Frell transformation
 aliases: []
 summary: Nagpa curator of the Raven Queen’s artifacts; researching her release.
 portrait: null

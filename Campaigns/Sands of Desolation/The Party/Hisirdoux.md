@@ -4,12 +4,12 @@ subtype: PC
 date: 04-14-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: 'Cloud Goliath Evocation Wizard; returned at the Necropolis and granted the Lucky feat.'
+summary: Cloud Goliath Evocation Wizard; returned at the Necropolis and granted the Lucky feat.
 status: Active
 aliases: []
 tags: []
 attitude: Indifferent
-alignment: Chaotic Neutral
+alignment: null
 statusAsOf: '[[Experimental Gloryholes]]'
 player: Vanessa
 race: Cloud Goliath
@@ -66,7 +66,7 @@ startingLevel: 16
 
 
 
-Goliath wizard, seven feet eight inches tall.
+Cloud Goliath Evocation Wizard, seven feet eight inches tall. Later evidence establishes she/her; earlier pronoun variation is historical transcription, not a new identity.
 
 Cloud Goliath ancestry confirmed in Session 88; **Lucky** granted in Session 86. No additional ancestry traits or spell choices inferred.
 
@@ -74,7 +74,7 @@ Cloud Goliath ancestry confirmed in Session 88; **Lucky** granted in Session 86.
 
 
 
-His family was murdered; he learned to value magic through his father.
+Her family was murdered; she learned to value magic through her father. The killer and circumstances are not established.
 
 ## Personality & Motivations
 
@@ -332,6 +332,11 @@ if (mysteries.length) {
 
 - **[[Experimental Gloryholes]] (Session 90):** Learns the Undercommon security incantation with Grayson’s assistance and crosses the disinfection chamber. Instruction applied to the passage only, not permanent Undercommon proficiency.
 
+### Discovery and return
+- S60 Ring of Screech amplifies voice; not proof of additional effects. Speaks with the dead orc during the Keep investigation. S61 green-glowing longsword and cursed skull associated with an entity in the manor; its identity and final custody unclear. Ability score reductions observed, precise source/duration/restoration unconfirmed. This skull is not Grayson’s removable skull.
+- S68 guard encounter and temporary red-moon hallucination; S70 returns to the throne-room encounter and S71 goes to wizard’s tower. No definite absence or individual action for every intervening session.
+- S86 return, Lucky feat and shrine scales; S88 destroys flaming skull with Shatter. Pastry benefit grants one free Slow with random targets, no permanent spell change. S90 Undercommon inscription learned for the chamber, not permanent language proficiency.
+
 ## Additional Details
 
 
@@ -342,3 +347,6 @@ if (mysteries.length) {
 - [[Ring of Screech]]; **3rd-level [[Spell Scroll]] of [[Fireball]]**; [[Trembling Tome]] (Session 60).
 
 - [[Green-Glowing Longsword]] (Session 61); [[Cursed Skull]] retrieved, final custody unconfirmed in Session 62.
+
+> [!note]- Historical character metadata (OOC)
+> Earlier alignment field: **Chaotic Neutral**. Unverified legacy classification, not a current confirmed alignment.

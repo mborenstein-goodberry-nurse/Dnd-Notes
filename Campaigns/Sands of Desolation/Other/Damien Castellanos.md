@@ -42,6 +42,9 @@ relations:
 - person: '[[Worlds/Astodan/People/Sylas|Sylas]]'
   type: Reported creator
   certainty: Damien testimony S52; nature of creation unknown
+- person: '[[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]]'
+  type: Companion and partner in Thornwick’s rescue
+  certainty: S43 witnessed rescue; historical connection
 image: '[[z_Assets/Sands of Desolation/Damien - Character Portrait.png]]'
 party: Shadowfell
 sharedBody: '[[Shared Body]]'

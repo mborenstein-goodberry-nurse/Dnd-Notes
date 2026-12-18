@@ -10,7 +10,7 @@ aliases:
 - Veldrin Demos
 tags: []
 attitude: Helpful
-alignment: Lawful Good
+alignment: null
 statusAsOf: '[[Experimental Gloryholes]]'
 player: Dalton
 race: '[[Elf]]'
@@ -366,6 +366,12 @@ if (mysteries.length) {
 - **[[Krack a Lackin]] (Session 89):** Gains Chef; investigates suspected elixir exposure with Diane. No active transformation detected, precautions taken; future effects unverified.
 - **[[Experimental Gloryholes]] (Session 90):** Touches Everyone and alone sees its many tiny teeth; crosses the security chamber using his bow’s teleportation and defeats Experiment No. 3.
 
+### Personal history and personal mysteries
+Returns from Shadows Over Mourn after prior warfare and the Fey cave experience; history of previous generations of companions, not a confirmed exact lineage. Supports alliance efforts and encourages Thornwick. S82 image of his child from roughly 400 years before is a report, not a firm child identity or new profile.
+- Boofie (she/her) enlarges and shares a mental link with Veldrin. After S81 separation they reunite S82; she accompanies his demonstrated arrow-linked teleportation. Do not assume the same source for party telepathy. S81 Aerdrie Faenya provides winds in exchange for permanently relinquishing the air elemental myrmidon; Veldrin's interpretation of the smoke goddess is not confirmed Wasabi whereabouts.
+- S80 skeletal envoy: refers to Xerac as master and devotion to Skeletor; Veldrin refuses to join undead, intending to draw Xerac out. The tricorn hat has a harmful mental effect; exact curse and intent unknown.
+- S87–90: possible Elixir of Undeath exposure, no confirmed transformation. Veldrin's private perception of Everyone's teeth (S90) and an unidentified follower remain separate mysteries. No identity assigned to follower or a new familiar.
+
 ## Additional Details
 
 
@@ -376,8 +382,11 @@ if (mysteries.length) {
 
 **Artwork:** Dalton’s `Veldrin.jpg` supplied by Mason and embedded in the infobox.
 
-**Subclass and deity:** Dalton confirms one level of War Domain Cleric (his wording: “Warpriest cleric”), corroborating War Priest in A33 and A34. He names the goddess “Aerdrie Faynea”; conventional spelling Aerdrie Faenya used here, campaign-specific spelling not separately verified. Exact Fighter level allocation not separately confirmed. *Source: [[2026-12-11 Batch 21 Dalton Supplemental Clarifications]].* **Inventory additions:** Jimminey’s discarded head and banjo (S70).
+**Subclass and deity:** Dalton confirms one level of War Domain Cleric (his wording: “Warpriest cleric”), corroborating War Priest in A33 and A34. He names the goddess “Aerdrie Faynea”; conventional spelling Aerdrie Faenya used here, campaign-specific spelling not separately verified. At level 17, the approved working distribution is Champion Fighter 16 / War Domain Cleric 1, derived from the confirmed one Cleric level and total level; no further multiclass evidence. *Source: [[2026-12-11 Batch 21 Dalton Supplemental Clarifications]].* **Inventory additions:** Jimminey’s discarded head and banjo (S70).
 
 **Inventory / ability change (S81):** [[Unidentified Magical Tricorn Hat]] retained; ability to summon the air elemental myrmidon permanently relinquished. Exact name and hat properties unknown.
 
 **S89–90 abilities / inventory:** [[Chef]] feat confirmed; separate mental link with Boofie. [[Belt of Giant Strength|Belt of Stone Giant Strength]] recovered by the party; Veldrin is only a suspected recipient, not confirmed inventory. No Telepathic feat assigned.
+
+> [!note]- Historical character metadata (OOC)
+> Earlier alignment field: **Lawful Good**. Unverified legacy classification, not a current confirmed alignment.

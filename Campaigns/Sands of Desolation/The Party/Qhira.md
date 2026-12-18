@@ -20,6 +20,8 @@ image: null
 tags: []
 party: Material Plane
 subclass: Gunblade (Homebrew)
+attitude: Helpful
+startingLevel: 16
 ---
 # Qhira
 
@@ -323,8 +325,16 @@ if (mysteries.length) {
 - **[[Krack a Lackin]] (Session 89):** Learns why detached masonry does not regenerate. Attunes to the recovered [[Necrotic Infusion Hammer]] and retains its associated [[Necrotic Infusion Scroll]]. Forge activation erases part of the scroll. Proposes a necrotic weapon module; successful fabrication remains unconfirmed.
 - **[[Experimental Gloryholes]] (Session 90):** Accompanies the group into the Level 4 laboratory.
 
+### Research and earlier history
+Previously accompanied Diane and Weary on Warrick's ritual adventure and earlier Wastes expedition; no exact earlier roster or race/class assumed. At S79 she rejoins at level 16 and describes roughly year-long research seeking rare steel for the Dwarven Forge. Lodging through a mining clan is not formal affiliation. An unidentified pursuer may threaten companions; no identity assigned.
+- Herc'Kane's magic recognized S85; recalls defeating him in the pyramid and his army being banished into a merged lair, not proof he died or is physically present in the Necropolis. S86 recollection of reality manipulation is attributed testimony.
+- S85 detached brick does not regenerate; S86 containment metal/ingot and broken post distinct from regenerative masonry. In S87 crosses the lake and reaches the forge after a recording gap; no invented traversal or escape.
+- S89 regenerative mechanism ties to matching material and necrotic power; forge-use partially erases infusion scroll. No successful module confirmed. Three tiny wooden soldiers are character abilities, not separate NPCs or statblocks. Pending full build/race/module details remain open.
+
 ## Additional Details
 
 **Inventory (S85):** Stonemasonry book, unread; obtained to research regenerative architecture. No confirmed death crystal fragments.
 
 **S89 inventory:** [[Necrotic Infusion Hammer]] and [[Necrotic Infusion Scroll]]; official names unknown. Proposed weapon module is not confirmed equipment.
+
+**Build (OOC):** level 17 Artificer (homebrew Gunblade), joined this expedition at level 16; race and complete subclass mechanics unknown. No new answers from Production integrated here.

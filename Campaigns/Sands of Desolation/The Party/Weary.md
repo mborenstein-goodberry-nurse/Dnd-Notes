@@ -6,8 +6,12 @@ campaign: Sands of Desolation
 world: Astodan
 player: Mason
 race: '[[Tiefling]]'
-class: '[[Sorcerer]]'
-subclass: '[[Wild Magic - Revised]]'
+class:
+- '[[Sorcerer]]'
+- '[[Cleric]]'
+subclass:
+- '[[Wild Magic - Revised]]'
+- '[[Trickery Domain]]'
 level: 17
 startingLevel: 9
 status: Active
@@ -43,14 +47,24 @@ relations:
 - person: '[[Blinky]]'
   type: Has blink dog companion
   certainty: Confirmed
+- person: '[[Worlds/Astodan/People/Gavin Aceso|Gavin Aceso]]'
+  type: Father-in-law
+  certainty: Confirmed marriage and established trust; no assumption of Joseph acquaintance
+- person: '[[Worlds/Astodan/People/Dawn|Dawn]]'
+  type: Shared caravan horse companion
+  certainty: Confirmed; left safely at Western Border Gate S81
+- person: '[[Worlds/Astodan/People/Dusk|Dusk]]'
+  type: Horse companion; primary caretaker
+  certainty: Confirmed; left safely at Western Border Gate S81
 aliases:
 - Weary Quest
 - Weary Consistently Chaotic Oddball Quest
-summary: Tiefling Wild Magic sorcerer, husband of Diane and Lord Quest of Tangambalanga; currently reptilian in appearance
-  after a surge.
+summary: Tiefling Wild Magic sorcerer and Trickery cleric of Lunitari, Diane’s husband and Lord Quest of Tangambalanga; currently
+  reptilian in appearance after a surge.
 image: '[[z_Assets/Sands of Desolation/Weary Quest.jpg]]'
 tags: []
 party: Material Plane
+attitude: Helpful
 ---
 # Weary
 
@@ -93,7 +107,7 @@ party: Material Plane
 
 ## Description
 
-**Level history (OOC):** Starting level 9 (Session 0–1); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Original character plan establishes level 9. Level 14 by October 17, 2025, not applied to July checkpoint. Working level 14 at Batch 14 (exact award session unverified).
+**Level history (OOC):** Starting level 9 (Session 0–1); historical level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Original character plan establishes level 9. Level 14 by October 17, 2025, not applied to July checkpoint. Working level 14 at Batch 14 (exact award session unverified).
 
 The original character plan lists Weary as **Sorcerer 9 at the beginning of Sands of Desolation**.
 
@@ -118,7 +132,7 @@ His fidgeting, animated tail, flamboyant humor, and guardedness with strangers a
 
 As a child, Weary enjoyed the ease and power of his magical ability, but his unpredictable surges posed risks to himself and others. His father, [[Ernon Quest]], experimented with a blood vial and other methods to manage the problem, eventually forbidding Weary from using magic at all.
 
-His mother is named [[Divari Quest]] in the recovered family notes (which contain a contradictory parental-role label for Divari).
+His mother is [[Divari Quest]], and his father is [[Ernon Quest]]; the earlier contradictory parental-role label has been corrected by later confirmed family history.
 
 A bitter rivalry developed between Weary and his younger brother, [[Warrick]]. During a fight between them, Warrick pushed their father aside when he tried to intervene. Weary accidentally unleashed years of pent-up magic in a catastrophic surge, scarring Warrick, breaking one of his horns, and warping part of the family home. Overwhelmed by guilt, Weary fled.
 
@@ -397,7 +411,8 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 - **[[Blueberry Weary]] (Session 14):** A Wild Magic surge inflated him into a round ball. His normal purple coloration inspired the table's **"blueberry"** nickname.
 - **[[The Session of Surge]] (Session 15):** Suffered several temporary surge effects including gills and an inability to breathe air; he ended his inflated form with [[Dispel Magic]]. Later gained **60-foot [[Truesight]]** and privately saw scars, tubing, machinery, and hidden equipment beneath [[Graves Hellborne]]'s illusory appearance. The Truesight was **still active at the close of Session 15**. It persisted through Session 15.5 and expired with the long rest preceding Session 16 ([[A Deal Broken]]).
 
-- **[[A Nice Chat with the Pirate King]] — Private conversation:** Still experiencing temporary Truesight, Weary observed that the concealed machinery beneath [[Graves Hellborne]]’s apparent form was **very clearly a life-support system**. Graves did not confirm that purpose verbally, and the reason he needs it or whether it provides **other functions or advantages** is unknown. During their discussion of [[The Necrotic Spires]], Weary personally knew that **his brother [[Warrick]] had cast the ritual**, having **witnessed it firsthand** in the earlier campaign. He intentionally **kept this knowledge from Graves**. Graves mentioned an uncorrupted living soul but did not identify it. The shorthand about Weary’s luck remains unexplained.
+> [!note]- Private encounter — Graves
+> - **[[A Nice Chat with the Pirate King]] — Private conversation:** Still experiencing temporary Truesight, Weary observed that the concealed machinery beneath [[Graves Hellborne]]’s apparent form was **very clearly a life-support system**. Graves did not confirm that purpose verbally, and the reason he needs it or whether it provides **other functions or advantages** is unknown. During their discussion of [[The Necrotic Spires]], Weary personally knew that **his brother [[Warrick]] had cast the ritual**, having **witnessed it firsthand** in the earlier campaign. He intentionally **kept this knowledge from Graves**. Graves mentioned an uncorrupted living soul but did not identify it. The shorthand about Weary’s luck remains unexplained.
 - **[[A Deal Broken]]:** A Wild Magic surge **accidentally deafened the party** during the storm pursuit. This was temporary scene-level disruption, not a continuing condition.
 - **[[Session of Nat 20s]]:** Traveled with the group into Foo Fighter territory and investigated a devastated Outskirts settlement.
 
@@ -501,6 +516,12 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 
 - **[[All the Homies love Garth the Guild Guard]] (S58):** Weary and Diane disclose their respective connections to Lunitari and Apollo; the private instructions and audiences are not established as shared party knowledge.
 
+### Family, soul and patron continuity
+- S19: Weary offers assistance with Warrick's pact, and their later reconciliation distinguishes Weary's forgiveness from any reconciliation of Warrick with their parents (not established). Warrick witnessed the earlier ritual; preserve its private knowledge boundaries. S60 discovery of the captured parents, S62 liberation and S68 reunion are separate checkpoints; the Lord Quest estate from John Athen's account is distinct from the family home. Ernon and Divari remain Helpful.
+- Havoc consumed part of his soul; S23 Hero's Bane exchange returned the missing fragment. No full terms of Grayson's exchange established. S62 True Resurrection restores Weary, reverses magical aging and Constitution loss and ends soul pairing with Diane. S68 soul scar and renewed Constitution loss are separate; no independently recovered additional resurrection penalty. S70 residual duplicate essence merges into him, consequences unknown.
+- S79 permanent Strength/Intelligence swap; S84 permanent Strength/Constitution swap leaves STR 14, CON 10 and costs 32 maximum HP at level 16. S83 temporary underwater breathing ends by S85. S86 unconsciousness is not confirmed death. S88 field and speech restriction expire S89; S90 stored bad surge discharged to empower Counterspell, crystal breaks and pendant empty, +2 Dexterity (19), cosmetic reptilian transformation duration unknown. No unrevealed surge outcome inferred.
+- Blinky last confirmed at Weary's Keep; Buster last confirmed at the Infinite Mausoleum, no assumed current presence. Dawn and Dusk left safely at Western Border Gate in S81 and no retrieval confirmed.
+
 ## Additional Details
 
 [[Aceso Aid]] — Weary and Diane's shared caravan, drawn in and described by the original character notes (p. 9). The player tentatively dates receiving it to after their marriage.
@@ -536,3 +557,8 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 
 - [[Lunitari's Opal Pendant]] — obtained S86; stored Bad 8 discharged as raw energy in S90, pendant now **empty**. S88 speech restriction and mobile antimagic field ended at the S89 long rest. The earlier Delayed Blast Fireball was probably suppressed by the field. No unrevealed outcome consulted.
 - **Permanent surge (S90): +2 Dexterity (19, +4 modifier).** Reptilian appearance has no observed mechanical effect.
+
+> [!warning]- Private Lunitari continuity (OOC / individual knowledge)
+> S6 private encounter, S32 second chance, S43 warning during discussion of Joseph and S58 public disclosure are separate knowledge checkpoints. S86 she calls him her champion, asks him to bring order to chaos, show greater devotion, resume Religion checks after long rests, use Wild Magic, make her proud and stop dying. No further specific mission, automatic Chosen classification, divine intervention rules or moral alignment inferred. Do not backdate public knowledge to private scenes. The concealed life-support apparatus seen beneath Graves's illusion during temporary Truesight is also restricted to Weary and any later demonstrated recipients.
+
+**Current build (OOC, owner confirmed in Pass 8):** level 17 — Wild Magic Sorcerer 16 / Trickery Cleric 1. Start Sorcerer 9. Use the existing campaign-specific character reference and known revealed outcomes only.
