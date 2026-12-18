@@ -7,14 +7,14 @@ campaigns:
 - Sands of Desolation
 status: Alive
 statusAsOf: '[[Diamonds are a Girl''s Best Friend]]'
-attitude: Indifferent
+attitude: Helpful
 location: '[[Crownsburrow]]'
 home: null
 origin: null
 affiliations: []
 relations: []
 aliases: []
-summary: "Loxodon jeweler in Crownsburrow; knowledgeable about magical gemstones and soul sanctification."
+summary: Loxodon jeweler in Crownsburrow; knowledgeable about magical gemstones and soul sanctification.
 portrait: null
 tags: []
 ---
@@ -52,7 +52,11 @@ tags: []
 
 ## Description
 
-A Loxodon jeweler in [[Crownsburrow]] who trades magically infused gemstones and explains the difference between soul coins and soul gems, as well as absolute sanctification. He directs the party toward [[Sir Alabaster]]. Some of his gemstones were affected by Distort Value, but whether he knew is unestablished. His profile is retained for the lore he supplied, not presumed recurrence.
+A Loxodon jeweler in [[Crownsburrow]] trading in magically infused gemstones. He sources already-cut stones through friends in the [[Emerald Mines]] within the [[Emerald Mountains]], where a magical wellspring can infuse them. He polishes and assesses the stones, explains differences between elemental gems and those that influence spellcasting, and warns that placing spell-oriented gems in [[Phoebe]]'s elemental gauntlets could have harmful effects. He describes magical anchors as a means of isolating one school in a multi-school gem. Exact magical effects are not assumed.
+
+He explains that soul coins hold a single soul while soul gems can contain multiple souls. He refuses to trade in such magic, mentions a casino in the Dwarven Forge that trades soul coins and other valuables, and suggests a cleric with holy divinity may be able to sanctify Phoebe's imprisoned souls. He reports [[Sir Alabaster]] knows absolute sanctification. These are leads, not confirmed methods or evidence of Zonk's own divine affiliation.
+
+Several gemstones had been affected by Distort Value, as [[Diane]] discovers; no evidence establishes that Zonk knowingly deceived the party. Other gems appear genuine.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -284,7 +288,9 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-
-- **[[Diamonds are a Girl's Best Friend]] (Session 59):** Trades magically infused gemstones and explains soul coins, gems and absolute sanctification. Several gemstones have been affected by Distort Value; whether Zonk knew is unresolved. Reports Sir Alabaster’s imprisonment. Sells Diane a genuine protective diamond.
+- **[[Diamonds are a Girl's Best Friend]] (Session 59):** Diane, Weary and Phoebe visit Zonk. He describes reddish Evocation/healing gems and protective Abjuration gems. A chained purple gem has Necromancy and Evocation and possibly Enchantment; he warns of unintended effects without a suitable anchor. He offers 100 gp each for Phoebe's fire and poison stones, with no completed trade established. Diane selects a genuine protective [[Abjuration Revival Diamond]] priced at **600 gp** and pays six ordinary non-diamond gemstones worth 100 gp each. The additional effect remains untested.
+- **Session 59, continued:** Phoebe shows him a soul gem and seeks a means of giving the imprisoned souls rest. Zonk suggests absolute sanctification by Sir Alabaster, whom he reports is a priest and personal aide to Queen Isabel in Griffin Home. He believes Alaric imprisoned Alabaster; he also describes the Queen's changed behavior, red paladins and altered landscape. Those are Zonk's reports, not independent confirmation of political allegiance, personal acquaintance, or reasons for imprisonment. [[Free the Souls in Phoebe’s Gems]] remains Active.
 
 ## Additional Details
+
+**Attitude:** Helpful reflects his concrete advice and warnings to the party, particularly Phoebe, rather than a claim of friendship or proof of honesty about every item. The exact diamond and gemstone effects remain in their respective item records; no unsupported mechanics or completed soul release.

@@ -16,6 +16,9 @@ relations:
 - person: '[[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]]'
   type: Hostile counterpart of
   certainty: DM confirmed origin (Session 29)
+- person: '[[Campaigns/Sands of Desolation/The Party/BearCrest|BearCrest]]'
+  type: Pursuer and eventual victim
+  certainty: S58 pursuit; observed killing S71
 aliases:
 - Evil Owlbear
 - EOB
@@ -57,7 +60,9 @@ tags: []
 
 ## Description
 
-A hostile counterpart of [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]]. Wiley confirms its origin in a bad Wild Magic surge and a successful deception of Jonks. Its precise nature and independence remain unknown. It reappears at an alchemist’s establishment in Griffin Home in Session 71.
+A hostile counterpart of [[Noisy Owlbear]], distinct from the original adventurer. Wiley confirms its emergence through a bad Wild Magic surge after Owlbear snorted an unidentified substance, not an established consequence of the nearby magical seeds. Its nature, independence, persistence and possible soul remain unexplained. A successful deception turned Jonks against the original; no established mind-control mechanic.
+
+It continues to appear following the original Owlbear's death in Session 36 and kills [[BearCrest]] at an alchemist's establishment in Griffin Home in Session 71. Its chest opens into a set of jaws; no species, exact transformation or permanent creation mechanism is established.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -289,14 +294,18 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Infinidungeon Explorers|Infinidungeon Explorers]] (Session 29):** Appears following a bad Wild Magic surge after Owlbear snorts an unidentified substance.
-- **[[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...|A Fucking Hydra of all Things...]] (Session 30):** Deceives Jonks into believing the original Owlbear is evil; player tentatively recalls the double fleeing, but destination is unknown.
-
-- **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** In a separate scene known to the players, tries unsuccessfully to turn Arthur and Thornwick against the party. Occurs during the separate Wastes expedition; exact location unknown. The main party did not witness this but Diane and Weary later learn of the accusations. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 11|Wastes expedition]].
-
-- **[[Telephone with Emily (Missed Session)]] (Session 71):** Reveals himself after a second spine strikes and paralyzes BearCrest; his chest opens into jaws that crush BearCrest’s head. The cause/source of the first spine, precise paralytic mechanism, alchemist’s death and motives remain unknown.
+- **[[Infinidungeon Explorers]] (Session 29):** Appears following the bad Wild Magic surge. Exact substance and any seed involvement remain unknown.
+- **[[A Fucking Hydra of all Things...]] (Session 30):** Lies to Jonks and Nocturne that the original is evil, prompting conflict. Wiley recalls a high successful Deception roll, not a confirmed magical control ability. The player tentatively recalls the double fleeing; its destination, motives and exact conclusion remain unclear.
+- **Session 36:** A separate encounter occurs during the Wastes expedition, preserved in the restricted section below; it does not establish the duplicate's exact location or wider knowledge.
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** BearCrest receives the original Owlbear's axe at Thornwick's request and traces the counterpart by scent through the Griffin Empire and Gilded Lands, suggesting the Dwarven Forge. This is BearCrest's investigation, not a direct confirmed sighting.
+- **[[Telephone with Emily (Missed Session)]] (Session 71):** Reveals itself after a second spine hits and paralyzes BearCrest at an alchemist’s establishment. Its chest opens into jaws and kills BearCrest. Source of the first spine, cause of the alchemist’s death, precise paralysis mechanism, and motives remain unestablished.
 
 ## Additional Details
 
 > [!warning]- Reconstruction provenance
 > Zach’s contemporaneous notes and November 27, 2026 player/DM clarification. Later outcomes and unobserved mechanics are not established here.
+
+> [!warning]- Separate scene — Session 36 knowledge boundary
+> [[Death of a Wanderer]] and [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 11|Wastes expedition]] record an unsuccessful attempt to turn Arthur and Thornwick against the party. The main party did not witness this; Diane and Weary later hear the accusations, not automatic disclosure of the whole scene. Exact location/timing unclear. Do not treat this as main-party attendance, proof of any other deception, or established allegiance change.
+
+**Identity and status:** The original Noisy Owlbear’s death does not establish the death of the counterpart. S71 is the last observed encounter in Griffin Home. Alive is the continued-survival presumption and Hostile reflects observed antagonism, not an inferred alignment or species.

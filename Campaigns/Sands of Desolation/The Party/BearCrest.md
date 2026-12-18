@@ -4,7 +4,8 @@ subtype: PC
 date: 04-03-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Awakened bear or bearfolk adventurer, Circle of the Moon druid and apparent barbarian; killed by Evil Noisy Owlbear.
+summary: Awakened bear or bearfolk adventurer, Circle of the Moon druid and apparent barbarian; killed by Evil Noisy
+  Owlbear.
 status: Dead
 aliases:
 - Bear
@@ -26,7 +27,10 @@ level: 16
 home: null
 location: '[[Griffin Home]]'
 affiliations: []
-relations: []
+relations:
+- person: '[[Worlds/Astodan/People/Evil Noisy Owlbear|Evil Noisy Owlbear]]'
+  type: Target of investigation; killed by counterpart
+  certainty: S58 pursuit; observed killing S71
 image: null
 party: Material Plane
 startingLevel: 16
@@ -345,4 +349,3 @@ if (mysteries.length) {
 ### Inventory
 
 **Class evidence:** A33 00:19–00:24; Rage is strong evidence of Barbarian but exact levels and subclass are unconfirmed.
-

@@ -7,7 +7,7 @@ campaigns:
 - Sands of Desolation
 status: Unknown
 statusAsOf: '[[Experimental Gloryholes]]'
-attitude: Indifferent
+attitude: Mixed
 location: '[[Hallowed Bastion]]'
 home: null
 origin: null
@@ -17,7 +17,7 @@ relations:
   type: Fellow watcher
   certainty: Observed
 aliases: []
-summary: Will-o’-wisp-like watcher at the Necropolis; Veldrin discovers its concealed teeth.
+summary: Unusual will-o’-wisp-like Necropolis watcher; guides visitors and observes their activities. Exact nature uncertain.
 portrait: null
 tags: []
 ---
@@ -55,11 +55,15 @@ tags: []
 
 ## Description
 
-A medium-sized glowing orb resembling an unusually large will-o’-wisp. Repeatedly asks the party’s identities. Glows faint blue whenever Diane heals a creature; no evidence establishes that it actually regains HP. Communicates with [[Anyone]], understands Undercommon and describes its role as watching. Has triple-digit HP (exact value unknown). Origin, creature type, allegiance and full abilities unknown.
+A medium-sized luminous orb resembling an unusually large will-o’-wisp. It repeatedly asks visitors their identities, communicates with [[Anyone]], understands Undercommon, and describes its role as watching. Both watchers possess unusually substantial life force; triple-digit HP confirmed, exact totals unknown. Their appearance resembles modified will-o’-wisps rather than ordinary grave guides, but Everyone's precise creature type and origin remain unconfirmed.
 
-Anyone reports a composite origin involving Xerac; whether every detail applies equally to Everyone is not independently established. Everyone guides the forge expedition and promises an explanation of regenerative material.
+Everyone guides the forge expedition, promises information about regenerative material, and reports that the master knows the infusion process and is present in the dungeon. Anyone’s composite-origin claim does not independently establish that Everyone was created by the same mechanism. There is no confirmed formal rank or independently established full allegiance.
 
-In S90 Veldrin touches Everyone, revealing many tiny teeth beneath its shimmering appearance to him alone. His finger is bitten; the creature’s exact nature remains unknown.
+> [!note]- Private knowledge — Diane and Grayson, S84
+> Diane’s Perception check of 34 reveals Everyone glowing faint blue when she heals others. She privately tells Grayson. It does not establish transfer of healing or a relationship to Wonder’s former luminous state.
+
+> [!note]- Private observation — Veldrin, S90
+> Touching Everyone with his little finger reveals tiny bite marks and missing flesh, **3 piercing damage** and additional damage of unconfirmed type/value. To Veldrin alone, its shimmering appearance fades to reveal numerous tiny teeth. His **Constitution save of 26** resists the poison associated with tasting the oily residue. Other companions’ perceptions and whether the injury was intentional remain unknown.
 
 > [!note]- OOC — Healing observations (Session 90)
 > Mason confirms that Wiley has been counting the HP Diane heals while Everyone observes. In Session 90 the DM explicitly asks for Diane's healing amount, corrected to **74 HP**. The table connects the question to earlier healing observations; the cumulative total, whether Everyone receives any healing, and the purpose of the tracking are not established.
@@ -294,16 +298,16 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Anyone and Everyone]] (Session 84):** Encounters the party, describes gelatinous cubes as cleaners and indicates their arrival was expected; travels beyond Organ Storage/Collection.
+- **[[Anyone and Everyone]] (Session 84):** Repeatedly asks identities, accompanies the party through pristine corridors, communicates with Anyone by relaying names and indicates the visitors were expected. Grayson recalls their names but did not witness creation or experimentation upon them. Private healing observation preserved above.
 - **[[The Scales Tip]] (Session 85):** Greets Phoebe and Veldrin beyond the bridge and indicates the stairs.
-
-- **[[Part of the Ship, Part of the Crew]]** — Leads the forge-bound group toward the pasture and explains the metal came from the forge.
-- **[[Dying for Pie]]** — Crosses the underground lake and reaches the forge; later alerts Qhira to the arena battle.
-- **[[Mother's Wrath]]** — Qhira asks for the promised explanation; discussion deferred.
-
-- **[[Krack a Lackin]] (Session 89):** Guides the forge investigation, reports the master is present, moves away during the flood and reappears at the stairs.
-- **[[Experimental Gloryholes]] (Session 90):** Veldrin discovers the teeth beneath its shimmering appearance; other observers’ perceptions are not established.
+- **[[Part of the Ship, Part of the Crew]] (Session 86):** Guides the forge-bound party to the pasture and explains the containment metal came from the forge, without identifying its maker.
+- **[[Dying for Pie]] (Session 87):** Crosses the underground lake, guides Qhira and alerts her that her companions are fighting for their lives; offers her the choice of continuing or returning. Promises explanation of regenerative material.
+- **[[Mother's Wrath]] (Session 88):** Present during Leshy’s rescue.
+- **[[Krack a Lackin]] (Session 89):** Both watchers discuss the return of the dead. Grayson identifies them as resembling modified wisps; Everyone reports the master knows the infusion process and is present in the dungeon. That is attributed testimony, not a direct Xerac sighting. Moves away in flooding, then reappears at Level 4 stairs.
+- **[[Experimental Gloryholes]] (Session 90):** Accompanies the party into Level 4. Veldrin's private discovery is preserved above.
 
 ## Additional Details
 
 *Source: A45–49, approved journals and player review; [[Batch 25 - Reconstruction Record]].*
+
+**Status and attitude:** Unknown reflects genuine uncertainty regarding living/undead/other classification, not uncertainty about whether Everyone is active. Anyone’s greater-undead identification cannot automatically be extended to Everyone. Mixed reflects assistance alongside Veldrin’s injury, without establishing malicious intent or a particular illusion effect. The master’s reported presence does not change Xerac’s direct encounter checkpoint. [[The Watchers and the Four Tombs]] remains Partially Answered.

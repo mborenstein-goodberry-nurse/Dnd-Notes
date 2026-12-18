@@ -4,19 +4,19 @@ subtype: NPC
 date: 11-27-2026
 world: Astodan
 campaigns:
-  - Sands of Desolation
+- Sands of Desolation
 status: Alive
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/The Mausoleum’s Final Test|The Mausoleum’s Final Test]]"
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Mausoleum’s Final Test|The Mausoleum’s Final Test]]'
 attitude: Mixed
-location: "[[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]"
-home:
-origin:
+location: '[[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]'
+home: null
+origin: null
 affiliations: []
 relations: []
 aliases:
-  - Curator
+- Curator
 summary: Mechanical guide of the Infinite Mausoleum who tested the party through apparent corruption.
-portrait:
+portrait: null
 tags: []
 ---
 # The Curator
@@ -53,7 +53,7 @@ tags: []
 
 ## Description
 
-A mechanical figure encountered inside the [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]. He guides the party through the rooms and explains the core objective. His apparent corruption was staged as part of the test, as established in Session 33. The wider network behavior remains unexplained.
+A mechanical figure who guides the party through the [[Infinite Mausoleum]], explains progress through its rooms and assigns the core objective. He staged his apparent corruption as part of a test designed to train heroes capable of confronting an undisclosed enemy. Neither his form nor his network establishes that he is a Modron or affiliated with Mirage's former associates. The scope and purpose of the wider network remain unclear.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -285,12 +285,13 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/We Be Fishing|We Be Fishing]] (Session 31):** Already known from an earlier first-room encounter; waits on an island reached after the ocean voyage. Exact introduction session unknown.
-- **[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]] (Session 32):** Instructs the party to secure and free the core. Mirage reduces apparent hardware corruption with Mending; he reboots and senses only himself on the network.
-
-- **[[Campaigns/Sands of Desolation/Session Journal/The Mausoleum’s Final Test|The Mausoleum’s Final Test]] (Session 33):** The party learns the apparent corruption originated with the Curator as a test; defeats a monster rather than the Curator, frees the core and receives anti-aberration items. The unidentified enemy and wider network remain unexplained.
+- **[[We Be Fishing]] (Session 31):** The party had encountered the Curator earlier in the first room (exact introduction unknown). He waits on an island the group reaches following its improvised ocean voyage.
+- **[[A Rest Before Battle]] (Session 32):** Explains that completing rooms shortens the distance to the core; directs the group to [[Secure and Free the Core]]. Noisy Owlbear suspects corruption and an association with “the Greater Good”; exact meaning unknown. Mirage casts Mending on his apparent hardware corruption. He reboots and reports sensing only himself on the network. No confirmed wider network identity or loss.
+- **[[The Mausoleum’s Final Test]] (Session 33):** The party defeats a monster, not the Curator, frees the core and passes the test. His apparent corruption was staged rather than genuine. They receive items intended to help defeat aberrations; exact items and recipients unrecorded.
 
 ## Additional Details
 
 > [!warning]- Reconstruction provenance
 > Zach’s contemporaneous notes and November 27, 2026 player/DM clarification. Later outcomes and unobserved mechanics are not established here.
+
+**Attitude:** Mixed reflects his guidance, deliberate deception and testing, not a verified malicious intent. [[The Curator’s Corruption]] is Resolved; the undisclosed enemy, “Greater Good” phrase, and wider network are separate unanswered questions, not evidence of a faction or cause of genuine corruption. No permanent personal relationship with Mirage is inferred from Mending alone.

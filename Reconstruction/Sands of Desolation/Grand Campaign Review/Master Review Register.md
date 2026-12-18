@@ -153,3 +153,10 @@ Passed all five review passes (48 approved decisions, including 6 final consiste
 - Updated [[Review Standards and Scope]]: presume established characters alive in absence of meaningful contrary evidence; reconsider other prior NPC status assignments in Pass 9. Individual deity/patron mechanics are not automatically equivalent.
 - [[Stage 3 - Pass 4 Review]] and [[Stage 3 - Pass 4 Import Manifest]] document decisions and exact patch scope. [[Character Continuity Register]] carries CC077–090 and updated earlier dispositions.
 - Await owner Live Review; then Pass 5 minor/local/incidental NPCs. No new Production gameplay, quest/mystery state changes, source edits or schema changes.
+
+## Stage 3 — People and Character Continuity, Pass 5
+
+- Owner approved Pass 4 Live Review. All four internal Pass 5 reviews (5A–5D) approved, including discussion confirming incidental Necropolis creatures remain in existing session/location/profile records and the Halloween one-shot is explicitly excluded from all substantive Grand Review stages.
+- Ten existing NPC profiles reviewed; Luz and Quintex historical references verified unchanged; zero new People profiles. BearCrest receives a targeted reciprocal relation only. No content changes to the Halloween one-shot or any journal/source/asset; no quest or mystery state changes.
+- [[Review Standards and Scope]] updated to exclude Session 49.5, retain original records, avoid any broader-canon integration and keep the main session count unchanged. [[Character Continuity Register]] carries CC091–100 and selected prior dispositions.
+- See [[Stage 3 - Pass 5 Review]] and [[Stage 3 - Pass 5 Import Manifest]]. Owner Live Review awaits, then Pass 6 historical party members; Pass 7 shared body and Pass 8 active party remain separate.

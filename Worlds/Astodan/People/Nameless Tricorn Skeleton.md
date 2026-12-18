@@ -58,7 +58,7 @@ tags: []
 
 ## Description
 
-Nameless skeletal figure encountered outside the western gate. Offers conditional passage but threatens retaliation if the party harms the undead. Offers a meeting with Xerac on terms Veldrin does not accept.
+An unnamed skeletal envoy encountered outside the [[Western Border Gate]]. It claims to live only to serve, professes devotion to [[Skeletor]] while rejecting other gods, names [[Xerac]] as its master and speaks of rebirth beyond the skeletal body. It offers temporary conditional passage through the lands but threatens retaliation if the party harms the undead. Veldrin requests a meeting with Xerac; the skeleton offers one only if they surrender their flesh and join the undead. Veldrin declines. These are its professed beliefs and terms, not proof of a binding agreement, general divine hierarchy, or formal rank.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -290,6 +290,9 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[All's Well That Ends Well]] (Session 80):** Parleys with Veldrin and gives him the [[Unidentified Magical Tricorn Hat]]. The relationship between Skeletor and Xerac themselves remains unexplained.
+- **[[All's Well That Ends Well]] (Session 80):** Parleys with Veldrin; the latter compliments its hat and receives the [[Unidentified Magical Tricorn Hat]]. Arcana 14 confirms magic only. The skeleton departs into the dunes; exact later whereabouts unknown.
+- **[[Penny in the Air...]] (Session 81):** Triple B (later identified as Grayson) casts Identify on the hat. The detailed result is privately communicated; its publicly reported harmful mental effect, evil nature and lack of fire resistance are recorded in the item note. Veldrin keeps it and explains he sought to draw Xerac out, not accept the envoy's terms. No new sighting of the skeleton or proven malicious intention follows.
 
 ## Additional Details
+
+**Attitude and allegiance:** Mixed reflects conditional cooperation, gift and threat. The gift’s reported harmful effect does not independently establish a deliberate curse. Existing reciprocal links with Xerac and Skeletor preserve self-reported service and devotion without proving a formal command hierarchy.
