@@ -11,6 +11,7 @@ subclass: null
 level: 13
 startingLevel: 13
 status: Presumed Dead
+attitude: Friendly
 statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]]'
 home: null
 location: Route from Infinite Mausoleum toward Sirvana (exact site unknown)

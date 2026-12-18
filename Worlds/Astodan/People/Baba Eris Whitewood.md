@@ -5,7 +5,7 @@ date: 04-30-2026
 world: Astodan
 status: Dead
 attitude: Hostile
-alignment: Lawful Evil
+alignment: Unknown
 aliases:
 - Baba
 tags: []
@@ -309,3 +309,6 @@ The matching duergar banner and hag-associated token are leads, not proof of com
 
 > [!warning]- ✧ Out-of-Character / Reconstruction Provenance (Batch 3)
 > The pre-migration note labeled Baba `Dead`, reflecting information not chronologically established by Session 9. The earlier historical checkpoint appropriately withheld Dead; S10 and S11 now corroborate the current frontmatter. Her hostility is specifically toward Thornwick; broader political responsibility for the raids is unconfirmed.
+
+> [!note]- Legacy alignment (OOC)
+> Prior recorded alignment: **Lawful Evil**. Independent confirmation was not located in the in-scope evidence review; current alignment metadata is Unknown. The prior value is retained here for provenance, not established canon.

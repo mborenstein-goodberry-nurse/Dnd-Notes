@@ -298,7 +298,7 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Session 0]]:** Diane’s upbringing in [[Sun Home]] and devotion to Apollo form part of her character background.
+- **[[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]:** Diane’s upbringing in [[Sun Home]] and devotion to Apollo form part of her character background.
 
 > [!note]- Private evidence — Diane, Session 6
 > In [[A Second Session has Hit the Towers]], Diane prays after a nightmare and feels reassured.

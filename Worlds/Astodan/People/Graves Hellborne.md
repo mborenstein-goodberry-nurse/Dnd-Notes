@@ -7,7 +7,7 @@ status: Alive
 summary: Pirate King of New Phyrexia; reportedly raised Damien, forcibly extracted Arthur (believed dead in Session 46), and
   departed with the twin-headed dragon.
 attitude: Hostile
-alignment: Unaligned
+alignment: Unknown
 aliases:
 - Pirate King
 tags: []
@@ -383,3 +383,6 @@ Spore remains documented here, not as a separate creature profile. Damascus rema
 
 > [!note]- Soren’s paternal identification (restricted)
 > In S50 Soren privately describes his father’s attack and seeks the Pirate King’s death. In the S86.5 visions Graves behaves paternally; neither account proves biological parentage or identifies which son Graves demanded in S46. Public S66 evidence establishes the brothers’ declared opposition to Graves. Preserve separate wife profiles and the existing restricted account.
+
+> [!note]- Legacy alignment (OOC)
+> Prior recorded alignment: **Unaligned**. Independent confirmation was not located in the in-scope evidence review; current alignment metadata is Unknown. The prior value is retained here for provenance, not established canon.

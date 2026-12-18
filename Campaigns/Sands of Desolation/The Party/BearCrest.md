@@ -13,7 +13,7 @@ aliases:
 - Bear Crest
 tags: []
 attitude: Friendly
-alignment: Lawful Good
+alignment: Unknown
 statusAsOf: '[[Telephone with Emily (Missed Session)]]'
 player: Zach
 race: Unknown
@@ -343,3 +343,6 @@ if (mysteries.length) {
 **Class evidence:** A33 00:19–00:24; Rage is strong evidence of Barbarian but exact levels and subclass are unconfirmed.
 
 **Death boundary:** Confirmed Dead in Griffin Home (S71). The first spine, alchemist’s death and second spine/paralysis are not independently attributed to a specific cause simply because the counterpart was present at the final encounter. Remains and companion response unknown.
+
+> [!note]- Legacy alignment (OOC)
+> Prior recorded alignment: **Lawful Good**. Independent confirmation was not located in the in-scope evidence review; current alignment metadata is Unknown. The prior value is retained here for provenance, not established canon.

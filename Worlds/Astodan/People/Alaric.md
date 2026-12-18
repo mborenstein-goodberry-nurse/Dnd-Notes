@@ -5,7 +5,7 @@ world: Astodan
 status: Alive
 summary: Red Bishop and Grand Arbiter who served Biara, questioned his faith and assisted in Queen Isabel’s rescue.
 attitude: Mixed
-alignment: Unaligned
+alignment: Unknown
 aliases:
 - Alaric the Red Bishop
 tags:
@@ -325,3 +325,6 @@ if (mysteries.length) {
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
 >
 > Wiley confirms the spelling Alaric and that the Red Bishop was **not** the person associated with the rumors in Session 52. At that time he followed the Red Queen, regarded the rumors as heresy, and was turning the queen into a religious figurehead. The party’s knowledge of this role at the [[Lore Galore|Session 52]] checkpoint is not established. [[2026-12-08 Batch 15 Supplemental Clarifications|December 8 supplemental clarifications]].
+
+> [!note]- Legacy alignment (OOC)
+> Prior recorded alignment: **Unaligned**. Independent confirmation was not located in the in-scope evidence review; current alignment metadata is Unknown. The prior value is retained here for provenance, not established canon.

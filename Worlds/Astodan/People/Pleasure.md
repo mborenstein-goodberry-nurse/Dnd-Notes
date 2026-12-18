@@ -6,7 +6,7 @@ world: Astodan
 status: Alive
 attitude: Hostile
 summary: Influential rose-masked figure from the Gilded Lands; reported leader of the Guild of Legends, hostile toward the party.
-alignment: Unaligned
+alignment: Unknown
 aliases:
 - Rose
 - Rose Lady
@@ -324,3 +324,6 @@ The original world overview (p. 42) describes Pleasure as leader of Hydra’s He
 
 > [!warning]- Private supplemental evidence — Diane
 > Emily’s Discord response dated October 5, 2025 records Diane’s **Insight check of 20** regarding Rose’s remarks about sins and helping her friends. Diane believed Rose referred to losing her companions to slavery under Ingrail, but sensed an undertone that made her question whether Rose was digging into something deeper. This is Diane’s private impression, not proof Rose knew her earlier history. The source date is not necessarily the original encounter date.
+
+> [!note]- Legacy alignment (OOC)
+> Prior recorded alignment: **Unaligned**. Independent confirmation was not located in the in-scope evidence review; current alignment metadata is Unknown. The prior value is retained here for provenance, not established canon.

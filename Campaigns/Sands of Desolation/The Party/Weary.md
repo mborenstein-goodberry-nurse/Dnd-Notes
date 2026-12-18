@@ -56,6 +56,9 @@ relations:
 - person: '[[Worlds/Astodan/People/Dusk|Dusk]]'
   type: Horse companion; primary caretaker
   certainty: Confirmed; left safely at Western Border Gate S81
+- person: '[[Worlds/Astodan/People/Collin Moore|Collin Moore]]'
+  type: Adversary who deliberately lured him into the corrupted keep
+  certainty: Observed S60/62; wider motives and employer not established
 aliases:
 - Weary Quest
 - Weary Consistently Chaotic Oddball Quest

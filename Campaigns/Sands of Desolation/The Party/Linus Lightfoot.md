@@ -11,6 +11,7 @@ subclass: null
 level: 13
 startingLevel: 12
 status: Player Departed
+attitude: Friendly
 statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]]'
 home: null
 location: '[[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]'

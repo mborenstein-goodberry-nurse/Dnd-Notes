@@ -6,7 +6,7 @@ world: Astodan
 status: Undead
 attitude: Mixed
 summary: Ancient lich associated with the Necropolis, Falatir’s soul-service bargain and Grayson’s former pact; oversees undead experiments according to Grayson.
-alignment: Unaligned
+alignment: Unknown
 aliases: []
 tags: []
 campaigns:
@@ -342,3 +342,6 @@ The original lich has not been personally encountered again after Session 4 with
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
+
+> [!note]- Legacy alignment (OOC)
+> Prior recorded alignment: **Unaligned**. Independent confirmation was not located in the in-scope evidence review; current alignment metadata is Unknown. The prior value is retained here for provenance, not established canon.

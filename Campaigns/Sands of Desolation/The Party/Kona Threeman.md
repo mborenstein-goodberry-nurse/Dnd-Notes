@@ -10,7 +10,7 @@ status: Dead
 aliases: []
 tags: []
 attitude: Unknown
-alignment: Unaligned
+alignment: Unknown
 statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]]'
 player: Zach
 race: '[[The Wanderer''s Guide to the Multiverse/Races/Kobold|Kobold]]'
@@ -357,3 +357,6 @@ if (mysteries.length) {
 > Zach and the player confirm College of Glamour Bard / Order Domain Cleric. Class levels remain unknown; final working level 14 is inferred from the approved Batch 14 shared progression. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]].
 
 **Death boundary:** Helm (S47) is his last location as a living character. No evidence Janus personally ordered the paladin’s killing. KJ/JK designates his reanimated remains, not a new PC, separate NPC or alias of living Kona; complete consumption in S50 did not change Kona’s established death.
+
+> [!note]- Legacy alignment (OOC)
+> Prior recorded alignment: **Unaligned**. Independent confirmation was not located in the in-scope evidence review; current alignment metadata is Unknown. The prior value is retained here for provenance, not established canon.

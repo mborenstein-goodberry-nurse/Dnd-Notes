@@ -11,7 +11,7 @@ aliases:
 - Jiminey Frickit
 tags: []
 attitude: Unhelpful
-alignment: Chaotic Neutral
+alignment: Unknown
 statusAsOf: '[[What Goes Up, Must Come Down]]'
 player: Daniel
 race: Thri-Keen
@@ -353,3 +353,6 @@ if (mysteries.length) {
 > Emily identifies the ice devil who expresses dislike of Soren in Hell as Jimminey (canonical S86.5, The Unforgetting, restricted account). The form is consistent with his earlier transformation. Whether Soren recognizes him is unknown. Last privately observed location: Hell; Retired status and party-facing location/statusAsOf unchanged.
 
 **Identity and contract:** Retired is the involuntary end of his PC career, not confirmed death. Thri-Keen/Lore Bard metadata describes his original playable form, not the transformed Ice Devil. Biara’s defeat does not establish release or reversal. S62 ghost possession does not prove voluntary killing or that Collin personally commanded the ghost. Last publicly known location remains unknown after banishment; the later private Hell encounter does not establish common knowledge or freedom from the contract.
+
+> [!note]- Legacy alignment (OOC)
+> Prior recorded alignment: **Chaotic Neutral**. Independent confirmation was not located in the in-scope evidence review; current alignment metadata is Unknown. The prior value is retained here for provenance, not established canon.

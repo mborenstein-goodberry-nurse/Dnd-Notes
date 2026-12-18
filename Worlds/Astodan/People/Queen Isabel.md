@@ -5,7 +5,7 @@ world: Astodan
 status: Alive
 summary: Restored monarch of the Griffin Empire, freed from Biara’s imprisonment; promises imperial support.
 attitude: Helpful
-alignment: Unaligned
+alignment: Unknown
 aliases:
 - Isabel
 - Isabel Griffin
@@ -329,3 +329,6 @@ if (mysteries.length) {
 > [[We Invent Consent|Session 42]] recognition concerns the party member [[Isabelle]], former queen of the united Kingdom of Sirvana. This note tracks Queen Isabel of the [[Griffin Empire]]; do not merge identities or change this NPC’s status based on the tavern scene.
 
 **Lineage:** [[Isabel’s Family Tree]] is found in the prison and given to Diane. Wiley subsequently confirms that Isabel is [[Godric Griffith]]’s great-great-granddaughter. The intermediate generations and the identity or membership of the grandmother mentioned in the garbled passage remain unresolved.
+
+> [!note]- Legacy alignment (OOC)
+> Prior recorded alignment: **Unaligned**. Independent confirmation was not located in the in-scope evidence review; current alignment metadata is Unknown. The prior value is retained here for provenance, not established canon.

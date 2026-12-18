@@ -5,7 +5,7 @@ date: 12-07-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Unknown
+status: Alive
 statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]]'
 attitude: Unknown
 location: null
@@ -290,7 +290,7 @@ if (mysteries.length) {
 
 ## Additional Details
 
-Session 49 establishes a reported habitat, not a witnessed location. No direct encounter through the Session 90 historical cutoff; retain Unknown status and Unknown attitude.
+Session 49 establishes a reported habitat, not a witnessed location. No direct encounter through the Session 90 historical cutoff. Alive is a continued-survival presumption based on the reported living dragon and lack of contrary evidence, not a confirmed sighting. Attitude remains Unknown.
 
 *Exact location, disposition and nature remain unverified; no map marker or parent location inferred.*
 

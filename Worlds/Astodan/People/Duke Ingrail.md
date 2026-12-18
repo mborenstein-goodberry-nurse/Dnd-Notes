@@ -6,7 +6,7 @@ world: Astodan
 status: Dead
 attitude: Hostile
 summary: Slaveholding duke and merchant who betrayed the company and forced them into the Blood Games; killed by Session 4.
-alignment: Unaligned
+alignment: Unknown
 aliases:
 - Duke
 tags: []
@@ -315,3 +315,6 @@ if (mysteries.length) {
 
 > [!warning]- Restricted character knowledge / retrospective evidence
 > Arthur privately disclosed the shared body’s guard disguise Billy to Thornwick, corroborated by Mason’s recollection. Mason now confirms the killer was Billy; Damien is suspected to have controlled the body at the time but is not confirmed. Billy was a disguise, not a separate person. See [[Shared Body]] and [[Who Is Billy]]; do not backdate party-wide knowledge.
+
+> [!note]- Legacy alignment (OOC)
+> Prior recorded alignment: **Unaligned**. Independent confirmation was not located in the in-scope evidence review; current alignment metadata is Unknown. The prior value is retained here for provenance, not established canon.

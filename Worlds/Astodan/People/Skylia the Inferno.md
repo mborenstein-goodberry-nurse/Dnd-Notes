@@ -5,7 +5,7 @@ date: 11-19-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Unknown
+status: Alive
 statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]]'
 attitude: Unknown
 location: null
@@ -295,7 +295,7 @@ if (mysteries.length) {
 ## Additional Details
 
 > [!warning]- Retrospective evidence boundary
-> Historical details were relayed by the DM / knowledge-check dialogue, not observed by the party. Do not assign a current location, assume present survival, or equate Cinderfang’s displacement with rule over every red dragon.
+> Historical details were relayed by the DM / knowledge-check dialogue, not observed by the party. Alive is a continued-survival presumption under the owner-approved status standard, not a confirmed present sighting. Do not assign a current location or equate Cinderfang’s displacement with rule over every red dragon.
 
 
 > [!warning]- ✧ Out-of-Character Knowledge

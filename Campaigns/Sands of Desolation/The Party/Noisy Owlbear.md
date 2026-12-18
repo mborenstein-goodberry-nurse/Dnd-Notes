@@ -15,6 +15,7 @@ subclass:
 level: 13
 startingLevel: 12
 status: Dead
+attitude: Helpful
 statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]]'
 home: null
 location: '[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]'

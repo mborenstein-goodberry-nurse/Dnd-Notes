@@ -11,6 +11,7 @@ subclass: '[[The Wanderer''s Guide to the Multiverse/Classes/Rogue/Thief|Thief]]
 level: 13
 startingLevel: 13
 status: Presumed Dead
+attitude: Helpful
 statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]]'
 home: null
 location: Route from Infinite Mausoleum toward Sirvana (exact site unknown)
@@ -319,3 +320,6 @@ if (mysteries.length) {
 > Confirmed PC played by Emily while temporarily stepping away from Arthur/Damien/Soren; **not** a replacement due to Arthur's death or retirement. Soul-binding is described in the recording but the underlying magical mechanics are unknown. First observed in [[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]].
 > Emily’s November 27, 2026 clarification: Mirage was not a Modron, but worked for them. The circumstances of separation and possible pursuit remain mysteries to the party; do not backdate this player-only fact.
 > Emily confirmed Mirage is an Autognome (November 30, 2026). Wiley previously described her class as “you think a rogue”; Emily subsequently confirmed Rogue (Thief) on December 7, 2026. The earlier tentative identification is superseded by her player’s confirmation. These retrospective clarifications do not establish when the party learned her race or class.
+
+> [!note]- Alignment clarification (OOC)
+> Wiley explicitly confirmed the S30 Balance card changed Mirage from Lawful Neutral to Chaotic Neutral. See [[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...|A Fucking Hydra of all Things...]] and the Batch 10 reconstruction record. Retain Chaotic Neutral; no later change established.

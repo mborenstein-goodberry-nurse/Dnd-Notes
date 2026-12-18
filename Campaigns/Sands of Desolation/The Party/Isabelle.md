@@ -15,6 +15,7 @@ subclass:
 level: 16
 startingLevel: 11
 status: Retired
+attitude: Helpful
 statusAsOf: '[[Old Friends, New Allies|Old Friends, New Allies]]'
 home: null
 location: '[[Sirvanna|Sirvana]]'

@@ -5,7 +5,7 @@ date: 12-13-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Unknown
+status: Alive
 statusAsOf: '[[Quicky Licky Thornwicky]]'
 attitude: Helpful
 location: '[[Shadowfell (Astodan)]]'
@@ -293,3 +293,5 @@ if (mysteries.length) {
 - **Session 78:** Frell and Slick cooperate with the northern-spire assault and promise information about a secret city entrance. The spire condition is met, but disclosure of the route and Slick’s subsequent activities are not established.
 
 ## Additional Details
+
+**Status qualification:** Alive denotes presumed continued functioning of the shield guardian after its last observed activity in S78, not biological life or a confirmed later sighting.

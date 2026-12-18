@@ -7,6 +7,7 @@ world: Astodan
 summary: Tabaxi Way of Shadow monk; died and returned as a barbarian, then transformed into smoke and the axe. Player
   Departed; not confirmed dead at departure.
 status: Player Departed
+attitude: Helpful
 aliases:
 - Wisabi Meowbi
 tags: []

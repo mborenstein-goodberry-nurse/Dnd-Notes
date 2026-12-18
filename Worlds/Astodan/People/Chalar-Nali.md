@@ -5,7 +5,7 @@ world: Astodan
 status: Alive
 summary: Shadar-Kai leader of Ember’s Rest and member of the Raven Queen’s personal guard.
 attitude: Helpful
-alignment: Lawful Good
+alignment: Unknown
 aliases:
 - Char
 tags: []
@@ -303,3 +303,6 @@ if (mysteries.length) {
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
+
+> [!note]- Legacy alignment (OOC)
+> Prior recorded alignment: **Lawful Good**. Independent confirmation was not located in the in-scope evidence review; current alignment metadata is Unknown. The prior value is retained here for provenance, not established canon.

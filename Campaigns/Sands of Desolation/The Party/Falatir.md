@@ -11,7 +11,7 @@ aliases:
 - Fal
 tags: []
 attitude: Mixed
-alignment: Neutral Evil
+alignment: Unknown
 statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Falatir''s Sacrifice|Falatir''s Sacrifice]]'
 player: Ben
 race: null
@@ -362,4 +362,4 @@ Ben confirms his multiclass composition, totaling **13 levels**. The historical 
 > [[2026-12-10 Batch 21 Supplemental Clarifications]]: Ben supplied the preferred full-body reference; no race inferred. The crown is reference artwork, not confirmed equipment.
 
 > [!note]- Historical relationship and alignment boundaries (OOC)
-> The Fox’s private S6 acquaintance/sponsor-like involvement is not confirmed warlock patronage, nor does Xerac’s signed contract establish warlock patronage. His conflict with Thornwick in S9 strained trust, not proof of permanent enmity. Neutral Evil is the legacy recorded alignment; independent confirmation was not located. Mixed attitude retained. His historical level 11 and Ben’s later reported level-13 class split remain separately recorded for Stage 5.
+> The Fox’s private S6 acquaintance/sponsor-like involvement is not confirmed warlock patronage, nor does Xerac’s signed contract establish warlock patronage. His conflict with Thornwick in S9 strained trust, not proof of permanent enmity. Neutral Evil is the legacy recorded alignment; independent confirmation was not located, so the alignment field is Unknown. Mixed attitude retained. His historical level 11 and Ben’s later reported level-13 class split remain separately recorded for Stage 5.

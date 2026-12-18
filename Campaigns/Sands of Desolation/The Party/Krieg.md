@@ -9,7 +9,7 @@ status: Player Departed
 aliases: []
 tags: []
 attitude: Unknown
-alignment: Unaligned
+alignment: Unknown
 statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Isabelle 2, Electric Boogaloo|Isabelle 2, Electric Boogaloo]]'
 player: Alex
 race: '[[Tiefling]]'
@@ -319,3 +319,6 @@ if (mysteries.length) {
 ### Unique Abilities
 
 ### Inventory
+
+> [!note]- Legacy alignment (OOC)
+> Prior recorded alignment: **Unaligned**. Independent confirmation was not located in the in-scope evidence review; current alignment metadata is Unknown. The prior value is retained here for provenance, not established canon.

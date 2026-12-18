@@ -5,7 +5,7 @@ world: Astodan
 status: Alive
 summary: Supernatural speaking fox associated with cursed coins, bargains and soul manipulation; reported ruler of the Shadowfell.
 attitude: Hostile
-alignment: Unaligned
+alignment: Unknown
 aliases: []
 tags: []
 campaigns:
@@ -361,3 +361,6 @@ Session 75 remains the last confirmed direct appearance, in the Shadowfell fores
 
 > [!warning]- Restricted character knowledge / retrospective evidence
 > **Falatir:** The Session 6 private encounter supports an established acquaintance and sponsor-like connection, not confirmed warlock patronage or exact bargain. **Waffles:** Owner confirms the Fox is his Hexblade warlock patron, source of his curse and transformation and the binding to his will. Preserve the earlier-campaign recollection, deliberate misleading denial in S66, and exact oath wordings already recorded above. The limits of direct magical compulsion are unknown; Waffles’s character-specific knowledge is not party-wide.
+
+> [!note]- Legacy alignment (OOC)
+> Prior recorded alignment: **Unaligned**. Independent confirmation was not located in the in-scope evidence review; current alignment metadata is Unknown. The prior value is retained here for provenance, not established canon.

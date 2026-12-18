@@ -5,7 +5,7 @@ date: 12-13-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Unknown
+status: Alive
 statusAsOf: '[[Quicky Licky Thornwicky]]'
 attitude: Helpful
 location: '[[Shadowfell (Astodan)]]'
@@ -297,3 +297,5 @@ if (mysteries.length) {
 - **Session 78 outcome:** Destruction of the northern spire meets the condition for the promised secret city entrance. No disclosure of the route, subsequent sighting, or explanation of his precise form is established.
 
 ## Additional Details
+
+**Status qualification:** Alive is presumed from his last observed activity in S78 and absence of contrary evidence; present whereabouts and condition have not been independently established.

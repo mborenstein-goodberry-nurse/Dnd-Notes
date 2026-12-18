@@ -5,7 +5,7 @@ date: 04-30-2026
 world: Astodan
 status: Dead
 attitude: Hostile
-alignment: Lawful Evil
+alignment: Unknown
 aliases:
 - Gideon the Judge
 tags: []
@@ -321,3 +321,6 @@ Narci’s explanation answers the central alliance mystery; the origins of guard
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
+
+> [!note]- Legacy alignment (OOC)
+> Prior recorded alignment: **Lawful Evil**. Independent confirmation was not located in the in-scope evidence review; current alignment metadata is Unknown. The prior value is retained here for provenance, not established canon.

@@ -43,6 +43,9 @@ relations:
 - person: '[[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]]'
   type: Companion and rescuer; committed to help find Johnwick
   certainty: S43 rescue and S66 commitment
+- person: '[[Worlds/Astodan/People/Thrax|Thrax]]'
+  type: Adversarial contact who discussed his axe and missing son
+  certainty: S38; claim of knowledge not independently verified
 image: '[[z_Assets/Sands of Desolation/Thornwick.jpg]]'
 party: Shadowfell
 ---
