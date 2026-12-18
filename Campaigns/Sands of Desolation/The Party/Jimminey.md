@@ -80,17 +80,11 @@ His former Thri-Keen form is the recorded playable ancestry. After Absolute Damn
 
 ## Background & History
 
-
-
-His brother shot down his ship while Jimminey was trying to return him to their parents. At the Bloomsburrow tavern he says he has been stranded for two years, is seven years old and does not sleep. The age/brother account in Session 57 conflicts with this; chronology remains unresolved.
+A telepathic, four-armed musician stranded on Astodan. In S57 he says the Raven Queen took his brother when he was eleven; in S58 he claims to be seven, says his brother shot down his ship while he was attempting to return him to their parents, and says he has been stranded for two years and does not sleep. Preserve both as his testimony; chronology, age and the brother’s fate remain unresolved.
 
 ## Personality & Motivations
 
-
-
-Communicates and performs music telepathically.
-
-He volunteers to sign a contract in place of his companions, believing he is making a heroic sacrifice. He becomes suspicious of the Red Queen’s refusal to let his companions depart and tests her apparent armor.
+Communicates and performs music telepathically. His recorded goal of returning his brother to their parents and later willingness to spare his fellow adventurers from the infernal contract suggest concern for others, alongside reckless choices. His killing of Weary occurred during ghost possession; he apologized after its end, uncertain of what he did. He tested the Red Queen’s apparent armor when she refused the party leave. Cooperation with Biara after Absolute Damnation occurred under the contract’s influence, not evidence of informed voluntary allegiance.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -338,11 +332,11 @@ if (mysteries.length) {
 
 - **[[Collin Fucks Me In-Game]] (Session 62):** Possessed by a ghost, attacks allies and kills petrified Weary with Shatter. Possession ends; he apologizes after the resurrection. Uses Cutting Words, supporting College of Lore.
 
-- **[[Hit the Ground Running]] (Session 68):** Uses [[Suggestion]] on Vandur Hillcrest; signs [[Biara]]’s contract of servitude without understanding its true text. Casts [[Heat Metal]], revealing her disguise. The recorded contract sells his soul and threatens penance if broken; precise wording, enforcement and release remain unresolved.
+- **[[Hit the Ground Running]] (Session 68):** Uses [[Suggestion]] on Vandur Hillcrest (magically compelled cooperation, not voluntary personal allegiance); signs [[Biara]]’s contract of servitude without understanding its true text. Casts [[Heat Metal]], revealing her disguise. The recorded contract sells his soul and threatens penance if broken; precise wording, enforcement and release remain unresolved.
 
 - **[[Corrupted Castle Calamity]] (Session 69):** Progressively petrifies under Absolute Damnation. If he dies during the process, his soul would become a merregon in the Blood War; surviving leads to a different infernal form.
 
-- **[[What Goes Up, Must Come Down]] (Session 70):** Accepts the transformation, emerges from his exoskeleton as an Ice Devil and protects [[Biara]]. After her defeat he is banished from the Material Plane. His destination and possible reversal remain unknown. His PC career ends; [[Veldrin]] takes his discarded exoskeleton head and banjo.
+- **[[What Goes Up, Must Come Down]] (Session 70):** Accepts the transformation, emerges from his exoskeleton as an Ice Devil and protects [[Biara]] under the contract’s influence. After her defeat he is banished from the Material Plane. His destination and possible reversal remain unknown. His PC career ends; [[Veldrin]] takes his discarded exoskeleton head and banjo.
 
 ## Additional Details
 
@@ -356,4 +350,6 @@ if (mysteries.length) {
 **Retirement:** Involuntary end to the character’s adventuring career, not a confirmed death. The location of his other belongings and the infernal contract’s continuing enforceability remain unknown. Player decision: Retired.
 
 > [!warning]- Private appearance — [[The Unforgetting]]
-> Mason identifies the ice devil who expresses dislike of Soren in Hell as Jimminey. The form is consistent with his earlier transformation. Whether Soren recognizes him is unknown. Last privately observed location: Hell; Retired status and party-facing location/statusAsOf unchanged.
+> Emily identifies the ice devil who expresses dislike of Soren in Hell as Jimminey (canonical S86.5, The Unforgetting, restricted account). The form is consistent with his earlier transformation. Whether Soren recognizes him is unknown. Last privately observed location: Hell; Retired status and party-facing location/statusAsOf unchanged.
+
+**Identity and contract:** Retired is the involuntary end of his PC career, not confirmed death. Thri-Keen/Lore Bard metadata describes his original playable form, not the transformed Ice Devil. Biara’s defeat does not establish release or reversal. S62 ghost possession does not prove voluntary killing or that Collin personally commanded the ghost. Last publicly known location remains unknown after banishment; the later private Hell encounter does not establish common knowledge or freedom from the contract.

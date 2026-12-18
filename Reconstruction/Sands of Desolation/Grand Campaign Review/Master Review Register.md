@@ -160,3 +160,10 @@ Passed all five review passes (48 approved decisions, including 6 final consiste
 - Ten existing NPC profiles reviewed; Luz and Quintex historical references verified unchanged; zero new People profiles. BearCrest receives a targeted reciprocal relation only. No content changes to the Halloween one-shot or any journal/source/asset; no quest or mystery state changes.
 - [[Review Standards and Scope]] updated to exclude Session 49.5, retain original records, avoid any broader-canon integration and keep the main session count unchanged. [[Character Continuity Register]] carries CC091–100 and selected prior dispositions.
 - See [[Stage 3 - Pass 5 Review]] and [[Stage 3 - Pass 5 Import Manifest]]. Owner Live Review awaits, then Pass 6 historical party members; Pass 7 shared body and Pass 8 active party remain separate.
+
+## Stage 3 — People and Character Continuity, Pass 6
+
+- Owner approved Pass 5 Live Review and all six historical party subpasses 6A–6F, including revised Owlbear incarnation distinction and KJ probable name correction. All 13 existing historical PC profiles reviewed, approved and revised; status counts unchanged. No new character profiles, no journal/source/item/quest/mystery state or schema changes.
+- Nocturne journal-only, Leora deferred, Ehud retained in session journals and Creed incidental; one-shot excluded. Owner may later clarify Zach's description of two Owlbears; preserve attributed recollection, no forced identity split.
+- [[Stage 3 - Pass 6 Review]] and [[Stage 3 - Pass 6 Import Manifest]] document decisions and exact patch scope. [[Character Continuity Register]] updated through CC108; selected dependencies dispositioned.
+- Await owner Live Review and local Git checkpoint, then Pass 7 shared body; Pass 8 active party and Pass 9 final Stage 3 character QA remain separate.

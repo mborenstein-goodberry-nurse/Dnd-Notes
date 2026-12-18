@@ -5,20 +5,20 @@ date: 11-20-2026
 campaign: Sands of Desolation
 world: Astodan
 player: Emily
-race: "[[The Wanderer's Guide to the Multiverse/Races/Autognome|Autognome]]"
-class: "[[The Wanderer's Guide to the Multiverse/Classes/Rogue/Rogue|Rogue]]"
-subclass: "[[The Wanderer's Guide to the Multiverse/Classes/Rogue/Thief|Thief]]"
+race: '[[The Wanderer''s Guide to the Multiverse/Races/Autognome|Autognome]]'
+class: '[[The Wanderer''s Guide to the Multiverse/Classes/Rogue/Rogue|Rogue]]'
+subclass: '[[The Wanderer''s Guide to the Multiverse/Classes/Rogue/Thief|Thief]]'
 level: 13
 startingLevel: 13
 status: Presumed Dead
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]]"
-home:
-location: "[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]"
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]]'
+home: null
+location: Route from Infinite Mausoleum toward Sirvana (exact site unknown)
 affiliations: []
 relations: []
 aliases: []
-summary: "Small, one-eyed soul-bound metallic PC played by Emily; presumed dead after being seized and dragged away."
-image:
+summary: Small, one-eyed soul-bound metallic PC played by Emily; presumed dead after being seized and dragged away.
+image: null
 tags: []
 alignment: Chaotic Neutral
 ---
@@ -70,7 +70,7 @@ Mirage's personal history before the first appearance is unknown. It claims to h
 
 ## Personality & Motivations
 
-Mirage seeks magical treasure and is curious about ordinary living experiences. Further goals are unknown.
+Mirage sought magical treasure and ordinary living experiences, including eating pie. She collaborated with Owlbear on the entrance puzzle and intervened to protect him during Jonks’s confrontation. Her further personal goals and the circumstances behind her departure from her former work remain unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -307,9 +307,11 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Infinidungeon Explorers|Infinidungeon Explorers]] (Session 29):** Severed heads of the [[The Wanderer's Guide to the Multiverse/Bestiary/Dracohydra|Dracohydra]].
 - **[[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...|A Fucking Hydra of all Things...]] (Session 30):** Intervened in the conflict with [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]], swallowed him (possibly an ability), and drew Balance, changing from Lawful Neutral to Chaotic Neutral.
 - **[[Campaigns/Sands of Desolation/Session Journal/We Be Fishing|We Be Fishing]] (Session 31):** Fought the [[The Wanderer's Guide to the Multiverse/Bestiary/Aboleth|Aboleth]] and killed the [[The Wanderer's Guide to the Multiverse/Bestiary/Mummy Lord|Mummy Lord]] with Sneak Attack.
-- **[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]] (Session 32):** Questions arose about her connection to Modrons and a collective mind. Used [[The Wanderer's Guide to the Multiverse/Spells/Mending|Mending]] on [[Worlds/Astodan/People/The Curator|the Curator]], reducing apparent corruption and prompting a reboot.
+- **[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]] (Session 32):** Questions arose about her connection to Modrons and a collective mind. Used [[The Wanderer's Guide to the Multiverse/Spells/Mending|Mending]] on [[Worlds/Astodan/People/The Curator|the Curator]], reducing apparent corruption and prompting a reboot. Later evidence (S33) established that the Curator staged the corruption as a test, not proof of shared Modron affiliation; Mirage’s understanding at S32 remains distinct.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]] (Session 34):** Seized from outside the cart, struck and dragged away by an unidentified attacker; belongings recovered. Presumed dead, not confirmed dead.
+
+**Last known whereabouts:** Traveling from the Infinite Mausoleum toward Sirvana before the party crossed into Sirvana proper. Owlbear’s symbolic burial in S34 had no body to bury. S51 examination of the separate resin/nose evidence did not resolve either disappearance. [[The Disappearance of Mirage and Jingles]] remains open; neither destruction of her body nor fate of the bound soul is confirmed.
 
 ## Additional Details
 

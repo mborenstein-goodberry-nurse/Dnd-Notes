@@ -5,19 +5,19 @@ date: 11-20-2026
 campaign: Sands of Desolation
 world: Astodan
 player: Dalton
-race: "[[The Wanderer's Guide to the Multiverse/Races/Eladrin|Eladrin]]"
-class:
-subclass:
+race: '[[The Wanderer''s Guide to the Multiverse/Races/Eladrin|Eladrin]]'
+class: null
+subclass: null
 level: 13
 startingLevel: 13
 status: Presumed Dead
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]]"
-home:
-location: "[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]"
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]]'
+home: null
+location: Route from Infinite Mausoleum toward Sirvana (exact site unknown)
 affiliations: []
 relations: []
 aliases: []
-summary: "Autumn eladrin clown played by Dalton; presumed dead after disappearing, leaving his clown nose."
+summary: Autumn eladrin clown played by Dalton; presumed dead after disappearing, leaving his clown nose.
 image: '[[z_Assets/Sands of Desolation/Jingles.jpg]]'
 tags: []
 ---
@@ -66,11 +66,11 @@ An **autumn eladrin** performer known as Jingles, encountered working at a taver
 
 ## Background & History
 
-Jingles has a history of compulsive service and debts as reported during the tavern encounter. His account is exaggerated and the underlying terms have not been established.
+An autumn eladrin entertainer encountered in compulsory tavern service near the Infinite Mausoleum in Session 28. He reported substantial debts and asked for help escaping; the company obtained the key and he removed his restraints, joining the expedition. His account of earlier misadventures and precise debts is not verified. This is his first documented appearance, not necessarily his first-ever appearance.
 
 ## Personality & Motivations
 
-Jingles is an unpredictable clown and entertainer who seems to want freedom from his debts and constraints. More durable aims remain unknown.
+An unpredictable clown and entertainer, he sought freedom from his restraints and participated in the company’s chaotic experiments and combat. His godlike appearance and transformations during the ocean-room voyage were Wild Magic effects, probably temporary, not demonstrated divine ascension. His class is unconfirmed despite documented spells.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -310,7 +310,15 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]] (Session 34):** Vanishes, leaving his clown nose coated with a strange substance. The party jars it and retains it in the cart. Presumed dead; the party did not witness or identify the cause.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** The company initially believes the nose jar broke during the cart incident.
+- **[[Campaigns/Sands of Desolation/Session Journal/Pong Lenis|Pong Lenis]] (Session 51):** Jar confirmed intact and entrusted to [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]]. Separately spilled [[Pink Resin]] has an Outer Plane origin; the nose coating and spilled resin are not proven identical. Neither discovery establishes Jingles’s fate.
+
+**Last known whereabouts:** Traveling from the Infinite Mausoleum toward Sirvana, before confirmed arrival in Sirvana proper. S34 remains last appearance and status checkpoint.
+
 ## Additional Details
 
 > [!warning]- OOC / source boundaries
 > Confirmed PC played by Dalton while temporarily stepping away from Thornwick. Autumn-eladrin identity is player recollection; **class is unknown**. This may not be Jingles' first-ever campaign appearance, so do not add a historical NEW tag without verification.
+
+> [!warning]- Restricted disappearance evidence
+> The player retrospectively recalled possible Fox involvement in Jingles’s disappearance (S34 review), but the party witnessed the apparent disappearance, nose and strange substance. No confirmed captor, killer, or actual death. See [[The Disappearance of Mirage and Jingles]].

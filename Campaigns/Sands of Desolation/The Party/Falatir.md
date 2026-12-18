@@ -4,40 +4,38 @@ subtype: PC
 date: 04-20-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Falatir sought shards connected to his lost wife Isabelle, accepted dangerous bargains, and vanished after an apparent sacrifice in Session 9; presumed dead, but his fate is unverified.
+summary: Falatir sought shards connected to his lost wife Isabelle, accepted dangerous bargains, and vanished after an apparent
+  sacrifice in Session 9; presumed dead, but his fate is unverified.
 status: Presumed Dead
 aliases:
-  - Fal
+- Fal
 tags: []
 attitude: Mixed
 alignment: Neutral Evil
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Falatir's Sacrifice|Falatir's Sacrifice]]"
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Falatir''s Sacrifice|Falatir''s Sacrifice]]'
 player: Ben
-race:
+race: null
 class:
-  - "[[Sorcerer]]"
-  - "[[Warlock]]"
-  - "[[Cleric]]"
+- '[[Sorcerer]]'
+- '[[Warlock]]'
+- '[[Cleric]]'
 subclass:
-  - 
-  - 
-  - 
+- null
+- null
+- null
 level: 11
 startingLevel: 9
-home:
-location: "[[Worlds/Astodan/Places/Dwarven Forge|Dwarven Forge region]]"
+home: null
+location: '[[Worlds/Astodan/Places/Dwarven Forge|Dwarven Forge region]]'
 affiliations: []
 relations:
-  - person: "[[Isabelle]]"
-    type: Wife; Falatir sought to restore her after her death
-    certainty: Confirmed
-  - person: "[[Xerac]]"
-    type: Holds Falatir's posthumous soul-service contract
-    certainty: Confirmed
-  - person: "[[The Fox]]"
-    type: Familiar private visitor; extent of sponsorship uncertain
-    certainty: Confirmed
-image: "[[Falatir - Ben Full Body Reference.png]]"
+- person: '[[Isabelle]]'
+  type: Wife; Falatir sought to restore her after her death
+  certainty: Confirmed
+- person: '[[Xerac]]'
+  type: Holds Falatir's posthumous soul-service contract
+  certainty: Confirmed
+image: '[[Falatir - Ben Full Body Reference.png]]'
 ---
 # Falatir
 
@@ -77,13 +75,13 @@ image: "[[Falatir - Ben Full Body Reference.png]]"
 
 ## Description
 
-**Level history (OOC):** Starting level 9 (Session 1); current/final level 11 at the Session 37 reconstruction checkpoint, based on shared party progression. Last supported party level at disappearance in Session 9; level 12 timing remains uncertain.
+**Level history (OOC):** Starting level 9 (Session 1); working final adventuring level 11 at the Session 37 reconstruction checkpoint, based on shared party progression. Last supported party level at disappearance in Session 9; level 12 timing remains uncertain.
 
 Falatir, also called **Fal**, was one of the original members of the Sands of Desolation adventuring company and a character played by Ben. He carried a private purpose throughout the party's early journey: finding the woman he had lost. Ben retrospectively confirms **Sorcerer 10 / Warlock 1 / Cleric 2**. Race and subclasses remain unknown. The supplied reference art depicts a pale, white-haired figure with dark armor and green spectral motifs; Ben prefers the full-body image and notes the crown may be omitted. The artwork is an appearance reference, not proof of race or equipment.
 
 ## Background & History
 
-Falatir's wife, [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], had died before the events of the campaign. As the player later recalled, Falatir was seeking **fragments of her soul** in the hope of restoring her. At the campaign's outset, his companions knew only that he was searching for a pale, white-haired woman; his personal history and the role of the fragments were not fully explained to them.
+Falatir's wife, [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], had died before the events of the campaign. As the player later recalled, Falatir was seeking **fragments of her soul** in the hope of restoring her. Ben also recalls that Isabelle’s rise to power was connected to Falatir’s attraction to her; his precise political office, title and House Veldrama membership are unestablished. At the campaign's outset, his companions knew only that he was searching for a pale, white-haired woman; his personal history and the role of the fragments were not fully explained to them.
 
 His search led him into dangerous bargains. In the [[Worlds/Astodan/Places/Hallowed Bastion|Hallowed Bastion]], he accepted a shard from [[Worlds/Astodan/People/Xerac|Xerac]] in exchange for the lich's claim to Falatir's soul and service **after his death**. The shard interacted with a card Falatir already carried, producing another card showing the same woman. He was also visited privately by [[Worlds/Astodan/People/The Fox|the Fox]], who appeared familiar with his search and warned that more difficult choices lay ahead.
 
@@ -338,6 +336,9 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Isabelle 2, Electric Boogaloo|Isabelle 2, Electric Boogaloo]] (Session 10):** [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], identified as Falatir's wife, joined as Ben's replacement character. Her arrival clarified the relationship retrospectively without establishing the exact mechanism of Falatir's sacrifice or his current whereabouts.
 - **[[Campaigns/Sands of Desolation/Session Journal/We Meet the Fox|We Meet the Fox]] (Session 12):** A powerful visitor privately **claimed** to Isabelle and Thornwick that Falatir had recovered **two of five** soul fragments and offered his own soul in exchange for her return, leaving her incompletely restored. The visitor also claimed Falatir had entered servitude. These are statements by the visitor, **not independent confirmation** of the metaphysics, contract terms, or Falatir's survival.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27, retrospective context):** Isabelle recovers a third fragment from the Sovereign’s chamber after Falatir’s departure. This does not establish who separated the soul.
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Wiley clarifies three of four fragments recovered (initial card, Xerac, Sovereign). This supersedes the earlier two-of-five claim for current knowledge, not the historical testimony. Isabelle recalls the Fox’s claim that Xerac absorbed Falatir and an offer to restore him for compliance. Neither claim establishes Falatir’s present state or the contract’s enactment. See [[What Became of Falatir]].
+
 > [!warning]- ✧ Reconstruction provenance (OOC)
 > **Player recollection:** Falatir's ultimate motivation was to reunite with his deceased wife Isabelle by recovering soul fragments; the player recalls that he gave up his life in her place. This deeper explanation was **not fully established as public knowledge in the early sessions**. Keep early characters' dialogue and journals limited to what was learned at that point.
 >
@@ -360,3 +361,5 @@ Ben confirms his multiclass composition, totaling **13 levels**. The historical 
 > [!note]- Player clarification (OOC)
 > [[2026-12-10 Batch 21 Supplemental Clarifications]]: Ben supplied the preferred full-body reference; no race inferred. The crown is reference artwork, not confirmed equipment.
 
+> [!note]- Historical relationship and alignment boundaries (OOC)
+> The Fox’s private S6 acquaintance/sponsor-like involvement is not confirmed warlock patronage, nor does Xerac’s signed contract establish warlock patronage. His conflict with Thornwick in S9 strained trust, not proof of permanent enmity. Neutral Evil is the legacy recorded alignment; independent confirmation was not located. Mixed attitude retained. His historical level 11 and Ben’s later reported level-13 class split remain separately recorded for Stage 5.

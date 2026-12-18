@@ -5,20 +5,20 @@ date: 11-18-2026
 campaign: Sands of Desolation
 world: Astodan
 player: Ryan
-race: "[[The Wanderer's Guide to the Multiverse/Races/Aasimar|Aasimar]]"
-class: "[[The Wanderer's Guide to the Multiverse/Classes/Bard/Bard|Bard]]"
-subclass:
+race: '[[The Wanderer''s Guide to the Multiverse/Races/Aasimar|Aasimar]]'
+class: '[[The Wanderer''s Guide to the Multiverse/Classes/Bard/Bard|Bard]]'
+subclass: null
 level: 13
 startingLevel: 12
 status: Player Departed
-statusAsOf:
-home:
-location: "[[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]"
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]]'
+home: null
+location: '[[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]'
 affiliations: []
 relations: []
 aliases: []
 summary: Aasimar bard introduced by Warrick and traveling with the company into the Luciferian Caldera.
-image:
+image: null
 tags: []
 ---
 # Linus Lightfoot
@@ -59,7 +59,7 @@ tags: []
 
 ## Description
 
-**Level history (OOC):** Starting level 12 (Session 20); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Level 12 is the last supported level at introduction; level 13 may have been awarded around Sessions 20–21. Continued participation at Session 37 is not independently verified. Player departure was reported by Mason on December 12, 2026; the exact departure session and in-world fate are unknown. Previous status reference: [[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]].
+**Level history (OOC):** Starting level 12 (Session 20); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Level 12 is the last supported level at introduction; level 13 may have been awarded around Sessions 20–21. Continued participation at Session 37 is not independently verified. Player departure was reported by Mason on December 12, 2026; the exact departure session and in-world fate are unknown. Last confirmed individual participation Session 22; possible continuity thereafter does not establish attendance. Previous status reference: [[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]].
 
 Linus Lightfoot is an **aasimar bard** who joined the company shortly before its entry into the Luciferian Caldera. In his recorded character introduction, he described himself as **strikingly attractive and attentive to his appearance**, with a theatrical manner of presenting himself. His precise age, clothing, and identifying physical traits are not securely documented.
 
@@ -303,6 +303,8 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Into the Fiery Butthole|Into the Fiery Butthole]] (Session 20):** Brought to the company by [[Worlds/Astodan/People/Warrick|Warrick]] before the tunnel expedition. Linus described himself as an exiled courtier and joined as an aasimar bard. In the Caldera he offered **Healing Hands** to an injured ally and **Bardic Inspiration** during an effort to identify the sword; some details of the actions in the noisy audio are imperfectly transcribed.
 - **[[Campaigns/Sands of Desolation/Session Journal/A Mound of Flesh|A Mound of Flesh]] (Session 21):** Present through the confrontation's aftermath. The handwritten notes probably refer to him when recounting a strike by the person called "Haley" (likely Amorpha), but the cause and exact sequence remain uncertain.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]]:** Successfully cast *[[The Wanderer's Guide to the Multiverse/Spells/Charm Monster|Charm Monster]]* on [[Worlds/Astodan/People/Cinderfang|Cinderfang]], permitting the party to question the corrupted dragon. The spell did not establish permanent loyalty or an enduring pact.
+- **[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]] (Session 22):** Successfully cast *[[The Wanderer's Guide to the Multiverse/Spells/Charm Monster|Charm Monster]]* on [[Worlds/Astodan/People/Cinderfang|Cinderfang]], permitting the party to question the corrupted dragon. The spell did not establish permanent loyalty or an enduring pact.
+
+**Departure (OOC):** Last confirmed in the Luciferian Caldera in Session 22; possible presence later is unverified. Player Departed was confirmed December 12, 2026, not a known in-world departure date or fate. The status checkpoint points to last supported campaign presence.
 
 ## Additional Details

@@ -64,11 +64,11 @@ startingLevel: 16
 
 A bald [[Tabaxi]] monk, played by Daniel. Mason confirms the race, class and existing profile spelling; [[Way of Shadow]] is explicitly confirmed during the Shadow Arts discussion in [[Old Friends, New Allies|Old Friends, New Allies]] (Session 79). Level 16 is carried from the Material Plane party checkpoint, not an independently inspected sheet.
 
-After his death in Session 83, he briefly returns with red fur and visible veins of magic as a Barbarian. This is a narrative transformation, not a permanent replacement of his Monk/Way of Shadow metadata; Barbarian subclass unknown.
+After his confirmed death in Session 83, he returns alive with red fur and visible veins of magic as a Barbarian, explicitly losing his Monk traits. This was a confirmed class change during his last observed living form; the historical Monk/Way of Shadow metadata is deliberately retained by owner approval, pending Stage 5 mechanical reconciliation. Permanence and Barbarian subclass unknown.
 
 ## Background & History
 
-His full early backstory is unknown. During his confrontation with Grayson, he relates his distrust of powerful figures to past experiences. He dies following severe injuries in battle with [[Charles VII]], is restored by an unidentified Dark Six goddess of wrath and madness, and continues his assault on the Necropolis. At the next recap he is gone, having become smoke and transformed into the axe. Whether he remains conscious or could return is unknown.
+His full early backstory is unknown. In S80 he privately recalled rescuing people from a burning boat and being pursued by a warlord; the warlord’s identity and exact circumstances remain unknown. During his confrontation with Grayson, he relates his distrust of powerful figures to past experiences. He dies following severe injuries in battle with [[Charles VII]], is restored by an unidentified Dark Six goddess of wrath and madness, and continues his assault on the Necropolis. At the next recap he is gone, having become smoke and transformed into the axe. Whether he remains conscious or could return is unknown.
 
 ## Personality & Motivations
 
@@ -328,3 +328,6 @@ if (mysteries.length) {
 > The goddess of wrath and madness belongs to the Dark Six. The Fury is a plausible identification but Mason is unsure; no confirmed proper name. No additional mechanical effects inferred.
 
 **Former custody:** Borrowed [[Axe of the Dwarven Lords]] in Session 83; Grayson retrieves its transformed form in Session 84. *Source: A45–47; owner clarifications; [[Batch 25 - Reconstruction Record]].*
+
+> [!warning]- Private and final-state boundaries
+> S80 vision of the companions’ skulls motivated him to protect them; it is private and not a confirmed party-wide prophecy. S81 smoke-deity explanation is Veldrin’s belief, not proof of Wasabi’s whereabouts. His S83 experience of the Dark Six goddess is personal; no direct identification with the Fury or another deity. S83 Grayson’s Modify Memory directed his anger at Xerac, not a factual revelation. S84 transformation into the axe does not establish conscious habitation, reversibility or another death. Player Departed remains appropriate.

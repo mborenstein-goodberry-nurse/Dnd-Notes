@@ -4,7 +4,8 @@ subtype: PC
 date: 12-03-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: 'Kobold Bard / Cleric; rescues his brothers Kris and Kaleb, then dies in Helm in Session 47. Corpse reanimated by Jonks; PC remains dead.'
+summary: Kobold Bard / Cleric; rescues his brothers Kris and Kaleb, then dies in Helm in Session 47. Corpse reanimated by
+  Jonks; PC remains dead.
 status: Dead
 aliases: []
 tags: []
@@ -34,6 +35,9 @@ relations:
 - person: '[[Worlds/Astodan/People/Bahamut|Bahamut]]'
   type: Deity
   certainty: Confirmed Session 44
+- person: '[[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]]'
+  type: Political ally and fellow adventurer
+  certainty: S43–45 support for the Sirvana reunification effort; no formal House membership
 image: null
 ---
 
@@ -77,6 +81,17 @@ image: null
 
 
 A kobold with French mannerisms and a habit of smoking (player recollection). He investigates the disappearance of a brother and is concerned about living conditions in Sirvana. He is a College of Glamour Bard and Order Domain Cleric; the class-level split is unknown.
+
+## Background & History
+
+Kona investigated his missing brothers and the Mechanical Wonders in Sirvana, voicing distrust of government and concern for living conditions (S37). Both [[Worlds/Astodan/People/Kris|Kris]] and [[Worlds/Astodan/People/Kaleb|Kaleb]] were rescued from captivity at the ball; Kris was probably the principal focus. A Banshee’s Wail caused Kris’s loss of nine years (Wiley clarification), but responsibility and the guild’s involvement are unproved. Kyle in the S38 vision is not established as Kaleb.
+
+## Personality & Motivations
+
+- **Family:** Sought to find and free his brothers.
+- **Public welfare:** Opposed harsh living conditions and participated in unrest.
+- **Political reform:** Supported [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] and her reunification effort; prepared House Veldrama pamphlets, not proof of house membership.
+- **Faith:** Devoted to [[Worlds/Astodan/People/Bahamut|Bahamut]]; Guile’s apparent S43 communication and his subsequent sense of clarity are not evidence of conversion or a confirmed causal relationship.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -328,9 +343,9 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]] (Session 47):** Guards mistakenly blame him for a demon summoned by [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]]. A paladin kills him with a single smite while he has four exhaustion levels. Jonks reanimates the corpse as a zombie; Kona remains dead as a PC.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** The zombie made from his corpse is referred to as JK and is in the cart at [[Worlds/Astodan/Places/Yomen's Rest|Yomen's Rest]]; this is not a return of Kona as a living character.
+- **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** The zombie made from his corpse is referred to as JK (variant of the later KJ) and is in the cart at [[Worlds/Astodan/Places/Yomen's Rest|Yomen's Rest]]; this is not a return of Kona as a living character.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** KJ, the zombie made from Kona’s corpse, is completely consumed by the [[Campaigns/Sands of Desolation/Other/Rejuvenation Engine|Rejuvenation Engine]]. No body remains for reanimation. Kona’s death in Session 47 and final working level 14 remain unchanged.
+- **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** KJ (probably Kona Junior, owner recollection; JK’s expansion unknown), the zombie made from Kona’s corpse, is completely consumed by the [[Campaigns/Sands of Desolation/Other/Rejuvenation Engine|Rejuvenation Engine]]. No body remains for reanimation. Kona’s death in Session 47 and final working level 14 remain unchanged.
 
 ## Additional Details
 
@@ -340,3 +355,5 @@ if (mysteries.length) {
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > Zach and the player confirm College of Glamour Bard / Order Domain Cleric. Class levels remain unknown; final working level 14 is inferred from the approved Batch 14 shared progression. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]].
+
+**Death boundary:** Helm (S47) is his last location as a living character. No evidence Janus personally ordered the paladin’s killing. KJ/JK designates his reanimated remains, not a new PC, separate NPC or alias of living Kona; complete consumption in S50 did not change Kona’s established death.
