@@ -34,3 +34,7 @@ All nine approved. 13 PC statuses unchanged: 5 Player Departed, 3 Dead, 3 Presum
 
 ## Outstanding owner clarification
 Optional later question for Zach: does “two different Owlbears” mean mechanically different builds, different incarnations of one person, or literally distinct people? Mason recalls the statement but has no direct recording or message. Capture exact wording if supplied; no outreach or separate profile required now. All other unresolved questions remain in their appropriate existing mystery/clarification records.
+
+## Live Review follow-up — owner approved
+
+Owner confirmed the overlay looks good and requested the first-name-only player attribution in Noisy Owlbear’s note. All three occurrences in the current profile normalized to Zach; original evidence and all other character facts unchanged. Apply the Pass 6 Live Review fix after the Pass 6 overlay.

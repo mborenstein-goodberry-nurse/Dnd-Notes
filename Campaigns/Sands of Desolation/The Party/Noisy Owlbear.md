@@ -4,7 +4,7 @@ subtype: PC
 date: 11-15-2026
 campaign: Sands of Desolation
 world: Astodan
-player: Zach Glass
+player: Zach
 race: '[[Satyr]]'
 class:
 - '[[The Wanderer''s Guide to the Multiverse/Classes/Druid/Druid|Druid]]'
@@ -71,7 +71,7 @@ tags: []
 
 ## Description
 
-A **satyr** adventurer played by Zach Glass. The first Owlbear joined at working level 12 in Session 14, believed to be a Barbarian (Path of the Totem Warrior); he died in Session 16. The second appeared during or before the Sovereign encounter in Session 25 at working party level 13, Druid/Barbarian (Totem Warrior; Druid subclass and level split unknown), and died in Session 36. Displayed build and level describe the second adventuring incarnation.
+A **satyr** adventurer played by Zach. The first Owlbear joined at working level 12 in Session 14, believed to be a Barbarian (Path of the Totem Warrior); he died in Session 16. The second appeared during or before the Sovereign encounter in Session 25 at working party level 13, Druid/Barbarian (Totem Warrior; Druid subclass and level split unknown), and died in Session 36. Displayed build and level describe the second adventuring incarnation.
 
 These are two documented adventuring incarnations, not proof of a single uninterrupted personal identity. Exact nature of the relationship remains unresolved; see restricted clarification below.
 
@@ -316,7 +316,7 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Blueberry Weary|Blueberry Weary]]:** Introduced as a new adventuring character (player: **Zach Glass**, also [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]]'s player). Met the company at the Voluptuous Breasts tavern in [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]] and attempted to guide the search for the [[Worlds/Astodan/Organizations/Phantom Blades|Phantom Blades]]; whether he knew the route was unclear.
+- **[[Campaigns/Sands of Desolation/Session Journal/Blueberry Weary|Blueberry Weary]]:** Introduced as a new adventuring character (player: **Zach**, also [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]]'s player). Met the company at the Voluptuous Breasts tavern in [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]] and attempted to guide the search for the [[Worlds/Astodan/Organizations/Phantom Blades|Phantom Blades]]; whether he knew the route was unclear.
 - **[[Campaigns/Sands of Desolation/Session Journal/The Session of Surge|The Session of Surge]]:** Helped move [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] during his Wild Magic complications and attempted to help him breathe with a helmet and smith’s tools. His peyote pouch became a catalyst for further surges. A tread merchant accepted his **acorn** as payment for replacement caravan treads. Later surges created a duplicate, briefly transformed the duplicate into a turtle, and gave the original a fire aura and fire resistance. Some effects persisted toward the interlude; do not assign exact end times without evidence.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]] — Final journey:** Helped recruit [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] in a potion shop, lifted the caravan to fit its treads, and attempted to guide the party through [[Worlds/Astodan/Places/The Wastes|the Wastes]], where it lost its way. He picked up [[Campaigns/Sands of Desolation/The Party/Diane|Diane]]’s discarded note from [[Worlds/Astodan/People/Pleasure|Pleasure]] but saw only a blank page. During the pursuit by a towering skeletal creature near Foo Fighter territory, Owlbear charged into the storm, used [[The Wanderer's Guide to the Multiverse/Spells/Gust of Wind|Gust of Wind]] against the foe, and was killed. **The player confirms his death was actual, not merely an apparent defeat.** At the time of his death in Session 16, his last documented location was in the Wastes near the territorial boundary; the precise spot is unknown.
