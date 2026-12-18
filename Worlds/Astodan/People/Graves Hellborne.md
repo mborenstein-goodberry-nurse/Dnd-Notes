@@ -4,7 +4,8 @@ subtype: NPC
 date: 04-21-2026
 world: Astodan
 status: Alive
-summary: Pirate King of New Phyrexia; reportedly raised Damien, extracted and killed Arthur in Session 46, and departed with the twin-headed dragon.
+summary: Pirate King of New Phyrexia; reportedly raised Damien, forcibly extracted Arthur (believed dead in Session 46), and
+  departed with the twin-headed dragon.
 attitude: Hostile
 alignment: Unaligned
 aliases:
@@ -35,17 +36,20 @@ relations:
   type: Adventurer who recognized him as a dream figure
   certainty: S15 recognition; reason unknown
 - person: '[[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]]'
-  type: Person Graves reportedly raised following enslavement
-  certainty: Damien’s historical account S43; no established parentage
+  type: Person Graves reportedly raised following enslavement; later adversary
+  certainty: Damien’s historical account S43 and shared goal S66; no established parentage
 - person: '[[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]]'
-  type: Individual forcibly extracted from the shared body and killed
-  certainty: Confirmed S46
+  type: Individual forcibly extracted from the shared body
+  certainty: Confirmed S46; believed dead at that checkpoint, later reported alive S89
 - person: '[[Worlds/Astodan/People/Cerax|Cerax]]'
   type: Combined dragon with whom Graves departed Helm
   certainty: Observed S46
 - person: '[[Worlds/Astodan/People/Zayn Elrash|Zayn Elrash]]'
   type: Former comrade in Arcana Unleashed
   certainty: Historical roster corroborated
+- person: '[[Campaigns/Sands of Desolation/Other/Soren|Soren]]'
+  type: Adventurer who shares Damien’s declared goal of killing Graves
+  certainty: Public S66 account; no biological parentage established
 portrait: '[[z_Assets/Sands of Desolation/Graves Hellborne (Arcana Unleashed).png]]'
 ---
 
@@ -335,7 +339,7 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** Attends the summit physically while concealing himself among the crowd; privately beckons Damien.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Session 46):** Demands his son back, calls Arthur something resembling a virus, and shoots off the shared body’s leg and extracts Arthur with a device driven into its chest, killing Arthur as an individual. Temporarily paralyzed at an uncertain point, he departs with the twin-headed dragon. Last observed at Helm; destination unknown.
+- **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Session 46):** Demands his son back, calls Arthur something resembling a virus, and shoots off the shared body’s leg and extracts Arthur with a device driven into its chest, leaving Arthur believed dead at the time; Damien later reports all three alive in S89. Temporarily paralyzed at an uncertain point, he departs with the twin-headed dragon. Last observed at Helm; destination unknown.
 
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci recognizes the Pirate King’s name as Graves Hellborne when asked about him and the two-headed dragon (A12 01:56–01:57). She offers no confirmed motive or whereabouts.
@@ -376,3 +380,6 @@ Spore remains documented here, not as a separate creature profile. Damascus rema
 > Graves’s claim about a living, uncorrupted soul used to raise the spires is testimony. Weary privately knew Warrick performed the ritual but did not disclose this to Graves; the soul’s identity is not established. 
 >
 > The later Arthur-only encounter and December 14 supplemental account are retained in [[Reconstruction/Sands of Desolation/Grand Campaign Review/Private Encounter - The Trio in the Pirate Kingdom|Private Encounter — The Trio in the Pirate Kingdom]]. Graves’s apology, restrictions, and reported family connections remain private; no new public status/location, precise parentage, or inferred mechanics. His former wives and the procedure in Soren’s visions remain distinct from public-facing relationships.
+
+> [!note]- Soren’s paternal identification (restricted)
+> In S50 Soren privately describes his father’s attack and seeks the Pirate King’s death. In the S86.5 visions Graves behaves paternally; neither account proves biological parentage or identifies which son Graves demanded in S46. Public S66 evidence establishes the brothers’ declared opposition to Graves. Preserve separate wife profiles and the existing restricted account.

@@ -23,22 +23,25 @@ home: null
 location: null
 affiliations:
 - organization: '[[Worlds/Astodan/Organizations/Phantom Blades|Phantom Blades]]'
-  role: Member
+  role: Possible association
   status: Unknown
   certainty: Suspected
 relations:
 - person: '[[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]]'
-  type: Formerly shared physical body (Arthur extracted Session 46; believed dead at the time)
-  certainty: Confirmed
+  type: Brother by personal identification; former shared-body occupant
+  certainty: Confirmed personal identification and historical shared body; no biological kinship established
 - person: '[[Campaigns/Sands of Desolation/Other/Soren|Soren]]'
-  type: Formerly shared physical body (destroyed Session 78)
-  certainty: Confirmed
+  type: Brother by personal identification; former shared-body occupant
+  certainty: Confirmed personal identification and historical shared body; no biological kinship established
 - person: '[[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]'
-  type: Reported upbringing by Graves
-  certainty: Historical character account; unverified
+  type: Reported upbringing by Graves; subsequently adversary
+  certainty: Damien testimony S43; shared goal S66; parentage and programming unverified
 - person: '[[Thornwick]]'
   type: Companion; intends to repay assistance by helping find his son
-  certainty: Confirmed (Session 66)
+  certainty: Confirmed S66
+- person: '[[Worlds/Astodan/People/Sylas|Sylas]]'
+  type: Reported creator
+  certainty: Damien testimony S52; nature of creation unknown
 image: '[[z_Assets/Sands of Desolation/Damien - Character Portrait.png]]'
 party: Shadowfell
 sharedBody: '[[Shared Body]]'
@@ -94,15 +97,15 @@ Damien is a changeling paladin and a distinct individual who formerly inhabited 
 
 Damien tends to be **resourceful, observant, and guarded**. He is willing to scout dangerous areas, infiltrate hostile locations, and assist companions in difficult circumstances. He can also be selective about the information he shares, particularly regarding his past and his connections to [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]. His accounts of enslavement and his creation by [[Worlds/Astodan/People/Sylas|Sylas]] reveal a troubled personal history. His support for [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] demonstrates a willingness to draw upon that history to help her cause, though the full extent of his motives is not common party knowledge.
 
-He wants to repay [[Thornwick]]’s assistance by helping him find his son. He empathizes with Waffles’s fear of being controlled, drawing upon his own experience.
+He wants to repay [[Thornwick]]’s assistance by helping him find his son. He empathizes with Waffles’s fear of being controlled, drawing upon his own experience, and encourages Jonks to turn his anger toward a meaningful goal rather than harm a sleeping companion. His guilt, protectiveness and fear of control are evidenced motives, not a complete history.
 
 ## Background & History
 
-Damien and Arthur shared many experiences but were not interchangeable people. Damien recalls enslavement and being raised by [[Graves Hellborne]]; he reports that [[Sylas]] created him. The details of his creation, upbringing and suspected programming remain unclear. Arthur was believed dead when Graves extracted him from the shared body; Damien and Soren survived and shared the prosthetic-legged body through Session 78, traveling with the Shadowfell group until its destruction. His earlier connection to Isabelle is established, but its full nature and private motivations are not common party knowledge.
+Damien and Arthur shared many experiences but were not interchangeable people. Damien recalls enslavement and being raised by [[Graves Hellborne]]; he reports that [[Sylas]] created him. The details of his creation, upbringing and suspected programming remain unclear; Damien suspects Graves’s involvement, not a confirmed method, creator of his soul or biological parent. Arthur was believed dead when Graves extracted him from the shared body; Damien and Soren survived and shared the prosthetic-legged body through Session 78, traveling with the Shadowfell group until its destruction. His earlier connection to Isabelle is established, but its full nature and private motivations are not common party knowledge.
 
 ## Relationships & Affiliations
 
-Damien is a **suspected member** of the [[Phantom Blades]]. In [[Blueberry Weary|Session 14]], the dark-haired shared body bore a red-stained guild emblem on its necklace and appeared familiar with Graves. Damien's control of the body in that scene and formal guild membership remain unconfirmed. His current membership status is unknown.
+Damien has a **possible association with** of the [[Phantom Blades]]. In [[Blueberry Weary|Session 14]], the dark-haired shared body bore a red-stained guild emblem on its necklace and appeared familiar with Graves. Damien's control of the body in that scene and formal guild membership remain unconfirmed. Formal membership, role and current status are unknown.
 
 ```dataviewjs
 const current = dv.current();
@@ -336,25 +339,30 @@ Damien’s broader individual goals and affiliations remain incompletely establi
 
 ## Campaign History & Knowledge
 
+- **Session 2 (OOC retrospective):** Emily confirms Damien controlled the shared body when he fell unconscious; appearance follows the controlling personality in this custom historical mechanic. See [[Shared Body]].
+> [!warning]- Sessions 2.5–3 — Billy disguise (retrospective)
+> Mason confirms Billy killed [[Duke Ingrail]] and suspects Damien controlled the shared body in that guise. The individual in control remains unconfirmed; Billy was a disguise rather than an identity. See [[Shared Body]].
+
 - **[[We Meet the Fox|Session 12]] — Private introduction:** Arthur explained that he and Damien were distinct consciousnesses sharing a body, changed his appearance to present Damien, and Damien briefly introduced himself before Arthur returned. Diane and Weary were present; broader party awareness is unconfirmed.
-- **[[Blueberry Weary|Session 14]] — Possible appearance:** Arthur's appearance and familiarity with the Pirate King prompted an OOC suspicion that Damien might have been present. Neither the original notes nor the surviving recap confirms this.
+- **[[Blueberry Weary|Session 14]] — Possible appearance:** The shared body’s dark-haired appearance, red-stained Phantom Blades emblem and familiarity with Graves prompted the retrospective possibility of Damien’s presence; neither controller nor formal membership is confirmed.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]]:** Present with the group that investigated the Caldera obelisk; the figure of light was recovered after the structure was broken.
 - **[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]:** Scouted the crater rim while the companions planned a way down. Found a descent structure and communicated his observations.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** The shared body temporarily leaves the main company on a sidequest during the Infinite Mausoleum expedition. The player recalls Damien traveling with Thornwick through the Wastes to search for his son; see [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 11|Wastes expedition]]. Historical bodily presence is tracked on [[Shared Body]].
 
-- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Rescues Thornwick with Ozzy. Recounts remembered enslavement, being raised by [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]], and mind-control programming likely attributable to Graves.
+- **[[We Forget Consent]] (Session 43):** Rescues Thornwick with Ozzy. Recounts remembered enslavement and being raised by Graves; he suspects Graves was involved in programming him. Source, method and parentage are unconfirmed.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** Arranges Graves’s attendance and vouches for Isabelle through his historical connection to her reign. Exact nature of that connection is unknown.
+- **[[The Meetings Keep Dragon On]] (Session 45):** Invites Graves to the Helm summit and vouches for Isabelle; she publicly says he was present during her reign, helping win the Dominion’s support. Graves’s attendance does not establish New Phyrexia’s formal representation or Damien’s official delegation. See restricted testimony below.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Session 46):** Arthur is killed within the shared body by Graves. Damien is not established dead. The initial player assumption that Graves demanded Damien as his son remains uncertain (OOC).
+- **[[Perserverance]] (Session 46):** Graves forcibly extracts Arthur, who is believed dead by his companions; Damien and Soren survive. Graves’s demand for his son does not identify which person or establish parentage.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (supplemental player evidence):** Graves shoots off the shared body’s leg, extracts Arthur with a chest device and knocks the survivors unconscious through pain. Isabelle must drag them to safety. They lose access to Arthur’s abilities. Emily recalls subsequent grief and reckless disregard for their own lives; specific later actions await reconstruction. A prosthesis is obtained later, possibly Session 47; timing unverified.
+- **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (supplemental player evidence):** Graves shoots off the shared body’s leg, extracts Arthur with a chest device and knocks the survivors unconscious through pain. Isabelle must drag them to safety. They lose access to Arthur’s abilities. Emily recalls subsequent grief and reckless disregard for their own lives; specific later actions await reconstruction. A peg leg is seared onto the stump in S47; provider unknown.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (retrospective player insight):** Emily says Damien supported Isabelle out of guilt for killing her and destroying her empire. What he publicly disclosed at the summit is unverified; do not treat this as established party knowledge.
+> [!warning]- Session 45 — private testimony and player clarification
+> Emily says Damien vouched for Isabelle out of guilt for killing her and destroying her empire. Exact mechanism, circumstances, agency and Isabelle’s knowledge are unverified; this was not necessarily disclosed in his public support. Graves privately beckoned Damien at the summit; Damien refused to approach and did not tell the others of his presence. Damien’s attraction to Thornwick is recorded in historical narrative; no reciprocity is established.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]] (Session 47):** The surviving shared-body occupants persuade Thornwick to redirect his destructive outburst toward a building. A replacement peg leg is seared onto the stump; provider unknown. Arthur remains dead.
+- **[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]] (Session 47):** The surviving shared-body occupants persuade Thornwick to redirect his destructive outburst toward a building. A replacement peg leg is seared onto the stump; provider unknown. Arthur remains believed dead at that checkpoint.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/When you mess with the Bean|When you mess with the Bean]] (Session 48):** Shared-body combat presence is supported by initiative and player recollection; independent actions not recovered.
 
@@ -366,19 +374,19 @@ Damien’s broader individual goals and affiliations remain incompletely establi
 
 - **[[We Go Under Mourn]] (Session 63):** Active consciousness when the Shadowfell expedition begins.
 
-- **[[The Shadows Loom]] (Session 64):** Participates in the journey and discusses personal history during the night watches; both consciousnesses make Wisdom saves.
+- **[[The Shadows Loom]] (Session 64):** Participates in the journey and discusses personal history during the night watches; both consciousnesses make Wisdom saves. Damien takes control during Jonks’s discussion of violence and encourages him to focus on his former master instead of a sleeping companion.
 
 - **[[Castlevania]] (Session 65):** Uses Gaseous Form to enter the castle and seeks a safer route into the city from Frail Grim.
 
-- **[[Waffles cries after a rock]] (Session 66):** Introduces himself, explains the shared body alongside Soren, states their shared goal of killing [[Graves Hellborne]] and his commitment to Thornwick.
+- **[[Waffles cries after a rock]] (Session 66):** Introduces himself, describes his accompanying shadow as an extension of himself rather than a separate familiar, explains the shared body alongside Soren, states their shared goal of killing [[Graves Hellborne]] and his commitment to Thornwick.
 
-- **[[Rest in Embers]] (Session 67):** Finds surviving villagers at [[Ember's Rest]] and receives **3 [[Light Bomb|Light Bombs]]** for the expedition.
+- **[[Rest in Embers]] (Session 67):** Finds surviving villagers at [[Ember's Rest]] and receives **3 [[Light Bomb|Light Bombs]]** for the expedition in the shared inventory; not a confirmed current possession.
 
 - **[[Here comes Trouble, and make it Double]] (Session 72):** Removes parasites, assists injured companions and constructs Waffles’s leg braces.
 - **[[Back from the Break!]] (Session 75):** Helps Thornwick plant and activate paired Light Bombs at the first spire.
-- **[[Skull and Bones|Skull and Bones]] (July 9, 2026):** Uses Reap on a defeated demilich identified as an iteration of Xerac; gains **Avoidance** (no damage on a successful saving throw for half damage; half damage on failure). A phylactery award is unconfirmed.
+- **[[Skull and Bones|Skull and Bones]] (Session 76; July 9, 2026):** Uses Reap on a defeated demilich identified as an iteration of Xerac; gains **Avoidance** (no damage on a successful saving throw for half damage; half damage on failure). A phylactery award is unconfirmed; Avoidance is a historical benefit, not a verified post-separation feature.
 
-- **[[Quicky Licky Thornwicky]] (Session 78):** The shared body is destroyed during the northern spire assault.
+- **[[Quicky Licky Thornwicky]] (Session 78):** Attempts to aid the companions in the northern spire assault; he approaches unseen and is caught in the blast. The shared body is destroyed.
 
 > [!note]- Private character knowledge — Damien
 > Damien awakens in a furnished room, his missing leg restored, with an unidentified horrific being that calls him its best asset. He cannot hear Arthur or Soren. His precise location, current physical nature and individual mechanics remain unknown. The surviving party has not been shown to know these details.
@@ -394,7 +402,7 @@ Historical physical and mechanical details are tracked in [[Shared Body]]. Perso
 
 **OOC character-build confirmation (Emily, November 2026):** Damien is a paladin using a **homebrewed modification of Unearthed Arcana's Oath of Treachery**. Emily corrected her initial recollection of “Trickery” to **Treachery**. The exact homebrew features have not been provided, and this does not identify the controller of the Session 14 New Phyrexia scene or the Session 26 Owlbear attack. Keep all three shared-body identities distinct.
 
-After Session 46 the [[Shared Body]] survived with Damien and Soren; Arthur was individually dead as of S46; see his own profile for private later developments. Do not attribute the other occupants’ histories to Arthur.
+After Session 46 the [[Shared Body]] survived with Damien and Soren; Arthur was believed dead after extraction in S46; see his own profile for private later developments. Do not attribute the other occupants’ histories to Arthur.
 
 **Roster checkpoint:** Presumed Dead following S78, now **Missing (S89)** after Damien’s message to Diane reporting the trio imprisoned in the Pirate Kingdom. Exact site and independent confirmation remain unavailable. Shadowfell was the former group assignment and last party-known region; private awakening details remain restricted. Starting level **9** and final historical working level **17** at the destruction of the body in S78; race metadata is Changeling as confirmed by the campaign note-taker. Independent post-awakening mechanics, precise whereabouts and inventory remain unverified. See [[Shared Body]] for historical statistics.
 
@@ -414,11 +422,17 @@ Independent inventory not yet verified. See [[Shared Body]] for former shared eq
 
 ## Additional Details
 
-> [!warning]- Private evidence — The Unforgetting
-> In [[The Unforgetting]], Quintex reports another aspect is seeking information from Damien. The December 14 report supplies the later private account: Damien and Soren’s souls were reassembled by Intrix, their single shared patron; Damien awakened in a magical pod with his leg restored and an ankle monitor suppressing spellcasting. His sister secretly removes it after helping him find Arthur trapped in the construct. Whether Damien and Soren can transform is untested. See [[Reconstruction/Sands of Desolation/Grand Campaign Review/Private Encounter - The Trio in the Pirate Kingdom|restricted private encounter]]. The earlier Omnomicon inquiry into Graves’s wives remains separately reported.
 
-> [!warning]- Stage 2 — restricted supplemental evidence
-> Latest reported private circumstances: see [[Reconstruction/Sands of Desolation/Grand Campaign Review/Private Encounter - The Trio in the Pirate Kingdom|restricted private encounter]]. The trio share one patron, [[Intrix]], manifesting in three forms; the association is retrospective/restricted, not assumed party knowledge. As of S89 the exact Sending reports all three alive and imprisoned, and the approved status is Missing. The old shared body remains destroyed. Independent post-separation mechanics remain unknown.
 
 > [!warning]- Historical private testimony (October 2024)
 > On October 5, 2024 Emily said that, as far as Damien knew then, none of his family was dead. This is dated private character belief, not a statement about all family members’ objective fates. Her October 1, 2024 description of off-table roleplay after separation includes retrieving equipment as an example; no specific retrieval outcome or chronology is established.
+
+### Private recovery and captivity
+> [!warning]- Restricted account (report dated December 14, 2026; play date unestablished)
+> The December 14, 2026 player clarification establishes one patron, [[Intrix]], appearing in three forms tailored to Arthur, Damien and Soren. [[Quintex, the Unforgetting|Quintex]] is Intrix’s concealment alias, not another patron; not all manifestations have been identified. [[Iferit]] is a separate individual, not a second patron. Historical knowledge and independent class mechanics are not implied. See [[Reconstruction/Sands of Desolation/Grand Campaign Review/Private Encounter - The Trio in the Pirate Kingdom|restricted private encounter]].
+>
+> In [[The Unforgetting]], Quintex tells Soren another aspect is seeking information from Damien. Intrix explains that he reconstructed Damien and Soren’s mentally and spiritually dispersed souls. Memory recovery was part of this; both were fully reassembled when Intrix accidentally awakened Damien. Their pre-Xander identities are known to Intrix but undisclosed. Red Soren and green Damien alone entered Xander's body; Arthur’s origin remains unknown. The relation to Zayn's earlier private recall claim is not established.
+>
+> Damien awakens in a magical pod with his leg restored and a magical ankle monitor suppressing spellcasting. He and Soren converse freely; whether transformation or switching remains possible is untested. Their unnamed sister comforts him; Insight suggests she is also a prisoner, not complicit. Graves apologizes and justifies the restrictions, then presents a mechanical imitation of Arthur whose voice message was reportedly programmed by Zayn. Damien recognizes the deception because Intrix had told him Arthur was elsewhere. Their sister guides Damien through hidden passages to a viewpoint over the war room housing the true imprisoned Arthur; Intrix transmits the connection. Damien promises rescue; his sister later secretly removes his monitor. Escape, reunion, full restoration of powers, independent bodies and the sister’s exact identity are not established.
+>
+> The Omnomicon inquiry reports two separate wives of Graves, [[Sanica Priest]] and [[Evangeline Tempest]], with different reported histories. Neither wife is firmly identified as Soren’s mother, and the unnamed woman killed in the Sylas-related accident is not identified. Historical family beliefs are not objective fate or genealogy.

@@ -4,14 +4,15 @@ subtype: PC
 date: 03-29-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Changeling paladin extracted and killed in S46; reportedly alive and imprisoned in the Pirate Kingdom as of S89.
+summary: Changeling paladin extracted and believed dead in S46; reportedly alive and imprisoned in the Pirate Kingdom as of
+  S89.
 status: Missing
 aliases:
 - Arthur
 - Arthur Morgan
 tags: []
 attitude: Helpful
-alignment: Unaligned
+alignment: null
 statusAsOf: '[[Krack a Lackin]]'
 player: Emily
 race: '[[Changeling]]'
@@ -24,17 +25,23 @@ location: null
 affiliations: []
 relations:
 - person: '[[Damien Castellanos]]'
-  type: Formerly shared physical body (Arthur extracted Session 46; believed dead at the time)
-  certainty: Confirmed
+  type: Brother by personal identification; former shared-body occupant
+  certainty: Confirmed personal identification and historical shared body; no biological kinship established
 - person: '[[Soren]]'
-  type: Formerly shared physical body (Arthur extracted Session 46; believed dead at the time)
-  certainty: Confirmed
+  type: Brother by personal identification; former shared-body occupant
+  certainty: Confirmed personal identification and historical shared body; no biological kinship established
 - person: '[[Sprout]]'
   type: Former warlock familiar (adopted by Soren after Arthur’s apparent death)
   certainty: Confirmed by player review (Session 34)
 - person: '[[Stan Callahan-Morgan]]'
   type: Adoptive father
   certainty: Confirmed
+- person: '[[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]'
+  type: Forcibly extracted Arthur from the shared body
+  certainty: Confirmed S46; Arthur believed dead at that checkpoint
+- person: '[[Worlds/Astodan/People/Zayn Elrash|Zayn Elrash]]'
+  type: Previously helped stabilize him with Lay on Hands
+  certainty: Owner retrospective account; exact date and amount unknown
 image: '[[z_Assets/Sands of Desolation/Arthur - Character Portrait.png]]'
 party: null
 sharedBody: '[[Shared Body]]'
@@ -80,7 +87,7 @@ sharedBody: '[[Shared Body]]'
 
 ## Description
 
-**Level history (OOC):** Starting level 9; final historical working level **13** at death in Session 46. The metadata records that historical level, not a verified post-awakening build. See [[Shared Body]] for former shared mechanics.
+**Level history (OOC):** Starting level 9; final historical working level **13** at extraction and apparent death in Session 46. The metadata records that historical level, not a verified post-awakening build. See [[Shared Body]] for former shared mechanics.
 
 Arthur Morgan was a **changeling paladin who presented as human**, originally from [[Sparrow]]. He has deliberately presented a **disguised appearance** to others; in a private conversation with [[Thornwick]], he explained that people perceived as different had been mistreated. The appearance underneath that disguise has not been securely documented. Arthur and [[Damien Castellanos]] were distinct people sharing the same body, a secret first explicitly discussed with only selected companions. [[Soren]] is documented separately; do not assign a particular scene to him without evidence.
 
@@ -88,11 +95,11 @@ Arthur Morgan was a **changeling paladin who presented as human**, originally fr
 
 ## Background & History
 
-Arthur recalled growing up in **Sparrow**, in the care or company of an elderly couple he regarded as family; their exact relationship is unknown. He later concealed his appearance, explaining the decision to Thornwick in [[A Second Session has Hit the Towers|Session 6]]. In a private conversation during [[We Meet the Fox|Session 12]], he trusted [[Diane]] and [[Weary]] with the existence of Damien, who briefly spoke for himself. Why their consciousnesses share a body, and how control is determined, were not explained.
+Arthur grew up near [[Sparrow]] with his adoptive father [[Stan Callahan-Morgan]] and unnamed adoptive mother, who took him in during a storm. Stan remembers his extraordinary strength working in the fields and his kind, peaceful disposition. Stan doubts the account of Arthur killing an enemy. Arthur is their son regardless of blood or ancestry. At S6 he privately explained his deliberate disguise to Thornwick because people perceived as different had been mistreated. At S12 he trusted Diane and Weary with Damien’s existence. The three distinct occupants have overlapping histories; Arthur calls the others his brothers, not proof of biological parentage. His original identity and the origin of their coexistence remain unresolved.
 
 ## Personality & Motivations
 
-Arthur has demonstrated **selective trust and guardedness** about matters that could expose him to prejudice or danger. The conversations with Thornwick, Diane, and Weary show a willingness to confide in particular companions rather than the entire party. In conflict he can be direct and forceful; he helped fight the tower's threats. The shared body defeated the Caldera's living mound and was involved in the struggle over Hero's Bane. His red-eyed behavior in [[Into the Fiery Butthole|Session 20]] and possible third presence in [[A Mound of Flesh|Session 21]] must **not** be assigned to Arthur's ordinary personality without confirming who was acting. Self-protection is an evidenced reason for his disguise; a longer-term personal objective has not been clearly established.
+Arthur is compassionate, peaceable, protective and selectively trusting; he avoids harming others unless pushed. His willingness to confide in Thornwick, Diane and Weary contrasts with his concern about prejudice. In an undated earlier encounter Arthur and Thornwick found [[Zayn Elrash]] severely injured in the Pirate King's castle basement; Arthur, unaware of Zayn’s past, used Lay on Hands to help stabilize him. Exact date and amount are unverified. His subsequent determination to find his brothers is recorded in the private S78 scene. Do not attribute the Billy killing, red-eyed display or ambiguous shared-body combat to Arthur personally; see [[Shared Body]].
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -324,14 +331,16 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[It Begins...]] (Session 1):** Arthur described [[Sparrow]] as his hometown, where he lived with an elderly couple whom he regarded as family. Their precise relationship was not established in the surviving Session 1 notes; this detail comes from the player's retrospective recollection.
-- **[[Prison Scheming]] (Session 2.5) to [[Happy Hunger Games!]] (Session 3) — Billy disguise:** Arthur operated as guard **Billy** during the captivity at Ingrail's estate. Wiley recalls Arthur disclosed this disguise only to [[Thornwick]]; exact moment and method remain unclear. This is retrospective history, not evidence that [[Diane]] or [[Weary]] knew during the escape.
+- **[[It Begins...]] (Session 1):** Arthur described [[Sparrow]] as his hometown and the couple he regarded as family. Their adoptive relationship is clarified by Stan in S80.
+- **[[Prison Scheming]] (Session 2.5) to [[Happy Hunger Games!]] (Session 3) — Billy disguise:** Wiley remembers Arthur later disclosed the shared body’s guard disguise to [[Thornwick]] privately; exact disclosure scene unknown. Billy’s substantive actions belong in [[Shared Body]], not automatically to Arthur. See the restricted retrospective attribution on [[Shared Body]] for the uncertain controller.
 
 - **[[We Give a Celestial a Piss Kink]] (Session 4) — Imprisoned idol:** Arthur joined [[Cain]] in urinating toward the invisible captive and pedestal in the short tower of [[Tower of Icarus]]. The captive was later revealed to be a [[Radiant Idol]].
 - **[[A Second Session has Hit the Towers]] (Session 6) — Escape and confidence:** Arthur survived the collapsing bridges; an attempted giant-owl rescue briefly caught his hair. Later, during a private conversation with [[Thornwick]], Arthur admitted that the appearance he presented to others was a **disguise**, adopted after mistreatment of those perceived as different. His concealed appearance was **not revealed** in this conversation, and this admission was not established as shared party knowledge.
 
-- On the road toward [[The Wastes|the Wastes]], Arthur told [[Diane]] and [[Weary]] in private that **Arthur and [[Damien Castellanos|Damien]] were separate consciousnesses sharing one body** and briefly presented Damien. He did not establish how this happened, and only part of the company was trusted with the truth. Earlier aliases (including [[Soren]]) should not be casually conflated into an explained origin.
+- On the road toward [[The Wastes|the Wastes]], Arthur told [[Diane]] and [[Weary]] in private that **Arthur and [[Damien Castellanos|Damien]] were separate consciousnesses sharing one body** and briefly presented Damien. He did not establish how this happened, and only part of the company was trusted with the truth. Soren is a separate person, not an alias or an explanation of Arthur’s origin.
 - The original Session 12 journal retrospectively attributes two missing guild rings to Arthur/[[Damien Castellanos|Damien]]. The surviving session recordings do not independently document the theft or a confession. This remains a **source attribution with uncertain proof**, not an established public allegation.
+
+- **[[A Deal Broken]] (Session 16):** Sprout, Arthur’s former warlock familiar, is introduced. This historical familiar does not establish an unconfirmed multiclass or continuing magical bond.
 
 - **[[A Whole Thang]] (Session 34):** [[Sprout]], his carrot golem warlock familiar, is rediscovered by [[Noisy Owlbear|Owlbear]] in the cart.
 
@@ -342,7 +351,7 @@ if (mysteries.length) {
 > [!note]- Private character knowledge — Arthur
 > Arthur awakens separately in an empty place he recognizes as home, with pale metallic hands. He senses an observer and resolves to find his brothers. The location, nature of his body and individual level remain unknown. This awakening is not established as knowledge of the surviving party.
 
-- **[[All's Well That Ends Well]] (Session 80):** Diane and Weary meet his adoptive father and promise to find and return him if he survives. Sprout is presented to Stan. A radiant octopus appears in the family well; Veldrin suspects Arthur. The party does not know the full explanation.
+- **[[All's Well That Ends Well]] (Session 80):** Diane and Weary meet Stan and present Sprout, whom Soren reported adopting in S50. Diane makes a magical contract to find and return Arthur if alive, with Weary as collateral; an Arcana check established it was not fiendish; no penalty or detailed binding mechanics were stated. Veldrin meets a radiant octopus at the well; he suspects Arthur. See restricted retrospective identification below and [[Find and Return Arthur]].
 
 - **[[Krack a Lackin]] (Session 89):** Damien contacts Diane through her sending stone and reports that Arthur, Damien and Soren are imprisoned in the Pirate Kingdom. Requests rescue and secrecy; no reply to Diane’s follow-up. This is reported survival, not verified individual physical whereabouts.
 
@@ -354,7 +363,7 @@ if (mysteries.length) {
 > The campaign note-taker confirmed all three occupants and their shared body are changeling for the character records. Human described Arthur’s earlier disguise, not his true race. Details of his independent awakened form are unverified. Do not retroactively reveal his identity to companions.
 > The campaign note-taker confirmed Arthur and Damien sometimes competed for control and have overlapping but not identical histories.
 > The player confirmed Soren as the third distinct individual and attacker at the Session 17 settlement; Wiley recalled Soren confessed to Diane, Grayson, Thornwick and Weary. Exact timing and other witnesses remain unverified. See [[Soren]].
-> Do not infer details of Arthur’s hidden appearance, purpose of later aliases, or later identity developments from the Session 6 confidence. Evidence: B07, B09–B10 and approved journals.
+> Do not infer details of Arthur’s hidden appearance, purpose of other disguises, or later identity developments from the Session 6 confidence. Evidence: B07, B09–B10 and approved journals.
 
 > [!info]- Earlier character artwork
 > ![[z_Assets/Sands of Desolation/Arthur Morgan (2).jpg|240]]
@@ -369,10 +378,14 @@ Independent abilities not yet verified.
 Independent inventory not yet verified; see [[Shared Body]] for historical equipment.
 
 > [!note]- Private character knowledge / reconstruction context
-> Owner confirms the radiant octopus is Arthur; the mechanism and party certainty are unresolved. In [[A Voice in the Void]] (80.5), Arthur intermittently regains consciousness and sensory perception. Zayn says he was recalled to New Phyrexia and is essential to restoring Damien and Soren. Arthur gives false names for his parents; Quoth is tasked to locate them. Graves apologizes for the forced separation. The relation to the S78 awakening and S80 manifestation remains unknown. Party-facing status remained Presumed Dead at that checkpoint; S89 supersedes it with Missing.
+> Owner confirms the radiant octopus is Arthur; the mechanism and party certainty are unresolved. Veldrin receives +1d4 to attacks, checks and saves until his next long rest. This is a historical effect, not a verified independent Arthur ability. In [[A Voice in the Void]] (80.5), Arthur intermittently regains consciousness and sensory perception. Zayn says he was recalled to New Phyrexia and is essential to restoring Damien and Soren, physically present but badly damaged and spiritually absent according to Zayn. Arthur gives false names for his parents; Quoth is tasked to locate them, not confirmed to have done so. Graves apologizes for the forced separation; exact timing remains unclear. The relation to the S78 awakening and S80 manifestation remains unknown. Party-facing status remained Presumed Dead at that checkpoint; S89 supersedes it with Missing.
 
 > [!warning]- Player theory — The Unforgetting
 > Emily’s earlier blue-soul/Xander hypothesis is superseded: she checked with Wiley and confirmed there was no blue soul in the procedure; Soren (red) and Damien (green) entered Xander’s body. Arthur’s origin remains unknown. The later private account establishes Arthur trapped within a war construct and unable to control it, not that he was originally a robot or has a separate permanent body. See [[Trio Origin Theory]] and [[Reconstruction/Sands of Desolation/Grand Campaign Review/Private Encounter - The Trio in the Pirate Kingdom|restricted private encounter]].
 
-> [!warning]- Stage 2 — restricted supplemental evidence
-> Latest reported private circumstances: see [[Reconstruction/Sands of Desolation/Grand Campaign Review/Private Encounter - The Trio in the Pirate Kingdom|restricted private encounter]]. The trio share one patron, [[Intrix]], manifesting in three forms; the association is retrospective/restricted, not assumed party knowledge. As of S89 the exact Sending reports all three alive and imprisoned, and the approved status is Missing. The old shared body remains destroyed. Independent post-separation mechanics remain unknown.
+
+### Private captivity and current knowledge
+> [!warning]- Restricted account (report dated December 14, 2026; play date unestablished)
+> The December 14, 2026 player clarification establishes one patron, [[Intrix]], appearing in three forms tailored to Arthur, Damien and Soren. [[Quintex, the Unforgetting|Quintex]] is Intrix’s concealment alias, not another patron; not all manifestations have been identified. [[Iferit]] is a separate individual, not a second patron. Historical knowledge and independent class mechanics are not implied. See [[Reconstruction/Sands of Desolation/Grand Campaign Review/Private Encounter - The Trio in the Pirate Kingdom|restricted private encounter]].
+>
+> Graves shows Damien a mechanical imitation of Arthur with a voice message reportedly programmed by Zayn. Intrix had already told the brothers Arthur was elsewhere. Their sister helps Damien reach a viewpoint over a war room containing an enormous ape-like mechanical construct. Arthur is conscious within this machine, unable to control it; he sees Damien, who sees the machine, and Intrix conveys the connection. The imitation is not Arthur. Damien promises to rescue his brother; success is not established. No original robotic identity, independent permanent body or new mechanical abilities are confirmed. The exact relationship to the S78 awakening, S80 manifestation and S80.5 recall remains unclear.

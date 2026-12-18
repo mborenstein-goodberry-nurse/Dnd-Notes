@@ -167,3 +167,9 @@ Passed all five review passes (48 approved decisions, including 6 final consiste
 - Nocturne journal-only, Leora deferred, Ehud retained in session journals and Creed incidental; one-shot excluded. Owner may later clarify Zach's description of two Owlbears; preserve attributed recollection, no forced identity split.
 - [[Stage 3 - Pass 6 Review]] and [[Stage 3 - Pass 6 Import Manifest]] document decisions and exact patch scope. [[Character Continuity Register]] updated through CC108; selected dependencies dispositioned.
 - Owner approved Pass 6 Live Review with one privacy correction: Noisy Owlbear’s current profile uses Zach only. Apply Grand_Review_Stage_3_Pass_6_Live_Review_Fix.zip after Pass 6; local Git checkpoint not independently verified. Pass 7 shared body follows; Pass 8 active party and Pass 9 final Stage 3 character QA remain separate.
+
+## Stage 3 — People and Character Continuity, Pass 7
+
+- Owner approved Pass 6 Live Review and first-name-only Owlbear player correction, then all six shared-body subpasses 7A–7F. Four existing core records revised; narrow corrections to Graves, Sylas, Duke Ingrail and Who Is Billy. No new characters, no quest/mystery state or journal/source/one-shot changes.
+- S78 body destroyed; three individuals Missing S89; one historical roster anchor, unchanged build levels and assignments, Arthur alignment Unknown. Billy a disguise; owner confirms Ingrail killing, controller only suspected. Private patronage, memory recovery, captivity, family and the two machines distinguished; no inferred escape or original identity.
+- [[Character Continuity Register]] updated through CC112. [[Stage 3 - Pass 7 Review]] and [[Stage 3 - Pass 7 Import Manifest]] record decisions and exact scope. Await owner Live Review before Pass 8 active party, then Pass 9 comprehensive character QA.

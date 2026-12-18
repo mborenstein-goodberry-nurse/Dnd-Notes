@@ -20,7 +20,10 @@ affiliations:
   role: Historical scientist, armorer, mechanic and supplier
   status: Former / present association unknown
   certainty: Narci testimony (Session 52)
-relations: []
+relations:
+- person: '[[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]]'
+  type: Individual who reports Sylas made him
+  certainty: Damien testimony S52; nature of creation unknown
 aliases:
 - Sylas Greymont
 summary: Reigning king of Sirvana Proper and head of House Greymont; observed in Oni form at the Pit.

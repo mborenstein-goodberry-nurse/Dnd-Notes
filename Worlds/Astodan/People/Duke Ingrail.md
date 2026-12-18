@@ -299,7 +299,7 @@ if (mysteries.length) {
 
 - **Session 2:** Approached the party as a tea-and-coffee merchant in the [[Grand Exchange]], offered dinner and lodging, and presented his enchanted-collar-wearing servants as happy. He later used poison and suppressing restraints in an attempted enslavement; the next session confirms his success.
 - **Session 2.5:** The party was imprisoned beneath his estate, where guards spoke of a coming arena fight.
-- **Session 3 / confirmed by the start of Session 4:** Presided over forced labor and the Blood Games; appeared deferential and afraid before the powerful rose-masked woman. **Ingrail was killed**, as confirmed by the player during the Batch 2 worldbuilding review. The available recordings do not establish the precise moment or method of his death. His last documented personal appearance remains in Session 3.
+- **Session 3 / confirmed by the start of Session 4:** Presided over forced labor and the Blood Games; appeared deferential and afraid before the powerful rose-masked woman. **Ingrail was killed**, as confirmed by the player during the Batch 2 worldbuilding review; Mason’s Pass 7 clarification identifies the killer as the shared body in the Billy disguise. The available recordings do not establish the precise moment or method of his death. His last documented personal appearance remains in Session 3.
 - **Session 4 — aftermath:** Xerac describes Ingrail as a source of corpses. The report establishes Xerac’s claim, not the details of the arrangement.
 
 
@@ -314,4 +314,4 @@ if (mysteries.length) {
 > Emily’s October 1, 2024 hint, in response to discussion of whether Ingrail took orders from Elrash, says the relevant man was a friend of Elrash, not under him, and asks where Elrash originally came from. The original image and antecedent are missing; do not establish the exact relationship, overwrite the party’s historical impressions or create an employer hierarchy.
 
 > [!warning]- Restricted character knowledge / retrospective evidence
-> Arthur privately disclosed his identity as Billy to Thornwick, corroborated by Mason’s recollection. The possible attribution of Ingrail’s killing to Arthur remains unverified; no separate Billy profile and no backdating party-wide knowledge. See [[Who Is Billy]].
+> Arthur privately disclosed the shared body’s guard disguise Billy to Thornwick, corroborated by Mason’s recollection. Mason now confirms the killer was Billy; Damien is suspected to have controlled the body at the time but is not confirmed. Billy was a disguise, not a separate person. See [[Shared Body]] and [[Who Is Billy]]; do not backdate party-wide knowledge.
