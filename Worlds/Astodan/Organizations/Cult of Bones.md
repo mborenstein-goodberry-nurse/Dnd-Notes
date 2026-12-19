@@ -7,7 +7,7 @@ campaigns:
 status: Unknown
 statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Skull and Bones|Skull and Bones]]'
 attitude: Unknown
-organizationType: null
+organizationType: Other
 parentOrganization: null
 relations: []
 headquarters: null
@@ -83,6 +83,8 @@ alignment: Unaligned
 >     dv.paragraph("");
 > }
 > ```
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 
@@ -299,8 +301,11 @@ if (quests.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Skull and Bones|Skull and Bones]]:** The party identifies the banner previously found among bodies as belonging to the Cult of Bones, not the Fox’s army. Finder and subsequent custody are uncertain.
+- **[[Campaigns/Sands of Desolation/Session Journal/Skull and Bones|Skull and Bones]] (Session 76):** The party identifies the banner previously found among bodies as belonging to the Cult of Bones, not the Fox’s army. Finder and subsequent custody are uncertain.
 
 ## Additional Details
 
 *Source: A37, July 9, 2026. No confirmed leader, headquarters, membership, motive or relationship to Skeletor or Xerac.*
+
+The Fox’s army is explicitly distinct from this banner. The cult’s relation to Skeletor, Xerac, their forces or Shadar-Kai survivors remains an unresolved lore question; no new alignment, leader, or reporting relationship is established.
+

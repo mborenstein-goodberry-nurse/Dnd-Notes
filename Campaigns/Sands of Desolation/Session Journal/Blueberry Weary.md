@@ -107,7 +107,7 @@ At a tavern called the **Voluptuous Breasts**, the company encountered **Calum**
 
 ### ✧ Five Guilds and a Pirate King
 
-The party learned that **five guilds operated in New Phyrexia under the Pirate King's control**: the **Sewer Rats**, **Flesh Takers**, **Extortionists**, **Brutalizers**, and **[[Worlds/Astodan/Organizations/Phantom Blades|Phantom Blades]]**. This structure suggested that power in the kingdom was divided among factions whose allegiance ultimately lay with the ruler, although the group's precise responsibilities and rivalries were not recorded.
+The party learned that **five guilds operated in New Phyrexia under the Pirate King's control**: the **Sewer Rats**, **Flesh Takers**, **[[Extortionists]]**, **[[Brutalizers]]**, and **[[Worlds/Astodan/Organizations/Phantom Blades|Phantom Blades]]**. This structure suggested that power in the kingdom was divided among factions whose allegiance ultimately lay with the ruler, although the group's precise responsibilities and rivalries were not recorded.
 
 The companions entered the **[[Pirate King's Castle|castle and court]]**, where they encountered the Pirate King's captains and attendants. The Session 15 recap identifies the ruler as **[[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]** (heard as *Graves Hellborn*); the existing NPC note uses **Hellborne**. A figure called **Damascus** was identified in the recap as the **leader of the [[Worlds/Astodan/Organizations/Phantom Blades|Phantom Blades]]**, although the name's spelling differs across the written and spoken notes. The Pirate King also had a **schnauzer**, an unexpectedly ordinary detail amid the court's intrigues.
 

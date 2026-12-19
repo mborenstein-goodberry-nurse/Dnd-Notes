@@ -68,7 +68,7 @@ summary: Pirate Kingdom ruled by Graves Hellborne, reached by the party in Sessi
 
 ## Description
 
-By [[Campaigns/Sands of Desolation/Session Journal/Blueberry Weary|Session 14]], the adventurers **arrived** in the Pirate Kingdom and encountered its functioning market, taverns, castle, and court. [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]] is its ruler. Five guilds are reported to operate under the Pirate King: **Sewer Rats, Flesh Takers, Extortionists, Brutalizers,** and [[Worlds/Astodan/Organizations/Phantom Blades|Phantom Blades]]. The market district is associated with the Extortionists. The Phantom Blades' reported leader is **Damascus** (spelling provisional). The connection of a separately mentioned **Unseen Hand** to these groups remains unknown; it should not be counted as a confirmed sixth guild.
+By [[Campaigns/Sands of Desolation/Session Journal/Blueberry Weary|Session 14]], the adventurers **arrived** in the Pirate Kingdom and encountered its functioning market, taverns, castle, and court. [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]] is its ruler. Five guilds are reported to operate under the Pirate King: **Sewer Rats, Flesh Takers, [[Extortionists]], [[Brutalizers]],** and [[Worlds/Astodan/Organizations/Phantom Blades|Phantom Blades]]. The market district is associated with the Extortionists. The Phantom Blades' reported leader is **Damascus** (spelling provisional). The connection of a separately mentioned **Unseen Hand** to these groups remains unknown; it should not be counted as a confirmed sixth guild.
 
 The party visited [[Voluptuous Breasts]], the market, a fountain and smithy, and the [[Pirate King's Castle]] over Sessions 14–15. The market, fountain and smithy remain descriptive landmarks.
 

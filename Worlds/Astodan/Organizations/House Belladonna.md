@@ -48,7 +48,7 @@ tags: []
 > **Status**
 > `INPUT[inlineSelect(option(Unknown), option(Active), option(Disbanded), option(Destroyed), option(Inactive)):status]`
 >
-> **Status As Of:** `VIEW[{statusAsOf}]`
+> **Status As Of:** `=this.statusAsOf`
 >
 > **Attitude**
 > `INPUT[inlineSelect(option(Unknown), option(Friendly), option(Neutral), option(Hostile), option(Complicated)):attitude]`
@@ -82,6 +82,8 @@ tags: []
 >     dv.paragraph("");
 > }
 > ```
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 
@@ -91,7 +93,7 @@ Original ruling house of Sirvana; later history and current status remain unclea
 
 ## Purpose & Activities
 
-Not yet established.
+Historically the original ruling house of Sirvana according to the Session 35 account. Its political institutions, precise succession, surviving members, and current activities remain unknown.
 
 ## Members & Leadership
 
@@ -237,7 +239,7 @@ if (quests.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]]:** The party learns the Belladonnas were the original ruling house. How they were succeeded and their current status remain unknown.
+- **[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]] (Session 35):** The party learns the Belladonnas were the original ruling house. How they were succeeded and their current status remain unknown.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** Diane researches the house and Isabelle’s past in the library; results not established.
 

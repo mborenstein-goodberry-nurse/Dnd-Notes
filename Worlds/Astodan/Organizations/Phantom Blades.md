@@ -48,7 +48,7 @@ tags: []
 > **Status**
 > `INPUT[inlineSelect(option(Unknown), option(Active), option(Disbanded), option(Destroyed), option(Inactive)):status]`
 >
-> **Status As Of:** `VIEW[{statusAsOf}]`
+> **Status As Of:** `=this.statusAsOf`
 >
 > **Attitude**
 > `INPUT[inlineSelect(option(Unknown), option(Friendly), option(Neutral), option(Hostile), option(Complicated)):attitude]`
@@ -82,6 +82,8 @@ tags: []
 >     dv.paragraph("");
 > }
 > ```
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 
@@ -94,7 +96,7 @@ The **Phantom Blades** are one of five named guilds operating in [[Worlds/Astoda
 ## Purpose & Activities
 
 - The adventurers begin searching for the Phantom Blades in [[Campaigns/Sands of Desolation/Session Journal/Blueberry Weary|Session 14]], led by new companion [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]].
-- The [[Campaigns/Sands of Desolation/The Party/Shared Body|shared body]], described as Arthur in the original account, is observed wearing a necklace with a **red-stained Phantom Blade emblem**. This suggests a connection but **does not establish guild membership or allegiance**. The mark's meaning and the guild's specific activities remain unknown. [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]] is a suspected member, not a confirmed one; his control of the body in this encounter is uncertain.
+- The [[Campaigns/Sands of Desolation/The Party/Shared Body|shared body]], described as Arthur in the original account, is observed wearing a necklace with a **red-stained Phantom Blade emblem**. This suggests a connection but **does not establish guild membership or allegiance**. The mark's meaning and the guild's specific activities remain unknown. [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]] has a possible association with the guild; his formal membership, role and control of the body in this encounter remain unconfirmed.
 
 
 
@@ -320,3 +322,6 @@ if (quests.length) {
 
 > [!warning]- ✧ Out-of-Character Knowledge
 >
+
+The existing Stage 3 decision retains Damascus as a provisional organization reference only. No independent personal history or verified current office is inferred. The member table includes Damien’s suspected association from the dedicated Other profile, not confirmed membership. Graves’s five guilds are listed in [[New Phyrexia]]; no sixth guild is established.
+

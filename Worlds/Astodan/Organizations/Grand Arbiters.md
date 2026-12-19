@@ -8,7 +8,7 @@ status: Active
 statusAsOf: '[[Omnomicon Question Session]]'
 attitude: Unknown
 organizationType: Religious
-parentOrganization: '[[Griffin Empire]]'
+parentOrganization: null
 relations: []
 headquarters: '[[Griffin Empire]]'
 leader: null
@@ -82,6 +82,8 @@ alignment: Unaligned
 >     dv.paragraph("");
 > }
 > ```
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 
@@ -307,4 +309,4 @@ if (quests.length) {
 
 ## Additional Details
 
-**Metadata scope:** [[Griffin Empire]] is the broad geographic base; no exact headquarters building is confirmed. The parent link records the established religious office’s affiliation with the [[Griffin Empire]] as a state, not a confirmed direct reporting chain or membership in the [[Red Church]].
+**Metadata scope:** [[Griffin Empire]] is the broad geographic base; no exact headquarters building is confirmed. The established religious office belongs to the [[Griffin Empire]] as a state; this is not a confirmed reporting chain or collective membership in the [[Red Church]]. Parent Organization remains unset because the empire is recorded as a Place.

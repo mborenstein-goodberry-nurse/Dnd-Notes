@@ -82,18 +82,20 @@ image: null
 >     dv.paragraph("");
 > }
 > ```
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 
 ## Description
 
-The Mechanical Wonders is a respected specialist-crafting guild in [[Worlds/Astodan/Places/Anvil's Flame|Anvil's Flame]], within the Dwarven Forge. Founders [[Worlds/Astodan/People/Drax|Drax]] and [[Worlds/Astodan/People/Thrax|Thrax]] met the party in [[Campaigns/Sands of Desolation/Session Journal/Cave Divers be Like|Session 7]]. Its cooperation is **conditional**, rather than evidence of outright hostility or permanent alliance. The founders spoke of longstanding ties with the [[Worlds/Astodan/People/Queen Isabel|queen]] and the Griffin Empire.
+A respected specialist-crafting guild in [[Anvil's Flame]], within the [[Dwarven Forge]], with a guild hall also encountered in Sirvana. [[Drax]] and [[Thrax]] were introduced as its founders in Session 7. They described longstanding ties with Queen Isabel and the Griffin Empire. Their cooperation with the party was initially conditional on recovering guild equipment and opposing raiders. The guild later banned the party in Session 38. The founders’ retrospective identification in the two-headed dragon attack at Helm does not establish the involvement of the guild as a whole, its dissolution, or its current leaders.
 
 ## Purpose & Activities
 
 - Builds and studies exceptional arms, armor, and magical or mechanical objects. During [[Campaigns/Sands of Desolation/Session Journal/Cave Divers be Like|Session 7]], Drax identified the recovered hemisphere as extraordinarily old, plated its gripping surface for safe carriage, and returned it to the adventurers. **The guild did not keep the artifact.**
 - Raids by [[The Wanderer's Guide to the Multiverse/Races/Duergar|duergar]] have disrupted mines, shipments, and research equipment. The founders suspect an outside collaborator; the raiders' banner resembles the mark Thornwick attributes to Baba Eris Whitewood.
-- In return for help recovering stolen equipment and opposing the raiders, the founders offered to assist with a deeper hemisphere investigation. By [[Campaigns/Sands of Desolation/Session Journal/Falatir's Sacrifice|Session 9]], the equipment had reportedly been **recovered**, but its **return to the guild is unconfirmed**.
+- In return for help recovering stolen equipment and opposing the raiders, the founders offered to assist with a deeper hemisphere investigation. By [[Campaigns/Sands of Desolation/Session Journal/Falatir's Sacrifice|Session 9]], the stolen equipment had reportedly been recovered. In S11 the founders accept the expedition's success and reward the party; precise physical handover of every item is not independently documented.
 - Drax accepted **300 gp** for three commissioned equipment enhancements in Session 7. Completion and collection were not verified in the Session 7 evidence. The player subsequently confirmed both enchantments **were completed by the end of Session 12**; their precise handoff scene remains unknown.
 
 ## Members & Leadership
@@ -305,6 +307,10 @@ if (quests.length) {
 ## Campaign History & Knowledge
 
 
+- **[[Cave Divers be Like]] (Session 7):** The group meets Drax and Thrax at the Anvil’s Flame guild compound. The founders examine and return Gideon’s hemisphere, commission equipment enhancements, and request help recovering stolen equipment and opposing the raids.
+
+- **[[Falatir's Sacrifice]] (Session 9):** The stolen mining equipment is reported recovered during the expedition; this is not an earlier confirmed guild-hall return.
+
 - **[[Amorphous Dreams|Session 11]]:** Awarded seven 500 gp bags to the company following the raiders' defeat and recovery of stolen equipment. Drax identified Gideon's hemisphere as a portion of an ancient rejuvenation engine. The brothers also helped modify Thornwick's axe. Isabelle commissioned a steel defender for 500 gp, delivered in Session 12.
 - **[[We Meet the Fox|Session 12]]:** The founders investigated **five missing rings**. Three were recovered and two remained missing. An earlier source attributes their taking to Arthur/Damien without independent confirmation in the available recordings; do not treat that attribution as fact. Guild relations continued after the incident.
 
@@ -313,6 +319,8 @@ if (quests.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Duality of Mason|Duality of Mason]] (Session 37):** The Sirvana guild hall incorporates magic-dampening materials. Thrax requests a delivery and receives necromancy-associated alloy; intended use unknown.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn that shit]] (Session 38):** Thrax bans the company from the guild after the riot and reports a theft.
+
+- **[[Perserverance]] (Session 46):** The founders are retrospectively identified as constituents of [[Cerax]], the twin-headed dragon that attacks the Helm summit. This is an encounter with the founders, not a confirmed guild operation or subsequent visit to a guild hall. Current leadership and institutional involvement remain unknown.
 
 ## Additional Details
 

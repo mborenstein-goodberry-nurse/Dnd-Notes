@@ -19,7 +19,7 @@ relations:
 headquarters: null
 leader: '[[Worlds/Astodan/People/Sylas|Sylas]]'
 aliases: []
-summary: Current ruling noble house of Sirvana; opposed by Isabelle’s restoration effort and responsible for Thornwick’s captivity.
+summary: Noble house last established ruling Sirvana Proper under Sylas; opposed by Isabelle’s restoration effort.
 image: null
 tags: []
 ---
@@ -88,22 +88,24 @@ tags: []
 >     dv.paragraph("");
 > }
 > ```
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 
 ## Description
 
-The ruling noble house of [[Worlds/Astodan/Places/Sirvanna Proper|Sirvanna Proper]], reported as the current rulers of Sirvana in the party’s earlier accounts, succeeding [[Worlds/Astodan/Organizations/House Belladonna|House Belladonna]]. The Greymonts reportedly practice unusual rituals based on status. Their precise nature and the circumstances of the change in rule are unresolved.
+The noble house last established ruling [[Worlds/Astodan/Places/Sirvanna Proper|Sirvanna Proper]], reported as the current rulers of Sirvana in the party’s earlier accounts, succeeding [[Worlds/Astodan/Organizations/House Belladonna|House Belladonna]]. The Greymonts reportedly practice unusual rituals based on status. Their precise nature and the circumstances of the change in rule are unresolved.
 
 The party’s conflict with the Greymonts escalates at the royal ball, where [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] is captured. [[Worlds/Astodan/People/Sylas|Sylas]] is the confirmed head of the house and last established reigning king of Sirvana Proper (Session 43; DM clarification). The leadership field is not confirmation he remained on the throne after the summit. The party explicitly proposes unseating him at the Helm summit. [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] and her supporters challenge the Greymonts’ rule; the pamphlets accuse them of taking her throne wrongfully, a political claim rather than independently verified history.
 
 ## Purpose & Activities
 
-Exercises ruling authority over the central kingdom; its reported status-based rituals are not understood. Greymont forces capture Thornwick following the royal ball. The house funded the charter of [[Worlds/Astodan/Organizations/House Waveland|House Waveland]], according to the Omnomicon, without a known alliance or obligation of fealty. Opposition to the Greymont rule is central to [[Campaigns/Sands of Desolation/Quest Board/Reunite the Kingdom of Sirvana|Reunite the Kingdom of Sirvana]].
+Last established exercising ruling authority over the central kingdom; its reported status-based rituals are not understood. Greymont forces capture Thornwick following the royal ball. The house funded the charter of [[Worlds/Astodan/Organizations/House Waveland|House Waveland]], according to the Omnomicon, without a known alliance or obligation of fealty. Opposition to the Greymont rule is central to [[Campaigns/Sands of Desolation/Quest Board/Reunite the Kingdom of Sirvana|Reunite the Kingdom of Sirvana]].
 
 ## Members & Leadership
 
-- [[Worlds/Astodan/People/Sylas|Sylas]] — confirmed head of house and reigning king of Sirvana Proper. His Oni form is witnessed during the rescue at [[Worlds/Astodan/Places/The Pit|The Pit]] in Session 43.
+- [[Worlds/Astodan/People/Sylas|Sylas]] — confirmed head of house and last established reigning king of Sirvana Proper. His Oni form is witnessed during the rescue at [[Worlds/Astodan/Places/The Pit|The Pit]] in Session 43.
 - Other members, command structure and headquarters are not identified.
 
 ```dataviewjs
@@ -311,12 +313,16 @@ if (quests.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]]:** The party learns the Greymonts currently rule Sirvana, succeeding the Belladonnas. Their alleged status-based rituals are reported in Zach’s notes; nature and historical circumstances remain unknown.
+- **[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]] (Session 35):** The party learns the Greymonts currently rule Sirvana, succeeding the Belladonnas. Their alleged status-based rituals are reported in Zach’s notes; nature and historical circumstances remain unknown.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Thornwick attacks the Greymonts during the royal ball conflict and is captured.
 - **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Thornwick’s captivity is reported; Kris suspects the king in the loss of nine years, without confirmation.
 - **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Thornwick is rescued; Sylas’s Oni form is revealed to the party.
 - **[[Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood|Touching Kona's Wood]] (Session 44):** The Omnomicon reports funding of Waveland’s charter but no fealty or known alliance. Kona’s pamphlets accuse the Greymonts of wrongfully taking Isabelle’s throne.
 - **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** The party proposes unseating Sylas at the summit. The house’s status after the dragon attack is not independently established.
+
+- **[[Perserverance]] (Session 46):** The summit attack continues after the assembled delegations signed the reunification agreement in Session 45. Sylas’s attendance, assent, deposition or the house’s role in the events are not confirmed.
+
+- **[[Old Friends, New Allies]] (Session 79):** Isabelle retires from adventuring and returns to Sirvana to attend to its turmoil. This does not establish the Greymonts’ removal or the restoration of a central government.
 
 ## Additional Details

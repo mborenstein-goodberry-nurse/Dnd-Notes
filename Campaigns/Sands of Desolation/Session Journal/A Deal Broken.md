@@ -62,7 +62,7 @@ gameDate: Unknown (historical date not verified)
 > > [!tip|session-scenes]- Detailed scene overview (expand)
 > > **The morning after the surges**
 > > - The company gathers in the Pirate King's conference room for breakfast after a long rest. Their temporary Wild Magic alterations have ended, including the expiration of Weary's temporary 60-foot Truesight. The group discusses its next route through the Wastes or via surrounding seas, then chooses the overland journey.
-> > - [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]] arrives looking troubled and asks the group to vacate the room for a high-priority contact with whom he has made several deals. On the stairs they pass [[Worlds/Astodan/People/Pleasure|Pleasure]], familiar to Diane and identified by the DM as leader of the **Guild of Legends**.
+> > - [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]] arrives looking troubled and asks the group to vacate the room for a high-priority contact with whom he has made several deals. On the stairs they pass [[Worlds/Astodan/People/Pleasure|Pleasure]], familiar to Diane and identified by the DM as leader of the **[[Guild of Legends]]**.
 > > - **Pleasure slips a note into Diane's pocket** as they pass (player-confirmed). It references **Sun Home** and promises another meeting; Diane is badly shaken. Owlbear sees only blank paper. Pleasure's role as **deliverer** is confirmed, but the note's author is not.
 > > ---
 > > **Potions, a newcomer, and the caravan**

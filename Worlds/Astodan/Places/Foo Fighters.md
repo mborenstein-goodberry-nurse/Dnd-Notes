@@ -74,7 +74,7 @@ The **Foo Fighters** are described in the player's original worldbuilding as an 
 
 ### What the party encountered (Sessions 16–17)
 
-The party reached this territory after escaping a skeletal pursuer and a supernatural storm. The storm stopped at the border. Within the territory, the company encountered a devastated settlement belonging to the **Outskirts clan**, led by [[Worlds/Astodan/People/Kenneth Stormjaw|Kenneth Stormjaw]]. The session notes report **approximately 20–30 clans** in the territory. The **Iron Shadows** were described as behaving like secret police and included a reported hobgoblin enforcer; their official authority, precise organization, and role in the massacre have not been established.
+The party reached this territory after escaping a skeletal pursuer and a supernatural storm. The storm stopped at the border. Within the territory, the company encountered a devastated settlement belonging to the **[[Outskirts Clan|Outskirts clan]]**, led by [[Worlds/Astodan/People/Kenneth Stormjaw|Kenneth Stormjaw]]. The session notes report **approximately 20–30 clans** in the territory. The **Iron Shadows** were described as behaving like secret police and included a reported hobgoblin enforcer; their official authority, precise organization, and role in the massacre have not been established.
 
 The setting's broad **orc political identity** should not obscure the **goblin inhabitants** and clans encountered in Session 17. Kenneth's local chieftainship does not prove that he is the kingdom's rumored overarching chieftain.
 

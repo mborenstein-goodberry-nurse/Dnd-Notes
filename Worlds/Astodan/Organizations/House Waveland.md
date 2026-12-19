@@ -16,7 +16,7 @@ relations:
 headquarters: null
 leader: null
 aliases: []
-summary: Noble house controlling the Waveland fiefdom; probably founded by Dimitri and Kalder Waveland.
+summary: Noble house associated with the Waveland fiefdom; probably founded by Dimitri and Kalder Waveland.
 image: null
 tags: []
 ---
@@ -86,6 +86,8 @@ tags: []
 >     dv.paragraph("");
 > }
 > ```
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 
@@ -314,3 +316,6 @@ if (quests.length) {
 
 > [!warning]- ✧ Out-of-Character Knowledge
 >
+
+The fiefdom and the noble house are related but separate records: [[Worlds/Astodan/Places/Waveland|Waveland]] is the geographic fiefdom. Charter funding does not prove current suzerainty, fealty, alliance, or a reporting relationship.
+

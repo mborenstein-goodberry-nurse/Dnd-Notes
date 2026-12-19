@@ -8,12 +8,12 @@ status: Active
 statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Session 79]]'
 attitude: Friendly
 organizationType: Military
-parentOrganization: '[[Queen Isabel]]'
+parentOrganization: null
 relations: []
 headquarters: '[[Griffin Empire]]'
 leader: null
 aliases: []
-summary: Traditional paladin order of the Griffin Empire, increasingly displaced to the outer ring.
+summary: Traditional paladin order loyal to Queen Isabel; protects outlying settlements and helps contain resistance as Griffin Home rebuilds.
 image: null
 tags: []
 alignment: Unaligned
@@ -82,6 +82,8 @@ alignment: Unaligned
 >     dv.paragraph("");
 > }
 > ```
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 
@@ -300,7 +302,7 @@ if (quests.length) {
 
 ## Campaign History & Knowledge
 
-- **[[All the Homies love Garth the Guild Guard]]:** Traditional paladin order of the [[Griffin Empire]]. [[Garth]] describes its displacement toward the outer settlements and continued protection there.
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Traditional paladin order of the [[Griffin Empire]]. [[Garth]] describes its displacement toward the outer settlements and continued protection there.
 
 - **[[Hit the Ground Running]] (Session 68):** Traditional guards are observed alongside red-insignia troops at the middle wall; tension between the forces is visible. Not every conventional guard is independently identified as a member of the Old Guard.
 
@@ -310,4 +312,7 @@ if (quests.length) {
 
 ## Additional Details
 
-**Metadata scope:** [[Griffin Empire]] is the broad geographic base; no exact headquarters building is confirmed. The parent link records the order’s allegiance to [[Queen Isabel]] herself, not a claim that she personally directs its daily operations. Its operational leadership remains unknown.
+**Metadata scope:** [[Griffin Empire]] is the broad geographic base; no exact headquarters building is confirmed. The order’s allegiance to [[Queen Isabel]] herself is historical and established, but does not mean she personally directs its daily operations. Parent Organization is unset because a monarch is not a separate organization. Its operational leadership remains unknown.
+
+[[Garth]] is a confirmed paladin/guard, and [[Captain Richard]] has a probable affiliation (not a confirmed rank within the order). The latter’s S80 border authority is an individual duty, not the wider order’s new checkpoint or verified command position.
+

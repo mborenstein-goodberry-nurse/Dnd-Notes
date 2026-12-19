@@ -5,7 +5,7 @@
 
 ## Stage 4 intake and scope
 
-**Historical freeze:** canonical S90 / legacy S94, December 11, 2026. Option B review; S49.5 Halloween one-shot excluded. The Stage 4 initial export includes every byte of the approved Stage 3 Pass 9 overlay (36 files). At intake: 64 Place notes, 14 Organization notes, two historical event notes, one world map note and six theory notes (87 primary records). Pass 1 adds one sourced Place, Draconian Empire (88 tracked primary records). Pass 2 adds five sourced Place records (93 tracked primary records; 70 Places). Counts are files, not distinct entities or mysteries; campaign journals, approved batch records, relevant People, item, quest/mystery and supplemental evidence are corroboration, not separately counted primary Stage 4 records.
+**Historical freeze:** canonical S90 / legacy S94, December 11, 2026. Option B review; S49.5 Halloween one-shot excluded. The Stage 4 initial export includes every byte of the approved Stage 3 Pass 9 overlay (36 files). At intake: 64 Place notes, 14 Organization notes, two historical event notes, one world map note and six theory notes (87 primary records). Pass 1 adds one sourced Place, Draconian Empire (88 tracked primary records). Pass 2 adds five sourced Place records (93 tracked primary records; 70 Places). Pass 3 adds five sourced Organization records (98 tracked primary records; 19 Organizations). Counts are files, not distinct entities or mysteries; campaign journals, approved batch records, relevant People, item, quest/mystery and supplemental evidence are corroboration, not separately counted primary Stage 4 records.
 
 IDs below are stable for Stage 4 continuity. Keep the original row IDs in subsequent passes; update dispositions with evidence and retain earlier decisions. An initial assignment is provisional, not an assertion all later content is known. A file can have an initial pass and relevant later cross-checks. New records receive new IDs.
 
@@ -79,20 +79,20 @@ IDs below are stable for Stage 4 continuity. Keep the original row IDs in subseq
 | WB064 | [[Worlds/Astodan/Places/Yomen's Rest\|Yomen's Rest]] | 2 | Approved; Provisional Templars parent retained; Grand Bridge lead retained below. Alias control added. |
 | WB065 | [[Worlds/Astodan/Places/Zorth's Emporium\|Zorth's Emporium]] | 2 | Approved; Earlier shop encounters and S59 stationary cave/relocating entrances; parent unknown. Alias control added. |
 | WB066 | [[Worlds/Astodan/Maps/Astrodan\|Astodan World Map]] | 1 / 7 | Approved alias only; filename, map artwork, Leaflet identity and coordinates preserved. Technical audit later. |
-| WB067 | [[Worlds/Astodan/Organizations/Arcana Unleashed\|Arcana Unleashed]] | 3 | Pending — leadership, membership, status, relationships. |
-| WB068 | [[Worlds/Astodan/Organizations/Cult of Bones\|Cult of Bones]] | 3 | Pending — leadership, membership, status, relationships. |
-| WB069 | [[Worlds/Astodan/Organizations/Fey Fairy Alliance\|Fey Fairy Alliance]] | 3 | Pending — leadership, membership, status, relationships. |
-| WB070 | [[Worlds/Astodan/Organizations/Grand Arbiters\|Grand Arbiters]] | 3 | Pending — leadership, membership, status, relationships. |
-| WB071 | [[Worlds/Astodan/Organizations/House Belladonna\|House Belladonna]] | 3 | Pending — leadership, membership, status, relationships. |
-| WB072 | [[Worlds/Astodan/Organizations/House Greymont\|House Greymont]] | 3 | Pending — leadership, membership, status, relationships. |
-| WB073 | [[Worlds/Astodan/Organizations/House Veldrama\|House Veldrama]] | 3 | Pending — leadership, membership, status, relationships. |
-| WB074 | [[Worlds/Astodan/Organizations/House Waveland\|House Waveland]] | 3 | Pending — leadership, membership, status, relationships. |
-| WB075 | [[Worlds/Astodan/Organizations/Mechanical Wonders\|Mechanical Wonders]] | 3 | Pending — leadership, membership, status, relationships. |
-| WB076 | [[Worlds/Astodan/Organizations/Old Guard\|Old Guard]] | 3 | Pending — leadership, membership, status, relationships. |
-| WB077 | [[Worlds/Astodan/Organizations/Phantom Blades\|Phantom Blades]] | 3 | Pending — leadership, membership, status, relationships. |
-| WB078 | [[Worlds/Astodan/Organizations/Red Church\|Red Church]] | 3 | Pending — leadership, membership, status, relationships. |
-| WB079 | [[Worlds/Astodan/Organizations/Red Templars\|Red Templars]] | 3 | Pending — leadership, membership, status, relationships. |
-| WB080 | [[Worlds/Astodan/Organizations/Vindicators\|Vindicators]] | 3 | Pending — leadership, membership, status, relationships. |
+| WB067 | [[Worlds/Astodan/Organizations/Arcana Unleashed\|Arcana Unleashed]] | 3 | Approved; Disbanded before Equalizer War; five corroborated historical members, Sylas associate, Drax not confirmed. Restricted later scene distinct. Alias control added. |
+| WB068 | [[Worlds/Astodan/Organizations/Cult of Bones\|Cult of Bones]] | 3 | Approved; Other; S76 banner distinct from Fox’s army, status/attitude and links unknown. Alias control added. |
+| WB069 | [[Worlds/Astodan/Organizations/Fey Fairy Alliance\|Fey Fairy Alliance]] | 3 | Approved; Filled description/purpose/history; former king Thornwick; Unknown attitude and condition; legacy title retained. Alias control added. |
+| WB070 | [[Worlds/Astodan/Organizations/Grand Arbiters\|Grand Arbiters]] | 3 | Approved; Distinct established office, Active/S68.5; Alaric’s later standing unknown; state allegiance, no parent organization. Alias control added. |
+| WB071 | [[Worlds/Astodan/Organizations/House Belladonna\|House Belladonna]] | 3 | Approved; S35 original ruling house, S36 research; succession and present condition Unknown. Alias control added. |
+| WB072 | [[Worlds/Astodan/Organizations/House Greymont\|House Greymont]] | 3 | Approved; Last established rule and Sylas headship; no later sovereign outcome, rivalry and funding preserved. Alias control added. |
+| WB073 | [[Worlds/Astodan/Organizations/House Veldrama\|House Veldrama]] | 3 | Approved; S46 treaty, S79 Isabelle return; no implemented republic or confirmed formal leadership. Alias control added. |
+| WB074 | [[Worlds/Astodan/Organizations/House Waveland\|House Waveland]] | 3 | Approved; Probable co-founders; charter funding, no fealty/alliance; separate fiefdom. Alias control added. |
+| WB075 | [[Worlds/Astodan/Organizations/Mechanical Wonders\|Mechanical Wonders]] | 3 | Approved; S7–12 service, S36–38 Sirvana hall and ban, S46 founders distinct from guild; Active/Complicated/S38. Alias control added. |
+| WB076 | [[Worlds/Astodan/Organizations/Old Guard\|Old Guard]] | 3 | Approved; Active/Friendly/S79; Garth confirmed, Richard probable; allegiant to queen, no parent organization. Alias control added. |
+| WB077 | [[Worlds/Astodan/Organizations/Phantom Blades\|Phantom Blades]] | 3 | Approved; Damascus provisional; Damien possible association, control unknown; no sixth guild. Alias control added. |
+| WB078 | [[Worlds/Astodan/Organizations/Red Church\|Red Church]] | 3 | Approved; Unknown post-defeat existence; Biara historical figurehead, Alaric historical office; S79 resistance not specific. Alias control added. |
+| WB079 | [[Worlds/Astodan/Organizations/Red Templars\|Red Templars]] | 3 | Approved; Unknown after Biara; last observed S68; broad state affiliation only. Alias control added. |
+| WB080 | [[Worlds/Astodan/Organizations/Vindicators\|Vindicators]] | 3 | Approved; Unknown after S70; Vandur historical; Black Guards combatants not independent organization. Alias control added. |
 | WB081 | [[Worlds/Astodan/History/Equalizer War\|Equalizer War]] | 4 | Pending — historical chronology and source attribution. |
 | WB082 | [[Worlds/Astodan/History/Fragmentation of Sirvana\|Fragmentation of Sirvana]] | 4 | Pending — historical chronology and source attribution. |
 | WB083 | [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Drax and Thrax Shared Identity Theory\|Drax and Thrax Shared Identity Theory]] | 6 | Pending — lore and knowledge-boundary reconciliation. |
@@ -108,10 +108,16 @@ IDs below are stable for Stage 4 continuity. Keep the original row IDs in subseq
 | WB092 | [[Worlds/Astodan/Places/Critterer Crawlies\|Critterer Crawlies]] | 2 | Approved; New record. S58 tavern visit; Active/Friendly. Alias control added. |
 | WB093 | [[Worlds/Astodan/Places/Voluptuous Breasts\|Voluptuous Breasts]] | 2 | Approved; New record. S14 tavern encounter; Active/Indifferent; later tavern identity unconfirmed. Alias control added. |
 
+| WB094 | [[Worlds/Astodan/Organizations/Hydra's Heart\|Hydra's Heart]] | 3 | Approved; New profile. Attributed historical five-person government, Pleasure among known figures; current status Unknown. Alias control added. |
+| WB095 | [[Worlds/Astodan/Organizations/Guild of Legends\|Guild of Legends]] | 3 | Approved; New profile. Active/S16 by continued-existence presumption; reported leader Pleasure, current office, purpose and relationship to other guilds Unknown. Alias control added. |
+| WB096 | [[Worlds/Astodan/Organizations/Outskirts Clan\|Outskirts Clan]] | 3 | Approved; New profile. Kenneth historical chieftain S17; settlement devastation not entire clan destruction. Alias control added. |
+| WB097 | [[Worlds/Astodan/Organizations/Extortionists\|Extortionists]] | 3 | Approved; New profile. Reported guild, market association S14–15; leader unknown. Alias control added. |
+| WB098 | [[Worlds/Astodan/Organizations/Brutalizers\|Brutalizers]] | 3 | Approved; New profile. Reported guild S14–15; Joey necklace not proof of membership. Alias control added. |
+
 ## Cross-pass dependencies
 
 - Pass 2: approved and applied. All 38 assigned existing locations and five newly sourced locations dispositioned, aliases displayed in all 43. Griffin Hall, Barnacle Boys and Grand Bridge retained as contextual leads rather than independent profiles. City of Brass (Shadowfell) distinct from City of Rust; Necropolis/Hallowed Bastion consolidated. No S91 updates before integration. Two planar Place notes remain for Pass 5.
-- Pass 3: organization and political continuity. Preserve Stage 3 CC051/CC052 carryovers: regional authority, Scarro threshold, historic rulers, Sylas founding ambiguity, and Waveland charter. Review political arrangements without inferring a signed treaty equals implemented government.
+- Pass 3: approved and applied. All 14 original organizations and five new profiles dispositioned; alias infobox/template parity. State/place affiliations and individual allegiance are described, not represented as parentOrganization links to non-Organizations. Preserve historic leadership, Scarro/Damascus threshold, Waveland charter, and signed treaty versus implemented government. Sewer Rats, Flesh Takers, Unseen Hand and Iron Shadows remain contextual; Fox’s army, Shadar-Kai survivors and Black Guards remain within existing lore/locations/entities pending further evidence. Carry unresolved cosmological and supernatural relationships to Passes 5–6.
 - Pass 4: Equalizer War chronology and Scorpinox/Sorcerer Kingdom naming, reported Gleaming Lands–Griffin Empire war, Fragmentation of Sirvana, and other significant events supported by existing evidence. No new dates invented.
 - Pass 5: religion and cosmology; Astodan-specific planes, portal access vs containment, divine hierarchy and religious institutions. Distinguish claimed theology from established supernatural rules.
 - Pass 6: supernatural phenomena and interconnected lore, including soul identity, planar convergence/spires and undead processes. Split into topic-specific subpasses if necessary; the existing six theory records do not exhaust the lore evidence. Preserve restricted knowledge and uncertainty, no hidden outcome lookup. Items/mechanical builds remain Stage 5.
@@ -124,3 +130,11 @@ IDs below are stable for Stage 4 continuity. Keep the original row IDs in subseq
 Owner requests universal Alias visibility/editability in applicable infoboxes, rolled out pass by pass. Applied the exact NPC Meta Bind field (Aliases, inlineList) to all 25 disposed regional Place records, including empty alias lists, and to the Place template for future records. Alias values, including private/withheld aliases, are not modified by this display change. Map has no Place infobox; its alias metadata is unchanged. Apply to remaining Place notes as they are reviewed in later passes; evaluate other applicable note types and matching creation templates during their own passes. Track coverage in Stage 4 QA and carry framework-wide completion to the final technical audit. No bulk changes to unrelated notes or templates.
 
 WB008 City of Rust had an empty campaign history; filled with qualified evidence from original briefing (p. 47), earlier naming clarification (Equalizer War), Sessions 27, 52, 63, and the unnumbered Wastes expedition (Batch 12, Source 11; companions rejoin in S37). The description, alias, status, parent and other frontmatter are unchanged. No confirmed Material Plane entry, no conflation with Shadowfell travel, no new status checkpoint.
+
+## Pass 3 live rendering correction
+
+- Owner approved organization information; reported literal wiki-link text in Status As Of on some profiles. Nine Organization notes and the Organization creation template now use the same Dataview inline status checkpoint expression as NPCs and Places; all 19 organization profiles are consistent. Status metadata, actual links, descriptions, aliases, images, existing DataviewJS queries and all other content unchanged. See [[Stage 4 - Pass 3 Live Review Fix Manifest]].
+
+## Pass 3 organization status standard
+
+- Owner approved the continued-existence standard and recheck of all 19 Organizations. Guild of Legends changed Unknown to Active; status checkpoint S16 unchanged. Ten Active, eight Unknown, one Disbanded; all other statuses retained. See [[Stage 4 - Pass 3 Organization Status Review]] and [[Review Standards and Scope]].

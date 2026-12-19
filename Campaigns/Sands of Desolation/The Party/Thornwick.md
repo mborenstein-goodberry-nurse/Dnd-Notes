@@ -20,7 +20,11 @@ level: 17
 startingLevel: 9
 home: '[[Feywild]]'
 location: '[[Shadowfell (Astodan)]]'
-affiliations: []
+affiliations:
+- organization: '[[Worlds/Astodan/Organizations/Fey Fairy Alliance|Fey Fairy Alliance]]'
+  role: Former king
+  status: Former
+  certainty: Thornwick testimony and preexisting kingdom record; formal name unverified
 relations:
 - person: '[[Baba Eris Whitewood]]'
   type: Enemy; Thornwick attributes his exile and skull curse to her

@@ -8,7 +8,7 @@ status: Unknown
 statusAsOf: '[[What Goes Up, Must Come Down]]'
 attitude: Hostile
 organizationType: Military
-parentOrganization: '[[Griffin Empire]]'
+parentOrganization: null
 relations: []
 headquarters: '[[Griffin Empire]]'
 leader: null
@@ -82,6 +82,8 @@ alignment: Unaligned
 >     dv.paragraph("");
 > }
 > ```
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 
@@ -305,6 +307,8 @@ if (quests.length) {
 
 - **[[What Goes Up, Must Come Down]] (Session 70):** Four Black Guards banished for 24 hours; remaining corrupted paladins burn on Biara’s defeat. This does not establish the fate of every Vindicator.
 
+- **[[Old Friends, New Allies]] (Session 79):** The capital rebuilds and residual resistance is largely contained, without a new confirmed checkpoint for the Vindicators or Vandur Hillcrest’s individual affiliation.
+
 ## Additional Details
 
-**Metadata scope:** [[Griffin Empire]] is the broad geographic base; no exact headquarters building is confirmed. The parent link records broad affiliation with the [[Griffin Empire]] as a state; the encountered Vindicators serve the Red Queen, but their precise reporting hierarchy remains unknown.
+**Metadata scope:** [[Griffin Empire]] is the broad geographic base; no exact headquarters building is confirmed. The affiliation with the [[Griffin Empire]] is historical state allegiance; the encountered Vindicators served the Red Queen, but precise reporting hierarchy remains unknown. Parent Organization is unset. The Black Guards in S69–70 are the encountered transformed combatants, not proof of an independent organization or a universal Vindicator transformation.

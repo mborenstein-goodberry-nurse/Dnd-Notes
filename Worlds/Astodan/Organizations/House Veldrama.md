@@ -86,12 +86,14 @@ tags: []
 >     dv.paragraph("");
 > }
 > ```
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 
 ## Description
 
-[[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle Veldrama]] bears the Veldrama name and house symbol. The house is associated with her former rule and campaign to reunite Sirvana. Its membership, current formal leadership and surviving estates are not established.
+[[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle Veldrama]] bears the Veldrama name and house symbol. The house is associated with her former rule and campaign to reunite Sirvana, including her return to Sirvana in S79; no completed restoration or new formal leadership is established. Its membership, current formal leadership and surviving estates are not established.
 
 Ben confirms the house existed before Isabelle’s reign. She was of modest means before her rise through Falatir’s attraction to her. Exact descent, marriage or legal mechanism of house membership and its founding date remain unknown. *Source: [[2026-12-10 Batch 21 Supplemental Clarifications]].*
 
@@ -309,6 +311,10 @@ if (quests.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood|Touching Kona's Wood]] (Session 44):** Kona prepares pamphlets bearing the house symbol and slogan “Vive Veldrama!”
 - **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** Isabelle revises the pamphlets and seeks support at the summit; her supporters aim to unseat Sylas. Current formal leadership and other members remain unknown.
+
+- **[[Perserverance]] (Session 46):** The reunification treaty signed by the assembled delegations and Isabelle in Session 45 survives the attack. [[Giles McCreedy]] later holds the agreement; this does not implement the new government.
+
+- **[[Old Friends, New Allies]] (Session 79):** Isabelle returns to Sirvana to attend to the kingdom’s turmoil. Her intended Syndicalist Republic is not established as an implemented government; formal house leadership and other surviving members remain unconfirmed.
 
 ## Additional Details
 

@@ -18,7 +18,15 @@ statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Dea
 location: '[[Worlds/Astodan/Places/New Phyrexia]]'
 home: null
 origin: null
-affiliations: []
+affiliations:
+- organization: '[[Worlds/Astodan/Organizations/Hydra''s Heart|Hydra''s Heart]]'
+  role: Reported historical governing figure
+  status: Unknown
+  certainty: Original world overview p. 42; current office unknown
+- organization: '[[Worlds/Astodan/Organizations/Guild of Legends|Guild of Legends]]'
+  role: Reported leader
+  status: Unknown
+  certainty: DM identified role S16; current standing unknown
 relations:
 - person: '[[Worlds/Astodan/People/Duke Ingrail|Duke Ingrail]]'
   type: Subordinate who visibly deferred to her authority
@@ -66,7 +74,7 @@ portrait: null
 ## Description
 At the Session 3 reception at [[Ingrail's Estate]], Diane encountered an influential woman in elegant rose-colored clothing and a pale pink-white **porcelain masquerade mask** with painted red lips. Her face was largely obscured. A metal claw-like nail ornament cut [[Diane]]'s chin when she seized it. Diane described the stranger as **Rose**, a nickname, rather than an introduced name. In a later **private** Session 11 conversation, [[Thrax]] identified this woman as **Pleasure**.
 
-In [[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]], the DM identified Pleasure as **leader of the Guild of Legends**. She was physically seen at [[Worlds/Astodan/Places/New Phyrexia]] heading to meet Graves. Her goals, and the Guild’s relationship (if any) to Graves’s five listed guilds, remain unestablished.
+In [[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]], the DM identified Pleasure as **leader of the [[Guild of Legends]]**. She was physically seen at [[Worlds/Astodan/Places/New Phyrexia]] heading to meet Graves. Her goals, and the Guild’s relationship (if any) to Graves’s five listed guilds, remain unestablished.
 
 
 ## Relationships & Affiliations
@@ -313,7 +321,7 @@ if (mysteries.length) {
 
 ## Additional Details
 
-The original world overview (p. 42) describes Pleasure as leader of Hydra’s Heart, one of five Gilded Lands leadership figures. Session 16 separately names her as leader of the Guild of Legends. These are attributed historical roles; their relationship and her current offices are unknown. Neither is established as one of the Pirate King’s five guilds. No formal affiliation inferred without a resolved organization record.
+The original world overview (p. 42) lists Pleasure among the five Gilded Lands governing figures collectively known as [[Hydra's Heart]]. Session 16 separately identifies her as leader of the [[Guild of Legends]]. These are attributed historical roles; their relationship and her current offices are unknown. Neither organization is established as one of the Pirate King’s five guilds.
 - **Historical alias:** “Rose” / “Rose Lady” reflects Diane’s Session 3 descriptive nickname. In early-session journals, link as `[[Pleasure|Rose]]` (or `[[Pleasure|the rose-masked woman]]`) to **retain the name the party used at the time**.
 - **Historical identity note:** The separate `Rose (Masked Woman).md` note has been merged into this one. No second individual is implied.
 - **Sources:** Original Session 3 recording (B03), original Google Docs (Session 3 and Rose Lady entry), and Session 11 private Thrax conversation (B17). Identity first confirmed **to Diane**, not necessarily the rest of the party.

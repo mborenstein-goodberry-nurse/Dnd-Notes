@@ -82,6 +82,8 @@ alignment: Unaligned
 >     dv.paragraph("");
 > }
 > ```
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 
@@ -301,13 +303,15 @@ if (quests.length) {
 
 ## Campaign History & Knowledge
 
-- **[[All the Homies love Garth the Guild Guard]]:** Emerging religious following centered on the Red Queen. [[Garth]] reports red bishops and growing influence in the inner city; [[Zonk]] reports red paladins. Nature and goals unresolved.
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Emerging religious following centered on the Red Queen. [[Garth]] reports red bishops and growing influence in the inner city; [[Zonk]] reports red paladins. Nature and goals unresolved.
 
 - **[[Hit the Ground Running]] (Session 68):** Scribes publicly spread the Red Queen’s gospel; [[Alaric]] presents an infernal contract to [[Biara]].
 
 - **[[Omnomicon Question Session]] (Session 68.5):** [[Omnomicon]] attributes [[Alaric]]’s greater religious influence to the leadership change.
 
 - **[[What Goes Up, Must Come Down]] (Session 70):** Biara is defeated; Alaric assists in rescuing Queen Isabel. No dissolution, legal status, or collective allegiance change is established.
+
+- **[[Old Friends, New Allies]] (Session 79):** The capital is rebuilding and the Old Guard and imperial forces largely contain residual resistance. The Red Church’s legal status, surviving membership and collective attitude are not specifically established.
 
 ## Additional Details
 

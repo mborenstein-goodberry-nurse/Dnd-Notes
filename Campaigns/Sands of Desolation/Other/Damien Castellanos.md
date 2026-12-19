@@ -108,7 +108,7 @@ Damien and Arthur shared many experiences but were not interchangeable people. D
 
 ## Relationships & Affiliations
 
-Damien has a **possible association with** of the [[Phantom Blades]]. In [[Blueberry Weary|Session 14]], the dark-haired shared body bore a red-stained guild emblem on its necklace and appeared familiar with Graves. Damien's control of the body in that scene and formal guild membership remain unconfirmed. Formal membership, role and current status are unknown.
+Damien has a **possible association with** the [[Phantom Blades]]. In [[Blueberry Weary|Session 14]], the dark-haired shared body bore a red-stained guild emblem on its necklace and appeared familiar with Graves. Damien's control of the body in that scene and formal guild membership remain unconfirmed. Formal membership, role and current status are unknown.
 
 ```dataviewjs
 const current = dv.current();
