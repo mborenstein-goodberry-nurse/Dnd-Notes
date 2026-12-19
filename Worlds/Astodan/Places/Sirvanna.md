@@ -75,7 +75,7 @@ The Sun Religion of Apollo is particularly important in Sun Home; [[Worlds/Astod
 
 *Source: original Google Docs notes, pp. 40 and 46.*
 
-Isabelle’s intended political structure for a reunified realm is a **Syndicalist Republic**. At the Helm summit, all assembled vassal-state leaders signed the treaty before the attack (DM-confirmed in Session 45). Ben confirms all signed including Isabelle, that the contract survived, and that support from Sun Home and the Templars preceded the summit. This does not establish signatures from absent kingdoms (including Sirvana Proper’s ruling house), implementation of the intended republic, or successful displacement of Sylas. *Source: [[2026-12-10 Batch 21 Supplemental Clarifications]].*
+Isabelle’s intended political structure for a reunified realm is a **Syndicalist Republic**. At [[The Helm Summit|the Helm summit]], all assembled vassal-state leaders signed the treaty before the attack (DM-confirmed in Session 45). Ben confirms all signed including Isabelle, that the contract survived, and that support from Sun Home and the Templars preceded the summit. This does not establish signatures from absent kingdoms (including Sirvana Proper’s ruling house), implementation of the intended republic, or successful displacement of Sylas. *Source: [[2026-12-10 Batch 21 Supplemental Clarifications]].*
 
 ## Notable Locations
 ```dataviewjs

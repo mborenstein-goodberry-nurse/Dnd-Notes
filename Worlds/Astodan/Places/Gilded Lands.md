@@ -70,7 +70,7 @@ image: null
 
 A kingdom on [[The Grand Eye]] marked by stark inequalities, slavery and human-supremacist prejudice. The wealthy [[Grand Exchange]] and [[Duke Ingrail]]'s estate contrast with the conditions of enslaved people. The [[Tower of Icarus]] lies in the borderlands toward the [[Dwarven Forge]]. Following the awakening of the Necropolis, the lands are reportedly overrun by undead; the condition of individual settlements and the government remains uncertain.
 
-The original worldbuilding (Google Docs, p. 42) says the kingdom was formerly called **Gleaming Lands**, before losing a war against the Griffin Empire. This is attributed historical information; the war’s date, circumstances and relationship (if any) to other wars remain unknown. The current condition is Unknown at the regional level: Queen Isabel reports the kingdom overwhelmed by undead (Session 79), and later travel confirms devastation in multiple settlements, but neither the survival of its government nor complete occupation or destruction of the whole kingdom is established.
+The original worldbuilding (Google Docs, p. 42) says the kingdom was formerly called **Gleaming Lands**, before losing the [[Gleaming Lands–Griffin Empire War|war against the Griffin Empire]]. This is attributed historical information; the war’s date, circumstances and relationship (if any) to other wars remain unknown. The current condition is Unknown at the regional level: Queen Isabel reports the kingdom overwhelmed by undead (Session 79), and later travel confirms devastation in multiple settlements, but neither the survival of its government nor complete occupation or destruction of the whole kingdom is established.
 
 ## Notable Locations
 ```dataviewjs

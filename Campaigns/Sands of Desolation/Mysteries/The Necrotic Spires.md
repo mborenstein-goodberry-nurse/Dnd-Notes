@@ -40,6 +40,8 @@ tags: []
 
 ## What We Know
 
+Historical event: [[Raising of the Necrotic Spires]].
+
 
 - During the original Astodan-series campaign, [[Warrick]] attempted to summon a demon army in [[Resurgence|the Resurgence]].
 - Instead, huge necrotic spires appeared across the world.

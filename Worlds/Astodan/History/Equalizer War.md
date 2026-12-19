@@ -9,10 +9,15 @@ tags: []
 ---
 # Equalizer War
 
-## Historical overview
-The **Equalizer War** was a global conflict centered on the ancient **Scorpinox Empire**, according to Wiley's original pre-session world briefing. The source also uses **Scorpinosis** for the empire; the preferred spelling is not yet verified. The empire was ruled by **three emperors** and renowned for wealth, advanced technology, and extraordinarily powerful magic. Its center was the **[[Worlds/Astodan/Places/City of Rust|City of Brass]]**, now historically known as the City of Rust.
+> [!fas-infobox|right] ✧ Historical Event Overview
+> *`=this.summary`*
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
-Wiley's pre-session account says the empire intended to share its accomplishments with the wider world, while other powers feared how great its capabilities had become. Conflict spread across the world and continued for **approximately one thousand years**, with immense magic unleashed throughout the struggle.
+## Historical overview
+The **Equalizer War** was a global conflict centered on the ancient **Scorpinox Empire**, according to Wiley's original pre-session world briefing. Earlier sources also use **Scorpinosis**. Wiley's S42 retrospective clarification identifies the **Scorpionox/Sorcerer Kingdom**, consistent with Scorpinox in the other records. Preserve the variants; the single preferred spelling is not conclusively established. The empire was ruled by **three emperors** and renowned for wealth, advanced technology, and extraordinarily powerful magic. Its center was the **[[Worlds/Astodan/Places/City of Rust|City of Brass]]**, now historically known as the City of Rust.
+
+Wiley's pre-session account says the empire intended to share its accomplishments with the wider world, while other powers feared how great its capabilities had become. Wiley later confirms the other kingdoms attacked the Sorcerer Kingdom. Conflict spread across the world and reportedly continued for **approximately one thousand years**, with immense magic unleashed throughout the struggle. The immediate trigger and the attacker that cast the final spell remain unverified.
 
 A catastrophic spell ultimately destroyed the empire, reducing its heartland to ash and dust. The devastated territory became associated with **[[Worlds/Astodan/Places/The Wastes|the Wastes]]**, from which undead poured. Much of the empire's earlier history was lost.
 
@@ -20,14 +25,27 @@ A catastrophic spell ultimately destroyed the empire, reducing its heartland to 
 - **Duration:** About **1,000 years of warfare**. This is the length of the conflict, **not** a confirmed age for its conclusion.
 - **End:** Earlier described as **centuries ago**. A later player-supplied dating clue places the war approximately **1,000 years ago, give or take**; the precise date, uncertainty range and whether the clue refers specifically to its conclusion are not established. This estimate is independent of the reported duration.
 - **City name:** **City of Brass** is the ancient original name; **City of Rust** was already common in campaigns preceding Sands of Desolation. Learning the old name was a historical discovery, not a new renaming in this campaign.
-- **Empire name:** **Scorpinox / Scorpinosis** are both in the recovered notes; do not arbitrarily pick one as DM-confirmed spelling.
+- **Empire name:** **Scorpinox / Scorpionox / Scorpinosis / Sorcerer Kingdom** are recorded names or variants for the ancient political entity; preserve source spellings and do not treat them as names of the war itself.
+- **Relative anchors:** Arcana Unleashed disbanded before the war (retrospective evidence); Godric Griffith’s disappearance and the recovered Engine are placed after it. No exact order between these two post-war developments is established. The original ritual that raised the spires belongs to a much later period. The historical date of Isabelle’s death and fragmentation of Sirvana relative to the war remains unresolved.
 
-## Later events and artifacts
-- In [[Campaigns/Sands of Desolation/Session Journal/Cave Divers be Like|Session 7]], Drax tentatively dated [[Campaigns/Sands of Desolation/Mysteries/The Hemisphere of Gideon|Gideon's hemisphere]] to the Equalizer era.
-- In [[Campaigns/Sands of Desolation/Session Journal/Amorphous Dreams|Session 11]], Drax identified it as one half of a rejuvenation engine. Its wartime role was not established at that point.
-- The more recent ritual associated with [[Worlds/Astodan/People/Warrick|Warrick]] and the necrotic spires described in [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] is a **separate, later event**. It should not be confused with the original devastation of the ancient empire.
+## Major participants
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]]:** An ancient Abyssal inscription in Cinderfang's old lair mentioned the Sovereign and the **Equalizer War**. The text was fragmentary and **does not prove** the Sovereign participated in the war, or that the rejuvenation engine originated during it.
+- **Scorpinox/Sorcerer Kingdom:** ancient empire; three emperors reported in the original briefing, names and exact authority unknown. The former imperial center is [[City of Rust|City of Brass]].
+- **Other kingdoms:** Wiley confirms they attacked the Sorcerer Kingdom; identities, arrangements and individual war roles unconfirmed.
+- **Later historical figures:** [[Arcana Unleashed]] disbanded before the war; [[Godric Griffith]] reportedly disappeared afterward. This does not prove participation of all former members, identity of the caster, or their individual fates.
+
+## Consequences
+
+The original setting account attributes the empire’s devastation, lost history and ancient [[The Wastes|Wastes]] to a catastrophic ending spell. Later testimony places recovery of the Rejuvenation Engine after the war. It does not establish which expedition found it or who divided it. [[Infinite Mausoleum]] contains a chamber associated with a colony of the Sorcerer Kingdom; whether it is an original site or recreation remains unknown. The [[Raising of the Necrotic Spires]] is a separate much later event; the expansion of the Wastes in the current campaign is not the original catastrophe.
+
+## Campaign History & Knowledge
+- **[[Session 0]] (Session 0):** Retrospective journal records Warrick’s ritual raising the Necrotic Spires. This is a distinct much later event, not the origin of the ancient Wastes.
+
+- **[[Cave Divers be Like]] (Session 7):** Drax tentatively dates [[The Hemisphere of Gideon|Gideon's hemisphere]] to the Equalizer era.
+- **[[Amorphous Dreams]] (Session 11):** Drax identifies it as one half of a rejuvenation engine. Its wartime role is not established at that point.
+- **[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]] (Session 22):** An ancient Abyssal inscription in Cinderfang's old lair mentioned the Sovereign and the **Equalizer War**. The text was fragmentary and **does not prove** the Sovereign participated in the war, or that the rejuvenation engine originated during it.
+
+- **[[We Invent Consent]] (Session 42):** The party’s notes connect the Sorcerer Kingdom, Equalizer War and the people of the Infinite Mausoleum. Wiley’s retrospective clarification confirms the historical kingdom name and its colony; the nature of the chamber remains uncertain.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** [[Worlds/Astodan/People/Narci|Narci]] identifies the ancient kingdom now represented by [[Worlds/Astodan/Places/The Wastes|The Wastes]] as the creator of the [[Campaigns/Sands of Desolation/Other/Rejuvenation Engine|Rejuvenation Engine]], intended to fuel its utilities. She explicitly says it was not a point of contention during the war. Her mentor told her that it was recovered by expeditions into the Wastes **after** the war. Exact manufacturing location, date, reason for division and any wartime use remain unknown. This is later in-character testimony, not a replacement for the original briefing.
 

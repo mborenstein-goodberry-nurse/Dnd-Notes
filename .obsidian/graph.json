@@ -1,6 +1,6 @@
 {
-  "collapse-filter": false,
-  "search": "",
+  "collapse-filter": true,
+  "search": "[\"world\": Astodan",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": false,
@@ -165,6 +165,6 @@
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 0.08281706556665365,
-  "close": false
+  "scale": 0.2282169967120349,
+  "close": true
 }

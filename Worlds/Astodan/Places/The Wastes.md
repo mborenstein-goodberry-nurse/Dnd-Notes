@@ -67,7 +67,7 @@ image: null
 
 ## Description
 
-The territory of the former **Scorpinox Empire**, whose capital was the [[City of Rust|City of Brass]]. The original setting briefing associates its devastation and subsequent undead with the [[Equalizer War]]. [[Warrick]]'s much later ritual and the [[The Necrotic Spires|Necrotic Spires]] are separate from that ancient catastrophe. The Wastes now expand beneath perpetual darkness, with patches taking on Shadowfell traits as the spires anchor the planes together.
+The territory of the former **Scorpinox Empire**, whose capital was the [[City of Rust|City of Brass]]. The original setting briefing associates its devastation and subsequent undead with the [[Equalizer War]]. [[Warrick]]'s much later [[Raising of the Necrotic Spires|ritual]] and the [[The Necrotic Spires|Necrotic Spires]] are separate from that ancient catastrophe. The Wastes now expand beneath perpetual darkness, with patches taking on Shadowfell traits as the spires anchor the planes together.
 
 The Wastes are a geographical region, not an independently functioning kingdom. The Scorpinox Empire (also called the Sorcerer Kingdom) is its historical predecessor; the territory is not equated with any surviving government. The material-plane [[Worlds/Astodan/Places/City of Rust|City of Rust]] is the former imperial center. [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]] is a distinct coastal kingdom associated with this region; its precise boundaries and the scope of any Wastes outpost remain unconfirmed.
 
