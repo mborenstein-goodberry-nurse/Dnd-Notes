@@ -4,8 +4,8 @@ date: 11-18-2026
 campaign: Sands of Desolation
 world: Astodan
 knowledgeType: Retrospective Setting Lore
-status: DM-confirmed foundations; Session 52 corroboration; mixed player testimony for individuals
-characterKnowledge: Partial in-character corroboration in Session 52; earlier-campaign identities remain retrospective
+status: Mixed Evidence
+characterKnowledge: Partial S52 testimony; earlier-campaign lore and private clarifications remain restricted
 summary: Working cross-reference for the Five Creators, Chosen and arch-beings; separates Wiley's recorded answers from earlier-campaign accounts.
 people:
 - '[[Worlds/Astodan/People/Guile|Guile]]'
@@ -30,11 +30,25 @@ sessions:
 - '[[Campaigns/Sands of Desolation/Session Journal/A Mound of Flesh|A Mound of Flesh]]'
 - '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
 tags: []
+aliases: []
 ---
 # The Five Creators - Retrospective Working Notes
 
+> [!fas-infobox|right] ✧ Player Knowledge
+> **Type:** `=this.knowledgeType`
+>
+> **Status:** `INPUT[inlineSelect(option(Mixed Evidence), option(Unconfirmed), option(Partially Confirmed), option(Confirmed), option(Refuted), option(Superseded)):status]`
+>
+> **Character Knowledge:** `=this.characterKnowledge`
+>
+> *`=this.summary`*
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
+
 > [!warning] ✧ Knowledge boundary
 > This page records **retrospective player lore and a November 18, 2026 interview with DM Wiley**, not blanket knowledge held by Sands of Desolation characters. Session 52 provides partial in-character corroboration, recorded separately below. See individual linked notes for historical encounters.
+
+This is a **retrospective setting-lore reference**, not a single testable player theory. Its mixed-evidence status is intentional. **Status basis:** DM-confirmed foundations; Session 52 corroboration; mixed player testimony for individuals. The approved [[Cosmology and Planar Continuity Register]] contains the consolidated chronology, Chosen and arch-being evidence, intervention limits, divine continuity and planar findings. Keep this original detailed reference and the source-specific distinctions; see also [[Lore and Knowledge Continuity Register]] for cross-topic dependencies.
 
 ## Five Creators
 
@@ -98,12 +112,12 @@ Bastion is explicitly introduced as an ancient Arch Elemental (01:07:30-01:08:10
 
 A09, 02:04-02:13: Soren's unnamed patron calls him a child of change, directs him to the Woods of Wonder, and mentions Havoc, Withengar (transcribed), and Solaris (transcribed). Soren is explicitly asked not to reveal the source. The identity of the patron was unresolved in this recording; the later restricted clarification identifies Intrix. Solaris is not equated with Solas or any other known entity. The party does not know the patron's identity (player clarification).
 
-## Follow-up questions (for Wiley, preferably in writing)
+## Unresolved questions — await appropriate campaign evidence
 
 - Guile’s two Chosen remain unknown; Intrix’s type is now resolved in restricted evidence. Do not seek unrevealed identities.
-- Identify Purity's arch-being, and resolve the legacy Aureal/Arch Angel references when appropriate.
-- Confirm the exact status of Hostility's Chosen and the circumstances of Havoc's binding, if safe to disclose.
-- Recover the major historical eras, Equalizer War and Wastes chronology, City of Brass/City of Rust history, planar framework and Luciferian Caldera cause without revealing future campaign events.
+- Purity's arch-being and the legacy Aureal/Arch Angel references remain unidentified. Await appropriate evidence rather than asking for unrevealed identities.
+- Exact status of Hostility's Chosen and circumstances of Havoc's binding remain unresolved; see the restricted former-Chosen evidence below. Avoid spoiler-seeking outreach.
+- Historical eras, the Equalizer War and Wastes chronology, City of Brass/City of Rust distinction and Caldera overlap were reconciled to current evidence in Passes 1, 4 and 5. See [[Historical Chronology Register]] and [[Cosmology and Planar Continuity Register]]. Precise ancient dates, mechanisms, interplanar rules and layers remain unresolved. Prior review questions are retained as context, not instructions to seek spoilers.
 
 ## Source provenance
 
@@ -121,3 +135,5 @@ The Five and established named gods/arch-beings are recorded Alive unless meanin
 
 > [!warning]- Restricted former-Chosen evidence
 > Intrix privately hints that Soren formerly served as a Chosen of Hostility. No identity, exact history or current mantle is established. Compare the prior shared-body history of Intrix/Iferit with Drax/Thrax and the trio only as parallels, not an identical mechanism. [[Private Encounter - The Trio in the Pirate Kingdom]].
+
+**Stage 4 disposition:** Existing retrospective DM-confirmed foundations remain distinguished from testimony and unresolved particulars. The five Creators, Chosen succession, vessel persistence, arch-being creation, mortal devotion and patronage are not a universal power hierarchy. Keep Legacy Arch Demon Notes as evidence and retain the private source boundaries; do not change character associations, generic rules or mystery status.

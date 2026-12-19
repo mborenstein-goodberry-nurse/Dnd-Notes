@@ -8,14 +8,14 @@ campaigns:
 - Sands of Desolation
 locationType: Other
 status: Active
-statusAsOf: '[[Castlevania]]'
+statusAsOf: '[[Quicky Licky Thornwicky]]'
 parentLocation: null
 map: null
 location: null
 mapmarker: Region/Nature
 aliases: []
 image: null
-summary: Astodan’s Shadowfell, controlled by the Fox; three beacons reportedly drive planar convergence.
+summary: Astodan’s Shadowfell, ruled by the Fox according to witnesses; two of three identified beacons destroyed, planar separation unconfirmed.
 ---
 # Shadowfell (Astodan)
 
@@ -61,12 +61,18 @@ summary: Astodan’s Shadowfell, controlled by the Fox; three beacons reportedly
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
 
-The campaign-specific counterpart of the [[Shadowfell]]. Its landscape is largely gray and colorless, with distorted versions of [[Material Plane]] landmarks, dangerous forests and wandering souls. The [[The Fox|Fox]] rules the plane according to [[Narci]] and [[Wynn]]. Necrotic spires pulse on both planes; the merger is recent. A distant greenish haze resembles land, but its nature is unknown. [[Ember's Rest]], Wynn’s ancestral settlement, lies north of [[Castle Ravenbrook]]. The region has persistent amber twilight.
+Astodan's campaign-specific [[Shadowfell]], a distorted counterpart of the [[Material Plane]]. Its landscape is largely gray and colorless, with perilous forests, wandering souls, undead and distorted landmarks, including the [[City of Brass (Shadowfell)]], distinct from the Material Plane [[City of Rust]]. [[Ember's Rest]], Wynn’s ancestral settlement, lies north of [[Castle Ravenbrook]] in a region of persistent amber twilight. A distant greenish haze resembles land, but its nature remains unknown (see [[The Green Haze Above the Shadowfell]]).
+
+According to [[Narci]] and [[Wynn]], [[The Fox]] currently rules the plane; [[Frail Grim]] and [[Chalar-Nali]] report that the former ruler, the [[Raven Queen]], remains imprisoned within it. The plane's existence and the ruler's authority are distinct from her condition, exact prison location and the extent of the Fox's control.
+
+Necrotic spires pulse on both planes and are associated with recent convergence. Char identifies three great beacons surrounding the City of Brass. The first and northern beacons are destroyed in Sessions 75 and 78; the third identified beacon remains standing. The minimum supporting objective [[Destroy the Spires]] is complete, but the ultimate objective [[Sever the Planar Connection]] remains active; separation and the status of any other spires are not established. Portal travel between realms predates the recent convergence and does not establish physical containment of one plane in another.
 
 ## Notable Locations
 ```dataviewjs
@@ -670,7 +676,11 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
-- **[[We Go Under Mourn]] (Session 63):** [[Narci]] sends the expedition through a portal. A forest fire attracts [[Nightwalker|Nightwalkers]] and closes the portal prematurely.
+- **[[Lore Galore]] (Session 52):** Narci reports that the Fox appeared within roughly twenty years and beat back the Raven Queen. The timing of the takeover, duration of her captivity and identity of any helper are not established.
+- **[[The Gay Clicker]] (Session 57):** The spires glow as the planes begin merging. Wynn describes exile, branding and the Fox's rule; he creates a temporary portal. The party divides to address both the planar connection and the undead.
+- **[[All the Homies love Garth the Guild Guard]] (Session 58, Material Plane):** The other party observes Wastes expansion, perpetual darkness and patches of land resembling the Shadowfell, with overwhelming necromantic energy at the spires.
+
+- **[[We Go Under Mourn]] (Session 63):** [[Narci]] sends the expedition through a portal she expects to maintain for around a week at best; a forest fire attracts [[Nightwalker|Nightwalkers]] and the return portal closes prematurely. She supplies a [[Beaconer Plant]] as a possible emergency escape; range and holder uncertain. The party observes spires and a distant greenish haze. Wynn's earlier exile predates the recent merger.
 
 - **[[The Shadows Loom]] (Session 64):** Travel across plains, corpse-strewn terrain and [[Oakshire Woods]]; the path disappears overnight. The party experiences emotional disturbances and faces Sorrowsworn.
 
@@ -681,9 +691,11 @@ if (results.length) {
 - **[[Rest in Embers]] (Session 67):** [[Chalar-Nali|Char]] reports three beacons around the City of Brass bringing the planes together, and that the [[Raven Queen]] remains imprisoned on this plane. Disabling two offers a chance, not guaranteed reversal.
 
 - **[[Here comes Trouble, and make it Double]] (Session 72):** Tunnel travel appears to distort perceived duration; no universal conversion ratio established. Nightwalkers guard the first spire and patrol with undead.
-- **[[Back from the Break!]] (Session 75):** Paired Light Bombs destroy the first spire; two victims of the Fox regain partial limb function.
-- **[[Skull and Bones|Skull and Bones]] (July 9, 2026):** Lesser Restoration removes apathy from an affected adventurer; caster and recipient unclear. The party heads toward the northern spire.
+- **[[Back from the Break!]] (Session 75):** Paired Light Bombs destroy the first spire; Waffles regains control of one leg and Thornwick of one wing. The Fox claims a lich above the Shadowfell is directing convergence and says he wishes to move freely between the realms. These claims are attributed, not independently confirmed; partial mobility does not establish a general cure or separation.
+- **[[Skull and Bones]] (Session 76; July 9, 2026):** Lesser Restoration removes apathy from an affected adventurer; caster and recipient unclear. The party heads toward the northern spire.
+- **[[A Change of Feathers]] (Session 77; partial reconstruction):** Frell marks Jonks, whose Fox-like features are replaced with raven-like features and whose devotion to the Raven Queen is described in the next recap. This does not prove her release or the precise supernatural mechanism.
+- **[[Quicky Licky Thornwicky]] (Session 78):** The northern spire is destroyed, meeting Char's proposed minimum of two of the three identified beacons. The third remains; the effect on overall convergence is unconfirmed. The plane continues to exist and is actively traversed; the expedition has not confirmed entry into the Fox's refuge or rescue of the Queen.
 
 ## Additional Details
 
-No precise map, planar boundaries, time differential or explanation of the green haze is established. The village and burning grove remain descriptive localities rather than named settlements.
+No precise map, planar boundaries, universal time differential or explanation of the green haze is established. The village and burning grove remain descriptive localities rather than named settlements. Active/S78 records the latest historical direct expedition checkpoint, not a claim that the plane is secured or the merger resolved. Hostile reflects the documented dangers and hostile ruling power, not universal enmity of its inhabitants. The generic Shadowfell rules reference and this Astodan-specific place are distinct references; no duplicate alias is added.

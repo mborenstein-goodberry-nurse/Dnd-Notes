@@ -130,3 +130,18 @@ This register preserves cross-pass dependencies, not new canon. Later review mus
 All 117 original rows retained, including their earlier dispositions, with a final character-review disposition appended. “Implemented and verified” confirms the reviewed profile treatment, not resolution of every narrative mystery. Carried-forward rows are receiving-stage work, not incomplete character profiles; unresolved details stay in their existing journal, mystery or restricted evidence records. No new outreach, clock, quest/mystery state change, or one-shot integration.
 
 Owner approved all twelve Pass 9 proposals. Four status presumptions, six historical attitudes, 18 unverified legacy alignment fields (prior values preserved in OOC), Mirage’s confirmed S30 Chaotic Neutral, two reciprocal relationships, and Apollo’s qualified Session 0 link implemented. See [[Stage 3 - Pass 9 Review]] and [[Stage 3 - Pass 9 Import Manifest]]. Stage 3 owner-side final Live Review remains pending.
+
+## Stage 4 — Pass 6 lore dependency disposition
+
+Owner approved the Pass 6 review. The carried-forward dependencies below were considered in [[Lore and Knowledge Continuity Register]], supplemented by [[Cosmology and Planar Continuity Register]] and [[Historical Chronology Register]]. Preserve each original CC row and its Stage 3 historical disposition; this addendum is the Stage 4 disposition, not a change to character status or proof that a campaign mystery is resolved.
+
+| Stage 3 dependency | Stage 4 disposition |
+| --- | --- |
+| CC013 Warrick ritual | LK031, CP017–CP021: attributed private Graves/Warrick evidence, living-soul identity and exact mechanism unresolved. |
+| CC059 / CC094 Anyone, Everyone and four tombs | LK024: Anyone's stated origin and classification distinct from Everyone; restricted healing/teeth observations, tomb contents and master status unresolved. |
+| CC073 / CC095 hierarchy and skeletal envoy | LK023, LK028: multiple attributed relationships do not establish common hierarchy or entity identity. Hat/mechanics remain for Stage 5. |
+| CC107 Isabelle/Jimminey | LK014, LK019: incompletely restored soul and unknown Falatir fate; private contract transformation distinct; no assumed succession/restoration. Political implementation addressed in Pass 4. |
+| CC110 trio origin and private recovery | LK007–LK011, LK017 and LK022: confirmed two souls versus refuted/superseded blue hypothesis; private scenes, original identities, physical states and rescue unresolved. |
+| CC115 item/effects custody | LK029–LK032: supernatural lore assessed, mechanical record review remains Stage 5. |
+
+Other related approved rows (CC020, CC043, CC047, CC058, CC066, CC071, CC081, CC086) retain their existing distinctions and evidence boundaries, as cross-referenced in the new lore register. No new unsupported claims, hidden outcome lookup or post-S90 evidence.

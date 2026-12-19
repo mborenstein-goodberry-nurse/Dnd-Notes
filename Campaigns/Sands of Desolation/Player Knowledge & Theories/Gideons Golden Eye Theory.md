@@ -5,7 +5,7 @@ campaign: Sands of Desolation
 world: Astodan
 knowledgeType: Player Theory
 status: Unconfirmed
-characterKnowledge: Unknown
+characterKnowledge: Diane witnessed the eye; Gideon's involvement is player inference
 summary: The small golden eye visible only to Diane may have been a spying device or manifestation operated by Gideon the Judge.
 people:
   - "[[Diane]]"
@@ -19,6 +19,7 @@ mysteries:
 sessions:
   - "[[Battle for the Bulge]]"
 tags: []
+aliases: []
 subtype: Theory
 ---
 # Gideon's Golden Eye Theory
@@ -26,11 +27,16 @@ subtype: Theory
 > [!fas-infobox|right] ✧ Player Knowledge
 > **Type:** `=this.knowledgeType`
 >
-> **Status:** `=this.status`
+> **Status:** `INPUT[inlineSelect(option(Unconfirmed), option(Partially Confirmed), option(Confirmed), option(Refuted), option(Superseded)):status]`
 >
 > **Character Knowledge:** `=this.characterKnowledge`
 >
 > *`=this.summary`*
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
+
+> [!warning] ✧ Player knowledge — not shared party canon
+> Diane's observation is historical evidence; identifying its controller is a hypothesis. Do not treat the player's confidence as a party discovery.
 
 ## The Theory
 
@@ -58,6 +64,12 @@ The golden eye trailing the party through the [[Worlds/Astodan/Places/Tower of I
 - **Player retrospective (2026-11-06):** proposed the Gideon connection as a strong but unconfirmed hunch.
 
 - **Player retrospective (2026-12-13):** Mason estimates 90% certainty that the eye was Gideon’s; no new independent in-world corroboration. Status remains Unconfirmed. Do not attribute subsequent surveillance to Gideon on this basis.
+
+## Evidence assessment — historical cutoff
+
+**Unconfirmed.** Mason's approximately 90% confidence is an attributed recollection, not a calculated probability or independent identification. Gideon's later return, alliance with the Sovereign and death in [[Thornwick Fingered Gideon... TO DEATH!!!]] (S56) do not establish that he controlled the Session 5 eye. They also do not establish the identity of observers after S5. Distinguish the separate ongoing investigation [[Who Is Scrying on the Party]] and other reported pursuers; no common observer is proven. Retain [[The Golden Eye of Icarus]] as Unresolved.
+
+See [[Lore and Knowledge Continuity Register]] for the knowledge boundary and review disposition.
 
 ## Related Entities
 

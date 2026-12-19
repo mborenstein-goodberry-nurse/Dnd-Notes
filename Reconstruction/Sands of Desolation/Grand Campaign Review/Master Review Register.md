@@ -226,3 +226,28 @@ Passed all five review passes (48 approved decisions, including 6 final consiste
 - Owner approved all twelve proposals and reiterated that later revelations since the Grand Review began must be reconciled only after the freeze-based review. Two existing historical event notes and five new records reviewed; seven History files and 103 stable Worldbuilding entries (WB001–WB103). All seven use compact aliases infobox; no event date/status properties introduced.
 - Equalizer War duration versus approximate era, Scorpinox variants, attributed ancient devastation and artifact history; Fragmentation accounts preserved without invented order, private historical evidence restricted. New events: Gleaming Lands–Griffin Empire War, Raising of the Necrotic Spires, The Helm Summit, Siege of Gaia's Cradle, Restoration of Queen Isabel. [[Historical Chronology Register]] tracks 23 supported anchors and unresolved dating rather than fabricating linear chronology.
 - [[Stage 4 - Pass 4 Review]] records all approvals; [[Stage 4 - Pass 4 Import Manifest]] exact paths and static checks. Six related Place cross-references and one mystery link only, no journal/source content, quest/mystery state changes, post-S90 evidence or new template/schema. Import after earlier cumulative Pass 3 status standard; await live review before Pass 5 Religion, Cosmology & Planes.
+
+## Stage 4 — Pass 4 live review closeout
+
+- Owner approved all seven Live Review items: event appearance/aliases, Equalizer War, fragmentation/reunification, five new event records, links, chronology register, and historical cutoff. Pass 4 complete; package previously delivered. Local Git checkpoint remains owner-side.
+
+## Stage 4 — Pass 5 religion, cosmology and planes
+
+- Owner approved all eleven Pass 5 proposals. The two deferred planar Places reviewed: Shadowfell (Astodan) retains Active/Hostile/Other with checkpoint S78, two beacons destroyed, separation unverified; Bauble remains Active/Helpful/Other/S57, its Woods of Wonder connection recorded as access rather than geographic parent. Gaia's Cradle and Tree of Life remain inside the Bauble. Aliases controls added to both; all 70 Place records now covered.
+- [[Cosmology and Planar Continuity Register]] consolidates confirmed divine lore, reported Chosen/arch-being associations, private evidence boundaries, kinds of planar interaction and spire convergence; no new primary profiles, no alteration of religious Organization classifications/statuses, divine profiles, generic mechanics, theory records or quests/mysteries. The primary Worldbuilding count remains 103.
+- [[Review Standards and Scope]] records the approved standard; [[Stage 4 - Pass 5 Review]] records proposals and coverage, [[Stage 4 - Pass 5 Import Manifest]] exact inventory and checks. Import after Pass 4 overlay; await owner Live Review before Pass 6 lore and player knowledge/theories. Preserve the S90 cutoff and later integration requirements.
+
+## Stage 4 — Pass 5 live review closeout
+
+- Owner approved all six Live Review items: Shadowfell/S78, Bauble hierarchy, aliases/rendering, divine boundaries, cosmology register and cutoff. Pass 5 completed and package delivered; local Git checkpoint remains owner-side.
+
+## Stage 4 — Pass 6 lore, player knowledge and theories
+
+- Owner approved all thirteen proposals. All six Player Knowledge records dispositioned, five Player Theory records Unconfirmed overall; reference retains mixed-evidence status. No new theory or profile records, no new aliases assigned. All six have parallel Player Knowledge infoboxes, aliases controls and clearer character-knowledge qualifications.
+- Strong Drax/Thrax evidence distinguished from circumstantial Karnet/Skeletor suspicion; Gideon attribution and separate surveillance; three wives/mother hypotheses; Creators source reference qualified; trio claim matrix red/green confirmed, blue soul refuted, Arthur-as-blue-soul superseded; remaining origins unconfirmed. [[Lore and Knowledge Continuity Register]] records 33 anchors (including souls, Arcana Unleashed, undead processes, artifacts) and keeps restricted evidence separate. [[Character Continuity Register]] later-lore dependencies dispositioned without modifying approved profile rows or declaring mysteries resolved.
+- [[Review Standards and Scope]], [[Worldbuilding Continuity Register]], [[Stage 4 - Pass 6 Review]] and [[Stage 4 - Pass 6 Import Manifest]] record decisions, coverage, static checks and import boundaries. 103 stable primary records; all dispositioned ahead of Pass 7 QA. No journal, quest, mystery, People, Organization, item, source, or generic rules changes. Historical cutoff maintained. Import after Pass 5; await owner Live Review before Pass 7 final worldbuilding consistency and validation.
+
+## Stage 4 — Pass 6 status input refinement
+
+- Owner requests standardized input selection for defined Player Knowledge statuses. All six infoboxes use the Meta Bind inlineSelect control. The five actual theories retain Unconfirmed and offer the five approved choices. The Creators retrospective reference has the additional Mixed Evidence choice and normalized status value, retaining its original qualified wording in prose. No other metadata, evidence, relationships, mystery status, or historical boundary changed.
+- [[Stage 4 - Pass 6 Status Input Manifest]] lists the narrow overlay; import after Pass 6, then verify dropdowns during Live Review. This request is not treated as final Pass 6 Live Review approval.
