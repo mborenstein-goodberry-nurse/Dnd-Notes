@@ -60,6 +60,8 @@ image: null
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description

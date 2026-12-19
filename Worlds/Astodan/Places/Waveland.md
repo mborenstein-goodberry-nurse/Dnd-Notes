@@ -62,6 +62,8 @@ summary: Fiefdom associated with House Waveland; charter funded by House Greymon
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description

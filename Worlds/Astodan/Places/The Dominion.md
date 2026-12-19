@@ -61,11 +61,15 @@ summary: Former constituent of Sirvana, named as a reunification objective.
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
 A successor sub-kingdom of [[Worlds/Astodan/Places/Sirvanna|Sirvanna]], named by the party as a potential target for recognition of Isabel in Session 42. Current leadership and boundaries remain unverified.
+
+The parent association with [[Worlds/Astodan/Places/Sirvanna|Sirvana]] is geographic and historical, not proof of current political subordination. Its assembled delegation accepted Damien’s testimony, agreed to support Isabelle and signed the treaty alongside the other assembled vassal-state leaders. The agreement survived the Helm attack, but the proposed reunification and Syndicalist Republic have not been confirmed as implemented. See [[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] and [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-10 Batch 21 Supplemental Clarifications|Ben’s December 10 clarification]].
 
 ## Notable Locations
 ```dataviewjs

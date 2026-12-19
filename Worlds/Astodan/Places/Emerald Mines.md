@@ -4,14 +4,13 @@ date: 12-09-2026
 world: Astodan
 tags: []
 attitude: Unknown
-summary: Mining locality mentioned in the gemstone discussion; name tentatively confirmed, exact relationship to the Emerald Mountains and location
-  unverified.
+summary: "Mining locality reported by Zonk within the Emerald Mountains; formal mine name and precise location remain tentative."
 campaigns:
 - Sands of Desolation
 locationType: Other
 status: Unknown
 statusAsOf: '[[Diamonds are a Girl''s Best Friend]]'
-parentLocation: null
+parentLocation: "[[Worlds/Astodan/Places/Emerald Mountains|Emerald Mountains]]"
 map: null
 location: null
 mapmarker: null
@@ -62,13 +61,15 @@ image: null
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
 
 
-Mining locality mentioned in the gemstone discussion; name tentatively confirmed, exact relationship to the Emerald Mountains and location unverified.
+Mining locality mentioned in the gemstone discussion. Zonk describes mines within the [[Worlds/Astodan/Places/Emerald Mountains|Emerald Mountains]]; the formal name of the mines and their precise position remain tentative.
 
 ## Notable Locations
 ```dataviewjs
@@ -674,6 +675,8 @@ if (results.length) {
 
 
 
-- **[[Diamonds are a Girl's Best Friend]] (Session 59):** Mining locality mentioned in the gemstone discussion; name tentatively confirmed, exact relationship to the Emerald Mountains and location unverified.
+- **[[Diamonds are a Girl's Best Friend]] (Session 59):** Mining locality mentioned in the gemstone discussion. Zonk describes mines within the [[Worlds/Astodan/Places/Emerald Mountains|Emerald Mountains]]; the formal name of the mines and their precise position remain tentative.
+
+*Primary source clarification:* Legacy S65, Recording 18, TXT transcribed November 3, lines 147–149. This supports the reported geographic parent, not a verified formal mine name.
 
 ## Additional Details

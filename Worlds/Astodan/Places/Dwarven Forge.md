@@ -3,13 +3,13 @@ type: Place
 date: 04-23-2026
 world: Astodan
 attitude: Unknown
-summary: "Dwarven kingdom of mines, craftsmanship and trade; home to the Mechanical Wonders."
+summary: "Dwarven kingdom of mines, craftsmanship and trade; assists against Necropolis undead despite reports of a newly opened Hell Pit."
 tags: []
 campaigns:
 - Sands of Desolation
 locationType: Kingdom
 status: Active
-statusAsOf: '[[Diamonds are a Girl''s Best Friend]]'
+statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]]"
 parentLocation: '[[The Grand Eye]]'
 map: null
 location: null
@@ -61,6 +61,8 @@ image: null
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
@@ -682,6 +684,8 @@ if (results.length) {
 - **[[Diamonds are a Girl's Best Friend]] (Session 59):** Bearcrest’s scent trail points toward this region; Zonk reports a casino accepting soul coins and other valuables. Alathrax intends to reach Astofen via a nearby whirlpool.
 
 - **[[What Goes Up, Must Come Down]] (Session 70):** Isabel reports the Hell Pit; party agrees to investigate after the Necropolis.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Queen Isabel reports that the Griffin Empire and the Dwarven Forge have helped contain the undead emerging from the Necropolis despite their own difficulties. The Forge remains Active; the cause, exact location and condition of the Hell Pit remain unknown.
 
 ## Additional Details
 

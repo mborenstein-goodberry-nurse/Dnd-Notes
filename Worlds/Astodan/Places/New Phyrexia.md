@@ -9,7 +9,7 @@ campaigns:
 locationType: Kingdom
 status: Active
 statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Session of Surge|The Session of Surge]]'
-parentLocation: '[[The Wastes]]'
+parentLocation: "[[Worlds/Astodan/Places/The Grand Eye|The Grand Eye]]"
 map: null
 location: null
 mapmarker: Region/Nature
@@ -62,6 +62,8 @@ summary: Pirate Kingdom ruled by Graves Hellborne, reached by the party in Sessi
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
@@ -72,7 +74,7 @@ The party visited the **Voluptuous Breasts** tavern, the market, a fountain and 
 
 **New Phyrexia** is the name the party associated with the **Pirate Kingdom**, according to the original [[We Meet the Fox|Session 12]] journal and the player's Batch 4 clarification. The adventurers considered reaching its ports on their journey toward the [[Luciferian Caldera]] to avoid treacherous mountain crossings.
 
-The same Session 12 note describes **an outpost in the Wastes**. It is not yet clear whether that description applies to the kingdom itself, one of its outposts, or a settlement connected to it. The association with the Wastes is retained as geographic evidence, not a verified exact location. The previous Wastes parent association is retained provisionally. New Phyrexia is geographically and politically distinct from [[Worlds/Astodan/Places/Sirvanna|Sirvanna]] and is classified as an independent kingdom despite its historical relationship to the former united realm; Wiley confirms it is excluded from the reunification effort.
+The same Session 12 note describes **an outpost in the Wastes**. It is not yet clear whether that description applies to the kingdom itself, one of its outposts, or a settlement connected to it. The association with the Wastes is retained as geographic evidence, not a verified exact location. The Wastes association is preserved in prose rather than treated as confirmed geographic containment of the entire kingdom. Its broad parent is The Grand Eye; its coastal setting is supported by the journeys and the possibility of maritime travel, but exact boundaries and map position remain unknown. New Phyrexia is geographically and politically distinct from [[Worlds/Astodan/Places/Sirvanna|Sirvanna]] and is classified as an independent kingdom despite its historical relationship to the former united realm; Wiley confirms it is excluded from the reunification effort.
 
 
 ## Notable Locations
@@ -685,6 +687,8 @@ if (results.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]]:** Pleasure arrived to meet Graves at his court and personally delivered a mysterious note to Diane; the party also met the kobold necromancy wizard Jonks at a potion shop before leaving the city. The party set out across the Wastes for Foo Fighter territory.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Named among former constituent kingdoms; the player recalls it as a potential reunification target but also recalls a possible Pirate Kingdom exception. Existing alias identifies New Phyrexia as the Pirate Kingdom; Wiley confirms recognition is not required.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Krack a Lackin|Krack a Lackin]] (Session 89):** Damien reports that he, Arthur and Soren are imprisoned in the Pirate Kingdom and requests help. Diane relays their predicament to the party. Their exact prison site, the identity of their captors, and the kingdom’s present administrative condition are not established by the message. This is reported information, not a subsequent party visit.
 
 ## Additional Details
 

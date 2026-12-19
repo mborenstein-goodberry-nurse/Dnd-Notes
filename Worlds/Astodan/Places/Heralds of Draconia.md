@@ -9,7 +9,7 @@ campaigns:
 locationType: Kingdom
 status: Active
 statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]]'
-parentLocation: null
+parentLocation: "[[Worlds/Astodan/Places/The Grand Eye|The Grand Eye]]"
 map: null
 location: null
 mapmarker: Region/Nature
@@ -63,6 +63,8 @@ summary: Independent kingdom east of Sun Home, predominantly dragonborn, kobolds
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
@@ -73,7 +75,7 @@ An independent kingdom to the east, with a population described as predominantly
 
 In [[Worlds/Astodan/Places/Renline|Renline]], the party observes many dragon-descended inhabitants and learns that Draconian society uses a caste system, emphasizing being oneself; changelings are regarded as offensive. People without dragon blood occupy lower castes. Changelings are hunted because their ability to impersonate people of any social status allows them to circumvent the hierarchy for their own purposes. Exact caste ranks and other rules remain unknown.
 
-Original pre-session notes (p. 46) describe subservience to the Draconian Empire and include the phrase “led by Scarro.” It is unclear which political entity this refers to; Scarro’s office, species, whereabouts and later standing are unestablished. Retain this attributed reference here rather than creating a standalone character profile.
+Original pre-session notes (p. 46) describe historical subservience to the [[Worlds/Astodan/Places/Draconian Empire|Draconian Empire]] and include the phrase “led by Scarro.” It is unclear which political entity this refers to; Scarro’s office, species, whereabouts and later standing are unestablished. Retain this attributed reference here rather than creating a standalone character profile. Session 45 describes the Heralds as a separate kingdom; the earlier reported political relationship does not establish a currently subordinate state, geographic containment within the Empire, or a change in borders.
 
 ## Notable Locations
 ```dataviewjs

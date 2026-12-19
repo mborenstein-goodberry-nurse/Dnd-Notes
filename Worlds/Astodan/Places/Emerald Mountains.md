@@ -4,7 +4,7 @@ date: 12-09-2026
 world: Astodan
 tags: []
 attitude: Unknown
-summary: Zonk attributes spell-infused gemstones to the magical wellspring of the Emerald Mountains.
+summary: "Mountain range associated with Zonk’s spell-infused gemstones; probably in or near Heralds of Draconia, exact jurisdiction unknown."
 campaigns:
 - Sands of Desolation
 locationType: Other
@@ -61,13 +61,15 @@ image: null
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
 
 
-Zonk attributes spell-infused gemstones to the magical wellspring of the Emerald Mountains. Name tentatively confirmed; geography unknown.
+Zonk attributes spell-infused gemstones to the magical wellspring of the Emerald Mountains. The name is tentatively confirmed. In Session 59, he mentions the mines in this range while discussing the party’s journey through the [[Worlds/Astodan/Places/Heralds of Draconia|Heralds of Draconia]]; Diane says they did not pass the mountains while there. This suggests a geographic association, but the exact jurisdiction and boundaries remain unconfirmed, so the parent location stays unassigned. The [[Worlds/Astodan/Places/Emerald Mines|Emerald Mines]] are reported to lie within the range; their formal name is tentative.
 
 ## Notable Locations
 ```dataviewjs
@@ -674,5 +676,7 @@ if (results.length) {
 
 
 - **[[Diamonds are a Girl's Best Friend]] (Session 59):** Zonk attributes spell-infused gemstones to the magical wellspring of the Emerald Mountains. Name tentatively confirmed; geography unknown.
+
+- **S59 primary recording:** Zonk refers to mines in the Emerald Mountains in the discussion of Draconia. This clarifies the reported containment of the mines, but not an exact map location or confirmed sovereignty. Source: legacy S65, Recording 18, TXT transcribed November 3, lines 147–149.
 
 ## Additional Details
