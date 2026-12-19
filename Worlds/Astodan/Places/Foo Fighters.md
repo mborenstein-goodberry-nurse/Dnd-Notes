@@ -11,7 +11,7 @@ campaigns:
   - Sands of Desolation
 locationType: Kingdom
 status: Active
-statusAsOf:
+statusAsOf: '[[Leaving the Battlefield]]'
 parentLocation: "[[The Grand Eye]]"
 map:
 location:

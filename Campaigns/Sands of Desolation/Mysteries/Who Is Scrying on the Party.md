@@ -19,7 +19,7 @@ places:
 - '[[Sparrow]]'
 - '[[Tower of Icarus]]'
 - '[[Sun Home]]'
-- '[[Shadowfell]]'
+- '[[Shadowfell (Astodan)]]'
 - '[[Western Border Gate]]'
 firstSeen: '[[Battle for the Bulge]]'
 lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Penny in the Air...|Penny in the Air...]]'

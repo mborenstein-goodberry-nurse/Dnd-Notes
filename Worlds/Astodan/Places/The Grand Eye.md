@@ -8,7 +8,7 @@ status: Unknown
 statusAsOf:
 attitude: Unknown
 locationType: Continent
-parentLocation: Astodan
+parentLocation: null
 map:
 location:
 mapmarker:

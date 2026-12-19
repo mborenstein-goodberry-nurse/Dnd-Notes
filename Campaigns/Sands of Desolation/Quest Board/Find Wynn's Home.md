@@ -31,8 +31,7 @@ places:
 - '[[Shadowfell (Astodan)]]'
 - '[[City of Brass (Shadowfell)]]'
 - '[[Ember''s Rest]]'
-organizations:
-- '[[Shadar-Kai]]'
+organizations: []
 mysteries:
 - '[[Wynn''s Curse and Exile]]'
 party: Shadowfell
@@ -62,7 +61,7 @@ party: Shadowfell
 
 #### Overview
 
-[[Narci]] identified [[Wynn]]’s former village as a possible source of assistance. The party initially chose Castle Ravenbrook, then followed the northern route proposed by [[Caspian]] to [[Ember's Rest]]. The village was devastated, but survivors supplied the party with a new mission and information about a route into the city.
+[[Narci]] identified [[Wynn]]’s former Shadar-Kai village as a possible source of assistance. The party initially chose Castle Ravenbrook, then followed the northern route proposed by [[Caspian]] to [[Ember's Rest]]. The village was devastated, but survivors supplied the party with a new mission and information about a route into the city.
 
 #### Progression
 

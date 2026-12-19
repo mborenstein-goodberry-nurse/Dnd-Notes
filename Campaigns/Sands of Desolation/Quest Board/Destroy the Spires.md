@@ -32,8 +32,7 @@ places:
 - '[[Ember''s Rest]]'
 - '[[Shadowfell (Astodan)]]'
 - '[[City of Brass (Shadowfell)]]'
-organizations:
-- '[[Shadar-Kai]]'
+organizations: []
 mysteries:
 - '[[The Necrotic Spires]]'
 - '[[The Fox''s Rise to Power]]'
