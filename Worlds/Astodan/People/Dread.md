@@ -323,3 +323,8 @@ The Sands of Desolation journals through Session 21 do not document an audience 
 > **DM-confirmed background:** DM Wiley confirmed during the November 18, 2026 PEAK conversation (05:51-06:45) that the Five made the arch-beings roughly 20-50 years after their own origins; this was an approximate estimate, not an exact date. Each arch-being is the eldest of its type. Chosen arose later from sentient beings. At 34:11-35:44, Wiley explained that the Five created other gods as buffers for mortal devotion, avoiding the additional power and competition that directly receiving worship might create. Nothing before the Five is established by recorded history (03:00-03:40).
 >
 > **Reference:** [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Five Creators - Retrospective Working Notes|The Five Creators - Retrospective Working Notes]].
+
+> [!warning]- Session 91 — Chosen succession (OOC)
+> Emily explains the aspirant must cause sufficient fear and chaos and exceed the incumbent Chosen’s fear; the confrontation often involves defeating or killing the incumbent. The full selection process is not exhaustively specified. This does not revise the earlier retrospective Jodie evidence. Emily’s written input and Wiley’s supplemental conversation are player-level evidence, not general party knowledge.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

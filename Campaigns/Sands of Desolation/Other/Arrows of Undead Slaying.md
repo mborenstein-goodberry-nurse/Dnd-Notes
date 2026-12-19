@@ -6,7 +6,7 @@ world: Astodan
 subtype: Weapon
 rarity: Very Rare
 attunement: false
-summary: Magical arrows of slaying specialized against undead; two were distributed to Diane in Session 58.
+summary: 'Two undead-specialized arrows distributed to Diane in S58; both expended by Veldrin in S91.'
 tags: []
 ---
 ### [[Arrows of Undead Slaying]]
@@ -22,6 +22,8 @@ tags: []
 
 ### Notes
 
-- Two arrows were distributed to [[Diane]] in Session 58, described as customized for undead and usable once each. Current remaining quantity is unverified.
+- Two arrows were distributed to [[Diane]] in Session 58, described as customized for undead and usable once each. Both of this documented pair were used by [[Veldrin]] in Session 91; **0 remaining from this batch**. The intervening transfer from Diane is not documented.
 - The listed rarity, attunement and mechanics are based on the standard [[The Wanderer's Guide to the Multiverse/Treasure/Arrow of Slaying|Arrow of Slaying]] (2014 D&D 5e), specialized against undead. No differing campaign-specific mechanics have been established; the exact DC and damage were not independently confirmed in the session evidence.
 - *Source: [[All the Homies love Garth the Guild Guard]], Batch A recording and player review; [[The Wanderer's Guide to the Multiverse/Treasure/Arrow of Slaying|Arrow of Slaying]] (System Reference Document 5.1).*
+
+- *Session 91 source: [[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]]; [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

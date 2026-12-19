@@ -25,7 +25,9 @@ world: Astodan
 
 ## ✧ Character at a Glance
 
-**Character:** [[Weary]] · **Class / Subclass:** Sorcerer - [[Wild Magic - Revised|Wild Magic (Revised)]] · **Starting level:** **9** (Sorcerer 9; old level plan) · **Current level:** *Verify from character sheet* · **Race:** Tiefling
+**Character:** [[Weary]] · **Class / Subclass:** Sorcerer - [[Wild Magic - Revised|Wild Magic (Revised)]] · **Starting level:** **9** (Sorcerer 9; old level plan) · **Current level:** **17** (total character level; exact class-level split not visible on Spells tab) · **Race:** Tiefling
+
+**Spellcasting (Roll20):** Charisma · **Save DC 21** · **Spell attack +13** (displayed values, Session 91 snapshot)
 
 > [!tip] Roleplay compass
 > **First instinct:** Keep moving, use magic even when it is unpredictable.
@@ -49,13 +51,17 @@ world: Astodan
 | Tides of Chaos (level 1) | Advantage on an attack roll, check, or save | Regains use after a long rest **or immediately after making a Surge Check**. |
 | Bend Magic (level 6) | Bonus action; usable once per long rest | For up to 1 minute, check when magic is used within 120 feet; surges from this feature are **Good** only. Ends after triggering a surge. |
 | Controlled Chaos (level 14) | When surging or casting | On the outcome d20, only a **1** is Bad (2-15 Neutral, 16-20 Good). Spend 1 Sorcery Point when casting to skip a Surge Check. |
-| Sorcery Surges (level 18) | When a spell triggers a surge | Can apply up to 3 additional Sorcery Points for free to the spell or the surge, where allowed by the GM. |
+| Sorcery Surges (level 18 — future feature) | Not available at current level | On acquisition, can apply up to 3 additional Sorcery Points for free to the spell or the surge, where allowed by the GM. |
 
 ### Racial Traits, Feats & Other Abilities
 
 | Feature | When to use it | At-the-table reminder |
 | :--- | :--- | :--- |
-| *Add trait or feat* | | |
+| Tiefling — Minor Illusion | At-will illusion utility | Listed as racial on the sheet. |
+| Fey Touched | Utility / mobility | [[Misty Step]] and [[Silvery Barbs]] are listed with this source. |
+| Misty Visions | Illusion utility | [[Silent Image]] appears with this source; use the feature's own casting rules. |
+| Metamagic — Quickened Spell | Bonus-action spellcasting where permitted | Used in Session 90; remember the campaign surge threshold interaction on leveled spells. |
+| Additional features | — | Exact feat / class progression, Sorcery Points and other remaining uses are not shown in the Spells tab. |
 
 *[[#✧ Quick Access|↑ Back to Quick Access]]*
 
@@ -69,7 +75,7 @@ world: Astodan
 | Responsibility for magic | He favors using magic rather than repressing it until it bursts out uncontrollably. |
 
 > [!note] Historical baseline
-> This quick reference captures what is known **at the start of Sands of Desolation** from the player's retrospective account. Later changes belong to their respective sessions.
+> The roleplay foundation comes from the player's retrospective account at the start of Sands of Desolation. Keep later story developments in the main character note and session journals; mechanical snapshots in this reference are dated separately.
 
 *[[#✧ Quick Access|↑ Back to Quick Access]]*
 
@@ -84,19 +90,55 @@ world: Astodan
 | Surge Check | A spell of level 1+ triggers a check once per turn; use your **current Surge Die**. Metamagic raises the trigger threshold by +1 for each Sorcery Point spent on a leveled spell. Cantrips do not trigger an ordinary surge check, even with Metamagic (S84 player-confirmed). |
 | d300 Surge Table | When a surge triggers, roll **d100 for the row** and **d20 for the outcome**: 1-5 Bad, 6-15 Neutral, 16-20 Good (unless a feature specifies otherwise). |
 | Instability tracking | Note the current Surge Die in the character sheet; a long rest restores one die stage. |
+| [[Lunitari's Opal Pendant]] | Store up to **3** rolled surges before their effects are revealed; storing a fourth releases the previous three. The last stored surge was discharged through Counterspell in Session 90. **0/3 stored** at the Session 91 starting checkpoint; **1/3 stored (Neutral 13, effect unrevealed)** after Session 91. |
+| [[Guidance]] | See [[Guidance - Two Uses]] for the table's house rule. |
+| [[Counterspell]] / [[Dispel Magic]] | Reserve for suitable hostile spells or magical effects. Not every supernatural effect can be counterspelled. |
+| [[Shield]] / [[Absorb Elements]] | Reaction defenses; check available reactions and triggers. |
+| [[Misty Step]] / [[Vortex Warp]] / [[Teleport]] | Mobility, repositioning, or escape as appropriate. |
+| [[Mind Sliver]] | Cantrip that can set up a later saving throw; no ordinary Wild Magic surge check. |
+| [[Fireball]] / [[Synaptic Static]] | Area damage options when positioning and targets permit. |
+| [[Globe of Invulnerability]] / [[Reverse Gravity]] | High-level concentration options for defense or control. |
+| [[Crown of Stars]] | Sustained damage without occupying concentration. |
 
 > [!info] Homebrew source and applicability
 > *DC Wild Magic Bundle*, v2.0, by The Dungeon Coach: **Sorcerer: Wild Magic - Revised** (p. 17); outcome system (p. 3); surge table (pp. 5-9). See [[Wild Magic - Revised]] for the campaign-specific subclass note and the original PDF for full surge results. This is a paraphrased table-side reminder, not a replacement for the PDF.
 >
-> The historic starting plan lists Weary at **Sorcerer 9**, so **Bend Magic (level 6)** is within his starting subclass feature range, assuming the supplied revised homebrew was used then. **Controlled Chaos (level 14)** and **Sorcery Surges (level 18)** remain later level-gated features. Check his current sheet for the present level and any DM adjustments. The story of dangerous magic accumulating during childhood suppression comes from his backstory; the PDF does not give a mechanical rule for such accumulation.
+> The historic starting plan lists Weary at **Sorcerer 9**; he is now **character level 17**. **Controlled Chaos** has been used in play; **Sorcery Surges (level 18)** is not yet available at his current total level. The spell screenshots include cleric-labeled entries but do not establish the class-level split. Confirm the actual progression and any DM adjustments against the Core tab. The story of dangerous magic accumulating during childhood suppression comes from his backstory; the PDF does not give a mechanical rule for such accumulation. **Do not look up unrevealed surge effects.**
 
-### Prepared or Known Spells (Optional)
+### Spell List — Roll20 Snapshot
 
-*Only copy spells that are useful to access quickly. Keep the character sheet authoritative for preparation and remaining uses.*
+> [!info] Session 91 preparation — December 18, 2026
+> Captured from the supplied Roll20 Spells tab. **Marked** means a red selection dot in the sheet; unmarked entries are still listed for reference. This does not independently establish whether each spell is prepared, known, granted, or usable under a feature. Roll20 remains authoritative for casting eligibility, changing spells and remaining resources.
 
-| Spell | Quick reminder |
-| :--- | :--- |
-| *Add if applicable* | |
+**Cantrips:** Minor Illusion (racial), Prestidigitation, Mage Hand, Shape Water, Mind Sliver, Ray of Frost, Light, Guidance, Sacred Flame, Mending.
+
+| Level | Marked on sheet | Other listed spells (unmarked) |
+| :---: | :--- | :--- |
+| 1 | Hex (1/day), Silent Image (Misty Visions), Disguise Self (1/day, 2nd-level cast), Charm Person (Cleric Class Spell), Absorb Elements, Guiding Bolt, Healing Word, Shield | Silvery Barbs (Fey Touched), Mage Armor, Distort Value (Sorcerer Class Spell), Chaos Bolt (Sorcerer Class Spell), Bless, Command, Detect Magic, Detect Poison and Disease, Protection from Evil and Good, Sanctuary |
+| 2 | Misty Step (Fey Touched), Invisibility (1/day), Scorching Ray, Vortex Warp | Nystul's Magic Aura (Class Spell), Nathair's Mischief |
+| 3 | Dispel Magic (Class Spell), Counterspell, Fireball | Nondetection (Class Spell) |
+| 4 | Banishment, Mordenkainen's Private Sanctum, Confusion (Class Spell) | Polymorph, Wall of Fire |
+| 5 | Bigby's Hand, Creation, Synaptic Static | Summon Draconic Spirit, Mislead (Class Spell) |
+| 6 | Globe of Invulnerability, True Seeing, Mass Suggestion | — |
+| 7 | Reverse Gravity, Crown of Stars, Teleport | — |
+| 8 | — | — |
+| 9 | — | — |
+
+*The visible 1/day labels are transcribed as displayed; remaining free uses are not visible. Disguise Self's source label is truncated in the image, so no additional source is assumed. The displayed list is not a claim that every unmarked spell is available to cast.*
+
+### Spell Slots — Session 91 Starting Snapshot
+
+*December 18, 2026 · Remaining / total as shown on Roll20 before play. This is a historical checkpoint, not a live tracker; update resources in Roll20.*
+
+| Spell level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Remaining / total | **4/4** | **3/3** | **2/3** | **3/3** | **2/2** | **1/1** | **1/1** | **1/1** | **1/1** |
+
+8th- and 9th-level slots are displayed even where there is no spell of that level listed. Use them only for casts permitted by the actual character sheet and table rules.
+
+HP, AC, class-feature uses, item charges and free-cast availability are not shown in the screenshots; verify those separately.
+
+**Session 91 closing condition checkpoint:** Permanent Dexterity **19** (S90); permanent **+2 Wisdom score** (S91, final score not supplied); gills from a resolved neutral surge, duration and mechanical effect unknown. Reptilian appearance from S90 had no observed mechanical change; resolution not established. Pendant: **1/3**, Neutral 13 stored and its effect unrevealed. Verify current Surge Die, Sorcery Points, HP and remaining spell slots directly on Roll20; the starting-slot snapshot above is historical.
 
 **General rules:** [[DM Screen/DM Screen#✧ Spellcasting|✨ Spellcasting reference]] · [[DM Screen/DM Screen#✧ Combat|⚔️ Combat reference]]
 

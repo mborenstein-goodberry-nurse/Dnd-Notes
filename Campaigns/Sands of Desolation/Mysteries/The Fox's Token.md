@@ -42,6 +42,13 @@ tags: []
 
 - **Comparative evidence — [[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci identifies the Fox as a maker of cursed coins. Five newly encountered coins produce possessiveness and injury when relinquished; see [[Campaigns/Sands of Desolation/Other/The Fox's Cursed Coins|The Fox's Cursed Coins]]. No identification of this mystery’s original object is established, so its original lastSeen and status are retained. See also [[Campaigns/Sands of Desolation/Mysteries/The Fox's Rise to Power|The Fox's Rise to Power]].
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Grayson loses his Fox-associated coins when he enters Hostility’s direct service. This is comparative evidence, not identification of the original token or confirmation of shared coin effects.
+
+> [!warning]- Session 91 supplemental evidence (OOC)
+> DM explicitly confirms Weary’s current mysterious coins are not the Fox’s coins; possible similarity to Phoebe’s other coins is tentative, and no link to her soul gems established.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*
+
 ## Discoveries
 
 ### Sessions Referencing This Mystery

@@ -323,3 +323,8 @@ Havoc's title as **Archdemon of Hostility** is introduced to the party by Sessio
 > **Sword and soul consumption:** In the user's recollection, Havoc **wanted** to devour souls, and such consumption was intrinsic to its/the sword's survival. The player tentatively recalls Weary bargaining to free Havoc in exchange for regaining his soul and avoiding consumption; the Session 23 manifestation and Weary's restoration are now corroborated; the exact terms and mechanism remain unknown. Havoc is not described as unwilling to consume souls.
 >
 > **Source register:** [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Five Creators - Retrospective Working Notes|The Five Creators - Retrospective Working Notes]].
+
+> [!warning]- Session 91 — Demon Royale and the demon portal (OOC)
+> Wiley confirms Havoc lent Grayson a demon portal, not an irrevocable gift. Demons are not bound by deals in the same way as devils. Casino rivalry generated some hostility but not sufficient bloodshed; Grayson did not pursue the incumbent Chosen. Havoc withdrew his aid; the casino’s planar breach became its own threat, and the emerging demons are not all under Havoc’s control. Current whereabouts and remaining obligation unknown. See [[The Demon Royale]] and [[What Became of Havoc]].
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

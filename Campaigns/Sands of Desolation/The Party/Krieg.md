@@ -318,3 +318,8 @@ if (mysteries.length) {
 ### Unique Abilities
 
 ### Inventory
+
+> [!warning]- Session 91 — whereabouts after the casino’s collapse (OOC)
+> Wiley clarifies Krieg is not alive in Astodan at present, but is not necessarily permanently dead. He has returned to the Abyss (corrected from Hell). No verified current form, exact location or means of return; Player Departed status remains unchanged.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

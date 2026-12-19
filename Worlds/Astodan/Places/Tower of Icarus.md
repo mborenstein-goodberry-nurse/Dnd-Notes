@@ -684,3 +684,8 @@ if (results.length) {
 > [!warning]- ✧ Out-of-Character Knowledge
 > Keep player-only information separate from what the party knows.
 > Link the original OOC source note here when applicable.
+
+> [!warning]- Session 91 — celestial focal point (OOC)
+> Wiley identifies the Towers of Icarus as a focal point to the heavens, contrasting them with [[Luciferian Caldera]] and the new infernal breach at [[The Demon Royale]]. This describes the site’s planar significance, not the origin of Gideon’s corruption, exact portal mechanics, or proof of the current spire’s full function.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

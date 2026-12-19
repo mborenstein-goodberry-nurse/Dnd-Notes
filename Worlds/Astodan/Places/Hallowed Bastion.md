@@ -4,12 +4,12 @@ date: 04-23-2026
 world: Astodan
 tags: []
 attitude: Hostile
-summary: 'Guarded sunken necropolis with a planar-boundary anomaly, self-repairing dungeon, undead experiments and soul-powered apparatus; sparsely occupied relative to historical corpse collection.'
+summary: 'Guarded sunken necropolis with a planar-boundary anomaly, regenerative dungeon, undead experiments and soul-powered apparatus. False lich defeated; true Xerac and the expected army remain unaccounted for.'
 status: Active
 campaigns:
 - Sands of Desolation
 locationType: Large Town
-statusAsOf: '[[Experimental Gloryholes]]'
+statusAsOf: '[[Lich, Please]]'
 parentLocation: '[[Gilded Lands]]'
 map: null
 location: null
@@ -95,11 +95,17 @@ The expedition encounters organized patrols, experimental undead, isolated oppon
 - **Aquatic exhibit:** Phoebe’s deity enters and transforms the undead kraken, which shatters the containment structure. Flooding blocks the previous route to the unexplored portions, including the second arena and obelisks. No conclusion that the entire floor is destroyed.
 - **Rest area:** Ordinary repair smithy, medical station (six healing potions recovered), junction with freight elevator and spiral stairs down to Level 4.
 
-### Level 4 — laboratories (observed S90)
+### Level 4 — laboratories (observed S90–91)
 - **Entrance:** Iron locked door with Xerac and Skeletor shrines. Statues contain magical energy derived from corrupted faith of deceased souls, used for ritual, infusion and experimentation. Grayson infuses his flintlock.
 - **Disinfection chamber:** 45-foot by 5-foot bridge across a pit, large purple death crystals and wall apertures. Unauthorized passage triggers necrotic magic resembling Finger of Death and an unidentified bright light requiring a Wisdom save in Grayson’s case. Grayson’s former authorization is revoked. Undercommon runes permit passage; party destroys the crystals. Freight elevator route unverified.
 - **Containment corridor:** Six numbered experiment cells and an unmarked exit. No. 3 contains blood, bones, torture implements, spent Revivify scrolls and an undead/ooze-like experiment that mimics a loved one (Gavin in Diane’s case); defeated. Anyone says experiments alter life. Five other rooms remain unopened; exact purposes unknown.
 - **Hexagonal chamber:** Huge skeletal stone-armored statue with green gemstone eyes and swords. A **30 Arcana** check identifies it as a sacred statue associated with an Eidolon. Neither animation nor combat had occurred at session end.
+
+- **Shrine junction:** Six-armed statue manifests an Eidolon; gilded shrine to the rear, bone and flesh pits via worn right passage, regal left passage to the throne-room complex. Shrine bypassed; guardian not defeated.
+- **Runic doors and containment chamber:** Advanced Undercommon Glyph of Warding apparatus alters access to rooms; Hisirdoux rewrites/bypasses locks. Four necrotic chains restrain a screaming flesh-and-metal experiment with a shattered mind. Door locking mechanism destroyed, chains left intact; Grayson wedges a shovel at the door.
+- **Forbidden library and Genitorium:** Long library with introductory necromancy volumes and forbidden texts; wailing souls beyond Genitorium door. Watchers describe the chained creature as an early failed test that demonstrated what was possible. Its exact purpose and creator remain uncertain.
+- **Throne room:** False lich resembling Xerac, two undead honor guards, summoned Allips, four elemental containment crystals. Watchers siphon party healing and restore the lich; total **292 HP** of healing amassed. False lich defeated; watchers extinguish and remaining undead collapse/disintegrate. Actual Xerac and expected bulk of the undead army not found.
+- **Elemental crystals (post-session):** Undiluted elemental energy in ancient necrotic/interplanar-chaos shells. Grayson breaks a fragment off one crystal, triggering **85 raw arcane damage**; retains [[Necropolis Elemental Crystal Fragment]]. No equivalence to earlier Death Gems or security crystals established.
 
 ### Lower levels — testimony
 Grayson knows levels 3–4 from past service, usually reached via Xerac’s teleportation. Level 4 contains an undead laboratory and is the usual location of experimental zombies, described by Grayson as having pulsating greenish pustules and protruding bones. They are designed to explode near a threat and spread material that gradually takes over a host and creates additional zombies. Their exact name and mechanics remain unknown; these are campaign-specific observations, not a verified bestiary statblock. Level 3 is directly explored in Sessions 86–89 and Level 4 in S90; the experimental zombies specifically described above have not been verified as a standard statblock.
@@ -726,6 +732,8 @@ if (results.length) {
 
 - **[[Krack a Lackin]] (Session 89):** Investigates regenerative material, activates the forge and sees the aquatic exhibit flood; reaches Level 4 stairs.
 - **[[Experimental Gloryholes]] (Session 90):** Investigates corrupted faith shrines, disables disinfection security, defeats Experiment No. 3 and reaches sacred statue chamber.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Bypasses the Eidolon shrine, opens advanced runic doors, investigates the chained experiment and forbidden library, defeats the false lich in the throne room, and studies its elemental crystals. These are local discoveries and victories, not proof the Necropolis is neutralized.
 
 ## Additional Details
 

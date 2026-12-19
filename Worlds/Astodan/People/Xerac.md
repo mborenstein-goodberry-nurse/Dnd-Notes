@@ -5,7 +5,7 @@ date: 04-23-2026
 world: Astodan
 status: Undead
 attitude: Mixed
-summary: 'Ancient Necropolis lich associated with Falatir’s soul-service bargain and Grayson’s former pact; oversees undead experiments according to Grayson. A younger incarnation was resurrected and defeated in the Shadowfell.'
+summary: 'Ancient Necropolis lich and former patron of Grayson; younger incarnation previously defeated in the Shadowfell. A separate false likeness is destroyed in S91; the true lich’s current whereabouts are unknown.'
 alignment: Unaligned
 aliases: []
 tags: []
@@ -320,6 +320,8 @@ if (mysteries.length) {
 - **[[Part of the Ship, Part of the Crew]]** — Anyone credits Xerac with making them from multiple individuals. Library books appear connected to his statue and shifting scales.
 - **[[Mother's Wrath]]** — Priest expends ethereal skeleton souls to revive beasts within his Necropolis; Xerac is not personally encountered.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** The Material Plane party defeats a lich in Xerac’s likeness at Hallowed Bastion. Grayson recognizes the foe with **[[Insight]] 18** as a magically created copy intended to delay intruders. No confirmed sighting of the true Xerac; last known location remains a historical checkpoint, not present whereabouts. The false lich’s defeat and the older younger/demilich iteration are not established as the same entity.
+
 ## Additional Details
 
 
@@ -332,3 +334,8 @@ if (mysteries.length) {
 > Wiley explains that a lich’s phylactery provides a location at which it can form a new body after destruction; in this campaign it may be concealed in a person or augmentation, but must be physical and complete. His suggestion that Xerac may be with Skeletor in the Sands/Wastes is tentative, not an established sighting or phylactery location. Grayson was never told the location.
 >
 > Keep one profile unless separate identities, interactions or roles are established in play. Do not treat the explanation as shared character knowledge. See [[Xerac's Iterations]] and [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-15 - Production Supplemental Update|December 15 Production supplemental update]].
+
+> [!warning]- Session 91 — supplemental explanation (OOC)
+> Wiley outlines the false lich’s Soul Siphon (qualifying reduction below zero would kill the victim and trap the soul, later sent to its master; no PC suffered this outcome) and discusses two Xerac iterations, phylactery/reformation and defensive versus aggressive heads. Some antecedents are unclear; do not assign the false copy to one of the established iterations, infer a third independently surviving Xerac, or establish a phylactery location.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

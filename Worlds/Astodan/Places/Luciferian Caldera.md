@@ -694,3 +694,8 @@ if (results.length) {
 > Link the original OOC source note here when applicable.
 > [!warning]- ✧ Retrospective Player Explanation — not established in-character during Session 20
 > The player later clarified that the Caldera **overlapped or was merging with one of the Hell planes**. The party did not grasp that at the time. This does not establish a conventional one-way planar crossing or definitively identify the figure carved into the volcanic chamber.
+
+> [!warning]- Session 91 — natural planar focal point (OOC)
+> Wiley confirms the Caldera was always a natural focal point to Hell; the overlap was not originally an experiment. [[The Demon Royale]] now resembles it through a minor planar merging. The [[Tower of Icarus]] was a focal point toward the heavens. No universal rule, exact mechanism or conclusion that the prior obelisk created the Caldera is established.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

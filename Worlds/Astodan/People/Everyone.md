@@ -6,8 +6,8 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Unknown
-statusAsOf: '[[Experimental Gloryholes]]'
-attitude: Indifferent
+statusAsOf: '[[Lich, Please]]'
+attitude: Hostile
 location: '[[Hallowed Bastion]]'
 home: null
 origin: null
@@ -17,7 +17,7 @@ relations:
   type: Fellow watcher
   certainty: Observed
 aliases: []
-summary: Will-o’-wisp-like watcher at the Necropolis; Veldrin discovers its concealed teeth.
+summary: 'Necropolis watcher; participates in siphoning party healing to sustain the false lich. Extinguishes after its defeat; ultimate fate unknown.'
 portrait: null
 tags: []
 ---
@@ -55,14 +55,14 @@ tags: []
 
 ## Description
 
-A medium-sized glowing orb resembling an unusually large will-o’-wisp. Repeatedly asks the party’s identities. Glows faint blue whenever Diane heals a creature; no evidence establishes that it actually regains HP. Communicates with [[Anyone]], understands Undercommon and describes its role as watching. Has triple-digit HP (exact value unknown). Origin, creature type, allegiance and full abilities unknown.
+A medium-sized glowing orb resembling an unusually large will-o’-wisp. Repeatedly asks the party’s identities. Glows faint blue whenever Diane heals a creature; as observed before Session 91; whether the watcher itself gained HP was not established. In S91 the pair’s siphoning and transfer to the false lich are confirmed. Communicates with [[Anyone]], understands Undercommon and describes its role as watching. Has triple-digit HP (exact value unknown). Origin, creature type, allegiance and full abilities unknown.
 
 Anyone reports a composite origin involving Xerac; whether every detail applies equally to Everyone is not independently established. Everyone guides the forge expedition and promises an explanation of regenerative material.
 
 In S90 Veldrin touches Everyone, revealing many tiny teeth beneath its shimmering appearance to him alone. His finger is bitten; the creature’s exact nature remains unknown.
 
 > [!note]- OOC — Healing observations (Session 90)
-> Mason confirms that Wiley has been counting the HP Diane heals while Everyone observes. In Session 90 the DM explicitly asks for Diane's healing amount, corrected to **74 HP**. The table connects the question to earlier healing observations; the cumulative total, whether Everyone receives any healing, and the purpose of the tracking are not established.
+> Mason confirms that Wiley has been counting the HP Diane heals while Everyone observes. In Session 90 the DM explicitly asks for Diane's healing amount, corrected to **74 HP**. The table connects the question to earlier healing observations; the cumulative total and purpose were not established at the S90 checkpoint. S91 confirms a pooled **292 HP** of party healing used to replenish the false lich; this does not establish the individual watchers’ HP.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -303,6 +303,8 @@ if (mysteries.length) {
 
 - **[[Krack a Lackin]] (Session 89):** Guides the forge investigation, reports the master is present, moves away during the flood and reappears at the stairs.
 - **[[Experimental Gloryholes]] (Session 90):** Veldrin discovers the teeth beneath its shimmering appearance; other observers’ perceptions are not established.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Describes an early flesh-and-metal experiment as a failed test that established possibility and denies being a guide. Participates with the other watcher in collecting healing energy and replenishing the false lich. Both extinguish after its defeat; whether destroyed, released or otherwise departed remains unknown. Their last demonstrated actions were hostile; retain historical earlier attitudes in the record.
 
 ## Additional Details
 

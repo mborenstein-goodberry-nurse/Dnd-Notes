@@ -344,3 +344,8 @@ if (quests.length) {
 - [[The Purpose of Arcana Unleashed]]
 - [[The Longevity of Arcana Unleashed]]
 - [[Godric Griffith's Ascension]]
+
+> [!warning]- Session 91 — former membership and protection (OOC)
+> Wiley reiterates Graves Hellborne’s former membership and indicates it affords him protection in the current crisis. This does not establish a reconstituted group, political alliance mandate or formal current membership.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

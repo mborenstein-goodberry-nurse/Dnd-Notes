@@ -179,3 +179,8 @@ for (const [heading, values] of categories) {
 ```
 
 #### Additional Details
+
+> [!warning]- Session 91 supplemental evidence (OOC)
+> Wiley describes natural planar focal points at Luciferian Caldera and the Tower of Icarus, a minor infernal merge at the former Demon Royale and a mortal/portal requirement in the ritual enabling the spires. These are context, not evidence the Shadowfell connection is severed, that all breaches work the same way, or that another beacon was destroyed.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

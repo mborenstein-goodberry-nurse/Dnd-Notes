@@ -80,6 +80,13 @@ tags: []
 > [!warning]- December 16, 2026 — restricted player clarification (OOC)
 > Emily reports that the purpose of the planar merger is to reset the world and that [[Worlds/Astodan/People/Skeletor|Skeletor]] seeks revenge for the destruction associated with the [[Worlds/Astodan/History/Equalizer War|Equalizer War]]: destroy the current world and rebuild it. This is an out-of-character account of the antagonistic objective, not an answer to the identity of the ritual soul, the precise spire mechanism, the Fox’s personal motive or the consequences of destroying two beacons. Mason’s hope that the planes will separate does not establish severance, either here or on the Material Plane; the in-character mystery remains Partially Answered and relevant quests unchanged. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** No additional beacon is destroyed. Prior two-beacon progress and the surviving third remain unchanged.
+
+> [!warning]- Session 91 supplemental evidence (OOC)
+> Wiley confirms Warrick’s spell gone wrong enabled the spires to be raised; a portal and mortal caster were required, unavailable to the undead actor referred to. Exact nature of ritual, sacrificed soul, deliberate intent, and reversibility unknown. No implications for a resolved planar connection established.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*
+
 ## Discoveries
 
 ### Sessions Referencing This Mystery

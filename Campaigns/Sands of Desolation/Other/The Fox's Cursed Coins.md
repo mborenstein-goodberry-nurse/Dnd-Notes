@@ -32,3 +32,5 @@ Five dark-metal coins engraved with a small forest creature, associated with [[W
 Earlier objects associated with the Fox (including Grayson's coins and the iron token) may be related, but their identity and effects are not automatically interchangeable. See [[Campaigns/Sands of Desolation/Mysteries/The Fox's Token|The Fox's Token]].
 
 *Sources: A11 opening shop negotiation; A12 approximately 01:37–01:49; Session 52 original journal and player clarification.*
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Grayson’s Fox-associated coins fall from his body as he enters direct service to Hostility. Track this separately from the five coins acquired by Weary in S52; equivalence of the individual coins has not been demonstrated. No later custodian established. The supplemental DM discussion explicitly distinguishes Weary’s five current mysterious coins from Fox coins; any connection to Phoebe’s coins remains tentative. *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

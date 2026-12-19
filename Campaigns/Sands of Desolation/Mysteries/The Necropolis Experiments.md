@@ -3,9 +3,8 @@ type: Mystery
 date: 12-14-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Unresolved
-summary: What are Xerac’s laboratory experiments intended to accomplish, how does Experiment No. 3 mimic loved ones, and what
-  role does corrupted faith play in the research?
+status: 'Partially Answered'
+summary: 'Xerac’s research alters life; a chained flesh-and-metal test demonstrated possibility, and corrupted faith and elemental energies are observed. Its exact purpose, creators, Experiment No. 3’s mimicry and links between apparatus remain unresolved.'
 people:
 - '[[Xerac]]'
 - '[[Skeletor]]'
@@ -18,7 +17,7 @@ organizations: []
 places:
 - '[[Hallowed Bastion]]'
 firstSeen: '[[Experimental Gloryholes]]'
-lastSeen: '[[Experimental Gloryholes]]'
+lastSeen: '[[Lich, Please]]'
 tags: []
 ---
 # [[The Necropolis Experiments]]
@@ -40,6 +39,8 @@ tags: []
 
 > [!note]- OOC — Player theory
 > Mason suspects Experiment No. 3 prompted Diane’s thought that Arthur could be in a cell; this is not confirmed.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** A chained screaming flesh-and-metal creation is described by the watchers as a failed early test which established possibility. The party disables its door mechanism without unchaining it. The Genitorium wails with souls. Throne-room crystals store concentrated elemental magic in ancient necrotic/interplanar-chaos shells; possible applications do not establish their creator or role in every experiment.
 
 ## Discoveries
 

@@ -342,3 +342,8 @@ if (mysteries.length) {
 
 > [!warning]- Private family and procedure evidence (The Unforgetting)
 > Emily reports that Damien’s earlier Omnomicon inquiry names two deceased wives: [[Sanica Priest]], who reportedly died without children, and [[Evangeline Tempest]], who reportedly had a son and daughter and died of an unknown disease. These are reported research findings, not general party knowledge. In Soren’s visions Graves comforts a stricken youth, argues with Zayn, pulls a lever during a soul-transfer procedure, receives an angry reaction from the mother, and later grieves after her departure. Exact identities, chronology and purpose remain unknown. See [[Graves Wives Shared Identity Theory]] and [[Trio Origin Theory]].
+
+> [!warning]- Session 91 — Chosen identity and protection (OOC)
+> Wiley confirms Graves is Hostility’s Chosen and his historical membership in [[Arcana Unleashed]] affords protection. Emily confirms the current Chosen must be defeated in a prescribed one-on-one fight to the death by any successor. No direct confrontation, new Graves sighting, or change to present-day Arcana Unleashed membership is established.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

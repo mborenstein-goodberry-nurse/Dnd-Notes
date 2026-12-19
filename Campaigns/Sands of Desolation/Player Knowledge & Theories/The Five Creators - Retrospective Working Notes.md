@@ -46,13 +46,13 @@ Wiley confirmed in the November 18 recording that the gods **embody the concepts
 
 ## Chosen and arch-beings
 
-**Wiley confirmed (05:51-06:45):** The Five created arch-beings around **20-50 years after the Five's emergence** (approximate estimate). The arch-beings are the **eldest of their respective entity types**. Chosen came later, from sentient beings. The exact method of selecting or empowering a Chosen was not fully explained.
+**Wiley confirmed (05:51-06:45):** The Five created arch-beings around **20-50 years after the Five's emergence** (approximate estimate). The arch-beings are the **eldest of their respective entity types**. Chosen came later, from sentient beings. The exact method of selecting or empowering a Chosen was not fully explained at that checkpoint; see the Session 91 succession update below.
 
 | Creator | Chosen (retrospective knowledge) | Associated arch-being(s) | Evidence |
 | --- | --- | --- | --- |
 | [[Worlds/Astodan/People/Guile\|Guile]] | Two; identities unverified (Jordi only suggested) | [[Worlds/Astodan/People/Iferit\|Iferit]] (Arch Fiend); [[Worlds/Astodan/People/Intrix\|Intrix]] (type unknown) | Old player reference + fellow-player account |
 | [[Worlds/Astodan/People/Dread\|Dread]] | Jodie, a previous-campaign party member | [[Worlds/Astodan/People/Withengar\|Withengar]] (Arch Devil) | Previous-campaign testimony / old reference |
-| [[Worlds/Astodan/People/Hostility\|Hostility]] | Unknown / not encountered | [[Worlds/Astodan/People/Havoc\|Havoc]] (Arch Demon; relationship high-confidence player account; Wiley confirms demon) | Old reference + DM type confirmation |
+| [[Worlds/Astodan/People/Hostility\|Hostility]] | [[Graves Hellborne]] (confirmed S91, OOC) | [[Worlds/Astodan/People/Havoc\|Havoc]] (Arch Demon; relationship high-confidence player account; Wiley confirms demon) | Old reference + DM type confirmation; Chosen confirmed in Session 91 supplemental recording |
 | [[Worlds/Astodan/People/Vigor\|Vigor]] | [[Worlds/Astodan/People/Narci\|Narci]], blind monk | **[[Worlds/Astodan/People/Bastion\|Bastion]] (Arch Elemental)** | **Wiley confirmed Bastion** 08:39-08:50; Narci from player |
 | [[Worlds/Astodan/People/Purity\|Purity]] | Ghidorah, dragon reportedly in Islands of Moorne | **Unidentified**; not met in the player recollections | Fellow-player account; Aureal remains an unresolved old name |
 
@@ -107,7 +107,7 @@ A09, 02:04-02:13: Soren's unnamed patron calls him a child of change, directs hi
 
 - Confirm Guile's two Chosen and Intrix's correct name/type, if non-spoiler.
 - Identify Purity's arch-being, and resolve the legacy Aureal/Arch Angel references when appropriate.
-- Confirm the exact status of Hostility's Chosen and the circumstances of Havoc's binding, if safe to disclose.
+- Hostility's current Chosen identified as Graves Hellborne in Session 91 OOC evidence; exact circumstances of Havoc's original binding remain open.
 - Recover the major historical eras, Equalizer War and Wastes chronology, City of Brass/City of Rust history, planar framework and Luciferian Caldera cause without revealing future campaign events.
 
 ## Source provenance
@@ -116,3 +116,17 @@ A09, 02:04-02:13: Soren's unnamed patron calls him a child of change, directs hi
 - **Player/fellow-player recollections:** November 17-18, 2026 post-Batch 7 conversations.
 - **Legacy independent list:** [[Campaigns/Sands of Desolation/Other/Arch Demon Notes|Arch Demon Notes]] (valuable as original evidence, not a final taxonomy).
 - **Sands evidence cutoff:** Session 52 checkpoint; earlier journals retain only the knowledge available at their historical dates. Session 50 private testimony is not promoted to shared knowledge.
+
+## Session 91 — Chosen succession (OOC)
+
+| Creator | Succession evidence from Emily's written clarifications |
+| --- | --- |
+| [[Hostility]] | Prescribed one-on-one fight to the death; winner keeps or takes title. Wiley identifies the incumbent as [[Graves Hellborne]]. [[Grayson]] serves Hostility directly but is not Chosen. |
+| [[Vigor]] | Mentor and mentee; successor defeats mentor in a nonlethal duel when ready. Narci's intent regarding Warrick predates this disclosure; transfer not established. |
+| [[Dread]] | Surpass incumbent's fear and chaos, often defeating/killing incumbent; exact formal procedure incompletely established. |
+| [[Guile]] | Criteria apparently change between appointments; one current Chosen challenged those acting against her people. Multiple Chosen supported, identities and exact count not fully confirmed. |
+| [[Purity]] | Same Chosen throughout known history; succession method unknown. Purity of heart is conjecture, not a confirmed rule. |
+
+Preserve the distinction between a Creator, an associated arch-being, a Chosen and a subordinate or direct servant. No assignment based on speculative suitability of PCs. These disclosures are OOC; earlier in-character knowledge tables retain their historical perspective.
+
+*Sources: Emily’s written Session 91 input and Wiley’s supplemental recording; [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

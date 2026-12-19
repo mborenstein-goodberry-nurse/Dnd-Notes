@@ -11,7 +11,7 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Lawful Good
-statusAsOf: '[[Experimental Gloryholes]]'
+statusAsOf: '[[Lich, Please]]'
 player: Dalton
 race: '[[Elf]]'
 class:
@@ -362,6 +362,8 @@ if (mysteries.length) {
 
 - **[[Krack a Lackin]] (Session 89):** Gains Chef; investigates suspected elixir exposure with Diane. No active transformation detected, precautions taken; future effects unverified.
 - **[[Experimental Gloryholes]] (Session 90):** Touches Everyone and alone sees its many tiny teeth; crosses the security chamber using his bow’s teleportation and defeats Experiment No. 3.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Telepathic contact with Anyone produces screaming voices; resists fear with **Wisdom save 19**. Expends both [[Arrows of Undead Slaying]]. Delivers the decisive arrow against the false lich, correcting initially omitted weapon damage.
 
 ## Additional Details
 

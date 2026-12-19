@@ -5,9 +5,9 @@ date: 12-14-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Undead
-statusAsOf: '[[Experimental Gloryholes]]'
-attitude: Indifferent
+status: Unknown
+statusAsOf: '[[Lich, Please]]'
+attitude: Hostile
 location: '[[Hallowed Bastion]]'
 home: null
 origin: null
@@ -17,7 +17,7 @@ relations:
   type: Fellow watcher
   certainty: Observed
 aliases: []
-summary: 'Greater undead watcher in the Necropolis; reports Xerac created them from many individuals.'
+summary: 'Necropolis watcher; participates in siphoning party healing to sustain the false lich. Extinguishes after its defeat; ultimate fate unknown.'
 portrait: null
 tags: []
 ---
@@ -55,7 +55,7 @@ tags: []
 
 ## Description
 
-A medium-sized glowing orb resembling an unusually large will-o’-wisp. Associated with a doorway labelled Anyone in the chamber of four tombs marked Heart, Mind, Body and Soul; their contents are unknown. Communicates with [[Everyone]], understands Undercommon and describes its role as watching. Has triple-digit HP (exact value unknown). Exact origin, allegiance and full abilities are not independently established.
+A medium-sized glowing orb resembling an unusually large will-o’-wisp. Associated with a doorway labelled Anyone in the chamber of four tombs marked Heart, Mind, Body and Soul; their contents are unknown. Communicates with [[Everyone]], understands Undercommon and describes its role as watching. Has triple-digit HP (exact value unknown). Exact origin and full abilities are not independently established. At S91 the watcher assists the false lich against the party.
 
 Hisirdoux identifies Anyone as an unusual greater undead in will-o’-wisp form. Anyone says Xerac made them from many individuals and that fulfilling their role may free part of them. Their ultimate fate, precise allegiance and full abilities remain unknown.
 
@@ -298,6 +298,8 @@ if (mysteries.length) {
 
 - **[[Krack a Lackin]] (Session 89):** Discusses the dead returning as part of the dungeon. Moves away during the flooding, then reappears at the Level 4 stairs; no death established.
 - **[[Experimental Gloryholes]] (Session 90):** Explains that the experiments are intended to alter life; their individual purposes remain unknown.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Describes an early flesh-and-metal experiment as a failed test that established possibility and denies being a guide. Participates with the other watcher in collecting healing energy and replenishing the false lich. Both extinguish after its defeat; whether destroyed, released or otherwise departed remains unknown. Their last demonstrated actions were hostile; retain historical earlier attitudes in the record.
 
 ## Additional Details
 

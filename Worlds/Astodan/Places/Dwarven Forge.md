@@ -692,3 +692,8 @@ if (results.length) {
 
 > [!warning]- December 16, 2026 — restricted player clarification (OOC)
 > Emily describes the Dwarven Forge as overrun or taken over by [[Worlds/Astodan/People/Drax|Drax]] and [[Worlds/Astodan/People/Thrax|Thrax]], effectively their kingdom. The earlier campaign reports concerning fighting and the kingdom’s assistance containing undead are not replaced by this new player-level report. No in-character discovery, date of seizure, exact territory, occupation status, formal title, rulers’ current locations or undead force assignment is established. Preserve the existing status and other place metadata pending corroboration. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].
+
+> [!warning]- Session 91 — regional siege (OOC)
+> Wiley describes the region as fighting an expanding demon infestation on one side and undead on the other, with its back to the sea. The kingdom is trapped; no confirmed universal destruction. [[The Demon Royale]] is now a demon portal/focal point. This can coexist with Emily’s earlier report that Drax and Thrax effectively took over the Forge; dates, current control and occupation extent remain uncertain. No new in-character visit or route established. Retain the existing place status.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

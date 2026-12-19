@@ -4,7 +4,7 @@ date: 12-12-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: 'A younger Xerac was resurrected and destroyed in the Shadowfell; later player-only evidence explains his duplication and survival. Grayson reports former service; no link to the Necropolis experiments is proven. Phylactery arrangements, incarnations’ objectives and the identity of the lich directing planar convergence remain unresolved.'
+summary: 'A younger Xerac was resurrected and defeated in the Shadowfell; the throne-room opponent in S91 was a separate false likeness. Prior OOC evidence explains the younger incarnation’s survival. The true Xerac’s whereabouts, phylacteries, relationship between copies, and role in planar convergence remain unresolved.'
 people:
 - '[[Worlds/Astodan/People/Xerac|Xerac]]'
 - '[[Worlds/Astodan/People/Skeletor|Skeletor]]'
@@ -17,7 +17,7 @@ places:
 - '[[Gilded Lands]]'
 - '[[Hallowed Bastion]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Skull and Bones|Skull and Bones]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]]'
+lastSeen: '[[Lich, Please]]'
 tags: []
 ---
 # Xerac's Iterations
@@ -46,6 +46,13 @@ tags: []
 
 > [!warning]- December 15, 2026 — player-only clarification
 > Wiley explains that Resurrection effectively created a younger copy retaining knowledge up to an earlier period; the original Xerac remained independently active. The young incarnation returned to its associated phylactery after its defeat. The creation and survival of this particular iteration are therefore explained at player level. The exact soul mechanics, number of phylacteries, their locations, degree of coordination and each incarnation’s objectives remain unresolved, as does the identity of the lich directing planar convergence. Do not assume that the local party or the Shadowfell party knows the OOC explanation. No session-based lastSeen change; this is a post-cutoff clarification, not a new encounter. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-15 - Production Supplemental Update|December 15 Production supplemental update]].
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Grayson identifies the defeated throne-room lich as a false magical copy intended to delay the party (**Insight 18**). True Xerac’s whereabouts remain unverified. Do not assume this is the younger incarnation destroyed in S76.
+
+> [!warning]- Session 91 supplemental evidence (OOC)
+> Wiley discusses two prior iterations, phylactery reformation, and skull-lord/lich hybrid head roles. Which entity the ambiguous descriptions refer to remains uncertain; no new phylactery location or fresh total of extant Xeracs established.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*
 
 ## Discoveries
 

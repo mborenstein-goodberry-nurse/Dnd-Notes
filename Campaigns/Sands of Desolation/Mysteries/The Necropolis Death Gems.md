@@ -18,7 +18,7 @@ organizations: []
 places:
 - '[[Hallowed Bastion]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]]'
-lastSeen: '[[Experimental Gloryholes]]'
+lastSeen: '[[Lich, Please]]'
 tags: []
 ---
 # [[The Necropolis Death Gems]]
@@ -42,6 +42,8 @@ tags: []
 - **[[Mother's Wrath]] (Session 88):** The arena priest gathers the souls of 50 ethereal skeletons to revive a fallen beast. The effect is not treated as a spell. This is another observed use of souls within the Necropolis; no connection to the Death Gems, the spires or Phoebe’s own gems is established.
 
 - **[[Experimental Gloryholes]] (Session 90):** The Level 4 disinfection chamber uses death crystals to attack unauthorized entrants; Grayson’s former permission has been revoked. Hisirdoux crosses using an Undercommon incantation learned for the chamber. Weary destroys a crystal by discharging stored surge energy through Counterspell and the others destroy the remaining crystals. No souls are reported released and no crystal is known collected. Whether these are equivalent to the earlier Death Gems or Phoebe’s gems is unconfirmed. Nearby statues store corrupted faith for rituals and experimentation; a connection to the crystals is not established.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** The four throne-room crystals are found to contain elemental magic; Grayson collects [[Necropolis Elemental Crystal Fragment]] after breaking one. This is a distinct comparison, not a confirmed Death Gem fragment. Connection to earlier control gems, security crystals and Phoebe’s gems remains unverified.
 
 ## Discoveries
 

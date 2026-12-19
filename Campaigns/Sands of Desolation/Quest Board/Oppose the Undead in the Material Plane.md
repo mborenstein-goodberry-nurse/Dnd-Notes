@@ -89,6 +89,8 @@ Narci assigns the Material Plane group to oppose the undead in the Gilded Lands 
 
 - **[[Krack a Lackin]] (Session 89)–[[Experimental Gloryholes]] (Session 90):** The expedition investigates the infusion forge and Level 4 laboratory, identifies stored corrupted faith used for rituals, infusion and experimentation, destroys security crystals and defeats a local experiment. These are local developments within [[Defeat the Necropolis]], not confirmation that the wider offensive has ended.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** False lich and its immediate forces defeated; no evidence the expected army or the broader offensive was stopped. Local success within [[Defeat the Necropolis]], not quest completion.
+
 #### Rewards
 
 

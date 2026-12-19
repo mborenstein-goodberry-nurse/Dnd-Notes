@@ -28,6 +28,9 @@ relations:
 - person: '[[Worlds/Astodan/People/Havoc|Havoc]]'
   type: Associated arch-being
   certainty: Corroborated (Session 52; earlier title established by Session 23)
+- person: '[[Grayson]]'
+  type: Direct servant since the false lich’s defeat; not Chosen
+  certainty: Confirmed in Session 91
 aliases: []
 summary: One of the Five Creators, associated with the Archdemon Havoc; Narci reports that Hostility is feeding off the crisis.
 portrait: null
@@ -303,11 +306,13 @@ No documented personal encounter with Hostility occurs in the reconstructed Sand
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci reports that Hostility is feeding off the crisis. Weary recognizes the name from his sword; the exchange reinforces the association with [[Worlds/Astodan/People/Havoc|Havoc]] (A12, 01:34:00-01:34:40). No new direct encounter or physical whereabouts established.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Grayson bears a new mark and confirms direct service to Hostility after defeating the false lich. No direct bodily appearance of Hostility or formal Chosen appointment occurs.
+
 ## Additional Details
 
 **Knowledge boundary:** Do not imply that Weary or the party knew the identity of Hostility's arch-being when Hero's Bane was recovered.
 
-**Unresolved:** Name and identity of Hostility's Chosen; Hostility's appearance and relationships to mortals.
+**Unresolved in party knowledge:** Hostility’s appearance, wider relationships to mortals and identity of the current Chosen. The Chosen’s identity is now established in restricted Session 91 evidence below.
 
 **Session 52 knowledge:** Narci describes each of the greater forces as having an associated greater entity and Chosen. The forces cannot ordinarily intervene unless the fabric of existence is severely threatened (A12, 01:32-01:35). The specific earlier-campaign associations and creation chronology below retain their original retrospective provenance.
 
@@ -318,8 +323,13 @@ No documented personal encounter with Hostility occurs in the reconstructed Sand
 >
 > **Arch-being:** [[Worlds/Astodan/People/Havoc|Havoc]] is associated with Hostility and identified in earlier notes as an **Arch Demon**. The player expresses very high confidence in this relationship. Wiley separately affirmed in the November 18 recording (11:41-11:45) that Havoc is a demon; the transcript does not explicitly restate his patron at that moment.
 >
-> **Chosen:** No confirmed identity.
+> **Chosen:** Identity not confirmed at this earlier retrospective checkpoint; superseded by Session 91 supplemental evidence below.
 >
 > **DM-confirmed background:** DM Wiley confirmed during the November 18, 2026 PEAK conversation (05:51-06:45) that the Five made the arch-beings roughly 20-50 years after their own origins; this was an approximate estimate, not an exact date. Each arch-being is the eldest of its type. Chosen arose later from sentient beings. At 34:11-35:44, Wiley explained that the Five created other gods as buffers for mortal devotion, avoiding the additional power and competition that directly receiving worship might create. Nothing before the Five is established by recorded history (03:00-03:40).
 >
 > **Reference:** [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Five Creators - Retrospective Working Notes|The Five Creators - Retrospective Working Notes]].
+
+> [!warning]- Session 91 — Chosen succession (OOC)
+> Wiley and Emily identify [[Graves Hellborne]], the Pirate King, as the incumbent Chosen. Emily explains the title is decided in a prescribed one-on-one battle to the death: the winner keeps or takes the title. Grayson serves Hostility directly and is a potential contender, not the current Chosen. No challenge has been issued. Emily’s written input and Wiley’s supplemental conversation are player-level evidence, not general party knowledge.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

@@ -152,3 +152,8 @@ for (const [heading, values] of categories) {
 
 
 #### Additional Details
+
+> [!warning]- Session 91 supplemental evidence (OOC)
+> The former [[The Demon Royale]] now contains an infernal planar breach; Dwarven Forge is fighting demons and undead on opposing fronts. Potential relevance to the reported Hell Pit, but equivalence, access and objective completion are not confirmed. No party visit in S91.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

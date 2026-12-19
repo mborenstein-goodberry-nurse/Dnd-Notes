@@ -4,7 +4,7 @@ date: 12-10-2026
 campaign: Sands of Desolation
 world: Astodan
 status: 'Partially Answered'
-summary: 'The Necropolis collected the kingdom’s dead, yet only limited forces and functioning laboratories have been encountered. Xerac and the Wastes are aligned; Grayson reports a former hierarchy involving Skeletor. Where the expected bulk of the army went, why Xerac has not intervened, and the emptying’s cause, timing, strategy and relation to convergence remain unknown.'
+summary: 'The expected bulk of the harvested undead army is absent from Hallowed Bastion even at the defeat of a false lich. Real Xerac’s whereabouts, deployment, timing, strategy and relationship to convergence remain unresolved. The prior reported hierarchy involving Skeletor remains a lead.'
 people:
 - '[[Diane]]'
 - '[[Weary]]'
@@ -21,7 +21,7 @@ places:
 - '[[Hallowed Bastion]]'
 - '[[The Wastes]]'
 firstSeen: '[[Omnomicon Question Session]]'
-lastSeen: '[[Experimental Gloryholes]]'
+lastSeen: '[[Lich, Please]]'
 tags: []
 ---
 # [[The Emptying Necropolis]]
@@ -66,6 +66,8 @@ tags: []
 
 > [!warning]- December 16, 2026 — expanded player hypotheses (OOC)
 > Mason and Emily discuss possible undead concentrations toward the City of Rust and Astofen, existing regional fighting, and other destinations. A private divine ritual at Astofen provides a possible strategic motive for interference, not proof of any deployment or enemy knowledge of that ritual. The new alternatives and supporting context are recorded in [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Missing Army Theory|The Missing Army Theory]]. The Necropolis’s actual emptying, Xerac’s relative absence, command structure and relation to convergence remain unresolved. Status remains Partially Answered; no change to quest progress or character-accessible evidence. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** The party defeats the false lich and immediate opposition, but does not encounter the expected bulk of the harvested undead army. Grayson deduces the real Xerac is elsewhere; the purpose and deployment of the army remain unresolved.
 
 ## Discoveries
 

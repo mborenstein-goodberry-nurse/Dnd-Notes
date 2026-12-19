@@ -305,3 +305,8 @@ if (mysteries.length) {
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > The player recalls that [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] later became particularly attached to Gork. Vanessa clarifies that the attachment was partly Ozzy teasing Thornwick. The soul exchange is now anchored to Session 47 by Emily’s contemporary recap. Mason recalls proposing resurrection and being told it would not work; timing, reason and whether recovery is permanently impossible remain unconfirmed. Warrick was not involved in the recruitment account. The Session 68 cart encounter is now integrated; later references remain deferred.
+
+> [!warning]- Session 91 — location of Gork’s soul (OOC)
+> Wiley states that Gork remains in a soul stone at the former casino site, [[The Demon Royale]], guarded by a lieutenant of Hell whose precise name is unclear. Grayson indicates he previously could not take the stone due to the guardian. The lieutenant maintains the portal but is not itself the portal. The unresponsive body is a separate entity/location; no restoration or death established. Preserve last confirmed body location and Unknown status.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

@@ -75,6 +75,8 @@ Phoebe tells Zonk she wants to help the souls rather than trade them. Zonk sugge
 
 - **[[Experimental Gloryholes]] (Session 90):** The group destroys death crystals used in laboratory security and discovers stored energy from corrupted faith. Neither the equivalence of these crystals to Phoebe’s gems nor a safe release method is established. No crystal or fragment is confirmed collected; none of her stored souls are confirmed freed.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** The group examines concentrated elemental energy in the throne-room crystals and Grayson retains a fragment. This is not verified as equivalent to the earlier Death Gems or Phoebe’s soul-containing gems; no safe release method or release of her souls established.
+
 #### Rewards
 
 

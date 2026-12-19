@@ -161,3 +161,8 @@ for (const [heading, values] of categories) {
 
 > [!info]- Reconstruction provenance (OOC)
 > Self-directed objective confirmed or approved by the player on December 8, 2026, at the Session 52 reconstruction checkpoint. Exact formal assignment not recorded; no NPC quest giver or assignment date inferred. Quest number reflects registration in the reconstructed board, not the original date of discovery.
+
+> [!warning]- Session 91 supplemental evidence (OOC)
+> Wiley identifies Gork as still in a soul stone at the former casino ([[The Demon Royale]]), guarded by a lieutenant of Hell. Grayson reportedly could not retrieve it. The physical body and soul are separate; no means of retrieval, recovery or restoration completed.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

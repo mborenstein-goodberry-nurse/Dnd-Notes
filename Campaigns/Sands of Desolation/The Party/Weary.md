@@ -11,7 +11,7 @@ subclass: '[[Wild Magic - Revised]]'
 level: 17
 startingLevel: 9
 status: Active
-statusAsOf: '[[Experimental Gloryholes]]'
+statusAsOf: '[[Lich, Please]]'
 home: '[[Tangambalanga]]'
 location: '[[Hallowed Bastion]]'
 affiliations: []
@@ -495,6 +495,8 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 - **[[Krack a Lackin]] (Session 89):** His mobile antimagic field causes Grayson to collapse and reassemble outside it. Both the field and restricted speech end with the long rest.
 - **[[Experimental Gloryholes]] (Session 90):** Discharges the pendant to empower Counterspell and shatter a death crystal; a later surge permanently increases Dexterity by **2**, to **19**. A neutral surge changes his appearance without a known mechanical effect.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Bend Magic and Crown of Stars result in a permanent **+2 Wisdom score**. A neutral surge from an interrupted Globe of Invulnerability is stored as Neutral 13; a later interrupted Synaptic Static triggers a neutral surge that produces gills. Duration and mechanical effect of the gills unknown. Falls to zero HP in the false lich fight and recovers; no death. Afterward investigates elemental energy with **[[Arcana]] 18**.
+
 ## Additional Details
 
 [[Aceso Aid]] — Weary and Diane's shared caravan, drawn in and described by the original character notes (p. 9). The player tentatively dates receiving it to after their marriage.
@@ -528,5 +530,7 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 
 **Lasting surge (S84):** Strength 10 → 14; Constitution 14 → 10. **32 maximum HP lost** at level 16. Confirmed permanent; distinct from earlier soul-scar losses and the temporary S83 underwater breathing. *Source: A47 and Mason’s clarification; [[Batch 25 - Reconstruction Record]].*
 
-- [[Lunitari's Opal Pendant]] — obtained S86; stored Bad 8 discharged as raw energy in S90, pendant now **empty**. S88 speech restriction and mobile antimagic field ended at the S89 long rest. The earlier Delayed Blast Fireball was probably suppressed by the field. No unrevealed outcome consulted.
+- [[Lunitari's Opal Pendant]] — obtained S86; stored Bad 8 discharged as raw energy in S90, leaving the pendant empty at that checkpoint. In S91 it stores **Neutral 13 (1/3)**; effect unrevealed. S88 speech restriction and mobile antimagic field ended at the S89 long rest. The earlier Delayed Blast Fireball was probably suppressed by the field. No unrevealed outcome consulted.
 - **Permanent surge (S90): +2 Dexterity (19, +4 modifier).** Reptilian appearance has no observed mechanical effect.
+
+**S91 lasting surge:** **+2 Wisdom score**, permanent; resulting score not supplied. Gills developed; duration and any mechanical effect not established. Pending verification of the prior reptilian appearance, no automatic reversal inferred. *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

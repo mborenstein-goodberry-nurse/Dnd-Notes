@@ -9,7 +9,7 @@ race: null
 class: '[[Artificer]]'
 level: 17
 status: Active
-statusAsOf: '[[Experimental Gloryholes]]'
+statusAsOf: '[[Lich, Please]]'
 home: null
 location: '[[Hallowed Bastion]]'
 affiliations: []
@@ -322,6 +322,8 @@ if (mysteries.length) {
 
 - **[[Krack a Lackin]] (Session 89):** Learns why detached masonry does not regenerate. Attunes to the recovered [[Necrotic Infusion Hammer]] and retains its associated [[Necrotic Infusion Scroll]]. Forge activation erases part of the scroll. Proposes a necrotic weapon module; successful fabrication remains unconfirmed.
 - **[[Experimental Gloryholes]] (Session 90):** Accompanies the group into the Level 4 laboratory.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Uses servants and Spell-Storing Item to cast Invisibility on Diane and Veldrin, and supports the party with Flash of Genius and Sanctuary in the throne-room battle.
 
 ## Additional Details
 

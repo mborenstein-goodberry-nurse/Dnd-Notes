@@ -48,6 +48,13 @@ tags: []
 
 - **Scope:** The mystery concerns the exchange, recipient, location and recovery possibilities. The action of restoring Gork is tracked in [[Campaigns/Sands of Desolation/Quest Board/Restore Gork|Restore Gork]].
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** No new recovery or verification of the body or soul occurs during the main session.
+
+> [!warning]- Session 91 supplemental evidence (OOC)
+> Wiley identifies Gork confined in a soul stone at [[The Demon Royale]], guarded by a lieutenant of Hell. Grayson indicates he previously could not take it. This answers part of the location question at archivist level only; recipient, exchange mechanism and recovery plan remain unknown. Do not assign this revelation to either party wholesale.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*
+
 ## Discoveries
 
 ### Sessions Referencing This Mystery

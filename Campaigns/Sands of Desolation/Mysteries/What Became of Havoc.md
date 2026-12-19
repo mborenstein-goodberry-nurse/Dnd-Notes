@@ -19,7 +19,7 @@ places:
 - '[[Resurgence]]'
 - '[[Luciferian Caldera]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Penny Drops|The Penny Drops]]'
+lastSeen: '[[Lich, Please]]'
 tags: []
 ---
 # [[What Became of Havoc]]
@@ -54,6 +54,12 @@ tags: []
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Penny Drops|The Penny Drops]] (Session 82):** [[Grayson]] is revealed alive and active under the false identity Triple B. His return does not explain the bargain, establish what happened to Havoc, or prove any ongoing relationship with him. See [[What Became of Grayson]].
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Grayson becomes directly indebted to Hostility after the copy’s defeat. The party does not see Havoc; his whereabouts remain unknown.
+
+> [!warning]- Session 91 supplemental evidence (OOC)
+> Wiley explains Havoc lent Grayson the casino portal, withdrew aid due to insufficient bloodshed and failure to pursue the incumbent Chosen, and the ruined site became an independent demon breach. Exact continuing obligations and location of Havoc are not established.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*
 
 ## Discoveries
 

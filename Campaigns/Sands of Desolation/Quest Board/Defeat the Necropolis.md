@@ -15,7 +15,7 @@ pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
 reconstructionOriginalStatus: Active
-summary: 'The party has cleared the Level 3 arena, removed Leshy’s parasite, disabled the Level 4 disinfection chamber and defeated Experiment No. 3; Xerac and the wider threat remain undefeated.'
+summary: 'The party clears much of Levels 3–4 and defeats a false lich in Xerac’s likeness. The true Xerac, expected bulk of the army and wider threat remain unresolved.'
 tags: []
 questGiver: '[[Queen Isabel]]'
 assigned: '[[What Goes Up, Must Come Down]]'
@@ -85,6 +85,7 @@ Queen Isabel reports that the dead are spilling from the Necropolis, identified 
 - [x] Remove Leshy’s parasite (recovery unverified)
 - [x] Reach Level 4 and disable the disinfection chamber
 - [x] Defeat Experiment No. 3
+- [x] Defeat the false lich in the throne room
 - [ ] Investigate the source and extent of the undead threat (in progress; Levels 2–4 infrastructure and experiments identified)
 - [ ] Defeat or otherwise stop the threat
 
@@ -106,6 +107,8 @@ Queen Isabel reports that the dead are spilling from the Necropolis, identified 
 
 - **[[Krack a Lackin]] (Session 89):** Phoebe removes and kills Leshy’s parasite, though the wound remains unresolved. The group learns the regenerative masonry principle and investigates the forge. Phoebe’s deity takes the kraken as a host and escapes, flooding the area. The party reaches the stairs to Level 4 and rests.
 - **[[Experimental Gloryholes]] (Session 90):** The party investigates corrupted-faith shrines, destroys the disinfection chamber’s attacking crystals, defeats Experiment No. 3 and reaches a sacred statue associated with an Eidolon. Five experiment rooms remain unopened; no confrontation with Xerac or the guardian occurs.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Bypasses shrine, opens advanced runic doors, investigates chained experiment, library and throne room, defeats a false lich and studies the elemental crystals. Actual Xerac and expected undead army are unaccounted for. No final victory or neutralization established.
 
 #### Rewards
 

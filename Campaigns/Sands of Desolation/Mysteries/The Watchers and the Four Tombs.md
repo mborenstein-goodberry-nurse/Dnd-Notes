@@ -4,7 +4,7 @@ date: 12-14-2026
 campaign: Sands of Desolation
 world: Astodan
 status: 'Partially Answered'
-summary: 'Anyone reports being made by Xerac from multiple individuals; both resemble modified will-o’-wisps. Their assigned roles, concealed forms, expectation of the party and relationship to the four tombs remain uncertain.'
+summary: 'Anyone and Everyone funnel siphoned party healing to a false lich; Anyone reports Xerac created them from multiple individuals. Their origin, assignment, connection to four tombs, and fate after extinguishing remain unresolved.'
 people:
 - '[[Anyone]]'
 - '[[Everyone]]'
@@ -16,7 +16,7 @@ organizations: []
 places:
 - '[[Hallowed Bastion]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]]'
-lastSeen: '[[Experimental Gloryholes]]'
+lastSeen: '[[Lich, Please]]'
 tags: []
 ---
 # [[The Watchers and the Four Tombs]]
@@ -45,6 +45,8 @@ tags: []
 
 > [!note]- OOC — Healing observations (Session 90)
 > Mason confirms that Wiley has been counting the HP Diane heals while Everyone observes. In Session 90 the DM explicitly asks for Diane's healing amount, corrected to **74 HP**. The table connects the question to earlier healing observations; the cumulative total, whether Everyone receives any healing, and the purpose of the tracking are not established.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Anyone and Everyone siphon the party’s accumulated healing energy and replenish the false lich, **292 HP** in total. Anyone’s telepathic contact produces myriad screaming voices; the watchers extinguish after the copy’s defeat. The healing role is now established, not the nature of the four tombs or ultimate fate.
 
 ## Discoveries
 

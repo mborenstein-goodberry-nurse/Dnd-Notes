@@ -321,3 +321,8 @@ These events precede Sands of Desolation and are known from the player's retrosp
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
 **Evidence qualification:** Warrick's account of being deceived, the ritual's purpose and his loss of the sword are his testimony; the nature of the fiendish pact is not independently verified.
+
+> [!warning]- Session 91 — ritual and succession clarification (OOC)
+> Wiley confirms Warrick’s spell going wrong enabled the necrotic spires to be raised; the spell needed a portal and a mortal caster capable of performing the required ritual, unlike the undead actor referred to in the discussion. This does not establish the sacrificial soul, exact caster requirements, original design or reversibility. Emily’s Vigor succession explanation adds context to Narci’s intent to train Warrick, not confirmation of his appointment.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

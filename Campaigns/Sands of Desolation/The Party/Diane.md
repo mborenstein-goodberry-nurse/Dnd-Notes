@@ -15,7 +15,7 @@ subclass:
 level: 17
 startingLevel: 9
 status: Active
-statusAsOf: '[[Experimental Gloryholes]]'
+statusAsOf: '[[Lich, Please]]'
 home: '[[Helm]]'
 location: '[[Hallowed Bastion]]'
 affiliations: []
@@ -477,6 +477,8 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 
 - **[[Krack a Lackin]] (Session 89):** Receives Damien’s plea through her sending stone; Arthur, Damien and Soren are reportedly held in the Pirate Kingdom. Promises to come as soon as possible; no location within the kingdom or rescue route established.
 - **[[Experimental Gloryholes]] (Session 90):** Attempts to heal and resurrect a creature mimicking Gavin; survives its attack. Sends Gavin a message expressing her love and asking how he is doing; no reply yet.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Casts fifth-level Aid before the fight (**25 HP** for each of three targets as adjudicated) and ninth-level Spirit Guardians while in Dragon Starry Form. Healing contributed substantially to the watchers’ **292 HP** pool. Assists Weary with the post-session crystal investigation and emphasizes the need to rescue Arthur, Damien and Soren.
 
 ## Additional Details
 

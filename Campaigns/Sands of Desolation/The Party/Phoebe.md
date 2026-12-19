@@ -11,7 +11,7 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: Chaotic Neutral
-statusAsOf: '[[Experimental Gloryholes]]'
+statusAsOf: '[[Lich, Please]]'
 player: Emily
 race: Water Genasi
 class: '[[Monk]]'
@@ -365,6 +365,8 @@ if (mysteries.length) {
 
 - **[[Krack a Lackin]] (Session 89):** Extracts and kills Leshy’s parasite, then transfers her deity into the undead kraken. The entity thanks her and begins its rebuilding, destroying its enclosure.
 - **[[Experimental Gloryholes]] (Session 90):** Pulls Grayson back from the disinfection chamber, suffers **113 necrotic damage** crossing it and aids Diane against Experiment No. 3.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Participates in the false lich battle. Leshy cannot fit through a doorway; precise position afterward not established. No new resolution of Leshy’s prior maximum HP loss or Phoebe’s soul-gem objective.
 
 ## Additional Details
 

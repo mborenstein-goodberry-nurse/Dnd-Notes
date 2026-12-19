@@ -74,6 +74,8 @@ At Arthur's family farm, [[Diane]] and [[Weary]] tell [[Stan Callahan-Morgan]] a
 
 - **[[Krack a Lackin]] (Session 89):** Damien contacts Diane through her sending stone, asks for discreet help and reports that all three are locked in the Pirate Kingdom. Diane promises to come and asks for details; no reply follows. The party discusses resolving the Necropolis threat before leaving. No rescue route is chosen. The original agreement with Stan remains active; the rescue now concerns all three.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** In the post-session scene Diane reiterates that Arthur, Damien and Soren are in danger and need rescue, especially given their role in opposing planar convergence. Grayson proposes the Dwarven Forge; no agreed rescue route or further Sending reply.
+
 #### Rewards
 
 No external reward established.

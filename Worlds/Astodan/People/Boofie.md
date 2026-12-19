@@ -6,7 +6,7 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Alive
-statusAsOf: '[[Experimental Gloryholes]]'
+statusAsOf: '[[Lich, Please]]'
 attitude: Helpful
 location: '[[Hallowed Bastion]]'
 home: null
@@ -309,6 +309,8 @@ if (mysteries.length) {
 - **[[Mother's Wrath]]** — Still present in carried-over initiative; no further injury or recovery confirmed.
 
 - **[[Krack a Lackin]] / [[Experimental Gloryholes]]:** Communicates mentally with Veldrin and accompanies him through the Necropolis.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Accompanies Veldrin in the throne-room fight; a nonmagical attack is ineffective against the false lich.
 
 ## Additional Details
 

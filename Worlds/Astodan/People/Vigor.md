@@ -332,3 +332,8 @@ if (mysteries.length) {
 > **Category history:** Wiley says the Five created the arch-beings roughly **20-50 years** after their own origins; the arch-beings are the eldest of their respective types. Chosen came later from sentient beings (05:51-06:45). The Five created lesser gods to receive mortal worship on their behalf, avoiding the extra power and competition direct devotion might cause (34:11-35:44).
 >
 > **Source register:** [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Five Creators - Retrospective Working Notes|The Five Creators - Retrospective Working Notes]].
+
+> [!warning]- Session 91 — Chosen succession (OOC)
+> Emily explains mentor-to-mentee succession: the mentor trains a successor, and a nonlethal duel in which the mentee defeats their mentor establishes readiness. [[Narci]]’s prior intent to pass her mantle to [[Warrick]] is corroborated as a plausible application; no completed succession established. Emily’s written input and Wiley’s supplemental conversation are player-level evidence, not general party knowledge.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*
