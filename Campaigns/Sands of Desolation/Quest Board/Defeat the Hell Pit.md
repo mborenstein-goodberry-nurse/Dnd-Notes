@@ -22,6 +22,7 @@ assigned: '[[What Goes Up, Must Come Down]]'
 people: []
 places:
 - '[[Dwarven Forge]]'
+- '[[Hell Pit]]'
 organizations: []
 mysteries: []
 party: Material Plane

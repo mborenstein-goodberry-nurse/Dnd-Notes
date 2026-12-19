@@ -61,6 +61,8 @@ summary: Tavern at a border-control waystation outside the Heralds of Draconia.
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
@@ -674,4 +676,6 @@ if (results.length) {
 ## Additional Details
 
 *Parent location provisionally assigned to the Templars of Fate at Mason’s direction (Batch 14); exact border jurisdiction remains unconfirmed. No map coordinates assigned.*
+
+In Session 49 the party overhears Windell and a silver Dragonborn saying they came from the Grand Bridge; the bridge's exact location, nature and condition are not established. No separate profile is created from this report alone.
 

@@ -10,7 +10,7 @@ ali: null
 campaigns:
 - Sands of Desolation
 locationType: Manor/Castle
-statusAsOf: '[[Castlevania]]'
+statusAsOf: '[[Waffles cries after a rock]]'
 parentLocation: '[[Shadowfell (Astodan)]]'
 map: null
 location: null
@@ -62,6 +62,8 @@ image: null
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description

@@ -61,6 +61,8 @@ summary: A riddle-gated training dungeon guided by the Curator; the party comple
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
@@ -680,7 +682,7 @@ if (results.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Mausoleum’s Final Test|The Mausoleum’s Final Test]] (Session 33):** The company defeats a monster to free the core. The apparent corruption was staged by the Curator as a test, not genuine corruption, designed to prepare heroes against an unidentified enemy. The party passes and receives items intended to defeat aberrations.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]] (Session 34):** The party likely departs at the beginning of this session.
+- **[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]] (Session 34):** The party likely departs at the beginning of this session. Owner recollection places the exit in the eastern outskirts of Resurgence; the means of travel and physical extent of the mausoleum remain unverified.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** The historical notes connect the Sorcerer Kingdom (Scorpinox/Scorpionox) to the people of the mausoleum. Wiley confirms the Wastes-option chamber was associated with a colony established by that kingdom. The player recalls that this is where Diane received her vision of the past. Whether the chamber was the original colony or a recreation remains unresolved.
 

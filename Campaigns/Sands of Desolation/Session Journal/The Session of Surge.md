@@ -45,7 +45,7 @@ gameDate: Unknown (historical date not verified)
 > > > > - **Market (Extortionists' territory)**
 > > > > - **Tavern**
 > > > > - **Fountain and smithy**
-> > > > - **Pirate King's castle**
+> > > > - **[[Pirate King's Castle|Pirate King's castle]]**
 > >
 > > > [!grid|col-2]
 > > > > [!todo|green no-title no-icon]

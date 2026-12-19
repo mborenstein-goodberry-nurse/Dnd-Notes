@@ -62,6 +62,8 @@ image:
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
@@ -76,9 +78,9 @@ The current expedition finds a magically sustained sandstorm around the city, an
 
 ### Level 2 — observed areas
 - Pristine crossroads and concealed gelatinous-cube cleaner room; magical doors can switch between Knock and Arcane Lock with raw energy. Walls and doors regenerate in place, but detached fragments do not.
-- Four labelled tombs: Heart, Mind, Body, Soul; inscription Anyone. Contents unknown.
+- Four labelled tombs: Heart, Mind, Body, Soul; inscription Anyone above a doorway. Contents and relationship to the watcher unknown.
 - Organ Storage/Collection: blast door and raised walkway flanked by enormous purple crystals; their function and relationship to the death gems unknown.
-- Two Danse Macabre chambers with spires bearing [[Death Gem]]s; commands can control undead and direct them to the arena. Both embedded gems destroyed; holy souls released from the second.
+- Two Danse Macabre chambers with spires bearing [[Death Gem]]s; commands can control undead and direct them to the arena. Both embedded gems destroyed in S85. The first releases a vortex of souls and frees Grayson from the command; Diane identifies holy souls from the second departing toward Elysium.
 - Trapped bridge, shrine with Xerac’s statue holding scales, library, boiling-blood cauldron and spiral stairs downward. Shelving abjuration appears triggered; scales shift for unknown reasons.
 
 ### Level 3 — gladiatorial grounds (observed S86–89)
@@ -86,10 +88,10 @@ The current expedition finds a magically sustained sandstorm around the city, an
 - Underground lake with deteriorating bridges and unstable central support; the undead kraken is identified and later transformed by Phoebe’s deity. Qhira reaches the forge after a recording gap.
 - Forge with warm metal, mining tools, transport equipment, chain elevator and Great Pit (approximately 500 feet deep); the manufacturing process is partially understood after S89. Everyone promises an explanation of regenerative stone.
 - Two coliseums connected to underground beast storage, per Grayson. Former guards, spectators, vendors and bookmakers largely absent. Fresh pie and croissant among spoiled goods; empty [[Elixir of Undeath]] bottle discovered. Pie contamination suspected, not confirmed.
-- Larger coliseum: metal walls and elevated platforms above stone and sand, ethereal skeleton audience, six black-metal restraints holding Leshy. Radiant attacks break restraints and release necrotic vapor. Modified bear-like beast (Blitzbone) and basilisk (Death Gazer Gore). Undead priest uses gathered skeleton souls to revive them (50 and 34 reported), inflicts paralysis with soul blades, and becomes a flaming skull on death. All three defeated by S88; no verified statblocks.
+- Larger coliseum: metal walls and elevated platforms above stone and sand, ethereal skeleton audience, six black-metal restraints holding Leshy. Radiant attacks break restraints and release necrotic vapor. Modified bear-like beast (Blitzbone) and basilisk (Death Gazer Gore). Undead priest uses gathered skeleton souls to revive them (50 and 34 reported), inflicts paralysis with soul blades, and becomes a flaming skull on death. All three defeated by S88; Leshy is freed. In S89 Phoebe removes an undead parasite from Leshy’s core; the damaged tissue cannot be restored, and his maximum HP loss is permanent (see [[Leshy]]). No verified statblocks.
 
 - **Regenerative masonry:** A check of **26** establishes necrotic regeneration based on undead rebirth; contiguous material of the same type and origin can repair itself. Detached pieces cannot regenerate on their own.
-- **Infusion Forge:** Suspended hammer, anvil, quarry, tanks supplied by aquarium, essence-infusing runes and lever. The recovered [[Necrotic Infusion Hammer]] and [[Necrotic Infusion Scroll]] work together; the large forge emits a shockwave on activation, destroys the bone/wood samples and erases some scroll inscriptions. The lever operator is protected by an aura. A **20 Investigation** check indicates dead or infused material, ritual setup and substantial magic are needed. Complete manufacturing process unverified.
+- **Infusion Forge:** Suspended hammer, anvil, quarry, tanks supplied by the aquatic exhibit, essence-infusing runes and lever. The tanks are supplied by the aquarium; the full power and infusion process remains unverified in the historical sources. The recovered [[Necrotic Infusion Hammer]] and [[Necrotic Infusion Scroll]] work together; the large forge emits a shockwave on activation, destroys the bone/wood samples and erases some scroll inscriptions. The lever operator is protected by an aura. A **20 Investigation** check indicates dead or infused material, ritual setup and substantial magic are needed. Complete manufacturing process unverified.
 - **Aquatic exhibit:** Phoebe’s deity enters and transforms the undead kraken, which shatters the containment structure. Flooding blocks the previous route to the unexplored portions, including the second arena and obelisks. No conclusion that the entire floor is destroyed.
 - **Rest area:** Ordinary repair smithy, medical station (six healing potions recovered), junction with freight elevator and spiral stairs down to Level 4.
 
@@ -710,6 +712,8 @@ if (results.length) {
 
 - **[[What Goes Up, Must Come Down]] (Session 70):** Discussed as the first of three urgent objectives in the queen’s briefing. The group recalls its history and reports concerning the undead.
 
+- **[[Old Friends, New Allies]] (Session 79):** Queen Isabel reports undead throughout the Gilded Lands emerging from the Necropolis, including war and arena dead and animals. Imperial and Dwarven Forge forces help contain them; the party is instructed to prioritize [[Defeat the Necropolis]]. This is a report, not a visit.
+
 - **[[Penny in the Air...]] (Session 81):** Phoebe and Leshy reach a dune overlooking the sunken Necropolis. A storm of sand and dust forms above it; party is still outside the city.
 
 - **[[The Penny Drops]] (Session 82):** The adventurers reunite on a dune overlooking the Necropolis; neither the cause of the storm nor the state of the city interior is established.
@@ -718,9 +722,9 @@ if (results.length) {
 - **[[Anyone and Everyone]] (Session 84):** Explores level 2, meets watchers, encounters cleaner cube and finds four tombs and Organ Storage/Collection.
 - **[[The Scales Tip]] (Session 85):** Finds regenerative architecture, patrol, death crystals, trapped bridge, shrine and library; Qhira recognizes Herc'Kane’s magic.
 
-- **[[Part of the Ship, Part of the Crew]]** — Explores shrine and level-three settlement; uncovers pasture containment and fights Ol’ Betsy.
-- **[[Dying for Pie]]** — Qhira reaches forge; companions find Leshy in the coliseum.
-- **[[Mother's Wrath]]** — Frees Leshy and defeats the arena combatants; discovery of suspicious elixir bottle.
+- **[[Part of the Ship, Part of the Crew]] (Session 86):** Explores shrine and level-three settlement; uncovers pasture containment and fights Ol’ Betsy.
+- **[[Dying for Pie]] (Session 87):** Qhira reaches forge; companions find Leshy in the coliseum.
+- **[[Mother's Wrath]] (Session 88):** Frees Leshy and defeats the arena combatants; discovery of suspicious elixir bottle.
 
 - **[[Krack a Lackin]] (Session 89):** Investigates regenerative material, activates the forge and sees the aquatic exhibit flood; reaches Level 4 stairs.
 - **[[Experimental Gloryholes]] (Session 90):** Investigates corrupted faith shrines, disables disinfection security, defeats Experiment No. 3 and reaches sacred statue chamber.

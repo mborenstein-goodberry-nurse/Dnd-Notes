@@ -61,12 +61,13 @@ image: null
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
-Approximately twenty acres of farmland and a cabin with a well. The Grey Roots ranch was reported near Sparrow in Session 79, but its name or correspondence with this farm is not separately confirmed. [[Stan Callahan-Morgan]] lives here.
-
+Approximately twenty acres of wheat fields and farmland with a small cabin and well near [[Sparrow]]. [[Stan Callahan-Morgan]] and his wife live here; they took in Arthur during a storm and raised him as their son. Tom's directions to the reported Grey Roots ranch in Session 79 lead toward the same area, but the exact name and correspondence are not independently confirmed. [[Sprout]] is believed to have remained with Stan after the visit.
 
 ## Notable Locations
 ```dataviewjs
@@ -670,7 +671,9 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
-- **[[All's Well That Ends Well]] (Session 80):** Diane and Weary visit Stan, present Sprout, and sign a magical contract. Veldrin encounters a radiant octopus in the well. The party departs toward the border.
+- **[[Old Friends, New Allies]] (Session 79):** Tom at [[Arthur's General Store]] identifies Arthur as the boy who lived with an older couple, heard as the Grey Roots, and directs Diane to turn at a large oak toward their ranch. The party does not visit the ranch this session.
+
+- **[[All's Well That Ends Well]] (Session 80):** The party detours west from Sparrow and meets Stan. [[Diane]] and [[Weary]] recount what happened at Helm, give Stan Sprout as a remembrance, and sign a magical, non-fiendish agreement to find and return Arthur if he survives ([[Find and Return Arthur]]); Weary signs as collateral. [[Veldrin]] encounters a radiant octopus in the well. Its precise nature and relationship to Arthur remain unconfirmed. The party leaves toward the border.
 
 ## Additional Details
 

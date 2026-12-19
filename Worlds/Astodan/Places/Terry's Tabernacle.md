@@ -62,6 +62,8 @@ summary: Music and instrument shop with a branch in Gilbert’s Guild Gate and a
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description

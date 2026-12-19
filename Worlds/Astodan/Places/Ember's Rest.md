@@ -61,6 +61,8 @@ image: null
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
@@ -671,7 +673,7 @@ if (results.length) {
 
 - **[[Waffles cries after a rock]] (Session 66):** Chosen as the next destination instead of the sewer route to the city.
 
-- **[[Rest in Embers]] (Session 67):** Ruins explored, survivors rescued, equipment and map supplied for the spire mission.
+- **[[Rest in Embers]] (Session 67):** Ruins explored; Char and approximately ten surviving villagers are located, including Tessa. Weapons and a map are supplied for the spire mission; Tessa, Char and the survivors remain in the ruined settlement.
 
 ## Additional Details
 

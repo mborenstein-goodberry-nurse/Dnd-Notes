@@ -61,6 +61,8 @@ image: null
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
@@ -669,8 +671,20 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
+- **[[Travel & Lore for Weary]] (Session 19):** [[Grayson]] visits Zorth’s shop in Foo Fighter territory and purchases an alleged Deck of Many Things and magical hand axe.
 
+- **[[To the Infinidungeon!]] (Session 28):** The party encounters Zorth at a magic-item shop in a goblinoid settlement bearing signage heard as Machaimia.
 
-- **[[Diamonds are a Girl's Best Friend]] (Session 59):** Stationary shop inside a cave. Zorth says its entrances replace shop doors/signs in different settlements; passing through transports customers to the same cave. Moving an entrance mid-transit could tear a customer from reality. Cave location and simultaneous availability of entrances unknown.
+- **[[We Forget Consent]] (Session 43):** The party encounters the legless goblin’s shop again; Zorth recognizes Ozzy from her past association with him.
+
+- **[[The Whole Burrito]] (Session 49):** The adventurers encounter Zorth while exploring Renline.
+
+- **[[Lore Galore]] (Session 52):** The party encounters Zorth in Gilbert’s Guild Gate.
+
+- **[[Diamonds are a Girl's Best Friend]] (Session 59):** The party enters Zorth’s Emporium from Crownsburrow. Zorth explains that the shop is stationary in a cave and that its doors and signs replace those of other shops in different settlements. A captive beholder, numbered staff, and a restricted mural or calendar are observed. The actual location of the cave is unknown.
 
 ## Additional Details
+
+
+Earlier appearances of Zorth’s shop are recorded as encounters with the merchant and his establishment; the S59 explanation supports a single shop with relocating entrances, but does not independently verify the mechanism of every earlier visit. No fixed parent settlement is assigned.
+

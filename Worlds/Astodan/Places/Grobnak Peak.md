@@ -61,6 +61,8 @@ summary: Mountain on the route to Castle Ravenbrook.
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description

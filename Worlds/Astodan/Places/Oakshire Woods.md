@@ -61,6 +61,8 @@ summary: Dangerous Shadowfell forest where paths vanish and wildlife is consumed
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description

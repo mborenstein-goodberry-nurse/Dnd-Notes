@@ -61,11 +61,13 @@ summary: "Primal great tree within the Bauble, connected to trees worldwide; sit
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
-A great tree near [[Gaia's Cradle]] within [[The Bauble]]. [[Narci]] describes it as a primal connection to the world's crust and trees everywhere, seeding new life and remaining unaffected by ordinary disease or death. It has protective magical properties and was guarded by [[Bastion]] and [[Worlds/Astodan/People/Bane|Bane]]. The orb was intended to be kept here, but was stolen during Bane's attack on Bastion. The tree's full condition and extent of damage remain unknown.
+A great tree near [[Gaia's Cradle]] within [[The Bauble]]. [[Narci]] describes it as a primal connection to the world's crust and trees everywhere, seeding new life and remaining unaffected by ordinary disease or death. It has protective magical properties and was guarded by [[Bastion]] and [[Worlds/Astodan/People/Bane|Bane]]. The orb was intended to be kept here, but was stolen during Bane's attack on Bastion. The tree's full condition and extent of damage remain unknown; visions or speculation about corruption are not confirmation of damage to the tree.
 
 ## Notable Locations
 ```dataviewjs

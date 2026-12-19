@@ -5,7 +5,7 @@
 
 ## Stage 4 intake and scope
 
-**Historical freeze:** canonical S90 / legacy S94, December 11, 2026. Option B review; S49.5 Halloween one-shot excluded. The Stage 4 initial export includes every byte of the approved Stage 3 Pass 9 overlay (36 files). At intake: 64 Place notes, 14 Organization notes, two historical event notes, one world map note and six theory notes (87 primary records). Pass 1 adds one sourced Place, Draconian Empire (88 tracked primary records). Counts are files, not distinct entities or mysteries; campaign journals, approved batch records, relevant People, item, quest/mystery and supplemental evidence are corroboration, not separately counted primary Stage 4 records.
+**Historical freeze:** canonical S90 / legacy S94, December 11, 2026. Option B review; S49.5 Halloween one-shot excluded. The Stage 4 initial export includes every byte of the approved Stage 3 Pass 9 overlay (36 files). At intake: 64 Place notes, 14 Organization notes, two historical event notes, one world map note and six theory notes (87 primary records). Pass 1 adds one sourced Place, Draconian Empire (88 tracked primary records). Pass 2 adds five sourced Place records (93 tracked primary records; 70 Places). Counts are files, not distinct entities or mysteries; campaign journals, approved batch records, relevant People, item, quest/mystery and supplemental evidence are corroboration, not separately counted primary Stage 4 records.
 
 IDs below are stable for Stage 4 continuity. Keep the original row IDs in subsequent passes; update dispositions with evidence and retain earlier decisions. An initial assignment is provisional, not an assertion all later content is known. A file can have an initial pass and relevant later cross-checks. New records receive new IDs.
 
@@ -13,71 +13,71 @@ IDs below are stable for Stage 4 continuity. Keep the original row IDs in subseq
 
 | ID | Record | Initial pass | Disposition |
 | --- | --- | --- | --- |
-| WB001 | [[Worlds/Astodan/Places/Anvil's Flame\|Anvil's Flame]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
+| WB001 | [[Worlds/Astodan/Places/Anvil's Flame\|Anvil's Flame]] | 2 | Approved; S11 return and S12 departure; no capital designation. Alias control added. |
 | WB002 | [[Worlds/Astodan/Places/Arbiters of Reason\|Arbiters of Reason]] | 1 | Approved; Former constituent, signed by assembled delegation, geography not sovereignty. |
-| WB003 | [[Worlds/Astodan/Places/Arthur's Family Farm\|Arthur's Family Farm]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
+| WB003 | [[Worlds/Astodan/Places/Arthur's Family Farm\|Arthur's Family Farm]] | 2 | Approved; S79 directions/S80 farm visit, contract, Sprout; Grey Roots name provisional. Alias control added. |
 | WB004 | [[Worlds/Astodan/Places/Astofen\|Astofen]] | 1 | Approved; Unknown/S70 turmoil; island + reported historical mainland settlement distinct from reported land bridge. |
-| WB005 | [[Worlds/Astodan/Places/Bloomsburrow\|Bloomsburrow]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
-| WB006 | [[Worlds/Astodan/Places/Castle Ravenbrook\|Castle Ravenbrook]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
-| WB007 | [[Worlds/Astodan/Places/City of Brass (Shadowfell)\|City of Brass (Shadowfell)]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
+| WB005 | [[Worlds/Astodan/Places/Bloomsburrow\|Bloomsburrow]] | 2 | Approved; S58 protection and tavern link; Barnacle Boys unvisited. Alias control added. |
+| WB006 | [[Worlds/Astodan/Places/Castle Ravenbrook\|Castle Ravenbrook]] | 2 | Approved; S66 departure checkpoint; Active. Alias control added. |
+| WB007 | [[Worlds/Astodan/Places/City of Brass (Shadowfell)\|City of Brass (Shadowfell)]] | 2 | Approved; S64 and S76–78 history; Occupied/Hostile, no confirmed entry or liberation. Alias control added. |
 | WB008 | [[Worlds/Astodan/Places/City of Rust\|City of Rust]] | 1 | Approved; City and Wastes parent; historical City of Brass alias, distinct Shadowfell counterpart; current condition Unknown. Live Review fills campaign history: prior lore, S27 unconfirmed referent, unnumbered Wastes expedition, S52 ancient kingdom and S63 counterpart. No confirmed material city visit. |
-| WB009 | [[Worlds/Astodan/Places/Crownsburrow\|Crownsburrow]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
+| WB009 | [[Worlds/Astodan/Places/Crownsburrow\|Crownsburrow]] | 2 | Approved; S59 and S68 history; distinguish Red Templar presence from ordinary inhabitants. Alias control added. |
 | WB010 | [[Worlds/Astodan/Places/Draconian Empire\|Draconian Empire]] | 1 | Approved; New sourced place, historical twelve dragons and society; present status and geography Unknown, no asserted Scarro role. |
-| WB011 | [[Worlds/Astodan/Places/Drinkie Pad\|Drinkie Pad]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
+| WB011 | [[Worlds/Astodan/Places/Drinkie Pad\|Drinkie Pad]] | 2 | Approved; S49–52 history and Lenis assistance retained. Alias control added. |
 | WB012 | [[Worlds/Astodan/Places/Duskhaven\|Duskhaven]] | 1 | Approved; Placeholder retained; no meaningful supporting description located, optional owner clarification. |
 | WB013 | [[Worlds/Astodan/Places/Dwarven Forge\|Dwarven Forge]] | 1 | Approved; Active/S79 assistance, Hell Pit report retained; no exact coordinates or government inference. |
-| WB014 | [[Worlds/Astodan/Places/Ember's Rest\|Ember's Rest]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
+| WB014 | [[Worlds/Astodan/Places/Ember's Rest\|Ember's Rest]] | 2 | Approved; Ruined/S67; survivors remain, not evacuated. Alias control added. |
 | WB015 | [[Worlds/Astodan/Places/Emerald Mines\|Emerald Mines]] | 1 | Approved; Emerald Mountains parent per S59 source; formal mine name and coordinates tentative. |
 | WB016 | [[Worlds/Astodan/Places/Emerald Mountains\|Emerald Mountains]] | 1 | Approved; Probable Draconian geographic association, parent unset; exact jurisdiction unknown. |
 | WB017 | [[Worlds/Astodan/Places/Foo Fighters\|Foo Fighters]] | 1 | Approved; Retained Kingdom classification; orc empire, clan diversity and chieftain jurisdiction uncertain. |
-| WB018 | [[Worlds/Astodan/Places/Gaia's Cradle\|Gaia's Cradle]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
-| WB019 | [[Worlds/Astodan/Places/Gavin’s Manor\|Gavin’s Manor]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
-| WB020 | [[Worlds/Astodan/Places/Gilbert's Guild Gate\|Gilbert's Guild Gate]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
+| WB018 | [[Worlds/Astodan/Places/Gaia's Cradle\|Gaia's Cradle]] | 2 | Approved; S56 siege repelled, extent of repair unknown. Alias control added. |
+| WB019 | [[Worlds/Astodan/Places/Gavin’s Manor\|Gavin’s Manor]] | 2 | Approved; Private memory recovery and post-summit uncertainty retained. Alias control added. |
+| WB020 | [[Worlds/Astodan/Places/Gilbert's Guild Gate\|Gilbert's Guild Gate]] | 2 | Approved; Owner-confirmed Heralds parent and spelling alias; exact coordinates unknown. Alias control added. |
 | WB021 | [[Worlds/Astodan/Places/Gilded Lands\|Gilded Lands]] | 1 | Approved; Gleaming Lands historical alias; Unknown regional condition, S79 checkpoint; history of Griffin war queued. |
-| WB022 | [[Worlds/Astodan/Places/Goldsmare\|Goldsmare]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
-| WB023 | [[Worlds/Astodan/Places/Grand Exchange\|Grand Exchange]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
+| WB022 | [[Worlds/Astodan/Places/Goldsmare\|Goldsmare]] | 2 | Approved; Provisional Sirvanna Proper parent retained. Alias control added. |
+| WB023 | [[Worlds/Astodan/Places/Grand Exchange\|Grand Exchange]] | 2 | Approved; Description filled; Unknown current condition, S2 last observed. Alias control added. |
 | WB024 | [[Worlds/Astodan/Places/Grey Mountains\|Grey Mountains]] | 1 | Approved; Retained Dwarven Forge parent, neighboring Anvil’s Flame; no exact hideout location. |
 | WB025 | [[Worlds/Astodan/Places/Griffin Empire\|Griffin Empire]] | 1 | Approved; Active/Helpful; S79 recovery and ongoing assistance; no final restoration claim. |
-| WB026 | [[Worlds/Astodan/Places/Griffin Home\|Griffin Home]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
-| WB027 | [[Worlds/Astodan/Places/Grobnak Peak\|Grobnak Peak]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
-| WB028 | [[Worlds/Astodan/Places/Hallowed Bastion\|Hallowed Bastion]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
-| WB029 | [[Worlds/Astodan/Places/Helm\|Helm]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
+| WB026 | [[Worlds/Astodan/Places/Griffin Home\|Griffin Home]] | 2 | Approved; S79 rebuilding; Active/Friendly; Griffin Hall death report, no unsupported causal attribution. Alias control added. |
+| WB027 | [[Worlds/Astodan/Places/Grobnak Peak\|Grobnak Peak]] | 2 | Approved; S64–65 history; uncertain spelling not alias. Alias control added. |
+| WB028 | [[Worlds/Astodan/Places/Hallowed Bastion\|Hallowed Bastion]] | 2 | Approved; Consolidated S90 historical record; Active/Hostile; S79 report and level details aligned. Alias control added. |
+| WB029 | [[Worlds/Astodan/Places/Helm\|Helm]] | 2 | Approved; Meridian alias, summit casualty distinctions and historical context retained. Alias control added. |
 | WB030 | [[Worlds/Astodan/Places/Heralds of Draconia\|Heralds of Draconia]] | 1 | Approved; Grand Eye parent; separate from Draconian Empire, earlier subservience attributed; current relation unverified. |
-| WB031 | [[Worlds/Astodan/Places/Infinite Mausoleum\|Infinite Mausoleum]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
-| WB032 | [[Worlds/Astodan/Places/Ingrail's Estate\|Ingrail's Estate]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
+| WB031 | [[Worlds/Astodan/Places/Infinite Mausoleum\|Infinite Mausoleum]] | 2 | Approved; Entrance Foo Fighters, exit Resurgence; test and physical extent distinguished. Alias control added. |
+| WB032 | [[Worlds/Astodan/Places/Ingrail's Estate\|Ingrail's Estate]] | 2 | Approved; Unknown current condition, S3 last observed; parent Gilded Lands, not city. Alias control added. |
 | WB033 | [[Worlds/Astodan/Places/Iron Peninsula\|Iron Peninsula]] | 1 | Approved; Retained separate owner-confirmed continent and Astodan association; limited internal geography. |
-| WB034 | [[Worlds/Astodan/Places/Isabel's Castle\|Isabel's Castle]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
-| WB035 | [[Worlds/Astodan/Places/Leechway Path\|Leechway Path]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
-| WB036 | [[Worlds/Astodan/Places/Loins Tavern\|Loins Tavern]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
-| WB037 | [[Worlds/Astodan/Places/Luciferian Caldera\|Luciferian Caldera]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
+| WB034 | [[Worlds/Astodan/Places/Isabel's Castle\|Isabel's Castle]] | 2 | Approved; Active/Helpful; complete restoration unconfirmed. Alias control added. |
+| WB035 | [[Worlds/Astodan/Places/Leechway Path\|Leechway Path]] | 2 | Approved; Retain observed route and checkpoint. Alias control added. |
+| WB036 | [[Worlds/Astodan/Places/Loins Tavern\|Loins Tavern]] | 2 | Approved; Giles encounter retained. Alias control added. |
+| WB037 | [[Worlds/Astodan/Places/Luciferian Caldera\|Luciferian Caldera]] | 2 | Approved; Other; S27 departure, Unknown current condition; overlap attributed. Alias control added. |
 | WB038 | [[Worlds/Astodan/Places/New Phyrexia\|New Phyrexia]] | 1 | Approved; Grand Eye parent; Pirate Kingdom independent and historically Sirvana-associated; Wastes outpost extent uncertain; S89 reported captivity only. |
-| WB039 | [[Worlds/Astodan/Places/Oakshire Woods\|Oakshire Woods]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
-| WB040 | [[Worlds/Astodan/Places/Prancing Pegasus\|Prancing Pegasus]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
-| WB041 | [[Worlds/Astodan/Places/Quicky Licky Grove\|Quicky Licky Grove]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
-| WB042 | [[Worlds/Astodan/Places/Renline\|Renline]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
+| WB039 | [[Worlds/Astodan/Places/Oakshire Woods\|Oakshire Woods]] | 2 | Approved; Hostile observed conditions retained. Alias control added. |
+| WB040 | [[Worlds/Astodan/Places/Prancing Pegasus\|Prancing Pegasus]] | 2 | Approved; Existing establishment and limited evidence retained. Alias control added. |
+| WB041 | [[Worlds/Astodan/Places/Quicky Licky Grove\|Quicky Licky Grove]] | 2 | Approved; Other; S77–78, separate location/entity. Alias control added. |
+| WB042 | [[Worlds/Astodan/Places/Renline\|Renline]] | 2 | Approved; S49–52 visits retained, no collective attitude inference. Alias control added. |
 | WB043 | [[Worlds/Astodan/Places/Resurgence\|Resurgence]] | 1 | Approved; Former constituent, signed by assembled delegation; historical leader and later status distinguished. |
 | WB044 | [[Worlds/Astodan/Places/Shadowfell (Astodan)\|Shadowfell (Astodan)]] | 5 | Pending — planar nature/containment and portal geography. |
 | WB045 | [[Worlds/Astodan/Places/Sirvanna\|Sirvanna]] | 1 | Approved; Broader geographic/historical realm; five assembled delegations signed, treaty survived; intended republic not implemented on evidence. |
 | WB046 | [[Worlds/Astodan/Places/Sirvanna Proper\|Sirvanna Proper]] | 1 | Approved; Existing geographic parent; no evidence of Sylas’s assent/deposition or formal representation at summit. |
-| WB047 | [[Worlds/Astodan/Places/Sparrow\|Sparrow]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
+| WB047 | [[Worlds/Astodan/Places/Sparrow\|Sparrow]] | 2 | Approved; Description filled, S79 return checkpoint; farm visit S80 distinct. Alias control added. |
 | WB048 | [[Worlds/Astodan/Places/Sun Home\|Sun Home]] | 1 | Approved; Former constituent, signed and pre-summit support; historical geography distinct from actual sovereignty. |
-| WB049 | [[Worlds/Astodan/Places/Tangambalanga\|Tangambalanga]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
+| WB049 | [[Worlds/Astodan/Places/Tangambalanga\|Tangambalanga]] | 2 | Approved; S68 recovery retained; exact repairs unknown. Alias control added. |
 | WB050 | [[Worlds/Astodan/Places/Templars of Fate\|Templars of Fate]] | 1 | Approved; Former constituent, signed and pre-summit support; historical geography distinct from actual sovereignty. |
-| WB051 | [[Worlds/Astodan/Places/Terry's Tabernacle\|Terry's Tabernacle]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
+| WB051 | [[Worlds/Astodan/Places/Terry's Tabernacle\|Terry's Tabernacle]] | 2 | Approved; Known branches consolidated. Alias control added. |
 | WB052 | [[Worlds/Astodan/Places/The Bauble\|The Bauble]] | 5 | Pending — planar nature/containment and portal geography. |
 | WB053 | [[Worlds/Astodan/Places/The Dominion\|The Dominion]] | 1 | Approved; Former constituent; initially dismissive, agreed/signed; geography not current sovereignty. |
 | WB054 | [[Worlds/Astodan/Places/The Grand Eye\|The Grand Eye]] | 1 | Approved; Corrected broad map-based geography; no exact borders or coordinates. |
-| WB055 | [[Worlds/Astodan/Places/The Hellton\|The Hellton]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
-| WB056 | [[Worlds/Astodan/Places/The Pit\|The Pit]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
+| WB055 | [[Worlds/Astodan/Places/The Hellton\|The Hellton]] | 2 | Approved; S35 linked; exact classification/jurisdiction unknown. Alias control added. |
+| WB056 | [[Worlds/Astodan/Places/The Pit\|The Pit]] | 2 | Approved; Laboratory distinct from Hell Pit; parent unknown. Alias control added. |
 | WB057 | [[Worlds/Astodan/Places/The Wastes\|The Wastes]] | 1 | Approved; Other (region); historical Scorpinox/Sorcerer Kingdom distinct from current condition; ancient devastation vs spire expansion. |
-| WB058 | [[Worlds/Astodan/Places/Tower of Icarus\|Tower of Icarus]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
-| WB059 | [[Worlds/Astodan/Places/Tree of Life\|Tree of Life]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
+| WB058 | [[Worlds/Astodan/Places/Tower of Icarus\|Tower of Icarus]] | 2 | Approved; S5 presumed death superseded by S52 return/S56 death elsewhere. Alias control added. |
+| WB059 | [[Worlds/Astodan/Places/Tree of Life\|Tree of Life]] | 2 | Approved; S57 orb theft; no inferred corruption. Alias control added. |
 | WB060 | [[Worlds/Astodan/Places/Waveland\|Waveland]] | 1 | Approved; Retained fiefdom and null parent; charter funding does not establish fealty/control. |
-| WB061 | [[Worlds/Astodan/Places/Weary's Keep\|Weary's Keep]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
-| WB062 | [[Worlds/Astodan/Places/Western Border Gate\|Western Border Gate]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
+| WB061 | [[Worlds/Astodan/Places/Weary's Keep\|Weary's Keep]] | 2 | Approved; S68 recovery, Tangambalanga verified; S49 conflict preserved. Alias control added. |
+| WB062 | [[Worlds/Astodan/Places/Western Border Gate\|Western Border Gate]] | 2 | Approved; S81 departure with wagon/horses left behind. Alias control added. |
 | WB063 | [[Worlds/Astodan/Places/Woods of Wonder\|Woods of Wonder]] | 1 | Approved; Retained owner-confirmed geographic parent, Heralds of Draconia; jurisdiction unconfirmed. |
-| WB064 | [[Worlds/Astodan/Places/Yomen's Rest\|Yomen's Rest]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
-| WB065 | [[Worlds/Astodan/Places/Zorth's Emporium\|Zorth's Emporium]] | 2 | Pending — local location, condition/attitude, history, parent and profile threshold. |
+| WB064 | [[Worlds/Astodan/Places/Yomen's Rest\|Yomen's Rest]] | 2 | Approved; Provisional Templars parent retained; Grand Bridge lead retained below. Alias control added. |
+| WB065 | [[Worlds/Astodan/Places/Zorth's Emporium\|Zorth's Emporium]] | 2 | Approved; Earlier shop encounters and S59 stationary cave/relocating entrances; parent unknown. Alias control added. |
 | WB066 | [[Worlds/Astodan/Maps/Astrodan\|Astodan World Map]] | 1 / 7 | Approved alias only; filename, map artwork, Leaflet identity and coordinates preserved. Technical audit later. |
 | WB067 | [[Worlds/Astodan/Organizations/Arcana Unleashed\|Arcana Unleashed]] | 3 | Pending — leadership, membership, status, relationships. |
 | WB068 | [[Worlds/Astodan/Organizations/Cult of Bones\|Cult of Bones]] | 3 | Pending — leadership, membership, status, relationships. |
@@ -102,9 +102,15 @@ IDs below are stable for Stage 4 continuity. Keep the original row IDs in subseq
 | WB087 | [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Five Creators - Retrospective Working Notes\|The Five Creators - Retrospective Working Notes]] | 6 | Pending — lore and knowledge-boundary reconciliation. |
 | WB088 | [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Trio Origin Theory\|Trio Origin Theory]] | 6 | Pending — lore and knowledge-boundary reconciliation. |
 
+| WB089 | [[Worlds/Astodan/Places/Arthur's General Store\|Arthur's General Store]] | 2 | Approved; New record. S79 visit, family lead and provisioning; Active/Friendly. Alias control added. |
+| WB090 | [[Worlds/Astodan/Places/Pirate King's Castle\|Pirate King's Castle]] | 2 | Approved; New record. S14–15 court; descriptive title, undated basement encounter; later confinement location unknown. Alias control added. |
+| WB091 | [[Worlds/Astodan/Places/Hell Pit\|Hell Pit]] | 2 | Approved; New record. S70 reported objective, Unknown; no visit; separate from The Pit. Alias control added. |
+| WB092 | [[Worlds/Astodan/Places/Critterer Crawlies\|Critterer Crawlies]] | 2 | Approved; New record. S58 tavern visit; Active/Friendly. Alias control added. |
+| WB093 | [[Worlds/Astodan/Places/Voluptuous Breasts\|Voluptuous Breasts]] | 2 | Approved; New record. S14 tavern encounter; Active/Indifferent; later tavern identity unconfirmed. Alias control added. |
+
 ## Cross-pass dependencies
 
-- Pass 2: settle local location types, status/checkpoints, precise verified parent links and meaningful standalone note threshold. Preserve unnamed or incidental sites in existing profiles unless evidence merits a record; keep City of Brass (Shadowfell) distinct from City of Rust and continue Necropolis/Hallowed Bastion consolidation. No S91 updates before integration.
+- Pass 2: approved and applied. All 38 assigned existing locations and five newly sourced locations dispositioned, aliases displayed in all 43. Griffin Hall, Barnacle Boys and Grand Bridge retained as contextual leads rather than independent profiles. City of Brass (Shadowfell) distinct from City of Rust; Necropolis/Hallowed Bastion consolidated. No S91 updates before integration. Two planar Place notes remain for Pass 5.
 - Pass 3: organization and political continuity. Preserve Stage 3 CC051/CC052 carryovers: regional authority, Scarro threshold, historic rulers, Sylas founding ambiguity, and Waveland charter. Review political arrangements without inferring a signed treaty equals implemented government.
 - Pass 4: Equalizer War chronology and Scorpinox/Sorcerer Kingdom naming, reported Gleaming Lands–Griffin Empire war, Fragmentation of Sirvana, and other significant events supported by existing evidence. No new dates invented.
 - Pass 5: religion and cosmology; Astodan-specific planes, portal access vs containment, divine hierarchy and religious institutions. Distinguish claimed theology from established supernatural rules.

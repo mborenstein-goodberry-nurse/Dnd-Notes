@@ -9,7 +9,7 @@ summary: Keep obtained through the Throne card, reclaimed by Weary after defeati
 campaigns:
 - Sands of Desolation
 locationType: Manor/Castle
-statusAsOf: '[[Collin Fucks Me In-Game]]'
+statusAsOf: '[[Hit the Ground Running]]'
 parentLocation: '[[Tangambalanga]]'
 map: null
 location: null
@@ -61,11 +61,13 @@ image: null
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
-A keep earned by [[Weary]] through the Throne draw from the [[Deck of Many Things]], overlooking [[Tangambalanga]] in the northeastern [[Griffin Empire]]. It is not the original Quest family home. Formerly corrupted by necrotic magic and occupied by undead, it is reclaimed in Session 62. The immediate corruption recedes, but the artifacts retain unexplained magic.
+A keep earned by [[Weary]] through the Throne draw from the [[Deck of Many Things]], overlooking [[Tangambalanga]] in the northeastern [[Griffin Empire]]. It is not the original Quest family home. Formerly corrupted by necrotic magic and occupied by undead, it is reclaimed in Session 62. The immediate corruption recedes, and by Session 68 residents and vegetation are returning to the surrounding lands. The artifacts retain unexplained magic; complete repairs are not confirmed.
 
 ## Notable Locations
 ```dataviewjs
@@ -688,6 +690,8 @@ if (results.length) {
 - **[[Battle for Weary's Keep]] (Session 61):** [[Wraith King]] and spectral knights defeated; the crown, sword and skull recovered. Necrotic leakage persists.
 
 - **[[Collin Fucks Me In-Game]] (Session 62):** [[Collin Moore]] betrays the party; divine aid drives him away, the fissure closes and vegetation returns. Weary is resurrected, his parents freed, and Wiley confirms the keep is reclaimed. The party plans to stay several days.
+
+- **[[Hit the Ground Running]] (Session 68):** Four days after the battle, the lands of Tangambalanga are recovering, trees and plains are returning, and people return to the citadel. Ernon and Divari are reunited with Weary. This does not establish that every part of the keep has been fully repaired.
 
 ## Additional Details
 

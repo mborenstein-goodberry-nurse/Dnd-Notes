@@ -164,7 +164,7 @@ Weary suffers **3 fire damage** after resistance reduces the rolled 7. The remai
 
 The adventurers recall the Necropolis, also known as the [[Hallowed Bastion]], and its ruler [[Xerac]]. They describe the dead being drawn there from surrounding lands, its practices of replacing body parts with those of defeated creatures, and the outbreak of undead following the merging of planes in the Wastes. The extent of these claims is based on the party's previous knowledge.
 
-The queen says she can handle retaking her kingdom and that loyal followers remain. The party recommends [[Garth]] for commendation, emphasizing his continued loyalty. Isabel promises the full support of the Griffin Empire. The adventurers agree to address the Necropolis first, then the Hell Pit, then Astofen.
+The queen says she can handle retaking her kingdom and that loyal followers remain. The party recommends [[Garth]] for commendation, emphasizing his continued loyalty. Isabel promises the full support of the Griffin Empire. The adventurers agree to address the Necropolis first, then the [[Hell Pit]], then Astofen.
 
 New quests:
 

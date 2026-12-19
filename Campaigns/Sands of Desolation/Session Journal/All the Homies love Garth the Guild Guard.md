@@ -127,7 +127,7 @@ The party thanks [[Garth]] and proceeds through the gates.
 
 ### Getting acquainted in Bloomsburrow
 
-The group travels toward Tangambalanga, stopping for the evening in [[Bloomsburrow]]. The outer-ring settlement is home to a variety of races and is protected by members of the [[Old Guard]] resisting the influence of the [[Red Church]]. [[Crownsburrow]], a town at a four-way intersection, lies further along the route. [[Jimminey]] performs telepathically at the [[Bloomsburrow|Critterer Crawlies]] <span class="new-tag">new</span> and earns **30 gp**.
+The group travels toward Tangambalanga, stopping for the evening in [[Bloomsburrow]]. The outer-ring settlement is home to a variety of races and is protected by members of the [[Old Guard]] resisting the influence of the [[Red Church]]. [[Crownsburrow]], a town at a four-way intersection, lies further along the route. [[Jimminey]] performs telepathically at the [[Critterer Crawlies]] <span class="new-tag">new</span> and earns **30 gp**.
 
 Over drinks, the adventurers begin to learn about one another:
 
@@ -138,7 +138,7 @@ Over drinks, the adventurers begin to learn about one another:
 - [[Isabelle]] says she does not currently follow a particular deity. When she attempts to reach out, she senses power in Phoebe's amulet. Further examination detects the same divine presence in [[Alathrax]]'s trident. A **Natural 1** Religion check precedes the response; a subsequent **Religion check of 29** identifies the power as neither benevolent nor malevolent at present. Phoebe calls her deity the god of the deep.
 - [[Diane]] and [[Weary]] explain their connections to Apollo and Lunitari, including how Weary encountered Lunitari after a Wild Magic surge. Weary recounts gaining the keep from a crown-bearing card in the Infinite Mausoleum and the need to secure it before taking possession.
 
-The barkeep warns Jimminey against visiting the [[Bloomsburrow|Barnacle Boys]] across the street. The party hears that Tangambalanga has declined since the disappearance of the Quest estate, with darkness looming over the keep. They also recall sightings of spires in other lands, raising the possibility that the phenomenon extends far beyond the Wastes.
+The barkeep warns Jimminey against visiting the Barnacle Boys across the street. The party hears that Tangambalanga has declined since the disappearance of the Quest estate, with darkness looming over the keep. They also recall sightings of spires in other lands, raising the possibility that the phenomenon extends far beyond the Wastes.
 
 ### An evening of wild magic
 

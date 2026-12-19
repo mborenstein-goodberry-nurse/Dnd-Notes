@@ -9,7 +9,7 @@ summary: Fortified crossing between the Griffin Empire and Gilded Lands.
 campaigns:
 - Sands of Desolation
 locationType: Camp/Outpost
-statusAsOf: '[[All''s Well That Ends Well]]'
+statusAsOf: '[[Penny in the Air...]]'
 parentLocation: '[[Griffin Empire]]'
 map: null
 location: null
@@ -61,6 +61,8 @@ image: null
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
