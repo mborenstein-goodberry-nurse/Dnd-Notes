@@ -11,6 +11,7 @@ places:
 - '[[Griffin Empire]]'
 firstSeen: '[[All the Homies love Garth the Guild Guard]]'
 lastSeen: '[[All the Homies love Garth the Guild Guard]]'
+aliases: []
 tags: []
 ---
 # [[The Second Portal]]
@@ -22,6 +23,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

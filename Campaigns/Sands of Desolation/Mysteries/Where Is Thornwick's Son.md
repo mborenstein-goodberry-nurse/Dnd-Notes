@@ -19,6 +19,7 @@ places:
 - '[[City of Brass (Shadowfell)]]'
 firstSeen: '[[Falatir''s Sacrifice|Session 9]]'
 lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]]'
+aliases: []
 tags: []
 ---
 # [[Where Is Thornwick's Son]]
@@ -30,6 +31,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## The Question
 

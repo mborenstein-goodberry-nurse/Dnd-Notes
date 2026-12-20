@@ -16,6 +16,7 @@ places:
 - '[[Isabel''s Castle]]'
 firstSeen: '[[Hit the Ground Running]]'
 lastSeen: '[[The Unforgetting]]'
+aliases: []
 tags: []
 ---
 # [[Jimminey's Infernal Contract]]
@@ -27,6 +28,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

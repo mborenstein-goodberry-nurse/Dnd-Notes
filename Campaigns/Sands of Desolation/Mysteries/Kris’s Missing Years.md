@@ -12,6 +12,7 @@ organizations: []
 places: []
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]]'
 lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]]'
+aliases: []
 tags: []
 ---
 
@@ -24,6 +25,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

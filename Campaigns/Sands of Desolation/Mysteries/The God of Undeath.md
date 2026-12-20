@@ -13,6 +13,7 @@ organizations: []
 places: []
 firstSeen: '[[The Gay Clicker]]'
 lastSeen: '[[The Gay Clicker]]'
+aliases: []
 tags: []
 ---
 # [[The God of Undeath]]
@@ -24,6 +25,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

@@ -15,6 +15,7 @@ places:
 - '[[The Bauble]]'
 firstSeen: '[[The Battle Rages On]]'
 lastSeen: '[[The Gay Clicker]]'
+aliases: []
 tags: []
 ---
 # Weary's Vision of the Tree of Life
@@ -26,6 +27,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

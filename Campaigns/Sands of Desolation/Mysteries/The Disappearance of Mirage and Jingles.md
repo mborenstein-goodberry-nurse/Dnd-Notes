@@ -14,6 +14,7 @@ places:
 - '[[Worlds/Astodan/Places/Renline|Renline]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]]'
 lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Pong Lenis|Pong Lenis]]'
+aliases: []
 tags: []
 ---
 
@@ -26,6 +27,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

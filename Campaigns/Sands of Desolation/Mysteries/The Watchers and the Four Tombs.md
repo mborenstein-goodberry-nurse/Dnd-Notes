@@ -17,6 +17,7 @@ places:
 - '[[Hallowed Bastion]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]]'
 lastSeen: '[[Experimental Gloryholes]]'
+aliases: []
 tags: []
 ---
 # [[The Watchers and the Four Tombs]]
@@ -28,6 +29,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

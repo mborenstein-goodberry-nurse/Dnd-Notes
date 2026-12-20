@@ -12,6 +12,7 @@ organizations: []
 places: []
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn that shit]]'
 lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]]'
+aliases: []
 tags: []
 ---
 
@@ -24,6 +25,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

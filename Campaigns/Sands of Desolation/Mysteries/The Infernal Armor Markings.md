@@ -20,6 +20,7 @@ places:
 - '[[Griffin Home]]'
 firstSeen: '[[Hit the Ground Running]]'
 lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]]'
+aliases: []
 tags: []
 ---
 # [[The Infernal Armor Markings]]
@@ -31,6 +32,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

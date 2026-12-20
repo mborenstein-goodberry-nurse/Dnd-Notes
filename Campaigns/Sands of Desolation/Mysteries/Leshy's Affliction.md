@@ -14,6 +14,7 @@ places:
 - '[[Hallowed Bastion]]'
 firstSeen: '[[Dying for Pie]]'
 lastSeen: '[[Krack a Lackin]]'
+aliases: []
 tags: []
 ---
 # [[Leshy's Affliction]]
@@ -25,6 +26,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

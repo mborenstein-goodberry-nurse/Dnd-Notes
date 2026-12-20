@@ -15,6 +15,7 @@ places:
 - '[[Hallowed Bastion]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]]'
 lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]]'
+aliases: []
 tags: []
 ---
 # [[Who Is Pursuing Qhira]]
@@ -26,6 +27,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

@@ -16,6 +16,7 @@ places:
 - '[[Weary''s Keep]]'
 firstSeen: '[[What the hell happened at Tangambalanga]]'
 lastSeen: '[[Collin Fucks Me In-Game]]'
+aliases: []
 tags: []
 ---
 # The Artifacts of Weary's Keep
@@ -27,6 +28,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

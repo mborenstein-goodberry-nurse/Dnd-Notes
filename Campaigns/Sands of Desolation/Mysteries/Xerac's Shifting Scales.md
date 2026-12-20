@@ -16,6 +16,7 @@ places:
 - '[[Hallowed Bastion]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]]'
 lastSeen: '[[Part of the Ship, Part of the Crew]]'
+aliases: []
 tags: []
 ---
 # [[Xerac's Shifting Scales]]
@@ -27,6 +28,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

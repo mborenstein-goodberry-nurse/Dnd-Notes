@@ -19,6 +19,7 @@ places:
 - '[[Grand Exchange]]'
 firstSeen: '[[Prison Scheming|Session 2.5]]'
 lastSeen: '[[Happy Hunger Games!|Session 3]]'
+aliases: []
 tags: []
 ---
 
@@ -31,6 +32,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## The Question
 

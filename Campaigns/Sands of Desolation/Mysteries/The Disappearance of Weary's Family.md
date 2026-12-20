@@ -18,6 +18,7 @@ places:
 - '[[Weary''s Keep]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]'
 lastSeen: '[[Collin Fucks Me In-Game]]'
+aliases: []
 tags: []
 ---
 # [[The Disappearance of Weary's Family]]
@@ -29,6 +30,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

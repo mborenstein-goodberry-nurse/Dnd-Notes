@@ -14,6 +14,7 @@ places:
 - '[[Zorth''s Emporium]]'
 firstSeen: '[[Diamonds are a Girl''s Best Friend]]'
 lastSeen: '[[Diamonds are a Girl''s Best Friend]]'
+aliases: []
 tags: []
 ---
 # [[Who Is Zorth's Master]]
@@ -25,6 +26,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

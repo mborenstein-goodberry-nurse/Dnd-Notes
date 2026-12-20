@@ -15,6 +15,7 @@ organizations: []
 places: []
 firstSeen: '[[The Unforgetting]]'
 lastSeen: '[[The Unforgetting]]'
+aliases: []
 tags: []
 ---
 # [[The Identity of Soren’s Mother]]
@@ -26,6 +27,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

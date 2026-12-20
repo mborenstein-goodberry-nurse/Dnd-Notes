@@ -6,7 +6,6 @@ world: Astodan
 status: Resolved
 summary: Who was the powerful rose-masked woman Diane encountered in the Gilded Lands?
 people:
-- '[[Pleasure|Rose]]'
 - '[[Diane]]'
 - '[[Weary]]'
 - '[[Duke Ingrail]]'
@@ -17,6 +16,7 @@ places:
 - '[[Grand Exchange]]'
 firstSeen: '[[Happy Hunger Games!|Session 3]]'
 lastSeen: "[[Campaigns/Sands of Desolation/Session Journal/Amorphous Dreams|Amorphous Dreams]]"
+aliases: []
 tags: []
 ---
 # [[Identity of the Rose-Masked Woman]]
@@ -28,6 +28,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## The Question
 

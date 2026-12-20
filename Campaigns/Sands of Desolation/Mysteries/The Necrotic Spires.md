@@ -23,6 +23,7 @@ places:
 - '[[City of Brass (Shadowfell)]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]'
 lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]]'
+aliases: []
 tags: []
 ---
 # [[The Necrotic Spires]]
@@ -34,6 +35,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

@@ -12,6 +12,7 @@ places:
 - '[[Tower of Icarus]]'
 firstSeen: '[[We Give a Celestial a Piss Kink|Session 4]]'
 lastSeen: '[[A Second Session has Hit the Towers|Session 6]]'
+aliases: []
 tags: []
 ---
 
@@ -24,6 +25,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## The Question
 

@@ -13,6 +13,7 @@ places:
 - '[[Worlds/Astodan/Places/Foo Fighters]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]]'
 lastSeen: '[[The Shadows Loom]]'
+aliases: []
 tags: []
 ---
 
@@ -25,6 +26,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

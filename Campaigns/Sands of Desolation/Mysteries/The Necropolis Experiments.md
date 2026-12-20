@@ -19,6 +19,7 @@ places:
 - '[[Hallowed Bastion]]'
 firstSeen: '[[Experimental Gloryholes]]'
 lastSeen: '[[Experimental Gloryholes]]'
+aliases: []
 tags: []
 ---
 # [[The Necropolis Experiments]]
@@ -30,6 +31,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

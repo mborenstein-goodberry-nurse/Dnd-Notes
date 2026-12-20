@@ -13,6 +13,7 @@ places:
   - "[[Worlds/Astodan/Places/New Phyrexia]]"
 firstSeen: "[[Campaigns/Sands of Desolation/Session Journal/A Nice Chat with the Pirate King|A Nice Chat with the Pirate King]]"
 lastSeen: '[[The Unforgetting]]'
+aliases: []
 tags: []
 ---
 
@@ -25,6 +26,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

@@ -16,6 +16,7 @@ organizations: []
 places: []
 firstSeen: '[[It Begins...|Session 1]]'
 lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
+aliases: []
 tags: []
 ---
 # [[Falatir's Search]]
@@ -27,6 +28,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## The Question
 

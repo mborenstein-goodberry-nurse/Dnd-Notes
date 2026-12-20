@@ -16,6 +16,7 @@ places:
 - '[[Griffin Home]]'
 firstSeen: '[[Telephone with Emily (Missed Session)]]'
 lastSeen: '[[Telephone with Emily (Missed Session)]]'
+aliases: []
 tags: []
 ---
 # [[The Mysterious Spines]]
@@ -27,6 +28,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

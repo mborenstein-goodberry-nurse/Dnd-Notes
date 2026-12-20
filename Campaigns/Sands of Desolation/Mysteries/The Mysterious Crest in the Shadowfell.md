@@ -13,6 +13,7 @@ places:
 - '[[The Wastes]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/A Change of Feathers|A Change of Feathers]]'
 lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/A Change of Feathers|A Change of Feathers]]'
+aliases: []
 tags: []
 ---
 # [[The Mysterious Crest in the Shadowfell]]
@@ -24,6 +25,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

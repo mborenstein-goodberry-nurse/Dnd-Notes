@@ -18,6 +18,7 @@ firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|Th
   Whole Burrito]]'
 lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole
   Burrito]]'
+aliases: []
 tags: []
 ---
 
@@ -30,6 +31,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

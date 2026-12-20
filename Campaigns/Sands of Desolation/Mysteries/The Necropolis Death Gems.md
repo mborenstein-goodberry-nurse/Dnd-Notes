@@ -19,6 +19,7 @@ places:
 - '[[Hallowed Bastion]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]]'
 lastSeen: '[[Experimental Gloryholes]]'
+aliases: []
 tags: []
 ---
 # [[The Necropolis Death Gems]]
@@ -30,6 +31,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

@@ -14,6 +14,7 @@ places:
 - '[[Hallowed Bastion]]'
 firstSeen: '[[Krack a Lackin]]'
 lastSeen: '[[Krack a Lackin]]'
+aliases: []
 tags: []
 ---
 # [[The Rebuilding of the God of the Deep]]
@@ -25,6 +26,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

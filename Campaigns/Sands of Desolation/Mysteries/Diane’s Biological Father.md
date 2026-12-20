@@ -16,6 +16,7 @@ places:
 - '[[Worlds/Astodan/Places/Helm|Helm]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]]'
 lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]]'
+aliases: []
 tags: []
 ---
 
@@ -28,6 +29,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

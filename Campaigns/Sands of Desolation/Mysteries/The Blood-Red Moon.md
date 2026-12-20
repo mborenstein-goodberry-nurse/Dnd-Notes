@@ -17,6 +17,7 @@ places:
 - '[[Griffin Empire]]'
 firstSeen: '[[Hit the Ground Running]]'
 lastSeen: '[[Hit the Ground Running]]'
+aliases: []
 tags: []
 ---
 # [[The Blood-Red Moon]]
@@ -28,6 +29,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

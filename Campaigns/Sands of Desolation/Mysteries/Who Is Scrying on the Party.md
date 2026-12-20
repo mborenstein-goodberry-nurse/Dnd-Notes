@@ -23,6 +23,7 @@ places:
 - '[[Western Border Gate]]'
 firstSeen: '[[Battle for the Bulge]]'
 lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Penny in the Air...|Penny in the Air...]]'
+aliases: []
 tags: []
 ---
 # [[Who Is Scrying on the Party]]
@@ -34,6 +35,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

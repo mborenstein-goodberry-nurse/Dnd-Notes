@@ -20,6 +20,7 @@ places:
 - '[[Luciferian Caldera]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]'
 lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Penny Drops|The Penny Drops]]'
+aliases: []
 tags: []
 ---
 # [[What Became of Havoc]]
@@ -31,6 +32,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

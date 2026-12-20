@@ -22,6 +22,7 @@ places:
 - '[[Arthur''s Family Farm]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]]'
 lastSeen: '[[Krack a Lackin]]'
+aliases: []
 tags: []
 ---
 # [[The Separation of Arthur, Damien and Soren]]
@@ -33,6 +34,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

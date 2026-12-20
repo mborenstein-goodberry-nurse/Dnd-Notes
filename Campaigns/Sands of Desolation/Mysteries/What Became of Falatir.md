@@ -16,6 +16,7 @@ places: []
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Falatir''s Sacrifice|Falatir''s
   Sacrifice]]'
 lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
+aliases: []
 tags: []
 ---
 
@@ -28,6 +29,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

@@ -393,3 +393,11 @@ Owner accepted Pass 3 content and approved two Fetch refinements, five new missi
 ## Stage 6 — closure accepted
 
 December 20, 2026: owner approved all seven Pass 4 Live Review checks, including local import and Git checkpoint. All four passes and universal subtype/display improvements accepted; 32/32 quests substantively reviewed and validated, 16 Active / 16 Completed, Q013 Main Quest, 304 relationship references verified. Stage 6 is complete. No new substantive edits; next Stage 7 Grand Mystery Review. S90 historical cutoff and later integration remain unchanged.
+
+
+## Stage 7 — Pass 1: Mystery Inventory & Review Standards
+
+- Owner approved all eleven decisions December 20, 2026. 80 actual Mystery notes; 34 Unresolved / 29 Partially Answered / 17 Resolved; reference sheet excluded. Stable IDs M001–M080 in [[Mystery Continuity Register]]; intake, anchors, quest dependencies and preliminary knowledge cues preserved; 0/80 substantively reviewed yet.
+- Approved initial changes only: aliases metadata/control across 80 notes, duplicate Rose/Pleasure association removed, Wonder replaces Luz historical Reference in Caldera Obelisk people field. All status/summary/discovery fields and narrative unchanged; 600 populated metadata links resolve after deduplication; no new/deleted/renamed mysteries.
+- Canonical statuses and central-question standard; fact/testimony/theory/private evidence distinctions, in-world discovery means meaningful development, Karnet/Skeletor anchors deliberately null. No forced answers or merging related questions. Shared mystery template and seven existing What Lies Beneath infoboxes deferred to final QA; viewer/homepage unchanged.
+- Passes 2–5: 17 resolved, 20 personal, 21 worldbuilding and 22 interconnected records; Pass 6 all-record QA. Grand Review remains 6/10 stages complete by stage count. S90 cutoff, S49.5 exclusion, live integration after Stage 8 unchanged. [[Stage 7 - Pass 1 Review]], [[Stage 7 - Pass 1 Import Manifest]]; local Live Review and Git checkpoint pending.

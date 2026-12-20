@@ -15,6 +15,7 @@ places:
 - '[[Anvil''s Flame]]'
 firstSeen: '[[Battle for the Bulge]]'
 lastSeen: '[[The Gay Clicker]]'
+aliases: []
 tags: []
 ---
 # [[The Hemisphere of Gideon]]
@@ -26,6 +27,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## The Question
 

@@ -20,6 +20,7 @@ places:
 - '[[Ember''s Rest]]'
 firstSeen: '[[We Go Under Mourn]]'
 lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]]'
+aliases: []
 tags: []
 ---
 # [[Waffles' Affliction]]
@@ -31,6 +32,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

@@ -14,6 +14,7 @@ places:
 - '[[Astofen]]'
 firstSeen: '[[Omnomicon Question Session]]'
 lastSeen: '[[What Goes Up, Must Come Down]]'
+aliases: []
 tags: []
 ---
 # [[The Receding Seas of Astofen]]
@@ -25,6 +26,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

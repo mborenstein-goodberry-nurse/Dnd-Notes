@@ -242,3 +242,13 @@ All nine final proposals approved. Preserve 32 quests, 16 Active/16 Completed, s
 ## Stage 6 — final owner approval
 
 December 20, 2026: all seven Pass 4 Live Review checks approved, including local import and Git checkpoint. The approved quest standards are final for Stage 6. Stage 7 reviews mysteries without inadvertently changing quest completion or evidence boundaries. S90 cutoff and post-Stage-8 integration sequence retained.
+
+
+## Stage 7 — Pass 1 mystery review standards (owner approved December 20, 2026)
+
+- Inventory 80 actual Mystery notes (34 Unresolved, 29 Partially Answered, 17 Resolved), excluding the reference sheet. Stable M001–M080 IDs live only in [[Mystery Continuity Register]]; intake summary/status and knowledge cue are unverified until substantive review. Queue 17 resolved, 20 personal, 21 worldbuilding and 22 interconnected; final all-record QA.
+- Preserve canonical status selector. Unresolved: no sufficiently established central answer. Partially Answered: meaningful substantiated portions answered, important aspects still open. Resolved: central question sufficiently answered despite adjacent unknowns. A theory alone does not constitute a partial answer. Preserve original question, answers, remaining uncertainties and distinct related mysteries. Reopen, merge, add or delete only with owner approval.
+- Separate established revelations, attributed testimony, character deductions, player theories, DM confirmation and private disclosures; retain reveal chronology, knowledge boundaries and contradictory observations. Examine summary and relationship metadata exposure; do not broaden knowledge by making a current-state answer public.
+- firstSeen/lastSeen mean first/last meaningful in-world discoveries; references without new information do not advance them. OOC-only Karnet/Skeletor record intentionally null. No invented chronology. Keep all discovery queries; full viewer status rank then recency, homepage ten recently developed open mysteries.
+- Initial empty aliases metadata and editable control on all 80 SOD mysteries. Canonical Pleasure deduplicated and Wonder replaces Luz historical Reference in Caldera Obelisk association; evidence retained. Shared template and seven non-SOD mystery infoboxes deferred to Pass 6 (no narrative review of that campaign).
+- S90 historical freeze, S49.5 exclusion, separate S91+ Live Session Integration after Stage 8; option B and eligible approved historical clarifications retained. No forced answers or spoilers. No more substantive mystery claims verified in Pass 1. [[Stage 7 - Pass 1 Review]] and [[Stage 7 - Pass 1 Import Manifest]]; owner Live Review and Git verification pending.

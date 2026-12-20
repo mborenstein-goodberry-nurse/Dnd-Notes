@@ -19,6 +19,7 @@ places:
 - '[[Weary''s Keep]]'
 firstSeen: '[[Diamonds are a Girl''s Best Friend]]'
 lastSeen: '[[Hit the Ground Running]]'
+aliases: []
 tags: []
 ---
 # The Corruption of Weary's Keep
@@ -30,6 +31,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

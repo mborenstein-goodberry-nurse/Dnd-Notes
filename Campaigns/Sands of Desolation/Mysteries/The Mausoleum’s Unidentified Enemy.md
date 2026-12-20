@@ -12,6 +12,7 @@ places:
 - '[[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Mausoleum’s Final Test|The Mausoleum’s Final Test]]'
 lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Mausoleum’s Final Test|The Mausoleum’s Final Test]]'
+aliases: []
 tags: []
 ---
 
@@ -24,6 +25,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

@@ -14,6 +14,7 @@ organizations:
 places: []
 firstSeen: null
 lastSeen: null
+aliases: []
 tags: []
 ---
 # Karnet and Skeletor's Identity
@@ -25,6 +26,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

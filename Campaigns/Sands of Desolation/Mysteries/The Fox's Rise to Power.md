@@ -23,6 +23,7 @@ places:
 - '[[Ember''s Rest]]'
 firstSeen: '[[Lore Galore]]'
 lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/A Change of Feathers|A Change of Feathers]]'
+aliases: []
 tags: []
 ---
 # The Fox's Rise to Power
@@ -34,6 +35,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

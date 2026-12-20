@@ -14,6 +14,7 @@ places:
 - '[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]]'
 lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]]'
+aliases: []
 tags: []
 ---
 
@@ -26,6 +27,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

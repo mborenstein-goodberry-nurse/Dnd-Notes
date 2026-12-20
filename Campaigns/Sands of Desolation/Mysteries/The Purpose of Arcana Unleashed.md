@@ -17,6 +17,7 @@ organizations:
 places: []
 firstSeen: '[[Highlander Rules]]'
 lastSeen: '[[The Unforgetting]]'
+aliases: []
 tags: []
 ---
 # [[The Purpose of Arcana Unleashed]]
@@ -28,6 +29,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

@@ -15,6 +15,7 @@ places:
 - '[[Worlds/Astodan/Places/Gaia''s Cradle|Gaia''s Cradle]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Amorphous Dreams|Amorphous Dreams]]'
 lastSeen: '[[Telephone with Emily (Missed Session)]]'
+aliases: []
 tags: []
 ---
 
@@ -27,6 +28,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

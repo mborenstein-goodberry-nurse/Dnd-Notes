@@ -18,6 +18,7 @@ places:
 - '[[Tangambalanga]]'
 firstSeen: '[[Collin Fucks Me In-Game]]'
 lastSeen: '[[Collin Fucks Me In-Game]]'
+aliases: []
 tags: []
 ---
 # Collin Moore's Allegiance
@@ -29,6 +30,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

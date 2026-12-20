@@ -7,13 +7,14 @@ status: Partially Answered
 summary: What was the obelisk’s function, why was Wonder’s soul confined there, and who built
   or operated it?
 people:
-  - "[[Worlds/Astodan/People/Luz|Luz]]"
+  - "[[Worlds/Astodan/People/Wonder|Wonder]]"
   - "[[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]]"
 organizations: []
 places:
   - "[[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]"
 firstSeen: "[[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]]"
 lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]]'
+aliases: []
 tags: []
 ---
 # [[Campaigns/Sands of Desolation/Mysteries/What Did the Caldera Obelisk Do|What Did the Caldera Obelisk Do]]
@@ -25,6 +26,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

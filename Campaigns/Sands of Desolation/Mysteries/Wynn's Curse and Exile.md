@@ -21,6 +21,7 @@ places:
 - '[[Ember''s Rest]]'
 firstSeen: '[[The Gay Clicker]]'
 lastSeen: '[[Rest in Embers]]'
+aliases: []
 tags: []
 ---
 # [[Wynn's Curse and Exile]]
@@ -32,6 +33,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

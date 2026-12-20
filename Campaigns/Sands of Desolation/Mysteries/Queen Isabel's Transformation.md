@@ -24,6 +24,7 @@ places:
 - '[[Isabel''s Castle]]'
 firstSeen: '[[All the Homies love Garth the Guild Guard]]'
 lastSeen: '[[What Goes Up, Must Come Down]]'
+aliases: []
 tags: []
 ---
 # [[Queen Isabel's Transformation]]
@@ -35,6 +36,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

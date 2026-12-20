@@ -15,6 +15,7 @@ places:
 - '[[The Bauble]]'
 firstSeen: '[[Lore Galore]]'
 lastSeen: '[[The Gay Clicker]]'
+aliases: []
 tags: []
 ---
 # Gideon and the Sovereign's Alliance
@@ -26,6 +27,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

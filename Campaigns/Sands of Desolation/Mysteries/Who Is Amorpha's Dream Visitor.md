@@ -13,6 +13,7 @@ places:
 - "[[Worlds/Astodan/Places/New Phyrexia]]"
 firstSeen: "[[Amorphous Dreams|Session 11]]"
 lastSeen: "[[Campaigns/Sands of Desolation/Session Journal/The Session of Surge|The Session of Surge]]"
+aliases: []
 tags: []
 ---
 # [[Who Is Amorpha's Dream Visitor]]
@@ -24,6 +25,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## The Question
 

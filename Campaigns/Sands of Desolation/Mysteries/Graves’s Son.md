@@ -19,6 +19,7 @@ places:
 - '[[New Phyrexia]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]]'
 lastSeen: '[[The Unforgetting]]'
+aliases: []
 tags: []
 ---
 
@@ -31,6 +32,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

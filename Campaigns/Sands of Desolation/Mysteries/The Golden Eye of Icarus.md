@@ -10,6 +10,7 @@ organizations: []
 places: ["[[Tower of Icarus]]"]
 firstSeen: "[[Battle for the Bulge]]"
 lastSeen: "[[Battle for the Bulge]]"
+aliases: []
 tags: []
 ---
 
@@ -22,6 +23,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## The Question
 

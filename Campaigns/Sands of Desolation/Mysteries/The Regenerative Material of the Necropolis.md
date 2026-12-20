@@ -15,6 +15,7 @@ places:
 - '[[Hallowed Bastion]]'
 firstSeen: '[[Part of the Ship, Part of the Crew]]'
 lastSeen: '[[Krack a Lackin]]'
+aliases: []
 tags: []
 ---
 # [[The Regenerative Material of the Necropolis]]
@@ -26,6 +27,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

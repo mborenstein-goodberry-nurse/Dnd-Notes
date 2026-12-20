@@ -22,6 +22,7 @@ places:
 - '[[The Wastes]]'
 firstSeen: '[[Omnomicon Question Session]]'
 lastSeen: '[[Experimental Gloryholes]]'
+aliases: []
 tags: []
 ---
 # [[The Emptying Necropolis]]
@@ -33,6 +34,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
