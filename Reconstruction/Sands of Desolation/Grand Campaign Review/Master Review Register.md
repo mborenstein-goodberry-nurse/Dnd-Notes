@@ -388,3 +388,8 @@ Owner accepted Pass 3 content and approved two Fetch refinements, five new missi
 - 32/32 substantive records reviewed and final QA passed; 16 Active / 16 Completed, unique IDs 0–31; next 32. Q013 Main Quest. 304 relationship links resolve to correct note types, progression and calendar metadata validated. Quest Board/homepage query logic exercised against mock Dataview data; all rows accounted for, no source edit.
 - All 32 SOD Quest notes unchanged during Pass 4. Shared regular template generates current controls/alias metadata and SOD-only optional Party field; four other regular quest infoboxes updated for labels, giver presentation and aliases without narrative or numerical changes. Updated shared quest documentation and Metadata Reference.
 - Stage 6 final content approval received; Live Review/local Git checkpoint pending. Do not claim a local commit, promotion or merge. S90 remains cutoff, S91+ integration remains after Stage 8; Stage 7 next after closeout Live Review. See [[Quest Continuity Register]], [[Stage 6 - Pass 4 Review]], [[Stage 6 - Pass 4 Import Manifest]].
+
+
+## Stage 6 — closure accepted
+
+December 20, 2026: owner approved all seven Pass 4 Live Review checks, including local import and Git checkpoint. All four passes and universal subtype/display improvements accepted; 32/32 quests substantively reviewed and validated, 16 Active / 16 Completed, Q013 Main Quest, 304 relationship references verified. Stage 6 is complete. No new substantive edits; next Stage 7 Grand Mystery Review. S90 historical cutoff and later integration remain unchanged.

@@ -237,3 +237,8 @@ Owner approved all six Pass 6 Live Review checks on December 19, 2026, including
 ## Stage 6 Pass 4 — closeout standards (approved December 20, 2026)
 
 All nine final proposals approved. Preserve 32 quests, 16 Active/16 Completed, stable IDs 0–31, Q013 Main Quest and existing outcomes, priorities, party assignments, metadata and evidence. Shared template and four non-SOD regular infoboxes reconciled as explicitly approved: current priority labels, aliases, em dash for missing giver. Future SOD template alone provides empty Party field/display; no automatic assignment. No setup, dashboard, quest number script, narrative, worldbuilding, mystery, post-cutoff gameplay or branch edit. All 304 relationship links and current board/homepage query outputs verified statically; owner-side rendering/import/git checkpoint pending. See [[Stage 6 - Pass 4 Review]] and [[Quest Continuity Register]].
+
+
+## Stage 6 — final owner approval
+
+December 20, 2026: all seven Pass 4 Live Review checks approved, including local import and Git checkpoint. The approved quest standards are final for Stage 6. Stage 7 reviews mysteries without inadvertently changing quest completion or evidence boundaries. S90 cutoff and post-Stage-8 integration sequence retained.

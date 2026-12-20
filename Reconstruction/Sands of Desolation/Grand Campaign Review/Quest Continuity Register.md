@@ -4,7 +4,7 @@
 > Historical audit and pending evidence reconciliation. Keep in excluded Reconstruction; do not treat this register as a new player-facing disclosure.
 
 **Baseline:** Stage 6 Initial snapshot, canonical S90 / legacy S94, December 11, 2026.  
-**Intake:** 31 unique quest numbers (Q000–Q030), 30 narrative quests and one setup quest. **Current after Pass 3:** 32 quests (Q000–Q031), 31 narrative quests and one setup quest; **16 Completed / 16 Active**, all 32 substantively reviewed. Pass 3 owner review accepted with mission-type refinements; universal mission types and classifications subsequently approved December 20, 2026. All nine Pass 4 decisions approved December 20, 2026; static QA complete. Stage 6 closeout Live Review and local Git checkpoint pending.
+**Intake:** 31 unique quest numbers (Q000–Q030), 30 narrative quests and one setup quest. **Current after Pass 3:** 32 quests (Q000–Q031), 31 narrative quests and one setup quest; **16 Completed / 16 Active**, all 32 substantively reviewed. Pass 3 owner review accepted with mission-type refinements; universal mission types and classifications subsequently approved December 20, 2026. All nine Pass 4 decisions approved December 20, 2026; static QA complete. All seven final Live Review decisions approved December 20, 2026, including owner-confirmed local import and Git checkpoint. Stage 6 complete.
 
 Stable Q IDs are zero-padded representations of existing questNum values, not new metadata fields. Preserve quest numbers even when assignment date or sequence differs; any new quest discovered during review receives a new unused number with owner approval. No dashboard counted as a Quest. Unknown party or assignment is not guessed. Completed and Active rows reflect the approved historical outcomes; on-hold quests remain Active in the binary schema. Detailed dispositions follow.
 
@@ -67,7 +67,7 @@ Completed and active quest dispositions are recorded below. Q006 depends on reco
 | 1 | Intake, standards, approved initial corrections | 31 inventoried; owner Live Review complete |
 | 2 | Completed and historical outcomes (including setup) | 15 reviewed; owner Live Review approved |
 | 3 | Active quests and commitments | 16 active reviewed; Q031 added and reviewed; owner content approved |
-| 4 | Cross-record and board verification | All 32 audited; final approval received; Live Review pending |
+| 4 | Cross-record and board verification | All 32 audited; final approval and owner Live Review complete |
 
 At intake, active: 8 Material Plane, 5 Shadowfell, 2 Shared, 1 unassigned. Completed: 5 Material Plane, 3 Shadowfell, 7 unassigned/not applicable. After Pass 3: Active 7 Material Plane, 4 Shadowfell, 3 Shared, 2 unassigned; Completed 5 Material Plane, 3 Shadowfell, 8 unassigned/not applicable. Active priorities: three priority-1, three priority-2, seven priority-4 and three priority-5. Active main quest selection: Q013 by ascending priority then quest number. The Quest Board is a separate dashboard, not a narrative record.
 
@@ -166,7 +166,7 @@ All 17 approved SOD reclassifications follow. Historical Pass 2/3 dispositions a
 
 **Current distribution:** Crafting 1, Delivery 1, Diplomacy 2, Errand/Shopping 1, Fetch 5, Infiltration 0, Investigation 5, Lore 0, Neutralization 5, Rescue 4, Restoration 3, Survival 2, Other 2, Setup 1. Other remains only Q007 Secure and Free the Core (unusual staged trial) and Q028 Save Astofen (underspecified threat). Q013 remains Main Quest. 16 Active / 16 Completed.
 
-See [[Stage 6 - Mission Type Standard Review]], [[Stage 6 - Mission Type Standard Import Manifest]]. Final cross-record and dashboard QA completed in Pass 4; owner-side Live Review remains pending.
+See [[Stage 6 - Mission Type Standard Review]], [[Stage 6 - Mission Type Standard Import Manifest]]. Final cross-record and dashboard QA completed in Pass 4; owner-side Live Review subsequently approved.
 
 
 ## Pass 4 — final QA and approved closeout
@@ -180,4 +180,7 @@ Owner approved all nine decisions December 20, 2026. The universal Mission Type 
 - Shared regular template now emits current priority labels, editable aliases and empty Party field/display only for Sands of Desolation. Other four regular campaign quests updated only for priority labels, giver presentation and empty alias field/control. No other campaign substantive review. Documentation updated. Mock template rendering validates both branch conditions and calendar presence/absence; actual Obsidian rendering remains owner-side Live Review.
 - Historical S90/legacy S94 baseline fixed; no S91 events imported. Stage 7 will review mysteries separately; integration after Stage 8 and before Stage 9.
 
-See [[Stage 6 - Pass 4 Review]], [[Stage 6 - Pass 4 Import Manifest]]. All substantive Stage 6 decisions are approved; final local Live Review and Git checkpoint remain.
+See [[Stage 6 - Pass 4 Review]], [[Stage 6 - Pass 4 Import Manifest]]. All substantive Stage 6 decisions and all seven final Live Review checks approved. Stage 6 closed; Stage 7 next.
+
+
+**Final owner checkpoint (December 20, 2026):** All seven Live Review items approved, including board/homepage, infoboxes, shared template and conditional Party, other campaign infoboxes, documentation, S90 scope and deferred integration, local import and Git checkpoint. No further changes requested.

@@ -8,12 +8,12 @@ tags: []
 ---
 # Grand Campaign Review — Progress Report
 
-**Checkpoint:** December 20, 2026 · Stage 6 Pass 4 final approval received; closeout Live Review pending  
+**Checkpoint:** December 20, 2026 · Stage 6 complete; all four passes and final Live Review approved  
 **Historical review cutoff:** Session 90 (legacy Session 94), December 11, 2026  
 **Live campaign checkpoint:** Session 91 — *Lich, Please*, December 18, 2026
 
 > [!info] Progress
-> **6 of 10 stages substantively approved (60% by stage count); 5 fully closed.** Stage 6 Pass 4 final approval and static QA complete (32/32 quests); closeout Live Review and local Git checkpoint pending. The 90-session, 27-batch historical reconstruction was completed before this separate Grand Review.
+> **6 of 10 stages completed (60% by stage count).** Stage 6 passed final Live Review and the owner confirmed local import and Git checkpoint. All 32 quest records reviewed; Stage 7 is next. The 90-session, 27-batch historical reconstruction was completed before this separate Grand Review.
 >
 > Production remains the active live vault. SOD-Migration is the historical review workspace until graduation.
 
@@ -26,7 +26,7 @@ tags: []
 | 3 | Character Review | Complete |
 | 4 | Worldbuilding Review | Complete |
 | 5 | Items, Equipment & Mechanics | Complete |
-| 6 | Grand Quest Review | Final approval received — closeout Live Review pending |
+| 6 | Grand Quest Review | Complete |
 | 7 | Grand Mystery Review | Upcoming |
 | 8 | Supplemental & Deferred Evidence | Upcoming |
 | 9 | Technical Vault Audit | Upcoming |
@@ -37,14 +37,14 @@ Stage 4's final Live Review was approved, including the removal of the empty Dus
 ## Estimated remaining effort
 
 > [!info] Workload outlook
-> **60% substantively approved by stage count, 50% fully closed pending Stage 6 Live Review.** No revised measured workload percentage is available. Stages 3–5 were among the most intensive reviews; their approved findings reduce the research needed for later stages.
+> **60% complete by stage count.** No revised measured workload percentage is available. Stages 3–5 were among the most intensive reviews; their approved findings reduce the research needed for later stages.
 
 | Stage | Relative effort | Passes |
 | --- | --- | --- |
 | 3 — Character Review | Very High | 9 completed |
 | 4 — Worldbuilding Review | Very High | 7 completed |
 | 5 — Mechanics | High | 6 completed (including closeout) |
-| 6 — Quests | Moderate | 4 completed substantively; closeout Live Review pending |
+| 6 — Quests | Moderate | 4 completed; closeout Live Review approved |
 | 7 — Mysteries | High | 4–6 estimated |
 | 8 — Supplemental Evidence | Moderate | 2–3 estimated |
 | 9 — Technical Audit | Moderate | 3–5 estimated |
@@ -53,7 +53,7 @@ Stage 4's final Live Review was approved, including the removal of the empty Dus
 **Stage 7 is expected to be the remaining major substantive hurdle.**
 
 - **Stage 5:** Completed, 111/111 mechanical records reviewed. Earlier character and worldbuilding findings supported review.
-- **Stage 6:** 32/32 actual Quest records reviewed (31 at intake, one approved addition), excluding the Quest Board dashboard. Final query, link and metadata QA complete; closeout Live Review pending.
+- **Stage 6:** 32/32 actual Quest records reviewed (31 at intake, one approved addition), excluding the Quest Board dashboard. Final query, link and metadata QA complete; closeout Live Review and local Git checkpoint approved.
 - **Stage 7:** 80 actual Mystery records, excluding the reference sheet. This may be the last particularly intensive content review; character, history, cosmology and theory registers offer a strong foundation.
 - **Stage 8:** Focused reconciliation of remaining questions and outstanding clarifications after the preceding reviews.
 - **Stage 9:** Technical checks may be extensive, but many can be automated; Mason's effort should primarily involve significant decisions and live Obsidian verification.
@@ -103,7 +103,7 @@ Review completed, failed, abandoned, forgotten, superseded and ongoing quests; v
 | 1 | Inventory & review standards | 31 inventoried; owner Live Review complete |
 | 2 | Completed and historical quest outcomes | 15 reviewed; owner Live Review approved |
 | 3 | Active quests and outstanding commitments | 16 active reviewed; 1 completed quest added; owner content approved |
-| 4 | Cross-record consistency and dashboard QA | All 32 verified; final approval and static QA complete; closeout Live Review pending |
+| 4 | Cross-record consistency and dashboard QA | All 32 verified; final approval, static QA and Live Review complete |
 
 See [[Quest Continuity Register]], [[Stage 6 - Pass 1 Review]], [[Stage 6 - Pass 2 Review]], [[Stage 6 - Pass 3 Review]], [[Stage 6 - Mission Type Standard Review]] and [[Stage 6 - Pass 4 Review]]. Stage 6 covers historical state through S90; new live gameplay remains in Production until integration.
 
