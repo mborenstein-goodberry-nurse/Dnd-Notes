@@ -338,7 +338,14 @@ His S66 recollections include betrayal by family and trusted people, his mother'
 
 ### Unique Abilities
 
+**Build (OOC):** Level 17 Aarakocra Echo Knight Fighter; level 16 at the S57 split, level 17 confirmed by the S78 opening recap (exact award timing unverified).
+- Sand Soldier is an ability, not a separate NPC. Full statistics, action economy and resource limits are not established.
+- Mold Earth and Mordenkainen's Private Sanctum (S72), and Wall of Force (S78), are demonstrated spells; their source is unknown and they do not establish another class.
+- Quicky Licky's Haste until end of day and the four-person thought link (S78) were temporary, not enduring build mechanics. Lacks darkvision in the S67 scene.
+
 ### Inventory
+
+- [[Campaigns/Sands of Desolation/Other/Beaconer Plant|Beaconer Plant]] — provisional custodian only (S65 player guess); do not assume confirmed possession.
 
 > [!note]- Historical character metadata (OOC)
 > Earlier alignment field: **Lawful Good**. Unverified legacy classification, not a current confirmed alignment.

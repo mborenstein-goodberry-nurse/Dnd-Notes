@@ -342,11 +342,16 @@ if (mysteries.length) {
 
 ### Unique Abilities
 
+**Build (OOC):** Level 17 Cloud Goliath Evocation Wizard (S88); level 16 at S57. [[Lucky]] feat granted on return in S86. Cloud Goliath is the established ancestry, not a Giant class.
+- S88 pastry: one free Slow with random targets; no permanent addition to spell repertoire established.
+- S90 Undercommon incantation learned for the specific passage, not general language proficiency.
+- Prior ability score reductions remain historical; exact values, duration and recovery unverified.
+
 ### Inventory
 
-- [[Ring of Screech]]; **3rd-level [[Spell Scroll]] of [[Fireball]]**; [[Trembling Tome]] (Session 60).
+- [[Campaigns/Sands of Desolation/Other/Ring of Screech|Ring of Screech]]; **3rd-level [[Spell Scroll]] of [[Fireball]]**; [[Campaigns/Sands of Desolation/Other/Trembling Tome|Trembling Tome]] (Session 60).
 
-- [[Green-Glowing Longsword]] (Session 61); [[Cursed Skull]] retrieved, final custody unconfirmed in Session 62.
+- [[Campaigns/Sands of Desolation/Other/Green-Glowing Longsword|Green-Glowing Longsword]] (Session 61); [[Campaigns/Sands of Desolation/Other/Cursed Skull|Cursed Skull]] retrieved, final custody unconfirmed in Session 62.
 
 > [!note]- Historical character metadata (OOC)
 > Earlier alignment field: **Chaotic Neutral**. Unverified legacy classification, not a current confirmed alignment.

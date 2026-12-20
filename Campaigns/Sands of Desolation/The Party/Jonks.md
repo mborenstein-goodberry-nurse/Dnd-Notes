@@ -397,7 +397,13 @@ S16 introduces himself while fleeing a wealthy dangerous necromancer; escaped en
 
 ### Unique Abilities
 
+**Build (OOC):** Level 17 Kobold Necromancy Wizard, confirmed in S78 recap. Raven-like presentation and earlier fox-like changes are transformational history; no new mechanical race, permanent stat change or shapechanging feature is inferred. JJ and JK are companion continuity (Pass 5); do not derive a new statblock from the visual changes.
+- [[Campaigns/Sands of Desolation/Other/Necrotic Focusing Stone|Necrotic Focusing Stone]] probably the ruby stolen S49; current damage/DC effects uncertain. Genuine deck draws are historical evidence, not a complete list of resolved mechanics.
+
 ### Inventory
+
+- [[Campaigns/Sands of Desolation/Other/Necrotic Focusing Stone|Necrotic Focusing Stone]] — likely stolen ruby; exact damage/DC unknown.
+- [[Campaigns/Sands of Desolation/Other/Jonks's Efreeti Bottle|Jonks's Efreeti Bottle]] expended S50; [[Campaigns/Sands of Desolation/Other/Necroegg|Necroegg]] retrieved by Ozzy S75; subsequent custody uncertain. Deck and coin effects remain unresolved.
 
 > [!note]- Additional character art
 > **Character sketch**

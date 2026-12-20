@@ -378,6 +378,8 @@ Returns from Shadows Over Mourn after prior warfare and the Fey cave experience;
 
 ### Unique Abilities
 
+**Build (OOC):** Level 17 Elf; working Champion Fighter 16 / War Domain Cleric 1 (one cleric level confirmed by Dalton; exact fighter level derived from total). Advanced with Material Plane group S88. [[Chef]] feat established. Boofie's mental link, enlargement and arrow-linked teleportation accompaniment are observed; party telepathy source is not established at S90. Air elemental myrmidon summoning permanently relinquished S81. Suspected Elixir of Undeath exposure remains an unresolved possibility, not a new trait.
+
 ### Inventory
 
 - [[Campaigns/Sands of Desolation/Other/Veldrin's Blink Bow|Veldrin's Blink Bow]] — arrow-linked teleportation and Boofie’s accompaniment demonstrated through S90; complete mechanics queued for Production evidence reconciliation.
@@ -386,9 +388,9 @@ Returns from Shadows Over Mourn after prior warfare and the Fey cave experience;
 
 **Subclass and deity:** Dalton confirms one level of War Domain Cleric (his wording: “Warpriest cleric”), corroborating War Priest in A33 and A34. He names the goddess “Aerdrie Faynea”; conventional spelling Aerdrie Faenya used here, campaign-specific spelling not separately verified. At level 17, the approved working distribution is Champion Fighter 16 / War Domain Cleric 1, derived from the confirmed one Cleric level and total level; no further multiclass evidence. *Source: [[2026-12-11 Batch 21 Dalton Supplemental Clarifications]].* **Inventory additions:** Jimminey’s discarded head and banjo (S70).
 
-**Inventory / ability change (S81):** [[Unidentified Magical Tricorn Hat]] retained; ability to summon the air elemental myrmidon permanently relinquished. Exact name and hat properties unknown.
+**Inventory / ability change (S81):** [[Campaigns/Sands of Desolation/Other/Unidentified Magical Tricorn Hat|Unidentified Magical Tricorn Hat]] retained; ability to summon the air elemental myrmidon permanently relinquished. Exact name and hat properties unknown.
 
-**S89–90 abilities / inventory:** [[Chef]] feat confirmed; separate mental link with Boofie. [[Belt of Giant Strength|Belt of Stone Giant Strength]] recovered by the party; Veldrin is only a suspected recipient, not confirmed inventory. No Telepathic feat assigned.
+**S89–90 abilities / inventory:** [[Chef]] feat confirmed; separate mental link with Boofie. [[Belt of Giant Strength|Belt of Stone Giant Strength]] recovered by the party; Veldrin is only a suspected recipient, not confirmed inventory. No Telepathic feat assigned at this checkpoint. Newer player confirmation of bow mechanics, party telepathy and belt custody is reserved for Production integration.
 
 > [!note]- Historical character metadata (OOC)
 > Earlier alignment field: **Lawful Good**. Unverified legacy classification, not a current confirmed alignment.

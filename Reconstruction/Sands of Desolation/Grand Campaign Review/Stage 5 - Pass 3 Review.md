@@ -60,9 +60,14 @@ Pass 4 — active character builds and character reference sheets (13 active PCs
 
 The owner initially approved a distinction between established, presumed and unresolved attunement; the first follow-up used a second Boolean qualifier. The owner clarified that only **one Boolean** should be used, with ordinary note text for uncertainty, a dynamic attunement label and an inline toggle. That clarification supersedes the first follow-up's metadata design. All 55 Item records and the campaign Item creation template now use only `attunement: true/false`, with visible provenance text for the 39 presumptions and two unresolved cases. Four required, 51 off (10 established non-required, 39 presumed, two unresolved placeholders). No item mechanics or historical evidence have otherwise changed. See [[Stage 5 - Pass 3 Attunement Follow-Up]] and [[Stage 5 - Pass 3 Attunement Follow-Up Manifest]].
 
-Pass 3 substantive Live Review approved; only the revised follow-up local rendering/import/Git checkpoint remains. Local vault state owner-reported, not directly accessed.
+Pass 3 substantive Live Review approved; the final follow-up local import/Git checkpoint was subsequently owner-confirmed complete. Local vault state owner-reported, not directly accessed.
 
 
 ## Final attunement live-label verification
 
-Owner tested the Meta Bind-only label on two items, confirmed it updates correctly when toggled in both cases, and requested it universally. Replace the earlier Dataview display with the reactive Meta Bind math view, retaining the single Boolean and all prose qualifications. No item property or evidence changed. The final overlay covers 55 items and the campaign Item template; earlier follow-up overlay versions are superseded. Local full import/Git checkpoint pending.
+Owner tested the Meta Bind-only label on two items, confirmed it updates correctly when toggled in both cases, and requested it universally. Replace the earlier Dataview display with the reactive Meta Bind math view, retaining the single Boolean and all prose qualifications. No item property or evidence changed. The final overlay covers 55 items and the campaign Item template; earlier follow-up overlay versions are superseded. Local full import/Git checkpoint owner-confirmed complete.
+
+
+## Pass 3 final owner checkpoint
+
+Owner confirmed the final reactive-attunement overlay was imported and the local Git changes committed before starting Pass 4 (December 19, 2026). Pass 3 complete; owner-reported local state, not directly inspected.

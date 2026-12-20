@@ -430,13 +430,15 @@ The separate, undated Wastes expedition with Damien after S28 and before S37 exp
 
 ### Unique Abilities
 
+**Build (OOC):** Level 17 Fairy Fighter; S78 recap confirms level. The undated Dalton attack reference (see source and artwork below) supports Fighter — Rune Knight (Giant's Might, Fire Rune), Rogue — Swashbuckler (Fancy Footwork, Sneak Attack), Barbarian (Rage, Reckless Attack; subclass unknown), and Warlock — The Genie (Genie's Wrath). These are feature-based components; exact level split and feat selection/progression remain unverified. Attack sheet also lists Sharpshooter and Great Weapon Master, Action Surge (one per short rest), thrown Sneak Attack (3d6), Fire Rune (2d6 fire), Trip Attack (1d6, DC 18 STR save or prone for large or smaller), Genie's Wrath (5 fire once per turn), and Hex (concentration, 1d6 necrotic); treat these as undated source entries, not universal or present weapon values. Combined attack calculations are not intrinsic properties of Thorn's Wick; do not apply Waffles's custom stacking rule to Thornwick. Impaired flight and S43 ability-score swap remain qualified; temporary S78 Haste and thought link are not permanent.
+
 - **Inability to Undress:** A lasting magical effect from a Wish accidentally granted by Weary’s Wild Magic surge. Clothing reappears, repairs or reasserts itself if he tries to remove or destroy it. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 11|Wastes expedition]].
 
 ### Inventory
 
-- [[Fairy Avenger|Thorn's Wick]] (Fairy Avenger), received Session 53; original [[Axe of the Dwarven Lords]] lost Session 47.
+- [[Campaigns/Sands of Desolation/Other/Fairy Avenger|Thorn's Wick]] (Fairy Avenger), received Session 53; original [[Campaigns/Sands of Desolation/Other/Axe of the Dwarven Lords|Axe of the Dwarven Lords]] lost Session 47.
 
-- [[Spiked Chain]] (S67); three [[Light Bomb|Light Bombs]] originally assigned to Thornwick and three to Damien. Four total expended across two spires; **two remain in party custody**, exact current custodian unconfirmed.
+- [[Campaigns/Sands of Desolation/Other/Spiked Chain|Spiked Chain]] (S67); three [[Campaigns/Sands of Desolation/Other/Light Bomb|Light Bombs]] originally assigned to Thornwick and three to Damien. Four total expended across two spires; **two remain in party custody**, exact current custodian unconfirmed.
 
 > [!note]- Additional character art
 > **Thornwick on his axe**
@@ -450,7 +452,7 @@ The separate, undated Wastes expedition with Damien after S28 and before S37 exp
 > ![[z_Assets/Sands of Desolation/Thornwick - Attack Sheet - Dalton.png|360]]
 > See [[2026-12-11 Batch 21 Dalton Supplemental Clarifications]] for a transcription summary and build evidence. Do not assign exact multiclass levels or backdate the listed features from this sheet alone.
 
-**Original axe update (S83–84, other party):** [[Axe of the Dwarven Lords]] recovered by Grayson, handed to Weary for eventual return, loaned to Wasabi and subsequently transformed. Grayson has custody; Thornwick’s knowledge of these developments is unestablished. Thorn’s Wick remains his distinct replacement weapon.
+**Original axe update (S83–84, other party):** [[Campaigns/Sands of Desolation/Other/Axe of the Dwarven Lords|Axe of the Dwarven Lords]] recovered by Grayson, handed to Weary for eventual return, loaned to Wasabi and subsequently transformed. Grayson has custody; Thornwick’s knowledge of these developments is unestablished. Thorn’s Wick remains his distinct replacement weapon.
 
 > [!warning]- Stage 2 — restricted supplemental evidence
 > Dalton’s feature/attack reference and historical clarifications support Fighter (Rune Knight), Rogue (Swashbuckler), Barbarian (subclass unknown), and Warlock (The Genie) components. Exact level split, complete current build and the weapon’s intrinsic properties cannot be established from the feature sheet alone. Preserve confirmed Fighter metadata; do not assign unsupported numerical levels or extra class/subclass values.
@@ -461,4 +463,4 @@ The separate, undated Wastes expedition with Damien after S28 and before S37 exp
 > [!warning]- Private historical knowledge
 > S6 Fox token evokes sorrow; its relation to Thornwick’s past remains unresolved. Arthur privately confides his disguise; no disclosure to the wider party established. S11–13 dark visitor taunts him, he accepts an unclear game, privately senses a presence associated with his skull mask and Grayson’s coin. Possible knowledge of the Fox’s name is not confirmed party-wide. No proof of identical tokens, a single curse, or that the Fox was responsible for the Wastes false-son encounter.
 
-**Last established inventory and conditions:** family signet ring (historical recovery), [[Campaigns/Sands of Desolation/Other/Thornwick's Pact Ring|pact ring]] worn at neck (interior lounge observed S67), Belt of Giant Strength protected by an earlier Wish, Full Soul Gem with **50 souls** stored in Bag of Holding S65, Spiked Chain and Thorn's Wick. The original legendary Axe of the Dwarven Lords was displaced, recovered by Grayson and transformed; not returned. Thorn's Wick hovers, but shared mechanics of the axes or replacement rarity are unconfirmed. Skull curse, clothing Wish and impaired flight remain; S43 Int/Wis swap duration unknown. Temporary S78 Haste / four-person thought link are not lasting abilities.
+**Last established inventory and conditions:** family signet ring (historical recovery), [[Campaigns/Sands of Desolation/Other/Thornwick's Pact Ring|pact ring]] worn at neck (interior lounge observed S67), Belt of Giant Strength protected by an earlier Wish (S89 Stone belt recipient not established at historical cutoff), Full Soul Gem with **50 souls** stored in Bag of Holding S65, Spiked Chain and Thorn's Wick. The original legendary Axe of the Dwarven Lords was displaced, recovered by Grayson and transformed; not returned. Thorn's Wick hovers, but shared mechanics of the axes or replacement rarity are unconfirmed. Skull curse, clothing Wish and impaired flight remain; S43 Int/Wis swap duration unknown. Temporary S78 Haste / four-person thought link are not lasting abilities.

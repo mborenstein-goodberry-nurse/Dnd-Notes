@@ -1,7 +1,7 @@
 # Stage 5 — Pass 3 Attunement Follow-Up (Revised)
 
 **Owner clarification:** December 19, 2026 — following the approved Pass 3 Live Review and initial attunement follow-up. One Boolean only, uncertainty in ordinary note text, label and inline toggle from the same variable.
-**Status:** final live-label revision; owner tested the Meta Bind-only label successfully in two items and approved applying it everywhere. Full overlay import/Git checkpoint pending.
+**Status:** final live-label revision; owner tested the Meta Bind-only label successfully in two items and approved applying it everywhere. Full overlay import/Git checkpoint owner-confirmed complete before Pass 4.
 **Scope:** 55 campaign Items plus existing campaign Item creation template and review documentation. Historical cutoff S90 / legacy S94.
 
 ## Implementation
@@ -28,7 +28,7 @@ The 39 other unconfirmed values carry a short ordinary italic text statement tha
 2. Open four sample notes: Molten Bronze Skin (Required/on), Bag of Beans (Not required/off), Broken-Heart Locket (Not required/off, with presumption text), Axe of the Dwarven Lords (off, explicitly unresolved placeholder). Inspect Properties and confirm only one attunement field.
 3. In a temporary new Item note, check that attunement starts false; toggle to true and back, confirm the label and stored value follow, then remove the test note. Confirm other item fields are unaffected. Verify local import and Git checkpoint before Pass 4.
 
-Static file, Boolean, scope and link integrity verified. Owner confirmed real-time toggle/label behavior in two tested item notes and approved this same line for all 55 items and the template. Full local import and Git checkpoint remain to be confirmed. The review retains 111 IDs / 56 reviewed / 55 queued. No original item mechanics, story, or wider vault assets changed.
+Static file, Boolean, scope and link integrity verified. Owner confirmed real-time toggle/label behavior in two tested item notes and approved this same line for all 55 items and the template. Full local import and Git checkpoint owner-confirmed complete. The review retains 111 IDs / 56 reviewed / 55 queued. No original item mechanics, story, or wider vault assets changed.
 
 
 ## Final owner-confirmed reactive label
@@ -38,3 +38,8 @@ The owner tested the following replacement in two item notes and confirmed both 
 `INPUT[toggle:attunement]` `VIEW[{attunement} ? "Required" : "Not required"][math]`
 
 The Meta Bind toggle and view both bind to the only attunement metadata property. No state, plain-text evidence qualification, item body, or unrelated metadata has been modified by this last refinement. Notes where the owner already tested this exact line need no additional change beyond the final import/checkpoint.
+
+
+## Pass 3 final owner checkpoint
+
+Owner confirmed the final reactive-attunement overlay was imported and the local Git changes committed before starting Pass 4 (December 19, 2026). Pass 3 complete; owner-reported local state, not directly inspected.

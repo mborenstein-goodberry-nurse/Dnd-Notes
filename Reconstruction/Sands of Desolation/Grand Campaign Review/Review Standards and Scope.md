@@ -168,3 +168,12 @@ Supersedes the preceding Dataview label implementation; use the exact locally te
 `INPUT[toggle:attunement]` `VIEW[{attunement} ? "Required" : "Not required"][math]`
 
 The owner confirmed instant updates in two item notes and approved applying it throughout all 55 campaign items and the template. One Boolean field only; the same ordinary prose qualifiers distinguish uncertain/presumed attunement. No Dataview refresh dependence for this setting; no other changes.
+
+
+## Pass 3 final owner checkpoint
+
+Owner confirmed the final reactive-attunement overlay was imported and the local Git changes committed before starting Pass 4 (December 19, 2026). Pass 3 complete; owner-reported local state, not directly inspected.
+
+## Stage 5 Pass 4 — active character mechanical documentation
+
+Keep the established PC infobox and metadata; organize mechanical evidence under Additional Details / Unique Abilities / Inventory with a separately dated personal cheat sheet where one already exists. Do not infer a whole multiclass build from a spell or a temporary effect, or count summons as characters without independent evidence. Campaign-specific items use path-qualified links; shared rules remain shared. Sheet discrepancies are flagged rather than edited on Roll20. Date later supplemental sheet stats, spell lists and alignment attribution; never treat them as current historical freeze resources. Preserve live Production changes for the dedicated integration. No proactive surge decoding.

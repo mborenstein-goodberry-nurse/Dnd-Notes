@@ -309,3 +309,15 @@ Passed all five review passes (48 approved decisions, including 6 final consiste
 ## Stage 5 — Final attunement reactive label
 
 Owner tested the single-Boolean Meta Bind-only label on two item notes and confirmed both respond immediately to toggling; requested universal application. All 55 campaign Item notes and the existing campaign Item template now use the exact tested input + math view syntax. No metadata value or ordinary evidence text changed in this refinement. Earlier follow-up versions superseded; [[Stage 5 - Pass 3 Attunement Follow-Up]] and [[Stage 5 - Pass 3 Attunement Follow-Up Manifest]] updated. Full local import/Git checkpoint remains; then Pass 4.
+
+
+## Pass 3 final owner checkpoint
+
+Owner confirmed the final reactive-attunement overlay was imported and the local Git changes committed before starting Pass 4 (December 19, 2026). Pass 3 complete; owner-reported local state, not directly inspected.
+
+## Stage 5 — Pass 4 active character builds and personal reference sheets
+
+- Owner approved all 16 Pass 4 decisions (including refined reference approach after uploading all three Production references). Implemented 13 active PC notes and 3 personal references. 72/111 reviewed, 39 queued. Pass 4 Live Review pending.
+- Preserve current level 17 checkpoints, unresolved or working class components, unique abilities and qualified campaign inventory. Waffles owner-confirmed custom mechanics retained; Diane and Weary references expanded from current Production structure and dated sheet evidence; no Roll20 edits.
+- Production Waffles reference matches Migration; Diane and Weary prep lists retained with date but actual remaining resources preserved in Production for future integration. Weary S91-only updates and Veldrin's later player answers explicitly deferred; no proactive surge outcome lookup. No branch merge, journal, quest/mystery, shared rules, item, companion, or vehicle modifications.
+- See [[Stage 5 - Pass 4 Review]], [[Stage 5 - Pass 4 Import Manifest]], [[Mechanical Continuity Register]] and [[Review Standards and Scope]]. Next Pass 5: historical/other roster PC profiles, Shared Body, vehicle and selected companions.

@@ -361,9 +361,11 @@ if (mysteries.length) {
 
 ### Unique Abilities
 
+**Build (OOC):** Level 17 Crown Paladin 13 / Hexblade Warlock 4 (owner-confirmed), playable Type 1 Malison (homebrew Yuan-ti). See [[Waffles - Character Reference]] for feature actions, spells and equipment. Armor of Shadows / Thirsting Blade; custom pact-weapon three attacks, separate regular/pact spell pools; Con (Resilient), Wis and Cha saving throw proficiency. Aura of Courage confirmed; Snake Bite uses Dex. Shadow Sword's ranged bolt is not a melee hit for Divine Smite. No greater steed summoned; the vampiric slug is gone. S78 Haste and thought link temporary.
+
 ### Inventory
 
-- [[Shadow Sword]] and at least **one [[Shadow Dagger]]** (Session 67; player confirmed).
+- [[Campaigns/Sands of Desolation/Other/Shadow Sword|Shadow Sword]] and at least **one [[Campaigns/Sands of Desolation/Other/Shadow Dagger|Shadow Dagger]]** (Session 67; player confirmed).
 - [[Cloak of Displacement]] — Thornwick removes a strip; no loss of magical function established.
 
 **Artwork:** Dalton’s `Waffles Fight.jpg` depicts a Shadows Over Mourn encounter, probably against Chitines. The winged serpents depict Waffles’s Spirit Guardians. Asset is embedded in this profile; local rendering remains unverified.

@@ -379,15 +379,17 @@ Grayson has a special curse that **reverses the rolled face on a die for 24 hour
 
 ### Unique Abilities
 
+**Mechanical build and physiology (OOC):** Human, level 17 at S88. Current Warlock component supported by S87; see the build provenance below. The personal life-force orb is distinct from the party's Rejuvenation Engine; by his account it sustains life and much cognition. Four S83 reassemblies at 1 HP, S89 collapse in antimagic with reassembly outside it, necrotic immunity and radiant vulnerability are documented, not universal invincibility. Eight years of orb integrity were spent on the S84 door, not a proven lifespan cost. Devil's Sight and removable skull are established; exact recovery limits and class distribution remain unknown.
+
 ### Inventory
 
 **Current build (OOC):** Human Warlock was his historical build. Owner confirms his race remains human; the Material Plane party advanced to level 17 in S88. S87 Part 3 TXT 567, 579–583 explicitly discusses his AC as a Warlock, metallic skeleton/light armor proficiency and a Warlock reaction spell; supports a current Warlock component alongside prior Devil’s Sight evidence. Other class levels, subclass and current patron remain unverified; this does not establish an exclusive single-class build. “Magic” may have been a table joke or transcription artifact; it is not a canonical alias. *Source: [[Dying for Pie]]; [[Batch 26 - Reconstruction Record]].*
 
 **Current physiology (S83–85):** personal life-force orb distinct from the assembled orb stolen by Skeletor; reassembly via revealed surges, necrotic immunity, radiant vulnerability, Devil’s Sight, removable skull containing Bag of Holding. Restoration of orb integrity and exact class mechanics remain unknown.
 
-**Custody:** [[Axe of the Dwarven Lords]] (transformed; attunement unsuccessful), unidentified old Undercommon scroll (banshee reference; up to ten targets), vial of boiling blood from Xerac’s shrine. No death crystal fragments acquired. *Source: A45–49 and approved Sessions 83–85; [[Batch 25 - Reconstruction Record]].*
+**Custody:** [[Campaigns/Sands of Desolation/Other/Axe of the Dwarven Lords|Axe of the Dwarven Lords]] (transformed; attunement unsuccessful), unidentified old Undercommon scroll (banshee reference; up to ten targets), vial of boiling blood from Xerac’s shrine. No death crystal fragments acquired. *Source: A45–49 and approved Sessions 83–85; [[Batch 25 - Reconstruction Record]].*
 
-**S89–90 inventory and physiology:** Antimagic expelled contents of his Bag of Holding and glove, including a corpse, [[Counterfeit Deck of Many Things]], two Potions of Hill Giant Strength, a Potion of Growth, Rod of the Pact Keeper and firearm; no permanent loss established. His [[Campaigns/Sands of Desolation/Other/Grayson's Infused Flintlock|infused flintlock]] gained **3 charges**, each for **1d10 additional necrotic damage** (Zach clarification; recharge/duration unknown). Two pieces of alloy are likely but not confirmed in his custody.
+**S89–90 inventory and physiology:** Antimagic expelled contents of his Bag of Holding and glove, including a corpse, [[Campaigns/Sands of Desolation/Other/Counterfeit Deck of Many Things|Counterfeit Deck of Many Things]], two Potions of Hill Giant Strength, a Potion of Growth, Rod of the Pact Keeper and firearm; no permanent loss established. His [[Campaigns/Sands of Desolation/Other/Grayson's Infused Flintlock|infused flintlock]] gained **3 charges**, each for **1d10 additional necrotic damage** (Zach clarification; recharge/duration unknown). Two pieces of alloy are likely but not confirmed in his custody.
 
 > [!warning]- Stage 2 — restricted supplemental evidence
 > Stage 2 reconciliation favors Zach’s contemporaneous record that Potion Mix #5 was consumed in S20 over Wiley’s tentative later conflicting recollection. Effects, exact modifiers and duration are not verified.

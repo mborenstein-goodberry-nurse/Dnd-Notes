@@ -519,20 +519,28 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 > **Diane and Weary**
 > ![[z_Assets/Sands of Desolation/Diane and Weary.jpg|360]]
 
+### Unique Abilities
+
+**Build (OOC):** Life Cleric 15 / Circle of Stars Druid 2, total level 17 (S88; owner-confirmed in Stage 3 Pass 8); original Cleric 7 / Druid 2, level 9. The [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-19 Diane - Character Sheet.pdf|December 19 character sheet]] identifies Variant Human and lists stable class features and feats. See [[Diane - Character Reference]] for detailed actions, feature limits and the dated sheet snapshot, including the unresolved Constitution-save discrepancy.
+- Life healing rulings: [[Campaigns/Sands of Desolation/Other/Blessed Healer - Active Spell Healing|Blessed Healer - Active Spell Healing]]; [[Campaigns/Sands of Desolation/Other/Guidance - Two Uses|Guidance - Two Uses]]. Starry Form Dragon protects concentration but not all Constitution saving throws; also has Archer and Chalice forms.
+- S45 immunity to being frightened by dragons is established; do not generalize to all fear. Separate historical item spell uses and live resources from permanent build.
+
 ### Inventory
 
+- [[Campaigns/Sands of Desolation/Other/Omnomicon|Omnomicon]] — shared access shown; specific current custody not established. Amulet of the Devout +2 and Sentinel Shield listed on the Dec 19 sheet (dated supplemental equipment; see personal reference).
+
 - [[Campaigns/Sands of Desolation/Other/Diane's Robe of Useful Items|Diane's Robe of Useful Items]] (confirmed S59); ten additional patches remain attached: two rowboats, silver coffer, iron door, two bags of 100 gp, random spell scroll, window, pit, portable ram. Gem patch spent; three diamonds and one other gem remain.
-- [[Abjuration Revival Diamond]] and [[Molten Bronze Skin]] (breastplate tentative).
+- [[Campaigns/Sands of Desolation/Other/Abjuration Revival Diamond|Abjuration Revival Diamond]] and [[Campaigns/Sands of Desolation/Other/Molten Bronze Skin|Molten Bronze Skin]] (breastplate tentative).
 - [[Campaigns/Sands of Desolation/Other/Luminous War Pick|Luminous War Pick]] — historical identification S59; mechanics documented on the Dec 19 sheet.
-- **One pint** of [[Beholder Piss]] and [[Zorth's Unidentified Blue Potion]].
+- **One pint** of [[Campaigns/Sands of Desolation/Other/Beholder Piss|Beholder Piss]] and [[Campaigns/Sands of Desolation/Other/Zorth's Unidentified Blue Potion|Zorth's Unidentified Blue Potion]].
 
 - Scroll of [[True Resurrection]] — consumed restoring [[Weary]] in Session 62; no longer available.
 
-**New custody (S70):** [[Broken-Heart Locket]] and [[Isabel’s Family Tree]]; neither item’s full significance is yet established.
+**New custody (S70):** [[Campaigns/Sands of Desolation/Other/Broken-Heart Locket|Broken-Heart Locket]] and [[Campaigns/Sands of Desolation/Other/Isabel’s Family Tree|Isabel’s Family Tree]]; neither item’s full significance is yet established.
 
 **Session 79 inventory update:** 30 iron spikes (**3 gp**), arcane portable ram (**10 gp**), two flasks of holy water, shovel, sledgehammer and cheese wheel; two sets of horse armor acquired by barter, velvet cloak and silver dagger surrendered. Cart spikes installed. Weary retrieves one **100 gp** patch from a Robe of Useful Items; ownership of the robe used in this scene is not independently established here, so no specific patch count is decremented. Owner confirms separate robes, each with its own inventory (Dec 19): [[Campaigns/Sands of Desolation/Other/Diane's Robe of Useful Items|Diane's Robe of Useful Items]] and [[Campaigns/Sands of Desolation/Other/Weary's Robe of Useful Items|Weary's Robe of Useful Items]]. Horse companion progression approved; exact level pending.
 
-**S84–85 inventory:** Aura of Vitality scroll consumed. Acquires scrolls of [[Inflict Wounds]], [[Harm]], and [[Gentle Repose]]; fourth unidentified scroll given to Grayson. See [[Blessed Healer - Active Spell Healing]] for the campaign ruling.
+**S84–85 inventory:** Aura of Vitality scroll consumed. Acquires scrolls of [[Inflict Wounds]], [[Harm]], and [[Gentle Repose]]; fourth unidentified scroll given to Grayson. See [[Campaigns/Sands of Desolation/Other/Blessed Healer - Active Spell Healing|Blessed Healer - Active Spell Healing]] for the campaign ruling.
 
 **S89 inventory:** Six healing potions from the Necropolis medical station; exact potency unspecified.
 
@@ -542,4 +550,3 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 > [!warning]- Private supplemental evidence — Diane
 > Emily’s Discord response dated October 5, 2025 records Diane’s **Insight check of 20** regarding Rose’s remarks about sins and helping her friends. Diane believed Rose referred to losing her companions to slavery under Ingrail, but sensed an undertone that made her question whether Rose was digging into something deeper. This is Diane’s private impression, not proof Rose knew her earlier history. The source date is not necessarily the original encounter date.
 
-**Current build (OOC, owner confirmed in Pass 8):** level 17 — Life Cleric 15 / Circle of Stars Druid 2. Historical starting build Cleric 7 / Druid 2; retain the dated progression rather than backdating the current distribution.

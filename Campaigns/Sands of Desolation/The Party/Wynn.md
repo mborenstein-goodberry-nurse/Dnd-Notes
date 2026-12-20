@@ -366,6 +366,8 @@ S52 attributed his banishment to the Fox; S57 lifted restriction allows him to e
 
 ### Unique Abilities
 
+**Build (OOC):** Level 17 Shadar-Kai Divine Soul Sorcerer (S78 recap); starting level 14 inferred, exact award timing uncertain. Green necrotic-looking healing is visual manifestation, not a universal necrotic damage type. Barrier Tattoo is separate from the Fox-head curse/brand; the coins provoke pain but exact rules remain unknown. Godric's Blessing (S55) and Raven Queen-associated blink are evidenced, not a full rules specification. S78 Quicky Licky Haste and limited thought link were temporary.
+
 ### Inventory
 
 > [!warning]- Reconstruction provenance (OOC)

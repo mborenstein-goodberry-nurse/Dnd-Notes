@@ -380,14 +380,18 @@ Alathrax and Phoebe are a confirmed couple; the owner recalls their marriage, re
 
 ### Unique Abilities
 
+**Build (OOC):** Level 17 Water Genasi Way of Mercy Monk (S88); prior Sea Elf label was an archive error, not a transformation. Stunning Strike in S69 demonstrates a DC 18 Constitution save at that encounter; no present save DC inferred. Encounter-specific immunities and divine manifestations do not establish additional classes or permanent traits.
+- S85 temporary animal-conjuration charm: see Inventory; do not assume it remains available.
+- S89 [[Leshy]] permanently lost 26 maximum HP; companion mechanics reviewed separately in Pass 5.
+
 ### Inventory
 
 
-- [[Phoebe's Elemental Bracers]] — unnamed elemental gauntlets incorporated into Bracers of Defense; mechanics incomplete.
-- **Ring of Free Action** and **one pint of refined beholder fluid** (Session 59).
+- [[Campaigns/Sands of Desolation/Other/Phoebe's Elemental Bracers|Phoebe's Elemental Bracers]] — unnamed elemental gauntlets incorporated into Bracers of Defense; mechanics incomplete, including attunement of the modified bracers.
+- [[The Wanderer's Guide to the Multiverse/Treasure/Ring of Free Action|Ring of Free Action]] and **one pint of refined beholder fluid** (Session 59).
 - Soul gems; precise historical quantity not established.
 
-**Temporary blessing (S85):** [[Charm of Animal Conjuring]] — three uses of 3rd-level Conjure Animals as an action, limited to amphibious or sea life. Likely expires at the next long rest; precise duration unconfirmed.
+**Temporary blessing (S85):** [[Campaigns/Sands of Desolation/Other/Charm of Animal Conjuring|Charm of Animal Conjuring]] — three uses of 3rd-level Conjure Animals as an action, limited to amphibious or sea life. Likely expires at the next long rest; precise duration unconfirmed.
 
 **[[Campaigns/Sands of Desolation/Other/Phoebe's Amulet|Amulet (S89)]]:** Still unnamed; deity transferred into the kraken at least temporarily. Do not assume the amulet was destroyed or that its remaining abilities are known.
 
@@ -400,4 +404,3 @@ Alathrax and Phoebe are a confirmed couple; the owner recalls their marriage, re
 > [!warning]- Private divine knowledge (OOC / individual)
 > S85 deity reports skeletal creatures at sea in connection with Alathrax and gives instructions; his actual whereabouts and condition are not independently confirmed. S86 deity's power reportedly wanes away from the ocean. These are Phoebe's private interactions, not party-wide knowledge or universal deity mechanics. Retain the S81 private consultation and the S89 temporary transfer separately.
 
-**Current build (OOC):** level 17 Water Genasi Way of Mercy Monk. Earlier Sea Elf label was an archival error, not an actual transformation; temporary charm and demonstrated immunities do not establish extra classes or unverified permanent traits.

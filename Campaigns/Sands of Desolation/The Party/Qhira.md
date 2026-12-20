@@ -333,8 +333,13 @@ Previously accompanied Diane and Weary on Warrick's ritual adventure and earlier
 
 ## Additional Details
 
+### Unique Abilities
+
+**Build (OOC):** Level 17 Artificer, homebrew Gunblade subclass; level 16 on return in S79, level 17 at S88. Race and full subclass rules unknown. Three tiny wooden soldiers are a demonstrated ability, not three independent NPC notes or established statblocks. Observed Resilient Sphere and Vortex Warp do not imply any additional class or resource limits.
+
+### Inventory
+
 **Inventory (S85):** Stonemasonry book, unread; obtained to research regenerative architecture. No confirmed death crystal fragments.
 
-**S89 inventory:** [[Necrotic Infusion Hammer]] and [[Necrotic Infusion Scroll]]; official names unknown. Proposed weapon module is not confirmed equipment.
+**S89 inventory:** [[Campaigns/Sands of Desolation/Other/Necrotic Infusion Hammer|Necrotic Infusion Hammer]] and [[Campaigns/Sands of Desolation/Other/Necrotic Infusion Scroll|Necrotic Infusion Scroll]]; official names unknown. Scroll has 15-charge capacity and regains 1d12 at dawn; forge use partially erased it and current charges unknown. Proposed weapon module is not confirmed equipment.
 
-**Build (OOC):** level 17 Artificer (homebrew Gunblade), joined this expedition at level 16; race and complete subclass mechanics unknown. No new answers from Production integrated here.

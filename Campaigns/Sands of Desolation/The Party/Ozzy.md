@@ -370,7 +370,11 @@ S43 Zorth recognizes former employee from three years earlier; memory orb reveal
 
 ### Unique Abilities
 
+**Build (OOC):** Level 17 Tiefling Rogue (S78 recap); subclass and exact features unverified. S43 Wishes and observed Invisibility support demonstrated abilities only, not a known additional class. S35 poison survival does not establish immunity; S38 duplicate was historical, not a confirmed persistent feature.
+
 ### Inventory
+
+- [[Campaigns/Sands of Desolation/Other/Blue Crystal Dragon Whistle|Blue Crystal Dragon Whistle]], function unknown; [[Campaigns/Sands of Desolation/Other/Full Soul Gem|Full Soul Gem]] given to Thornwick S65. [[Campaigns/Sands of Desolation/Other/Raven Queen's Orb|Raven Queen's Orb]], probable scrolls and [[Campaigns/Sands of Desolation/Other/Necroegg|Necroegg]] subsequent possession not established.
 
 > [!note]- Historical character metadata (OOC)
 > Earlier alignment field: **Unaligned**. Unverified legacy classification, not a current confirmed alignment.

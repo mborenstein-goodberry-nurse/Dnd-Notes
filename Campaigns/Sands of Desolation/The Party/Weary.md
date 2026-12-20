@@ -527,7 +527,7 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 
 ## Additional Details
 
-[[Aceso Aid]] — Weary and Diane's shared caravan, drawn in and described by the original character notes (p. 9). The player tentatively dates receiving it to after their marriage.
+[[Campaigns/Sands of Desolation/Other/Aceso Aid|Aceso Aid]] — Weary and Diane's shared caravan, drawn in and described by the original character notes (p. 9). The player tentatively dates receiving it to after their marriage.
 
 
 > [!warning]- ✧ Out-of-Character Knowledge
@@ -543,15 +543,23 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 > [!note]- Soul scar and memory loss (OOC)
 > The original Session 68 journal attributes the renewed Constitution loss to the scar on his mortal soul from his petrified body being shattered. Weary does not know the cause. Whether this is the previously undocumented resurrection consequence remains uncertain. The wild magic memory loss is separate; persistence beyond Session 68 is unknown.
 
+### Unique Abilities
+
+**Build (OOC):** Wild Magic Sorcerer 16 / Trickery Cleric 1, total level 17 (S88; owner-confirmed in Stage 3 Pass 8); starting Sorcerer 9. The [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-19 Weary - Character Sheet.pdf|December 19 character sheet]] identifies Glasya Tiefling and records five Metamagic options, Eldritch Adept, Metamagic Adept, Infernal Constitution and Fey Touched. See [[Weary - Character Reference]] for class-specific spellcasting and dated sheet values.
+- Ordinary surge checks only on leveled spells, not cantrips (S84); Controlled Chaos is available, Sorcery Surges requires Sorcerer 18. Do not look up unrevealed surge results.
+- S79 permanent STR/INT swap; S84 permanent STR/CON swap and 32 maximum HP lost at level 16; S90 Dex 19 and reptilian visual transformation (duration unknown). The S90 pendant is empty; later sheet and Production updates must not overwrite the historical checkpoint.
+
 ### Inventory
+
+- [[The Wanderer's Guide to the Multiverse/Treasure/Astral Shard|Astral Shard]] — demonstrated movement with Metamagic. [[The Wanderer's Guide to the Multiverse/Treasure/Ring of Spell Storing|Ring of Spell Storing]] listed on the Dec 19 sheet; distinct from [[Campaigns/Sands of Desolation/Other/Ring of Spelling|Ring of Spelling]]; stored spells and acquisition date unknown.
 
 - [[Campaigns/Sands of Desolation/Other/Hexing Bloodwell Vial +2|Hexing Bloodwell Vial +2]] — custom enhancement commissioned in S7; the dated Dec 19 sheet confirms the +2 form, not its completion date.
 - [[Campaigns/Sands of Desolation/Other/Weary's Robe of Useful Items|Weary's Robe of Useful Items]] — distinct from Diane’s robe; owner confirmed separate inventories on Dec 19. Patch listing from that dated sheet, not an S90 count.
 
 - **Boots of Elvenkind** (probable, S58).
-- **One gallon** of unrefined beholder fluid (S59); see [[Beholder Piss]].
+- **One gallon** of unrefined beholder fluid (S59); see [[Campaigns/Sands of Desolation/Other/Beholder Piss|Beholder Piss]].
 
-- [[Gold-and-Silver Crown]] — recovered Session 61; retains necrotic magic in Session 62.
+- [[Campaigns/Sands of Desolation/Other/Gold-and-Silver Crown|Gold-and-Silver Crown]] — recovered Session 61; retains necrotic magic in Session 62.
 - Sending stone — one given to [[Ernon Quest]] in Session 62.
 
 > [!note]- Residual duplicate essence (Session 70)
@@ -561,10 +569,9 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 
 **Lasting surge (S84):** Strength 10 → 14; Constitution 14 → 10. **32 maximum HP lost** at level 16. Confirmed permanent; distinct from earlier soul-scar losses and the temporary S83 underwater breathing. *Source: A47 and Mason’s clarification; [[Batch 25 - Reconstruction Record]].*
 
-- [[Lunitari's Opal Pendant]] — obtained S86; stored Bad 8 discharged as raw energy in S90, pendant now **empty**. S88 speech restriction and mobile antimagic field ended at the S89 long rest. The earlier Delayed Blast Fireball was probably suppressed by the field. No unrevealed outcome consulted.
+- [[Campaigns/Sands of Desolation/Other/Lunitari's Opal Pendant|Lunitari's Opal Pendant]] — obtained S86; stored Bad 8 discharged as raw energy in S90, pendant now **empty**. S88 speech restriction and mobile antimagic field ended at the S89 long rest. The earlier Delayed Blast Fireball was probably suppressed by the field. No unrevealed outcome consulted.
 - **Permanent surge (S90): +2 Dexterity (19, +4 modifier).** Reptilian appearance has no observed mechanical effect.
 
 > [!warning]- Private Lunitari continuity (OOC / individual knowledge)
 > S6 private encounter, S32 second chance, S43 warning during discussion of Joseph and S58 public disclosure are separate knowledge checkpoints. S86 she calls him her champion, asks him to bring order to chaos, show greater devotion, resume Religion checks after long rests, use Wild Magic, make her proud and stop dying. No further specific mission, automatic Chosen classification, divine intervention rules or moral alignment inferred. Do not backdate public knowledge to private scenes. The concealed life-support apparatus seen beneath Graves's illusion during temporary Truesight is also restricted to Weary and any later demonstrated recipients.
 
-**Current build (OOC, owner confirmed in Pass 8):** level 17 — Wild Magic Sorcerer 16 / Trickery Cleric 1. Start Sorcerer 9. Use the existing campaign-specific character reference and known revealed outcomes only.
