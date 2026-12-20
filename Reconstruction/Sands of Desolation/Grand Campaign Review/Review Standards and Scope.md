@@ -186,3 +186,16 @@ Owner approved all six Pass 4 Live Review checks and local import/Git checkpoint
 ## Stage 5 Pass 5 — historical characters and companions
 
 Historical PC level fields are last supported working campaign values, not claims of individual sheet inspection or current transformed-form statistics. Distinguish original playable build, confirmed last playable class change and subsequent non-PC transformation; only Wasabi's approved class/subclass metadata changed for this pass. Current companion statistics require character-specific evidence; shared Bestiary notes are rule references, not inferred statblocks. Retain qualified module/level reports, temporary vs enduring injuries, separate bodies/identities, equipment last supported custody, and unknown final locations. Vehicle modifications do not constitute inferred AC, speed, HP or capacity. The historical S90 cutoff and restricted source boundaries remain. Preserve later Production information for live integration.
+
+## Pass 5 final owner checkpoint
+
+Owner approved all six Pass 5 Live Review checks on December 19, 2026, including local import and Git checkpoint. This closes Pass 5; local state is owner-reported, not independently inspected.
+
+
+## Stage 5 Pass 6 — house rules and mechanical review completion
+
+Campaign house rules state scope, confirmed ruling, limits and source; campaign-wide rules, character-specific exceptions, item interactions, subclass mechanics and isolated encounter adjudications are distinct. Shared rule references remain unchanged. Owner confirms flanking is not allowed as a standing rule; preserve historical rulings in original journals without generalizing them. Haste allows a cantrip with the additional action; do not add an initiative modifier to the rule. Ordinary Weary surge checks apply only to leveled spells, class feature thresholds use Sorcerer levels, and Bend Magic is a separate mechanic. Do not decode unrevealed outcomes for prep or reconstruction. Use a single boolean attunement field, toggled in the item infobox with a reactive label; presumed/unresolved distinctions belong in text. The historical cutoff remains canonical S90. All 111 mechanical records reviewed, final owner Live Review/import/Git checkpoint approved; no new live gameplay or Production merge in this pass.
+
+## Stage 5 final owner checkpoint
+
+Owner approved all six Pass 6 Live Review checks on December 19, 2026, including the local import/Git checkpoint. Owner requested one presentation-only change: move the complete Campaign house rules section immediately above People on the campaign homepage. This closeout overlay implements that change without altering rules, data, dashboards or sources. Stage 5 substantive review is complete: 111/111 mechanical records reviewed, zero queued. Import and commit this small closeout overlay in SOD-Migration before starting Stage 6. Local state of the prior Pass 6 overlay is owner-reported; the closeout overlay has not yet been imported or visually verified.

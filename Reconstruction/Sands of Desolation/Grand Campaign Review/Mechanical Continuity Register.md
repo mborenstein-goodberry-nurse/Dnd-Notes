@@ -77,60 +77,60 @@ All links are path-qualified to preserve separation between campaign records and
 | MC047 | R146 | [[Campaigns/Sands of Desolation/Other/Unidentified Magical Tricorn Hat\|Unidentified Magical Tricorn Hat]] | Item | 2 | Subtype: Wondrous Item; rarity: Unspecified; attunement: Unspecified | Reviewed — Pass 2 approved; Live Review complete |
 | MC048 | R149 | [[Campaigns/Sands of Desolation/Other/Zorth's Unidentified Blue Potion\|Zorth's Unidentified Blue Potion]] | Item | 2 | Subtype: Potion; rarity: Unspecified; attunement: Unspecified | Reviewed — Pass 2 approved; Live Review complete |
 | MC049 | R288 | [[Campaigns/Sands of Desolation/The Party/Aldren\|Aldren]] | PC | 4 | Roster: Active; stored level: 17 | Reviewed — Pass 4 approved; Live Review complete |
-| MC050 | R289 | [[Campaigns/Sands of Desolation/The Party/Amorpha\|Amorpha]] | PC | 5 | Roster: Player Departed; stored level: 13 | Reviewed — Pass 5 approved; Live Review pending |
-| MC051 | R090 | [[Campaigns/Sands of Desolation/Other/Arthur Morgan\|Arthur Morgan]] | PC | 5 | Roster: Missing; stored level: 13 | Reviewed — Pass 5 approved; Live Review pending |
-| MC052 | R290 | [[Campaigns/Sands of Desolation/The Party/BearCrest\|BearCrest]] | PC | 5 | Roster: Dead; stored level: 16 | Reviewed — Pass 5 approved; Live Review pending |
-| MC053 | R291 | [[Campaigns/Sands of Desolation/The Party/Cain\|Cain]] | PC | 5 | Roster: Player Departed; stored level: 9 | Reviewed — Pass 5 approved; Live Review pending |
-| MC054 | R292 | [[Campaigns/Sands of Desolation/The Party/Caspian\|Caspian]] | PC | 5 | Roster: Player Departed; stored level: Unspecified | Reviewed — Pass 5 approved; Live Review pending |
-| MC055 | R101 | [[Campaigns/Sands of Desolation/Other/Damien Castellanos\|Damien Castellanos]] | PC | 5 | Roster: Missing; stored level: 17 | Reviewed — Pass 5 approved; Live Review pending |
+| MC050 | R289 | [[Campaigns/Sands of Desolation/The Party/Amorpha\|Amorpha]] | PC | 5 | Roster: Player Departed; stored level: 13 | Reviewed — Pass 5 approved; Live Review complete |
+| MC051 | R090 | [[Campaigns/Sands of Desolation/Other/Arthur Morgan\|Arthur Morgan]] | PC | 5 | Roster: Missing; stored level: 13 | Reviewed — Pass 5 approved; Live Review complete |
+| MC052 | R290 | [[Campaigns/Sands of Desolation/The Party/BearCrest\|BearCrest]] | PC | 5 | Roster: Dead; stored level: 16 | Reviewed — Pass 5 approved; Live Review complete |
+| MC053 | R291 | [[Campaigns/Sands of Desolation/The Party/Cain\|Cain]] | PC | 5 | Roster: Player Departed; stored level: 9 | Reviewed — Pass 5 approved; Live Review complete |
+| MC054 | R292 | [[Campaigns/Sands of Desolation/The Party/Caspian\|Caspian]] | PC | 5 | Roster: Player Departed; stored level: Unspecified | Reviewed — Pass 5 approved; Live Review complete |
+| MC055 | R101 | [[Campaigns/Sands of Desolation/Other/Damien Castellanos\|Damien Castellanos]] | PC | 5 | Roster: Missing; stored level: 17 | Reviewed — Pass 5 approved; Live Review complete |
 | MC056 | R293 | [[Campaigns/Sands of Desolation/The Party/Diane\|Diane]] | PC | 4 | Roster: Active; stored level: 17 | Reviewed — Pass 4 approved; Live Review complete |
-| MC057 | R294 | [[Campaigns/Sands of Desolation/The Party/Falatir\|Falatir]] | PC | 5 | Roster: Presumed Dead; stored level: 11 | Reviewed — Pass 5 approved; Live Review pending |
-| MC058 | R295 | [[Campaigns/Sands of Desolation/The Party/Goose\|Goose]] | PC | 5 | Roster: Player Departed; stored level: Unspecified | Reviewed — Pass 5 approved; Live Review pending |
+| MC057 | R294 | [[Campaigns/Sands of Desolation/The Party/Falatir\|Falatir]] | PC | 5 | Roster: Presumed Dead; stored level: 11 | Reviewed — Pass 5 approved; Live Review complete |
+| MC058 | R295 | [[Campaigns/Sands of Desolation/The Party/Goose\|Goose]] | PC | 5 | Roster: Player Departed; stored level: Unspecified | Reviewed — Pass 5 approved; Live Review complete |
 | MC059 | R296 | [[Campaigns/Sands of Desolation/The Party/Grayson\|Grayson]] | PC | 4 | Roster: Active; stored level: 17 | Reviewed — Pass 4 approved; Live Review complete |
 | MC060 | R297 | [[Campaigns/Sands of Desolation/The Party/Hisirdoux\|Hisirdoux]] | PC | 4 | Roster: Active; stored level: 17 | Reviewed — Pass 4 approved; Live Review complete |
-| MC061 | R298 | [[Campaigns/Sands of Desolation/The Party/Isabelle\|Isabelle]] | PC | 5 | Roster: Retired; stored level: 16 | Reviewed — Pass 5 approved; Live Review pending |
-| MC062 | R299 | [[Campaigns/Sands of Desolation/The Party/Jimminey\|Jimminey]] | PC | 5 | Roster: Retired; stored level: 16 | Reviewed — Pass 5 approved; Live Review pending |
-| MC063 | R300 | [[Campaigns/Sands of Desolation/The Party/Jingles\|Jingles]] | PC | 5 | Roster: Presumed Dead; stored level: 13 | Reviewed — Pass 5 approved; Live Review pending |
+| MC061 | R298 | [[Campaigns/Sands of Desolation/The Party/Isabelle\|Isabelle]] | PC | 5 | Roster: Retired; stored level: 16 | Reviewed — Pass 5 approved; Live Review complete |
+| MC062 | R299 | [[Campaigns/Sands of Desolation/The Party/Jimminey\|Jimminey]] | PC | 5 | Roster: Retired; stored level: 16 | Reviewed — Pass 5 approved; Live Review complete |
+| MC063 | R300 | [[Campaigns/Sands of Desolation/The Party/Jingles\|Jingles]] | PC | 5 | Roster: Presumed Dead; stored level: 13 | Reviewed — Pass 5 approved; Live Review complete |
 | MC064 | R301 | [[Campaigns/Sands of Desolation/The Party/Jonks\|Jonks]] | PC | 4 | Roster: Active; stored level: 17 | Reviewed — Pass 4 approved; Live Review complete |
-| MC065 | R302 | [[Campaigns/Sands of Desolation/The Party/Kona Threeman\|Kona Threeman]] | PC | 5 | Roster: Dead; stored level: 14 | Reviewed — Pass 5 approved; Live Review pending |
-| MC066 | R303 | [[Campaigns/Sands of Desolation/The Party/Krieg\|Krieg]] | PC | 5 | Roster: Player Departed; stored level: 9 | Reviewed — Pass 5 approved; Live Review pending |
-| MC067 | R304 | [[Campaigns/Sands of Desolation/The Party/Linus Lightfoot\|Linus Lightfoot]] | PC | 5 | Roster: Player Departed; stored level: 13 | Reviewed — Pass 5 approved; Live Review pending |
-| MC068 | R305 | [[Campaigns/Sands of Desolation/The Party/Mirage\|Mirage]] | PC | 5 | Roster: Presumed Dead; stored level: 13 | Reviewed — Pass 5 approved; Live Review pending |
-| MC069 | R306 | [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear\|Noisy Owlbear]] | PC | 5 | Roster: Dead; stored level: 13 | Reviewed — Pass 5 approved; Live Review pending |
+| MC065 | R302 | [[Campaigns/Sands of Desolation/The Party/Kona Threeman\|Kona Threeman]] | PC | 5 | Roster: Dead; stored level: 14 | Reviewed — Pass 5 approved; Live Review complete |
+| MC066 | R303 | [[Campaigns/Sands of Desolation/The Party/Krieg\|Krieg]] | PC | 5 | Roster: Player Departed; stored level: 9 | Reviewed — Pass 5 approved; Live Review complete |
+| MC067 | R304 | [[Campaigns/Sands of Desolation/The Party/Linus Lightfoot\|Linus Lightfoot]] | PC | 5 | Roster: Player Departed; stored level: 13 | Reviewed — Pass 5 approved; Live Review complete |
+| MC068 | R305 | [[Campaigns/Sands of Desolation/The Party/Mirage\|Mirage]] | PC | 5 | Roster: Presumed Dead; stored level: 13 | Reviewed — Pass 5 approved; Live Review complete |
+| MC069 | R306 | [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear\|Noisy Owlbear]] | PC | 5 | Roster: Dead; stored level: 13 | Reviewed — Pass 5 approved; Live Review complete |
 | MC070 | R307 | [[Campaigns/Sands of Desolation/The Party/Ozzy\|Ozzy]] | PC | 4 | Roster: Active; stored level: 17 | Reviewed — Pass 4 approved; Live Review complete |
 | MC071 | R308 | [[Campaigns/Sands of Desolation/The Party/Phoebe\|Phoebe]] | PC | 4 | Roster: Active; stored level: 17 | Reviewed — Pass 4 approved; Live Review complete |
 | MC072 | R309 | [[Campaigns/Sands of Desolation/The Party/Qhira\|Qhira]] | PC | 4 | Roster: Active; stored level: 17 | Reviewed — Pass 4 approved; Live Review complete |
-| MC073 | R140 | [[Campaigns/Sands of Desolation/Other/Soren\|Soren]] | PC | 5 | Roster: Missing; stored level: 17 | Reviewed — Pass 5 approved; Live Review pending |
+| MC073 | R140 | [[Campaigns/Sands of Desolation/Other/Soren\|Soren]] | PC | 5 | Roster: Missing; stored level: 17 | Reviewed — Pass 5 approved; Live Review complete |
 | MC074 | R312 | [[Campaigns/Sands of Desolation/The Party/Thornwick\|Thornwick]] | PC | 4 | Roster: Active; stored level: 17 | Reviewed — Pass 4 approved; Live Review complete |
 | MC075 | R313 | [[Campaigns/Sands of Desolation/The Party/Veldrin\|Veldrin]] | PC | 4 | Roster: Active; stored level: 17 | Reviewed — Pass 4 approved; Live Review complete |
 | MC076 | R314 | [[Campaigns/Sands of Desolation/The Party/Waffles\|Waffles]] | PC | 4 | Roster: Active; stored level: 17 | Reviewed — Pass 4 approved; Live Review complete |
-| MC077 | R315 | [[Campaigns/Sands of Desolation/The Party/Wasabi Meowgi\|Wasabi Meowgi]] | PC | 5 | Roster: Player Departed; stored level: 16 | Reviewed — Pass 5 approved; Live Review pending |
+| MC077 | R315 | [[Campaigns/Sands of Desolation/The Party/Wasabi Meowgi\|Wasabi Meowgi]] | PC | 5 | Roster: Player Departed; stored level: 16 | Reviewed — Pass 5 approved; Live Review complete |
 | MC078 | R316 | [[Campaigns/Sands of Desolation/The Party/Weary\|Weary]] | PC | 4 | Roster: Active; stored level: 17 | Reviewed — Pass 4 approved; Live Review complete |
 | MC079 | R317 | [[Campaigns/Sands of Desolation/The Party/Wynn\|Wynn]] | PC | 4 | Roster: Active; stored level: 17 | Reviewed — Pass 4 approved; Live Review complete |
-| MC080 | R310 | [[Campaigns/Sands of Desolation/The Party/Shared Body\|Shared Body]] | Shared Body | 5 | Separate shared-body continuity record; distinguish body, occupants and historical mechanics. | Reviewed — Pass 5 approved; Live Review pending |
-| MC081 | R085 | [[Campaigns/Sands of Desolation/Other/Aceso Aid\|Aceso Aid]] | Vehicle | 5 | Document known modifications, storage and last verified location; no unsupported vehicle statistics. | Reviewed — Pass 5 approved; Live Review pending |
-| MC082 | R095 | [[Campaigns/Sands of Desolation/Other/Blessed Healer - Active Spell Healing\|Blessed Healer - Active Spell Healing]] | Custom mechanic | 6 | House Rule; review applicability, evidence and exceptions. | Queued (core) |
-| MC083 | R105 | [[Campaigns/Sands of Desolation/Other/Expanded Wizard Spell Acquisition\|Expanded Wizard Spell Acquisition]] | Custom mechanic | 6 | House Rule; review applicability, evidence and exceptions. | Queued (core) |
-| MC084 | R110 | [[Campaigns/Sands of Desolation/Other/Guidance - Two Uses\|Guidance - Two Uses]] | Custom mechanic | 6 | House Rule; review applicability, evidence and exceptions. | Queued (core) |
-| MC085 | R111 | [[Campaigns/Sands of Desolation/Other/Haste - Additional Cantrip Action\|Haste - Additional Cantrip Action]] | Custom mechanic | 6 | House Rule; review applicability, evidence and exceptions. | Queued (core) |
-| MC086 | R144 | [[Campaigns/Sands of Desolation/Other/Thirsting Blade - Waffles\|Thirsting Blade - Waffles]] | Custom mechanic | 6 | House Rule; review applicability, evidence and exceptions. | Queued (core) |
-| MC087 | R147 | [[Campaigns/Sands of Desolation/Other/Vital Hit\|Vital Hit]] | Custom mechanic | 6 | House Rule; review applicability, evidence and exceptions. | Queued (core) |
-| MC088 | R148 | [[Campaigns/Sands of Desolation/Other/Wild Magic - Revised\|Wild Magic - Revised]] | Custom mechanic | 6 | Subclass; review applicability, evidence and exceptions. | Queued (core) |
+| MC080 | R310 | [[Campaigns/Sands of Desolation/The Party/Shared Body\|Shared Body]] | Shared Body | 5 | Separate shared-body continuity record; distinguish body, occupants and historical mechanics. | Reviewed — Pass 5 approved; Live Review complete |
+| MC081 | R085 | [[Campaigns/Sands of Desolation/Other/Aceso Aid\|Aceso Aid]] | Vehicle | 5 | Document known modifications, storage and last verified location; no unsupported vehicle statistics. | Reviewed — Pass 5 approved; Live Review complete |
+| MC082 | R095 | [[Campaigns/Sands of Desolation/Other/Blessed Healer - Active Spell Healing\|Blessed Healer - Active Spell Healing]] | Custom mechanic | 6 | House Rule; review applicability, evidence and exceptions. | Reviewed — Pass 6 approved; Live Review complete |
+| MC083 | R105 | [[Campaigns/Sands of Desolation/Other/Expanded Wizard Spell Acquisition\|Expanded Wizard Spell Acquisition]] | Custom mechanic | 6 | House Rule; review applicability, evidence and exceptions. | Reviewed — Pass 6 approved; Live Review complete |
+| MC084 | R110 | [[Campaigns/Sands of Desolation/Other/Guidance - Two Uses\|Guidance - Two Uses]] | Custom mechanic | 6 | House Rule; review applicability, evidence and exceptions. | Reviewed — Pass 6 approved; Live Review complete |
+| MC085 | R111 | [[Campaigns/Sands of Desolation/Other/Haste - Additional Cantrip Action\|Haste - Additional Cantrip Action]] | Custom mechanic | 6 | House Rule; review applicability, evidence and exceptions. | Reviewed — Pass 6 approved; Live Review complete |
+| MC086 | R144 | [[Campaigns/Sands of Desolation/Other/Thirsting Blade - Waffles\|Thirsting Blade - Waffles]] | Custom mechanic | 6 | House Rule; review applicability, evidence and exceptions. | Reviewed — Pass 6 approved; Live Review complete |
+| MC087 | R147 | [[Campaigns/Sands of Desolation/Other/Vital Hit\|Vital Hit]] | Custom mechanic | 6 | House Rule; review applicability, evidence and exceptions. | Reviewed — Pass 6 approved; Live Review complete |
+| MC088 | R148 | [[Campaigns/Sands of Desolation/Other/Wild Magic - Revised\|Wild Magic - Revised]] | Custom mechanic | 6 | Subclass; review applicability, evidence and exceptions. | Reviewed — Pass 6 approved; Live Review complete |
 | MC089 | R001 | [[Campaigns/Sands of Desolation/Diane - Character Reference\|Diane - Character Reference]] | Character Reference | 4 | Cross-check build, spells, features and equipment against supported mechanics. | Reviewed — Pass 4 approved; Live Review complete |
 | MC090 | R318 | [[Campaigns/Sands of Desolation/Waffles - Character Reference\|Waffles - Character Reference]] | Character Reference | 4 | Cross-check build, spells, features and equipment against supported mechanics. | Reviewed — Pass 4 approved; Live Review complete |
 | MC091 | R319 | [[Campaigns/Sands of Desolation/Weary - Character Reference\|Weary - Character Reference]] | Character Reference | 4 | Cross-check build, spells, features and equipment against supported mechanics. | Reviewed — Pass 4 approved; Live Review complete |
-| MC092 | R349 | [[Worlds/Astodan/People/Blinky\|Blinky]] | Companion / construct / sidekick | 5 | Mechanical scope only; retain Stage 3 identity, relationship, status and knowledge boundaries. | Reviewed — Pass 5 approved; Live Review pending |
-| MC093 | R350 | [[Worlds/Astodan/People/Boofie\|Boofie]] | Companion / construct / sidekick | 5 | Mechanical scope only; retain Stage 3 identity, relationship, status and knowledge boundaries. | Reviewed — Pass 5 approved; Live Review pending |
-| MC094 | R351 | [[Worlds/Astodan/People/Buster\|Buster]] | Companion / construct / sidekick | 5 | Mechanical scope only; retain Stage 3 identity, relationship, status and knowledge boundaries. | Reviewed — Pass 5 approved; Live Review pending |
-| MC095 | — | [[Worlds/Astodan/People/Dawn\|Dawn]] | Companion / construct / sidekick | 5 | Mechanical scope only; retain Stage 3 identity, relationship, status and knowledge boundaries. | Reviewed — Pass 5 approved; Live Review pending |
-| MC096 | — | [[Worlds/Astodan/People/Dusk\|Dusk]] | Companion / construct / sidekick | 5 | Mechanical scope only; retain Stage 3 identity, relationship, status and knowledge boundaries. | Reviewed — Pass 5 approved; Live Review pending |
-| MC097 | R381 | [[Worlds/Astodan/People/Gork\|Gork]] | Companion / construct / sidekick | 5 | Mechanical scope only; retain Stage 3 identity, relationship, status and knowledge boundaries. | Reviewed — Pass 5 approved; Live Review pending |
-| MC098 | R396 | [[Worlds/Astodan/People/Jonks Jr\|Jonks Jr]] | Companion / construct / sidekick | 5 | Mechanical scope only; retain Stage 3 identity, relationship, status and knowledge boundaries. | Reviewed — Pass 5 approved; Live Review pending |
-| MC099 | R403 | [[Worlds/Astodan/People/Leshy\|Leshy]] | Companion / construct / sidekick | 5 | Mechanical scope only; retain Stage 3 identity, relationship, status and knowledge boundaries. | Reviewed — Pass 5 approved; Live Review pending |
-| MC100 | R415 | [[Worlds/Astodan/People/Quoth\|Quoth]] | Companion / construct / sidekick | 5 | Mechanical scope only; retain Stage 3 identity, relationship, status and knowledge boundaries. | Reviewed — Pass 5 approved; Live Review pending |
-| MC101 | R418 | [[Worlds/Astodan/People/Sherlock Bones\|Sherlock Bones]] | Companion / construct / sidekick | 5 | Mechanical scope only; retain Stage 3 identity, relationship, status and knowledge boundaries. | Reviewed — Pass 5 approved; Live Review pending |
-| MC102 | R422 | [[Worlds/Astodan/People/Slick\|Slick]] | Companion / construct / sidekick | 5 | Mechanical scope only; retain Stage 3 identity, relationship, status and knowledge boundaries. | Reviewed — Pass 5 approved; Live Review pending |
-| MC103 | R423 | [[Worlds/Astodan/People/Sprout\|Sprout]] | Companion / construct / sidekick | 5 | Mechanical scope only; retain Stage 3 identity, relationship, status and knowledge boundaries. | Reviewed — Pass 5 approved; Live Review pending |
+| MC092 | R349 | [[Worlds/Astodan/People/Blinky\|Blinky]] | Companion / construct / sidekick | 5 | Mechanical scope only; retain Stage 3 identity, relationship, status and knowledge boundaries. | Reviewed — Pass 5 approved; Live Review complete |
+| MC093 | R350 | [[Worlds/Astodan/People/Boofie\|Boofie]] | Companion / construct / sidekick | 5 | Mechanical scope only; retain Stage 3 identity, relationship, status and knowledge boundaries. | Reviewed — Pass 5 approved; Live Review complete |
+| MC094 | R351 | [[Worlds/Astodan/People/Buster\|Buster]] | Companion / construct / sidekick | 5 | Mechanical scope only; retain Stage 3 identity, relationship, status and knowledge boundaries. | Reviewed — Pass 5 approved; Live Review complete |
+| MC095 | — | [[Worlds/Astodan/People/Dawn\|Dawn]] | Companion / construct / sidekick | 5 | Mechanical scope only; retain Stage 3 identity, relationship, status and knowledge boundaries. | Reviewed — Pass 5 approved; Live Review complete |
+| MC096 | — | [[Worlds/Astodan/People/Dusk\|Dusk]] | Companion / construct / sidekick | 5 | Mechanical scope only; retain Stage 3 identity, relationship, status and knowledge boundaries. | Reviewed — Pass 5 approved; Live Review complete |
+| MC097 | R381 | [[Worlds/Astodan/People/Gork\|Gork]] | Companion / construct / sidekick | 5 | Mechanical scope only; retain Stage 3 identity, relationship, status and knowledge boundaries. | Reviewed — Pass 5 approved; Live Review complete |
+| MC098 | R396 | [[Worlds/Astodan/People/Jonks Jr\|Jonks Jr]] | Companion / construct / sidekick | 5 | Mechanical scope only; retain Stage 3 identity, relationship, status and knowledge boundaries. | Reviewed — Pass 5 approved; Live Review complete |
+| MC099 | R403 | [[Worlds/Astodan/People/Leshy\|Leshy]] | Companion / construct / sidekick | 5 | Mechanical scope only; retain Stage 3 identity, relationship, status and knowledge boundaries. | Reviewed — Pass 5 approved; Live Review complete |
+| MC100 | R415 | [[Worlds/Astodan/People/Quoth\|Quoth]] | Companion / construct / sidekick | 5 | Mechanical scope only; retain Stage 3 identity, relationship, status and knowledge boundaries. | Reviewed — Pass 5 approved; Live Review complete |
+| MC101 | R418 | [[Worlds/Astodan/People/Sherlock Bones\|Sherlock Bones]] | Companion / construct / sidekick | 5 | Mechanical scope only; retain Stage 3 identity, relationship, status and knowledge boundaries. | Reviewed — Pass 5 approved; Live Review complete |
+| MC102 | R422 | [[Worlds/Astodan/People/Slick\|Slick]] | Companion / construct / sidekick | 5 | Mechanical scope only; retain Stage 3 identity, relationship, status and knowledge boundaries. | Reviewed — Pass 5 approved; Live Review complete |
+| MC103 | R423 | [[Worlds/Astodan/People/Sprout\|Sprout]] | Companion / construct / sidekick | 5 | Mechanical scope only; retain Stage 3 identity, relationship, status and knowledge boundaries. | Reviewed — Pass 5 approved; Live Review complete |
 
 | MC104 | — | [[Campaigns/Sands of Desolation/Other/Diane's Robe of Useful Items\|Diane's Robe of Useful Items]] | Item | 2 | Subtype: Wondrous Item; rarity: Uncommon; attunement: Not required; new record approved Pass 2 | Reviewed — Pass 2 approved; Live Review complete |
 | MC105 | — | [[Campaigns/Sands of Desolation/Other/Weary's Robe of Useful Items\|Weary's Robe of Useful Items]] | Item | 2 | Subtype: Wondrous Item; rarity: Uncommon; attunement: Not required; new record approved Pass 2 | Reviewed — Pass 2 approved; Live Review complete |
@@ -296,3 +296,26 @@ Owner approved all six Pass 4 Live Review checks and local import/Git checkpoint
 - Trio's individual builds and shared mechanics separate; no inferred independent post-recovery statistics. Shared body remains destroyed; Missing refers to identities.
 - Companions use established individual evidence only; standard Imp and Shield Guardian link shared rules without custom statblocks. Leshy permanent –26 maximum HP; horse sheet discussion qualified, known armor outfitted; Aceso Aid modifications and engine custody updated, last location S81.
 - See [[Stage 5 - Pass 5 Review]] and [[Stage 5 - Pass 5 Import Manifest]]. Later Production details remain deferred; S90 historical cutoff, no surge lookup or new record creation.
+
+## Pass 5 final owner checkpoint
+
+Owner approved all six Pass 5 Live Review checks on December 19, 2026, including local import and Git checkpoint. This closes Pass 5; local state is owner-reported, not independently inspected.
+
+
+## Pass 6 disposition — house rules and final mechanical inventory
+
+**111 stable IDs: 111 reviewed, 0 queued.** Pass 2: 34; Pass 3: 22; Pass 4: 16; Pass 5: 32; Pass 6: 7. All in-scope records reviewed and decisions owner-approved; Pass 6 Live Review and local import/Git gate owner-approved. No IDs changed. The register includes 55 Item notes and one item-scope Supernatural Charm, 31 PCs, one Shared Body, one vehicle, three character references, seven custom-mechanic notes and 12 companion/construct notes.
+
+Six existing house-rule notes and one subclass note now state scope and limits; the campaign homepage links all seven. Owner confirms **flanking is not allowed** as a standing rule. Isolated historical rulings stay in the journals, including the S78 initiative adjustment, without promotion to standing rules. No new flanking note, shared rule change or rewritten historical event.
+
+All 55 Item notes and the creation template have one boolean attunement field and a matching toggle/text view. Values retain the previously approved treatment (4 true, 51 false); uncertainty remains in text. No item/template changes in Pass 6.
+
+Cross-record checks address separate Robes of Useful Items, true and counterfeit Decks of Many Things, artifact custody, Light Bombs (six original, four expended, two remain), S57 engine theft, Lunitari’s pendant at historical S90 (0/3), Diane’s confirmed +9 Constitution saving throw, character exceptions and companion continuity. Later Production details remain deferred. No unseen Wild Magic outcome decoded.
+
+See [[Stage 5 - Pass 6 Review]] and [[Stage 5 - Pass 6 Import Manifest]]. Stage 5 owner Live Review approved; Stage 6 — Grand Quest Review follows after local closeout import. Production remains separate until the dedicated live-session integration checkpoint after Stage 8.
+
+## Stage 5 final owner checkpoint
+
+Owner approved all six Pass 6 Live Review checks on December 19, 2026, including the local import/Git checkpoint. Owner requested one presentation-only change: move the complete Campaign house rules section immediately above People on the campaign homepage. This closeout overlay implements that change without altering rules, data, dashboards or sources. Stage 5 substantive review is complete: 111/111 mechanical records reviewed, zero queued. Import and commit this small closeout overlay in SOD-Migration before starting Stage 6. Local state of the prior Pass 6 overlay is owner-reported; the closeout overlay has not yet been imported or visually verified.
+
+See [[Stage 5 - Closeout Import Manifest]].

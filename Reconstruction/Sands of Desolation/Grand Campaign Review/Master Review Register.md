@@ -333,3 +333,21 @@ Owner approved all six Pass 4 Live Review checks and local import/Git checkpoint
 - Preserve historical levels/race/class evidence, Falatir's level-11 historical working value vs reported 13-level split, Wasabi's last living Barbarian class and prior Monk history, Jimminey's former playable build, Noisy Owlbear distinct incarnations, and individual vs shared-body mechanics. No false current stats.
 - Companions and constructs: retain existing notes, qualified identity, progression, HP and equipment. Vehicle cart modifications, armor, treads and S81 location; engine stolen S57. Preserve later Gork, Veldrin, Weary and other Production-only details for integration. No new creature or item notes, shared rules, journals or quests altered.
 - See [[Stage 5 - Pass 5 Review]], [[Stage 5 - Pass 5 Import Manifest]], [[Mechanical Continuity Register]], and [[Review Standards and Scope]]. Next Pass 6 — seven remaining custom mechanical rules, cross-record QA and Stage 5 closeout.
+
+## Pass 5 final owner checkpoint
+
+Owner approved all six Pass 5 Live Review checks on December 19, 2026, including local import and Git checkpoint. This closes Pass 5; local state is owner-reported, not independently inspected.
+
+
+## Stage 5 — Pass 6 house rules and mechanical closeout
+
+- Owner approved all 12 decisions with clarification to item 9: flanking is not allowed as a standing rule; isolated historical encounter rulings need not be promoted to general rules. S78 initiative adjudication remains in its original journal, not the general Haste rule.
+- Seven remaining custom mechanics reviewed; campaign homepage links them by scope. All 111 mechanical IDs reviewed, zero queued. No edits to shared rules, journals, items, profiles or templates in Pass 6; only rule notes, campaign navigation and review records.
+- Static inventory, metadata, item toggle/text and link checks completed; owner approved local display, import and Git checkpoint. Stage 5 substantive review complete.
+- See [[Mechanical Continuity Register]], [[Stage 5 - Pass 6 Review]], [[Stage 5 - Pass 6 Import Manifest]] and [[Review Standards and Scope]]. Next Stage 6: Grand Quest Review. Historical S90 cutoff unchanged. Later Production changes remain distinct until live-session integration after Stage 8; final promotion/retirement at Stage 10.
+
+## Stage 5 final owner checkpoint
+
+Owner approved all six Pass 6 Live Review checks on December 19, 2026, including the local import/Git checkpoint. Owner requested one presentation-only change: move the complete Campaign house rules section immediately above People on the campaign homepage. This closeout overlay implements that change without altering rules, data, dashboards or sources. Stage 5 substantive review is complete: 111/111 mechanical records reviewed, zero queued. Import and commit this small closeout overlay in SOD-Migration before starting Stage 6. Local state of the prior Pass 6 overlay is owner-reported; the closeout overlay has not yet been imported or visually verified.
+
+**Grand Review progress:** 5 of 10 stages completed by stage count. The historical S90 cutoff and dedicated live-session integration after Stage 8 remain unchanged. No merge or branch retirement yet. See [[Stage 5 - Closeout Import Manifest]].

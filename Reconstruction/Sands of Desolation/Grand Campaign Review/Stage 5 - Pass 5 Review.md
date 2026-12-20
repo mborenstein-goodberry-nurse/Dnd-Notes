@@ -1,6 +1,6 @@
 # Stage 5 — Pass 5 Review: Historical Characters, Companions & Vehicles
 
-**Status:** Owner approved all 19 decisions December 19, 2026. Implementation complete; owner Live Review/local Git checkpoint pending. Pass 4 Live Review and import/commit owner-approved; Diane’s Constitution saving throw correction incorporated in this overlay. Historical canonical S90 / legacy S94; no Production merge.
+**Status:** Owner approved all 19 decisions December 19, 2026. Implementation complete; all six owner Live Review checks and local import/Git checkpoint approved. Pass 4 Live Review and import/commit owner-approved; Diane’s Constitution saving throw correction incorporated in this overlay. Historical canonical S90 / legacy S94; no Production merge.
 
 ## Approval and implementation
 
@@ -46,3 +46,7 @@
 ## Verification and scope
 
 32 assigned records reviewed; plus one already-reviewed Diane personal reference corrected. 111 permanent IDs, 104 reviewed, seven queued for Pass 6. Existing statuses unchanged. No creation/deletion/renaming of character, companion, item, or vehicle records; no generic Bestiary, shared rules, template, assets, quest/mystery, source or journal changes. Static archive integrity, metadata and new link checks performed; local Obsidian display and Git state require owner verification.
+
+## Final owner checkpoint
+
+Owner approved all six Pass 5 Live Review checks on December 19, 2026, including local import and Git checkpoint. This closes Pass 5; local state is owner-reported, not independently inspected.

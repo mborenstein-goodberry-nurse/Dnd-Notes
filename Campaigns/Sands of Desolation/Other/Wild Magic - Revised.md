@@ -17,7 +17,7 @@ tags: []
 **Source:** *DC Wild Magic Bundle*, v2.0, by The Dungeon Coach — Sorcerer: Wild Magic - Revised (p. 17), Wild Magic Surge Tips (p. 3), d300 surge table (pp. 5–9).  
 **Campaign:** [[Sands of Desolation]] · **Character:** [[Weary]]
 
-*This campaign uses a revised version of the [[Wild Magic|standard Wild Magic sorcerer]] subclass. Its features below **replace**, rather than add to, the standard subclass progression. Rules are summarized here for table use; consult the original PDF for full text and the 300 surge effects.*
+*This campaign uses a revised version of the [[Wild Magic|standard Wild Magic sorcerer]] subclass. Its features below **replace**, rather than add to, the standard subclass progression. Rules are summarized here for table use. Feature levels refer to **Sorcerer class level**, not total multiclass level. Consult the original PDF for confirmed mechanics and DM-revealed surge effects; do not look up unrevealed effects during review or preparation.*
 
 ## 1st Level
 
@@ -75,7 +75,7 @@ The revised subclass uses the source's **100 rows × 3 possible outcomes** rathe
 
 1. When a surge triggers, roll **d100** to choose a row and **d20** to choose its outcome category.
 2. Use **Bad (1–5)**, **Neutral (6–15)**, or **Good (16–20)**, unless a feature specifies a category or changes these ranges.
-3. Look up the full result in *DC Wild Magic Bundle*, **pp. 5–9**. The GM determines unspecified durations, saving throw DCs, and other effect details as appropriate to the situation (see p. 3).
+3. At the table, the DM adjudicates the result from *DC Wild Magic Bundle*, **pp. 5–9**, and determines unspecified durations, saving throw DCs, and other details as appropriate (see p. 3). For reconstruction or preparation, consult only results already revealed by the DM, unless the owner explicitly requests an exception.
 
 | Feature / Situation | How it affects a surge |
 | :--- | :--- |
@@ -84,7 +84,7 @@ The revised subclass uses the source's **100 rows × 3 possible outcomes** rathe
 | **Controlled Chaos** (14th level) | d20 **1 Bad**, **2–15 Neutral**, **16–20 Good** |
 
 > [!important] Full surge table
-> The 300 individual results are **not reproduced** in this note. Use the original *DC Wild Magic Bundle*, version 2.0, pages 5–9 for those effects. This avoids confusing the revised table with [[Wild Magic|the standard subclass's surge table]].
+> The 300 individual results are **not reproduced** in this note. Use the original *DC Wild Magic Bundle*, version 2.0, pages 5–9 for previously revealed effects or at-table DM adjudication; do not decode unrevealed rolls during review or preparation. This avoids confusing the revised table with [[Wild Magic|the standard subclass's surge table]].
 
 ## Campaign Context
 
@@ -113,4 +113,4 @@ Document only rolls, observable effects and DM-disclosed mechanics. Do not consu
 
 ## Campaign item interaction
 
-[[Lunitari's Opal Pendant]] (S86 onward) stores up to three rolled but unrevealed surges; the fourth discharges the previous three. See the item for known mechanics. No changes to the base subclass are inferred.
+[[Lunitari's Opal Pendant]] (S86 onward) stores up to three rolled but unrevealed surges; the fourth discharges the previous three and remains stored itself. See the item for known mechanics and the last verified historical S90 checkpoint (0/3 stored). Later Production usage is not integrated here. No changes to the base subclass are inferred.
