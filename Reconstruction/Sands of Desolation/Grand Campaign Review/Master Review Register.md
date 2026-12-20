@@ -401,3 +401,20 @@ December 20, 2026: owner approved all seven Pass 4 Live Review checks, including
 - Approved initial changes only: aliases metadata/control across 80 notes, duplicate Rose/Pleasure association removed, Wonder replaces Luz historical Reference in Caldera Obelisk people field. All status/summary/discovery fields and narrative unchanged; 600 populated metadata links resolve after deduplication; no new/deleted/renamed mysteries.
 - Canonical statuses and central-question standard; fact/testimony/theory/private evidence distinctions, in-world discovery means meaningful development, Karnet/Skeletor anchors deliberately null. No forced answers or merging related questions. Shared mystery template and seven existing What Lies Beneath infoboxes deferred to final QA; viewer/homepage unchanged.
 - Passes 2–5: 17 resolved, 20 personal, 21 worldbuilding and 22 interconnected records; Pass 6 all-record QA. Grand Review remains 6/10 stages complete by stage count. S90 cutoff, S49.5 exclusion, live integration after Stage 8 unchanged. [[Stage 7 - Pass 1 Review]], [[Stage 7 - Pass 1 Import Manifest]]; local Live Review and Git checkpoint pending.
+
+
+## Stage 7 — Pass 1 closure and Pass 2: Resolved Mysteries & Retrospective Revelations
+
+- December 20, 2026: owner approved all seven Pass 1 Live Review checks, including local import and Git checkpoint. Pass 1 closed.
+- Owner approved 16 initial Pass 2 decisions; after discussion approved revised Decision 12 retaining Weary's Vision of the Tree of Life as Resolved. All 17 intake Resolved records reviewed; no status, firstSeen or lastSeen changes. Current 80 mysteries: 34 Unresolved / 29 Partially Answered / 17 Resolved. 17/80 substantively reviewed.
+- Scope: approved contextual/crosslink corrections, neutral summaries for limited personal disclosures (Outskirts, Amorpha, Billy), Thornwick rescue associations, narrow clarification to CC111 that S17 is investigation not verified confession date. Original evidence and restricted knowledge retained. No new/deleted/renamed notes, journal/source, template, other-campaign, dashboard or S91+ gameplay changes.
+- Provisional event-based vision closure: corresponding event's conclusion is natural endpoint if immediate significance contextualized, no arbitrary date or proven metaphysical mechanic. Later explicit event stays open; reopen with new meaningful evidence. v3 refinement deferred until after review; no surge-table lookup. See [[Review Standards and Scope]].
+- [[Mystery Continuity Register]], [[Stage 7 - Pass 2 Review]], [[Stage 7 - Pass 2 Import Manifest]]. Pass 2 Live Review and local Git checkpoint pending. Pass 3: 20 personal mysteries. S90 historical cutoff, S49.5 exclusion and integration after Stage 8 unchanged.
+
+
+## Stage 7 — Pass 2 closure and Pass 3: Character, Identity & Personal Mysteries
+
+- December 20, 2026: all seven Pass 2 Live Review decisions approved including owner-confirmed local import/Git; Pass 2 closed. All twenty Pass 3 content decisions approved.
+- 37/80 mystery records substantively reviewed (46.25%); current totals unchanged: 34 Unresolved, 29 Partially Answered, 17 Resolved. Pass 3 retains ten Unresolved and ten Partially Answered.
+- Approved changes: attributed testimony/chronology, clarified separate question boundaries, last-confirmed Gork checkpoint; Graves apparatus discovery anchors revised S15/S15.5, unrelated comparison retained. Sensitive summaries neutralized, Damien association corrected, childhood attack links added, speculative private mother candidates restricted. S89 Material Plane report distinguished from private trio encounter and Shadowfell knowledge. No presumed author, causal link, identity or resolution.
+- No new/deleted/renamed records or status changes; no journal/source/quest/character profile, shared template, dashboard, other campaign, v3 or post-cutoff changes. Historical cutoff S90/S49.5 excluded; later integration after Stage 8. [[Mystery Continuity Register]], [[Stage 7 - Pass 3 Review]], [[Stage 7 - Pass 3 Import Manifest]]. Pass 3 Live Review/Git pending; Pass 4 next 21 worldbuilding mysteries.

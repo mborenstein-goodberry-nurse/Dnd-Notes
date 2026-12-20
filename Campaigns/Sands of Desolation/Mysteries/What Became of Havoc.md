@@ -53,10 +53,12 @@ tags: []
 - **[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]]:** Havoc privately appeared to [[Campaigns/Sands of Desolation/The Party/Weary|Weary]], displayed his missing soul fragment, named himself an Archdemon of Hostility, and proposed ways to free him.
 - **[[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]]:** [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] took the blade and vanished as Havoc manifested before the party. Weary's soul was restored. At the S23 checkpoint, the bargain’s mechanics and Grayson’s fate were unresolved. His later S82 return is documented below but does not explain the bargain; Havoc’s subsequent intentions and whereabouts remain unestablished. **Status stays Partially Answered**, not Resolved.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27):** Havoc reappears independently at the Caldera campsite and offers escape assistance after the Sovereign is defeated. His fiendish disguise appears active during the next day's departure. His independent appearance is established; the exact terms and permanence of his release, motives and future path remain unclear.
+- **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27):** Havoc reappears independently at the Caldera campsite and offers escape assistance after the Sovereign is defeated. He claims that a condition was met by the destruction of at least five of the Sovereign’s hearts; this is his stated condition, not proof of the full bargain or exact release mechanism. His fiendish disguise appears active during the next day's departure. His independent appearance is established; the exact terms and permanence of his release, motives and future path remain unclear.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/The Penny Drops|The Penny Drops]] (Session 82):** [[Grayson]] is revealed alive and active under the false identity Triple B. His return does not explain the bargain, establish what happened to Havoc, or prove any ongoing relationship with him. See [[What Became of Grayson]].
 
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Daniel's Last Session|Session 83 — comparative context]]:** Grayson reports that the being associated with his release wants chaos and war. The precise relationship of this account to Havoc is not independently established. Retain S82 as the last direct meaningful discovery. [[Restore Weary's Soul]] is a completed objective; Havoc’s whereabouts and the exchange remain separate.
 
 ## Discoveries
 
@@ -201,8 +203,8 @@ if (!hasAssociations) {
 
 - [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] — historical setup supplied by the player.
 
-**Reconstruction status:** Open at the start of Session 1. Its later resolution, if any, will be recorded when the relevant session has been processed.
+**Historical reconstruction checkpoint:** Open at the start of Session 1; subsequent developments through the S90 historical cutoff are recorded above.
 
 > [!warning]- ✧ Out-of-Character / Future Knowledge
-> The player has indicated that some historical questions receive answers later in the campaign. No future revelation has been added to this pre-Session-1 mystery record.
+> The player has indicated that some historical questions receive answers later in the campaign. At the original pre-Session-1 checkpoint no future revelation was incorporated; the later discoveries are separately dated above.
 - [[Campaigns/Sands of Desolation/Session Journal/Travel & Lore for Weary|Travel & Lore for Weary]], [[Campaigns/Sands of Desolation/Session Journal/Into the Fiery Butthole|Into the Fiery Butthole]], [[Campaigns/Sands of Desolation/Session Journal/A Mound of Flesh|A Mound of Flesh]] — progressively narrowed location of the sword, then recovered it, without establishing Havoc's final fate.

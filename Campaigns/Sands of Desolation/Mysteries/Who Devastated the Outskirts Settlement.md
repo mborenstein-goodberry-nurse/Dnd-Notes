@@ -4,7 +4,7 @@ date: 11-16-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Resolved
-summary: Who devastated the Outskirts settlement? Soren, according to his later confession.
+summary: Who devastated the Outskirts settlement?
 people:
   - "[[Worlds/Astodan/People/Kenneth Stormjaw]]"
   - "[[Campaigns/Sands of Desolation/The Party/Jonks]]"
@@ -39,7 +39,7 @@ tags: []
 - A vision or similar revelation depicted a **blood-covered, scarred, red-haired, red-eyed figure** who fought with his fists. The exact perception and the figure’s identification were **not confirmed in-character**.
 - Jonks suspected the attacker might be his former master. That was **Jonks’s unverified theory**, not a confirmed identification. The Iron Shadows acted in a secret-police-like manner in the region, but their involvement in the attack is unproven.
 
-- **Later DM/player clarification:** Wiley recalled **Soren confessing** about the orc settlement massacre to the original party, naming **Diane, Grayson, Thornwick and Weary** as witnesses. The player confirms Soren was the confessor. The timing and any additional witnesses remain unverified; the attacker's motives remain unresolved. This resolves the identity question without implying everyone knew at the time of the initial investigation.
+- **Later DM/player clarification:** Wiley recalled **Soren confessing** about the orc settlement massacre to the original party, naming **Diane, Grayson, Thornwick and Weary** as witnesses. The player confirms Soren was the confessor. The timing and any additional witnesses remain unverified; the attacker's motives remain unresolved. This resolves the identity question without implying everyone knew at the time of the initial investigation. Session 17 remains the latest dateable investigative anchor; the subsequent confession is not securely dated. Soren’s canonical association is retrospective indexing, not evidence that all party members knew the answer.
 
 ## Discoveries
 

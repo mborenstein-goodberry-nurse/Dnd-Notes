@@ -40,6 +40,9 @@ tags: []
 
 - **[[The Shadows Loom]] (Session 64):** Jonks describes his second enslavement by a necromancer, from whom he learned necromancy through observation. He believes the former master remains alive and wants to kill him, but does not know his location. This adds background without identifying the wealthy pursuer or confirming that the former master, pursuer and scarred attacker are the same person.
 
+> [!warning]- Restricted retrospective comparison
+> [[Who Devastated the Outskirts Settlement]] is resolved on the owner confirmation and Wiley’s recollection of Soren’s later confession to Diane, Grayson, Thornwick and Weary. Jonks is not among the confirmed witnesses. This does not identify Jonks’s former master or wealthy pursuer, or establish that he knew his earlier suspicion was incorrect. Retain the distinct unresolved identities; no new discovery anchor.
+
 ## Discoveries
 
 ### Sessions Referencing This Mystery

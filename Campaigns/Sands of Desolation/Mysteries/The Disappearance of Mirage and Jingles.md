@@ -35,9 +35,13 @@ tags: []
 
 ## What We Know
 
-- [[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]]: Mirage is struck and dragged away by an unidentified attacker; Jingles vanishes, leaving a clown nose coated in a strange substance, which the party jars. Neither fate is confirmed.
+- [[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]]: Mirage is struck and dragged away by an unidentified attacker; Jingles vanishes, leaving a clown nose coated in a strange substance, which the party jars. Neither fate is confirmed; both remain Presumed Dead, not confirmed Dead. Mirage’s symbolic burial did not include a recovered body.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Pong Lenis|Pong Lenis]] (Session 51):** The jar holding Jingles’s nose is intact and entrusted to Isabelle. Separately spilled [[Campaigns/Sands of Desolation/Other/Pink Resin|Pink Resin]] is magical, has no identified school, originates from an **Outer Plane**, and spreads through the cart’s wood. The exact plane is unknown; the Far Realm was suggested but not established. A sample display case is commissioned. Neither character’s fate is established, nor is a direct link between the resin and the Fox’s Shadowfell origins.
+- **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Session 50]]:** The jar was initially believed broken.
+- **[[Campaigns/Sands of Desolation/Session Journal/Pong Lenis|Pong Lenis]] (Session 51):** The jar holding Jingles’s nose is established to be intact and entrusted to Isabelle. Separately spilled [[Campaigns/Sands of Desolation/Other/Pink Resin|Pink Resin]] is magical, has no identified school, originates from an **Outer Plane**, and spreads through the cart’s wood. The exact plane is unknown; the Far Realm was suggested but not established. A sample display case is commissioned. The spilled Pink Resin has not been proven identical to the strange coating on the nose. Neither character’s fate is established, nor is a direct link between the resin and the Fox’s Shadowfell origins.
+
+> [!warning]- Restricted disappearance evidence
+> The player retrospectively recalled possible Fox involvement in Jingles’s disappearance. The actual disappearance, nose and strange substance are the witnessed clues. No confirmed captor, killer or death is established; preserve the suspicion without assigning responsibility.
 
 ## Discoveries
 
@@ -177,5 +181,6 @@ if (!hasAssociations) {
 
 ## Related Notes
 
-- [[Worlds/Astodan/People/The Curator|The Curator]] — apparent corruption and network.
-- [[Campaigns/Sands of Desolation/Quest Board/Secure and Free the Core|Secure and Free the Core]] — current objective.
+- [[Campaigns/Sands of Desolation/The Party/Mirage|Mirage]] and [[Campaigns/Sands of Desolation/The Party/Jingles|Jingles]] — individual disappearance records.
+- [[Campaigns/Sands of Desolation/Other/Pink Resin|Pink Resin]] — separately analyzed, not proven to be the nose coating.
+- [[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|Session 34]]; [[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Session 50]]; [[Campaigns/Sands of Desolation/Session Journal/Pong Lenis|Session 51]].

@@ -52,6 +52,8 @@ tags: []
 > [!warning]- Supplemental player recollection (Dalton, December 5, 2026)
 > Dalton clarifies the disturbing statement was during the cave encounter, not Thrax’s conversation. The speaker is unidentified. He recalls, uncertainly, “something about his skin being peeled off or something lol. Or that he was beyond saving.” This is not exact dialogue, confirmation of the son’s fate, or evidence of literal skinning.
 
+- **[[Burn that shit]] (Session 38):** Thrax claims to know where Thornwick’s son is and who has him. No location, captor or independently verified knowledge is established.
+
 - **[[Code Names for Gay Sex]] (Session 50):** Thornwick asks the Efreeti to undo his son’s abduction. Unable to alter the distant past, it instead changes his son’s heart to accept Thornwick as his father. The wish supplies no location, proof of safety, release from captivity or reunion. See [[Jonks's Efreeti Bottle]].
 
 
@@ -62,6 +64,8 @@ tags: []
 
 - **[[The Shadows Loom]] (Session 64):** Thornwick senses a familiar presence associated with his son, apparently chained in a keep within the distant city. He believes he is closer than ever and intends to rescue him. No independent identification, precise location, guard identity or condition is established. It is not confirmed that this keep is the castle seen in Session 13.
 
+- **[[Waffles cries after a rock]] (Session 66):** Damien offers to help Thornwick find his son in return for earlier assistance. This is a commitment, not a new discovery about Johnwick’s whereabouts.
+
 - **[[Rest in Embers]] (Session 67):** [[Chalar-Nali]] has not seen Thornwick’s son. Her possible city route does not identify the keep or confirm his condition. The rescue remains [[Reunite Thornwick with His Son]].
 
 > [!warning]- Supplemental player recollection (Dalton, December 11, 2026)
@@ -71,7 +75,7 @@ tags: []
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Skull and Bones|Skull and Bones]] (Session 76):** The party believes a secret route to the castle will become available after two spires are destroyed. The son’s actual location, condition and identity remain unverified.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/A Change of Feathers|A Change of Feathers]]–[[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]] (Sessions 77–78):** Frell and Slick promise information about a secret entrance to the City of Brass once the northern spire is destroyed. That condition is met. The route and the son’s location and condition remain unknown; no independent sighting or reunion occurs.
+- **[[Campaigns/Sands of Desolation/Session Journal/A Change of Feathers|A Change of Feathers]]–[[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]] (Sessions 77–78):** Frell and Slick promise information about a secret entrance to the City of Brass once the northern spire is destroyed. That condition is met. The promised route has not been disclosed, and the son’s location and condition remain unknown; no independent sighting or reunion occurs. The S13 scrying remains the last direct sighting of Johnwick.
 
 ## Discoveries
 

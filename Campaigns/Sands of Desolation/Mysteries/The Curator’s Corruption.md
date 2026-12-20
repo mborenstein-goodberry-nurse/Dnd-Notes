@@ -176,5 +176,7 @@ if (!hasAssociations) {
 
 ## Related Notes
 
+- [[The Mausoleum’s Unidentified Enemy]] — separate unresolved question of what the test was designed to prepare heroes to fight.
+
 - [[Worlds/Astodan/People/The Curator|The Curator]] — apparent corruption and network.
 - [[Campaigns/Sands of Desolation/Quest Board/Secure and Free the Core|Secure and Free the Core]] — completed objective.

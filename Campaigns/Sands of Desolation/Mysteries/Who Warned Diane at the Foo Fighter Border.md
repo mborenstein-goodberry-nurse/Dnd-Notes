@@ -34,7 +34,7 @@ tags: []
 ## What We Know
 
 - At the Foo Fighter border in [[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]], after the storm pursuit, Diane experienced a **direct mental** communication warning against trespass.
-- The exact wording, source, whether it was the actual *Sending* spell, and the reason for the territorial boundary are **unverified**. The storm simultaneously stopped at the border, but any shared cause is an inference.
+- The exact wording, source, precise method and the reason for the territorial boundary are **unverified**. Later retrospective clarification explicitly establishes that the communication was **not the Sending spell**. The storm simultaneously stopped at the border, but any shared cause is an inference.
 - This warning was **not** the earlier physical note delivered by Pleasure. There is **no evidence** that they came from the same person.
 
 ## Discoveries

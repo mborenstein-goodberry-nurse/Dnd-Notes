@@ -192,6 +192,10 @@ if (!hasAssociations) {
 
 ## Related Notes
 
+- [[What Became of Falatir]] — his fate and bargain remain unresolved.
+- [[Restore Isabelle's Soul]] — three of four fragments recovered; Active, on hold following Isabelle's departure in Session 79.
+- [[Falatir's Concealed Coin]] — independent unresolved identity/purpose of the coin.
+
 - [[It Begins...|Session 1]] — Falatir's search and the shadowy figure.
 - [[Falatir]] — companion associated with this question.
 - [[Campaigns/Sands of Desolation/Session Journal/We Give a Celestial a Piss Kink|Session 4]] — Xerac's bargain and the second card.

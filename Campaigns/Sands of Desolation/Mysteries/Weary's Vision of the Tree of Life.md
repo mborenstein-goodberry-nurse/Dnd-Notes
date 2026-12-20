@@ -4,7 +4,7 @@ date: 12-08-2026
 campaign: Sands of Desolation
 world: Astodan
 status: "Resolved"
-summary: "What did Weary's Wild Magic vision represent? The party interprets it as a possible future in which they failed to prevent the devastation at the Tree of Life."
+summary: "What did Weary's Wild Magic vision represent? The Session 57 crisis echoed elements of the vision but differed in outcome; its immediate significance is resolved, not the underlying surge mechanics."
 people:
 - '[[Weary]]'
 - '[[Bastion]]'
@@ -39,7 +39,10 @@ tags: []
 - [[The Battle Rages On]]: A Wild Magic surge presents a vision described as a glimpse of the future: Bastion falls, bodies lie scattered, Bane stands before the great tree, and necrotic energy pours from a rift in it. The surge classification (good, bad or natural) is unknown. No event depicted is confirmed to have happened or to be inevitable.
 - Bane’s presence does not establish responsibility or a change in allegiance.
 
-- **[[The Gay Clicker]]:** Bane attacks Bastion and the orb is stolen amid necrotic magic at the Tree of Life. Bastion and Narci survive, unlike the feared outcome. The player interprets the vision as a possible future if the party failed; elements occurred but the actual outcome differed. Resolved on that interpretation, not a DM-confirmed explanation of the surge mechanics.
+- **[[The Gay Clicker]]:** Bane attacks Bastion and the orb is stolen amid necrotic magic at the Tree of Life. Bastion and Narci survive, unlike the feared outcome. Weary’s player interprets the vision as a near-term possible future if the party failed; elements occurred but the actual outcome differed. The corresponding crisis concluded in Session 57, providing a natural endpoint for this immediate vision question. **Resolved** for purposes of the current review; this does not establish prophecy, a counterfactual timeline, the precise nature of the surge or a guaranteed deadline for every vision. Reopen only if meaningful later evidence warrants it.
+
+> [!warning]- OOC interpretation and review boundary
+> In the Stage 7 review, Weary’s player recalled another future vision involving him and Diane facing a two-headed dragon with the town and party devastated, whose feared outcome did not occur. He interprets these as near-term visions, not necessarily inevitable or indefinitely outstanding predictions. This is owner recollection and interpretation, not a DM-confirmed surge mechanic; the other vision's exact discovery and resolution dates are not added here. No unrevealed Wild Magic table entries consulted. See [[Review Standards and Scope]] for the provisional event-based closure standard; revisit the general convention during v3 if desired.
 
 ## Discoveries
 

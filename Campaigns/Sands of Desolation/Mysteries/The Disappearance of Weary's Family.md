@@ -58,6 +58,8 @@ tags: []
 - **[[Collin Fucks Me In-Game]] (Session 62):** Both parents are freed. Ernon explains that they feared Warrick was coming after them and hid in the mountains. They descended after hearing about newly available land and were captured by what Ernon believes was a wraith. He reports that they had no sending stone, explaining the failure of Weary's earlier magical contact attempts. Weary gives him a stone for future communication. This is Ernon's testimony, not independent proof that Warrick intended harm. The precise logistics of the stopped letters are not separately established.
 - **Resolution:** The central disappearance question is answered: the parents hid out of fear, were captured while investigating the land, and have been found and freed. The keep's origins, corruption, and fate of other missing residents are distinct questions tracked in [[The Corruption of Weary's Keep]]. Wonder's disappearance is not resolved by this reunion.
 
+- **[[Hit the Ground Running]] (Session 68 — subsequent confirmation):** Ernon and Divari are reunited with Weary during Tangambalanga’s recovery. This confirms the family’s reunion but does not advance the last meaningful discovery beyond Session 62; no reconciliation with Warrick is established here.
+
 ## Discoveries
 
 ### Sessions Referencing This Mystery

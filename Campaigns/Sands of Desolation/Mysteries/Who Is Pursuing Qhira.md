@@ -35,7 +35,9 @@ tags: []
 
 ## What We Know
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Qhira warns that someone may pursue her and kill those accompanying her, but declines to identify them. She seeks materials from the Necropolis for a year-long experiment and mentions a rare opportunity involving the dark spires. The purpose of the experiment and any relationship to the pursuer are unknown.
+- **[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Qhira warns that someone may pursue her and kill those accompanying her, but declines to identify them. She seeks materials from the Necropolis for a year-long experiment and mentions a rare opportunity involving the dark spires. At S79 the detailed purpose of the experiment and its relationship to the pursuer were unknown.
+
+- **Later research context, Sessions 89–90:** Qhira investigates regenerative material and proposes a necrotic weapon module. See [[Develop a Necrotic Weapon Module]] and [[The Regenerative Material of the Necropolis]]. These are established research developments, not evidence of the pursuer’s identity or motive, or proof that the module fully represents her year-long experiment. No new pursuit discovery anchor.
 
 ## Discoveries
 

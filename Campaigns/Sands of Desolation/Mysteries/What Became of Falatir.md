@@ -37,8 +37,10 @@ tags: []
 
 ## What We Know
 
-- Falatir sacrificed himself in connection with Isabelle’s return in Session 9. His ultimate fate is not established.
-- In Session 12, the Fox privately claimed he traded himself into servitude for her partial return. In Session 52, Isabelle recalls the Fox’s claim that the lich absorbed Falatir and its offer to restore him in exchange for compliance. These are unverified claims.
+- **[[Campaigns/Sands of Desolation/Session Journal/We Give a Celestial a Piss Kink|Session 4]]:** Falatir signed Xerac’s contract to obtain a shard, promising his soul and service after death; the claim could pass to Xerac’s successor. The ultimate enforcement and identity of any successor are unknown.
+- **[[Campaigns/Sands of Desolation/Session Journal/Falatir's Sacrifice|Session 9]]:** Falatir sacrificed himself in connection with Isabelle’s return. Wiley retrospectively confirms that he expended his life to restore Isabelle; this establishes the purpose of the sacrifice, not his permanent death, present location or ultimate fate. Preserve Presumed Dead rather than confirmed Dead.
+> [!note]- Private testimony and later recollection
+> In Session 12, the Fox privately claimed he traded himself into servitude for her partial return. In Session 52, Isabelle recalls the Fox’s claim that the lich absorbed Falatir and its offer to restore him in exchange for compliance. These are attributed, unverified claims; do not infer the Fox or Xerac presently possesses the soul or establish which claim takes precedence.
 - The precise effect of Xerac’s earlier contract and Falatir’s present state, location and freedom remain unknown. Isabelle’s primary restoration objective concerns her own soul; no separate rescue or resurrection quest is established.
 
 ## Discoveries

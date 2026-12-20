@@ -4,8 +4,7 @@ date: 12-06-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Unresolved
-summary: Who did Graves mean by his son when demanding him back from Arthur, and what is the significance of his later reference to his boys and
-  apology to Arthur?
+summary: "Who did Graves mean when he demanded the return of his son from Arthur?"
 people:
 - '[[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]'
 - '[[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]]'

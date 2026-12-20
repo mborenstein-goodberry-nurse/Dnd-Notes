@@ -4,7 +4,7 @@ date: 12-07-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: Gork’s soul was exchanged to bring Ozzy back, and his body remains unresponsive with the Material Plane party. Who received his soul, where is it, and can it be recovered?
+summary: "Gork’s soul was exchanged to bring Ozzy back. His unresponsive body was last confirmed with the Material Plane party in Session 68. Who received his soul, where is it, and can it be recovered?"
 people:
 - '[[Worlds/Astodan/People/Gork|Gork]]'
 - '[[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]]'

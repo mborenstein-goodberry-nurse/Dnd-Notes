@@ -42,7 +42,7 @@ tags: []
 - **[[Let us Battle!]]:** The attackers demand the return of something they claim to have safeguarded for millennia; the journal identifies them as the guardians of the orb halves. Their demand does not explain their alliance.
 - **[[Thornwick Fingered Gideon... TO DEATH!!!]]:** Both guardians are defeated inside [[Gaia's Cradle]]; both are killed and surviving invaders flee. Their purpose was not yet established.
 
-- **[[The Gay Clicker]]:** Narci concludes the guardians were protecting the orb halves from the undead. This answers the central question of their alliance. Their means of return, the mechanics of the breach and the origin of the alliance remain historical loose ends, not reasons to keep the central mystery open.
+- **[[The Gay Clicker]]:** Narci concludes the guardians were protecting the orb halves from the undead. Their earlier demand to recover the artifact they claimed to have guarded, the observed cooperation and the ensuing undead theft support Narci’s explanation of their common purpose. This is a sufficiently supported in-world explanation to close the central mystery, not independent proof of every motive. Their means of return, original guardianship, the mechanics of the breach and the origin of the alliance remain open historical questions.
 
 ## Discoveries
 

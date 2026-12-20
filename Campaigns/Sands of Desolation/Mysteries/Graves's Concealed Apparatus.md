@@ -4,15 +4,15 @@ date: 11-16-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: "Why does Graves Hellborne need his concealed life-support apparatus, and does it have other functions?"
+summary: "What is the concealed apparatus beneath Graves Hellborne’s appearance, why does he need it, and does it have other functions?"
 people:
   - "[[Worlds/Astodan/People/Graves Hellborne]]"
   - "[[Campaigns/Sands of Desolation/The Party/Weary]]"
 organizations: []
 places:
   - "[[Worlds/Astodan/Places/New Phyrexia]]"
-firstSeen: "[[Campaigns/Sands of Desolation/Session Journal/A Nice Chat with the Pirate King|A Nice Chat with the Pirate King]]"
-lastSeen: '[[The Unforgetting]]'
+firstSeen: "[[Campaigns/Sands of Desolation/Session Journal/The Session of Surge|The Session of Surge]]"
+lastSeen: "[[Campaigns/Sands of Desolation/Session Journal/A Nice Chat with the Pirate King|A Nice Chat with the Pirate King]]"
 aliases: []
 tags: []
 ---
@@ -34,15 +34,16 @@ tags: []
 
 ## What We Know
 
-- During Weary’s private [[Campaigns/Sands of Desolation/Session Journal/A Nice Chat with the Pirate King|A Nice Chat with the Pirate King]] conversation, temporary Truesight revealed machinery hidden by Graves’s appearance. Weary could **clearly recognize life support** as one of its functions.
-- Graves **did not verbally confirm** its nature or purpose. The cause of his dependence, its concealment, and any **additional abilities or benefits** remain unknown.
-- The fact of life-support equipment should not be promoted to a party-wide revelation unless Weary later shares it.
+> [!note]- Private character discoveries — Weary
+> - **[[Campaigns/Sands of Desolation/Session Journal/The Session of Surge|Session 15]]:** Temporary Truesight reveals scars, tubing and machinery concealed beneath Graves’s appearance. Only Weary is confirmed to have perceived these details; their precise function was not yet established.
+> - **[[Campaigns/Sands of Desolation/Session Journal/A Nice Chat with the Pirate King|Session 15.5]]:** During the private audience, Weary **clearly recognizes life support** as one function. This is the latest direct meaningful discovery about Graves’s apparatus.
+> - Graves **did not verbally confirm** its nature or purpose. The cause of his dependence, its concealment, and any **additional abilities or benefits** remain unknown. Do not promote Weary’s observation to party-wide knowledge unless disclosed.
 
 
-- **Scope:** Weary privately recognized life support as one function. This is a partial answer; why Graves requires it and any other functions remain unknown.
+- **Scope:** One function was privately recognized, supporting Partially Answered; necessity and other functions remain unknown. See the private evidence above.
 
 > [!note]- Private character evidence — Session 86.5 (not shared party knowledge)
-> - **[[The Unforgetting]]:** In a vision of the family farewell, Soren observes that he is connected to a machine through his chest. This provides a possible comparison with Graves’s later life-support apparatus, not evidence that they are the same machine or use the same technology.
+> - **[[The Unforgetting]]:** In a vision of the family farewell, Soren observes that he is connected to a machine through his chest. This provides a possible comparison with Graves’s later life-support apparatus, not evidence that they are the same machine or use the same technology. A comparative clue, not a new discovery about Graves’s apparatus; the last direct discovery remains S15.5.
 
 ## Discoveries
 
@@ -182,7 +183,7 @@ if (!hasAssociations) {
 
 ## Related Notes
 
-- **[[Campaigns/Sands of Desolation/Session Journal/A Nice Chat with the Pirate King|A Nice Chat with the Pirate King]]:** First recognized by Weary. Compare [[Worlds/Astodan/People/Graves Hellborne]] and [[Campaigns/Sands of Desolation/The Party/Weary|Weary]].
+- **[[Campaigns/Sands of Desolation/Session Journal/A Nice Chat with the Pirate King|A Nice Chat with the Pirate King]]:** Life support privately recognized by Weary in S15.5, following the S15 observation. Compare [[Worlds/Astodan/People/Graves Hellborne]] and [[Campaigns/Sands of Desolation/The Party/Weary|Weary]].
 
 > [!warning]- Stage 2 — restricted supplemental evidence
 > December 1 retrospective conversation attributes Graves’s cybernetic modifications to Zayn Elrash. Extensive replacements and enhancement fluids are qualified player recollection; Weary privately recognized life support but the complete purpose, necessity, construction and additional functions remain unresolved. No mechanical vulnerability established.

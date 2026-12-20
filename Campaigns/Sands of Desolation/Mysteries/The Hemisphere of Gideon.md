@@ -206,7 +206,7 @@ if (!hasAssociations) {
 - [[Battle for the Bulge|First documented session]]
 - [[Cave Divers be Like|Session 7]] — guild examination, Equalizer War estimate, and protective metal plate.
 - [[Falatir's Sacrifice|Session 9]] — last documented report to Queen Isabel (not a second physical examination).
-- [[Find the Hidden Relic in the Towers (1 of 2)]] — retrieval Completed in Session 5; this mystery remains Unresolved.
+- [[Find the Hidden Relic in the Towers (1 of 2)]] — retrieval Completed in Session 5; at that historical checkpoint the identification mystery remained Unresolved. Drax subsequently identified the component in S11; Narci clarified the ancient utility purpose in S52.
 
 > [!warning]- Out-of-Character / Reconstruction Provenance
 > Session 5 extraction is supported by the old written account plus the player's 2026-11-06 firsthand recollection; the Strength check itself was not recorded. B09 establishes possession at the start of Session 6. The player expressly chose **Completed (Session 5)** for the retrieval quest on 2026-11-08, without resolving the artifact's function. B11/B12 record the guild examination in Session 7. Session 9 records the latest **reference/report**, not the latest examination. Drax's dating is an expert's tentative assessment, not independent proof. No later revelations are asserted.

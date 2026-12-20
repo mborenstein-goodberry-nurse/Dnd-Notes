@@ -177,5 +177,7 @@ if (!hasAssociations) {
 
 ## Related Notes
 
+- [[Who Warned Diane at the Foo Fighter Border]] — separate direct mental warning, no common sender established.
+
 - **[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]]:** Pleasure’s delivery; see [[Worlds/Astodan/People/Pleasure]], [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], and [[Worlds/Astodan/Places/New Phyrexia]].
 
