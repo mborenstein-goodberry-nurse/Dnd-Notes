@@ -338,7 +338,12 @@ if (mysteries.length) {
 
 ### Unique Abilities
 
+**Historical build (OOC):** Working level 16 at S57–71. Circle of the Moon Druid confirmed in S69; Barbarian strongly supported by Rage; exact levels/subclass unknown. Awakening as brown bear vs self-described bearfolk unresolved. Demonstrated Rage followed by owlbear shape (S69) and Ice Spider Queen form (S70); these are campaign evidence, not a normal universal Wild Shape rule or a new ancestry. S71 two spine incidents, Constitution saves and paralysis recorded; cause and full mechanics unknown.
+
 ### Inventory
+
+- Received former Owlbear axe via Thornwick S58, used its scent for tracking; exact axe/relic identity and post-death custody unknown.
+- Isabel's family tree recovered S70 and given to Diane. No verified remaining equipment or relic possession.
 
 **Class evidence:** A33 00:19–00:24; Rage is strong evidence of Barbarian but exact levels and subclass are unconfirmed.
 

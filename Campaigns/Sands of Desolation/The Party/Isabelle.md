@@ -413,6 +413,17 @@ if (mysteries.length) {
 
 ## Additional Details
 
+### Unique Abilities
+
+**Historical build (OOC):** Human, final working level 16 at voluntary retirement S79; starting working 11 (12 possible). Circle of Wildfire Druid / Peace Domain Cleric supported by fiery companion and Emboldening Bond in S62; player agrees, class split unverified. Haste and Sanctuary demonstrated S70. Fiery bird died in S62; continuation/resummoning unverified. S70 **42 psychic damage and 42 maximum HP reduction**; no established permanence or current HP. No additional class inferred from commissioned construct or spells.
+
+### Inventory
+
+- Unnamed autodog (steel defender commissioned for 500 gp S11, bonded S12) accompanied Isabelle to Sirvana S79. Its full individual stats and bond mechanics are unknown; do not infer Artificer levels or create a separate note.
+- [[Campaigns/Sands of Desolation/Other/Deck of Many Things|Deck of Many Things]] question (likely Vizier) gained S47; use unconfirmed. Living armor taken for the night S51; continued use/attunement unknown. Jingles's intact nose jar entrusted S51.
+- Instrument of the Bards bandore-to-lyre commission S52: **25 gp paid, 25 gp outstanding** at that checkpoint; delivery, subtype and later custody unknown.
+- Remaining [[Campaigns/Sands of Desolation/Other/Bag of Beans|beans]] after S31 retained by Isabelle; likely one planted S62, exact remaining stock unknown. Soul fragments three of four recovered, not a complete restored-soul mechanic.
+
 > [!warning]- ✧ Out-of-Character / Reconstruction Provenance
 > - **Source scope:** Reconstructed Sessions 9–12 and Batch 4 review. Session 10 has only its original short journal; Session 11–12 details were reconstructed from recordings and reviewed notes.
 > - **Not independently established:** Isabelle's physical appearance, exact death circumstances or killer, her exact class-level split (Wildfire/Peace supported, not independently inspected), and the exact fate of Falatir. The Session 52 clarification establishes four fragments, three recovered; the older five-fragment claim is preserved as attributed testimony.

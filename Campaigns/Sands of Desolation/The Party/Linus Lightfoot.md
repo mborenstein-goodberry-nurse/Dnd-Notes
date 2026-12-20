@@ -309,3 +309,11 @@ if (mysteries.length) {
 **Departure (OOC):** Last confirmed in the Luciferian Caldera in Session 22; possible presence later is unverified. Player Departed was confirmed December 12, 2026, not a known in-world departure date or fate. The status checkpoint points to last supported campaign presence.
 
 ## Additional Details
+
+### Unique Abilities
+
+**Historical build (OOC):** Aasimar Bard, working level 12 at S20 introduction and final working level 13 under the party progression; subclass and exact sheet level unverified. Demonstrated Healing Hands and Bardic Inspiration (S20); Charm Monster on Cinderfang (S22) permitted questioning, not lasting allegiance. No later advancement inferred.
+
+### Inventory
+
+No supported unusual equipment or final individual inventory identified.

@@ -1,6 +1,6 @@
 # Stage 5 — Pass 4 Review: Active Character Builds and Personal Reference Sheets
 
-**Status:** all 16 owner approval decisions approved December 19, 2026; implementation complete, local Live Review pending. Imported/committed final Pass 3 attunement overlay confirmed by owner. Work is scoped to SOD-Migration historical canonical S90 / legacy S94, December 11, 2026, with explicitly dated supplemental evidence. No Production merge.
+**Status:** all 16 owner approval decisions approved December 19, 2026; implementation complete; all six Live Review checks and local import/Git checkpoint owner-approved. Imported/committed final Pass 3 attunement overlay confirmed by owner. Work is scoped to SOD-Migration historical canonical S90 / legacy S94, December 11, 2026, with explicitly dated supplemental evidence. No Production merge.
 
 ## Approval and implementation
 
@@ -20,7 +20,7 @@
 | 12 | Waffles — build and personal character reference | Crown 13/Hexblade 4, Type 1 Malison, three attacks with pact weapon, separate spell pools, saving throws, weapon mechanics and prior owner confirmation retained. |
 | 13 | Diane — build and expanded character reference | Life 15/Stars 2, stable features/feats, healing rulings, dated sheet stats, slot capacity, spell-list and equipment reference. |
 | 14 | Weary — build and expanded character reference | Wild Magic Sorcerer 16/Trickery Cleric 1, stable features/feats and resource limits, class-specific casting, dated sheet stats and list, S90 conditions. |
-| 15 | Character-sheet discrepancies and evidence boundaries | Diane CON save +2 vs expected +9 absent extra modifier; CR2 heading vs CR3 at Cleric 15; CD two uses + amulet; no Roll20 changes. Weary sorcerer-only vial, distinct cleric DC, later stats not S90, no future Sorcerer 18 feature. |
+| 15 | Character-sheet discrepancies and evidence boundaries | Diane CON save +2 on original PDF; actual +9 now owner-confirmed; CR2 heading vs CR3 at Cleric 15; CD two uses + amulet; no Roll20 changes. Weary sorcerer-only vial, distinct cleric DC, later stats not S90, no future Sorcerer 18 feature. |
 | 16 | Personal reference continuity and implementation | Production comparison; existing roleplay and history retained; current resolved family search historical, remaining mysteries linked. No new reference records or schema. |
 
 ## Evidence and future integration
@@ -43,3 +43,8 @@
 ## Verification and scope
 
 16 existing mechanical records reviewed; no new IDs. 111 total / 72 reviewed / 39 queued. Pass 5: 32; Pass 6: 7. Static ZIP/path/metadata/link checks and preservation of original historical narratives performed; owner-side Obsidian rendering and local Git checkpoint remain unverified. No branch merge, deletion, renaming, shared rules, item notes, quests, mysteries, journals, transcripts, sources, assets, or companion/vehicle profiles changed.
+
+
+## Pass 4 final owner checkpoint
+
+Owner approved all six Pass 4 Live Review checks and local import/Git checkpoint on December 19, 2026. Owner separately confirmed Diane’s Constitution saving throw is +9, correcting the displayed +2 discrepancy in the original dated PDF. Pass 4 reference correction included in Pass 5; original PDF unchanged. Production/migration personal references will be reconciled at live integration using the latest versions, preserving both reviewed stable mechanics and live S91 information. Owner-reported local state; no direct Obsidian or Git inspection.

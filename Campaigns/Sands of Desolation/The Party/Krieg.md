@@ -318,7 +318,11 @@ if (mysteries.length) {
 
 ### Unique Abilities
 
+**Historical build (OOC):** Tiefling, working level 9 at last supported active PC checkpoint (S4); class unknown. Later level 11–12 is possible but unverified. S10 recap establishes transformation to an imp/sidekick and S11 companion appearance. Keep the same historical PC identity; no presumed Imp statblock, independent companion note, reversible transformation or later advancement.
+
 ### Inventory
+
+Individual gear, sidekick progression and later custody unknown.
 
 > [!note]- Legacy alignment (OOC)
 > Prior recorded alignment: **Unaligned**. Independent confirmation was not located in the in-scope evidence review; current alignment metadata is Unknown. The prior value is retained here for provenance, not established canon.

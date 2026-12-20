@@ -302,5 +302,10 @@ if (mysteries.length) {
 
 ## Additional Details
 
+### Mechanical continuity (OOC)
+
+- **Companion:** Diane's pinto horse; leveled animal companion sheet established, exact level and stats not verified. Batch 24 records discussion in A42 13 and A43 125–133: remembered/discussed **STR 20, INT 2, WIS 12**, and level 17 mentioned in a question, not independently verified for either individual. Do not copy these into a statblock or infer a PC-level progression. See [[Batch 24 - Reconstruction Record]].
+- S79 studded leather horse armor obtained by Diane through barter, separately for both horses. No inferred armor class or extra mechanical benefit. Pulls [[Campaigns/Sands of Desolation/Other/Aceso Aid|Aceso Aid]] with the other horse; both deliberately left at Western Border Gate S81. No confirmed retrieval.
+
 Status reflects last established alive, not a new sighting. No inferred level, additional mechanics or confirmed reunion. Sources: [[Aceso Aid]], original character sheets as recorded in [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]], and the session journals.
 

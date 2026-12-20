@@ -4,7 +4,7 @@ subtype: PC
 date: 05-08-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Tabaxi Way of Shadow monk; died and returned as a barbarian, then transformed into smoke and the axe. Player
+summary: Tabaxi former Way of Shadow monk; returned as a Barbarian after death, then became smoke and transformed into the axe. Player
   Departed; not confirmed dead at departure.
 status: Player Departed
 attitude: Helpful
@@ -14,8 +14,8 @@ tags: []
 statusAsOf: '[[Anyone and Everyone]]'
 player: Daniel
 race: '[[Tabaxi]]'
-class: '[[Monk]]'
-subclass: '[[Way of Shadow]]'
+class: '[[Barbarian]]'
+subclass: null
 level: 16
 home: null
 location: '[[Hallowed Bastion]]'
@@ -63,9 +63,9 @@ startingLevel: 16
 
 ## Description
 
-A bald [[Tabaxi]] monk, played by Daniel. Mason confirms the race, class and existing profile spelling; [[Way of Shadow]] is explicitly confirmed during the Shadow Arts discussion in [[Old Friends, New Allies|Old Friends, New Allies]] (Session 79). Level 16 is carried from the Material Plane party checkpoint, not an independently inspected sheet.
+Introduced as a bald [[Tabaxi]] monk, played by Daniel. Mason confirms the race, class and existing profile spelling; [[Way of Shadow]] is explicitly confirmed during the Shadow Arts discussion in [[Old Friends, New Allies|Old Friends, New Allies]] (Session 79). Level 16 is carried from the Material Plane party checkpoint, not an independently inspected sheet.
 
-After his confirmed death in Session 83, he returns alive with red fur and visible veins of magic as a Barbarian, explicitly losing his Monk traits. This was a confirmed class change during his last observed living form; the historical Monk/Way of Shadow metadata is deliberately retained by owner approval, pending Stage 5 mechanical reconciliation. Permanence and Barbarian subclass unknown.
+After his confirmed death in Session 83, he returns alive with red fur and visible veins of magic as a Barbarian, explicitly losing his Monk traits. This was a confirmed class change during his last observed living form; the class field now records **Barbarian** (owner-approved Stage 5 Pass 5), and the earlier Monk / Way of Shadow build is historical. Permanence, Barbarian subclass and exact post-rebirth sheet level unknown. The final transformation into the axe does not establish a continuing playable body.
 
 ## Background & History
 
@@ -323,7 +323,13 @@ if (mysteries.length) {
 
 ### Unique Abilities
 
+**Historical build (OOC):** Joined Tabaxi Way of Shadow Monk at working level 16, confirmed Shadow Arts discussion S79. Pass Without Trace, Shadow Step (S82) and monk language communication evidenced. After S83 death, restored as a red-furred Barbarian, explicitly losing monk traits; Barbarian subclass and exact post-rebirth statistics unverified. Working level 16 remains the historical party checkpoint, not a verified level of the transformed form. S84 smoke/axe transformation and player departure do not prove a later death or conscious habitation.
+- Arcane smoke effects seen: temporary at-will Call Lightning until long rest, moving Fog Cloud dispersed by exhalation, exhaustion (two levels in S79) and other temporary abilities. Do not infer ongoing features; S82 unrevealed 69 remains unrevealed.
+
 ### Inventory
+
+- [[Campaigns/Sands of Desolation/Other/Arcane Smokes|Arcane Smokes]]: 12 purchased with tonic for **175 gp** in S79; six reported S80, additional use S82. Remaining quantity and tonic mechanics unknown.
+- [[Campaigns/Sands of Desolation/Other/Axe of the Dwarven Lords|Axe of the Dwarven Lords]] borrowed S83; transformed form recovered by Grayson S84. Not Wasabi's current equipment.
 
 > [!note]- Private experience and unresolved identity
 > The goddess of wrath and madness belongs to the Dark Six. The Fury is a plausible identification but Mason is unsure; no confirmed proper name. No additional mechanical effects inferred.

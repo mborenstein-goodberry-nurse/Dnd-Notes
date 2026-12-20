@@ -303,5 +303,11 @@ if (mysteries.length) {
 
 ## Additional Details
 
+### Mechanical continuity (OOC)
+
+- **Historical sidekick:** gnome assistant/guide, no verified class, level, statblock or progression. S43 madness described as permanent at the time; persistence unknown.
+- S47 soul exchanged to return Ozzy after Void draw; body remains comatose/marionette-like, survives S50 fire and is treated S52. S68 body present in cart; healing injured flesh does not establish restored consciousness or soul. See restricted recovery testimony below; mechanism and permanent impossibility remain uncertain.
+- No new status or disposition assigned here. Later Session 91 Production developments explicitly held for integration.
+
 > [!warning]- ✧ Out-of-Character Knowledge
 > The player recalls that [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] later became particularly attached to Gork. Vanessa clarifies that the attachment was partly Ozzy teasing Thornwick. The soul exchange is now anchored to Session 47 by Emily’s contemporary recap. Mason recalls proposing resurrection and being told it would not work; timing, reason and whether recovery is permanently impossible remain unconfirmed. Warrick was not involved in the recruitment account. The Session 68 cart encounter is now integrated; subsequent disposition remains unknown. The exchange does not establish consent or his attitude toward Ozzy.

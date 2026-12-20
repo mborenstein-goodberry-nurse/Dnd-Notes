@@ -42,16 +42,16 @@ occupants:
 | Final working level | 17 (S78) |
 | Race | [[Changeling]] (confirmed; presented as human in earlier sessions). |
 | Control | Distinct people with overlapping histories; the controlling occupant determines the presented appearance. Do not assume identical HP, mental statistics or abilities. |
-| Appearance | Shapeshifting; individual reference appearances documented in the occupant profiles. |
+| Appearance | Shapeshifting; individual reference appearances documented in the occupant profiles. Custom historical Changeling unconsciousness rule: retains appearance of the controlling personality, not original form (Emily, September 28, 2024; restricted evidence below). |
 | Strength, Dexterity, Constitution | Exact historical values not verified. |
 | Other shared mechanical statistics | Not verified; individual class/subclass belongs on the occupant's profile. |
-| Injury | Leg shot off by Graves in S46; peg leg seared onto stump in S47. |
+| Injury and lost abilities | Leg lost S46 during extraction; Damien and Soren lost access to Arthur’s abilities, and were knocked unconscious. Peg leg seared onto stump S47; provider unknown. |
 | Final state | Destroyed by the northern spire blast in S78. |
 
 > [!warning]- Private reconstruction knowledge (OOC)
 > The campaign note-taker confirmed Changeling for all three occupants and the shared body. This is character metadata, not a claim that the party knew the ancestry at every earlier encounter. The independent awakened forms’ mechanics remain unverified.
 
-Arthur's final historical working level was 13 at S46; Damien and Soren share the original starting level 9 and final historical working level 17 at S78. These values do not establish independent post-awakening builds. At the S57 split the surviving body joined the Shadowfell group.
+Arthur's final historical working level was 13 at S46; Damien and Soren share the original starting level 9, working level 15 at S52, 16 at S57, and final historical working level 17 at S78. These values do not establish independent post-awakening builds. At the S57 split the surviving body joined the Shadowfell group.
 
 ## Occupants & Identity Reference
 
@@ -128,7 +128,7 @@ During [[Prison Scheming]] and [[Happy Hunger Games!]], the shared body presente
 
 ## Historical Inventory
 
-- Session 67: Damien takes custody of 3 [[Light Bomb|Light Bombs]] in the shared body's Bag of Holding. Four of six were expended across the two spire assaults. The party confirms two remain available; precise custodian unknown. No assumption that former shared inventory transferred to an individual after S78.
+- Session 67: Damien takes custody of 3 [[Campaigns/Sands of Desolation/Other/Light Bomb|Light Bombs]] in the shared body's Bag of Holding (Thornwick receives the other three). Four of six were expended across the two spire assaults. The party confirms two remain available; precise custodian unknown. No assumption that former shared inventory transferred to an individual after S78.
 
 ## Reconstruction Notes
 

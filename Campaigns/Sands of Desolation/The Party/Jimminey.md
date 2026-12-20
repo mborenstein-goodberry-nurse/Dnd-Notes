@@ -343,7 +343,12 @@ if (mysteries.length) {
 
 ### Unique Abilities
 
+**Historical build (OOC):** Level 16 Thri-Keen Lore Bard; Cutting Words supports subclass, telepathy and four arms recorded. Shatter and Heat Metal demonstrated; Suggestion use is not voluntary allegiance of its target. S62 ghost possession ended; no enduring possession power established.
+- S68 contract of servitude and S69 Absolute Damnation: progressive petrification; reported potential merregon outcome if he died, otherwise different infernal form. S70 survives to an Ice Devil (ice spear variant), fire immunity demonstrated against Goose's potion. Retired after banishment; no full current statblock, class feature access, contract release or reversal assumed. Original playable class/race fields retained.
+
 ### Inventory
+
+- Banjo and discarded exoskeleton head taken by Veldrin S70. Other possessions after banishment unverified.
 
 - [[Inscribed Golden Necklace]] — retained through Session 62; properties unknown.
 

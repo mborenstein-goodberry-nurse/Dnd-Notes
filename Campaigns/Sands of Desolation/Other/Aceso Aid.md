@@ -37,7 +37,13 @@ tags: []
 
 #### Stats
 
-The source provides **no mechanical vehicle statistics**, carrying capacity, speed, armor class, hit points, or confirmed magical properties. Check the character sheets or the DM's records before assigning them. No mechanical vehicle statistics have been established through Session 52.
+**Mechanical modifications (historical):**
+- S13 temporary leather treads created via Creation; deteriorated by S15. Replacement treads acquired with Owlbear's acorn (contemporary written notes, exact shop exchange unrecorded); fitted during S16 departure.
+- S50 cart damaged by fire and Rejuvenation Engine; S51 commissioned repairs, replacement wheels/rims, metal roof, five-foot extension, fireplace/chimney, grounding anchor, bedding/couch work and resin-floor removal/sample case. Repaired cart collected S52; individual completion of commissioned extras unverified.
+- S79 **30 iron spikes (3 gp)** installed/outfitted; two sets of studded leather horse armor obtained by barter. No specific AC, damage or movement rules established. Arcane Portable Ram, shovel, sledgehammer, holy water and cheese wheel were Diane's separate acquisition record, not confirmed current cart shelf stock.
+- S81 cart and both horses deliberately left at Western Border Gate. Retrieval and current condition remain unconfirmed; status retained.
+
+The source provides **no mechanical vehicle statistics**, carrying capacity, speed, armor class, hit points, or confirmed magical properties. Check the character sheets or the DM's records before assigning them. No mechanical vehicle statistics have been established through the historical S90 cutoff; the documented upgrades above do not establish those numbers or properties.
 
 ### Notes
 
@@ -59,13 +65,15 @@ The source provides **no mechanical vehicle statistics**, carrying capacity, spe
 
 ## Inventory & Shelf of Oddities
 
-Partial inventory through Session 52; historical storage does not establish current custody.
+Partial historical inventory through S81 (last confirmed vehicle location); prior storage does not establish S90 custody or remaining quantities.
 
 | Item | Quantity | Last documented storage / status | Evidence |
 |---|---:|---|---|
 | Jingles's jarred clown nose | 1 | Jar intact; entrusted to Isabelle in Session 51 | [[Campaigns/Sands of Desolation/Session Journal/Pong Lenis\|Pong Lenis]] |
-| [[Campaigns/Sands of Desolation/Other/Rejuvenation Engine\|Rejuvenation Engine]] | 1 assembled object | Removed from cart; elemental attendant takes control at Gaia's Cradle in Session 52 | [[Campaigns/Sands of Desolation/Session Journal/Lore Galore\|Lore Galore]] |
+| [[Campaigns/Sands of Desolation/Other/Rejuvenation Engine\|Rejuvenation Engine]] | 1 assembled object | Removed from cart; elemental attendant takes control at Gaia's Cradle S52; Skeletor steals it S57, subsequent whereabouts unknown | [[Campaigns/Sands of Desolation/Session Journal/Lore Galore\|Lore Galore]]; [[The Gay Clicker]] |
 | [[Campaigns/Sands of Desolation/Other/Pink Resin\|Pink Resin]] | One vial originally; wood sample commissioned | Vial spilled; contaminated wood removal and sample case commissioned, delivery unverified | [[Campaigns/Sands of Desolation/Session Journal/Pong Lenis\|Pong Lenis]] |
 | Pickles and beholder urine | Unknown | Lost in fire; gallon jug of substance called beholder piss purchased in Session 52, storage unconfirmed | [[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex\|Code Names for Gay Sex]]; [[Campaigns/Sands of Desolation/Session Journal/Lore Galore\|Lore Galore]] |
+| Iron spikes | 30 | Installed S79; cart left S81 | [[Old Friends, New Allies]] |
+| Studded leather horse armor | 2 sets | Outfitted both horses S79; left with horses S81, subsequent condition unverified | [[Old Friends, New Allies]] |
 
 *Wiley mentions additional destroyed items without a complete inventory. Leeches were a joke; player recalls no major additional losses. Do not infer that every commissioned furnishing was delivered or that all old supplies survived.*

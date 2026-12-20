@@ -292,5 +292,9 @@ if (mysteries.length) {
 
 ## Additional Details
 
+### Mechanical continuity (OOC)
+
+- **Animated skeleton:** raised S67 to help lift a beam, retained and named. No specific spell, duration, control limit, level or individual statistics verified. Last established Undead, not a confirmed permanent companion or proof of later animation.
+
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*

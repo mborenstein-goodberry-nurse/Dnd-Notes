@@ -177,3 +177,12 @@ Owner confirmed the final reactive-attunement overlay was imported and the local
 ## Stage 5 Pass 4 — active character mechanical documentation
 
 Keep the established PC infobox and metadata; organize mechanical evidence under Additional Details / Unique Abilities / Inventory with a separately dated personal cheat sheet where one already exists. Do not infer a whole multiclass build from a spell or a temporary effect, or count summons as characters without independent evidence. Campaign-specific items use path-qualified links; shared rules remain shared. Sheet discrepancies are flagged rather than edited on Roll20. Date later supplemental sheet stats, spell lists and alignment attribution; never treat them as current historical freeze resources. Preserve live Production changes for the dedicated integration. No proactive surge decoding.
+
+
+## Pass 4 final owner checkpoint
+
+Owner approved all six Pass 4 Live Review checks and local import/Git checkpoint on December 19, 2026. Owner separately confirmed Diane’s Constitution saving throw is +9, correcting the displayed +2 discrepancy in the original dated PDF. Pass 4 reference correction included in Pass 5; original PDF unchanged. Production/migration personal references will be reconciled at live integration using the latest versions, preserving both reviewed stable mechanics and live S91 information. Owner-reported local state; no direct Obsidian or Git inspection.
+
+## Stage 5 Pass 5 — historical characters and companions
+
+Historical PC level fields are last supported working campaign values, not claims of individual sheet inspection or current transformed-form statistics. Distinguish original playable build, confirmed last playable class change and subsequent non-PC transformation; only Wasabi's approved class/subclass metadata changed for this pass. Current companion statistics require character-specific evidence; shared Bestiary notes are rule references, not inferred statblocks. Retain qualified module/level reports, temporary vs enduring injuries, separate bodies/identities, equipment last supported custody, and unknown final locations. Vehicle modifications do not constitute inferred AC, speed, HP or capacity. The historical S90 cutoff and restricted source boundaries remain. Preserve later Production information for live integration.

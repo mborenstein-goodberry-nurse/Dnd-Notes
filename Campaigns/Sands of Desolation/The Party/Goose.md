@@ -325,7 +325,11 @@ if (mysteries.length) {
 
 ### Unique Abilities
 
+**Historical build (OOC):** Raccoonfolk Druid; individual level and subclass unknown. S70 used Charm Monster on a Black Guard and threw a potion at transformed Jimminey whose fire immunity negated the damage. Specific potion, charges, manufacturing method and spell preparation unknown. No additional ancestry traits or class assigned.
+
 ### Inventory
+
+Collected trash and offered potions for sale; no dependable stock, prices or retained quantities established.
 
 > [!note]- Historical character metadata (OOC)
 > Earlier alignment field: **Unaligned**. Unverified legacy classification, not a current confirmed alignment.

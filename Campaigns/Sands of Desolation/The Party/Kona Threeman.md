@@ -351,7 +351,12 @@ if (mysteries.length) {
 
 ### Unique Abilities
 
+**Historical build (OOC):** Kobold Glamour Bard / Order Cleric (confirmed), joining working 13 and final working 14 at S47 under approved Batch 14 convention. Exact levels unknown. Order's Demand recorded S38, Dimension Door S40; Order Domain confirmed S44. Four levels of exhaustion at death S47 are historical conditions, not present statistics.
+
 ### Inventory
+
+- [[Campaigns/Sands of Desolation/Other/Pink Resin|Pink Resin]] extracted S44; subsequent sample storage/custody qualified in item and [[Campaigns/Sands of Desolation/Other/Aceso Aid|Aceso Aid]] notes. Spent five Omnomicon charges on Waveland S44; not proof of possession afterward.
+- His corpse reanimated as JK/KJ, entirely consumed by the [[Campaigns/Sands of Desolation/Other/Rejuvenation Engine|Rejuvenation Engine]] S50; no body or inventory carried forward by assumption.
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > Zach and the player confirm College of Glamour Bard / Order Domain Cleric. Class levels remain unknown; final working level 14 is inferred from the approved Batch 14 shared progression. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]].

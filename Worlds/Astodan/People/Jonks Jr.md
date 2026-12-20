@@ -315,6 +315,11 @@ if (mysteries.length) {
 
 ## Additional Details
 
+### Mechanical continuity (OOC)
+
+- **Historical companion:** undead from S17 animation (Wiley later recalls a demon), lost in cavern collapse, returned as the same individual in tanarukk form via Summon Greater Demon, DM-confirmed. No full statblock or guaranteed summoning/recovery mechanic.
+- S65 permanent Raven Queen-associated mark, effect unknown; S74 confirmed death in the Nightwalker encounter, exact cause unconfirmed. Not currently assumed undead or resummonable. JK/KJ (Kona's former corpse) was distinct and consumed S50.
+
 > [!warning]- Classification
 > His **last living form was demonic / tanarukk**. He is Dead as of Session 74, not currently established as undead or summonable. His earlier loss was not a permanent-death confirmation. Wiley discussed possible future summoning but did not specify the mechanics.
 

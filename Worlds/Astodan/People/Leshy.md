@@ -307,12 +307,13 @@ if (mysteries.length) {
 | --- | --- |
 | Base creature | Treant |
 | System | Animal Companions module |
-| Attacks | Four |
+| Attacks | Four (documented; exact action/resource limits not established) |
 | Critical range | 19–20 |
-| Known feat | [[Skill Expert]] |
+| Known feat | [[Skill Expert]] (chosen skill/expertise not verified) |
 | Height | Approx. 24–25 feet |
+| Permanent injury (S89) | **−26 maximum HP** after parasite extraction; also lost 26 current HP at that event. Absolute HP and residual necrosis recovery unverified. |
 
-Full statblock, feature levels and exact module version are not established. No separate general Bestiary entry.
+Full statblock, feature levels and exact module version are not established. The S88 Constitution save of 28, exhaustion and wound stabilization are historical observations, not current scores or conditions. No definitive undead transformation or separate general Bestiary entry.
 
 > [!warning]- Stage 2 — restricted supplemental evidence
 > Emily confirms the 26 maximum HP loss from the S89 parasite extraction is permanent. This is a later player clarification; removal of residual necrosis and the circumstances of Leshy's captivity remain unresolved. Do not infer his absolute current/maximum HP or a separate cure. Source: [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-14 Supplemental Text Clarifications - Owner Relay|December 14 owner-relayed clarifications]].

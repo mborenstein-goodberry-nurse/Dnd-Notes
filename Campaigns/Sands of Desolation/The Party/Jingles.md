@@ -318,6 +318,14 @@ if (mysteries.length) {
 
 ## Additional Details
 
+### Unique Abilities
+
+**Historical build (OOC):** Autumn Eladrin, working level 13, class/subclass and individual sheet level unknown. S28 Polymorph on Owlbear; S29 summons ten berserk warriors (source and control mechanics unknown). S30 genuine Deck of Many Things Star and Fates draws: selected ability score and use of Fates unresolved. S31 glow, wings, mermaid-like transformation and poisoning are historical effects, not lasting features.
+
+### Inventory
+
+Clown nose and strange substance found after S34 disappearance; jar intact and handed to Isabelle S51. No confirmed body, ongoing possession of other items or resolved item effect.
+
 > [!warning]- OOC / source boundaries
 > Confirmed PC played by Dalton while temporarily stepping away from Thornwick. Autumn-eladrin identity is player recollection; **class is unknown**. This may not be Jingles' first-ever campaign appearance, so do not add a historical NEW tag without verification.
 

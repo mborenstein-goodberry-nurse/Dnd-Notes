@@ -346,6 +346,18 @@ if (mysteries.length) {
 
 ## Additional Details
 
+### Historical builds (OOC)
+
+- First incarnation: Satyr, working level 12, Path of the Totem Warrior Barbarian; apparently single-class, exact sheet unverified. Actual death S16.
+- Second incarnation: returned S25 at working level 13 (the displayed level), Druid / Path of the Totem Warrior Barbarian. Druid subclass and split unknown. Dies S36; cremated S38. Owner's recollection of Zach distinguishing the two is retained as qualified evidence. Neither a confirmed resurrection nor the S29 hostile counterpart is inferred.
+- Demonstrated spirit bear healing (S26), temporary fire aura/resistance and duplicate changes (S15), and Gust of Wind (S16); no permanent repertoire or additional class inferred. Vigor's Blessing of Heroism (S32) and guidance are evidenced but exact mechanics remain unknown; Comet card (S34) modified effect unknown. See specific historical events and the peyote mechanic below.
+
+### Historical inventory
+
+- Peyote pouch, bow; acorn used as payment for caravan treads (S15, contemporary written evidence). Quantity and remaining stock unknown.
+- [[Campaigns/Sands of Desolation/Other/Pot of Awakening|Pot of Awakening]] discovered S30; [[Campaigns/Sands of Desolation/Other/Bag of Beans|Bag of Beans]] shared discovery S31, one planted, Isabelle retained remaining beans.
+- Axe omitted at S38 cremation; an axe formerly belonging to Owlbear reached BearCrest S58 via Thornwick. Identity, incarnation and relation to sacred relic unknown.
+
 **Return explanation (Wiley retrospective, November 2026):** Owlbear **fought his way through Hell** during the temporary planar merger. This is the DM's recollection, not a confirmed portal spell, resurrection mechanic or proof that every companion learned the details in-character.
 
 ### Unique Abilities — Peyote-induced Wild Magic

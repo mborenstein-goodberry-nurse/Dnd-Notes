@@ -321,3 +321,15 @@ Owner confirmed the final reactive-attunement overlay was imported and the local
 - Preserve current level 17 checkpoints, unresolved or working class components, unique abilities and qualified campaign inventory. Waffles owner-confirmed custom mechanics retained; Diane and Weary references expanded from current Production structure and dated sheet evidence; no Roll20 edits.
 - Production Waffles reference matches Migration; Diane and Weary prep lists retained with date but actual remaining resources preserved in Production for future integration. Weary S91-only updates and Veldrin's later player answers explicitly deferred; no proactive surge outcome lookup. No branch merge, journal, quest/mystery, shared rules, item, companion, or vehicle modifications.
 - See [[Stage 5 - Pass 4 Review]], [[Stage 5 - Pass 4 Import Manifest]], [[Mechanical Continuity Register]] and [[Review Standards and Scope]]. Next Pass 5: historical/other roster PC profiles, Shared Body, vehicle and selected companions.
+
+
+## Pass 4 final owner checkpoint
+
+Owner approved all six Pass 4 Live Review checks and local import/Git checkpoint on December 19, 2026. Owner separately confirmed Diane’s Constitution saving throw is +9, correcting the displayed +2 discrepancy in the original dated PDF. Pass 4 reference correction included in Pass 5; original PDF unchanged. Production/migration personal references will be reconciled at live integration using the latest versions, preserving both reviewed stable mechanics and live S91 information. Owner-reported local state; no direct Obsidian or Git inspection.
+
+## Stage 5 — Pass 5 historical characters, companions and vehicle
+
+- All 19 owner decisions approved December 19, 2026. Implemented 32 assigned records plus owner-confirmed Diane CON save +9 correction to already-reviewed personal reference. 104/111 reviewed, seven queued. Pass 5 Live Review pending.
+- Preserve historical levels/race/class evidence, Falatir's level-11 historical working value vs reported 13-level split, Wasabi's last living Barbarian class and prior Monk history, Jimminey's former playable build, Noisy Owlbear distinct incarnations, and individual vs shared-body mechanics. No false current stats.
+- Companions and constructs: retain existing notes, qualified identity, progression, HP and equipment. Vehicle cart modifications, armor, treads and S81 location; engine stolen S57. Preserve later Gork, Veldrin, Weary and other Production-only details for integration. No new creature or item notes, shared rules, journals or quests altered.
+- See [[Stage 5 - Pass 5 Review]], [[Stage 5 - Pass 5 Import Manifest]], [[Mechanical Continuity Register]], and [[Review Standards and Scope]]. Next Pass 6 — seven remaining custom mechanical rules, cross-record QA and Stage 5 closeout.

@@ -62,7 +62,7 @@ world: Astodan
 | Feature | When to use it | At-the-table reminder |
 | :--- | :--- | :--- |
 | Luminous War Pick | Light / visibility | [[Daylight]] is listed with this item as its source; check its casting restrictions and remaining charges on the actual sheet. |
-| [[Resilient]] (Constitution) | Passive | +1 CON and CON saving throw proficiency. Sheet discrepancy below. |
+| [[Resilient]] (Constitution) | Passive | +1 CON and CON saving throw proficiency. **+9 CON save** (+3 CON, +6 proficiency; owner-confirmed December 19). |
 | [[Skilled]] | Passive | Animal Handling, Land Vehicles and Survival proficiencies. |
 | [[Skill Expert]] | Passive | +1 WIS, Insight proficiency, Perception expertise. |
 
@@ -87,7 +87,7 @@ world: Astodan
 **December 19 Roll20 statistics (not S90 values):** STR 14 / DEX 16 / CON 16 / INT 14 / WIS 20 / CHA 10; maximum HP **216**, AC **17**, PB +6. Amulet of the Devout +2 supports displayed DC **21** and spell attack **+13**. Sheet lists Lawful Good; dated sheet attribution only, not a change to profile alignment metadata.
 
 > [!warning] Sheet verification
-> CON save displays **+2**, but CON 16 and Resilient (CON) imply **+9** absent another modifier. Verify on Roll20; not corrected on the actual sheet. Destroy Undead heading says CR 2 but the printed table and Cleric 15 imply CR 3. Duplicated Channel Divinity tracking boxes do not establish extra class uses.
+> Original December 19 PDF displays CON save **+2**, but the owner confirmed Diane’s actual CON save is **+9** (+3 CON modifier +6 proficiency from Resilient). Historical PDF retained unchanged; this reference records the confirmed correction. No Roll20 edit performed. Destroy Undead heading says CR 2 but the printed table and Cleric 15 imply CR 3. Duplicated Channel Divinity tracking boxes do not establish extra class uses.
 
 ### Signature Spells / Powers
 

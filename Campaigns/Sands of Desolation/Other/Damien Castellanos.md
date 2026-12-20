@@ -412,11 +412,16 @@ After Session 46 the [[Shared Body]] survived with Damien and Soren; Arthur was 
 
 ### Unique Abilities
 
-Independent abilities not yet verified.
+**Historical build (OOC):** Changeling Paladin, modified Oath of Treachery (homebrewed Unearthed Arcana); starting working 9, final historical working 17 with surviving shared body S78. Exact subclass rules and individual levels unknown.
+- S54 banishes eleven creatures, reportedly one-time; not a repeatable fixed-target feature.
+- S66 describes shadow as extension of self, not another familiar. S64 separate Wisdom saves show distinct minds, not verified sheet scores.
+- S76 Reap on defeated demilich (Xerac iteration) granted **Avoidance**: no damage on successful save for half damage, half on failure. Phylactery award unconfirmed; no established post-separation persistence. Restricted recovery evidence below is not a verified current build.
+
+Independent abilities and inventory remain unverified.
 
 ### Inventory
 
-Independent inventory not yet verified. See [[Shared Body]] for former shared equipment.
+Independent inventory not yet verified. S67 three Light Bombs assigned to Damien in the shared Bag of Holding; two of six party bombs remain overall after S78, custodian unconfirmed. See [[Shared Body]] for former shared equipment; no assumption of continued possession.
 
 > [!note]- Private character knowledge / reconstruction context
 > [[A Voice in the Void]] (Session 80.5): Zayn tells Arthur that Damien and his brother are physically present but badly damaged and spiritually absent, and that Arthur is key to restoring them. This is Zayn’s account heard by Arthur, not independent confirmation of their state, nor either traveling party’s knowledge. Zayn also reports a past accident that nearly killed Damien and killed an unidentified woman, and an intervention by Sylas. The mechanism is unknown.

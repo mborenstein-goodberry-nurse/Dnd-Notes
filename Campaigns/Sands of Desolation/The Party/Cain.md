@@ -319,7 +319,11 @@ if (mysteries.length) {
 
 ### Unique Abilities
 
+**Historical build (OOC):** Working level 9 at S4; ancestry, class and subclass unknown. Elf-like appearance is not proof of race. Demonstrated wall/ceiling movement and mechanical eye, right leg and right arm (incorporating revolver and described as a hammer-arm in the S4 encounter). Origin, attack statistics, range, limitations and whether the arm's forms are interchangeable are not established. Probable S7 presence does not establish later advancement.
+
 ### Inventory
+
+Mechanical augmentations are part of Cain's historical description, not independently documented magical items. No separate item records or verified remaining inventory.
 
 > [!note]- Legacy alignment (OOC)
 > Prior recorded alignment: **Unaligned**. Independent confirmation was not located in the in-scope evidence review; current alignment metadata is Unknown. The prior value is retained here for provenance, not established canon.

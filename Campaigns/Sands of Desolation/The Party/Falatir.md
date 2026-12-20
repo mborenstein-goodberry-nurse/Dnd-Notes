@@ -350,7 +350,7 @@ if (mysteries.length) {
 
 ### Unique Abilities
 
-Ben confirms his multiclass composition, totaling **13 levels**. The historical level ledger places him at level 11 at disappearance; the timing of the reported build is not established. Retain the historical level metadata pending reconciliation. Subclasses and distinctive mechanical abilities remain unknown. His connection to the cards and soul fragments is **not** proof of a particular spell or class feature.
+**Historical build (OOC):** Working level **11** at S9 disappearance (starting level 9, confirmed party milestone S6). Ben's retrospective clarification explicitly gives **Sorcerer 10 / Warlock 1 / Cleric 2** (total **13**); date of that build is not established. Preserve both as separate evidence instead of retroactively changing the S9 working level. Race, subclasses and distinctive mechanical features remain unknown. The soul-fragment cards, Xerac's contract and the Fox's involvement do not identify a Warlock patron or class ability. See [[2026-12-10 Batch 21 Supplemental Clarifications]] and [[SOD_Phase3_Party_Level_Progression]].
 
 ### Inventory
 
@@ -362,4 +362,4 @@ Ben confirms his multiclass composition, totaling **13 levels**. The historical 
 > [[2026-12-10 Batch 21 Supplemental Clarifications]]: Ben supplied the preferred full-body reference; no race inferred. The crown is reference artwork, not confirmed equipment.
 
 > [!note]- Historical relationship and alignment boundaries (OOC)
-> The Fox’s private S6 acquaintance/sponsor-like involvement is not confirmed warlock patronage, nor does Xerac’s signed contract establish warlock patronage. His conflict with Thornwick in S9 strained trust, not proof of permanent enmity. Neutral Evil is the legacy recorded alignment; independent confirmation was not located, so the alignment field is Unknown. Mixed attitude retained. His historical level 11 and Ben’s later reported level-13 class split remain separately recorded for Stage 5.
+> The Fox’s private S6 acquaintance/sponsor-like involvement is not confirmed warlock patronage, nor does Xerac’s signed contract establish warlock patronage. His conflict with Thornwick in S9 strained trust, not proof of permanent enmity. Neutral Evil is the legacy recorded alignment; independent confirmation was not located, so the alignment field is Unknown. Mixed attitude retained. His historical level 11 and Ben’s later reported level-13 class split remain separately recorded under the approved Stage 5 Pass 5 treatment; exact build timing is unresolved.

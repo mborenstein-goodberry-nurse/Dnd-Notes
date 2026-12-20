@@ -334,7 +334,11 @@ Introduced S63 after forest fire; identifies goal of bringing light to the darkn
 
 ### Unique Abilities
 
+**Historical build (OOC):** Paladin; firefly-like appearance but race, subclass and individual level unknown (Shadowfell party level is not his verified level). S72: Fox severed connection to his wings; they remained present. An envoy of Myrkul partly restored movement to one wing, taking **20 years of lifespan** and leaving a whitish hand-shaped mark. Still unable to fly; reported eternal-curse condition attributed to the envoy, not universal mechanics. Actual height increased from 5 ft 11 in to 6 ft in that event. Helm remains his deity; no new class/divine affiliation inferred.
+
 ### Inventory
+
+No specific magic item or confirmed current inventory; wing injury is a condition, not item damage.
 
 > [!note]- Historical character metadata (OOC)
 > Earlier alignment field: **Lawful Good**. Unverified legacy classification, not a current confirmed alignment.

@@ -316,6 +316,14 @@ if (mysteries.length) {
 
 ## Additional Details
 
+### Unique Abilities
+
+**Historical build (OOC):** Level 13 working checkpoint; Autognome Thief Rogue, player-confirmed. Demonstrated size alteration, Sneak Attack (S31), Mending (S32) and apparent swallowing of Jonks (S30; mechanism unknown). Soul-binding is described but not mechanically explained. S28 nickname alteration via Ring of Spelling was temporary, not a racial trait or new identity. Balance card changed alignment Lawful Neutral to Chaotic Neutral S30 (DM-confirmed, already recorded). No presumed Modron traits or permanent spell repertoire.
+
+### Inventory
+
+Belongings recovered after S34 disappearance; details and subsequent custody not established.
+
 > [!warning]- OOC / source boundaries
 > Confirmed PC played by Emily while temporarily stepping away from Arthur/Damien/Soren; **not** a replacement due to Arthur's death or retirement. Soul-binding is described in the recording but the underlying magical mechanics are unknown. First observed in [[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]].
 > Emily’s November 27, 2026 clarification: Mirage was not a Modron, but worked for them. The circumstances of separation and possible pursuit remain mysteries to the party; do not backdate this player-only fact.

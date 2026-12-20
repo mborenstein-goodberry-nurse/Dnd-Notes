@@ -371,7 +371,9 @@ if (mysteries.length) {
 
 ### Unique Abilities
 
-Independent abilities not yet verified.
+**Historical build (OOC):** Changeling Oath of Redemption Paladin, starting working 9 and final individual working level 13 at S46 extraction. Lay on Hands used to help stabilize Zayn in earlier undated encounter; amount and remaining pool unknown. Former warlock familiar Sprout does not establish Warlock class levels or a continuing bond. See [[Shared Body]] for common mechanics.
+
+Independent post-extraction abilities, statistics and inventory are not established. See restricted later evidence below; do not treat a particular event as a permanent independent ability.
 
 ### Inventory
 

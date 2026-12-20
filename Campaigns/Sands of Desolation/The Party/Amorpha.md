@@ -327,4 +327,9 @@ if (mysteries.length) {
 
 ### Unique Abilities
 
+**Historical build (OOC):** Hobgoblin, joining working level 12 and final working 13 under the approved party progression, not an inspected individual sheet. Demonstrated sleight of hand and theft do not establish a Rogue class, subclass or specific class feature. S15 dream recognition is personal evidence, not an established spell or patron feature.
+
 ### Inventory
+
+- S12 returned three missing guild rings; no confirmed possession of the other two.
+- S15 stole Joey's Brutalizers necklace (estimated **50–100 gp** by Graves); exact magical properties and subsequent custody unverified. Do not create an item record or assign further theft.

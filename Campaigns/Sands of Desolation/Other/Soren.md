@@ -407,7 +407,9 @@ Arthur was believed dead after extraction in Session 46; the surviving shared-bo
 
 ### Unique Abilities
 
-Independent abilities not yet verified.
+**Historical build (OOC):** Changeling Oathbreaker Paladin, starting working 9 and final historical working 17 at S78. S27 summoned-gauntlet retaliation likely his (exact control transitions uncertain); unable to lie during S38 Wild Magic effect, not inherently unable to lie. S53 Create Bonfire demonstrated; S74 battle reported **227 damage in one turn** before resistance adjustments known. Do not derive intrinsic damage dice, number of attacks, repeatable feature or additional class from that event.
+
+Independent post-awakening abilities and inventory remain unverified; see existing restricted evidence below.
 
 ### Inventory
 

@@ -316,6 +316,11 @@ if (mysteries.length) {
 
 ## Additional Details
 
+### Mechanical continuity (OOC)
+
+- **Companion:** enlarging moth, she/her; demonstrated size changes, gliding/fall assistance, scouting and mental communication with Veldrin. Healing attempts do not prove independent healing magic. Exact size tiers, statblock, progression, familiar/summon rules and teleport source are unknown.
+- S69 sustained **26 fire damage**; barely alive at S87 recording end but later present, no verified remaining HP. S89–90 mental link and accompaniment during arrow-linked teleportation established. Do not equate Boofie's link to party telepathy or assume full bow mechanics. Newer Blink Bow clarification and DM allowance reserved for Production integration; no automatic level or HP inferred.
+
 *Canonical spelling: Boofie (owner confirmed). Boofy is a historical misspelling retained solely for backward link compatibility.*
 
 Boofie uses she/her pronouns (Batch 20 player evidence and Emily’s Session 71 recording); prior masculine pronouns are superseded. Her connection to Veldrin is established; no specific feat or summoning mechanism is inferred.

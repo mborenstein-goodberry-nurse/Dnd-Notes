@@ -303,6 +303,11 @@ if (mysteries.length) {
 
 ## Additional Details
 
+### Mechanical continuity (OOC)
+
+- **Companion:** carrot golem, formerly Arthur's warlock familiar. Soren reports adopting him after Arthur's apparent death (S50); presented to Stan S80. Neither transfer of a magical familiar bond, its persistence, nor a new Warlock class component follows.
+- Fire damage in S50 and continued existence are historical evidence; no individual statblock, level, HP, powers or confirmed later whereabouts. Last known at Arthur's family farm, probable caretaker Stan.
+
 > [!warning]- Reconstruction provenance
 > Player review (November 29, 2026); exact earlier familiar history not reconstructed here.
 

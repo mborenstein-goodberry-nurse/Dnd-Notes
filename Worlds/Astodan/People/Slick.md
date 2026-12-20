@@ -294,4 +294,8 @@ if (mysteries.length) {
 
 ## Additional Details
 
+### Mechanical continuity (OOC)
+
+- **Construct:** [[The Wanderer's Guide to the Multiverse/Bestiary/Shield Guardian|Shield Guardian]] species reference; observed carrying a raven-like creature and cooperating with Frell's northern spire expedition. Individual stats, talisman/bond rules, stored spells and custom modifications not established. Alive status denotes presumed functioning after S78, not a confirmed later sighting.
+
 **Status qualification:** Alive denotes presumed continued functioning of the shield guardian after its last observed activity in S78, not biological life or a confirmed later sighting.
