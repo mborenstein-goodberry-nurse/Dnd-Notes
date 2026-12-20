@@ -8,10 +8,7 @@ campaign: Sands of Desolation
 world: Astodan
 location: null
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
+gameDate: Not set
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Completed
@@ -37,6 +34,7 @@ mysteries:
 - '[[The Necrotic Spires]]'
 - '[[The Fox''s Rise to Power]]'
 party: Shadowfell
+aliases: []
 ---
 ### [[Destroy the Spires]]
 
@@ -50,7 +48,7 @@ party: Shadowfell
 > >
 > > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
 > >
-> > **Priority:** `INPUT[inlineSelect(option(1, Urgent and Important), option(2, Important), option(3, Urgent/Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
+> > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
 > > **Quest Giver:** `=this.questGiver`
@@ -60,6 +58,8 @@ party: Shadowfell
 > > **Party:** `=this.party`
 > >
 > > **Quest #:** `=this.questNum`
+> >
+> > **Aliases:** `INPUT[inlineList:aliases]`
 
 #### Overview
 

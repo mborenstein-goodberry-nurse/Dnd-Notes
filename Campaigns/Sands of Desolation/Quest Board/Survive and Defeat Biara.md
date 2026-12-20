@@ -7,10 +7,7 @@ date: 05-01-2026
 campaign: Sands of Desolation
 world: Astodan
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
+gameDate: Not set
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Completed
@@ -34,6 +31,7 @@ mysteries:
 - '[[Queen Isabel''s Transformation]]'
 - '[[Jimminey''s Infernal Contract]]'
 party: Material Plane
+aliases: []
 ---
 ### [[Survive and Defeat Biara]]
 
@@ -47,7 +45,7 @@ party: Material Plane
 > >
 > > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
 > >
-> > **Priority:** `INPUT[inlineSelect(option(1, Urgent and Important), option(2, Important), option(3, Urgent/Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
+> > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
 > > **Quest Giver:** `=this.questGiver`
@@ -57,6 +55,8 @@ party: Material Plane
 > > **Party:** `=this.party`
 > >
 > > **Quest #:** `=this.questNum`
+> >
+> > **Aliases:** `INPUT[inlineList:aliases]`
 
 #### Overview
 

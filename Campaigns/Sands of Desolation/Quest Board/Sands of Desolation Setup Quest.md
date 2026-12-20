@@ -1,7 +1,7 @@
 ---
 type: Quest
-subtype: Lore
-priority: 1
+subtype: Setup
+priority: 0
 date: 12-01-2025
 campaign: Sands of Desolation
 world: Astodan
@@ -17,6 +17,7 @@ people: []
 places: []
 organizations: []
 mysteries: []
+aliases: []
 ---
 ### [[Sands of Desolation Setup Quest]]
 
@@ -28,9 +29,9 @@ mysteries: []
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `INPUT[inlineSelect(option(Setup), option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
 > >
-> > **Priority:** `INPUT[inlineSelect(option(1, Urgent and Important), option(2, Important), option(3, Urgent/Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
+> > **Priority:** `INPUT[inlineSelect(option(0, Initial Setup), option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
 > > **Quest Giver:** `=this.questGiver`
@@ -38,6 +39,8 @@ mysteries: []
 > > **Assigned:** `=this.assigned`
 > >
 > > **Quest #:** `=this.questNum`
+> >
+> > **Aliases:** `INPUT[inlineList:aliases]`
 
 #### Overview
 

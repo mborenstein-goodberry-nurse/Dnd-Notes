@@ -8,12 +8,12 @@ tags: []
 ---
 # Grand Campaign Review — Progress Report
 
-**Checkpoint:** December 19, 2026 · Start of Stage 5  
+**Checkpoint:** December 19, 2026 · Stage 6 Pass 1 approved; Live Review pending  
 **Historical review cutoff:** Session 90 (legacy Session 94), December 11, 2026  
 **Live campaign checkpoint:** Session 91 — *Lich, Please*, December 18, 2026
 
 > [!info] Progress
-> **4 of 10 stages completed (40% by stage count).** Stage 5's roadmap and approval workflow are approved; Pass 1 is next. The 90-session, 27-batch historical reconstruction was completed before this separate Grand Review.
+> **5 of 10 stages completed (50% by stage count).** Stage 5 is complete; Stage 6 Pass 1 inventory and standards are approved, with local Live Review pending. The 90-session, 27-batch historical reconstruction was completed before this separate Grand Review.
 >
 > Production remains the active live vault. SOD-Migration is the historical review workspace until graduation.
 
@@ -25,8 +25,8 @@ tags: []
 | 2 | Supplemental Evidence | Complete |
 | 3 | Character Review | Complete |
 | 4 | Worldbuilding Review | Complete |
-| 5 | Items, Equipment & Mechanics | Ready to begin |
-| 6 | Grand Quest Review | Upcoming |
+| 5 | Items, Equipment & Mechanics | Complete |
+| 6 | Grand Quest Review | In progress — Pass 1 approved |
 | 7 | Grand Mystery Review | Upcoming |
 | 8 | Supplemental & Deferred Evidence | Upcoming |
 | 9 | Technical Vault Audit | Upcoming |
@@ -37,22 +37,22 @@ Stage 4's final Live Review was approved, including the removal of the empty Dus
 ## Estimated remaining effort
 
 > [!info] Workload outlook
-> **40% complete by stage count; approximately 50% by estimated overall workload.** The workload figure is a rough planning judgment, not measured completion. Stages 3 and 4 were among the most intensive reviews; their approved findings reduce the research needed for later stages.
+> **50% complete by stage count.** No revised measured workload percentage is available. Stages 3–5 were among the most intensive reviews; their approved findings reduce the research needed for later stages.
 
 | Stage | Relative effort | Passes |
 | --- | --- | --- |
 | 3 — Character Review | Very High | 9 completed |
 | 4 — Worldbuilding Review | Very High | 7 completed |
-| 5 — Mechanics | High | 7 planned |
-| 6 — Quests | Moderate | 3–4 estimated |
+| 5 — Mechanics | High | 6 completed (including closeout) |
+| 6 — Quests | Moderate | 4 planned; Pass 1 approved, Live Review pending |
 | 7 — Mysteries | High | 4–6 estimated |
 | 8 — Supplemental Evidence | Moderate | 2–3 estimated |
 | 9 — Technical Audit | Moderate | 3–5 estimated |
 | 10 — Graduation | Low | 1–2 estimated |
 
-**Stages 5 and 7 are expected to be the two remaining major substantive hurdles.**
+**Stage 7 is expected to be the remaining major substantive hurdle.**
 
-- **Stage 5:** Wide range of mechanical record types, but earlier work already establishes much of the context for character builds, transformations, items and supernatural abilities.
+- **Stage 5:** Completed, 111/111 mechanical records reviewed. Earlier character and worldbuilding findings supported review.
 - **Stage 6:** 31 actual Quest records, excluding the Quest Board dashboard. Prior reconstruction and review mean much of the work should be validation.
 - **Stage 7:** 80 actual Mystery records, excluding the reference sheet. This may be the last particularly intensive content review; character, history, cosmology and theory registers offer a strong foundation.
 - **Stage 8:** Focused reconciliation of remaining questions and outstanding clarifications after the preceding reviews.
@@ -63,7 +63,7 @@ The additional Live Session Integration checkpoint is expected to require modera
 
 These estimates may change as evidence, conflicts or technical findings emerge. Finishing during the holiday break is an achievable goal, not a deadline or guarantee.
 
-## Stage 5 — Items, Equipment & Mechanics
+## Stage 5 — Items, Equipment & Mechanics (original plan; stage complete in six passes)
 
 Establish a dependable mechanical reference for Sands of Desolation, complementing the reviewed character and worldbuilding records.
 
@@ -81,7 +81,7 @@ Review confirmed properties, ownership, charges, quantities, attunement, histori
 
 ### Approval and Live Review workflow
 
-Use the Stage 3-style process throughout Stage 5:
+The Stage 3-style process used throughout Stage 5 continues in Stage 6:
 
 1. Investigate the relevant records and approved evidence.
 2. Present numbered substantive decisions and recommendations.
@@ -97,6 +97,15 @@ Substantive proposals remain pending until approved. Routine mechanical correcti
 ### Stage 6 — Grand Quest Review
 
 Review completed, failed, abandoned, forgotten, superseded and ongoing quests; verify outcomes, dependencies, priorities, outstanding commitments and related records. Preserve the existing quest schema; the v3 redesign remains separate.
+
+| Pass | Focus | Scope |
+| --- | --- | --- |
+| 1 | Inventory & review standards | 31 inventoried; initial corrections approved, Live Review pending |
+| 2 | Completed and historical quest outcomes | 15 queued |
+| 3 | Active quests and outstanding commitments | 16 queued |
+| 4 | Cross-record consistency and dashboard QA | All 31 |
+
+See [[Quest Continuity Register]] and [[Stage 6 - Pass 1 Review]]. Stage 6 covers historical state through S90; new live gameplay remains in Production until integration.
 
 ### Stage 7 — Grand Mystery Review
 
@@ -179,6 +188,8 @@ If the remaining review, live integration, technical audit and graduation are co
 - [[Master Review Register]]
 - [[Review Standards and Scope]]
 - [[Stage 4 - Pass 7 Review]]
+- [[Stage 5 - Pass 6 Review]]
+- [[Stage 6 - Pass 1 Review]]
 - [[Live Session Integration - Roadmap Addendum]]
 
 Suggested Obsidian location: `Reconstruction/Sands of Desolation/Grand Campaign Review`. This note is a checkpoint report, not a replacement for the master register or approved integration addendum.
