@@ -632,3 +632,24 @@ Owner approved the eight evidence inventory and reconciliation standards. Preser
 Use the new restricted [[Supplemental and Deferred Evidence Disposition Register]] for the Stage 8 final semantic review of these entries and prior commitments. Pass 1 maps all 37 inherited IDs to review lanes, without treating the intake as final substantive disposition. Pass 2 will separate actual answered questions, partial answers, useful factual Clarification Needed, gameplay Campaign Mysteries and Low Priority gaps, with no repeat count or hidden-story outreach. Keep Await Evidence clocks frozen until approved Pass 3 retirement of the historical two-batch process; preserve this ledger permanently.
 
 Known post-cutoff owner-relayed Dalton answers and Production's December 15/16 and S91 supplemental records are queued for cross-branch reconciliation and outreach suppression. No later gameplay is inserted into the frozen S90 historical review. No outreach now; validate candidate factual questions after integration/graduation first. See [[Stage 8 - Pass 1 Review]], [[Review Standards and Scope]], [[Live Session Integration - Roadmap Addendum]].
+
+
+## Grand Campaign Review — Stage 8, Pass 2 (December 20, 2026)
+
+Owner confirmed all six Pass 1 Live Review checks, import/commit, then approved all eleven Pass 2 substantive decisions. See [[Stage 8 - Pass 2 Review]] and [[Supplemental and Deferred Evidence Disposition Register]] for exactly one approved crosswalk disposition per D001–D037 inherited cluster, with individual subtopics separately identified. The prior full ledger and original clocks/counts remain intact. No new Await Evidence clocks, hidden story outreach or unrevealed-surge lookup.
+
+### Three additional retrospective answers (44 total)
+
+The earlier **41** distinct recorded resolutions are preserved. Three previously unanswered factual clarifications from Dalton’s December 16 owner-relayed response (recorded in the approved Pass 1 intake as attributed paraphrase; owner again approved them in Pass 2) are now counted:
+
+| New total entry | Origin | Question | Answer | Evidence and treatment |
+| --- | --- | --- | --- | --- |
+| 42 | D012 / D034, B21 follow-up | What is Veldrin’s bow and its primary teleportation mechanic? | Blink Bow +2; three charges per long rest. Boofie accompaniment is existing DM allowance. | DAL-01 in [[Supplemental and Deferred Evidence Disposition Register]], earlier arrow-impact teleport observed. Known, suppressed for outreach; later integration. |
+| 43 | D034, B27 follow-up | Who received the Belt of Stone Giant Strength? | Thornwick, not Veldrin. | DAL-02 owner-relayed player reply; reconcile current custody. |
+| 44 | D033 / D034, B27 follow-up | What grants Veldrin party telepathy? | Telepathic feat; reported near-death catacombs narrative origin. | DAL-03; distinct from Boofie link; integrate subsequently. |
+
+Elixir outcome remains unknown (DAL-04). No increment for earlier Frell spelling correction, prior count, partial mystery advance, uncertain or later gameplay. Stage 8 classifications are review/outreach dispositions only; no character items, Quest or Mystery statuses change with this overlay. Production supplemental evidence and S91 developments have been cross-checked for outreach suppression, not added to S90 gameplay. Retain all past question/response/source evidence and qualified uncertainties.
+
+### Remaining workflow
+
+Use approved provisional clarification queue after integration/graduation only, checking already received answers and prior sent/intended status before owner elects outreach. Preserve unresolved campaign mysteries and low-priority gaps in their appropriate records; retain concealed outcomes. Formal historical two-batch Await Evidence retirement and closeout reserved for Pass 3. Pass 2 owner Live Review/local checkpoint pending; no branch operations performed.
