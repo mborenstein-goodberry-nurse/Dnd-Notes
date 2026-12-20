@@ -8,12 +8,12 @@ tags: []
 ---
 # Grand Campaign Review — Progress Report
 
-**Checkpoint:** December 20, 2026 · Stage 7 Pass 3 approved; personal mystery overlay prepared, Live Review pending  
+**Checkpoint:** December 20, 2026 · Stage 7 Pass 4 approved; worldbuilding, divine and planar mystery overlay prepared, Live Review pending  
 **Historical review cutoff:** Session 90 (legacy Session 94), December 11, 2026  
 **Live campaign checkpoint:** Session 91 — *Lich, Please*, December 18, 2026
 
 > [!info] Progress
-> **6 of 10 stages completed (60% by stage count).** Stage 6 passed final Live Review and the owner confirmed local import and Git checkpoint. All 32 quest records reviewed; Stage 7 Passes 1–2 Live Review complete; 37/80 mysteries substantively reviewed through Pass 3, which awaits Live Review. The 90-session, 27-batch historical reconstruction was completed before this separate Grand Review.
+> **6 of 10 stages completed (60% by stage count).** Stage 6 passed final Live Review and the owner confirmed local import and Git checkpoint. All 32 quest records reviewed; Stage 7 Passes 1–3 Live Review complete; 58/80 mysteries substantively reviewed through Pass 4, which awaits Live Review. The 90-session, 27-batch historical reconstruction was completed before this separate Grand Review.
 >
 > Production remains the active live vault. SOD-Migration is the historical review workspace until graduation.
 
@@ -27,7 +27,7 @@ tags: []
 | 4 | Worldbuilding Review | Complete |
 | 5 | Items, Equipment & Mechanics | Complete |
 | 6 | Grand Quest Review | Complete |
-| 7 | Grand Mystery Review | In progress — Pass 3 |
+| 7 | Grand Mystery Review | In progress — Pass 4 |
 | 8 | Supplemental & Deferred Evidence | Upcoming |
 | 9 | Technical Vault Audit | Upcoming |
 | 10 | Final Consolidation & Graduation | Upcoming |
@@ -45,7 +45,7 @@ Stage 4's final Live Review was approved, including the removal of the empty Dus
 | 4 — Worldbuilding Review | Very High | 7 completed |
 | 5 — Mechanics | High | 6 completed (including closeout) |
 | 6 — Quests | Moderate | 4 completed; closeout Live Review approved |
-| 7 — Mysteries | High | 6 planned; Passes 1–2 closed, Pass 3 approved, Live Review pending |
+| 7 — Mysteries | High | 6 planned; Passes 1–3 closed, Pass 4 approved, Live Review pending |
 | 8 — Supplemental Evidence | Moderate | 2–3 estimated |
 | 9 — Technical Audit | Moderate | 3–5 estimated |
 | 10 — Graduation | Low | 1–2 estimated |
@@ -54,7 +54,7 @@ Stage 4's final Live Review was approved, including the removal of the empty Dus
 
 - **Stage 5:** Completed, 111/111 mechanical records reviewed. Earlier character and worldbuilding findings supported review.
 - **Stage 6:** 32/32 actual Quest records reviewed (31 at intake, one approved addition), excluding the Quest Board dashboard. Final query, link and metadata QA complete; closeout Live Review and local Git checkpoint approved.
-- **Stage 7:** 80 actual Mystery records (34 Unresolved, 29 Partially Answered, 17 Resolved), excluding the reference sheet; Passes 1–2 closed; 37/80 substantively reviewed (46.25%), all existing statuses retained, Pass 3 Live Review pending. This may be the last particularly intensive content review; character, history, cosmology and theory registers offer a strong foundation.
+- **Stage 7:** 80 actual Mystery records (34 Unresolved, 29 Partially Answered, 17 Resolved), excluding the reference sheet; Passes 1–3 closed; 58/80 substantively reviewed (72.5%), all existing statuses retained, Pass 4 Live Review pending. This may be the last particularly intensive content review; character, history, cosmology and theory registers offer a strong foundation.
 - **Stage 8:** Focused reconciliation of remaining questions and outstanding clarifications after the preceding reviews.
 - **Stage 9:** Technical checks may be extensive, but many can be automated; Mason's effort should primarily involve significant decisions and live Obsidian verification.
 - **Stage 10:** Procedural consolidation and graduation rather than a new substantive investigation.
@@ -115,12 +115,12 @@ Review every mystery, consolidate evidence, identify overlooked revelations and 
 | --- | --- | --- |
 | 1 | Inventory and review standards | 80 inventoried; owner Live Review and Git checkpoint approved |
 | 2 | Resolved mysteries and retrospective revelations | 17 reviewed; all retain Resolved; Live Review and Git checkpoint approved |
-| 3 | Character, identity and personal mysteries | 20 reviewed; all statuses retained; Live Review pending |
-| 4 | Worldbuilding, divine and planar mysteries | 21 queued |
+| 3 | Character, identity and personal mysteries | 20 reviewed; all statuses retained; Live Review and Git checkpoint approved |
+| 4 | Worldbuilding, divine and planar mysteries | 21 reviewed; all statuses retained; Live Review pending |
 | 5 | Interconnected mysteries, theories and outstanding questions | 22 queued |
 | 6 | Final consistency, dashboard QA and closeout | All; shared template and other-campaign infobox parity |
 
-See [[Mystery Continuity Register]], [[Stage 7 - Pass 1 Review]], [[Stage 7 - Pass 1 Import Manifest]], [[Stage 7 - Pass 2 Review]], [[Stage 7 - Pass 2 Import Manifest]], [[Stage 7 - Pass 3 Review]] and [[Stage 7 - Pass 3 Import Manifest]]. Stage 7 is anchored to S90; S91 remains for the later integration checkpoint. Pass 5 may be split if evidence density warrants it.
+See [[Mystery Continuity Register]], [[Stage 7 - Pass 1 Review]], [[Stage 7 - Pass 1 Import Manifest]], [[Stage 7 - Pass 2 Review]], [[Stage 7 - Pass 2 Import Manifest]], [[Stage 7 - Pass 3 Review]], [[Stage 7 - Pass 3 Import Manifest]], [[Stage 7 - Pass 4 Review]] and [[Stage 7 - Pass 4 Import Manifest]]. Stage 7 is anchored to S90; S91 remains for the later integration checkpoint. Pass 5 may be split if evidence density warrants it.
 
 ### Stage 8 — Supplemental & Deferred Evidence
 
@@ -209,6 +209,7 @@ If the remaining review, live integration, technical audit and graduation are co
 - [[Stage 7 - Pass 1 Review]]
 - [[Stage 7 - Pass 2 Review]]
 - [[Stage 7 - Pass 3 Review]]
+- [[Stage 7 - Pass 4 Review]]
 - [[Live Session Integration - Roadmap Addendum]]
 
 Suggested Obsidian location: `Reconstruction/Sands of Desolation/Grand Campaign Review`. This note is a checkpoint report, not a replacement for the master register or approved integration addendum.

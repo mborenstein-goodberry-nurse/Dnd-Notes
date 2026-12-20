@@ -39,8 +39,8 @@ tags: []
 
 ## What We Know
 
-- [[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]]: Jonks overhears Windell and a silver Dragonborn gathering information on Templar positions. The silver Dragonborn is wanted; they came from the Grand Bridge and are being paid 20 platinum.
-- Employer, purpose and allegiance remain unconfirmed.
+- [[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]]: Jonks overhears Windell, the blue Dragonborn, and her unnamed silver Dragonborn companion. The silver Dragonborn is recording information about Templar positions. The silver Dragonborn is wanted; they came from the Grand Bridge and are being paid 20 platinum.
+- Employer, purpose and allegiance remain unconfirmed, including any official affiliation with the Heralds of Draconia.
 
 > [!warning]- Reconstruction provenance (OOC)
 > Do not equate this with a confirmed state-sponsored espionage operation.

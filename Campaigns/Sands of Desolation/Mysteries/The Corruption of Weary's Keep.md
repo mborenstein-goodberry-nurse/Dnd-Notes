@@ -39,13 +39,15 @@ tags: []
 
 ## What We Know
 
-- Earlier reports in [[Diamonds are a Girl's Best Friend]] describe darkness, decay, disappearances and a newly appeared keep. Those reports establish the background. The Throne card drawn in [[A Fucking Hydra of all Things...]] grants rightful ownership of a monster-occupied keep that must be cleared before it can be claimed. The undead occupation fits that effect.
+- Earlier reports in [[Diamonds are a Girl's Best Friend]] describe darkness, decay, disappearances and a newly appeared keep. Those reports establish the background. The Throne card drawn in [[A Fucking Hydra of all Things...]] grants rightful ownership of a monster-occupied keep that must be cleared before it can be claimed. The undead occupation fits that effect, but the card does not independently establish the precise source of the necrotic magic.
 - **[[What the hell happened at Tangambalanga]]:** John Athen reports that monsters emerge from the keep and residents disappear. The ground is corrupted; conjured life withers. The party identifies strong necromantic energy around a spectral orc, but not its source. Weary's claim derives from the Throne card; the keep is distinct from his original family home. The corruption likely reflects the card's monster-clearing challenge, although the specific necrotic mechanism is not confirmed.
 - **[[Battle for Weary's Keep]]:** Veldrin defeats the Wraith King and the possessing ghost; the leak remains unidentified after the battle. The identity and motives of the Wraith King and the ghost's master are not established.
 - **[[Collin Fucks Me In-Game]]:** Diane finds no clear leak source apart from the crown's glow. Collin says he was sent and claims to have tormented the captives; he retreats after a tentacled entity intervenes. Vegetation returns and the cell ceases to prevent the parents' release. The crown still radiates necrotic magic. This establishes local improvement, not the precise source, mechanism, or a full recovery of the town.
 - **Open questions:** What sustained the specific necrotic effects and imprisoning magic? What happened to the other missing residents? Was the corruption tied to the spires, or was it solely part of the Throne card's challenge? Collin's own identity and orders are tracked separately in [[Collin Moore's Allegiance]].
 
 - **[[Hit the Ground Running]] (Session 68):** Trees and plains are recovering, and people are returning to [[Tangambalanga]]. This confirms continued improvement, not the exact source of the corruption or the fate of every missing resident.
+
+- The keep was reclaimed and Ernon and Divari freed in Session 62, completing [[Reclaim Weary's Keep]]. The local recovery and remaining questions are separate from [[The Artifacts of Weary's Keep]] and [[Collin Moore's Allegiance]].
 
 ## Discoveries
 

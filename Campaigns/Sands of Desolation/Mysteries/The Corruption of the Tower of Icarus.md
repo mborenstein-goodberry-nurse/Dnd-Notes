@@ -39,6 +39,10 @@ tags: []
 - **Session 6:** After Thornwick recovered the hemisphere and Gideon was defeated, the towers began restructuring into **one** spire. A surviving Radiant Idol appeared to preserve or rebuild it, and the corrupted woods began to recover gradually.
 - The **cause** of the corruption, who imprisoned the idols, how Gideon's authority worked, and whether the transformation removed all lingering effects remain unproven.
 
+> [!note]- Retrospective clarification and later chronology
+> Wiley confirms that the orb’s power caused the three towers to become one. The surviving Radiant Idol’s role in preserving or rebuilding the resulting spire is not fully explained. This answers the transformation, not the original cause of corruption or imprisonment. See [[Tower of Icarus]] and [[The Hemisphere of Gideon]].
+> Gideon was presumed defeated/dead after S5, but reappeared alive in [[Lore Galore|Session 52]] and was killed in [[Thornwick Fingered Gideon... TO DEATH!!!|Session 56]]. Neither is a new discovery about the tower. Retain S4–6 checkpoints.
+
 ## Discoveries
 
 ### Sessions Referencing This Mystery

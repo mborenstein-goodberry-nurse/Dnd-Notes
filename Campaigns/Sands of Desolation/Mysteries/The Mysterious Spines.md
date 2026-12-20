@@ -40,6 +40,8 @@ tags: []
 - At the alchemist’s establishment a second spine strikes BearCrest and paralyzes him. Evil Noisy Owlbear reveals himself and kills him. The origin of either spine, the precise effect, and the creature’s purpose are unknown.
 - The alchemist dies after BearCrest touches him and makes three Constitution saving throws; the causal connection is not established.
 
+- The iron-tipped manticore spine encountered in [[Hit the Ground Running|Session 68]] is a separate observation; no evidence identifies it with either Session 71 spine.
+
 ## Discoveries
 
 ### Sessions Referencing This Mystery

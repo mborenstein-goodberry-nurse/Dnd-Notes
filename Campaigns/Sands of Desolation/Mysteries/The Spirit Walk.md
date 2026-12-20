@@ -175,5 +175,5 @@ if (!hasAssociations) {
 
 ## Related Notes
 
-- [[Worlds/Astodan/People/The Curator|The Curator]] — apparent corruption and network.
-- [[Campaigns/Sands of Desolation/Quest Board/Secure and Free the Core|Secure and Free the Core]] — current objective.
+- [[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Session 36]] — Diane’s questioning of Owlbear.
+- [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]] and [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] — relevant characters.

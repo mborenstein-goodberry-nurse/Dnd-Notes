@@ -34,7 +34,7 @@ tags: []
 
 
 
-- **[[Diamonds are a Girl's Best Friend]]:** Zorth says his master is not physically present yet and awaits stellar alignment and certain charts. The restricted mural/calendar has not been inspected. Any connection to spires or other cosmic events is speculative.
+- **[[Diamonds are a Girl's Best Friend]]:** Zorth says his master is not physically present yet and awaits stellar alignment and certain charts. The restricted mural/calendar has not been inspected. The contents, predicted date and consequences of the alignment are unknown. Any connection to [[The Necrotic Spires]] or planar convergence is speculative; no arbitrary deadline is established. The expected event is distinct from [[Who Is Zorth's Master]].
 
 ## Discoveries
 
