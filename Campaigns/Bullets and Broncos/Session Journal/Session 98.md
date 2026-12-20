@@ -70,6 +70,7 @@ Each bird rack has a symbol on it:
 - Axe 
 - Crown 
 - Semicircle with a line? 
+
 The letters are in orcish 
 Theseus can [[Comprehend Languages]]! He is transcribing the notes now
 Small shipment of Rage Root coming your way, stay vigilant. - Komodo.
