@@ -380,6 +380,8 @@ Returns from Shadows Over Mourn after prior warfare and the Fey cave experience;
 
 ### Inventory
 
+- [[Campaigns/Sands of Desolation/Other/Veldrin's Blink Bow|Veldrin's Blink Bow]] — arrow-linked teleportation and Boofie’s accompaniment demonstrated through S90; complete mechanics queued for Production evidence reconciliation.
+
 **Artwork:** Dalton’s `Veldrin.jpg` supplied by Mason and embedded in the infobox.
 
 **Subclass and deity:** Dalton confirms one level of War Domain Cleric (his wording: “Warpriest cleric”), corroborating War Priest in A33 and A34. He names the goddess “Aerdrie Faynea”; conventional spelling Aerdrie Faenya used here, campaign-specific spelling not separately verified. At level 17, the approved working distribution is Champion Fighter 16 / War Domain Cleric 1, derived from the confirmed one Cleric level and total level; no further multiclass evidence. *Source: [[2026-12-11 Batch 21 Dalton Supplemental Clarifications]].* **Inventory additions:** Jimminey’s discarded head and banjo (S70).

@@ -7,12 +7,23 @@ rarity: null
 attunement: false
 summary: Reusable Undercommon scroll with 15 charges used with a magical hammer; partially damaged during forge activation.
 tags: []
+aliases: []
 ---
+
 # Necrotic Infusion Scroll
 
-**Type:** Reusable magical creation scroll (descriptive name)  
-**Rarity:** Unknown  
-**Attunement:** Not required  
+> [!fas-infobox] ✧ Item Overview
+>
+> *`=this.summary`*
+>
+> **Type:** `INPUT[inlineSelect(option(null, Unknown), option(Armor), option(Equipment), option(Consumable), option(Material), option(Potion), option(Ring), option(Rod), option(Scroll), option(Staff), option(Wand), option(Weapon), option(Wondrous Item)):subtype]`
+>
+> **Rarity:** `INPUT[inlineSelect(option(null, Unknown), option(Common), option(Uncommon), option(Rare), option(Very Rare), option(Legendary), option(Artifact)):rarity]`
+>
+> **Attunement:** `INPUT[toggle:attunement]` `VIEW[{attunement} ? "Required" : "Not required"][math]`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
+
 **Custodian:** [[Qhira]]
 
 ## Features & Abilities
@@ -24,3 +35,7 @@ tags: []
 - [[Krack a Lackin]] (S89): Recovered with the hammer, then damaged during activation of the large forge apparatus. Qhira retains both tools.
 
 *Source: [[Krack a Lackin]] (S89), approved journal and supplemental review; [[Batch 27 - Reconstruction Record]]. Official name unknown.*
+
+### Stage 5 — reviewed evidence
+
+- The **15 maximum / 1d12 at dawn** charges are associated with this reusable scroll, not the [[Campaigns/Sands of Desolation/Other/Necrotic Infusion Hammer|Necrotic Infusion Hammer]]. Qhira retains both. Portions of the instructions vanished when the forge was activated; no exact post-activation charge count, cost or completed module established.

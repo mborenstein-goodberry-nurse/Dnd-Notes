@@ -5,7 +5,7 @@ date: 12-08-2026
 campaign: Sands of Desolation
 world: Astodan
 rarity: null
-attunement: null
+attunement: false
 summary: Thorn's Wick, the Fairy Avenger axe granted to Thornwick through the Efreeti's final wish; exact properties unknown.
 aliases:
 - Thorn's Wick
@@ -22,7 +22,9 @@ tags: []
 >
 > **Rarity:** `INPUT[inlineSelect(option(null, Unknown), option(Common), option(Uncommon), option(Rare), option(Very Rare), option(Legendary), option(Artifact)):rarity]`
 >
-> **Attunement:** `= choice(this.attunement = null, "Unknown", choice(this.attunement, "Required", "Not required"))`
+> **Attunement:** `INPUT[toggle:attunement]` `VIEW[{attunement} ? "Required" : "Not required"][math]`
+>
+> *Attunement was presumed not required at the Stage 5 review; not independently confirmed.*
 >
 > **Aliases:** `INPUT[inlineList:aliases]`
 

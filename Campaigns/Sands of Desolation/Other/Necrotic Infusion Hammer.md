@@ -7,12 +7,23 @@ rarity: null
 attunement: true
 summary: Magical light hammer used as the conduit for a reusable necrotic infusion scroll.
 tags: []
+aliases: []
 ---
+
 # Necrotic Infusion Hammer
 
-**Type:** Magical light hammer (descriptive name)  
-**Rarity:** Unknown  
-**Attunement:** Required  
+> [!fas-infobox] ✧ Item Overview
+>
+> *`=this.summary`*
+>
+> **Type:** `INPUT[inlineSelect(option(null, Unknown), option(Armor), option(Equipment), option(Consumable), option(Material), option(Potion), option(Ring), option(Rod), option(Scroll), option(Staff), option(Wand), option(Weapon), option(Wondrous Item)):subtype]`
+>
+> **Rarity:** `INPUT[inlineSelect(option(null, Unknown), option(Common), option(Uncommon), option(Rare), option(Very Rare), option(Legendary), option(Artifact)):rarity]`
+>
+> **Attunement:** `INPUT[toggle:attunement]` `VIEW[{attunement} ? "Required" : "Not required"][math]`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
+
 **Custodian:** [[Qhira]]
 
 ## Features & Abilities
@@ -23,3 +34,7 @@ tags: []
 - [[Krack a Lackin]] (S89): Retrieved from an Arcane Lock chest in the Level 3 forge; Qhira takes custody and attunes. Proposed weapon module is not confirmed complete.
 
 *Source: [[Krack a Lackin]] (S89), approved journal and supplemental review; [[Batch 27 - Reconstruction Record]]. Official name unknown.*
+
+### Stage 5 — reviewed evidence
+
+- Separate linked record from [[Campaigns/Sands of Desolation/Other/Necrotic Infusion Scroll|Necrotic Infusion Scroll]]; only the hammer requires attunement according to the S89 Identify. Qhira retains both. Do not copy the scroll’s charge pool to the hammer; no completed weapon module or universal ritual procedure.

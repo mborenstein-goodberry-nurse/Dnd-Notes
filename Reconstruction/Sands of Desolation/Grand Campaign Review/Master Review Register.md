@@ -285,3 +285,27 @@ Passed all five review passes (48 approved decisions, including 6 final consiste
 - Five new permanent IDs MC104–MC108: Diane's and Weary's robes, Hexing Bloodwell Vial +2, Grayson’s Infused Flintlock, Luminous War Pick. Separate robe inventories, S79 patch custody unresolved; dated sheet confirms enhanced vial but not historical completion and Hex cadence wording differs; Grayson's 3 charges / +1d10 recorded at S90; luminous war pick sheet describes +1/Daylight bonus action/dawn recharge, acquisition timing unknown. Narrow links in Diane, Weary and Grayson profiles, not a build update.
 - Two original sheets retained as dated supplemental PDFs in Reconstruction Sources, post-S91 snapshot; no S91 gameplay or newer Production-specific facts backdated. Preserve [[Live Session Integration - Roadmap Addendum]], Stage 8 and Stage 9 boundaries.
 - [[Mechanical Continuity Register]], [[Review Standards and Scope]], [[Stage 5 - Pass 2 Review]], and [[Stage 5 - Pass 2 Import Manifest]] record exact approved scope. Import the Pass 2 overlay after Pass 1, verify Live Review and local Git checkpoint. Next: Pass 3 — Artifacts & Evolving Magical Items.
+
+
+## Stage 5 — Pass 2 live review closeout
+
+- Owner approved all six Pass 2 Live Review checks on December 19, 2026, including infobox/template rendering, classification and expenditure, pre-existing evidence, five newly created item notes, dated supplemental source boundary, documentation and local import/Git checkpoint. No correction requested. Local state owner-reported, not directly accessed.
+
+## Stage 5 — Pass 3 artifacts and evolving magical items
+
+- Owner approved all fifteen decisions. Implemented 19 original item records and 3 independently meaningful new campaign records (MC109 Thornwick’s Pact Ring, MC110 Phoebe’s Amulet, MC111 Veldrin’s Blink Bow); 111 stable IDs, 56 reviewed, 55 queued. All 55 identified Item records now review-dispositioned; one separately reviewed Supernatural Charm. Pass 3 owner Live Review pending.
+- Current axe form and Hero’s Bane rarity unknown; preserve original axe’s Legendary classification and historical chronology. Counterfeit deck confirmed present again S89, mundane Equipment. Genuine deck retains campaign ledger and optional unconfirmed reference; standard rules linked. Rejuvenation Engine S57 theft updates custody; Light Bomb consumable, 2 remaining. No alteration of unresolved properties or quest/mystery states.
+- Preserve independent gem/orb/coin evidence, linked necrotic creation tools, empty pendant and spoiler boundary, modified elemental bracers qualification, dated sheet’s five mysterious coins as possible but unconfirmed identity. All three new records based on established historical evidence, narrow inventory links only; defer newer Production information.
+- [[Stage 5 - Pass 3 Review]], [[Stage 5 - Pass 3 Import Manifest]], [[Mechanical Continuity Register]] and [[Review Standards and Scope]] record implementation. Next: Pass 4 — active character builds and personal reference sheets (16 original records). Historical cutoff S90 / legacy S94 remains intact.
+
+
+## Stage 5 — Pass 3 live review closeout and revised attunement follow-up
+
+- Owner approved all six substantive Live Review checks on December 19, 2026 including local import/Git checkpoint. Requested practical non-attunement presumption absent contrary evidence. Initial follow-up introduced an additional qualifier; owner clarified preference for one Boolean, plain-text qualification, dynamic label and inline toggle.
+- Revised overlay supersedes first follow-up: 55 campaign Item notes and existing campaign Item template use only `attunement: true/false`, with inline Meta Bind control and Dataview label. Four on and 51 off; 10 established non-required, 39 presumed, two unresolved placeholders clearly explained in visible prose. No additional metadata qualifier. Unknown cases are transformed axe and modified elemental bracers; no new mechanical certainty implied.
+- All 111 IDs / 56 reviewed / 55 queued preserved. No unrelated changes. [[Stage 5 - Pass 3 Attunement Follow-Up]] and [[Stage 5 - Pass 3 Attunement Follow-Up Manifest]] are revised current documents; the first follow-up archive is superseded and should not be imported afterward. Local rendering/import/Git checkpoint pending, then Pass 4.
+
+
+## Stage 5 — Final attunement reactive label
+
+Owner tested the single-Boolean Meta Bind-only label on two item notes and confirmed both respond immediately to toggling; requested universal application. All 55 campaign Item notes and the existing campaign Item template now use the exact tested input + math view syntax. No metadata value or ordinary evidence text changed in this refinement. Earlier follow-up versions superseded; [[Stage 5 - Pass 3 Attunement Follow-Up]] and [[Stage 5 - Pass 3 Attunement Follow-Up Manifest]] updated. Full local import/Git checkpoint remains; then Pass 4.

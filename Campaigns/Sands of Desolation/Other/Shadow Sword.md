@@ -8,7 +8,7 @@ rarity: null
 summary: Shadow-wreathed sword from Ember’s Rest; Waffles holds one.
 status: In our possession
 tags: []
-attunement: null
+attunement: false
 aliases: []
 ---
 
@@ -22,7 +22,9 @@ aliases: []
 >
 > **Rarity:** `INPUT[inlineSelect(option(null, Unknown), option(Common), option(Uncommon), option(Rare), option(Very Rare), option(Legendary), option(Artifact)):rarity]`
 >
-> **Attunement:** `= choice(this.attunement = null, "Unknown", choice(this.attunement, "Required", "Not required"))`
+> **Attunement:** `INPUT[toggle:attunement]` `VIEW[{attunement} ? "Required" : "Not required"][math]`
+>
+> *Attunement was presumed not required at the Stage 5 review; not independently confirmed.*
 >
 > **Aliases:** `INPUT[inlineList:aliases]`
 

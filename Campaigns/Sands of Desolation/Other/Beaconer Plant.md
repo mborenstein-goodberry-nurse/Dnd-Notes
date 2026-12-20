@@ -5,7 +5,7 @@ date: 12-10-2026
 campaign: Sands of Desolation
 world: Astodan
 rarity: null
-attunement: null
+attunement: false
 summary: Potted blueish plant provided by Narci as an emergency planar escape.
 tags: []
 aliases: []
@@ -21,7 +21,9 @@ aliases: []
 >
 > **Rarity:** `INPUT[inlineSelect(option(null, Unknown), option(Common), option(Uncommon), option(Rare), option(Very Rare), option(Legendary), option(Artifact)):rarity]`
 >
-> **Attunement:** `= choice(this.attunement = null, "Unknown", choice(this.attunement, "Required", "Not required"))`
+> **Attunement:** `INPUT[toggle:attunement]` `VIEW[{attunement} ? "Required" : "Not required"][math]`
+>
+> *Attunement was presumed not required at the Stage 5 review; not independently confirmed.*
 >
 > **Aliases:** `INPUT[inlineList:aliases]`
 

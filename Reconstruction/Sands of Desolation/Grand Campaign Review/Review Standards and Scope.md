@@ -140,3 +140,31 @@ Owner requests a selectable status control for the defined Player Knowledge stat
 - Published baseline metadata may be recorded with reference attribution for securely identified items, while untested campaign-specific properties remain unverified. Keep notes and references distinct; preserve custom effect discrepancies (e.g. Hex daily vs once per long rest). Treat descriptive filenames as provisional where applicable.
 - Owner confirms Diane and Weary own independent Robes of Useful Items, with independent patch inventories. Preserve S59 count separately from Weary’s Dec 19 list, and do not assume which robe supplied S79 gold. Record dated sheet listings (including omissions, ambiguous holdings and modifiers) as supplemental snapshots, not historical acquisitions or changes backdated to S90. Store original sheets in the excluded source collection; active character reference/build reconciliation is Pass 4. A later sheet may corroborate mechanics; new gameplay and production-only clarifications remain scheduled for integration.
 - Keep item note rarity, charges, custody and effect uncertainty visible, including later candidate expenditure without proven identity, untested effects, and published comparisons. No new automated inventory or unrelated v3 work. See [[Stage 5 - Pass 2 Review]] for the approved record dispositions and remaining verification.
+
+
+## Stage 5 — Pass 3 artifact and evolving-item refinements
+
+- All fifteen decisions approved. Keep distinct historical and current forms in one evolving continuity record; primary rarity and attunement reflect current verified status, with historical rarity separately qualified. Unsupported stored Legendary values are removed, not replaced by estimates.
+- Preserve the genuine deck’s campaign ledger and actual outcomes, link reusable SRD rules and distinguish optional single-card reference text from campaign evidence. Keep mundane counterfeit separately, with status, independent custody and no magic-item rarity.
+- Maintain corrected last known custody versus later unknown location. Separate physically distinct magical gems, orbs, forge tools, and similarly named items without merging mechanisms or identity; no extrapolation of charges or full published mechanics to modified objects.
+- Additional meaningful campaign notes use descriptive names, frozen historical observations and qualified source attribution. Private player knowledge remains distinct from in-character disclosure; future Production-side bow clarification reserved for live reconciliation. No new generic rules entries or unrelated schema changes.
+- [[Stage 5 - Pass 3 Review]] documents approved decisions and [[Mechanical Continuity Register]] tracks stable IDs, coverage and remaining queue.
+
+
+## Stage 5 — Revised owner-approved attunement convention (Pass 3 follow-up)
+
+This supersedes the earlier default Unknown convention and the initial follow-up proposal's extra Boolean qualifier. Owner clarified that campaign items use **one Boolean only**: `attunement: true` (required) or `attunement: false` (off; default). Presumed absence and specifically unresolved requirements must be explained in plain note text, not additional frontmatter fields. If a prior follow-up was applied, remove its added qualifier rather than retaining two variables.
+
+- Use the existing Meta Bind `INPUT[toggle():attunement]` pattern to edit that one Boolean in the item infobox, paired with the Dataview label `choice(this.attunement, "Required", "Not required")`. New campaign Item template defaults false; ordinary reminder text may be deleted or updated as better evidence arrives.
+- Preserve four established true and ten established false values; 39 unconfirmed values default false with a visible plain-text presumption. Two specific unresolved cases (transformed axe and modified elemental bracers) are false as a **placeholder only**, with visible text explaining uncertainty. This is an interface default, not a mechanical conclusion or proof of a free character attunement slot.
+- Revise the ordinary note qualifier when evidence resolves a presumption or uncertainty; toggling the Boolean alone updates the displayed setting, not the historical evidence text. Do not assume any other property, curse, usability, acquisition or eligibility.
+- This is a campaign-specific template adjustment; generic rules templates/guide, charm, character mechanics, journals, source papers, quests/mysteries and historical S90 cutoff remain unchanged. All 55 existing campaign Item notes use the one Boolean and the same control. See [[Stage 5 - Pass 3 Attunement Follow-Up]].
+
+
+### Final presentation refinement — owner-verified Meta Bind-only label
+
+Supersedes the preceding Dataview label implementation; use the exact locally tested inline line in the campaign Item infobox and creation template:
+
+`INPUT[toggle:attunement]` `VIEW[{attunement} ? "Required" : "Not required"][math]`
+
+The owner confirmed instant updates in two item notes and approved applying it throughout all 55 campaign items and the template. One Boolean field only; the same ordinary prose qualifiers distinguish uncertain/presumed attunement. No Dataview refresh dependence for this setting; no other changes.

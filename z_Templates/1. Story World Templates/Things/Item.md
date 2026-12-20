@@ -5,7 +5,7 @@ campaign: <% tp.user.getThisCampaign(tp) %>
 world: <% tp.user.getThisWorld(tp) %>
 subtype:
 rarity:
-attunement:
+attunement: false
 aliases: []
 summary:
 tags: []
@@ -21,7 +21,9 @@ tags: []
 >
 > **Rarity:** `INPUT[inlineSelect(option(null, Unknown), option(Common), option(Uncommon), option(Rare), option(Very Rare), option(Legendary), option(Artifact)):rarity]`
 >
-> **Attunement:** `= choice(this.attunement = null, "Unknown", choice(this.attunement, "Required", "Not required"))`
+> **Attunement:** `INPUT[toggle:attunement]` `VIEW[{attunement} ? "Required" : "Not required"][math]`
+>
+> *Initial attunement setting is a working default until confirmed; update this note when established.*
 >
 > **Aliases:** `INPUT[inlineList:aliases]`
 
