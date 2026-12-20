@@ -3,9 +3,8 @@ type: Mystery
 date: 12-14-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Unresolved
-summary: What are Xerac’s laboratory experiments intended to accomplish, how does Experiment No. 3 mimic loved ones, and what
-  role does corrupted faith play in the research?
+status: "Partially Answered"
+summary: "The experiments seek to alter life, with corrupted faith stored for rituals, infusions and experimentation. What are their precise objectives, how does Experiment No. 3 mimic a loved one, and what are the other experiments?"
 people:
 - '[[Xerac]]'
 - '[[Skeletor]]'
@@ -17,7 +16,7 @@ people:
 organizations: []
 places:
 - '[[Hallowed Bastion]]'
-firstSeen: '[[Experimental Gloryholes]]'
+firstSeen: "[[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]]"
 lastSeen: '[[Experimental Gloryholes]]'
 aliases: []
 tags: []
@@ -39,10 +38,13 @@ tags: []
 
 ## What We Know
 
-- **[[Experimental Gloryholes]] (Session 90):** The entrance statues store energy from the corrupted faith of deceased souls, intended for rituals, infusions and experimentation. Grayson obtains **3 charges** for **1d10 additional necrotic damage** through his firearm infusion. Six numbered cells are found; Experiment No. 3 mimics Gavin Aceso, is hostile, and is identified as combining undead and ooze characteristics after its defeat. Anyone says the experiments are intended to alter life. Five cells remain unopened. The exact method, purpose and relationship to other apparatus are unknown.
+- **[[Anyone and Everyone]] (Session 84):** Grayson recalls that Xerac experimented on new undead in the Level 4 laboratory to improve their durability and usefulness. This is former-service testimony, not proof of the exact purpose of every numbered experiment.
+- **[[Experimental Gloryholes]] (Session 90):** The entrance statues store energy from the corrupted faith of deceased souls, intended for rituals, infusions and experimentation. Grayson obtains **3 charges** for **1d10 additional necrotic damage** through his firearm infusion. Six numbered cells are found; Experiment No. 3 mimics Diane’s adoptive father Gavin Aceso, is hostile, and is identified as combining undead and ooze characteristics after its defeat. Anyone says the experiments are intended to alter life. Five cells remain unopened. The exact method, purpose and relationship to other apparatus are unknown.
 
 > [!note]- OOC — Player theory
 > Mason suspects Experiment No. 3 prompted Diane’s thought that Arthur could be in a cell; this is not confirmed.
+
+- **Scope:** The reported broad purpose, stored faith’s intended use and observed mimicry answer meaningful portions of the question. The precise objectives, mechanisms and individual cells remain unknown.
 
 ## Discoveries
 

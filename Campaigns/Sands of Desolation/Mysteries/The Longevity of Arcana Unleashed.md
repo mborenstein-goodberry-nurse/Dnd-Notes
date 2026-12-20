@@ -46,6 +46,8 @@ tags: []
 > [!warning]- OOC supplemental evidence — December 11, 2026
 > Two related hypotheses warrant attention: [[Campaigns/Sands of Desolation/Mysteries/Karnet and Skeletor's Identity|Karnet and Skeletor's Identity]] and [[Campaigns/Sands of Desolation/Mysteries/Thrax and Drax’s Draconic Form|Thrax and Drax’s Draconic Form]]. The first is strongly suspected by Mason following Emily’s attempted explanation and Wiley’s smile; the second has explicit verbal assent from Wiley to Zach’s statement. Neither establishes a common longevity mechanism, additional membership, or an in-character revelation. See [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Karnet Is Skeletor Theory|Karnet Is Skeletor Theory]] and [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Drax and Thrax Shared Identity Theory|Drax and Thrax Shared Identity Theory]].
 
+- **Roster and evidence distinction:** [[Arcana Unleashed]]’s five historical members are [[Thrax]], [[Graves Hellborne]], [[Godric Griffith]], [[Karnet]] and [[Zayn Elrash]]. Thrax and Graves are present in the current campaign. Godric is named as Wynn’s patron; Karnet is reported as Thrax’s patron in [[Duality of Mason|Session 37]], not proof of ordinary physical survival. Zayn has no confirmed current-campaign sighting. Drax does not have established historical membership or the same documented history as Thrax. No common longevity mechanism is established; the historical roster, present manifestations, influence and physical survival are distinct.
+
 ## Discoveries
 
 ### Sessions Referencing This Mystery

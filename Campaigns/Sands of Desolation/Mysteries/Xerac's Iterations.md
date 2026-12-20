@@ -19,7 +19,7 @@ places:
 - '[[Gilded Lands]]'
 - '[[Hallowed Bastion]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Skull and Bones|Skull and Bones]]'
-lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]]'
+lastSeen: "[[Campaigns/Sands of Desolation/Session Journal/Daniel's Last Session|Daniel's Last Session]]"
 aliases: []
 tags: []
 ---
@@ -47,7 +47,7 @@ tags: []
 
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Daniel's Last Session|Daniel's Last Session]] (Session 83):** Grayson reports former service to the local lich and describes Skeletor as his former master’s master. Charles VII is defeated and partially consumed by Grayson.
-- **[[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]]–[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]] (Sessions 84–85):** Grayson describes Xerac’s experiments to improve undead durability and usefulness. An intelligent skeleton resembling Charles VII appears again in a patrol. Its identity and return mechanism remain uncertain. Local Danse Macabre apparatus controls Grayson; a statue of Xerac is found in the shrine. These discoveries concern undead control and possible repeated reanimation, but do not establish the origin of Xerac’s iterations, their relationship to Charles VII, or which iteration currently operates the Necropolis.
+- **[[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]]–[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]] (Sessions 84–85 — comparative evidence only):** Grayson describes Xerac’s experiments to improve undead durability and usefulness. An intelligent skeleton resembling Charles VII appears again in a patrol. Its identity and return mechanism remain uncertain. Local Danse Macabre apparatus controls Grayson; a statue of Xerac is found in the shrine. These discoveries concern undead control and possible repeated reanimation, but do not establish the origin of Xerac’s iterations, their relationship to Charles VII, or which iteration currently operates the Necropolis. The latest direct testimony concerning Xerac and the alleged hierarchy is S83, not the later apparatus comparisons.
 
 ## Discoveries
 

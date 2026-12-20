@@ -43,7 +43,8 @@ tags: []
 
 
 
-- **[[The Gay Clicker]]:** Wynn says the disguised Fox branded him to sever divine light; Raven Queen banished him, for unknown reasons. Fox’s coins hurt the brand. His sister was the last family member he saw.
+- **[[Lore Galore]] (Session 52 — earlier account):** Wynn attributes his banishment to the Fox. This earlier general attribution supplies context; the detailed curse and exile disclosure is S57. His more specific later account identifies the Raven Queen as the one who exiled him; the Fox’s possible indirect role remains unknown.
+- **[[The Gay Clicker]] (Session 57):** Wynn says the disguised Fox branded him to sever divine light; Raven Queen banished him, for unknown reasons. Fox’s coins hurt the brand. His sister was the last family member he saw.
 
 
 - **[[We Go Under Mourn]] (Session 63):** Wynn says the Raven Queen never explained his exile, but he believes the Fox was involved. His parents were unaware of his banishment at the time; their present fate is unknown. His former village has persistent amber twilight. Thornwick senses necrotic energy around the brand.

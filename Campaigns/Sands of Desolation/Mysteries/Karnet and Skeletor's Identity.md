@@ -4,8 +4,7 @@ date: 12-12-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Unresolved
-summary: Are Karnet and Skeletor the same individual, or is their relationship something
-  else? A strong player theory exists, but no in-world confirmation has been established.
+summary: "Are Karnet and Skeletor the same individual, or what relationship, if any, exists between them?"
 people:
 - '[[Worlds/Astodan/People/Karnet|Karnet]]'
 - '[[Worlds/Astodan/People/Skeletor|Skeletor]]'
@@ -37,7 +36,7 @@ tags: []
 > [!warning]- Player theory — December 11, 2026 (OOC only)
 > Mason reports that Emily was trying to tell him about a connection between Karnet and Skeletor while Wiley smiled. Mason strongly suspects Karnet is Skeletor. Wiley’s smile is circumstantial, not verbal confirmation. See [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Karnet Is Skeletor Theory|Karnet Is Skeletor Theory]] for evidence and alternatives.
 
-No in-world discovery date is assigned. Maintain separate identities until supported by later evidence.
+No in-world discovery date is assigned. Maintain separate identities until supported by later evidence. Karnet’s historical membership in Arcana Unleashed does not establish Skeletor’s membership, identity or history; no merged biography or alias is warranted.
 
 ## Discoveries
 

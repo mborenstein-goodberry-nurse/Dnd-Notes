@@ -48,7 +48,7 @@ tags: []
 - **Open questions:** What brought the members together? What goal did they share? Was it fulfilled? Who left, and was the departure connected to the mission? Did their individual wartime activities relate to that mission? No theory is established.
 
 > [!note]- Private character evidence — Session 86.5 (not shared party knowledge)
-> - **[[The Unforgetting]]:** Soren’s vision places Graves, Zayn, Karnet, Godric and a tentatively identified Drax at an apparent soul-transfer procedure. Emily wonders whether this event contributed to the group’s dissolution. Neither their original collective mission nor the event’s chronology or causal relation to disbandment is established. The September identification does not change the historical roster.
+> - **[[The Unforgetting]]:** Soren’s vision places Graves, Zayn, Karnet, Godric and a tentatively identified Drax at an apparent soul-transfer procedure. Emily wonders whether this event contributed to the group’s dissolution. Neither their original collective mission nor the event’s chronology or causal relation to disbandment is established. The uncertain identification in the vision does not change the established historical roster: Thrax, Graves, Godric, Karnet and Zayn. Drax’s equivalent history or membership is not established; Sylas is a historical supplier, not a confirmed core member.
 
 ## Discoveries
 

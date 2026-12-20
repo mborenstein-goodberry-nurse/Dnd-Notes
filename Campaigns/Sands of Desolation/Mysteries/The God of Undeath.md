@@ -33,9 +33,10 @@ tags: []
 
 ## What We Know
 
-
-
-- **[[The Gay Clicker]]:** Vinear announces the entity’s intended revival and remaking of the world. A skeletal figure steals the orb just before the spires glow. Exact relationship between these events and the Fox is unknown.
+- **[[The Gay Clicker]] (Session 57):** A four-armed skeletal thief, retrospectively identified as [[Skeletor]], grievously wounds Narci and escapes with the [[Rejuvenation Engine]]. A metallic object embedded in his ribcage remains unidentified.
+- A dark sandstorm rises. Flaming skulls converge and [[Vinear]] identifies himself as the messenger delivering the proclamation of the [[God of Undeath]]. The proclamation announces intended revival and remaking of the world, threatens opponents and offers mercy to those who pray to him.
+- The skulls return toward the Wastes; the spires glow and the planes begin to merge. The sequence does not establish that the proclaimed revival succeeded, the exact causal relationship or the entity’s identity.
+- Neither Skeletor, Vinear, [[Xerac]], [[Myrkul]] nor [[The Fox]] is established as the God of Undeath, and no common command hierarchy is confirmed. The embedded object is a separate outstanding lead, not proof of identity. See [[The Necrotic Spires]], [[Xerac's Iterations]] and [[Recover or Destroy the Orb]].
 
 ## Discoveries
 

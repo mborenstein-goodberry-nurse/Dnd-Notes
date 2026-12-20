@@ -44,7 +44,7 @@ tags: []
 ## What We Know
 
 
-- **[[Lore Galore]]:** Narci identifies the symbol Wynn draws as the Fox. It appeared in the Shadowfell within roughly twenty years and quickly beat back the Raven Queen. Narci believes it had help but does not identify a helper. Wynn states it banished him to this plane.
+- **[[Lore Galore]]:** Narci identifies the symbol Wynn draws as the Fox. It appeared in the Shadowfell within roughly twenty years and quickly beat back the Raven Queen. Narci believes it had help but does not identify a helper. Wynn initially attributes his banishment to the Fox; his more specific S57 account identifies the Raven Queen as the one who banished him after the Fox branded him. Its indirect involvement in the exile is unconfirmed.
 - Narci identifies the Fox as the maker of cursed coins and a creature offering bargains on this plane. The five coins Weary relinquishes display a curse and necromantic aura. The larger purpose of those bargains, the Fox’s nature and its benefactor remain unknown.
 - Earlier encounters provide relevant context without demonstrating that every coin or token is the same object.
 
@@ -201,6 +201,9 @@ if (!hasAssociations) {
 
 
 ## Related Notes
+
+- [[The Necrotic Spires]] — planar convergence and partial recovery after the destruction of one beacon.
+- [[The God of Undeath]] — distinct unidentified entity; no established common agenda or chain of command.
 
 - [[The Fox's Cursed Coins]]
 - [[The Fox's Token]]

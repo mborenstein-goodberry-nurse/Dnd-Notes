@@ -426,3 +426,11 @@ December 20, 2026: owner approved all seven Pass 4 Live Review checks, including
 - 58/80 substantive dispositions (72.5%); all 34 Unresolved, 29 Partially Answered and 17 Resolved unchanged. Pass 4 retains 16 Unresolved and five Partially Answered.
 - Correct Godric, Astofen and Zorth discovery chronology; distinguish earlier meaningful clues and later contextual events, preserve Icarus transformation clarification, correct Blood-Red Moon question, neutralize Golden Eye summary, clarify armor and divine-host evidence, remove unrelated Spirit Walk links.
 - No additions, deletions, renames, status changes, journals/sources, quests, People/Places/Organizations, items, dashboards/templates, other campaigns, v3 or post-cutoff changes. Historical cutoff S90, S49.5 excluded; live integration after Stage 8. [[Mystery Continuity Register]], [[Stage 7 - Pass 4 Review]], [[Stage 7 - Pass 4 Import Manifest]]. Pass 4 Live Review/Git pending; 22 interconnected mysteries next.
+
+
+## Stage 7 — Pass 4 closure and Pass 5: Interconnected Mysteries, Theories & Outstanding Questions
+
+- December 20, 2026: seven Pass 4 Live Review checks approved, including owner-confirmed local import/Git; Pass 4 closed. All 23 Pass 5 decisions approved (22 records plus inventory/deferral).
+- 80/80 substantive dispositions (100%); 33 Unresolved, 30 Partially Answered, 17 Resolved. The Necropolis Experiments transitions from Unresolved to Partially Answered; 21 retain status.
+- Approved discovery anchors: Fox's Token S6 only, Experiments S84–90, Engine S11–57, Xerac’s Iterations S76–83. Clarify partial effects, ancient ritual, third beacon and remaining two Light Bombs, divine testimony, separate knowledge boundaries and apparatus. Thrax’s history/membership established, Drax no equivalent established history; do not merge profiles or theories.
+- Keep all 80 mystery records; no additions, mergers, deletions, renames or journal/source, quest, character/item, template, dashboard, other-campaign or post-cutoff edits. Historical S90 scope, S49.5 excluded; live integration after Stage 8, v3 deferral. Remaining leads to Stage 8, not automatic new notes. [[Mystery Continuity Register]], [[Stage 7 - Pass 5 Review]], [[Stage 7 - Pass 5 Import Manifest]]. Pass 5 Live Review/Git pending; final Pass 6 next.
