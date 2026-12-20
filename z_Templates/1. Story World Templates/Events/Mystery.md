@@ -11,6 +11,7 @@ places: []
 firstSeen:
 lastSeen:
 <%* tR += await tp.user.getCampaignBanner(tp, 380) -%>
+aliases: []
 tags: []
 ---
 
@@ -23,6 +24,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

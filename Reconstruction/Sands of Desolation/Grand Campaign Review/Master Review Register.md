@@ -434,3 +434,20 @@ December 20, 2026: owner approved all seven Pass 4 Live Review checks, including
 - 80/80 substantive dispositions (100%); 33 Unresolved, 30 Partially Answered, 17 Resolved. The Necropolis Experiments transitions from Unresolved to Partially Answered; 21 retain status.
 - Approved discovery anchors: Fox's Token S6 only, Experiments S84–90, Engine S11–57, Xerac’s Iterations S76–83. Clarify partial effects, ancient ritual, third beacon and remaining two Light Bombs, divine testimony, separate knowledge boundaries and apparatus. Thrax’s history/membership established, Drax no equivalent established history; do not merge profiles or theories.
 - Keep all 80 mystery records; no additions, mergers, deletions, renames or journal/source, quest, character/item, template, dashboard, other-campaign or post-cutoff edits. Historical S90 scope, S49.5 excluded; live integration after Stage 8, v3 deferral. Remaining leads to Stage 8, not automatic new notes. [[Mystery Continuity Register]], [[Stage 7 - Pass 5 Review]], [[Stage 7 - Pass 5 Import Manifest]]. Pass 5 Live Review/Git pending; final Pass 6 next.
+
+
+## Stage 7 — Pass 5 closure and Pass 6: Final Consistency & Closeout
+
+- December 20, 2026: all seven Pass 5 Live Review checks approved, local import/Git owner-confirmed; Pass 5 closed. All eight final approval decisions accepted, including explicit expansion to Organization reverse mystery navigation.
+- All 80 mysteries substantively reviewed; 33 Unresolved, 30 Partially Answered, 17 Resolved. Only M043 changed status. No additional changes to SOD mysteries, journals/sources, quests, viewer/homepage or character/place/item/lore notes.
+- All 607 metadata links, 853 body wiki-link occurrences, 50 quest references, four player-knowledge/theory references validated. Simulated execution of all 240 mystery blocks, viewer/homepage (80 full; ten displayed of 63 open), 134 existing People/Place reverse queries, 19 Organization reverse blocks (13 rows across seven, twelve empty hidden).
+- Shared Mystery template and seven existing What Lies Beneath mystery notes: aliases property/control only; same narrative, statuses, associations, discoveries and queries. Shared Organization template + 19 Astodan organizations: conditional reverse table only, no metadata change; replace Arcana Unleashed manual list with dynamic equivalent plus Karnet/Skeletor, preserve historical and private evidence. No other-campaign organization edits.
+- Final overlay and static QA complete; owner final Live Review and local Git checkpoint pending. Stage 7 not marked complete until that approval; progress remains 6/10 stages complete, projected 7/10. Stage 8 residual questions/clarifications next; S90 freeze, S49.5 exclusion, v3 standard refinement and post-Stage-8 live integration/transcript renumbering remain. [[Mystery Continuity Register]], [[Stage 7 - Pass 6 Review]], [[Stage 7 - Pass 6 Import Manifest]].
+
+
+## Stage 7 — final owner approval and closeout
+
+- December 20, 2026: all seven Pass 6 final Live Review checks approved. Owner confirms local import and Git checkpoint. No further changes requested.
+- **Stage 7 complete; 7 of 10 stages completed (70% by stage count).** 80/80 mystery dispositions; 33 Unresolved, 30 Partially Answered, 17 Resolved. No additional substantive changes. Shared Mystery template, seven other-campaign infoboxes, and 19 Astodan Organization reverse tables plus shared Organization template accepted.
+- Stage 8 — Supplemental & Deferred Evidence next. Preserve historical S90 cutoff and S49.5 exclusion; no new gameplay or branch promotion. Live Session Integration and canonical transcript renumbering remain between Stages 8 and 9; v3 refinement deferred.
+- This documentation-only checkpoint records owner approval, not independently executed Git or Obsidian actions. [[Stage 7 - Pass 6 Review]], [[Stage 7 - Final Approval Checkpoint Manifest]].

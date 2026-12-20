@@ -16,6 +16,7 @@ places:
   - "[[Fey Forests]]"
 firstSeen:
 lastSeen: "[[Through the Eyes of Creation]]"
+aliases: []
 tags:
 ---
 
@@ -28,6 +29,8 @@ tags:
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question 
 
 *`=this.summary`*

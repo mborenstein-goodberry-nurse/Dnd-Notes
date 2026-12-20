@@ -302,6 +302,39 @@ if (quests.length) {
 ```
 
 
+```dataviewjs
+const current = dv.current();
+
+function matchesOrganization(value, sourcePath) {
+    if (!value) return false;
+    const raw = value.path ?? String(value)
+        .trim().replace(/^!?\[\[/, "").replace(/\]\]$/, "").split("|")[0];
+    const resolved = app.metadataCache.getFirstLinkpathDest(raw, sourcePath);
+    return resolved?.path === current.file.path;
+}
+
+const mysteries = dv.pages('"Campaigns"')
+    .where(m =>
+        String(m.type ?? "").toLowerCase() === "mystery" &&
+        m.world === current.world &&
+        Array.from(m.organizations ?? [])
+            .some(org => matchesOrganization(org, m.file.path))
+    )
+    .sort(m => m.file.name, "asc");
+
+if (mysteries.length) {
+    dv.header(2, "Related Mysteries");
+    dv.table(
+        ["Mystery", "Campaign", "Status"],
+        mysteries.map(m => [
+            m.file.link,
+            m.campaign ?? "-",
+            m.status ?? "Unknown"
+        ])
+    );
+}
+```
+
 ## Campaign History & Knowledge
 
 
@@ -340,12 +373,6 @@ if (quests.length) {
 
 > [!warning]- ✧ Historical roster — retrospective evidence
 > The five corroborated historical members are [[Godric Griffith]], [[Graves Hellborne]], [[Zayn Elrash]], [[Karnet]], and [[Thrax]]. [[Sylas]] is an associated supplier, not a sixth confirmed core member; [[Drax]] is not established as a core member. The roster is retrospective, not an assertion of what all characters learned during Session 40. The identities/date of the S88 private scene and the party’s original purpose remain unresolved.
-
-## Related Mysteries
-
-- [[The Purpose of Arcana Unleashed]]
-- [[The Longevity of Arcana Unleashed]]
-- [[Godric Griffith's Ascension]]
 
 > [!warning]- Stage 2 — restricted supplemental evidence
 > Emily’s May 13, 2026 recollection named Drax and suggested an event within the group caused its breakup; her December 3 account tentatively names Thrax. Wiley’s December 4–5 clarification and Mason’s December 14 confirmation supersede the earlier conflicting roster: Thrax is the original historical member, not Drax as a sixth member. Exact identity of the person in Soren’s vision and the causal relationship to the group’s dissolution remain unresolved. Preserve the original source dialogue and artwork.

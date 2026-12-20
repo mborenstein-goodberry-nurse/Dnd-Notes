@@ -298,6 +298,39 @@ if (quests.length) {
 ```
 
 
+```dataviewjs
+const current = dv.current();
+
+function matchesOrganization(value, sourcePath) {
+    if (!value) return false;
+    const raw = value.path ?? String(value)
+        .trim().replace(/^!?\[\[/, "").replace(/\]\]$/, "").split("|")[0];
+    const resolved = app.metadataCache.getFirstLinkpathDest(raw, sourcePath);
+    return resolved?.path === current.file.path;
+}
+
+const mysteries = dv.pages('"Campaigns"')
+    .where(m =>
+        String(m.type ?? "").toLowerCase() === "mystery" &&
+        m.world === current.world &&
+        Array.from(m.organizations ?? [])
+            .some(org => matchesOrganization(org, m.file.path))
+    )
+    .sort(m => m.file.name, "asc");
+
+if (mysteries.length) {
+    dv.header(2, "Related Mysteries");
+    dv.table(
+        ["Mystery", "Campaign", "Status"],
+        mysteries.map(m => [
+            m.file.link,
+            m.campaign ?? "-",
+            m.status ?? "Unknown"
+        ])
+    );
+}
+```
+
 ## Campaign History & Knowledge
 
 - **[[A Deal Broken]] (Session 16):** The party passes Pleasure as she goes to meet Graves. She is identified as the Guild of Legends’ leader. The subject of the meeting and the guild’s wider operations are unknown.
