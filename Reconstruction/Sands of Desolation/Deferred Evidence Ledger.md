@@ -623,3 +623,12 @@ Checkpoint: normalized S90 (December 11, 2026). Sources: incoming Batch 27 Initi
 ### Transition
 
 This is the first reconciliation, not the final semantic audit of all original historical question mentions. Freeze historical evidence clocks during the Grand Review. Stage 8 revisits outstanding items after substantive review; retire Await Evidence only upon approved transition to live session workflow. Preserve the historical ledger and distinguish actual answers from partial and intentional narrative mysteries. New Discord discoveries gathered into Production are deferred to post-review integration.
+
+
+## Grand Campaign Review — Stage 8, Pass 1 (December 20, 2026)
+
+Owner approved the eight evidence inventory and reconciliation standards. Preserve the entire preceding ledger and all historical clock/count dispositions. The 41 prior Stage 2 retrospective answers remain unchanged; D001–D037 are tracking IDs with potentially multiple topics, not a count of unanswered questions.
+
+Use the new restricted [[Supplemental and Deferred Evidence Disposition Register]] for the Stage 8 final semantic review of these entries and prior commitments. Pass 1 maps all 37 inherited IDs to review lanes, without treating the intake as final substantive disposition. Pass 2 will separate actual answered questions, partial answers, useful factual Clarification Needed, gameplay Campaign Mysteries and Low Priority gaps, with no repeat count or hidden-story outreach. Keep Await Evidence clocks frozen until approved Pass 3 retirement of the historical two-batch process; preserve this ledger permanently.
+
+Known post-cutoff owner-relayed Dalton answers and Production's December 15/16 and S91 supplemental records are queued for cross-branch reconciliation and outreach suppression. No later gameplay is inserted into the frozen S90 historical review. No outreach now; validate candidate factual questions after integration/graduation first. See [[Stage 8 - Pass 1 Review]], [[Review Standards and Scope]], [[Live Session Integration - Roadmap Addendum]].

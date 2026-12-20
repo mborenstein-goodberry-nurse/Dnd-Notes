@@ -288,3 +288,14 @@ All 80 SOD mysteries reviewed; 33 Unresolved, 30 Partially Answered, 17 Resolved
 ## Stage 7 final Live Review and closure — December 20, 2026
 
 All seven final owner Live Review checks approved, including template/infobox parity, Organization reverse navigation, register/dashboard behavior, scope, and local Git checkpoint. Stage 7 is complete. All substantive dispositions, knowledge boundaries and provisional vision standard remain in force. Stage 8 will reconcile remaining historical clarifications and deferred leads, not automatically reopen completed reviews. Keep S90 freeze and S49.5 exclusion; live integration and transcript renumbering follow Stage 8. See [[Stage 7 - Pass 6 Review]] and [[Stage 7 - Final Approval Checkpoint Manifest]].
+
+
+## Stage 8 — Pass 1 supplemental and deferred evidence standards (approved December 20, 2026)
+
+Retain canonical S90 cutoff, S49.5 exclusion and the approved evidence hierarchy/knowledge boundaries. Later recovered historical evidence and Production lookahead may establish that outreach is unnecessary; this does not backdate post-cutoff gameplay or silently merge a branch. Production-only updates remain queued for Live Session Integration.
+
+Preserve the original Deferred Evidence Ledger, D001–D037 history and 41 prior retrospective answers. Review each separable residual question against subsequent approved findings and both snapshots. Use Answered, Partially Answered, Clarification Needed, Campaign Mystery and Low Priority as review dispositions; not new Mystery/Quest metadata. Clearly record narrow answers, remaining uncertainty, evidence locator, source and character knowledge boundary, existing record/reconciliation lane, and prior outreach status. Do not count duplicate evidence, force closure of unknowns, ask for withheld lore, decode unrevealed surges, or promote speculation. A known answer pending branch integration suppresses duplicate outreach.
+
+Retire the historical two-batch Await Evidence process at Pass 3 final review and preserve all history/clocks; no ongoing live two-batch escalation. Hold question outreach until after integration/graduation and review candidate factual clarifications with the owner. Preserve independent Production changes including other campaigns, approved Migration corrections and intentional deletions via semantic three-way comparison against actual common baseline before promotion. No claim of local Git actions from ZIP comparison.
+
+Pass 1 documentation and register only; Pass 2 substantive reconciliation; Pass 3 final disposition/retirement. See [[Supplemental and Deferred Evidence Disposition Register]], [[Stage 8 - Pass 1 Review]], [[Live Session Integration - Roadmap Addendum]].

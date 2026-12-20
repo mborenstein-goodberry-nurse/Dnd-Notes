@@ -8,12 +8,12 @@ tags: []
 ---
 # Grand Campaign Review — Progress Report
 
-**Checkpoint:** December 20, 2026 · Stage 7 complete; final Live Review and local Git checkpoint owner-approved  
+**Checkpoint:** December 20, 2026 · Stage 8 Pass 1 scope owner-approved; documentation overlay prepared; Live Review/local Git checkpoint pending  
 **Historical review cutoff:** Session 90 (legacy Session 94), December 11, 2026  
 **Live campaign checkpoint:** Session 91 — *Lich, Please*, December 18, 2026
 
 > [!info] Progress
-> **7 of 10 stages completed (70% by stage count).** Stage 6 passed final Live Review and the owner confirmed local import and Git checkpoint. All 32 quest records reviewed; Stage 7 all six passes complete; 80/80 mysteries substantively reviewed, final static/simulated QA and owner Live Review complete, local import and Git checkpoint owner-confirmed. Stage 8 next. The 90-session, 27-batch historical reconstruction was completed before this separate Grand Review.
+> **7 of 10 stages completed (70% by stage count).** Stage 6 passed final Live Review and the owner confirmed local import and Git checkpoint. All 32 quest records reviewed; Stage 7 all six passes complete; 80/80 mysteries substantively reviewed, final static/simulated QA and owner Live Review complete, local import and Git checkpoint owner-confirmed. Stage 8 Pass 1 evidence intake and standards owner-approved; Live Review pending. The 90-session, 27-batch historical reconstruction was completed before this separate Grand Review.
 >
 > Production remains the active live vault. SOD-Migration is the historical review workspace until graduation.
 
@@ -28,7 +28,7 @@ tags: []
 | 5 | Items, Equipment & Mechanics | Complete |
 | 6 | Grand Quest Review | Complete |
 | 7 | Grand Mystery Review | Complete |
-| 8 | Supplemental & Deferred Evidence | Upcoming |
+| 8 | Supplemental & Deferred Evidence | In progress — Pass 1 scope approved |
 | 9 | Technical Vault Audit | Upcoming |
 | 10 | Final Consolidation & Graduation | Upcoming |
 
@@ -46,11 +46,11 @@ Stage 4's final Live Review was approved, including the removal of the empty Dus
 | 5 — Mechanics | High | 6 completed (including closeout) |
 | 6 — Quests | Moderate | 4 completed; closeout Live Review approved |
 | 7 — Mysteries | High | 6 completed; final Live Review and Git checkpoint approved |
-| 8 — Supplemental Evidence | Moderate | 2–3 estimated |
+| 8 — Supplemental Evidence | Moderate | 3 planned; Pass 1 scope approved |
 | 9 — Technical Audit | Moderate | 3–5 estimated |
 | 10 — Graduation | Low | 1–2 estimated |
 
-**Stage 7 is complete. Stage 8 — Supplemental & Deferred Evidence is next.**
+**Stage 7 is complete. Stage 8 — Supplemental & Deferred Evidence is underway.**
 
 - **Stage 5:** Completed, 111/111 mechanical records reviewed. Earlier character and worldbuilding findings supported review.
 - **Stage 6:** 32/32 actual Quest records reviewed (31 at intake, one approved addition), excluding the Quest Board dashboard. Final query, link and metadata QA complete; closeout Live Review and local Git checkpoint approved.
@@ -125,6 +125,14 @@ See [[Mystery Continuity Register]], [[Stage 7 - Pass 1 Review]], [[Stage 7 - Pa
 ### Stage 8 — Supplemental & Deferred Evidence
 
 Reconcile remaining historical player/DM clarifications, revisit outstanding questions after the substantive reviews, distinguish meaningful gaps from low-priority unknowns, and finalize retirement of the historical two-batch Await Evidence process without losing its ledger.
+
+| Pass | Focus | Status |
+| --- | --- | --- |
+| 1 | Evidence inventory, reconciliation standards and branch boundaries | 37 inherited IDs mapped; prior 41 answers retained; owner scope approved; Live Review pending |
+| 2 | Outstanding questions, retrospective answers and deduplication | Pending |
+| 3 | Deferred Evidence retirement, final register and closeout | Pending |
+
+Both Stage 8 initial snapshots received. Migration retains S90 cutoff and Stage 7 approval; Production contains S91, two separately approved supplemental lore updates and newer other-campaign material. Review newer evidence to avoid duplicate questions without prematurely merging it. No new outreach; evaluate remaining useful factual questions after integration/graduation with Mason. See [[Supplemental and Deferred Evidence Disposition Register]], [[Stage 8 - Pass 1 Review]] and [[Stage 8 - Pass 1 Import Manifest]].
 
 ### Additional closeout checkpoints
 
