@@ -1,0 +1,184 @@
+---
+type: Note
+campaign: Sands of Desolation
+world: Astodan
+aliases:
+  - Grand Review Progress Report
+tags: []
+---
+# Grand Campaign Review — Progress Report
+
+**Checkpoint:** December 19, 2026 · Start of Stage 5  
+**Historical review cutoff:** Session 90 (legacy Session 94), December 11, 2026  
+**Live campaign checkpoint:** Session 91 — *Lich, Please*, December 18, 2026
+
+> [!info] Progress
+> **4 of 10 stages completed (40% by stage count).** Stage 5's roadmap and approval workflow are approved; Pass 1 is next. The 90-session, 27-batch historical reconstruction was completed before this separate Grand Review.
+>
+> Production remains the active live vault. SOD-Migration is the historical review workspace until graduation.
+
+## Grand Review roadmap
+
+| Stage | Focus | Status |
+| --- | --- | --- |
+| 1 | Baseline & Handoff | Complete |
+| 2 | Supplemental Evidence | Complete |
+| 3 | Character Review | Complete |
+| 4 | Worldbuilding Review | Complete |
+| 5 | Items, Equipment & Mechanics | Ready to begin |
+| 6 | Grand Quest Review | Upcoming |
+| 7 | Grand Mystery Review | Upcoming |
+| 8 | Supplemental & Deferred Evidence | Upcoming |
+| 9 | Technical Vault Audit | Upcoming |
+| 10 | Final Consolidation & Graduation | Upcoming |
+
+Stage 4's final Live Review was approved, including the removal of the empty Duskhaven note. Its absence is confirmed in the Stage 5 baseline snapshot.
+
+## Estimated remaining effort
+
+> [!info] Workload outlook
+> **40% complete by stage count; approximately 50% by estimated overall workload.** The workload figure is a rough planning judgment, not measured completion. Stages 3 and 4 were among the most intensive reviews; their approved findings reduce the research needed for later stages.
+
+| Stage | Relative effort | Passes |
+| --- | --- | --- |
+| 3 — Character Review | Very High | 9 completed |
+| 4 — Worldbuilding Review | Very High | 7 completed |
+| 5 — Mechanics | High | 7 planned |
+| 6 — Quests | Moderate | 3–4 estimated |
+| 7 — Mysteries | High | 4–6 estimated |
+| 8 — Supplemental Evidence | Moderate | 2–3 estimated |
+| 9 — Technical Audit | Moderate | 3–5 estimated |
+| 10 — Graduation | Low | 1–2 estimated |
+
+**Stages 5 and 7 are expected to be the two remaining major substantive hurdles.**
+
+- **Stage 5:** Wide range of mechanical record types, but earlier work already establishes much of the context for character builds, transformations, items and supernatural abilities.
+- **Stage 6:** 31 actual Quest records, excluding the Quest Board dashboard. Prior reconstruction and review mean much of the work should be validation.
+- **Stage 7:** 80 actual Mystery records, excluding the reference sheet. This may be the last particularly intensive content review; character, history, cosmology and theory registers offer a strong foundation.
+- **Stage 8:** Focused reconciliation of remaining questions and outstanding clarifications after the preceding reviews.
+- **Stage 9:** Technical checks may be extensive, but many can be automated; Mason's effort should primarily involve significant decisions and live Obsidian verification.
+- **Stage 10:** Procedural consolidation and graduation rather than a new substantive investigation.
+
+The additional Live Session Integration checkpoint is expected to require moderate effort if Session 91 remains the only post-cutoff live session. Transcript renumbering should be low to moderate effort and largely systematic. Both are excluded from the pass-count estimates above.
+
+These estimates may change as evidence, conflicts or technical findings emerge. Finishing during the holiday break is an achievable goal, not a deadline or guarantee.
+
+## Stage 5 — Items, Equipment & Mechanics
+
+Establish a dependable mechanical reference for Sands of Desolation, complementing the reviewed character and worldbuilding records.
+
+| Pass | Focus |
+| --- | --- |
+| 1 | Mechanical Inventory & Standards |
+| 2 | Items, Equipment & Consumables |
+| 3 | Artifacts & Evolving Magical Items |
+| 4 | Active Party Character Mechanics |
+| 5 | Historical Party, Companions & Vehicles |
+| 6 | House Rules & Custom Mechanics |
+| 7 | Final Mechanical Consistency & Validation |
+
+Review confirmed properties, ownership, charges, quantities, attunement, historical forms, character builds, custom rules and unknown mechanics. Create a Mechanical Continuity Register to preserve coverage, choices and unresolved details. Distinguish standard rules from campaign-wide house rules and individual DM allowances. Do not decode unrevealed Wild Magic surges or invent missing statistics.
+
+### Approval and Live Review workflow
+
+Use the Stage 3-style process throughout Stage 5:
+
+1. Investigate the relevant records and approved evidence.
+2. Present numbered substantive decisions and recommendations.
+3. Mason responds to individual decisions with Approve, Discuss, Reject or comments/corrections.
+4. Implement approved changes and deliver an importable ZIP overlay with a manifest and static validation.
+5. Mason reviews the imported changes in Obsidian using a numbered Live Review checklist.
+6. Address any issues, record approvals and complete the pass before moving forward.
+
+Substantive proposals remain pending until approved. Routine mechanical corrections may be batched and logged under the established review standards.
+
+## Remaining stages
+
+### Stage 6 — Grand Quest Review
+
+Review completed, failed, abandoned, forgotten, superseded and ongoing quests; verify outcomes, dependencies, priorities, outstanding commitments and related records. Preserve the existing quest schema; the v3 redesign remains separate.
+
+### Stage 7 — Grand Mystery Review
+
+Review every mystery, consolidate evidence, identify overlooked revelations and connections, distinguish established answers from hypotheses, and preserve unresolved mysteries and character-knowledge boundaries.
+
+### Stage 8 — Supplemental & Deferred Evidence
+
+Reconcile remaining historical player/DM clarifications, revisit outstanding questions after the substantive reviews, distinguish meaningful gaps from low-priority unknowns, and finalize retirement of the historical two-batch Await Evidence process without losing its ledger.
+
+### Additional closeout checkpoints
+
+Following Stage 8 and before Stage 9:
+
+1. **Live Session Integration:** Reconcile Production and SOD-Migration, starting with Session 91 and including any later live sessions and direct owner changes before the agreed integration cutoff.
+2. **Canonical Transcript Renumbering:** Rename paired legacy TXT/SRT sources using the verified crosswalk, update their references, preserve provenance, and avoid collisions with already-canonical live sources.
+
+These checkpoints do not change the ten-stage numbering or reopen approved historical stages simply because live sessions have occurred.
+
+### Stage 9 — Technical Vault Audit
+
+Validate the integrated full vault, including links, aliases, duplicate records, metadata, templates, portraits, assets, maps, formatting, dashboards, Dataview, Meta Bind, and compliance with the Archivist's Handbook. Verify rendering in Obsidian; static checks alone are not equivalent to live validation.
+
+### Stage 10 — Final Consolidation & Graduation
+
+Consolidate the review, document remaining uncertainties, complete final acceptance, restore Production/Migration parity, and graduate to the permanent live-only workflow.
+
+## Production and SOD-Migration integration
+
+| Checkpoint | Branch activity |
+| --- | --- |
+| Stages 5–8 | Historical review continues independently in SOD-Migration; live work stays in Production. |
+| Live Session Integration | Establish the exact branch checkpoints and reconcile Production's post-cutoff changes into Migration. |
+| Transcript housekeeping | Renumber legacy sources in the integrated vault and validate all affected references. |
+| Stage 9 | Audit the integrated Migration vault before promoting it to Production. |
+| Stage 10 | Promote approved, validated changes back into Production and verify branch parity. |
+
+Use a three-way semantic comparison against the last common baseline:
+
+- **Production-only changes:** Preserve live journals, sources, new records, assets, supplemental evidence, and Mason's direct edits.
+- **Migration-only changes:** Preserve approved Grand Review corrections.
+- **Overlapping changes:** Combine compatible improvements; let newer established evidence supersede earlier inaccuracies while retaining chronology, attribution, uncertainty, and knowledge boundaries. Discuss substantive conflicts before implementing.
+
+Do not blindly overwrite either branch or assume overlays capture all local edits.
+
+### Graduation checklist
+
+- [ ] Complete Stages 5–8 and settle or explicitly disposition substantive decisions.
+- [ ] Account for every post-cutoff live session up to the integration checkpoint.
+- [ ] Resolve or document overlapping Production/Migration changes.
+- [ ] Complete paired legacy transcript renumbering and reference validation.
+- [ ] Complete Stage 9 static QA and owner-side Obsidian Live Review.
+- [ ] Complete Stage 10 final acceptance and synchronize Production and SOD-Migration.
+- [ ] Recommended: create a permanent Git tag for the verified Grand Review completion commit.
+- [ ] Verify committed work and branch parity before removing the SOD-Migration worktree and retiring its branch.
+- [ ] Resume campaign maintenance exclusively in Production.
+
+The tag is a recommended safeguard, not an executed Git operation. The retirement is planned for graduation, not sooner.
+
+## Long-term branch structure
+
+| Branch | Purpose |
+| --- | --- |
+| Master | Stable vault template |
+| Production | Active campaign vault and live-session workflow |
+| Developments | New features and future v3 development |
+
+SOD-Migration is a temporary historical reconstruction and review branch; once retirement is verified, it is no longer needed for everyday campaign maintenance.
+
+## Holiday break opportunity
+
+The last session of the year, Session 91, has been completed in Production. The next session is tentatively expected on January 8 or January 15, 2027.
+
+If the remaining review, live integration, technical audit and graduation are completed during the break, Session 92 could be the first session using the fully graduated vault and the permanent live-only workflow. This is a goal, not a fixed deadline; evidence quality and owner approval take precedence over speed.
+
+> [!success] Intended end state
+> One authoritative active campaign vault, a completed historical review, no separate migration reconciliation, and ordinary preparation, live capture, post-session updates and QA in Production.
+
+## Related review records
+
+- [[Master Review Register]]
+- [[Review Standards and Scope]]
+- [[Stage 4 - Pass 7 Review]]
+- [[Live Session Integration - Roadmap Addendum]]
+
+Suggested Obsidian location: `Reconstruction/Sands of Desolation/Grand Campaign Review`. This note is a checkpoint report, not a replacement for the master register or approved integration addendum.
