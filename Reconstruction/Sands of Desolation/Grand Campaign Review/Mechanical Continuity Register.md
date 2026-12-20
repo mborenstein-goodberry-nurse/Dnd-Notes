@@ -11,7 +11,7 @@ Historical cutoff canonical S90 / legacy S94 (December 11). This is the mechanic
 
 91 core records: 48 campaign Item records, 31 individual PC profiles (13 Active and 18 other roster statuses), one Shared Body record, one vehicle, seven custom mechanic records (six House Rule notes and one Subclass note), and three personal character reference sheets. 12 additional existing companion/construct/sidekick profiles are seeded for targeted mechanical coverage; this is not a final count of all possible supplemental records. Retain other contextual companions within their established owners' or historical notes unless an independent record meets the approved threshold.
 
-The Pass 2/3 split is a provisional editorial assignment for efficient evidence review. Standard gear with campaign-specific properties receives the same evidence standards as artifacts. Changing a pass assignment does not change IDs or establish rarity or identity. All 103 current rows are queued for substantive review.
+The initial Pass 2/3 split is a provisional editorial assignment for efficient evidence review. Standard gear with campaign-specific properties receives the same evidence standards as artifacts. Changing a pass assignment does not change IDs or establish rarity or identity. At Pass 1 intake all 103 original rows were queued for substantive review. See the Pass 2 disposition snapshot below for current progress.
 
 | Assigned pass | Core | Supplemental | Total |
 | --- | ---: | ---: | ---: |
@@ -28,54 +28,54 @@ All links are path-qualified to preserve separation between campaign records and
 
 | Stable ID | Stage 1 ID | Record | Category | Pass | Intake metadata / scope | Disposition |
 | --- | --- | --- | --- | ---: | --- | --- |
-| MC001 | R083 | [[Campaigns/Sands of Desolation/Other/Abjuration Revival Diamond\|Abjuration Revival Diamond]] | Item | 2 | Subtype: Wondrous Item; rarity: Unspecified; attunement: Unspecified | Queued (core) |
-| MC002 | R086 | [[Campaigns/Sands of Desolation/Other/Arcane Portable Ram\|Arcane Portable Ram]] | Item | 2 | Subtype: Unspecified; rarity: Unspecified; attunement: Unspecified | Queued (core) |
-| MC003 | R087 | [[Campaigns/Sands of Desolation/Other/Arcane Smokes\|Arcane Smokes]] | Item | 2 | Subtype: Unspecified; rarity: Unspecified; attunement: Unspecified | Queued (core) |
-| MC004 | R089 | [[Campaigns/Sands of Desolation/Other/Arrows of Undead Slaying\|Arrows of Undead Slaying]] | Item | 2 | Subtype: Weapon; rarity: Very Rare; attunement: Not required (stored) | Queued (core) |
+| MC001 | R083 | [[Campaigns/Sands of Desolation/Other/Abjuration Revival Diamond\|Abjuration Revival Diamond]] | Item | 2 | Subtype: Wondrous Item; rarity: Unspecified; attunement: Unspecified | Reviewed — Pass 2 approved (Live Review pending) |
+| MC002 | R086 | [[Campaigns/Sands of Desolation/Other/Arcane Portable Ram\|Arcane Portable Ram]] | Item | 2 | Subtype: Unspecified; rarity: Unspecified; attunement: Unspecified | Reviewed — Pass 2 approved (Live Review pending) |
+| MC003 | R087 | [[Campaigns/Sands of Desolation/Other/Arcane Smokes\|Arcane Smokes]] | Item | 2 | Subtype: Unspecified; rarity: Unspecified; attunement: Unspecified | Reviewed — Pass 2 approved (Live Review pending) |
+| MC004 | R089 | [[Campaigns/Sands of Desolation/Other/Arrows of Undead Slaying\|Arrows of Undead Slaying]] | Item | 2 | Subtype: Weapon; rarity: Very Rare; attunement: Not required (stored) | Reviewed — Pass 2 approved (Live Review pending) |
 | MC005 | R091 | [[Campaigns/Sands of Desolation/Other/Axe of the Dwarven Lords\|Axe of the Dwarven Lords]] | Item | 3 | Subtype: Weapon; rarity: Legendary; attunement: Unspecified | Queued (core) |
-| MC006 | R092 | [[Campaigns/Sands of Desolation/Other/Bag of Beans\|Bag of Beans]] | Item | 2 | Subtype: Wondrous Item; rarity: Unspecified; attunement: Unspecified | Queued (core) |
-| MC007 | R093 | [[Campaigns/Sands of Desolation/Other/Beaconer Plant\|Beaconer Plant]] | Item | 2 | Subtype: Wondrous Item; rarity: Unspecified; attunement: Unspecified | Queued (core) |
-| MC008 | R094 | [[Campaigns/Sands of Desolation/Other/Beholder Piss\|Beholder Piss]] | Item | 2 | Subtype: Potion; rarity: Unspecified; attunement: Unspecified | Queued (core) |
-| MC009 | R096 | [[Campaigns/Sands of Desolation/Other/Blue Crystal Dragon Whistle\|Blue Crystal Dragon Whistle]] | Item | 2 | Subtype: Wondrous Item; rarity: Unspecified; attunement: Unspecified | Queued (core) |
+| MC006 | R092 | [[Campaigns/Sands of Desolation/Other/Bag of Beans\|Bag of Beans]] | Item | 2 | Subtype: Wondrous Item; rarity: Unspecified; attunement: Unspecified | Reviewed — Pass 2 approved (Live Review pending) |
+| MC007 | R093 | [[Campaigns/Sands of Desolation/Other/Beaconer Plant\|Beaconer Plant]] | Item | 2 | Subtype: Wondrous Item; rarity: Unspecified; attunement: Unspecified | Reviewed — Pass 2 approved (Live Review pending) |
+| MC008 | R094 | [[Campaigns/Sands of Desolation/Other/Beholder Piss\|Beholder Piss]] | Item | 2 | Subtype: Potion; rarity: Unspecified; attunement: Unspecified | Reviewed — Pass 2 approved (Live Review pending) |
+| MC009 | R096 | [[Campaigns/Sands of Desolation/Other/Blue Crystal Dragon Whistle\|Blue Crystal Dragon Whistle]] | Item | 2 | Subtype: Wondrous Item; rarity: Unspecified; attunement: Unspecified | Reviewed — Pass 2 approved (Live Review pending) |
 | MC010 | R097 | [[Campaigns/Sands of Desolation/Other/Broken-Heart Locket\|Broken-Heart Locket]] | Item | 3 | Subtype: Wondrous Item; rarity: Unspecified; attunement: Unspecified | Queued (core) |
-| MC011 | R098 | [[Campaigns/Sands of Desolation/Other/Charm of Animal Conjuring\|Charm of Animal Conjuring]] | Item | 2 | Subtype: Unspecified; rarity: Unspecified; attunement: Unspecified | Queued (core) |
+| MC011 | R098 | [[Campaigns/Sands of Desolation/Other/Charm of Animal Conjuring\|Charm of Animal Conjuring]] | Supernatural Charm (intake Item) | 2 | Subtype: Unspecified; rarity: Unspecified; attunement: Unspecified | Reviewed — Pass 2 approved (Live Review pending) |
 | MC012 | R099 | [[Campaigns/Sands of Desolation/Other/Counterfeit Deck of Many Things\|Counterfeit Deck of Many Things]] | Item | 3 | Subtype: Wondrous Item; rarity: Unspecified; attunement: Not required (stored) | Queued (core) |
 | MC013 | R100 | [[Campaigns/Sands of Desolation/Other/Cursed Skull\|Cursed Skull]] | Item | 3 | Subtype: Wondrous Item; rarity: Unspecified; attunement: Unspecified | Queued (core) |
 | MC014 | R102 | [[Campaigns/Sands of Desolation/Other/Death Gem\|Death Gem]] | Item | 3 | Subtype: Unspecified; rarity: Unspecified; attunement: Unspecified | Queued (core) |
 | MC015 | R103 | [[Campaigns/Sands of Desolation/Other/Deck of Many Things\|Deck of Many Things]] | Item | 3 | Subtype: Wondrous Item; rarity: Legendary; attunement: Not required (stored) | Queued (core) |
-| MC016 | R104 | [[Campaigns/Sands of Desolation/Other/Elixir of Undeath\|Elixir of Undeath]] | Item | 2 | Subtype: Potion; rarity: Unspecified; attunement: Unspecified | Queued (core) |
-| MC017 | R106 | [[Campaigns/Sands of Desolation/Other/Fairy Avenger\|Fairy Avenger]] | Item | 2 | Subtype: Weapon; rarity: Unspecified; attunement: Unspecified | Queued (core) |
+| MC016 | R104 | [[Campaigns/Sands of Desolation/Other/Elixir of Undeath\|Elixir of Undeath]] | Item | 2 | Subtype: Potion; rarity: Unspecified; attunement: Unspecified | Reviewed — Pass 2 approved (Live Review pending) |
+| MC017 | R106 | [[Campaigns/Sands of Desolation/Other/Fairy Avenger\|Fairy Avenger]] | Item | 2 | Subtype: Weapon; rarity: Unspecified; attunement: Unspecified | Reviewed — Pass 2 approved (Live Review pending) |
 | MC018 | R107 | [[Campaigns/Sands of Desolation/Other/Full Soul Gem\|Full Soul Gem]] | Item | 3 | Subtype: Wondrous Item; rarity: Unspecified; attunement: Unspecified | Queued (core) |
 | MC019 | R108 | [[Campaigns/Sands of Desolation/Other/Gold-and-Silver Crown\|Gold-and-Silver Crown]] | Item | 3 | Subtype: Wondrous Item; rarity: Unspecified; attunement: Unspecified | Queued (core) |
-| MC020 | R109 | [[Campaigns/Sands of Desolation/Other/Green-Glowing Longsword\|Green-Glowing Longsword]] | Item | 2 | Subtype: Weapon; rarity: Unspecified; attunement: Unspecified | Queued (core) |
+| MC020 | R109 | [[Campaigns/Sands of Desolation/Other/Green-Glowing Longsword\|Green-Glowing Longsword]] | Item | 2 | Subtype: Weapon; rarity: Unspecified; attunement: Unspecified | Reviewed — Pass 2 approved (Live Review pending) |
 | MC021 | R112 | [[Campaigns/Sands of Desolation/Other/Havoc's Sword\|Havoc's Sword]] | Item | 3 | Subtype: Weapon; rarity: Legendary; attunement: Unspecified | Queued (core) |
-| MC022 | R114 | [[Campaigns/Sands of Desolation/Other/Inscribed Golden Necklace\|Inscribed Golden Necklace]] | Item | 2 | Subtype: Wondrous Item; rarity: Unspecified; attunement: Unspecified | Queued (core) |
-| MC023 | R116 | [[Campaigns/Sands of Desolation/Other/Jonks's Efreeti Bottle\|Jonks's Efreeti Bottle]] | Item | 2 | Subtype: Wondrous Item; rarity: Very Rare; attunement: Not required (stored) | Queued (core) |
+| MC022 | R114 | [[Campaigns/Sands of Desolation/Other/Inscribed Golden Necklace\|Inscribed Golden Necklace]] | Item | 2 | Subtype: Wondrous Item; rarity: Unspecified; attunement: Unspecified | Reviewed — Pass 2 approved (Live Review pending) |
+| MC023 | R116 | [[Campaigns/Sands of Desolation/Other/Jonks's Efreeti Bottle\|Jonks's Efreeti Bottle]] | Item | 2 | Subtype: Wondrous Item; rarity: Very Rare; attunement: Not required (stored) | Reviewed — Pass 2 approved (Live Review pending) |
 | MC024 | R117 | [[Campaigns/Sands of Desolation/Other/Light Bomb\|Light Bomb]] | Item | 3 | Subtype: Wondrous Item; rarity: Unspecified; attunement: Unspecified | Queued (core) |
 | MC025 | R118 | [[Campaigns/Sands of Desolation/Other/Lunitari's Opal Pendant\|Lunitari's Opal Pendant]] | Item | 3 | Subtype: Wondrous Item; rarity: Unspecified; attunement: Not required (stored) | Queued (core) |
-| MC026 | R119 | [[Campaigns/Sands of Desolation/Other/Makeshift Leg Braces\|Makeshift Leg Braces]] | Item | 2 | Subtype: Unspecified; rarity: Unspecified; attunement: Unspecified | Queued (core) |
-| MC027 | R120 | [[Campaigns/Sands of Desolation/Other/Molten Bronze Skin\|Molten Bronze Skin]] | Item | 2 | Subtype: Armor; rarity: Unspecified; attunement: Unspecified | Queued (core) |
+| MC026 | R119 | [[Campaigns/Sands of Desolation/Other/Makeshift Leg Braces\|Makeshift Leg Braces]] | Item | 2 | Subtype: Unspecified; rarity: Unspecified; attunement: Unspecified | Reviewed — Pass 2 approved (Live Review pending) |
+| MC027 | R120 | [[Campaigns/Sands of Desolation/Other/Molten Bronze Skin\|Molten Bronze Skin]] | Item | 2 | Subtype: Armor; rarity: Unspecified; attunement: Unspecified | Reviewed — Pass 2 approved (Live Review pending) |
 | MC028 | R121 | [[Campaigns/Sands of Desolation/Other/Necroegg\|Necroegg]] | Item | 3 | Subtype: Unspecified; rarity: Unspecified; attunement: Unspecified | Queued (core) |
 | MC029 | R122 | [[Campaigns/Sands of Desolation/Other/Necrotic Focusing Stone\|Necrotic Focusing Stone]] | Item | 3 | Subtype: Wondrous Item; rarity: Unspecified; attunement: Required (stored) | Queued (core) |
 | MC030 | R123 | [[Campaigns/Sands of Desolation/Other/Necrotic Infusion Hammer\|Necrotic Infusion Hammer]] | Item | 3 | Subtype: Weapon; rarity: Unspecified; attunement: Required (stored) | Queued (core) |
 | MC031 | R124 | [[Campaigns/Sands of Desolation/Other/Necrotic Infusion Scroll\|Necrotic Infusion Scroll]] | Item | 3 | Subtype: Scroll; rarity: Unspecified; attunement: Not required (stored) | Queued (core) |
-| MC032 | R126 | [[Campaigns/Sands of Desolation/Other/Omnomicon\|Omnomicon]] | Item | 2 | Subtype: Wondrous Item; rarity: Unspecified; attunement: Unspecified | Queued (core) |
+| MC032 | R126 | [[Campaigns/Sands of Desolation/Other/Omnomicon\|Omnomicon]] | Item | 2 | Subtype: Wondrous Item; rarity: Unspecified; attunement: Unspecified | Reviewed — Pass 2 approved (Live Review pending) |
 | MC033 | R128 | [[Campaigns/Sands of Desolation/Other/Phoebe's Elemental Bracers\|Phoebe's Elemental Bracers]] | Item | 3 | Subtype: Wondrous Item; rarity: Unspecified; attunement: Unspecified | Queued (core) |
-| MC034 | R129 | [[Campaigns/Sands of Desolation/Other/Pink Resin\|Pink Resin]] | Item | 2 | Subtype: Unspecified; rarity: Unspecified; attunement: Unspecified | Queued (core) |
-| MC035 | R130 | [[Campaigns/Sands of Desolation/Other/Pot of Awakening\|Pot of Awakening]] | Item | 2 | Subtype: Wondrous Item; rarity: Unspecified; attunement: Unspecified | Queued (core) |
-| MC036 | R131 | [[Campaigns/Sands of Desolation/Other/Potion of Polychromide\|Potion of Polychromide]] | Item | 2 | Subtype: Potion; rarity: Unspecified; attunement: Unspecified | Queued (core) |
+| MC034 | R129 | [[Campaigns/Sands of Desolation/Other/Pink Resin\|Pink Resin]] | Item | 2 | Subtype: Unspecified; rarity: Unspecified; attunement: Unspecified | Reviewed — Pass 2 approved (Live Review pending) |
+| MC035 | R130 | [[Campaigns/Sands of Desolation/Other/Pot of Awakening\|Pot of Awakening]] | Item | 2 | Subtype: Wondrous Item; rarity: Unspecified; attunement: Unspecified | Reviewed — Pass 2 approved (Live Review pending) |
+| MC036 | R131 | [[Campaigns/Sands of Desolation/Other/Potion of Polychromide\|Potion of Polychromide]] | Item | 2 | Subtype: Potion; rarity: Unspecified; attunement: Unspecified | Reviewed — Pass 2 approved (Live Review pending) |
 | MC037 | R132 | [[Campaigns/Sands of Desolation/Other/Raven Queen's Orb\|Raven Queen's Orb]] | Item | 3 | Subtype: Wondrous Item; rarity: Unspecified; attunement: Unspecified | Queued (core) |
 | MC038 | R133 | [[Campaigns/Sands of Desolation/Other/Rejuvenation Engine\|Rejuvenation Engine]] | Item | 3 | Subtype: Unspecified; rarity: Unspecified; attunement: Unspecified | Queued (core) |
-| MC039 | R134 | [[Campaigns/Sands of Desolation/Other/Ring of Screech\|Ring of Screech]] | Item | 2 | Subtype: Ring; rarity: Unspecified; attunement: Unspecified | Queued (core) |
-| MC040 | R135 | [[Campaigns/Sands of Desolation/Other/Ring of Spelling\|Ring of Spelling]] | Item | 2 | Subtype: Ring; rarity: Unspecified; attunement: Unspecified | Queued (core) |
-| MC041 | R137 | [[Campaigns/Sands of Desolation/Other/Shadow Dagger\|Shadow Dagger]] | Item | 2 | Subtype: Weapon; rarity: Unspecified; attunement: Unspecified | Queued (core) |
-| MC042 | R138 | [[Campaigns/Sands of Desolation/Other/Shadow Spear\|Shadow Spear]] | Item | 2 | Subtype: Weapon; rarity: Unspecified; attunement: Unspecified | Queued (core) |
-| MC043 | R139 | [[Campaigns/Sands of Desolation/Other/Shadow Sword\|Shadow Sword]] | Item | 2 | Subtype: Weapon; rarity: Unspecified; attunement: Unspecified | Queued (core) |
-| MC044 | R141 | [[Campaigns/Sands of Desolation/Other/Spiked Chain\|Spiked Chain]] | Item | 2 | Subtype: Weapon; rarity: Unspecified; attunement: Unspecified | Queued (core) |
+| MC039 | R134 | [[Campaigns/Sands of Desolation/Other/Ring of Screech\|Ring of Screech]] | Item | 2 | Subtype: Ring; rarity: Unspecified; attunement: Unspecified | Reviewed — Pass 2 approved (Live Review pending) |
+| MC040 | R135 | [[Campaigns/Sands of Desolation/Other/Ring of Spelling\|Ring of Spelling]] | Item | 2 | Subtype: Ring; rarity: Unspecified; attunement: Unspecified | Reviewed — Pass 2 approved (Live Review pending) |
+| MC041 | R137 | [[Campaigns/Sands of Desolation/Other/Shadow Dagger\|Shadow Dagger]] | Item | 2 | Subtype: Weapon; rarity: Unspecified; attunement: Unspecified | Reviewed — Pass 2 approved (Live Review pending) |
+| MC042 | R138 | [[Campaigns/Sands of Desolation/Other/Shadow Spear\|Shadow Spear]] | Item | 2 | Subtype: Weapon; rarity: Unspecified; attunement: Unspecified | Reviewed — Pass 2 approved (Live Review pending) |
+| MC043 | R139 | [[Campaigns/Sands of Desolation/Other/Shadow Sword\|Shadow Sword]] | Item | 2 | Subtype: Weapon; rarity: Unspecified; attunement: Unspecified | Reviewed — Pass 2 approved (Live Review pending) |
+| MC044 | R141 | [[Campaigns/Sands of Desolation/Other/Spiked Chain\|Spiked Chain]] | Item | 2 | Subtype: Weapon; rarity: Unspecified; attunement: Unspecified | Reviewed — Pass 2 approved (Live Review pending) |
 | MC045 | R143 | [[Campaigns/Sands of Desolation/Other/The Fox's Cursed Coins\|The Fox's Cursed Coins]] | Item | 3 | Subtype: Unspecified; rarity: Unspecified; attunement: Unspecified | Queued (core) |
-| MC046 | R145 | [[Campaigns/Sands of Desolation/Other/Trembling Tome\|Trembling Tome]] | Item | 2 | Subtype: Wondrous Item; rarity: Unspecified; attunement: Unspecified | Queued (core) |
-| MC047 | R146 | [[Campaigns/Sands of Desolation/Other/Unidentified Magical Tricorn Hat\|Unidentified Magical Tricorn Hat]] | Item | 2 | Subtype: Wondrous Item; rarity: Unspecified; attunement: Unspecified | Queued (core) |
-| MC048 | R149 | [[Campaigns/Sands of Desolation/Other/Zorth's Unidentified Blue Potion\|Zorth's Unidentified Blue Potion]] | Item | 2 | Subtype: Potion; rarity: Unspecified; attunement: Unspecified | Queued (core) |
+| MC046 | R145 | [[Campaigns/Sands of Desolation/Other/Trembling Tome\|Trembling Tome]] | Item | 2 | Subtype: Wondrous Item; rarity: Unspecified; attunement: Unspecified | Reviewed — Pass 2 approved (Live Review pending) |
+| MC047 | R146 | [[Campaigns/Sands of Desolation/Other/Unidentified Magical Tricorn Hat\|Unidentified Magical Tricorn Hat]] | Item | 2 | Subtype: Wondrous Item; rarity: Unspecified; attunement: Unspecified | Reviewed — Pass 2 approved (Live Review pending) |
+| MC048 | R149 | [[Campaigns/Sands of Desolation/Other/Zorth's Unidentified Blue Potion\|Zorth's Unidentified Blue Potion]] | Item | 2 | Subtype: Potion; rarity: Unspecified; attunement: Unspecified | Reviewed — Pass 2 approved (Live Review pending) |
 | MC049 | R288 | [[Campaigns/Sands of Desolation/The Party/Aldren\|Aldren]] | PC | 4 | Roster: Active; stored level: 17 | Queued (core) |
 | MC050 | R289 | [[Campaigns/Sands of Desolation/The Party/Amorpha\|Amorpha]] | PC | 5 | Roster: Player Departed; stored level: 13 | Queued (core) |
 | MC051 | R090 | [[Campaigns/Sands of Desolation/Other/Arthur Morgan\|Arthur Morgan]] | PC | 5 | Roster: Missing; stored level: 13 | Queued (core) |
@@ -132,6 +132,11 @@ All links are path-qualified to preserve separation between campaign records and
 | MC102 | R422 | [[Worlds/Astodan/People/Slick\|Slick]] | Companion / construct / sidekick | 5 | Mechanical scope only; retain Stage 3 identity, relationship, status and knowledge boundaries. | Queued (supplemental) |
 | MC103 | R423 | [[Worlds/Astodan/People/Sprout\|Sprout]] | Companion / construct / sidekick | 5 | Mechanical scope only; retain Stage 3 identity, relationship, status and knowledge boundaries. | Queued (supplemental) |
 
+| MC104 | — | [[Campaigns/Sands of Desolation/Other/Diane's Robe of Useful Items\|Diane's Robe of Useful Items]] | Item | 2 | Subtype: Wondrous Item; rarity: Uncommon; attunement: Not required; new record approved Pass 2 | Reviewed — Pass 2 approved (Live Review pending) |
+| MC105 | — | [[Campaigns/Sands of Desolation/Other/Weary's Robe of Useful Items\|Weary's Robe of Useful Items]] | Item | 2 | Subtype: Wondrous Item; rarity: Uncommon; attunement: Not required; new record approved Pass 2 | Reviewed — Pass 2 approved (Live Review pending) |
+| MC106 | — | [[Campaigns/Sands of Desolation/Other/Hexing Bloodwell Vial +2\|Hexing Bloodwell Vial +2]] | Item | 2 | Subtype: Wondrous Item; rarity: Unspecified; attunement: Required; new record approved Pass 2 | Reviewed — Pass 2 approved (Live Review pending) |
+| MC107 | — | [[Campaigns/Sands of Desolation/Other/Grayson's Infused Flintlock\|Grayson's Infused Flintlock]] | Item | 2 | Subtype: Weapon; rarity: Unspecified; attunement: Unspecified; new record approved Pass 2 | Reviewed — Pass 2 approved (Live Review pending) |
+| MC108 | — | [[Campaigns/Sands of Desolation/Other/Luminous War Pick\|Luminous War Pick]] | Item | 2 | Subtype: Weapon; rarity: Unspecified; attunement: Unspecified; new record approved Pass 2 | Reviewed — Pass 2 approved (Live Review pending) |
 
 ## Stage 5 intake findings and follow-up queue
 
@@ -161,3 +166,17 @@ The remaining eight Other Markdown files in the baseline are context or infrastr
 - [[Campaigns/Sands of Desolation/The Party/The Party|The Party]] — party dashboard/context; not an individual PC.
 
 Also consult the prior character, cosmology and lore registers, approved journals, reconstruction records and existing mechanics guide as relevant. No unsupported NPC statblocks, hidden outcomes, or changes to quest/mystery states are authorized by this inventory.
+
+
+## Pass 2 — approved item review disposition (December 19, 2026)
+
+**Pass 1 owner Live Review:** all six checks approved including owner-reported local import/Git checkpoint. Pass 2 all fourteen revised decisions approved, after the two dated sheets and explicit separate-robe clarification.
+
+- 29 original Pass 2 records reviewed; 28 remain Items, Charm of Animal Conjuring is now Other / Supernatural Charm (same MC011, not a new note or deletion).
+- MC104–MC108 are five new campaign-specific items: Diane’s Robe of Useful Items, Weary’s Robe of Useful Items, Hexing Bloodwell Vial +2, Grayson’s Infused Flintlock, Luminous War Pick.
+- **108 stable records: 34 covered in Pass 2 and 74 queued.** Original intake 103 (91 core / 12 supplemental) stays historical; current 96 core plus 12 supplemental, with 52 campaign Item records across all passes (48 original - 1 reclassified + 5 new), one Supernatural Charm. Remaining 19 Items assigned Pass 3; 16 records Pass 4 (13 active PC + 3 references); 32 Pass 5; 7 Pass 6.
+- Item infobox standardized in all **33 Pass 2 item notes** (28 retained + 5 new). Supernatural Charm gets an explicitly non-item infobox. Unknown rarity/attunement values unset; new Equipment, Consumable, Material subtype choices and editable aliases. Existing campaign Item template aligned. No change to shared rules templates. Owner Live Review must verify rendering and Meta Bind behavior.
+- Sheet provenance: [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-19 Diane - Character Sheet.pdf|Diane character sheet — Dec 19, 2026]] and [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-19 Weary - Character Sheet.pdf|Weary character sheet — Dec 19, 2026]] are December 19 current-state snapshots after S91, retained as dated supplemental evidence. Owner specifically confirms two separately owned robes with independent inventories. Exact timeline, past item custody and S79 patch identity remain unverified. Sheet absence does not prove loss, exhaustion or transfer.
+- Important open matters: probable slaying arrow expenditure S87 versus uncertain arrow identity/transfer; current Bag/Smokes balance; robe patch expenditure; Hex release timing and conflicting daily/long-rest wording; Omnomicon undetermined check; reported hat/charm effects, uncertain item properties and pact artifact identity. Preserve historical uncertainty and existing mysteries.
+- Pass 3 follow-up: consider meaningful individual notes for Thornwick’s pact ring and Phoebe’s amulet; no records created without substantive approval. Veldrin’s newer bow information remains queued in Production, not silently merged. Pass 4 cross-check dated character sheets with reviewed builds and references. 
+- No S91 gameplay integrated, quest/mystery status changes, transcript changes, generic Rules Guide edits, or unsupported acquisition inferred. See [[Stage 5 - Pass 2 Review]] and [[Stage 5 - Pass 2 Import Manifest]].

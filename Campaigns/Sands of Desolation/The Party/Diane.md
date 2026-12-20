@@ -521,15 +521,16 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 
 ### Inventory
 
-- **Robe of Useful Items** (confirmed S59); ten additional patches remain attached: two rowboats, silver coffer, iron door, two bags of 100 gp, random spell scroll, window, pit, portable ram. Gem patch spent; three diamonds and one other gem remain.
+- [[Campaigns/Sands of Desolation/Other/Diane's Robe of Useful Items|Diane's Robe of Useful Items]] (confirmed S59); ten additional patches remain attached: two rowboats, silver coffer, iron door, two bags of 100 gp, random spell scroll, window, pit, portable ram. Gem patch spent; three diamonds and one other gem remain.
 - [[Abjuration Revival Diamond]] and [[Molten Bronze Skin]] (breastplate tentative).
+- [[Campaigns/Sands of Desolation/Other/Luminous War Pick|Luminous War Pick]] — historical identification S59; mechanics documented on the Dec 19 sheet.
 - **One pint** of [[Beholder Piss]] and [[Zorth's Unidentified Blue Potion]].
 
 - Scroll of [[True Resurrection]] — consumed restoring [[Weary]] in Session 62; no longer available.
 
 **New custody (S70):** [[Broken-Heart Locket]] and [[Isabel’s Family Tree]]; neither item’s full significance is yet established.
 
-**Session 79 inventory update:** 30 iron spikes (**3 gp**), arcane portable ram (**10 gp**), two flasks of holy water, shovel, sledgehammer and cheese wheel; two sets of horse armor acquired by barter, velvet cloak and silver dagger surrendered. Cart spikes installed. Weary retrieves one **100 gp** patch from a Robe of Useful Items; ownership of the robe used in this scene is not independently established here, so no specific patch count is decremented. Horse companion progression approved; exact level pending.
+**Session 79 inventory update:** 30 iron spikes (**3 gp**), arcane portable ram (**10 gp**), two flasks of holy water, shovel, sledgehammer and cheese wheel; two sets of horse armor acquired by barter, velvet cloak and silver dagger surrendered. Cart spikes installed. Weary retrieves one **100 gp** patch from a Robe of Useful Items; ownership of the robe used in this scene is not independently established here, so no specific patch count is decremented. Owner confirms separate robes, each with its own inventory (Dec 19): [[Campaigns/Sands of Desolation/Other/Diane's Robe of Useful Items|Diane's Robe of Useful Items]] and [[Campaigns/Sands of Desolation/Other/Weary's Robe of Useful Items|Weary's Robe of Useful Items]]. Horse companion progression approved; exact level pending.
 
 **S84–85 inventory:** Aura of Vitality scroll consumed. Acquires scrolls of [[Inflict Wounds]], [[Harm]], and [[Gentle Repose]]; fourth unidentified scroll given to Grayson. See [[Blessed Healer - Active Spell Healing]] for the campaign ruling.
 

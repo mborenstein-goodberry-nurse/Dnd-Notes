@@ -7,18 +7,32 @@ subtype: Potion
 rarity: null
 summary: Refined beholder fluid sold by Zorth; raw fluid also distributed.
 tags: []
+attunement: null
+aliases: []
 ---
-### [[Beholder Piss]]
 
-**Type**: `INPUT[inlineSelect(option(Armor), option(Potion), option(Ring), option(Rod), option(Scroll), option(Staff), option(Wand), option(Weapon), option(Wondrous Item)):subtype]`
-**Rarity**: `INPUT[inlineSelect(option(Common), option(Uncommon), option(Rare), option(Very Rare), option(Legendary), option(Artifact)):rarity]`
+# Beholder Piss
 
-#### Features/Abilities
+> [!fas-infobox] ✧ Item Overview
+>
+> *`=this.summary`*
+>
+> **Type:** `INPUT[inlineSelect(option(null, Unknown), option(Armor), option(Equipment), option(Consumable), option(Material), option(Potion), option(Ring), option(Rod), option(Scroll), option(Staff), option(Wand), option(Weapon), option(Wondrous Item)):subtype]`
+>
+> **Rarity:** `INPUT[inlineSelect(option(null, Unknown), option(Common), option(Uncommon), option(Rare), option(Very Rare), option(Legendary), option(Artifact)):rarity]`
+>
+> **Attunement:** `= choice(this.attunement = null, "Unknown", choice(this.attunement, "Required", "Not required"))`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
-
+## Features & Abilities
 Refined product described as producing unpredictable effects shaped by thought or intention. Diane and Phoebe each receive a pint; Weary receives a gallon of raw fluid. Raw name unknown; no tested effects, doses, saves or rarity established.
 
-### Notes
-
-
+## Campaign History & Knowledge
 - *Source: [[Diamonds are a Girl's Best Friend]], Batch A recording and player review.*
+
+### Stage 5 — reviewed evidence
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (S52):** one gallon of the substance was reported among the goods received; precise refined/raw state and subsequent custody are unconfirmed. Keep this acquisition separate from the S59 distribution (Diane and Phoebe one refined pint each; Weary one unrefined gallon). No unsupported running total.
+- [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]]’s Potion Mix #5 (S20) was associated by Wiley with beholder fluid; Stage 2 favored the contemporaneous account that Grayson consumed it. This does not identify it as Zorth’s particular refined formulation or establish its effects.
+- **Dated sheet evidence:** [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-19 Diane - Character Sheet.pdf|Diane character sheet — Dec 19, 2026]], p. 3 lists a vial of Beholder Piss; [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-19 Weary - Character Sheet.pdf|Weary character sheet — Dec 19, 2026]], p. 3 lists a gallon jug. Neither sheet establishes the vial’s volume, which historical acquisition supplied the jug, or whether other doses remain.

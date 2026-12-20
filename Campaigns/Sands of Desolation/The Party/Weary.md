@@ -545,6 +545,9 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 
 ### Inventory
 
+- [[Campaigns/Sands of Desolation/Other/Hexing Bloodwell Vial +2|Hexing Bloodwell Vial +2]] — custom enhancement commissioned in S7; the dated Dec 19 sheet confirms the +2 form, not its completion date.
+- [[Campaigns/Sands of Desolation/Other/Weary's Robe of Useful Items|Weary's Robe of Useful Items]] — distinct from Diane’s robe; owner confirmed separate inventories on Dec 19. Patch listing from that dated sheet, not an S90 count.
+
 - **Boots of Elvenkind** (probable, S58).
 - **One gallon** of unrefined beholder fluid (S59); see [[Beholder Piss]].
 

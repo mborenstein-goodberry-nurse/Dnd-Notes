@@ -7,22 +7,33 @@ world: Astodan
 rarity: null
 summary: Gold-and-silver magical sword recovered from the throne room.
 tags: []
+attunement: null
+aliases: []
 ---
-### Green-Glowing Longsword
 
-**Type:** Weapon
+# Green-Glowing Longsword
 
-**Rarity:** Unknown
+> [!fas-infobox] ✧ Item Overview
+>
+> *`=this.summary`*
+>
+> **Type:** `INPUT[inlineSelect(option(null, Unknown), option(Armor), option(Equipment), option(Consumable), option(Material), option(Potion), option(Ring), option(Rod), option(Scroll), option(Staff), option(Wand), option(Weapon), option(Wondrous Item)):subtype]`
+>
+> **Rarity:** `INPUT[inlineSelect(option(null, Unknown), option(Common), option(Uncommon), option(Rare), option(Very Rare), option(Legendary), option(Artifact)):rarity]`
+>
+> **Attunement:** `= choice(this.attunement = null, "Unknown", choice(this.attunement, "Required", "Not required"))`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
-**Attunement:** Unknown
-
-#### Features/Abilities
-
+## Features & Abilities
 - Emits green light; resembles the crown and ring. No combat properties established.
 
-### Notes
-
+## Campaign History & Knowledge
 - [[Battle for Weary's Keep]]: [[Hisirdoux]] retrieves it.
 - [[Collin Fucks Me In-Game]]: Last associated with Hisirdoux.
 
 *Source: A21–A23; descriptive working name.*
+
+### Stage 5 — reviewed evidence
+
+- The [[Campaigns/Sands of Desolation/Other/Ring of Screech|Ring of Screech]], [[Campaigns/Sands of Desolation/Other/Inscribed Golden Necklace|Inscribed Golden Necklace]], crown and other keep artifacts are a possible, not confirmed, related group. Preserve Hisirdoux’s last established association and the unknown combat properties.
