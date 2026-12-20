@@ -1,6 +1,6 @@
 ---
 type: Quest
-subtype: Other
+subtype: Investigation
 priority: 4
 questNum: 12
 date: 12-08-2026
@@ -10,8 +10,7 @@ fc-calendar: Sands of Desolation
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Completed
-summary: Located Ernon and Divari Quest alive in Session 60, freed them in Session 62, and reunited with them in the recovering
-  Tangambalanga in Session 68.
+summary: "Completed in Session 60 when Ernon and Divari Quest were located alive. Freed in S62 under Reclaim Weary’s Keep; reunited with Weary in S68."
 tags: []
 questGiver: []
 assigned: null
@@ -40,12 +39,12 @@ aliases: []
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `INPUT[inlineSelect(option(Crafting), option(Delivery), option(Diplomacy), option(Errand/Shopping), option(Fetch), option(Infiltration), option(Investigation), option(Lore), option(Neutralization), option(Rescue), option(Restoration), option(Survival), option(Other)):subtype]`
 > >
 > > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
-> > **Quest Giver:** `=this.questGiver`
+> > **Quest Giver:** `=choice(none(this.questGiver), "—", this.questGiver)`
 > >
 > > **Assigned:** `=this.assigned`
 > >

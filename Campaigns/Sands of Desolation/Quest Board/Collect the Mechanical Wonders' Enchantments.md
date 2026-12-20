@@ -39,12 +39,12 @@ aliases: []
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `INPUT[inlineSelect(option(Crafting), option(Delivery), option(Diplomacy), option(Errand/Shopping), option(Fetch), option(Infiltration), option(Investigation), option(Lore), option(Neutralization), option(Rescue), option(Restoration), option(Survival), option(Other)):subtype]`
 > >
 > > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
-> > **Quest Giver:** `=this.questGiver`
+> > **Quest Giver:** `=choice(none(this.questGiver), "—", this.questGiver)`
 >
 > > **Assigned:** `=this.assigned`
 >
@@ -65,7 +65,6 @@ During [[Campaigns/Sands of Desolation/Session Journal/Cave Divers be Like|Sessi
 - [x] Hand both items to Drax for work.
 - [x] Drax completed the paid enchantments (player-confirmed retrospectively, by the end of Session 12).
 - [x] Close the commission based on the player’s confirmation; the exact pickup or delivery scene remains unverified.
-- [ ] **Later inventory verification:** check each character’s equipment note before assigning item bonuses or an exact pickup date.
 
 #### Developments
 
@@ -77,6 +76,7 @@ During [[Campaigns/Sands of Desolation/Session Journal/Cave Divers be Like|Sessi
 
 - This is a **completed paid commission**, not a free reward. The item effects and prices are recorded above; do not infer an exact inventory handoff date.
 - Thornwick's interest in a stronger weapon is **not** an established commission or purchase; it is not part of the 300 gp.
+- **Later reference, not an additional required objective:** [[Campaigns/Sands of Desolation/Other/Hexing Bloodwell Vial +2|Hexing Bloodwell Vial +2]] records Weary's later, dated character-sheet evidence. The Dec 19, 2026 sheet lists +2 and Hex once per day; the historical commission was +1 and Hex once per long rest. Do not backdate the +2 or assume identical recharge wording. The exact collection/delivery and any intervening upgrades remain unverified; do not infer Diane's later armor or exact pickup date.
 
 #### Related Entities
 ```dataviewjs
@@ -166,4 +166,4 @@ for (const [heading, values] of categories) {
 #### Additional Details
 
 > [!info]- Reconstruction provenance (OOC)
-> Exact amounts are supported by Recording 12/B12. The player’s direct retrospective confirmation closes the commission, although the historical recordings do not document the delivery moment. Do not backdate the enchantments to Session 7 or award gear for an undocumented scene. Quest number 5 is proposed and should be checked against live data before final import.
+> Exact amounts are supported by Recording 12/B12. The player’s direct retrospective confirmation closes the commission, although the historical recordings do not document the delivery moment. Do not backdate the enchantments to Session 7 or award gear for an undocumented scene. Quest number 5 is retained as the verified stable register ID. The later inventory check is reference reconciliation, not an outstanding commission objective.

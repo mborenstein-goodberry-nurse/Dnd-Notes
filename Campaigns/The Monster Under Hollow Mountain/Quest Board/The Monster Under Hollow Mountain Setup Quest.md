@@ -1,6 +1,6 @@
 ---
 type: Quest
-subtype: Other
+subtype: Setup
 date: 02-07-2026
 campaign: The Monster Under Hollow Mountain
 world: Daniel's Monster of the Week
@@ -13,7 +13,7 @@ tags:
 ---
 ### [[The Monster Under Hollow Mountain Setup Quest]]
 #### Overview 
-**Mission Type**: `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+**Mission Type**: `=this.subtype`
 
 This is your first quest: to set up the campaign! 
 

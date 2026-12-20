@@ -16,7 +16,8 @@ summary: Investigate and address the reported turmoil in Astofen; third agreed r
 tags: []
 questGiver: '[[Queen Isabel]]'
 assigned: '[[What Goes Up, Must Come Down]]'
-people: []
+people: 
+- "[[Alathrax]]"
 places:
 - '[[Astofen]]'
 organizations: []
@@ -36,12 +37,12 @@ aliases:
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `INPUT[inlineSelect(option(Crafting), option(Delivery), option(Diplomacy), option(Errand/Shopping), option(Fetch), option(Infiltration), option(Investigation), option(Lore), option(Neutralization), option(Rescue), option(Restoration), option(Survival), option(Other)):subtype]`
 > >
 > > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
-> > **Quest Giver:** `=this.questGiver`
+> > **Quest Giver:** `=choice(none(this.questGiver), "—", this.questGiver)`
 > >
 > > **Assigned:** `=this.assigned`
 > >
@@ -63,7 +64,11 @@ Queen Isabel reports that [[Astofen]] is in deep turmoil. The adventurers agree 
 
 #### Developments
 
+- **Session 58:** Receding seas in Astofen are reported. Their cause and connection to the later turmoil are unknown.
+- **[[Diamonds are a Girl's Best Friend]] (Session 59):** Alathrax departs on his mission to Astofen in response to a divine summons, planning to swim toward the whirlpool near the Dwarven Forge. His undertaking is distinct from the party’s later regional assignment; its precise ritual and effectiveness are unverified.
 - **[[What Goes Up, Must Come Down]] (Session 70):** The queen reports turmoil and the party adopts Astofen as its third objective.
+
+**S90 checkpoint:** No party expedition to Astofen under this assignment is established. The receding seas, Alathrax’s summons and turmoil may be relevant, but their relationship, cause and resolution are not confirmed. Retain Important priority and third position in the agreed sequence.
 
 #### Rewards
 

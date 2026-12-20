@@ -11,11 +11,11 @@ gameDate: Not set
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Completed
-summary: The group escaped Ingrail’s captivity after the Blood Games and a deal with Xerac.
+summary: "The group escaped Ingrail’s captivity in Session 4 after the Blood Games and Xerac’s agreement."
 tags: []
 questGiver: []
 assigned: '[[On Death''s Door]]'
-people: ['[[Duke Ingrail]]', '[[Joey]]', '[[Pleasure|Rose]]']
+people: ['[[Duke Ingrail]]', '[[Joey]]', '[[Pleasure|Rose]]', '[[Xerac]]']
 places: ["[[Ingrail's Estate]]", '[[Grand Exchange]]', '[[Hallowed Bastion]]']
 organizations: []
 mysteries: ['[[Who Is Billy]]', '[[Identity of the Rose-Masked Woman]]']
@@ -31,12 +31,12 @@ aliases: []
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `INPUT[inlineSelect(option(Crafting), option(Delivery), option(Diplomacy), option(Errand/Shopping), option(Fetch), option(Infiltration), option(Investigation), option(Lore), option(Neutralization), option(Rescue), option(Restoration), option(Survival), option(Other)):subtype]`
 > >
 > > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
-> > **Quest Giver:** `=this.questGiver`
+> > **Quest Giver:** `=choice(none(this.questGiver), "—", this.questGiver)`
 > >
 > > **Assigned:** `=this.assigned`
 > >
@@ -48,7 +48,7 @@ aliases: []
 
 
 
-The party accepted [[Duke Ingrail]]'s hospitality at the [[Grand Exchange]] in [[On Death's Door|Session 2]], only to be poisoned, restrained, and enslaved. The immediate objective was to survive captivity, protect separated companions, and find a way out. At the end of Session 3, the party had not yet been confirmed free of Ingrail's control. The offer of possible passage following the Blood Games remained conditional.
+The party accepted [[Duke Ingrail]]'s hospitality at the [[Grand Exchange]] in [[On Death's Door|Session 2]], only to be poisoned, restrained, and enslaved. The immediate objective was to survive captivity, protect separated companions, and find a way out. At the end of Session 3, the party had not yet been confirmed free of Ingrail's control. The offer of possible passage following the Blood Games remained conditional. The party effected its escape in Session 4 following Xerac's agreement, fulfilling the objective.
 
 #### Progression
 
@@ -63,12 +63,12 @@ The party accepted [[Duke Ingrail]]'s hospitality at the [[Grand Exchange]] in [
 
 #### Developments
 
-- **Session 4:** The party accepted Xerac's condition to take responsibility for his three unwanted charges, left the Hallowed Bastion, and retrieved belongings at the wagon. The captivity escape objective was completed.
+- **[[On Death's Door]] (Session 2):** Ingrail captures the party using poison, anti-magic restraints, and magical collars.
+- **[[Prison Scheming]] (Session 2.5):** Diane and Weary are held separately; Billy secretly provides Weary a lockpick. His identity was not known to Diane or Weary at the time.
+- **[[Happy Hunger Games!]] (Session 3):** Prisoners are forced to work and then fight in the Blood Games. A rose-masked woman offers conditional passage if they survive; the supplied audio does not establish an escape in this session.
+- **[[We Give a Celestial a Piss Kink]] (Session 4):** The party accepts [[Xerac]]'s condition to take responsibility for his three unwanted charges, leaves the Hallowed Bastion and recovers its belongings at the wagon. The captivity escape objective is Completed.
 
-- **Session 2:** Ingrail captures the party using poison, anti-magic restraints, and magical collars.
-- **Session 2.5:** Diane and Weary are held separately; Billy secretly provides Weary a lockpick.
-- **Session 3:** Prisoners are forced to work and then fight in the Blood Games. A rose-masked woman offers conditional passage if they survive; the archive does not establish that the party actually escaped during the supplied audio.
-
+The party's escape does not require confirming the fate of every earlier captive or establishing Ingrail's death as a required objective. See [[Who Is Billy]] for the separately restricted identity evidence.
 
 #### Rewards
 

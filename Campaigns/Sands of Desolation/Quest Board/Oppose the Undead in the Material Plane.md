@@ -1,6 +1,6 @@
 ---
 type: Quest
-subtype: Other
+subtype: Neutralization
 priority: 1
 questNum: 16
 date: 12-09-2026
@@ -13,7 +13,7 @@ fc-category: Quests
 status: Active
 summary: 'Oppose the spreading undead; the party has reached the Necropolis laboratories and defeated local threats, but the wider outbreak persists.'
 tags: []
-questGiver: []
+questGiver: '[[Narci]]'
 assigned: '[[The Gay Clicker]]'
 people:
 - '[[Narci]]'
@@ -42,12 +42,12 @@ aliases: []
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `INPUT[inlineSelect(option(Crafting), option(Delivery), option(Diplomacy), option(Errand/Shopping), option(Fetch), option(Infiltration), option(Investigation), option(Lore), option(Neutralization), option(Rescue), option(Restoration), option(Survival), option(Other)):subtype]`
 > >
 > > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
-> > **Quest Giver:** `=this.questGiver`
+> > **Quest Giver:** `=choice(none(this.questGiver), "—", this.questGiver)`
 > >
 > > **Assigned:** `=this.assigned`
 > >
@@ -65,14 +65,14 @@ Narci assigns the Material Plane group to oppose the undead in the Gilded Lands 
 #### Progression
 
 
-- [x] Seek alliances (Griffin Empire support secured)
+- [x] Seek alliances ([[Unite the Griffin Empire]] completed; imperial support secured)
 - [x] Identify and pursue the Necropolis expedition as the first regional response
 - [ ] Determine how to stop the wider undead threat
 
 #### Developments
 
 
-- **[[The Gay Clicker]]:** Objective established.
+- **[[The Gay Clicker]] (Session 57):** Narci explicitly assigns the broader objective to the Material Plane party.
 
 - **[[Collin Fucks Me In-Game]]:** The Material Plane adventurers reclaim Weary’s Keep and the immediate necrotic corruption recedes. This local victory contributes to opposing the undead, but does not establish that the wider threat has ended. See [[Reclaim Weary's Keep]].
 
@@ -88,6 +88,8 @@ Narci assigns the Material Plane group to oppose the undead in the Gilded Lands 
 - **[[Part of the Ship, Part of the Crew]]–[[Mother's Wrath]] (Sessions 86–88):** The party disperses Ol' Betsy’s shadow, frees Leshy and defeats the arena priest and gladiatorial opponents within [[Defeat the Necropolis]]. The priest uses gathered souls to revive undead. No wider reduction in the outbreak or victory over Xerac is established.
 
 - **[[Krack a Lackin]] (Session 89)–[[Experimental Gloryholes]] (Session 90):** The expedition investigates the infusion forge and Level 4 laboratory, identifies stored corrupted faith used for rituals, infusion and experimentation, destroys security crystals and defeats a local experiment. These are local developments within [[Defeat the Necropolis]], not confirmation that the wider offensive has ended.
+
+**S90 checkpoint:** [[Unite the Griffin Empire]] is completed; [[Defeat the Necropolis]] is the underway regional objective. [[Defeat the Hell Pit]] and [[Save Astofen]] are the second and third agreed regional objectives, not yet undertaken by the party. Their causal relationship to the wider undead outbreak is not established. Local containment and victories are not proof of defeating the overarching threat.
 
 #### Rewards
 

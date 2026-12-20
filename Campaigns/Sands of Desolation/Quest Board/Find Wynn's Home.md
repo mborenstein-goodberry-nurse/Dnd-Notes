@@ -1,6 +1,6 @@
 ---
 type: Quest
-subtype: Lore
+subtype: Investigation
 priority: 2
 questNum: 17
 date: 04-15-2026
@@ -13,8 +13,7 @@ pixel-banner-flag-color: blue
 fc-category: Quests
 status: Completed
 reconstructionOriginalStatus: Completed
-summary: Reached [[Ember's Rest]] in Session 67; reunited Wynn with Tessa and obtained aid, a map and a possible route into
-  the city.
+summary: "Completed in Session 67: reached Ember’s Rest, reunited Wynn with Tessa and received a spire map and conditional aid toward a possible city route."
 tags: []
 questGiver: '[[Narci]]'
 assigned: '[[We Go Under Mourn]]'
@@ -44,12 +43,12 @@ aliases: []
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `INPUT[inlineSelect(option(Crafting), option(Delivery), option(Diplomacy), option(Errand/Shopping), option(Fetch), option(Infiltration), option(Investigation), option(Lore), option(Neutralization), option(Rescue), option(Restoration), option(Survival), option(Other)):subtype]`
 > >
 > > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
-> > **Quest Giver:** `=this.questGiver`
+> > **Quest Giver:** `=choice(none(this.questGiver), "—", this.questGiver)`
 > >
 > > **Assigned:** `=this.assigned`
 > >
@@ -61,7 +60,7 @@ aliases: []
 
 #### Overview
 
-[[Narci]] identified [[Wynn]]’s former Shadar-Kai village as a possible source of assistance. The party initially chose Castle Ravenbrook, then followed the northern route proposed by [[Caspian]] to [[Ember's Rest]]. The village was devastated, but survivors supplied the party with a new mission and information about a route into the city.
+[[Narci]] identified [[Wynn]]’s former Shadar-Kai village as a possible source of assistance. The party initially chose Castle Ravenbrook, then followed the northern route proposed by [[Caspian]] to [[Ember's Rest]]. The village was devastated, but survivors supplied a new mission, a map of the spires and conditional assistance toward a route into the city. Actual access was not yet secured.
 
 #### Progression
 
@@ -80,7 +79,7 @@ aliases: []
 
 #### Rewards
 
-Reunion with [[Tessa]]; [[Chalar-Nali]] offers weapons, [[Light Bomb|Light Bombs]], a map and information about a route into the city in connection with [[Destroy the Spires]]. Further assistance is conditional.
+Reunion with [[Tessa]]; [[Chalar-Nali]] provides a spire map and six [[Light Bomb|Light Bombs]], and the party selects salvaged weapons in connection with [[Destroy the Spires]]. Future assistance and information about a city entry route remain conditional. The party has not thereby entered the city.
 
 #### Related Entities
 ```dataviewjs

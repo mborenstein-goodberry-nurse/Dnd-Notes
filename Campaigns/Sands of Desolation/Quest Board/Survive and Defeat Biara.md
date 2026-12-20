@@ -21,6 +21,7 @@ people:
 - '[[Queen Isabel]]'
 - '[[Alaric]]'
 - '[[Jimminey]]'
+- '[[Veldrin]]'
 places:
 - '[[Isabel''s Castle]]'
 - '[[Griffin Home]]'
@@ -43,12 +44,12 @@ aliases: []
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `INPUT[inlineSelect(option(Crafting), option(Delivery), option(Diplomacy), option(Errand/Shopping), option(Fetch), option(Infiltration), option(Investigation), option(Lore), option(Neutralization), option(Rescue), option(Restoration), option(Survival), option(Other)):subtype]`
 > >
 > > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
-> > **Quest Giver:** `=this.questGiver`
+> > **Quest Giver:** `=choice(none(this.questGiver), "—", this.questGiver)`
 > >
 > > **Assigned:** `=this.assigned`
 > >
@@ -77,7 +78,7 @@ The party exposed [[Biara]], a greater succubus impersonating [[Queen Isabel]], 
 
 #### Rewards
 
-The immediate threat is defeated, permitting [[Return Queen Isabel]] and progress toward [[Unite the Griffin Empire]]. No separate external reward established.
+The immediate threat is defeated, permitting [[Return Queen Isabel]] and progress toward [[Unite the Griffin Empire]]. No separate external reward established. Veldrin recovers the [[Campaigns/Sands of Desolation/Other/Broken-Heart Locket|Broken-Heart Locket]] from Biara's remains and gives it to Diane for later identification; this is a recorded recovered possession, not a promised quest reward.
 
 #### Related Entities
 ```dataviewjs
@@ -164,3 +165,5 @@ for (const [heading, values] of categories) {
 
 
 #### Additional Details
+
+Part of [[Worlds/Astodan/History/Restoration of Queen Isabel|Restoration of Queen Isabel]]. The genuine queen's rescue and imperial pledge are separate achievements. Biara's immediate defeat is established; permanent destruction across all planes is not.

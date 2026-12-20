@@ -1,6 +1,6 @@
 ---
 type: Quest
-subtype: Other
+subtype: Rescue
 priority: 4
 questNum: 10
 date: 12-08-2026
@@ -42,12 +42,12 @@ aliases: []
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `INPUT[inlineSelect(option(Crafting), option(Delivery), option(Diplomacy), option(Errand/Shopping), option(Fetch), option(Infiltration), option(Investigation), option(Lore), option(Neutralization), option(Rescue), option(Restoration), option(Survival), option(Other)):subtype]`
 > >
 > > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
-> > **Quest Giver:** `=this.questGiver`
+> > **Quest Giver:** `=choice(none(this.questGiver), "—", this.questGiver)`
 > >
 > > **Assigned:** `=this.assigned`
 > >
@@ -72,6 +72,8 @@ Thornwick seeks a reunion with his son, [[Johnwick Nightshade]]. Learning the so
 
 #### Developments
 
+- **[[Falatir's Sacrifice]] (Session 9):** Thornwick learns he has a son.
+- **[[Amorphous Dreams]] (Session 11):** Thornwick recovers a memory connected to his son.
 - **Session 13 — [[We find Thornwick's Son]]:** Diane’s scrying reveals the son in an unidentified castle.
 - **Session 50 — [[Code Names for Gay Sex]]:** The Efreeti changes his son’s heart to accept Thornwick as his father. Location, safety and reunion are unconfirmed.
 - **[[The Shadows Loom]] (Session 64):** Thornwick senses his son apparently chained in a keep within the distant city and resolves to rescue him.
@@ -85,7 +87,9 @@ Thornwick seeks a reunion with his son, [[Johnwick Nightshade]]. Learning the so
 - **[[Campaigns/Sands of Desolation/Session Journal/Skull and Bones|Skull and Bones]] (Session 76):** The party reiterates that destroying two spires is necessary to obtain a secret route into the castle where they believe the son is held. The speaker who promised the route is unclear.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/A Change of Feathers|A Change of Feathers]] (Session 77):** Frell and Slick offer help destroying the northern spire and information about a secret entrance afterward.
-- **[[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]] (Session 78):** The second spire is destroyed, satisfying the condition. Thornwick asks the party to save his son if he dies. The entrance itself is not yet revealed, and no reunion occurs.
+- **[[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]] (Session 78):** The second spire is destroyed, satisfying the condition. Thornwick asks the party to save his son if he dies. The entrance itself is not yet revealed, and no reunion occurs. [[Destroy the Spires]] is Completed; the access and reunion objectives remain separate.
+
+**S90 checkpoint:** The sensed location and the Fox’s claims are leads, not proof. Thornwick’s related vow against the Fox is not a separate established quest. Damien’s reciprocal offer remains documented at S66; his later reported captivity is tracked in [[Find and Return Arthur]], without implying that either party or Thornwick received that message.
 
 #### Rewards
 

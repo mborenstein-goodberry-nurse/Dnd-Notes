@@ -209,3 +209,31 @@ Owner approved all six Pass 6 Live Review checks on December 19, 2026, including
 - [[SOD Multi-Party Tracking]] continues: optional party, no retrospective pre-split assignments, Shared when supported, operational responsibility rather than participation/exclusivity. Existing assignment values unchanged. Display editable aliases on 31 Quest notes; preserve prior aliases. Correct Q025 Party display. Invalid 0/0/0 calendar placeholder is not a date; remove only zero values, retain known date information, use Not set for unknown narrative game dates and cite supported assignment/completion sessions rather than note creation dates.
 - S90 / legacy 94 historical freeze and S49.5 exclusion unchanged; later approved historical clarifications distinct from post-cutoff live gameplay. Stage 7 mystery resolution remains separate; retain character/OOC boundaries. No shared templates, other campaigns, sources, journals, dashboard logic or v3 redesign in Pass 1. Further QA to Pass 4 and Stage 9; live integration after Stage 8.
 - See [[Stage 6 - Pass 1 Review]] and [[Stage 6 - Pass 1 Import Manifest]]. Owner-side Live Review and local Git checkpoint remain pending. Pass 2 reviews 15 intake Completed records; Pass 3 reviews 16 Active records; Pass 4 checks all 31.
+
+
+## Stage 6 Pass 2 — historical quest outcome review (approved)
+
+- All seven Pass 1 Live Review checks approved; owner reports local import and Git checkpoint. All thirteen Pass 2 decisions approved December 20, 2026. All 15 Completed quests reviewed and supported; 16 Active remain queued.
+- Preserve completion at fulfillment of the original minimum objective, irrespective of later theft, unresolved mystery, subsequent rescue or wider political/planar result. Distinguish confirmed rewards from conditional promises and recovered possessions; do not invent loot identity, pickup, precise scene or payment distribution. Dated sheet evidence must not be backdated.
+- Existing mission types refined on seven Completed notes: Q001/Q002/Q012/Q017/Q018 Investigation; Q007/Q025 Other. All others retained, all priority/party/status/questNum unchanged. Billy disclosure and related restricted evidence remain limited. Historical date S90 and future integration separation unchanged.
+- Find Phoebe's Son withdrawn (Leshy), Save Astrofen obsolete duplicate, archived Griffin future placeholder—not failed quests. No new/deleted quests or schema change. No active, mystery, journal, character, item, template or dashboard edits. See [[Quest Continuity Register]], [[Stage 6 - Pass 2 Review]], [[Stage 6 - Pass 2 Import Manifest]]. Owner Live Review pending.
+
+
+## Stage 6 Pass 3 — active quests and outstanding commitments (approved)
+
+- Pass 2 Live Review and empty Quest Giver display approved; display empty giver as an em dash, preserve underlying empty/null field and actual links. Shared template and documentation standard retained.
+- All 16 Pass 3 proposals approved December 20, 2026. All 16 existing Active retained; Q009 Neutral and unassigned after retirement; Q011 Shared; Q008 Other; Narci giver for Q013/Q016. No other existing status/priority/party/subtype or stable quest number change. New approved Q031 Restore Weary's Soul Completed S23, Fetch/Important, unassigned and no formal giver or assigned anchor.
+- Active can represent documented on-hold objectives without a new schema state; distinguish personal unresolved goals from party responsibilities, and credible commitments from incidental follow-ups. Do not make an independent quest from a condition, adviser, theory or unrenewed item-return intention. No new mysteries or forced resolutions.
+- 32 reviewed: 16 Completed / 16 Active. Main Quest Q013. S90 cutoff, v3 deferral and S91 integration unchanged. See [[Quest Continuity Register]], [[Stage 6 - Pass 3 Review]], [[Stage 6 - Pass 3 Import Manifest]]. Owner Live Review pending.
+
+
+## Universal quest mission type standard — approved December 20, 2026
+
+- Regular quest subtype order: Crafting, Delivery, Diplomacy, Errand/Shopping, Fetch, Infiltration, Investigation, Lore, Neutralization, Rescue, Restoration, Survival, Other. Setup is exclusive to setup records. Definitions in [[06 - Quests and Mysteries#Mission type standard]]. Classify by primary intended outcome; do not force unused options or classify by incidental steps/fallbacks.
+- Apply to shared template and all regular quest notes in supplied vault snapshot, including other campaigns. Keep underlying metadata and substantive content except approved subtype corrections. Normalize legacy setup subtype only, and replace old setup selectors with a read-only subtype display; preserve existing setup progress and priority.
+- Seventeen SOD Other records reclassified with owner approval; 2 remain Other. No other narrative quest subtype changed, no status, party, priority, quest number or narrative edits. Historical cutoff S90 unchanged. Final Stage 6 Pass 4 QA pending. See [[Stage 6 - Mission Type Standard Review]].
+
+
+## Stage 6 Pass 4 — closeout standards (approved December 20, 2026)
+
+All nine final proposals approved. Preserve 32 quests, 16 Active/16 Completed, stable IDs 0–31, Q013 Main Quest and existing outcomes, priorities, party assignments, metadata and evidence. Shared template and four non-SOD regular infoboxes reconciled as explicitly approved: current priority labels, aliases, em dash for missing giver. Future SOD template alone provides empty Party field/display; no automatic assignment. No setup, dashboard, quest number script, narrative, worldbuilding, mystery, post-cutoff gameplay or branch edit. All 304 relationship links and current board/homepage query outputs verified statically; owner-side rendering/import/git checkpoint pending. See [[Stage 6 - Pass 4 Review]] and [[Quest Continuity Register]].

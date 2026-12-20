@@ -3,6 +3,10 @@
 // Read the current in-game date from the calendar named for this campaign.
 // Session 0 and Quest notes may be created before their calendar is configured.
 const campaignCalendar = tp.user.getThisCampaign(tp);
+// Party assignments are specific to the dual-party Sands of Desolation campaign.
+const usePartyField = campaignCalendar === "Sands of Desolation";
+const partyYaml = usePartyField ? "party: null\n" : "";
+const partyOverview = usePartyField ? "> > **Party:** `=this.party`\n> >\n" : "";
 let currentCalDate = null;
 let currentCalDateDisplay = "Not set";
 
@@ -42,6 +46,7 @@ people: []
 places: []
 organizations: []
 mysteries: []
+<% partyYaml %>aliases: []
 <%* tR += await tp.user.getCampaignBanner(tp, 380) -%>
 tags:
 ---
@@ -55,16 +60,18 @@ tags:
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `INPUT[inlineSelect(option(Crafting), option(Delivery), option(Diplomacy), option(Errand/Shopping), option(Fetch), option(Infiltration), option(Investigation), option(Lore), option(Neutralization), option(Rescue), option(Restoration), option(Survival), option(Other)):subtype]`
 > >
-> > **Priority:** `INPUT[inlineSelect(option(1, Urgent and Important), option(2, Important), option(3, Urgent/Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
+> > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
-> > **Quest Giver:** `=this.questGiver`
+> > **Quest Giver:** `=choice(none(this.questGiver), "—", this.questGiver)`
 > >
 > > **Assigned:** `=this.assigned`
 > >
-> > **Quest #:** `=this.questNum`
+<% partyOverview %>> > **Quest #:** `=this.questNum`
+> >
+> > **Aliases:** `INPUT[inlineList:aliases]`
 
 #### Overview
 

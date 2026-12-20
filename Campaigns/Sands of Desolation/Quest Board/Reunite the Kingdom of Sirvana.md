@@ -1,6 +1,6 @@
 ---
 type: Quest
-subtype: Lore
+subtype: Diplomacy
 priority: 5
 questNum: 8
 date: 12-03-2026
@@ -11,7 +11,7 @@ gameDate: Not set
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
-summary: Seek recognition of Isabel as queen from the successor kingdoms of Sirvana; Isabelle returns to Sirvana in Session 79 to attend to its turmoil, but treaty implementation remains unverified.
+summary: "Seek recognition of Isabelle from Sirvana's successor kingdoms. Five assembled delegations signed the treaty; implementation remains unverified. Isabelle returned home in S79, leaving the traveling party's objective on hold."
 tags: []
 questGiver: '[[Worlds/Astodan/People/Giles McCreedy|Giles McCreedy]]'
 assigned: '[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]]'
@@ -42,12 +42,12 @@ aliases: []
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `INPUT[inlineSelect(option(Crafting), option(Delivery), option(Diplomacy), option(Errand/Shopping), option(Fetch), option(Infiltration), option(Investigation), option(Lore), option(Neutralization), option(Rescue), option(Restoration), option(Survival), option(Other)):subtype]`
 > >
 > > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
-> > **Quest Giver:** `=this.questGiver`
+> > **Quest Giver:** `=choice(none(this.questGiver), "—", this.questGiver)`
 > >
 > > **Assigned:** `=this.assigned`
 > >
@@ -62,11 +62,12 @@ aliases: []
 #### Progression
 
 - [x] Learn that reunification is possible.
-- [x] Obtain support of the attending Arbiters of Reason delegation (Session 45; formal ratification unresolved after attack)
-- [x] Obtain support of the attending Sun Home delegation (Session 45; formal ratification unresolved after attack)
-- [x] Obtain support of the attending Resurgence delegation (Session 45; formal ratification unresolved after attack)
-- [x] Obtain support of the attending The Dominion delegation (Session 45; formal ratification unresolved after attack)
-- [x] Obtain support of the attending Templars of Fate delegation (Session 45; formal ratification unresolved after attack)
+- [x] Obtain support of the attending Arbiters of Reason delegation (S45–46; attending delegation signed per later clarification)
+- [x] Obtain support of the attending Sun Home delegation (S45–46; attending delegation signed per later clarification)
+- [x] Obtain support of the attending Resurgence delegation (S45–46; attending delegation signed per later clarification)
+- [x] Obtain support of the attending The Dominion delegation (S45–46; attending delegation signed per later clarification)
+- [x] Obtain support of the attending Templars of Fate delegation (S45–46; attending delegation signed per later clarification)
+- [ ] Establish surviving successor leadership’s recognition and implementation of the treaty.
 - [ ] Seek recognition from the main cluster, including [[Worlds/Astodan/Places/Sirvanna Proper|Sirvanna Proper]] (individual target inferred from the cluster; verify in play).
 
 [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]] (Pirate Kingdom) is excluded, as confirmed by Wiley.
@@ -90,6 +91,8 @@ aliases: []
 - **Retrospective clarification (Sessions 45–47; Ben, December 10, 2026):** Ben recalls Sun Home and the Templars supported Isabelle before the summit and believes everyone supported her by its conclusion. He confirms all assembled signatories, including Isabelle, signed and the contract remained safe. Giles McCreedy’s custody remains as previously confirmed by Wiley. Ratification by successor leadership and actual implementation are not established. Active/on hold, priority 5.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Isabelle retires from the traveling party and returns to Sirvana with her autodog to attend to her kingdom and address its turmoil (player clarification). This does not establish treaty implementation or renewed party-wide commitment. Retain Active/on hold, Priority 5.
+
+**S90 checkpoint:** All five assembled delegations signed and the document survived; Giles has its last established custody. Implementation of the proposed government, unseating Sylas and recognition from the main cluster remain unresolved. Goldsmare’s public support was distinct from the summit signatures. Retain Active/on hold, Priority 5, unassigned; no renewed party-wide undertaking after Isabelle’s departure is established.
 
 #### Rewards
 
@@ -182,4 +185,4 @@ for (const [heading, values] of categories) {
 #### Additional Details
 
 > [!info]- Reconstruction provenance (OOC)
-> The September 5 handwritten account and original journal, together with the player’s retrospective clarification, establish the reunification quest in Session 42. The successor kingdoms are likely diplomatic objectives, not confirmed pledges. Wiley confirms the main cluster is required and the Pirate Kingdom is excluded. Individual targets derive from the existing notes. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]].
+> The September 5 handwritten account and original journal, together with the player’s retrospective clarification, establish the reunification quest in Session 42. All five attending delegations signed according to Ben’s retrospective clarification; other successor kingdoms are diplomatic objectives, not confirmed pledges. Recognition by surviving/replacement leadership remains unverified. Wiley confirms the main cluster is required and the Pirate Kingdom is excluded. Individual targets derive from the existing notes. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]].

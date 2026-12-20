@@ -410,8 +410,10 @@ Member lists are derived from person `affiliations`, not a `members` property on
 | `fc-category` | `Quests` | Feature. Calendar event category. |
 | `pixel-banner-flag-color` | `blue` | Presentation/plugin-specific field; not a quest priority. |
 | `status` | Text: `Active` | Feature. Active/completed queries and toggle. |
-| `questGiver` | Single person link: template starts `[]` | Feature. Set to a scalar link when known; related people queries expect one giver. |
+| `questGiver` | Single person link: template starts `[]` | Feature. Set to a scalar link when known; related people queries expect one giver. The overview displays — for an empty/unset value, without changing metadata. |
 | `assigned` | Text or single journal link: blank | Optional. Displayed in quest overview; record assignment context. |
+| `party` | Optional: empty, Shared, Material Plane, Shadowfell | Sands of Desolation only: template initializes empty, displayed in overview, used for Quest Board groups. Other campaigns omit by default; do not assume responsibility. |
+| `aliases` | List of alternate names: `[]` | Optional. Editable in the regular quest infobox; preserve established aliases. |
 | `people` | List of person links: `[]` | Feature. Involved people (separate from giver), reverse Related Quests. |
 | `places` | List of Place links: `[]` | Feature. Related places and descendant-aware Place quests. |
 | `organizations` | List of Organization links: `[]` | Feature. Related organizations and their reverse quest tables. |
@@ -425,15 +427,15 @@ Member lists are derived from person `affiliations`, not a `members` property on
 | `priority` | Input selector label | Dashboard label |
 | --- | --- | --- |
 | 0 | Reserved for Setup Quest | Initial Setup |
-| 1 | Urgent and Important | Time-Critical |
+| 1 | Time-Critical | Time-Critical |
 | 2 | Important | Important |
-| 3 | Urgent/Scheduled | Scheduled |
+| 3 | Scheduled | Scheduled |
 | 4 | Side Quest | Side Quest |
 | 5 | Neutral | Neutral |
 
 Main Quest = active quest with the lowest numerical `priority`, then lowest `questNum`. Dashboard additionally breaks ties by filename. The Setup Quest has both values zero, so it intentionally appears as Main Quest while active. Do not exclude it in an attempt to repair this behavior. The full Quest Board scans campaign notes across `Campaigns` and matches `campaign`, while the dashboard scans the current Quest Board folder; misplaced records can produce different results. The board's Completed list sorts by descending quest number.
 
-**Mission type selector (`subtype`):** Lore, Errand/Shopping, Fetch, Delivery, Infiltration, Investigation, Survival, Other. The generated Setup Quest separately has `missionType: Setup` and `subtype: Setup`. `missionType` is not the ordinary quest selector's property.
+**Mission type selector (`subtype`):** Crafting, Delivery, Diplomacy, Errand/Shopping, Fetch, Infiltration, Investigation, Lore, Neutralization, Rescue, Restoration, Survival, Other. Alphabetical, Other last; default Other. Definitions and distinctions are in [[06 - Quests and Mysteries#Mission type standard]]. Classify by primary intended outcome. Setup is reserved for administrative setup quests, not exposed in regular dropdowns. The generated Setup Quest separately has `missionType: Setup` and `subtype: Setup`. `missionType` is not the ordinary quest selector's property.
 
 **Status:** The normal control toggles between `Active` and `Completed`. Other statuses can be stored manually but are excluded from those specific lists. `Undiscovered` is recognized by the Mystery reverse quest filter; it is not a universal privacy/spoiler mechanism. A note may still appear in other views or search. Preserve factual progress in the body, not by inventing unsupported status values.
 

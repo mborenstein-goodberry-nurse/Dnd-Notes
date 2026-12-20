@@ -1,6 +1,6 @@
 ---
 type: Quest
-subtype: Fetch
+subtype: Rescue
 priority: 2
 questNum: 25
 date: 05-01-2026
@@ -41,12 +41,12 @@ aliases: []
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `INPUT[inlineSelect(option(Crafting), option(Delivery), option(Diplomacy), option(Errand/Shopping), option(Fetch), option(Infiltration), option(Investigation), option(Lore), option(Neutralization), option(Rescue), option(Restoration), option(Survival), option(Other)):subtype]`
 > >
 > > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
-> > **Quest Giver:** `=this.questGiver`
+> > **Quest Giver:** `=choice(none(this.questGiver), "—", this.questGiver)`
 > >
 > > **Assigned:** `=this.assigned`
 > >
@@ -70,7 +70,7 @@ After [[Survive and Defeat Biara]], the adventurers search for the genuine [[Que
 #### Developments
 
 - **[[What Goes Up, Must Come Down]] (Session 70):** Alaric lends a necklace; Diane locates Isabel, Phoebe lights the braziers, and the cage key is recovered. Isabel is freed and promises imperial support. Completed.
-- **[[Telephone with Emily (Missed Session)]] (Session 71):** Isabel hosts a feast and briefs Isabelle; this corroborates her resumed royal role.
+- **[[Telephone with Emily (Missed Session)]] (Session 71):** Isabel hosts a feast and briefs Isabelle; this corroborates her resumed royal role. The imperial pledge and S71 near-castle clearance are documented in [[Unite the Griffin Empire]].
 
 #### Rewards
 
@@ -161,3 +161,5 @@ for (const [heading, values] of categories) {
 
 
 #### Additional Details
+
+See [[Worlds/Astodan/History/Restoration of Queen Isabel|Restoration of Queen Isabel]] for the wider political chronology and recovery checkpoint in S79. Releasing the genuine queen in S70 fulfilled this rescue objective; full restoration of every institution is not a condition for the quest's completion.

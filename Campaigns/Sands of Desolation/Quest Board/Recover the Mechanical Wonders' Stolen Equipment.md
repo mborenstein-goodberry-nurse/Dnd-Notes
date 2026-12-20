@@ -38,12 +38,12 @@ aliases: []
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `INPUT[inlineSelect(option(Crafting), option(Delivery), option(Diplomacy), option(Errand/Shopping), option(Fetch), option(Infiltration), option(Investigation), option(Lore), option(Neutralization), option(Rescue), option(Restoration), option(Survival), option(Other)):subtype]`
 > >
 > > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
-> > **Quest Giver:** `=this.questGiver`
+> > **Quest Giver:** `=choice(none(this.questGiver), "—", this.questGiver)`
 > >
 > > **Assigned:** `=this.assigned`
 > >
@@ -64,13 +64,17 @@ In [[Campaigns/Sands of Desolation/Session Journal/Cave Divers be Like|Session 7
 
 #### Developments
 
-- **Session 7:** Guild offered assistance in exchange for recovering equipment.
-- **Session 8 / reported in Session 9:** Equipment reportedly recovered while Diane was absent; sequence and return not preserved ([[Campaigns/Sands of Desolation/Session Journal/Missed Session|Session 8]], [[Campaigns/Sands of Desolation/Session Journal/Falatir's Sacrifice|Session 9]]).
+- **[[Cave Divers be Like]] (Session 7):** The guild offered assistance in exchange for recovery of the mining equipment and help against the duergar raids.
+- **[[Missed Session|Session 8]] / reported in [[Falatir's Sacrifice]] (Session 9):** Equipment reportedly recovered while Diane was absent; the missing session does not establish its exact recovery or delivery scene.
+- **Session 9:** Thornwick acquires the extraordinary axe later identified as the [[Campaigns/Sands of Desolation/Other/Axe of the Dwarven Lords|Axe of the Dwarven Lords]], as corroborated by the Session 10 recap and subsequent player clarification. Whether this was the very battleaxe the guild described in S7 remains unverified.
+- **[[Isabelle 2, Electric Boogaloo]] (Session 10):** The party defeats Baba Eris Whitewood; the result is corroborated by the next session's recap.
+- **[[Amorphous Dreams]] (Session 11):** The party returns to the guild after defeating the hag and raiders. The guild pays seven bags of 500 gp each, and Drax conducts the deeper examination of the hemisphere. The original Session 12 recap also records that the stolen equipment was returned, supporting closure in S11.
 
 #### Rewards
 
-- Founders promised cooperation and possible further analysis, neither verified as delivered.
-- An unusually powerful stolen battleaxe was mentioned as possible loot **only if recovered**. The party's possession of it is not documented.
+- **500 gp per adventurer:** seven bags containing 500 gp each were produced by the guild (**3,500 gp total**). Individual distribution beyond the recorded payment is not reconstructed.
+- Promised cooperation fulfilled: Drax carried out the deeper examination and identified the hemisphere as the destructive half of an ancient rejuvenation engine.
+- The guild mentioned a stolen battleaxe as conditional spoils if recovered. Thornwick acquired his [[Campaigns/Sands of Desolation/Other/Axe of the Dwarven Lords|Axe of the Dwarven Lords]] during the expedition, but identification with that particular stolen armory weapon is not established. Do not equate it with an independently confirmed guild reward.
 
 #### Related Entities
 ```dataviewjs
@@ -157,9 +161,7 @@ for (const [heading, values] of categories) {
 
 
 
-##- **[[Amorphous Dreams|Session 11]]:** The company returned to the guild after defeating the hag and raiders. The guild awarded **500 gp per adventurer**, and Drax proceeded with the promised deeper examination of the hemisphere. The original Session 12 recap also says the stolen equipment had been returned, supporting closure of this quest.
-
-## Additional Details
+#### Additional Details
 
 > [!info]- Reconstruction provenance (OOC)
-> The equipment-recovery claim originates from Session 9 retrospective recap, not surviving Session 8 audio. Recovery is confirmed by the Session 9 retrospective recap, but overall quest status remains **Active** until return is confirmed. The quest number 4 is a proposed historically sequential number; verify against live vault before final import.
+> The equipment-recovery claim originates from Session 9 retrospective recap, not surviving Session 8 audio. Recovery is corroborated by the Session 9 retrospective recap; the Session 11 reward and analysis, together with the original Session 12 recap of the return, establish **Completed by Session 11**. The exact delivery scene and identity of the conditional battleaxe remain uncertain. Quest number 4 is retained as the verified stable register ID.

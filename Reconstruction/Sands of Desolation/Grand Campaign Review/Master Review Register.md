@@ -359,3 +359,32 @@ Owner approved all six Pass 6 Live Review checks on December 19, 2026, including
 - Approved narrow initial corrections: priority display labels, 31 alias controls (retaining Save Astrofen), Q000 Setup/priority 0 and Completed, Q025 missing party display, 24 invalid calendar placeholders removed and unverified narrative game dates Not set. Quest statuses, summaries, assignments, objectives and all narrative bodies untouched. No renames, deletes, new narrative records, dashboard/shared template changes or post-cutoff gameplay.
 - Preserve binary schema, evidence-supported actual objective completion, separate dependencies/optional follow-ups, mission types from existing choices, priority and stable quest numbers. Existing campaign main quest remains Recover or Destroy the Orb. Existing SOD multi-party standard retained.
 - Grand Review: 5/10 stages complete by stage count. Stage 6 Pass 1 owner Live Review and Git checkpoint pending. See [[Stage 6 - Pass 1 Review]], [[Stage 6 - Pass 1 Import Manifest]], [[Review Standards and Scope]]. Next Pass 2: review 15 completed/historical records; then Pass 3 16 Active and Pass 4 all-record QA. S90 freeze, Stage 7 mysteries, Stage 8 evidence and later Live Session Integration unchanged.
+
+
+## Stage 6 — Pass 2: Completed & Historical Quests
+
+- All seven Pass 1 Live Review decisions approved December 19, 2026, including owner-reported local import/Git checkpoint. Pass 1 closed. All thirteen Pass 2 proposals approved December 20.
+- 15/31 historical quest records reviewed, all 15 Completed retained; 16 Active untouched. Q000 and Q019 validated without edits; 13 other completed-note corrections. Correct stale hemisphere identity/current custody, guild payment/provenance, staged Curator test, family/keep chronology, conditional city access, Queen restoration context; separate required objectives, later follow-ups, rewards and incidental possessions. Seven existing mission subtype refinements, no priority/status/party/questNum changes.
+- Withdrawn Phoebe's Son and obsolete Save Astrofen duplicate remain archived, no genuine failed/superseded completed quests. No primary note creation/deletion, no mysteries/journals/sources/items/characters/templates/board changes. S90 historical cutoff, S49.5 exclusion and later integration unchanged.
+- See [[Quest Continuity Register]], [[Stage 6 - Pass 2 Review]], [[Stage 6 - Pass 2 Import Manifest]]. Owner Live Review and Git checkpoint pending. Next Pass 3: 16 active quests; Pass 4 all-record QA.
+
+
+## Stage 6 — Pass 3: Active Quests & Outstanding Commitments
+
+- Pass 2 owner Live Review and universal Quest Giver display approved. Preserve em dash for empty giver without inventing metadata. Pass 2 checkpoint accepted; no separate Git commit confirmation inferred.
+- All sixteen Pass 3 proposals approved December 20, 2026. Reviewed and updated all 16 existing Active quests. Q008 subtype Other; Q009 Neutral and unassigned; Q011 Shared; Q013 and Q016 Narci quest giver. Retain all existing statuses and IDs; distinguish current commitments, held objectives, related regional missions and uncertainty.
+- Add Q031 Restore Weary's Soul (Completed S23, S24 confirmation; Fetch, Important, no giver/assigned/current party). Later soul injuries separate. Other candidate commitments remain in existing item/character/lore/quest records. Total 32; 16 Completed, 16 Active; Q013 Main Quest.
+- No board source edit necessary; dynamic grouping and sorting verified statically. No other primary record, source/journal, mystery, template, or post-cutoff gameplay change. No local Git operation performed. See [[Quest Continuity Register]], [[Stage 6 - Pass 3 Review]], [[Stage 6 - Pass 3 Import Manifest]]. Live Review pending; next Pass 4 comprehensive QA and closeout.
+
+
+## Stage 6 — universal Mission Type standard (Pass 4 preparation)
+
+Owner accepted Pass 3 content and approved two Fetch refinements, five new mission types and all definitions, alphabetical order with Other last after testing an example. Updated shared template/documentation, all 35 regular quest selectors across six campaigns in snapshot, and legacy setup classifications/controls as needed. All 17 SOD changes recorded in [[Quest Continuity Register]]; 32 quests remain, 16 Completed / 16 Active, Q013 Main Quest. Kept other campaign narrative quest subtypes where appropriate; no other primary fields or prose altered. See [[Stage 6 - Mission Type Standard Review]] and [[Stage 6 - Mission Type Standard Import Manifest]]. Local import/Git checkpoint and final Pass 4 QA still pending.
+
+
+## Stage 6 — Pass 4: final quest consistency and closeout
+
+- Owner Live Review accepted universal mission-type patch; all nine Pass 4 final decisions approved December 20, 2026.
+- 32/32 substantive records reviewed and final QA passed; 16 Active / 16 Completed, unique IDs 0–31; next 32. Q013 Main Quest. 304 relationship links resolve to correct note types, progression and calendar metadata validated. Quest Board/homepage query logic exercised against mock Dataview data; all rows accounted for, no source edit.
+- All 32 SOD Quest notes unchanged during Pass 4. Shared regular template generates current controls/alias metadata and SOD-only optional Party field; four other regular quest infoboxes updated for labels, giver presentation and aliases without narrative or numerical changes. Updated shared quest documentation and Metadata Reference.
+- Stage 6 final content approval received; Live Review/local Git checkpoint pending. Do not claim a local commit, promotion or merge. S90 remains cutoff, S91+ integration remains after Stage 8; Stage 7 next after closeout Live Review. See [[Quest Continuity Register]], [[Stage 6 - Pass 4 Review]], [[Stage 6 - Pass 4 Import Manifest]].

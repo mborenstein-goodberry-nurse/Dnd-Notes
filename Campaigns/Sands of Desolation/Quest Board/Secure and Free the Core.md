@@ -1,6 +1,6 @@
 ---
 type: Quest
-subtype: Lore
+subtype: Other
 priority: 2
 questNum: 7
 date: 11-27-2026
@@ -11,7 +11,7 @@ gameDate: Not set
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Completed
-summary: Reach, secure and free the Infinite Mausoleum’s core as directed by the Curator.
+summary: "The party defeated a monster, freed the Infinite Mausoleum’s core and passed the Curator’s staged test in Session 33. The award was items intended to defeat aberrations; identities unrecorded."
 tags: []
 questGiver: '[[Worlds/Astodan/People/The Curator|The Curator]]'
 assigned: '[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]]'
@@ -34,12 +34,12 @@ aliases: []
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `INPUT[inlineSelect(option(Crafting), option(Delivery), option(Diplomacy), option(Errand/Shopping), option(Fetch), option(Infiltration), option(Investigation), option(Lore), option(Neutralization), option(Rescue), option(Restoration), option(Survival), option(Other)):subtype]`
 > >
 > > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
-> > **Quest Giver:** `=this.questGiver`
+> > **Quest Giver:** `=choice(none(this.questGiver), "—", this.questGiver)`
 > >
 > > **Assigned:** `=this.assigned`
 > >
@@ -49,7 +49,7 @@ aliases: []
 
 #### Overview
 
-The Curator instructs the party to secure and free the core. Completing rooms shortens the distance to it.
+[[The Curator]] instructed the party to secure and free the [[Infinite Mausoleum]]'s core. Completing rooms shortened the distance to it. The party defeated a monster to free the core in S33 and passed the Curator's test. His apparent corruption was staged, not genuine.
 
 #### Progression
 
@@ -59,9 +59,9 @@ The Curator instructs the party to secure and free the core. Completing rooms sh
 
 #### Developments
 
-- **[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]]:** Mirage reduces the Curator’s apparent corruption with Mending. He reboots; the core objective remains unfinished.
+- **[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]]:** In S32, Mirage uses Mending on what appears to be the Curator's corruption. He reboots; the core objective remains unfinished at that checkpoint.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/The Mausoleum’s Final Test|The Mausoleum’s Final Test]]:** The party defeated a monster to free the core and passed the Curator’s test.
+- **[[Campaigns/Sands of Desolation/Session Journal/The Mausoleum’s Final Test|The Mausoleum’s Final Test]]:** In S33, the party defeats a monster to free the core and passes the Curator’s test. The apparent corruption is revealed as staged; the party was being trained to confront an undisclosed enemy. The creature's identity and precise combat details are not preserved. The wider network and Greater Good remain separate unanswered questions.
 
 #### Rewards
 
@@ -154,4 +154,4 @@ for (const [heading, values] of categories) {
 #### Additional Details
 
 > [!info]- Reconstruction provenance (OOC)
-> The May 30 handwritten notes establish the assignment and the reboot, not completion. The retrospective description and Wiley’s clarification establish completion in the probable Session 33, when the party defeated a monster to free the core.
+> The May 30 handwritten notes establish the assignment and the reboot, not completion. The retrospective description and Wiley’s clarification establish completion in canonical Session 33, when the party defeated a monster to free the core.

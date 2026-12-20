@@ -1,7 +1,7 @@
 ---
 type: Quest
 subtype: Fetch
-priority: 2
+priority: 5
 questNum: 9
 date: 12-08-2026
 campaign: Sands of Desolation
@@ -11,7 +11,7 @@ gameDate: Not set
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
-summary: Recover the final fragment of Isabelle’s soul and restore her fully.
+summary: "Three of four soul fragments recovered; the final fragment remains missing. Isabelle's personal objective is on hold for the traveling party following her S79 departure."
 tags: []
 questGiver: []
 assigned: null
@@ -21,7 +21,6 @@ places: []
 organizations: []
 mysteries:
 - '[[Falatir''s Search]]'
-party: Material Plane
 aliases: []
 ---
 ### [[Restore Isabelle's Soul]]
@@ -34,12 +33,12 @@ aliases: []
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `INPUT[inlineSelect(option(Crafting), option(Delivery), option(Diplomacy), option(Errand/Shopping), option(Fetch), option(Infiltration), option(Investigation), option(Lore), option(Neutralization), option(Rescue), option(Restoration), option(Survival), option(Other)):subtype]`
 > >
 > > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
-> > **Quest Giver:** `=this.questGiver`
+> > **Quest Giver:** `=choice(none(this.questGiver), "—", this.questGiver)`
 > >
 > > **Assigned:** `=this.assigned`
 > >
@@ -51,7 +50,7 @@ aliases: []
 
 #### Overview
 
-Isabelle’s soul remains incomplete. The party knows three of four fragments have been recovered; the objective is to obtain the last fragment and complete her restoration. This is distinct from determining Falatir’s fate.
+Isabelle’s soul remains incomplete. Three of four fragments have been recovered; the objective is to obtain the last fragment and complete her restoration. Narci's restoration of Isabelle's memories is distinct from soul restoration. Isabelle left the traveling party in S79; this is now an unresolved personal objective rather than a current party assignment. This is distinct from determining Falatir’s fate.
 
 #### Progression
 
@@ -63,7 +62,12 @@ Isabelle’s soul remains incomplete. The party knows three of four fragments ha
 
 #### Developments
 
+- **[[We Give a Celestial a Piss Kink]] (Session 4):** A fragment is obtained from Xerac.
+- **Session 19:** Narci restores memories, not the missing soul.
+- **[[Leaving the Battlefield]] (Session 27):** Third fragment recovered from the Sovereign in the Caldera.
 - **Session 52 — [[Lore Galore]]:** Table clarification establishes three of four fragments recovered. Earlier Fox testimony of two of five is preserved in the related mystery.
+
+- **[[Old Friends, New Allies]] (Session 79):** Isabelle retires from the traveling party and returns to Sirvana. No abandonment of her personal goal, recovery of the last fragment or renewed commitment by either party is established. Retain Active/on hold, Neutral, with no current party assignment.
 
 #### Rewards
 

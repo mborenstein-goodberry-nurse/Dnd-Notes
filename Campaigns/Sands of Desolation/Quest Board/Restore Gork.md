@@ -1,6 +1,6 @@
 ---
 type: Quest
-subtype: Other
+subtype: Restoration
 priority: 4
 questNum: 11
 date: 12-08-2026
@@ -11,7 +11,7 @@ gameDate: Not set
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
-summary: Recover Gork’s soul and return him to life, if possible.
+summary: "Recover Gork’s soul and restore him if possible. His body was last observed with the Material Plane party in S68; companions across both parties remain invested."
 tags: []
 questGiver: []
 assigned: null
@@ -25,7 +25,7 @@ places:
 organizations: []
 mysteries:
 - '[[Gork’s Soul]]'
-party: Shadowfell
+party: Shared
 aliases: []
 ---
 ### [[Restore Gork]]
@@ -38,12 +38,12 @@ aliases: []
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `INPUT[inlineSelect(option(Crafting), option(Delivery), option(Diplomacy), option(Errand/Shopping), option(Fetch), option(Infiltration), option(Investigation), option(Lore), option(Neutralization), option(Rescue), option(Restoration), option(Survival), option(Other)):subtype]`
 > >
 > > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
-> > **Quest Giver:** `=this.questGiver`
+> > **Quest Giver:** `=choice(none(this.questGiver), "—", this.questGiver)`
 > >
 > > **Assigned:** `=this.assigned`
 > >
@@ -68,7 +68,9 @@ The party wants to restore Gork if possible, as a side quest. His body is being 
 
 - **Session 47 — [[Zach Dies Again]]:** Gork’s soul is exchanged for Ozzy’s return.
 - **Sessions 50–52:** His body survives the fire and receives burn treatment. No soul recovery or resurrection is confirmed.
-- **Session 68 — [[Campaigns/Sands of Desolation/Session Journal/Hit the Ground Running|Hit the Ground Running]]:** The Material Plane party still transports [[Worlds/Astodan/People/Gork|Gork]]’s unresponsive body at [[Worlds/Astodan/Places/Crownsburrow|Crownsburrow]] and seeks someone able to help. No soul recovery, viable method or completed objective is established. The Shadowfell quest assignment is retained; physical custody of the body is with the other party.
+- **Session 68 — [[Campaigns/Sands of Desolation/Session Journal/Hit the Ground Running|Hit the Ground Running]]:** The Material Plane party still transports [[Worlds/Astodan/People/Gork|Gork]]’s unresponsive body at [[Worlds/Astodan/Places/Crownsburrow|Crownsburrow]] and seeks someone able to help. No soul recovery, viable method or completed objective is established. This is the last confirmed custody of the body, not proof of where it is now. The quest is Shared because Ozzy and Thornwick remain invested while the Material Plane party has been preserving the body and seeking help.
+
+**S90 checkpoint:** The recipient and location of the exchanged soul are unknown. The player recalls that a resurrection would not work, but the reason, exact timing and whether that limitation is permanent are unverified. No successful restoration or abandonment is established.
 
 #### Rewards
 
