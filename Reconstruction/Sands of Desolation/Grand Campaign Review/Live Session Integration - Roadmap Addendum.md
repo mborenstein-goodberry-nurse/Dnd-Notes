@@ -2,7 +2,7 @@
 
 **Roadmap addendum — approved by Mason, December 19, 2026.**
 
-**Status:** Scheduled; pending completion of the substantive Grand Campaign Review stages.
+**Status:** Scheduled next after Stage 8 final owner Live Review/import/Git checkpoint; Stage 8 Pass 3 substantive closeout decisions approved December 20, 2026. No integration performed yet.
 
 ## Placement
 
@@ -43,3 +43,33 @@ The Live Session Integration checkpoint is not a blocker for closing out Session
 - Legacy and live transcript names are collision-free and paired source references retain their provenance.
 - All meaningful overlaps are reconciled or explicitly documented as unresolved; QA passes and Mason approves consolidation.
 - Production and SOD-Migration are synchronized at graduation.
+
+
+## Stage 8 Pass 3 — approved readiness handoff (December 20, 2026)
+
+All seven closeout decisions approved; Pass 2 owner import and Git checkpoint confirmed, Pass 3 final Live Review/commit pending. 37/37 inherited clusters dispositioned, 44 retrospective answers; retired historical counters remain archive. See [[Stage 8 - Pass 3 Review]] and [[Supplemental and Deferred Evidence Disposition Register]]. Historical canonical S90 (legacy S94) stays the cutoff, S49.5 excluded from substantive review. Latest known Production live checkpoint S91, December 18, 2026. Production remains live authority until graduation. No branch change here.
+
+### Available evidence and inputs still required
+
+| Available verified intake | Reconciliation use |
+| --- | --- |
+| Production Stage 8 Initial.zip (2,735 files at intake) | Reference Production S91 and independent direct/content updates (including other campaigns). |
+| Migration Stage 8 Initial.zip (2,842 files at intake) | Reviewed Stage 7/S90 archive and prior decisions. |
+| Stage 8 Pass 1 and Pass 2 approved overlays; owner confirms import/commits | Recreate review-only Migration patch lineage. Pass 3 overlay will complete substantive review after owner validation. |
+| P01/P02 supplemental historical evidence and dated source/approval records | Account for Dec 15 Wiley/Emily and Dec 16 Emily/Mason lore, discrepancy/qualification and private evidence lanes. |
+| P03 Session 91 journal, primary/supplemental TXT and SRT, Emily written input, assets and permanent reconstruction record | Integrate live Session 91 with all ten approved worldbuilding groups; don't treat false lich defeat or partial lore as global quest completion. |
+| DAL-01–04 previously owner-relayed clarifications | Reconcile bow +2 and three charges/long rest, Boofie allowance, Thornwick belt, Telepathic feat and narrative origin, elixir uncertainty. Three counted factual answers already in register; do not increment on integration. |
+
+At integration start request/record the latest Production and SOD-Migration commit IDs, worktree cleanliness and actual common Git ancestor. Where available obtain a common-baseline snapshot or verified Git comparison including original versions of overlapping files, relevant deletes/renames and direct changes. Old archives plus overlays reconstruct known changes but do not prove current local states or ancestry. If owner confirms the initial snapshots and approved overlays remain exact, reuse verified data to avoid unnecessary reuploads; request fresh current archive/delta evidence wherever commits or manual/uncommitted changes differ. No actual Git metadata was present in the two initial ZIPs.
+
+### Reconciliation lanes and approval gates
+
+1. Inventory actual current branch states and identify additions, intentional deletions, moves, overlapping edits, untracked/direct owner edits, and intervening sessions if any. Confirm no newer live data is missed.
+2. Preserve Production-only live journal, assets, canonical sources, reconstruction record, post-cutoff supplements and newer unrelated Bullets and Broncos content; distinguish from obsolete items intentionally removed in Migration (e.g. Duskhaven). Reconcile shared Handbook/templates/system and other-campaign edits according to actual baseline and scope; no global redesign.
+3. Preserve approved Migration historical, character, worldbuilding, mechanical, 32-quest and 80-mystery review corrections and review documentation. Combine compatible overlapping changes semantically using later established facts while preserving earlier chronicles, uncertainties, private knowledge and source attribution. Discuss meaningful conflict/ambiguity before implementing: e.g. Xerac iterations/false copy and current locations, Weary separate conditions/stored surge and stat progression, watchers and healing, Gork/planar/Chosen testimony, Grayson build/custody, Qhira/module and alloy uncertainty, separate crystal types and actual user edits.
+4. Deliver proposed integrated Migration overlay and deletion/rename manifest if actually necessary, with validation/owner approval; do not apply live source renames as a side effect or promote Production prematurely.
+5. Canonical legacy transcript renumbering: verify original crosswalk/paired TXT and SRT and all affected references against the integrated source inventory; preserve canonical live Session 91 and supplemental recordings (collision protection), original provenance and exact mappings. Separate checkpoint before Stage 9.
+6. Stage 9 audit integrated vault and obtain owner live Obsidian verification. Stage 10 promote validated decisions to Production, restore parity and verify committed work, then retire SOD-Migration; no destruction/remove/tag/merge claimed by this documentation.
+7. Post-graduation historical clarification review: compare final integrated questions against any newer answers and prior outreach, prepare useful recipient-specific factual questions for Mason only. Normal new live-session questions can be handled in Production throughout; no historical counter restart.
+
+The full semantic integration is its own checkpoint, not completed by Stage 8. Source renumbering is later and distinct. Use review-style numbered decisions, explicit import manifest, static/visual verification and owner Git checkpoint at each appropriate gate. No standalone new grand-review stage or arbitrary source rename is authorized by this handoff.

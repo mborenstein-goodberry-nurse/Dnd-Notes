@@ -1,4 +1,9 @@
 # Deferred Evidence Ledger
+ 
+> [!important] Historical archive — workflow retired
+> **Owner-approved December 20, 2026 (Grand Campaign Review Stage 8, Pass 3).** The Sands of Desolation historical Deferred Evidence / Await Evidence workflow is retired. All original counters, questions, source references, answers and decisions remain below as historical records, not an active recurring review queue. Historical directives in the preserved text, including batch lookahead, 0/2–2/2 review and arc extensions, are superseded for normal Sands of Desolation live-session maintenance.
+>
+> Final Stage 8 disposition: **37/37 inherited tracking IDs reviewed; 44 cumulative retrospective answers**. See [[Supplemental and Deferred Evidence Disposition Register]] and [[Stage 8 - Pass 3 Review]]. Use Session Questions, Campaign Mysteries and Low Priority per Chapter 15 for new live sessions. Historical outreach is held for reassessment after integration and graduation; new live questions follow the ordinary session process. Stage 8 formal acceptance/local import remains pending the Pass 3 Live Review.
 
 Collect sanitized source dialogue now; integrate only when the historical knowledge boundary permits. Review at each batch start; count relevant evidence opportunities, not simply consecutive batches. See the Batch 19 revised review standard below.
 
@@ -653,3 +658,16 @@ Elixir outcome remains unknown (DAL-04). No increment for earlier Frell spelling
 ### Remaining workflow
 
 Use approved provisional clarification queue after integration/graduation only, checking already received answers and prior sent/intended status before owner elects outreach. Preserve unresolved campaign mysteries and low-priority gaps in their appropriate records; retain concealed outcomes. Formal historical two-batch Await Evidence retirement and closeout reserved for Pass 3. Pass 2 owner Live Review/local checkpoint pending; no branch operations performed.
+
+
+## Grand Campaign Review — Stage 8, Pass 3: Historical Deferred Evidence retirement (December 20, 2026)
+
+Owner accepted all six Pass 2 Live Review checks and expressly confirmed import/local Git commit; then approved all seven Pass 3 substantive closeout decisions.
+
+**Final substantive disposition:** 37/37 inherited IDs D001–D037 reviewed (each can contain multiple topics), **44 cumulative distinct retrospective answers** (41 previous + three Dalton resolutions approved Pass 2), no new count in Pass 3. All 90/90 historical main sessions and 27/27 planned reconstruction batches reviewed; gaps S39/S41 and other evidence limitations remain documented, not erased. Canonical S90/legacy S94 cutoff, S49.5 exclusion and private/OOC knowledge limits preserved. Retiring the workflow is not equivalent to resolving all in-world mysteries or closing quests.
+
+Historic evidence counters, approved extensions, review windows and original dispositions permanently retained as archive, **not active**; no further 0/2 or 2/2 scheduling, mandatory rechecks, escalation or historical next-recording lookahead for normal Sands of Desolation live play. New evidence can still be recorded with appropriate dates, uncertainty, attribution and knowledge boundaries. Existing general historical reconstruction procedures remain valid for other historical projects and unchanged in the Handbook.
+
+The [[Supplemental and Deferred Evidence Disposition Register]] is the final Stage 8 crosswalk and answer/outreach/retained-uncertainty register; the provisional historical clarification queue is not a live deadline. After integration and graduation, compare outstanding factual candidates with the integrated data, previously sent/intended status and already received answers, seek owner approval before outreach; no hidden-story questions or unrevealed surge lookup. Genuine mysteries remain in their own records; low priority history remains retrievable. Current-session documentation/mechanics questions can be asked normally through Chapter 15 with owner discretion.
+
+No primary campaign/world note, historical source, status or Production file changed by this closeout. Stage 8 substantive content owner-approved, Pass 3 final Live Review/import/local Git gate pending. Next separate Live Session Integration and canonical transcript renumbering before Stage 9; final branch parity/promotion and retirement only on verified Stage 10 graduation. [[Stage 8 - Pass 3 Review]], [[Live Session Integration - Roadmap Addendum]], [[Master Review Register]].

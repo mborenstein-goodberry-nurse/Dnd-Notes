@@ -4,7 +4,7 @@
 > Historical player/DM evidence and private character information. Keep in excluded Reconstruction; not a player-facing question packet.
 
 **Intake:** December 20, 2026 — Stage 8 Pass 1; owner approved scope, later approved all six Live Review checks and confirmed import/commit.  
-**Current checkpoint:** Stage 8 Pass 2 — all eleven substantive decisions approved; 37/37 inherited tracking IDs dispositioned, 44 cumulative retrospective answers; Pass 2 Live Review/local Git checkpoint pending. Pass 3 final workflow retirement remains pending.
+**Current checkpoint:** Stage 8 Pass 3 — all seven closeout decisions owner-approved; Pass 2 final Live Review/import/commit owner-confirmed. 37/37 inherited IDs dispositioned, 44 cumulative retrospective answers; historical Deferred Evidence workflow retired for Sands of Desolation, permanent archive retained. Stage 8 final Live Review/local Git checkpoint pending.
 **Historical review:** canonical S90 (legacy S94), December 11, 2026; S49.5 excluded.
 **Lookahead:** Production S91, December 18, 2026, plus post-cutoff historical supplemental evidence. Do not promote post-cutoff gameplay to S90.
 **Historical Pass 1 accounting:** 41 previously recorded retrospective answers (36 Stage 1 + five Stage 2); no new retrospective answer count claimed here. D001–D037 are inherited tracking IDs, not counts of individual questions or unresolved mysteries. A row can include answered, partial and unrelated subquestions. The original [[Deferred Evidence Ledger]] and [[Master Review Register]] remain authoritative for their historical dispositions.
@@ -19,7 +19,7 @@
 | Campaign Mystery | Natural in-play discovery; retain existing associated notes and private boundaries; no hidden-story outreach. |
 | Low Priority | Preserve historical limits, incidental ambiguity or missing sources without automatic outreach. |
 
-These are review/outreach dispositions, not new frontmatter values or replacements for approved Mystery and Quest statuses. Use these per separable question in Pass 2; one inherited ID can have multiple final dispositions. Historical Await Evidence clocks stay frozen (not restarted); formal workflow retirement is finalized at Pass 3. Existing resolved rows retain prior counts and evidence. A question known answered in Production but unmerged is suppressed from outreach and queued for integration, not inserted into historical S90 gameplay.
+These are review/outreach dispositions, not new frontmatter values or replacements for approved Mystery and Quest statuses. At Pass 2 they were used per separable question; one inherited ID can have multiple final dispositions. Historical Await Evidence clocks were frozen through review; the historical workflow retirement is approved in Pass 3 below. Existing resolved rows retain prior counts and evidence. A question known answered in Production but unmerged is suppressed from outreach and queued for integration, not inserted into historical S90 gameplay.
 
 ## Inherited coverage queue — historical Pass 1 checkpoint
 
@@ -235,8 +235,46 @@ P01/P02 supplemental updates and P03 S91 evidence are external at this cutoff; u
 | P03 S91 supplemental planar and Emily's written clarifications | Gork still confined in soul stone; Krieg returned to Abyss; Warrick’s spell made spires possible, focal-point and Chosen succession context disclosed. | Rescue/release, guardian and exact ritual remain unresolved, private/OOC evidence not shared character knowledge; distinguish Hostility service/Chosen status. |
 | P03 S91 mechanical evidence | Weary newly grows gills, later Wisdom increase, stored Neutral 13 (unrevealed); earlier reptilian appearance distinct. Previously removed two high-level Undercommon texts identified as scrolls. | No unsupported gill duration/mechanical benefit, decode of hidden surge, or merging current and historical conditions; integration only. |
 
-### Current Stage 8 gate
+### Historical Pass 2 checkpoint
 
 All D001–D037 received approved crosswalk dispositions, and all eleven Pass 2 content decisions accepted. Retrospective register 44, not a denominator of mysteries or measure of resolution rate. Provisional outreach held for post-graduation verification and owner choice. Historical clocks remain frozen and original ledger intact until Pass 3 retirement, then Live Session Integration and canonical transcript renumbering before Stage 9. No new quest, mystery, entity or source record; no status changes; no actual messages sent. Pass 2 local Live Review/commit pending.
 
 See [[Stage 8 - Pass 2 Review]], [[Stage 8 - Pass 2 Import Manifest]], [[Master Review Register]], [[Deferred Evidence Ledger]] and [[Review Standards and Scope]].
+
+
+## Pass 3 — Final Stage 8 record and permanent disposition reference
+
+**December 20, 2026:** Owner approved all six Pass 2 Live Review checks and explicitly confirmed local import/commit, then approved all seven Pass 3 closeout decisions. All substantive Stage 8 approvals now recorded; final owner Live Review/import/Git checkpoint pending.
+
+| Final accounting | Verified / approved disposition |
+| --- | --- |
+| Historical main-session review | 90/90 checkpoints; Session 0 and fractional journals excluded from main count; known missing S39/S41 narratives remain gaps. Historical review cutoff S90 (legacy S94), S49.5 excluded from substantive review. |
+| Historical reconstruction batches | 27/27 planned batches completed before Grand Review; original historical milestones retained. |
+| Inherited evidence IDs | 37/37 D001–D037 exactly once in the Pass 2 crosswalk. Subtopics can have different dispositions; no individual-question denominator inferred. |
+| Retrospective answers | 44 cumulative (41 earlier + DAL-01, DAL-02, DAL-03 approved in Pass 2). No Pass 3 increment. |
+| Historical evidence clocks | Retired for Sands of Desolation; original values, questions, extensions, notes and sources in permanent archive. |
+| Genuine mysteries / low-priority gaps | Remain qualified and retrievable. No automatic closure, new Mystery or Quest or forced answer. |
+| Clarification candidates | Provisional post-graduation historical queue retained above; no outreach now, no repeating already answered or pending questions without checking status. |
+
+> [!important] Permanent archive; no recurring counter review
+> The approved D001–D037 crosswalk, retrospective accounting, evidence citations, Production lookahead and provisional outreach list are the final Stage 8 substantive dispositions. This register is a restricted reference, not an active two-batch recurring queue. Earlier intake and checkpoint text above documents past states. The original [[Deferred Evidence Ledger]] is permanently retained, marked retired at its top. New historical evidence may clarify an archived issue with a dated attributed update to the appropriate record; it does not restart the historical Await Evidence process.
+
+### Live workflow handoff
+
+Use the ordinary three supplemental categories per [[z_Documentation/15 - From Recording to Chronicle - Ongoing Session Processing|Chapter 15]]:
+
+- Session Questions: material recordkeeping or already-revealed mechanical questions, ask as appropriate during the normal session review after checking the available evidence.
+- Campaign Mysteries: track for discovery through play, no forced disclosure or mandatory escalation.
+- Low Priority: surface for Mason’s discretion, retain genuine uncertainty, accept inability to answer.
+
+These are workflow classifications, distinct from this Stage 8 review/outreach Answered / Partially Answered / Clarification Needed / Campaign Mystery / Low Priority dispositions and from any existing Quest/Mystery metadata. Do not add or rename a schema. General historical reconstruction rules in Chapter 16 and AI collaboration guidance in Chapter 17 remain applicable to other historical projects; no shared Handbook changes.
+
+### Post-graduation review of historical clarification candidates
+
+Review the fully integrated and graduated Production vault, cross-check all newer sources and prior sent/intended/received responses, suppress known answers and duplicates (including Dalton and S91/P01/P02/P03 advances), focus on currently useful factual/mechanical questions and remaining meaningful documentation gaps, separate questions for each intended recipient, and present spoiler-safe drafts for Mason's decision. No external message sent. Do not equate delayed historical outreach with delaying relevant new live-session Session Questions.
+
+### Integration handoff
+
+The owner-approved P01/P02/P03 and DAL-01–04 evidence is queued, not merged into S90. See [[Live Session Integration - Roadmap Addendum]] for exact checkpoint/input procedure and branch protection; governance retained and no claim of common Git hash or parity from archives. Canonical legacy transcript renumbering only after the integrated source inventory is verified, before Stage 9 technical audit; Stage 10 promotion, parity and retirement thereafter.
+
+See [[Stage 8 - Pass 3 Review]], [[Stage 8 - Pass 3 Import Manifest]], [[Review Standards and Scope]] and [[Master Review Register]].

@@ -127,3 +127,8 @@ Final export reviewed through Session 90 (December 11). **90/90 main sessions (1
 | Batch | Sessions | Review state | Evidence and handoff |
 |---|---|---|---|
 | 27 | 89–90 | Player reviewed; actual final export verified; static closeout overlay prepared | [[Reconstruction/Sands of Desolation/Batch Records/Batch 27 - Reconstruction Record#Final audit and closeout|Batch 27 closeout]] |
+
+
+## Historical Deferred Evidence retirement — Grand Campaign Review Stage 8 (December 20, 2026)
+
+Stage 8 Pass 3 substantive closeout owner-approved, final owner Live Review/local import/Git pending. 90/90 historical main checkpoints (with documented source gaps) and 27/27 reconstruction batches remain completed as previously recorded. Final Stage 8 accounting: 37/37 inherited tracking IDs dispositioned, 44 cumulative retrospective answers. The historical Deferred Evidence category/counters are retired for this campaign's normal live-session work, not erased. Earlier historical batch status and counters remain historical records. See [[Deferred Evidence Ledger]], [[Supplemental and Deferred Evidence Disposition Register]], [[Stage 8 - Pass 3 Review]] and [[Live Session Integration - Roadmap Addendum]]. Post-cutoff live integration and graduation remain separately scheduled. No source, journal, aggregate reconstruction denominator or primary record changed.
