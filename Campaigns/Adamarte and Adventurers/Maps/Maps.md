@@ -4,7 +4,7 @@ campaign: Adamarte and Adventurers
 world: Lily's World
 ---
 ```dataview
-TABLE from "Campaigns/Adamarte and Adventurers/World Almanac/Maps"
+TABLE from "Campaigns/Adamarte and Adventurers/Maps"
 where file.name != "Maps"
 sort file.name ASC
 ```

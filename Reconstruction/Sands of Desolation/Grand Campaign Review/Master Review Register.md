@@ -516,3 +516,7 @@ Pass 1 owner confirmed green application, Live Review and local Git commit. All 
 ## Stage 9 Pass 3 — maps, images and visual integrity (owner approved December 21, 2026)
 
 Pass 2 spot checks and Git commit owner-confirmed. All ten Pass 3 decisions approved. Prepared ten context-verified image link repairs, two missing sample embed removals, 17 legacy banner path repairs, Khoros heading disambiguation, Adamarte map artwork connection, future map configuration/creation safeguards and Handbook synchronization. No files removed, asset bytes/IDs/legacy map geometry preserved; no campaign fact or source changes. [[Technical Vault Audit Register]], [[Stage 9 - Pass 3 Review]]. Live Review and Git checkpoint pending; no promotion.
+
+## Stage 9 Pass 4 — final technical verification (owner approved December 21, 2026)
+
+Pass 3 application, Live Review and Git commit confirmed. Fresh actual Migration export matches expected post-Pass 3 visible path set, with no substantive content discrepancies. All eight Pass 4 proposals approved: accept actual null serialization, final static inventory/link/query/Meta Bind/script QA, seven legacy non-SOD query corrections, preserve genuine archive exceptions, controlled runtime tests and review closeout. Local application, runtime checks, manual Git checkpoint and Stage 9 closeout still required. [[Technical Vault Audit Register]], [[Stage 9 - Pass 4 Review]]. No Production promotion or branch retirement.

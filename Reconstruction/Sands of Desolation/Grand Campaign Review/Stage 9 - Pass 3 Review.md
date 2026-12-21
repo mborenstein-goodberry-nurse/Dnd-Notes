@@ -58,3 +58,7 @@ Verification: 27 mock cases passed (12 actual map inputs with nine modern settin
 Static source, decoded image structure and mock plugin tests cannot establish actual runtime rendering or existing Leaflet plugin-managed markers. The intake excludes .obsidian. Preserve local configuration; carry outstanding controlled runtime tests to Pass 4. No asset bytes, source evidence, primary story content, Production or plugin configuration are changed.
 
 See [[Technical Vault Audit Register]], [[Stage 9 - Pass 2 Review]], [[Master Review Register]].
+
+## Owner checkpoint — December 21, 2026
+
+Owner provided green preflight and application (34 modified, one new, zero deletions, 15 protected records and 214 original assets unchanged), approved live spot checks and confirmed Git commit. Fresh final Migration export reconciled to the entire expected post-Pass 3 visible tree. See [[Stage 9 - Pass 4 Review]].

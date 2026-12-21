@@ -146,7 +146,7 @@ action QuickAdd: Macro - New God
 ## Journals
 ```dataview
 TABLE summary as "Summary" from "Campaigns/The Privy Privateers/Session Journal"
-where contains(type,"session")
+where lower(type) = "session journal"
 sort sessionNum ASC
 ```
 

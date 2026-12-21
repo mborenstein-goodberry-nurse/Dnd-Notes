@@ -8,7 +8,7 @@ tags: []
 ---
 # Grand Campaign Review — Progress Report
 
-**Checkpoint:** December 21, 2026 · Passes 0–2 committed; Stage 9 Pass 3 approved, application pending  
+**Checkpoint:** December 21, 2026 · Passes 0–3 committed; Stage 9 Pass 4 approved, runtime verification pending  
 **Historical review cutoff:** Session 90 (legacy Session 94), December 11, 2026  
 **Live campaign checkpoint:** Session 91 — *Lich, Please*, December 18, 2026
 
@@ -29,7 +29,7 @@ tags: []
 | 6 | Grand Quest Review | Complete |
 | 7 | Grand Mystery Review | Complete |
 | 8 | Supplemental & Deferred Evidence | Complete |
-| 9 | Technical Vault Audit | Passes 0–2 accepted; Pass 3 approved/prepared |
+| 9 | Technical Vault Audit | Passes 0–3 accepted; Pass 4 static verification passed, local runtime pending |
 | 10 | Final Consolidation & Graduation | Upcoming |
 
 Stage 4's final Live Review was approved, including the removal of the empty Duskhaven note. Its absence is confirmed in the Stage 5 baseline snapshot.
@@ -262,3 +262,7 @@ Pass 1 local Live Review and Git commit confirmed. Pass 2 all ten decisions owne
 ## Stage 9 — Pass 3 checkpoint
 
 Pass 2 Live Review and Git commit owner-confirmed. Pass 3 all ten decisions approved: image integrity and asset preservation, ten context-verified image paths, one unresolved legacy image, two sample embeds removed, 17 banner path corrections, Khoros disambiguation, Adamarte world map image, map generation/settings safeguards, preserved SOD portraits and dashboard markup, Handbook and register updates. [[Technical Vault Audit Register]] · [[Stage 9 - Pass 3 Review]]. Local application, Live Review and commit pending. Pass 4 runtime verification and closeout follows. Stage count remains 8/10; no Production promotion.
+
+## Stage 9 — Pass 4 verification checkpoint
+
+Pass 3 owner-approved Live Review and Git commit confirmed. Actual final Migration export (2,891 visible files) reconciles exactly by path and semantic content to expected state; 2,360 byte-exact, 530 line-ending only, one equivalent YAML blank/null formatting difference accepted. All eight decisions approved. Static query/metadata/link/assets/source checks passed; seven narrow other-campaign query fixes prepared. [[Technical Vault Audit Register]] · [[Stage 9 - Pass 4 Review]]. Local preflight, application, controlled plugin tests, Git checkpoint and formal Stage 9 closeout pending. Stage count remains 8/10; no Production promotion.

@@ -3,7 +3,7 @@
 > [!important] Restricted review workspace
 > Technical findings may reference private campaign records. Preserve historical evidence and knowledge boundaries; no player-facing export.
 
-**Checkpoint:** December 21, 2026. Passes 0–2 owner-verified and committed; Pass 3 owner-approved, package prepared; application, Live Review and Git checkpoint pending. Stage count remains 8/10.
+**Checkpoint:** December 21, 2026. Passes 0–3 owner-verified and committed; Pass 4 eight decisions approved; final export reconciled; query patch prepared. Local application, controlled runtime tests, Git checkpoint and Stage 9 closeout pending. Stage count remains 8/10.
 
 ## Coverage and boundaries
 
@@ -93,8 +93,8 @@ Archived batch records and retired Deferred Evidence Ledger preserve historical 
 | Pass | Finding | Status |
 | --- | --- | --- |
 | 2 | Metadata types, templates, schema and Handbook consistency | Owner-approved and committed; runtime generation tests in Pass 4 |
-| 3 | 10 verified image path repairs, one unresolved legacy image, two missing sample embeds, Khoros heading, maps and banners; S56 separators already correct | Owner-approved/prepared |
-| 4 | Dataview, Meta Bind, live dashboard and viewer behavior; excluded Reconstruction query scope; BNB zero-byte source retained as supplied | Queued |
+| 3 | 10 verified image path repairs, one unresolved legacy image, two missing sample embeds, Khoros heading, maps and banners; S56 separators already correct | Owner-verified, committed |
+| 4 | Dataview, Meta Bind, live dashboard and viewer behavior; excluded Reconstruction query scope; four zero-byte original sources retained | Static QA passed; seven legacy queries prepared; runtime and closeout pending |
 
 ## Simulated post-patch verification
 
@@ -123,3 +123,18 @@ All Live Review spot checks approved and Git commit owner-confirmed December 21.
 Owner approved all ten proposals December 21. 187 images in the intake (145 PNG/JPEG/WebP structurally readable with Pillow; 42 archived HEIC containers have valid HEIC signatures, not fully decoded); 214 static image/PDF/font assets protected byte-exact. Two byte-identical artwork pairs retained, no image moves, conversions, replacements or deletions. Ten journal image embeds qualified by visual and text evidence; one ambiguous BNB Session 89 schematic attachment remains deliberately unresolved (root image.png is food-foraging rules; BNB image.png is Glass Oil). Two absent demonstration image embeds in Hollow Mountain Session 1 removed, all other journal content retained. Seventeen legacy banner paths corrected to System. Khoros Place heading qualified without merging its Map note. Adamarte map image now points to the existing world artwork (2048×1536, matching the 256×192 coordinate extent); original ID, bounds, scale and zoom retained. All remaining map notes and genuine imagery unchanged.
 
 Nine modern map dimensions match their images; Astodan map geometry preserved, all populated SOD portraits/image paths resolve. Existing S56 and 97 standardized journal dashboards already have proper nested callout separators. Map template initializes mapImage, full self-path assigned discovery and pixels option; new Places refer to the actual Map path. Apply Map Settings requires explicit configuration and guards legacy maps against fallback geometry. No existing marker placement, map modes or plugin settings modified; actual Leaflet, QuickAdd, Templater, Dataview and Meta Bind runtime behavior requires local verification. [[Stage 9 - Pass 3 Review]].
+
+## Pass 3 owner checkpoint
+
+Green Windows application, protected hashes, Live Review spot checks and Git commit owner-confirmed December 21.
+
+## Pass 4 — verified final Migration export and static QA
+
+All eight decisions owner-approved December 21. Actual owner upload (Grand_Review_Stage_9_Final_Migration.zip) contains 2,891 visible files / 2,402 Markdown files; exact path-set match against the expected Pass 3 reconstruction (0 extra, 0 missing). 2,360 byte-identical, 530 LF/CRLF-only differences, one semantically equivalent change: Necropolis Elemental Crystal Fragment subtype and rarity serialized as blank YAML rather than explicit null. Accept actual export as authoritative; no reformatting. All 12 relocated historical transcript files, all four live S91 transcript files and all 214 assets byte-exact. Export excludes .obsidian and .git.
+
+- 33,933 static ordinary link occurrences, no SOD/Astodan path candidates, no new candidate signatures relative to Pass 3. No duplicate session or quest numbers. 98 SOD journal notes, 116 NPCs, 31 PC records, 70 Places, 19 Organizations, 56 items, 32 quests (16 active/16 completed), 80 mysteries (33 unresolved, 30 partially answered, 17 resolved), six intentional raw template YAML exceptions.
+- Simulated 2,397 active DataviewJS blocks (71 unique scripts) under raw and link-like metadata representations, 4,794 executions with no errors in the mock; 37 active DQL blocks reviewed. All scoped queries use Campaigns or Worlds paths, none directly scan Reconstruction. 1,369 SOD Meta Bind inputs audited; all populated inline selector values match the allowed options. All 25 vault scripts pass Node syntax checks. Live rendering, actual plugin settings/command registration and note creation require owner tests.
+- Main quest Recover or Destroy the Orb; 15 other active and 16 completed quests; Mystery Viewer 80 and dashboard 10 open/partial; Journal Viewer 98 and dashboard 10, latest S91; People Viewer 116, dashboard 10; 70 places, 19 organizations and one Astodan map; Shadowfell roster 7 including Missing shared-body record, Material Plane roster 7; full Party Viewer 29 records.
+- Seven legacy non-SOD Dataview query changes approved: five outdated source folders (Adamarte Maps/Places; Hollow Mountain Da Party/Maps; Privy Privateers Maps), and exact case-normalized Session Journal type filters on Hollow Mountain and Privy Privateers dashboards. Only these query lines changed; no new records or lore.
+- Residual archive, example and other-campaign exceptions retained, including unverified BNB schematic image and four original zero-byte source files. Preserve raw evidence, do not fabricate or replace missing source material.
+- Local package verifies every exported baseline path before applying and exact untouched bytes after applying. No file deletions, no plugin configuration or Production changes. See [[Stage 9 - Pass 4 Review]] for the full local test procedure. Owner approval of actual runtime tests and Git checkpoint are required before formal closeout.

@@ -1,0 +1,50 @@
+# Stage 9 — Pass 4: Final Technical Verification
+
+**December 21, 2026.** All eight owner decisions approved. Static verification passed on the actual final Migration export. Seven targeted query repairs prepared. Local application, runtime test results, manual checkpoint and closeout remain pending.
+
+## Verified export
+
+2,891 visible paths, 2,402 Markdown files. Exact expected path set: 0 extra, 0 missing; 2,360 equal bytes, 530 LF/CRLF only, one equivalent YAML formatting difference in Necropolis Elemental Crystal Fragment (subtype and rarity null vs blank). Owner approves actual baseline. All 12 renamed transcript files, four real S91 transcript files and 214 assets byte-exact. Preserve original zero-byte sources: BNB 2026-11-27 transcript TXT, Emily's Hints 2025 Q4 TXT, and Recording 21 Batch B TXT/SRT.
+
+33,933 ordinary link occurrences scanned; no SOD/Astodan path-resolution candidates, no new active candidates. No duplicate session/quest numbers. 98 journals; 116 NPCs; 31 PC records; 70 Places; 19 Organizations; 56 items; 32 quests; 80 mysteries. 2,397 active DataviewJS blocks / 71 unique scripts, 4,794 mock executions in two metadata representations without errors; 37 active DQL blocks inspected; 1,369 SOD Meta Bind inputs, all populated inline selector values match; 25 scripts pass syntax. Six raw template YAML parse exceptions are intentional dynamic syntax; prior generated-output tests passed.
+
+## Approved query repairs
+
+| Record | Query repair |
+| --- | --- |
+| Campaigns/Adamarte and Adventurers/Maps/Maps.md | Campaigns/Adamarte and Adventurers/World Almanac/Maps → Campaigns/Adamarte and Adventurers/Maps |
+| Campaigns/Adamarte and Adventurers/Places/Places.md | Campaigns/Adamarte and Adventurers/World Almanac/Places → Campaigns/Adamarte and Adventurers/Places |
+| Campaigns/The Monster Under Hollow Mountain/Da Party/Da Party.md | Campaigns/The Monster Under Hollow Mountain/World Almanac/Da Party → Campaigns/The Monster Under Hollow Mountain/Da Party |
+| Campaigns/The Monster Under Hollow Mountain/Maps/Maps.md | Campaigns/The Monster Under Hollow Mountain/World Almanac/Maps → Campaigns/The Monster Under Hollow Mountain/Maps |
+| Campaigns/The Privy Privateers/Maps/Maps.md | Campaigns/The Privy Privateers/World Almanac/Maps → Campaigns/The Privy Privateers/Maps |
+| Campaigns/The Monster Under Hollow Mountain/The Monster Under Hollow Mountain.md | contains(type,"session") → lower(type) = "session journal" |
+| Campaigns/The Privy Privateers/The Privy Privateers.md | contains(type,"session") → lower(type) = "session journal" |
+
+Only those seven query lines and review documentation are changed. No files removed, no source or content alterations, no plugin configuration changes.
+
+## Runtime verification — use the post-patch vault
+
+### A. Read-only checks on Migration
+
+- Campaign Index: six campaign rows; SOD session count 91 (highest whole canonical number).
+- SOD dashboard: Main Quest Recover or Destroy the Orb; 15 other active quests, 10 open/partial mysteries, 10 latest journals, latest Lich, Please; 7 entries for Shadowfell (including Missing Shared Body) and 7 Material Plane, 10 recent NPCs, 19 organizations, 70 places and Astodan world map.
+- Quest Board: main plus 4 shared/unassigned, 4 Shadowfell and 7 Material Plane active quests; 16 completed. Mystery Viewer: 80; 33 Unresolved, 30 Partially Answered, 17 Resolved. Journal Viewer: 98 including Session 0 and fractional sessions. People Viewer: 116. Party Viewer: 29 roster records, including the one shared-body record.
+- Open S56, S91, a character reference, an item and a map. Confirm rendering, controls and linked records; check Reconstruction excluded from ordinary Obsidian search. No editing real records for tests.
+- Adamarte Maps and Places indexes show two maps and four places; other fixed maps/party folders may legitimately be empty. Hollow Mountain and Privy Privateers journals show 2 and 1 existing journals respectively.
+
+### B. Disposable isolated runtime copy — no Git, Sync or publishing connection
+
+Use a new empty destination outside the real vault, Git workspace or OneDrive. Copy the post-patch Migration folder with its normal local .obsidian configuration, EXCLUDING the .git file or directory; do not share the config/upload it. Ensure sync, Git automation or publishing is disabled/disconnected in this test copy before generating notes. If unable to isolate the copy safely, stop and report the blocker. Open the copy as a separate vault. Confirm active vault path is the test folder before making changes. Do not commit, push, or import test notes.
+
+1. New Session from SOD dashboard with existing SOD calendar: Session 92 file and numeric property, genuine valid fc-date matching current date, empty party; Previous Session points to Lich, Please. Optional fractional test: before creating Session 92, create sacrificial copy-only journal with sessionNum 91.5, then expect 92 and whole-number Previous Session still 91. Verify overview cards.
+2. New Quest from SOD dashboard: unique test name, questNum 32, empty party, valid calendar date and editable aliases; change Alias in this test copy and verify property.
+3. New Mystery: title Stage 9 Test Mystery, central question Who said "hello": # clue?; verify literal summary, valid YAML, viewer entry. New Party Member from exact SOD dashboard: character Stage 9 Test PC, player Alex "Ace", valid level; verify player text, null party and Party display. Test Meta Bind toggle on a copy-only item.
+4. Missing-calendar and non-SOD scope: in the disposable copy use Add New Campaign with a unique test campaign/world (the macro may provision a starter calendar). Rename only the test calendar so no calendar matches that campaign. New Quest should omit fc-date and display Not set, with no SOD party property. Normal New Session should report missing calendar, not generate a valid dated journal. A partial note may remain in copy; do not import it. For Session 0 without calendar, rename the test campaign's existing Session 0 out of the way, create a new blank note in its Session Journal folder, insert Session 0 Journal template through Templater; verify Session 0 and Quest both omit fc-date and retain Not set, with no party field. New PC in test campaign should not have party.
+5. New Map from SOD dashboard: Stage 9 Test Map, selected template image z_Assets/System/Template Map.jpg, actual self-path in linksTo, pixels option. Using the Map active, invoke QuickAdd New Place (Stage 9 Test Place); verify map property exact path. Return to test map and Apply Map Settings in assigned, manual, all modes; inspect source for one active discovery method or neither, ID and existing manual markers unchanged. Try incomplete legacy map (only in copy): run Apply Map Settings on Astrodan map and confirm failure without changes. Do not edit real maps.
+6. Confirm test notes only exist in disposable copy. Close it, keep or delete separately as desired; return to Migration. Git changes should contain only verification package edits. Report each result or error. Do not claim a check passed if not run.
+
+## Pending closeout
+
+After actual runtime approval and local Git checkpoint, record Stage 9 completion (9/10 stages accepted) in review documentation. Stage 10 remains a separate verified Production promotion and Migration retirement workflow.
+
+See [[Technical Vault Audit Register]], [[Master Review Register]], [[Review Standards and Scope]], [[Stage 9 - Pass 3 Review]].
