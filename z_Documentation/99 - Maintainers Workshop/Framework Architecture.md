@@ -277,7 +277,7 @@ See [[z_Documentation/99 - Maintainers Workshop/Automatic Campaign Calendars - D
 
 The QuickAdd sequence creates the dashboard, generic Character Reference, Setup Quest, three folder viewers and People Viewer, then Session 0. The folder viewers are Quest Board, Session Journal and Mystery Viewer. The final steps open the dashboard and adjust explorer navigation. The macro creates records through distinct steps, not by copying a complete campaign folder.
 
-Session 0 is deliberately tolerant of a missing calendar: it records `gameDate: "Not set"` and omits `fc-date` if no valid date is available. A regular journal is stricter. The Setup Quest prompts the archivist to review the calendar and other initial information.
+Session 0, a regular journal and a Quest tolerate a missing calendar: they record `gameDate: "Not set"` and omit `fc-date` if no valid date is available. A regular journal also warns without aborting generation. The Setup Quest prompts the archivist to review the calendar and other initial information.
 
 ### Change implications
 
@@ -293,8 +293,8 @@ For the user-facing creation sequence see [[z_Documentation/02 - Creating Your F
 ### Regular Session Journal
 
 1. New Session calls `getThisGameFilename.js` to supply the destination campaign folder; the configured template choice creates a placeholder named `New Session`.
-2. Templater's regular journal template resolves the campaign from its path and uses `window.Calendarium.getAPI(campaignName)` to get the date and display text. Missing or invalid dates cause an explicit error.
-3. The template generates `type: Session Journal`, real-world date, campaign/world, numeric session number, `fc-calendar`, `fc-date`, `gameDate`, `fc-category` and summary. It converts the API month from zero-based to one-based for `fc-date`.
+2. Templater's regular journal template resolves the campaign from its path and uses `window.Calendarium.getAPI(campaignName)` to get the date and display text. Missing or invalid dates produce a warning and allow the rest of the journal to generate.
+3. The template generates `type: Session Journal`, real-world date, campaign/world, numeric session number, `fc-calendar`, `fc-date`, `gameDate`, `fc-category` and summary. When a valid date is available it converts the API month from zero-based to one-based for `fc-date`; otherwise it omits `fc-date` and uses `Not set`.
 4. The template obtains a custom inherited banner if appropriate and renames the file to `Session <number>`.
 5. `getLastGameTitleAlias` resolves an existing previous journal using the next number minus one, if found. The footer is generated once.
 6. Markdown callouts provide the journal structure; inline Dataview expressions display properties. The archivist fills the detail cards, scene overview and Log manually.

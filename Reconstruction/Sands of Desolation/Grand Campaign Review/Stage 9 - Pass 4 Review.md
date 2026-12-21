@@ -48,3 +48,11 @@ Use a new empty destination outside the real vault, Git workspace or OneDrive. C
 After actual runtime approval and local Git checkpoint, record Stage 9 completion (9/10 stages accepted) in review documentation. Stage 10 remains a separate verified Production promotion and Migration retirement workflow.
 
 See [[Technical Vault Audit Register]], [[Master Review Register]], [[Review Standards and Scope]], [[Stage 9 - Pass 3 Review]].
+
+## Owner runtime checkpoint and approved correction — December 21, 2026
+
+Owner provided green Pass 4 preflight/application (12 modifications, 1 new note, all 2,879 untouched exported files including 214 assets and original transcripts byte-exact; no deletions), confirmed the manual Git commit, and reported the runtime tests passed except regular Session Journal creation after renaming the test calendar. The ordinary Search exclusion test passed; Quick Switcher intentionally deprioritizes rather than hides excluded notes. Quest and Party Member creation worked.
+
+The missing-calendar guard prevented a fabricated date but aborted Templater, leaving a raw New Session template and invalid properties. Owner approved the revised behavior: generate a valid numbered journal, warn and set `gameDate: "Not set"` with no `fc-date` when a valid in-game date cannot be obtained. This supersedes the prior strict missing-calendar test requirement; keep Session 0 and Quest behavior, SOD-only party property, numbering, previous-session link, layout and valid calendar date capture unchanged. Handbook guidance updated. No campaign records, sources, assets, plugin settings or calendar state changed.
+
+Retest the revised template in the isolated runtime copy with the renamed/missing test calendar, then restore the matching test calendar and create the next journal. Verify warning, valid YAML, no unresolved Templater commands, absent `fc-date` / Not set in the first journal, correct captured date in the second, sequential numbering, previous link and absence of non-SOD party property. Test a dated SOD journal in the copy as an adjacent regression check (party empty, numbering and prior link correct for the copy). Retest and follow-up Git commit remain pending; Stage 9 is not formally closed.

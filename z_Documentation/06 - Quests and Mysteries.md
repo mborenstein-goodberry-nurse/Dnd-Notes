@@ -107,7 +107,7 @@ Mission type is descriptive and does not affect priority, party assignment, comp
 
 The template reads the current date of the Calendarium calendar named for the campaign. When successful, it writes the date into `fc-date` (year, month, day) and its readable form into `gameDate`, with `fc-calendar` identifying the calendar and `fc-category` set to `Quests`. These record the date at creation, not an independently verified date of assignment or completion.
 
-Unlike a standard Session Journal, a Quest can be created without a configured calendar: the template omits `fc-date` and uses `gameDate: "Not set"` if it cannot obtain the date. If you create the note after the session in which the objective was assigned, check whether the recorded date represents what you intend. Set `assigned` to the actual journal, and only correct the in-game date if known. Do not invent a date to fill an empty field. Changing the current calendar later does not rewrite an existing quest's stored date.
+Like a Session Journal, a Quest can be created without a configured calendar: the template omits `fc-date` and uses `gameDate: "Not set"` if it cannot obtain the date. If you create the note after the session in which the objective was assigned, check whether the recorded date represents what you intend. Set `assigned` to the actual journal, and only correct the in-game date if known. Do not invent a date to fill an empty field. Changing the current calendar later does not rewrite an existing quest's stored date.
 
 ### Use the Quest Overview and body
 

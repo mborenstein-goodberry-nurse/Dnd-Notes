@@ -266,3 +266,7 @@ Pass 2 Live Review and Git commit owner-confirmed. Pass 3 all ten decisions appr
 ## Stage 9 — Pass 4 verification checkpoint
 
 Pass 3 owner-approved Live Review and Git commit confirmed. Actual final Migration export (2,891 visible files) reconciles exactly by path and semantic content to expected state; 2,360 byte-exact, 530 line-ending only, one equivalent YAML blank/null formatting difference accepted. All eight decisions approved. Static query/metadata/link/assets/source checks passed; seven narrow other-campaign query fixes prepared. [[Technical Vault Audit Register]] · [[Stage 9 - Pass 4 Review]]. Local preflight, application, controlled plugin tests, Git checkpoint and formal Stage 9 closeout pending. Stage count remains 8/10; no Production promotion.
+
+## Stage 9 — controlled runtime follow-up
+
+Pass 4 green verification and commit confirmed. Owner reports all runtime checks passed except missing-calendar regular Session Journal generation, which left raw template text. Approved follow-up: warn, generate a valid journal with in-game date Not set, omit the unavailable calendar event date; update affected Handbook guidance. Retest and follow-up commit pending. Stage count remains 8/10; no Production promotion or branch retirement.

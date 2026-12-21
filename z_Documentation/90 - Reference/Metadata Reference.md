@@ -156,7 +156,7 @@ gameDate: "January 3, Year 1"
 summary: "The party investigated the midnight ward."
 ```
 
-`fc-date.month` is one-based in the generated YAML; the calendar API's month is incremented by one during creation. It is not a month name. Use the campaign's actual calendar rather than imposing the Gregorian calendar on it. Session 0 and Quest can omit `fc-date` and use `gameDate: "Not set"` if no valid calendar is available. Normal Session Journal creation throws an error in that situation. Generated dates require integer year, zero-based nonnegative API month and day at least 1; year zero and negative years can be valid in a custom calendar. Legacy 0/0/0 mappings are invalid placeholders, not dates. Automatically created calendars provide an editable starting point.
+`fc-date.month` is one-based in the generated YAML; the calendar API's month is incremented by one during creation. It is not a month name. Use the campaign's actual calendar rather than imposing the Gregorian calendar on it. Session 0, normal Session Journals and Quests omit `fc-date` and use `gameDate: "Not set"` if no valid calendar date is available. Normal Session Journal creation warns and continues with valid numbering and other properties. Generated dates require integer year, zero-based nonnegative API month and day at least 1; year zero and negative years can be valid in a custom calendar. Legacy 0/0/0 mappings are invalid placeholders, not dates. Automatically created calendars provide an editable starting point.
 
 ### Numbering, counting and links
 

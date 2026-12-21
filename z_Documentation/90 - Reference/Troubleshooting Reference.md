@@ -126,17 +126,17 @@ A successful creation normally makes the campaign note, Character Reference, Set
 
 Inspect the campaign folder and world folder before retrying. Check whether a same-named campaign or world already existed. Do not overwrite a populated world or existing campaign to recover a missing starter note. If a single viewer or starter file is missing, restore only that file using the correct campaign context and current template. Check that the campaign dashboard and Index recognize the actual campaign note.
 
-### New Session fails because the calendar is missing
+### New Session warns that the calendar date is unavailable
 
-The current Session Journal template explicitly checks the named Calendarium calendar and throws an error when none can be resolved or when there is no valid current date. New campaigns normally receive a basic calendar (January 1, Year 1), but older campaigns, deleted or renamed calendars, or an unavailable plugin can still cause this failure.
+The current Session Journal template warns if its named Calendarium calendar or current date cannot be resolved. It creates a numbered journal with `gameDate: "Not set"` and no `fc-date`, just like the undated Session 0 and Quest behavior. New campaigns normally receive a basic calendar (January 1, Year 1), but using a calendar is optional.
 
-1. Inspect `Campaigns/<Campaign>/Session Journal/` for a partial `New Session` note or other incomplete output. Preserve any manual notes; do not repeatedly create sessions.
-2. Confirm Calendarium is enabled. Open Settings → Calendarium and locate the calendar whose name **exactly matches the campaign name**. Do not confuse the world's name with the campaign's name.
+1. Confirm the journal has valid properties, a number, and the usual overview. If an older template left a partial `New Session` note, preserve any manual writing before recovering it. Do not repeatedly create sessions.
+2. If you use in-game dates, confirm Calendarium is enabled. Open Settings → Calendarium and locate the calendar whose name **exactly matches the campaign name**. Do not confuse the world's name with the campaign's name.
 3. If a matching calendar exists, preserve it and verify its current date. If the intended calendar was renamed, review other notes that reference it before correcting the name. If no matching calendar exists, create one in Calendarium with the exact campaign name.
 4. Set a valid current year, month and day, using the campaign's actual calendar and story date. The starter date is only a placeholder.
-5. Return to the correct Campaign Dashboard. Recover or safely remove the confirmed partial note if necessary, then create the session. Verify its number, real-world date and recorded in-game date before adding play notes.
+5. Verify the generated journal, and update its in-game date only when the actual session date is known. Future journals capture the configured date; do not duplicate an existing journal.
 
-A Session 0 may have `Not set` for the in-game date if no valid date was available. A Quest may also have an unset date; neither necessarily indicates the same failure as a normal Session Journal.
+For campaigns that do not track in-game dates, leaving `Not set` is intentional. Never write placeholder zeroes or assume the starter calendar date is correct.
 
 ### The starter calendar is not generated
 

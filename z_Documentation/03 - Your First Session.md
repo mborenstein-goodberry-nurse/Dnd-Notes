@@ -22,7 +22,7 @@ This is the everyday workflow for preparing a session, recording what happens, a
 4. Check Calendarium's **current in-game date**, especially if there has been a time skip.
 5. Use **New Session** on the campaign dashboard to create the journal for the upcoming session.
 
-The journal template sets the session number, campaign and world, a real-world creation date, and the current in-game date. It creates a note in `Campaigns/<Campaign>/Session Journal/` and renames it `Session <number>`. **Session 0** is the pre-game synopsis; normal sessions begin at **Session 1**.
+The journal template sets the session number, campaign and world, a real-world creation date, and the current in-game date when available. It creates a note in `Campaigns/<Campaign>/Session Journal/` and renames it `Session <number>`. **Session 0** is the pre-game synopsis; normal sessions begin at **Session 1**.
 
 ↑ [[#Chapter 3 — Your First Session|Back to top]]
 
@@ -70,14 +70,13 @@ If a tracker seems outdated despite correct notes and metadata, **reload or reop
 
 ### If New Session reports a missing calendar
 
-A normal journal requires a Calendarium calendar whose name matches the campaign **exactly**. The new-campaign macro normally creates a starter calendar, but older campaigns or incomplete setup may not have one.
+The numbered journal is still created, with `gameDate: "Not set"` and no `fc-date`. No calendar is needed if the campaign does not track in-game dates. If it does:
 
-1. Check the Session Journal folder for a partially created `New Session` note before retrying.
-2. Open **Settings → Calendarium** and check for the campaign-named calendar. Create it if missing.
-3. Set a valid **current** in-game year, month and day.
-4. Return to the campaign dashboard and create a session, after checking that you are not duplicating a partial journal.
+1. Open **Settings → Calendarium** and check for a calendar whose name matches the campaign **exactly**. Create it if missing.
+2. Set a valid **current** in-game year, month and day.
+3. Update the existing journal only with its actual known date; do not create a duplicate. Future journals capture the configured date automatically.
 
-This recovery procedure remains useful even with automatic calendar creation; it also covers older campaigns.
+If an older template previously left a partial `New Session` note, inspect and preserve any manual writing before recovering it.
 
 ↑ [[#Chapter 3 — Your First Session|Back to top]]
 

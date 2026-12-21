@@ -40,7 +40,7 @@ The dashboard's **Controls** panel contains these buttons:
 
 | Button | Creates | Location |
 |---|---|---|
-| **New Session** | A dated Session Journal | `Campaigns/<Campaign>/Session Journal/` |
+| **New Session** | A numbered Session Journal (in-game date when available) | `Campaigns/<Campaign>/Session Journal/` |
 | **New Person** | A non-player character (NPC) | `Worlds/<World>/People/` |
 | **New Place** | A place or location | `Worlds/<World>/Places/` |
 | **New Quest** | A campaign quest | `Campaigns/<Campaign>/Quest Board/` |
@@ -55,14 +55,14 @@ The buttons in individual dashboard sections may repeat the same action, so ther
 
 **Use when:** You are about to record a normal play session.
 
-1. Confirm the campaign's Calendarium calendar exists and its **current in-game date** is correct. Its name must exactly match the campaign's name.
+1. If using in-game dates, confirm the campaign's Calendarium calendar exists and its **current in-game date** is correct. Its name must exactly match the campaign's name.
 2. Open the campaign dashboard and select **New Session**.
 3. The macro creates a Session Journal and the template numbers it using the next whole number above the highest valid existing `sessionNum`.
 4. The new journal opens for editing. Use the full-width **Session Overview** (including Party, Locations, People & Encounters, Gains and Conditions), collapsed Detailed scene overview, **Log**, and **Questions & Mysteries** as play proceeds.
 
 **Expected result:** A note named `Session <number>.md` under that campaign's `Session Journal` folder. `Session 0` is the pre-campaign synopsis, created separately when the campaign is first made. New ordinary sessions begin at 1.
 
-**Important:** The in-game date is captured when the note is created; later calendar changes do not automatically rewrite it. If creation fails because the calendar/date is missing, inspect the folder for any partial note before trying again.
+**Important:** The in-game date is captured when the note is created; later calendar changes do not automatically rewrite it. If the calendar or date is unavailable, the new journal warns, displays `Not set` and omits `fc-date`.
 
 **Learn more:** [[z_Documentation/03 - Your First Session|Your First Session]].
 
@@ -228,7 +228,7 @@ If this is a campaign you intend to use, choose real starting information. Other
 | The NPC/Place/Organization/Map doesn't appear in the dashboard | Check its `type`, `world` and association with the current campaign; then reload the dashboard |
 | A Quest doesn't appear as Main Quest | Check that it is Active and its numeric priority/quest number relative to other active quests |
 | The latest session does not appear | Check `type: Session Journal`, `sessionNum` and the correct campaign folder; then reload the dashboard |
-| **New Session cannot be created because its calendar is missing** | Check for a partial `New Session` note. In **Settings → Calendarium**, create a calendar named exactly after the campaign (or correct its name), set its current date, then retry only after checking for duplicates. Newly created campaigns normally receive a starter calendar automatically |
+| **New Session warns that the calendar date is unavailable** | Journal creation continues with `Not set`. If using a calendar, configure the matching calendar in **Settings → Calendarium**. Correct the existing journal only if the date is known; do not create a duplicate |
 | An NPC is not among the ten recent characters | Open Other Characters for the full People Viewer; if absent there too, check world, type/subtype, campaign association and refresh. If the linked viewer is missing in an older campaign, check whether `Campaigns/<Campaign>/People.md` exists; do not recreate the campaign just to restore it |
 | Mysteries seem to have vanished | Open the full Mystery Viewer; the dashboard shows only the first 10 unresolved/partially answered mysteries |
 | Data appears old despite correct note properties | **Reload the affected note first** (reopen it or run **Reload Page**). If still stale, **fully close and reopen Obsidian**. Only then inspect indexing, queries or scripts |
