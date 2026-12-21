@@ -4,7 +4,7 @@ date: 12-10-2026
 campaign: Sands of Desolation
 world: Astodan
 status: 'Partially Answered'
-summary: 'Xerac and the Wastes are aligned; Grayson reports a former service hierarchy involving Skeletor and Xerac. Organized undead operations and laboratories are established, but the cause, timing, destination and relationship of the emptying to convergence remain unknown.'
+summary: 'The expected bulk of the harvested undead army remains absent after the false lich’s defeat. Xerac and the Wastes are aligned; Grayson’s reported hierarchy is a lead. Real Xerac’s whereabouts, deployment, timing, strategy and relation to convergence remain unresolved.'
 people:
 - '[[Diane]]'
 - '[[Weary]]'
@@ -21,7 +21,7 @@ places:
 - '[[Hallowed Bastion]]'
 - '[[The Wastes]]'
 firstSeen: '[[Omnomicon Question Session]]'
-lastSeen: '[[Experimental Gloryholes]]'
+lastSeen: '[[Lich, Please]]'
 aliases: []
 tags: []
 ---
@@ -64,6 +64,14 @@ tags: []
 
 - **[[Krack a Lackin]] (Session 89):** The forge and regenerative infrastructure remain functional; Everyone reports the master is in the dungeon. Phoebe’s deity escapes the aquatic enclosure, flooding the area.
 - **[[Experimental Gloryholes]] (Session 90):** The party finds stored corrupted faith, an active security chamber and numbered experiments. Anyone says the experiments are intended to alter life. These demonstrate ongoing infrastructure and local activity, not the destination or strategic reason for the earlier emptying.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** The party defeats the false lich and immediate opposition, but does not encounter the expected bulk of the harvested undead army. Grayson recognizes the false lich as a magical likeness; the real Xerac is unaccounted for; the purpose and deployment of the army remain unresolved.
+
+> [!warning]- December 15, 2026 — DM discussion (player knowledge)
+> Wiley explicitly draws attention to the contrast between Hallowed Bastion’s widely known accumulation of the kingdom’s dead and the relatively few undead encountered during the expedition. Corpses of victors, losers and beasts have been harvested over the kingdom’s history, yet the expected army is conspicuously absent; he also asks why Xerac has not personally confronted the party and why the wider offensive has not overrun more borders. These questions emphasize the existing mystery, not its solution. Limited local enemies and the prior reports of undead spilling into the Gilded Lands remain established. Everyone’s claim in S89 that the master is in the dungeon is not disproved. No destination, strategic operation, strength, location or reason for non-intervention is confirmed. The clarified discrepancy should guide investigation through play, not be treated as a new session discovery. Alternatives developed during the review are tracked independently in [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Missing Army Theory|The Missing Army Theory]]. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-15 - Production Supplemental Update|December 15 Production supplemental update]].
+
+> [!warning]- December 16, 2026 — expanded player hypotheses (OOC)
+> Mason and Emily discuss possible undead concentrations toward the City of Rust and Astofen, existing regional fighting, and other destinations. A private divine ritual at Astofen provides a possible strategic motive for interference, not proof of any deployment or enemy knowledge of that ritual. The new alternatives and supporting context are recorded in [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Missing Army Theory|The Missing Army Theory]]. The Necropolis’s actual emptying, Xerac’s relative absence, command structure and relation to convergence remain unresolved. Status remains Partially Answered; no change to quest progress or character-accessible evidence. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].
 
 ## Discoveries
 
@@ -211,3 +219,5 @@ if (!hasAssociations) {
 - [[The Necropolis Death Gems]]
 - [[The Watchers and the Four Tombs]]
 - [[The Necropolis Experiments]]
+
+- [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Missing Army Theory|The Missing Army Theory]] — speculative alternatives, not an established deployment.

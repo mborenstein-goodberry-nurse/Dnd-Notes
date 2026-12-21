@@ -68,6 +68,11 @@ Queen Isabel reports that a hellish pit opened in the [[Dwarven Forge]] after th
 
 **S90 checkpoint:** No party visit to investigate the reported pit or fulfillment of this objective is established after its assignment. The reported pit in the Dwarven Forge is distinct from the Luciferian Caldera and the Necropolis Great Pit; no causal identity is established. Retain Important priority and second position in the agreed regional sequence.
 
+> [!warning]- Session 91 supplemental evidence (OOC)
+> The former [[Worlds/Astodan/Places/The Demon Royale|The Demon Royale]] now contains an infernal planar breach; Dwarven Forge is fighting demons and undead on opposing fronts. Potential relevance to the reported Hell Pit, but equivalence, access and objective completion are not confirmed. No party visit in S91.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*
+
 #### Rewards
 
 No external reward established.

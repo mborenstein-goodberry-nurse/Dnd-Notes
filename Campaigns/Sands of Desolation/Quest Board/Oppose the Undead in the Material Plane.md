@@ -11,7 +11,7 @@ gameDate: Not set
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
-summary: 'Oppose the spreading undead; the party has reached the Necropolis laboratories and defeated local threats, but the wider outbreak persists.'
+summary: 'Oppose the spreading undead; the Necropolis expedition defeats a false lich and local opposition in S91, but the wider outbreak and missing army remain unresolved.'
 tags: []
 questGiver: '[[Narci]]'
 assigned: '[[The Gay Clicker]]'
@@ -90,6 +90,8 @@ Narci assigns the Material Plane group to oppose the undead in the Gilded Lands 
 - **[[Krack a Lackin]] (Session 89)–[[Experimental Gloryholes]] (Session 90):** The expedition investigates the infusion forge and Level 4 laboratory, identifies stored corrupted faith used for rituals, infusion and experimentation, destroys security crystals and defeats a local experiment. These are local developments within [[Defeat the Necropolis]], not confirmation that the wider offensive has ended.
 
 **S90 checkpoint:** [[Unite the Griffin Empire]] is completed; [[Defeat the Necropolis]] is the underway regional objective. [[Defeat the Hell Pit]] and [[Save Astofen]] are the second and third agreed regional objectives, not yet undertaken by the party. Their causal relationship to the wider undead outbreak is not established. Local containment and victories are not proof of defeating the overarching threat.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** False lich and its immediate forces defeated; no evidence the expected army or the broader offensive was stopped. Local success within [[Defeat the Necropolis]], not quest completion.
 
 #### Rewards
 

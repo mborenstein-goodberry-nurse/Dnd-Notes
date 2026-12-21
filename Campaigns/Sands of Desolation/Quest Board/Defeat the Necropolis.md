@@ -12,7 +12,7 @@ pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
 reconstructionOriginalStatus: Active
-summary: 'The party has cleared the Level 3 arena, removed Leshy’s parasite, disabled the Level 4 disinfection chamber and defeated Experiment No. 3; Xerac and the wider threat remain undefeated.'
+summary: 'The party frees Leshy, clears local threats on Levels 3–4 and defeats a false lich. The true Xerac, expected bulk of the army and wider threat remain unresolved.'
 tags: []
 questGiver: '[[Queen Isabel]]'
 assigned: '[[What Goes Up, Must Come Down]]'
@@ -88,7 +88,8 @@ Queen Isabel reports that the dead are spilling from the Necropolis, identified 
 - [x] Remove Leshy’s parasite (26 maximum HP permanently lost; residual necrosis unresolved)
 - [x] Reach Level 4 and disable the disinfection chamber
 - [x] Defeat Experiment No. 3
-- [ ] Investigate the source and extent of the undead threat (in progress; Levels 2–4 infrastructure and experiments identified)
+- [x] Defeat the false lich in the throne room
+- [ ] Investigate the source and extent of the undead threat (in progress; Levels 2–4 infrastructure, experiments and missing army identified)
 - [ ] Defeat or otherwise stop the threat
 
 #### Developments
@@ -111,6 +112,8 @@ Queen Isabel reports that the dead are spilling from the Necropolis, identified 
 - **[[Experimental Gloryholes]] (Session 90):** The party investigates corrupted-faith shrines, destroys the disinfection chamber’s attacking crystals, defeats Experiment No. 3 and reaches a sacred statue associated with an Eidolon. Five experiment rooms remain unopened; no confrontation with Xerac or the guardian occurs.
 
 **S90 checkpoint:** The party has not confronted Xerac or the guardian associated with the sacred statue, and five experiment rooms remain unopened. This is the first agreed regional response within [[Oppose the Undead in the Material Plane]]. The local progress does not demonstrate that the Necropolis threat or wider outbreak has ended. Keep Important priority, distinct from the campaign-wide Time-Critical objective.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Bypasses shrine, opens advanced runic doors, investigates chained experiment, library and throne room, defeats a false lich and studies the elemental crystals. Actual Xerac and expected undead army are unaccounted for. No final victory or neutralization established.
 
 #### Rewards
 

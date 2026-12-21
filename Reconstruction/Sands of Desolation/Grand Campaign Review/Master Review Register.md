@@ -492,3 +492,7 @@ December 20: Stage 8 final Live Review/import/commit owner-confirmed. 8/10 stage
 ## Live Session Integration — Pass 3B
 
 December 20, 2026: Mason approves all 3A spot checks and reports importing to SOD-Migration; commit not yet explicitly confirmed. 32 additional overlapping records reconciled in Pass 3B. Cumulative 48/70 overlap records; 20/36 independent Production changes carried forward. Preserve the historical S90 review baseline and its registers; apply approved later evidence to primary records with source and knowledge boundaries. See [[Live Session Integration - Pass 3B Review]] and [[Live Session Integration - Pass 3B Import Manifest]]. Stage count remains 8/10; 3B Live Review/import/commit pending; 3C next.
+
+## Live Session Integration — Pass 3C
+
+December 20, 2026: Mason accepted 3B and reported all files added to SOD-Migration. Last 22 overlaps reconciled (13 mysteries, 7 quests, 2 journals); 16 independent Production changes transferred exactly, including other campaign files, Tharaxion references, dashboard checker and Handbook/template fixes. 70/70 overlaps and 36/36 independent Production changes represented. Status distributions and 32 quests / 80 mysteries retained; four direct mystery anchors advanced to S91. S90 historical register and original sources preserved. Stage count remains 8/10. [[Live Session Integration - Pass 3C Review]], [[Live Session Integration - Pass 3C Import Manifest]]. Await local Live Review and Pass 4 verification; no claim of local commit, merge or push.

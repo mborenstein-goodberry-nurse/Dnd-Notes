@@ -77,6 +77,8 @@ At Arthur's family farm, [[Diane]] and [[Weary]] tell [[Stan Callahan-Morgan]] a
 
 **S90 checkpoint:** Retain the original name and approved Side Quest priority. Diane’s promise and the reported captivity are not proof of rescue, successful return to Stan, or disclosure of any restricted trio evidence. The party discussed resolving the Necropolis threat first; no rescue expedition or precise location is established.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** In the post-session scene Diane reiterates that Arthur, Damien and Soren are in danger and need rescue, especially given their role in opposing planar convergence. Grayson proposes the Dwarven Forge; no agreed rescue route or further Sending reply.
+
 #### Rewards
 
 No external reward established.

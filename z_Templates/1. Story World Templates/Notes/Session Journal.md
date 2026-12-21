@@ -88,6 +88,7 @@ if (previousSessionLink && previousSessionLink !== "No games found") {
 
 ## Log
 
+
 ## ✧ Questions & Mysteries
 
 <!-- Record unanswered questions raised during play. Link recurring mysteries to dedicated notes; keep theories elsewhere. -->

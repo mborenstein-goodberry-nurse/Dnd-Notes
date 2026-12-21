@@ -2,7 +2,7 @@
 
 **Roadmap addendum — approved by Mason, December 19, 2026.**
 
-**Status:** Stage 8 final owner acceptance confirmed December 20, 2026. Live Session Integration Passes 1–2 approved; Pass 3A approved and imported by Mason; Pass 3B worldbuilding/history/divine overlay prepared for owner Live Review. Production not promoted.
+**Status:** Stage 8 final owner acceptance confirmed December 20, 2026. Live Session Integration Passes 1–2 approved; Pass 3A approved and imported by Mason; Pass 3B approved/imported by Mason; Pass 3C journals/quests/mysteries/independent changes prepared for owner Live Review. Production not promoted.
 
 ## Placement
 
@@ -82,3 +82,5 @@ The full semantic integration is its own checkpoint, not completed by Stage 8. S
 - New approved evidence is integrated now; historical register remains frozen. After graduation, recheck only residual useful factual outreach against current Production; no repeat substantive review. Source renumbering is a separate later checkpoint; Stage 9 and Stage 10 remain upcoming.
 
 **Pass 3B checkpoint:** 32 overlapping worldbuilding, historical and divine records reconciled. Cumulative 48/70 overlaps; remaining 22 and 16 independent Production changes belong in 3C. No local Git operation verified; confirm commits before the next checkpoint. [[Live Session Integration - Pass 3B Review]].
+
+**Pass 3C checkpoint:** 70/70 overlaps reconciled and 36/36 independent Production changes carried forward across staged overlays. 3C awaits owner acceptance; then Pass 4 validation. Unchanged: 8/10 accepted stages, S90 historical scope, canonical transcript renumbering, Stage 9 audit and Stage 10 promotion/retirement. [[Live Session Integration - Pass 3C Review]].

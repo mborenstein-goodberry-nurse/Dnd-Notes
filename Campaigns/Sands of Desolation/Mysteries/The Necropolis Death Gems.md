@@ -46,6 +46,8 @@ tags: []
 
 - **[[Experimental Gloryholes]] (Session 90):** The Level 4 disinfection chamber uses death crystals to attack unauthorized entrants; Grayson’s former permission has been revoked. Hisirdoux crosses using an Undercommon incantation learned for the chamber. Weary destroys a crystal by discharging stored surge energy through Counterspell and the others destroy the remaining crystals. No souls are reported released and no crystal is known collected. Whether these are equivalent to the earlier Death Gems or Phoebe’s gems is unconfirmed. Nearby statues store corrupted faith for rituals and experimentation; a connection to the crystals is not established.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** The four throne-room crystals are found to contain elemental magic; Grayson collects [[Necropolis Elemental Crystal Fragment]] after breaking one. This is a distinct comparison, not a confirmed Death Gem fragment. Connection to earlier control gems, security crystals and Phoebe’s gems remains unverified.
+
 ## Discoveries
 
 ### Sessions Referencing This Mystery
@@ -184,7 +186,7 @@ if (!hasAssociations) {
 
 ## Related Notes
 
-- [[Full Soul Gem]] and [[Free the Souls in Phoebe’s Gems]] — distinct items and an open rescue objective; the Necropolis crystals are only a possible lead. No acquisition, crystal fragment collection or successful procedure is established through S90.
+- [[Full Soul Gem]] and [[Free the Souls in Phoebe’s Gems]] — distinct items and an open rescue objective; the Necropolis crystals are only a possible lead. No Death Gem acquisition, crystal fragment collection or successful procedure is established through S90. The S91 elemental fragment is a distinct comparison; it is not confirmed as a Death Gem or as equivalent to Phoebe’s gems. See [[Necropolis Elemental Crystal Fragment]].
 
 - [[Death Gem]]
 - [[The Emptying Necropolis]]

@@ -39,6 +39,9 @@ tags: []
 > [!warning]- Retrospective identity boundary
 > Emily’s December 14 owner-relayed clarification identifies the deity as Cthulhu, whose name was spoken in character but unrecognized by the party. The canonical God of the Deep profile retains that alias; neither identity nor transfer establishes his permanent form, the host’s eventual fate, transfer mechanism or rebuilding plans. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-14 Supplemental Text Clarifications - Owner Relay|December 14 owner-relayed clarifications]].
 
+> [!warning]- December 16, 2026 — restricted player clarification (OOC)
+> Emily identifies [[Worlds/Astodan/People/God of the Deep|God of the Deep]] as **Cthulhu** and explains that the S89 transfer released only a fraction of his power. Phoebe and Alathrax intend to reach [[Worlds/Astodan/Places/Astofen|Astofen]] to release him properly. This adds context to the manifestation and their private goal; it does not establish precisely what “rebuilding” means, the host’s fate, the remaining function of the amulet, or how the full release would work. The in-character mystery remains Unresolved. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].
+
 ## Discoveries
 
 ### Sessions Referencing This Mystery

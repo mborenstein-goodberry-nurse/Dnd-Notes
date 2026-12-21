@@ -72,6 +72,11 @@ The party wants to restore Gork if possible, as a side quest. His body is being 
 
 **S90 checkpoint:** The recipient and location of the exchanged soul are unknown. The player recalls that a resurrection would not work, but the reason, exact timing and whether that limitation is permanent are unverified. No successful restoration or abandonment is established.
 
+> [!warning]- Session 91 supplemental evidence (OOC)
+> Wiley identifies Gork as still in a soul stone at the former casino ([[Worlds/Astodan/Places/The Demon Royale|The Demon Royale]]), guarded by a lieutenant of Hell. Grayson reportedly could not retrieve it. The physical body and soul are separate; no means of retrieval, recovery or restoration completed.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*
+
 #### Rewards
 
 No external reward established.

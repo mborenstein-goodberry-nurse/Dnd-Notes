@@ -78,6 +78,8 @@ Phoebe tells Zonk she wants to help the souls rather than trade them. [[Zonk]] s
 
 **S90 checkpoint:** The Necropolis Death Gems, undead priest and laboratory death crystals provide leads only. None is established as equivalent to Phoebe’s own gems. The player’s intention to try collecting a death crystal if possible is a prospective follow-up, not evidence of acquisition, a tested method or a completed quest. Keep all required progression unchecked.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** The group examines concentrated elemental energy in the throne-room crystals and Grayson retains a fragment. This is not verified as equivalent to the earlier Death Gems or Phoebe’s soul-containing gems; no safe release method or release of her souls established.
+
 #### Rewards
 
 

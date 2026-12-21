@@ -6,7 +6,7 @@ campaign: Sands of Desolation
 world: Astodan
 fc-calendar: Sands of Desolation
 fc-category: Sessions
-summary: The Shadowfell party escapes a cave through tunnels into an ancient battlefield, defeats an iteration of Xerac, recovers intelligence about the spires and travels north. Damien acquires Avoidance through Reap.
+summary: 'The Shadowfell party escapes through tunnels to an ancient battlefield, resurrects a younger Xerac, defeats his demilich iteration, recovers spire intelligence and travels north. Damien gains Avoidance through Reap.'
 tags: []
 gameDate: Unknown (historical date not verified)
 party: Shadowfell
@@ -38,11 +38,12 @@ party: Shadowfell
 > > > > ### Locations
 > > > > - [[Shadowfell (Astodan)|Shadowfell]]
 > > > > - Camp near [[City of Brass (Shadowfell)|City of Brass]]
+> > >
 > >
 > > > [!grid|col-2]
 > > > > [!todo|green no-title no-icon]
 > > > > ### People & Encounters
-> > > > - [[Xerac]] (demilich iteration)
+> > > > - [[Xerac]] (younger incarnation; demilich iteration)
 > > > > - [[Skeletor]] (mentioned)
 > > > > - [[Worlds/Astodan/Organizations/Cult of Bones|Cult of Bones]] <span class="new-tag">new</span>
 > > > > - [[Shadar-Kai]] (bodies)
@@ -63,6 +64,9 @@ party: Shadowfell
 > > **The cave and battlefield**
 > > - The group escapes unusual grave-dirt terrain and vampiric mist, shelters in a cave and finds tunnels to an ancient battlefield (Emily’s contemporaneous account).
 > > ---
+> > **The resurrected commander**
+> > - At the battlefield encampment, Jonks counters Wynn’s attempt to question a corpse. Wynn resurrects the commander instead; later clarification identifies him as a younger Xerac.
+> > ---
 > > **Intelligence from the skull**
 > > - A demilich discusses spire defenses and Skeletor; the surviving recording begins during the exchange.
 > > ---
@@ -81,14 +85,21 @@ party: Shadowfell
 ## Log
 
 > [!note]- Reconstruction context
-> The original journal states that Mason missed this session, but the recording includes Waffles' actions and a roll addressed to Mason. Mason recalls likely arriving late; his exact arrival time and attendance for the full session are not established. A37 starts mid-conversation and records the end of the session; A38 is predominantly out-of-character conversation, with a brief reference to travel through tunnels. Emily’s contemporaneous July 9 Discord notes recover a portion of the earlier events below; exact sequence and all attendees remain uncertain.
+> The original journal states that Mason missed this session, but the recording includes Waffles' actions and a roll addressed to Mason. Mason recalls likely arriving late; his exact arrival time and attendance for the full session are not established. A37 starts mid-conversation and records the end of the session; A38 is predominantly out-of-character conversation, with a brief reference to travel through tunnels. Emily’s contemporaneous July 9 Discord notes recover a portion of the earlier events below. Wiley’s December 15 clarification corrects and extends the battlefield encounter; exact transition, sequence and all attendees remain uncertain.
 
 ### Grave dirt, the cave and the ancient battlefield
 
-From Emily’s contemporaneous account, the group leaves the burning forest and crater, encountering terrain with gradually formed spikes of grave dirt and a vampiric mist described as eating away at its life. The party shelters in a cave for a long rest but becomes blocked in. They find a way out through tunnels leading to an ancient battlefield. [[Jonks]] grows fur and whiskers, and his arm stump develops into a fox-like limb. [[Wynn]] attempts to resurrect a battlefield leader, but Jonks counters the spell; no successful resurrection is established.
+From Emily’s contemporaneous account, the group leaves the burning forest and crater, encountering terrain with gradually formed spikes of grave dirt and a vampiric mist described as eating away at its life. The party shelters in a cave for a long rest but becomes blocked in. They find a way out through tunnels leading to an ancient battlefield. [[Jonks]] grows fur and whiskers, and his arm stump develops into a fox-like limb. The initial player notes described a countered resurrection attempt; Wiley’s later clarification establishes the corrected sequence below.
 
 > [!note]- Reconstruction source and OOC boundary
-> Emily’s July 9, 2026 Discord notes record these events contemporaneously; the surviving A37 recording starts later, and A38 briefly refers to tunnel travel. The exact cause of the cave blockage and identity of the battlefield leader are not supplied. Emily speculates that this may be Skeletor’s former army and that the area mirrors the Wastes on the Material Plane; these are player hypotheses, not confirmed faction or geography. She reports having designed a banner; this is not proof of its in-world association. The subsequently recorded Cult of Bones banner identification remains controlling.
+> Emily’s July 9, 2026 Discord notes record these events contemporaneously; the surviving A37 recording starts later, and A38 briefly refers to tunnel travel. The exact cause of the cave blockage remains unknown; the earlier account does not identify the battlefield leader, whose identity is clarified separately below. Emily speculates that this may be Skeletor’s former army and that the area mirrors the Wastes on the Material Plane; these are player hypotheses, not confirmed faction or geography. She reports having designed a banner; this is not proof of its in-world association. The subsequently recorded Cult of Bones banner identification remains controlling.
+
+### The resurrected commander
+
+At a ruined battlefield encampment in the [[Shadowfell (Astodan)|Shadowfell]], the party inspects ancient corpses and finds a high-ranking individual bearing a significant insignia in the commander's tent. [[Wynn]] attempts to cast *[[Speak with Dead]]* to learn more, but [[Jonks]] counters the attempt with *[[Counterspell]]*. Wynn instead casts *[[Resurrection]]* on the commander, who returns in a younger version of [[Xerac]]'s body. The exact dialogue and the transition to the floating skull are not preserved.
+
+> [!warning]- Later clarification — source and knowledge boundary
+> Wiley reconstructs this opening on December 15, 2026 (approximately 00:30–02:31 in the recording). His account identifies the countered spell as Speak with Dead followed by successful Resurrection, superseding the incomplete wording in [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/Emily's Hints 2026 Q3|Emily’s July 9 Discord notes]]. The party’s precise recognition and understanding of the duplication mechanism are not established; the later explanation remains restricted to player knowledge in [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-15 - Production Supplemental Update|December 15 Production supplemental update]].
 
 ### Intelligence about the spires
 
@@ -96,7 +107,7 @@ At a camp in the [[Shadowfell (Astodan)|Shadowfell]], near the [[City of Brass (
 
 ### The demilich falls
 
-As the skull moves away, the party attacks. The fighting includes a **natural 20**, an attack using hidden arm blades and a final **78 radiant damage**. The skull is destroyed. The table identifies the [[The Wanderer's Guide to the Multiverse/Bestiary/Demilich|demilich]] as an iteration of [[Xerac]] and discusses the existence of multiple copies. The defeat of this iteration does not establish Xerac's final destruction.
+As the skull moves away, the party attacks. The fighting includes a **natural 20**, an attack using hidden arm blades and a final **78 radiant damage**. The skull is destroyed. The table identifies the [[The Wanderer's Guide to the Multiverse/Bestiary/Demilich|demilich]] as an iteration of [[Xerac]] and discusses the existence of multiple copies. The defeat of this iteration does not establish Xerac’s final destruction. The later explanation of its survival is recorded below as player-only knowledge.
 
 [[Damien Castellanos|Damien]] uses Reap on the fallen demilich and acquires **Avoidance**: when subjected to an effect that allows a saving throw for half damage, he instead takes **no damage on a successful save and half damage on a failed save**. A remark about gaining a phylactery is not established as an actual item award. [[Jonks]] expresses frustration that he was prevented from raising the lich. His two hands remain attached to the same arm.
 
@@ -117,3 +128,6 @@ The session ends with the party approximately **half a day's journey** from the 
 - [[The Necrotic Spires]] — How reliable is the demilich's account of the remaining defenses and Skeletor's involvement?
 - [[The Fox's Rise to Power]] — What is the relationship between Xerac's iterations, Skeletor and the Cult of Bones?
 - [[Campaigns/Sands of Desolation/Mysteries/Xerac's Iterations|Xerac's Iterations]] — How do Xerac’s iterations work, and what does destroying one accomplish?
+
+> [!warning]- December 15, 2026 — player-only clarification
+> Wiley confirms that resurrecting the younger Xerac created a distinct incarnation with an earlier mindset and that its later destruction returned it to its associated phylactery. The original Xerac continued independently; there were two Xeracs as of the clarification. Neither the precise soul mechanism nor the number or location of phylacteries is established. The later recorded remark about Jonks wanting to raise a lich is retained as recorded, not equated with the earlier counterspell. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-15 - Production Supplemental Update|December 15 Production supplemental update]].

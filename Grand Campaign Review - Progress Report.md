@@ -8,7 +8,7 @@ tags: []
 ---
 # Grand Campaign Review — Progress Report
 
-**Checkpoint:** December 20, 2026 · Stage 8 closed; Live Session Integration Passes 1–2 accepted; Pass 3A owner-approved/imported; Pass 3B overlay prepared for Live Review  
+**Checkpoint:** December 20, 2026 · Stage 8 closed; Live Session Integration Passes 1–2 accepted; Pass 3A owner-approved/imported; Pass 3B owner-approved/imported; Pass 3C overlay prepared for Live Review  
 **Historical review cutoff:** Session 90 (legacy Session 94), December 11, 2026  
 **Live campaign checkpoint:** Session 91 — *Lich, Please*, December 18, 2026
 
@@ -132,7 +132,7 @@ Reconcile remaining historical player/DM clarifications, revisit outstanding que
 | 2 | Outstanding questions, retrospective answers and deduplication | All 37 inherited clusters dispositioned; 44 cumulative answers; 11 decisions and final Live Review/Git owner-approved |
 | 3 | Deferred Evidence retirement, final register and closeout | Seven decisions approved; historical workflow retired, archives retained; final Live Review / Git checkpoint confirmed |
 
-Both Stage 8 initial snapshots received. Migration retains S90 cutoff and Stage 7 approval; Production contains S91, two separately approved supplemental lore updates and newer other-campaign material. Review newer evidence to avoid duplicate questions without prematurely merging it. No new outreach; evaluate remaining useful factual questions after integration/graduation with Mason. See [[Supplemental and Deferred Evidence Disposition Register]], [[Stage 8 - Pass 1 Review]], [[Stage 8 - Pass 1 Import Manifest]], [[Stage 8 - Pass 2 Review]] and [[Stage 8 - Pass 2 Import Manifest]]. Pass 2 did not change primary records or Mystery/Quest statuses. Provisional clarification queue retained for post-graduation verification, no outreach. Pass 3 substantive retirement/closeout approved; formal Stage 8 acceptance owner-confirmed. Historical ledger retained in excluded Reconstruction with archive notice; Chapter 15 Session Questions, Campaign Mysteries, Low Priority govern normal live maintenance; general historical procedures unchanged for other campaigns. Post-graduation review of the provisional historical outreach list before any messages. See [[Stage 8 - Pass 3 Review]] and [[Stage 8 - Pass 3 Import Manifest]]. Current checkpoint [[Live Session Integration - Roadmap Addendum|Live Session Integration]]: Passes 1–2 accepted; Pass 3A accepted/imported; Pass 3B awaiting owner import and Live Review. Then canonical transcript renumbering before Stage 9 and Stage 10 graduation.
+Both Stage 8 initial snapshots received. Migration retains S90 cutoff and Stage 7 approval; Production contains S91, two separately approved supplemental lore updates and newer other-campaign material. Review newer evidence to avoid duplicate questions without prematurely merging it. No new outreach; evaluate remaining useful factual questions after integration/graduation with Mason. See [[Supplemental and Deferred Evidence Disposition Register]], [[Stage 8 - Pass 1 Review]], [[Stage 8 - Pass 1 Import Manifest]], [[Stage 8 - Pass 2 Review]] and [[Stage 8 - Pass 2 Import Manifest]]. Pass 2 did not change primary records or Mystery/Quest statuses. Provisional clarification queue retained for post-graduation verification, no outreach. Pass 3 substantive retirement/closeout approved; formal Stage 8 acceptance owner-confirmed. Historical ledger retained in excluded Reconstruction with archive notice; Chapter 15 Session Questions, Campaign Mysteries, Low Priority govern normal live maintenance; general historical procedures unchanged for other campaigns. Post-graduation review of the provisional historical outreach list before any messages. See [[Stage 8 - Pass 3 Review]] and [[Stage 8 - Pass 3 Import Manifest]]. Current checkpoint [[Live Session Integration - Roadmap Addendum|Live Session Integration]]: Passes 1–2 accepted; Pass 3A accepted/imported; Pass 3B accepted/imported; Pass 3C awaiting owner import and Live Review. Then canonical transcript renumbering before Stage 9 and Stage 10 graduation.
 
 ### Additional closeout checkpoints
 
@@ -227,10 +227,16 @@ Suggested Obsidian location: `Reconstruction/Sands of Desolation/Grand Campaign 
 
 ## Live Session Integration checkpoint
 
-Three-way intake complete and Pass 2 all ten decisions owner-approved. Approved live and recovered evidence is integrated now, not deferred to another substantive review after graduation. Pass 3A character/equipment/mechanics overlay accepted/imported; Pass 3B prepared; continue 3C and 4 after owner Live Review. [[Live Session Integration - Pass 2 Review]] · [[Live Session Integration - Pass 3A Review]]. Preserve Production and both local configurations.
+Three-way intake complete and Pass 2 all ten decisions owner-approved. Approved live and recovered evidence is integrated now, not deferred to another substantive review after graduation. Pass 3A character/equipment/mechanics overlay accepted/imported; Pass 3B accepted/imported; Pass 3C prepared; continue Pass 4 after owner Live Review. [[Live Session Integration - Pass 2 Review]] · [[Live Session Integration - Pass 3A Review]]. Preserve Production and both local configurations.
 
 ## Live Session Integration — Pass 3B checkpoint
 
 - Pass 3A spot checks approved and import reported by Mason; local commit not explicitly confirmed.
 - Pass 3B: 32 worldbuilding/history/divine overlaps reconciled; cumulative 48/70 (68.6%). Remaining 22 overlap records and 16/36 independent Production changes in 3C.
 - Stage count unchanged: 8/10 accepted. Stage 9 integrated audit, canonical transcript renaming and Stage 10 promotion/retirement remain separate. See [[Live Session Integration - Pass 3B Review]].
+
+## Live Session Integration — Pass 3C checkpoint
+
+- 3B owner-approved/imported; local commit state remains unverified.
+- 22 remaining overlaps reconciled; cumulative 70/70 (100% prepared); 36/36 independent Production changes carried forward, 16 in 3C byte-exact.
+- 32 Quests and 80 Mysteries retained, statuses unchanged; four direct S91 anchors advanced. 8/10 stages accepted; Pass 4 validation next, then canonical renumbering, Stage 9 and Stage 10. [[Live Session Integration - Pass 3C Review]].

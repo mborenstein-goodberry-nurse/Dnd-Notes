@@ -40,6 +40,9 @@ tags: []
 - **[[What Goes Up, Must Come Down]] (Session 70 — context):** Queen Isabel reports deep turmoil in Astofen, without identifying a cause or confirming the receding seas. [[Save Astofen]] tracks the agreed intervention.
 - The latest meaningful discovery about the waters is S68.5; S70 is relevant quest context, not a further discovery about the phenomenon. The cause and any connection to the spreading Wastes or planar convergence remain unresolved.
 
+> [!warning]- December 16, 2026 — restricted player clarification (OOC)
+> Emily reveals a private objective for Phoebe and Alathrax’s journey to [[Worlds/Astodan/Places/Astofen|Astofen]]: to release their divine patron properly. The possibility that enemy forces intend to prevent this is considered in [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Missing Army Theory|The Missing Army Theory]]. Neither the ritual nor a military deployment has been established as the cause of the retreating sea or the reported turmoil. In-character mystery remains Unresolved. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].
+
 ## Discoveries
 
 ### Sessions Referencing This Mystery

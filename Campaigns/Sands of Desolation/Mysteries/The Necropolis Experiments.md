@@ -4,7 +4,7 @@ date: 12-14-2026
 campaign: Sands of Desolation
 world: Astodan
 status: "Partially Answered"
-summary: "The experiments seek to alter life, with corrupted faith stored for rituals, infusions and experimentation. What are their precise objectives, how does Experiment No. 3 mimic a loved one, and what are the other experiments?"
+summary: 'Experiments seek to alter life; corrupted faith supplies ritual energy, a chained flesh-and-metal test demonstrated possibility, and concentrated elemental magic was found. Precise objectives, Experiment No. 3’s mimicry, individual creators and apparatus relationships remain unresolved.'
 people:
 - '[[Xerac]]'
 - '[[Skeletor]]'
@@ -17,7 +17,7 @@ organizations: []
 places:
 - '[[Hallowed Bastion]]'
 firstSeen: "[[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]]"
-lastSeen: '[[Experimental Gloryholes]]'
+lastSeen: '[[Lich, Please]]'
 aliases: []
 tags: []
 ---
@@ -45,6 +45,8 @@ tags: []
 > Mason suspects Experiment No. 3 prompted Diane’s thought that Arthur could be in a cell; this is not confirmed.
 
 - **Scope:** The reported broad purpose, stored faith’s intended use and observed mimicry answer meaningful portions of the question. The precise objectives, mechanisms and individual cells remain unknown.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** A chained screaming flesh-and-metal creation is described by the watchers as a failed early test which established possibility. The party disables its door mechanism without unchaining it. The Genitorium wails with souls. Throne-room crystals store concentrated elemental magic in ancient necrotic/interplanar-chaos shells; possible applications do not establish their creator or role in every experiment.
 
 ## Discoveries
 

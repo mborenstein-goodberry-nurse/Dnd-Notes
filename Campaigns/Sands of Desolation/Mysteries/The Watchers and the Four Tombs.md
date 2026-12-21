@@ -4,7 +4,7 @@ date: 12-14-2026
 campaign: Sands of Desolation
 world: Astodan
 status: 'Partially Answered'
-summary: 'Anyone reports being made by Xerac from multiple individuals; both resemble modified will-o’-wisps. Their assigned roles, concealed forms, expectation of the party and relationship to the four tombs remain uncertain.'
+summary: 'Anyone and Everyone siphon party healing to sustain the false lich; Anyone reports Xerac created it from multiple individuals. Both resemble modified wisps. The full assignment, concealed forms, expectation of the party, four tombs and fate after extinguishing remain uncertain.'
 people:
 - '[[Anyone]]'
 - '[[Everyone]]'
@@ -16,7 +16,7 @@ organizations: []
 places:
 - '[[Hallowed Bastion]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]]'
-lastSeen: '[[Experimental Gloryholes]]'
+lastSeen: '[[Lich, Please]]'
 aliases: []
 tags: []
 ---
@@ -47,7 +47,9 @@ tags: []
 - **[[Experimental Gloryholes]] (Session 90):** Veldrin touches Everyone and withdraws an injured finger marked with tiny bites. The shimmering concealment fades for Veldrin specifically, revealing a body covered in tiny teeth; the other characters’ view is not established. Anyone describes the experiments as altering life, without giving their individual purposes. The four tombs and the watchers’ exact roles remain unexplained.
 
 > [!note]- OOC — Healing observations (Session 90)
-> Mason confirms that Wiley has been counting the HP Diane heals while Everyone observes. In Session 90 the DM explicitly asks for Diane's healing amount, corrected to **74 HP**. The table connects the question to earlier healing observations; the cumulative total, whether Everyone receives any healing, and the purpose of the tracking are not established.
+> Mason confirms that Wiley has been counting the HP Diane heals while Everyone observes. In Session 90 the DM explicitly asks for Diane's healing amount, corrected to **74 HP**. The table connects the question to earlier healing observations; the cumulative total, whether Everyone receives any healing, and the purpose of the tracking were not established at that checkpoint. S91 later establishes the pair’s transfer of 292 HP to the false lich, not either watcher’s individual HP.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Anyone and Everyone siphon the party’s accumulated healing energy and replenish the false lich, **292 HP** in total. Anyone’s telepathic contact produces myriad screaming voices; the watchers extinguish after the copy’s defeat. The healing role is now established, not the nature of the four tombs or ultimate fate.
 
 ## Discoveries
 

@@ -16,7 +16,7 @@ aliases:
 
 Source: Player's Handbook
 
-*8th-level [[Enchantment]]
+*8th-level [[Enchantment]]*
 
 **Casting Time**: 1 [[Action]]
 **Range**: 150 feet

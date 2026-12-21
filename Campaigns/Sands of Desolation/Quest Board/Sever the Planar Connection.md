@@ -93,6 +93,11 @@ aliases: []
 
 **S90 checkpoint:** The city and potential access routes are identified, not the precise refuge or confirmed entry. [[Destroy the Spires]] is Completed at its established two-beacon minimum. The third stands; two Light Bombs remain. No choice between the potential next courses of action or demonstrable severance of the connection is established. The original return portal is not a substitute for determining whether the planes remain connected.
 
+> [!warning]- Session 91 supplemental evidence (OOC)
+> Wiley describes natural planar focal points at Luciferian Caldera and the Tower of Icarus, a minor infernal merge at the former Demon Royale and a mortal/portal requirement in the ritual enabling the spires. These are context, not evidence the Shadowfell connection is severed, that all breaches work the same way, or that another beacon was destroyed.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*
+
 #### Rewards
 
 

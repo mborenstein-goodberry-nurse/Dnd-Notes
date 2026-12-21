@@ -60,6 +60,13 @@ tags: []
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Daniel's Last Session|Session 83 — comparative context]]:** Grayson reports that the being associated with his release wants chaos and war. The precise relationship of this account to Havoc is not independently established. Retain S82 as the last direct meaningful discovery. [[Restore Weary's Soul]] is a completed objective; Havoc’s whereabouts and the exchange remain separate.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Grayson enters Hostility’s direct service after the copy’s defeat. The party does not see Havoc; his whereabouts remain unknown.
+
+> [!warning]- Session 91 supplemental evidence (OOC)
+> Wiley explains Havoc lent Grayson the casino portal, withdrew aid due to insufficient bloodshed and failure to pursue the incumbent Chosen, and the ruined site became an independent demon breach. Exact continuing obligations and location of Havoc are not established.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*
+
 ## Discoveries
 
 ### Sessions Referencing This Mystery

@@ -83,6 +83,16 @@ Historical event: [[Raising of the Necrotic Spires]].
 - **[[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]] (Session 78):** Paired Light Bombs destroy the northern beacon, leaving a crater and destroying the shared body. The effect on convergence and any soul-linked afflictions is not established. The assigned minimum is met; the actionable objectives remain [[Destroy the Spires]] and [[Sever the Planar Connection]].
 - **Supplemental confirmation (December 13, 2026):** Two of the three identified Shadowfell beacons have been destroyed; the third remains standing. Four Light Bombs were expended, two remain; precise current custodian is not established. [[Destroy the Spires]] is Completed; [[Sever the Planar Connection]] remains Active. This does not establish the number of all spires across the planes, complete planar separation or universal cure.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** No additional beacon is destroyed. Prior two-beacon progress and the surviving third remain unchanged.
+
+> [!warning]- December 16, 2026 — restricted player clarification (OOC)
+> Emily reports that the purpose of the planar merger is to reset the world and that [[Worlds/Astodan/People/Skeletor|Skeletor]] seeks revenge for the destruction associated with the [[Worlds/Astodan/History/Equalizer War|Equalizer War]]: destroy the current world and rebuild it. This is an out-of-character account of the antagonistic objective, not an answer to the identity of the ritual soul, the precise spire mechanism, the Fox’s personal motive or the consequences of destroying two beacons. Mason’s hope that the planes will separate does not establish severance, either here or on the Material Plane; the in-character mystery remains Partially Answered and relevant quests unchanged. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].
+
+> [!warning]- Session 91 supplemental evidence (OOC)
+> Wiley confirms Warrick’s spell gone wrong enabled the spires to be raised; a portal and mortal caster were required, unavailable to the undead actor referred to. Exact nature of ritual, sacrificed soul, deliberate intent, and reversibility unknown. No implications for a resolved planar connection established.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*
+
 ## Discoveries
 
 ### Sessions Referencing This Mystery
@@ -225,7 +235,7 @@ if (!hasAssociations) {
 - [[We find Thornwick's Son|Session 13]] — the party enters the Wastes, experiences unusual magical interference, and is attacked by mechanically augmented undead near a necrotic spire.
 - [[Blueberry Weary|Session 14]] — the party defeats the attackers, retrieves two necrotic bones, and **first sees Nightwalkers**, previously known only through rumor. "Three Nightwalkers per spire" is a **reported count**, not a visual confirmation at every spire. The structures' purpose remains unknown.
 
-**Historical review checkpoint:** S90; the mystery remains Partially Answered. The latest meaningful beacon discovery is S78; the original ritual, uncorrupted soul, exact power and global effect remain unresolved. Later gameplay is reserved for live integration.
+**Historical review checkpoint:** S90; the mystery remains Partially Answered. The latest meaningful beacon discovery is S78; the original ritual, uncorrupted soul, exact power and global effect remain unresolved. Later S91 evidence is recorded separately above; no additional direct beacon discovery changes the S78 anchor.
 
 - **[[A Nice Chat with the Pirate King]]:** Graves gives an attributed account of an uncorrupted living soul. See the private knowledge boundary above; identity and role of the soul and reliability of the irreversibility claim remain unknown.
 - [[Travel & Lore for Weary]] — first account from Warrick himself of the fiendish bargain and supposedly accidental spire-raising.
