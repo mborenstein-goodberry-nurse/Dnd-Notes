@@ -26,7 +26,7 @@ As a monk, you gain the following class features.
 
 **Saving Throws:** [[Strength]], [[Dexterity]]
 
-**Skills:** Choose two from [[Acrobatics]], [[Athletics]], [[History]], [[Insight]], [[Religion]], and [[Stealth]]
+**Skills:** Choose two from [[Acrobatics]], [[Athletics]], [[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]], [[Insight]], [[Religion]], and [[Stealth]]
 
 #### Equipment
 

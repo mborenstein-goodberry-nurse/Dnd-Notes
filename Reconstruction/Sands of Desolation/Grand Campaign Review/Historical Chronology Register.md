@@ -20,7 +20,7 @@ A date for an event, relative relationship between events, session of discovery 
 | HC006 | Isabelle formerly rules Sirvana, reportedly pursues peace talks; death precedes fragmentation | S42 [[We Invent Consent]], S52 [[Lore Galore]], Wiley confirmation | Relationship to war, original rulers and later civil conflict uncertain. Private Damien evidence remains attributed/restricted, not public revelation. |
 | HC007 | Historical overview names Franswa and Hagatha Aza; division amid civil conflict | Original setting overview pp. 40, 46 | Do not order this account relative to HC006, House Belladonna's succession, war or Sylas's reign without evidence. |
 | HC008 | Gleaming Lands loses war with Griffin Empire; prior name recorded | Original overview p. 42; [[Gleaming Lands–Griffin Empire War]] | Undated, relation to Equalizer War, participants and terms unknown. |
-| HC009 | Much later Warrick ritual produces spires | [[Session 0]], S52 Narci testimony | Approximately a year earlier by S52; precise calendar date, agency/mechanism unknown. |
+| HC009 | Much later Warrick ritual produces spires | [[Campaigns/Sands of Desolation/Session Journal/Session 0\|Session 0]], S52 Narci testimony | Approximately a year earlier by S52; precise calendar date, agency/mechanism unknown. |
 
 ## Canonical session anchors
 

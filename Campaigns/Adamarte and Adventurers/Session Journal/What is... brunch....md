@@ -49,7 +49,7 @@ tags:
 > 
 > > [!footer] 
 > > ## Previous Session 
-> > [[Campaigns/Adamarte and Adventurers/Session Journal/Session 0|Session 0]]
+> > [[Campaigns/Adamarte and Adventurers/Session Journal/0. 2025-11-29|Session 0]]
 
 ### Log
 When we left off, we woke on the morning of the 12th with an itinerary and a gift basket. It had some snacks, a travel guide, some souvenirs, and stuff
@@ -57,12 +57,12 @@ When we left off, we woke on the morning of the 12th with an itinerary and a gif
 ![[Tirnaglas Engagement.png|262|228]]
 ![[Tirnaglas Engagement 2.png|228x322]]
 
-[[Findy]] gets a knock at her door at 1 am 
+[[Campaigns/Adamarte and Adventurers/Da Party/Findy Findabair|Findy]] gets a knock at her door at 1 am 
 It's Irene! Wants to contextualize what they told Adrian the other day, but they'll do it closer to our wake up times 
 "Listen to Dante and don't let [us] freak out" - Irene 
 He's a tortured artist 
 ### Time Jump! 
-[[Findy]] joins us for a rousing discussion of what qualifies as brunch 
+[[Campaigns/Adamarte and Adventurers/Da Party/Findy Findabair|Findy]] joins us for a rousing discussion of what qualifies as brunch 
 His name is [[Dante Ironcrown]] 
 He takes us into a secret room in the library, then makes a [[Teleportation Circle]] 
 We go through and appear in a stately room with many colorful markers 

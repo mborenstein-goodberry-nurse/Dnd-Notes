@@ -67,7 +67,7 @@ image: null
 
 ## Description
 
-A keep earned by [[Weary]] through the Throne draw from the [[Deck of Many Things]], overlooking [[Tangambalanga]] in the northeastern [[Griffin Empire]]. It is not the original Quest family home. Formerly corrupted by necrotic magic and occupied by undead, it is reclaimed in Session 62. The immediate corruption recedes, and by Session 68 residents and vegetation are returning to the surrounding lands. The artifacts retain unexplained magic; complete repairs are not confirmed.
+A keep earned by [[Weary]] through the Throne draw from the [[Campaigns/Sands of Desolation/Other/Deck of Many Things|Deck of Many Things]], overlooking [[Tangambalanga]] in the northeastern [[Griffin Empire]]. It is not the original Quest family home. Formerly corrupted by necrotic magic and occupied by undead, it is reclaimed in Session 62. The immediate corruption recedes, and by Session 68 residents and vegetation are returning to the surrounding lands. The artifacts retain unexplained magic; complete repairs are not confirmed.
 
 ## Notable Locations
 ```dataviewjs

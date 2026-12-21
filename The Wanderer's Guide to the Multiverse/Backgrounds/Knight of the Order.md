@@ -9,7 +9,7 @@ type: Background
 
 Source: Sword Coast Adventurer's Guide
 
-**Skill Proficiencies:** [[Persuasion]], plus one from among [[Arcana]], [[History]], [[Nature]], and [[Religion]], as appropriate for your order  
+**Skill Proficiencies:** [[Persuasion]], plus one from among [[Arcana]], [[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]], [[Nature]], and [[Religion]], as appropriate for your order  
 **Tool Proficiencies:** One type of [[Gaming Set]] or [[Musical Instrument]]  
 **Languages:** [[Languages|One of your choice]] 
 **Equipment:** A set of traveler's clothes, a signet, banner, or seal representing your place or rank in the order, and a pouch containing 10gp

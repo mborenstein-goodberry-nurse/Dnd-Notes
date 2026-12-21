@@ -323,3 +323,7 @@ Stage 8 final Live Review/import/commit accepted; 8/10 stages complete. Preserve
 ## Stage 9 Pass 0 — source naming and provenance
 
 Use canonical session numbers for these twelve historical source paths; retain legacy identifiers in the immutable inventory, archived evidence references and crosswalk rather than globally rewriting historical citations. Keep the prior A/B/C recording batches, original journal archives, live Session 91, sources’ contents and unrelated campaigns unchanged. Owner-side verification required before the formal technical audit. [[Stage 9 - Pass 0 Transcript Renumbering]].
+
+## Stage 9 Pass 1 — link and record integrity
+
+Owner approved all nine decisions, December 21. Prefer shortest unambiguous links; qualify ambiguous or alias-only names with exact vault-relative paths and retain display text (escaped alias pipe inside table cells). Preserve intentional same-name records and established aliases. Maintain current SOD chronology and private/noncanonical distinctions. Correct only objectively identifiable technical targets in other campaigns; no new story records unless approved. Preserve historical archive labels. Approved one duplicate empty generated Adamarte Session 0 removal; preserve actual setup journal and redirect its dependent link. [[Technical Vault Audit Register]].

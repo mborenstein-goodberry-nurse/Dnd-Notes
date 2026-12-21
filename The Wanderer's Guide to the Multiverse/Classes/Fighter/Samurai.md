@@ -10,7 +10,7 @@ Source: Xanathar's Guide to Everything
 
 ### Bonus Proficiency
 
-When you choose this archetype at 3rd level, you gain proficiency in one of the following skills of your choice: [[History]], [[Insight]], [[Performance]], or [[Persuasion]]. Alternatively, you learn one [[Languages|language]] of your choice.
+When you choose this archetype at 3rd level, you gain proficiency in one of the following skills of your choice: [[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]], [[Insight]], [[Performance]], or [[Persuasion]]. Alternatively, you learn one [[Languages|language]] of your choice.
 
 ### Fighting Spirit
 

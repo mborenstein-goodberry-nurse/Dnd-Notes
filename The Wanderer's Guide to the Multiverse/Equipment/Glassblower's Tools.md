@@ -5,7 +5,7 @@ Someone who is proficient with glassblower's tools has not only the ability to s
 
 **_Components._** The tools include a blowpipe, a small marver, blocks, and tweezers. You need a source of heat to work glass.
 
-**_[[Arcana]], [[History]]._** Your knowledge of glassmaking techniques aids you when you examine glass objects, such as potion bottles or glass items found in a treasure hoard. For instance, you can study how a glass potion bottle has been changed by its contents to help determine a potion's effects. (A potion might leave behind a residue, deform the glass, or stain it.)
+**_[[Arcana]], [[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]]._** Your knowledge of glassmaking techniques aids you when you examine glass objects, such as potion bottles or glass items found in a treasure hoard. For instance, you can study how a glass potion bottle has been changed by its contents to help determine a potion's effects. (A potion might leave behind a residue, deform the glass, or stain it.)
 
 **_[[Investigation]]._** When you study an area, your knowledge can aid you if the clues include broken glass or glass objects.
 

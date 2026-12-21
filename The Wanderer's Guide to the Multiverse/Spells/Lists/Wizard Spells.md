@@ -266,7 +266,7 @@ aliases:
 | [[Create Spelljamming Helm]]                                                             | _Transmutation_    | 1 Action       | Touch               | Instantaneous                   | V,S,M      |
 | [[Creation]]                                                                             | _Illusion_         | 1 Minute       | 30 feet             | Special                         | V, S, M    |
 | [[Danse Macabre]]                                                                        | _Necromancy_       | 1 Action       | 60 Feet             | Concentration, up to 1 hour     | V, S       |
-| [[Dawn]]                                                                                 | _Evocation_        | 1 Action       | 60 Feet             | Concentration, up to 1 minute   | V, S, M    |
+| [[The Wanderer's Guide to the Multiverse/Spells/Dawn\|Dawn]]                                                                                 | _Evocation_        | 1 Action       | 60 Feet             | Concentration, up to 1 minute   | V, S, M    |
 | [[Dominate Person]]                                                                      | _Enchantment_      | 1 Action       | 60 feet             | Concentration, up to 1 minute   | V, S       |
 | [[Dream]]                                                                                | _Illusion_         | 1 Minute       | Special             | 8 hours                         | V, S, M    |
 | [[Enervation]]                                                                           | _Necromancy_       | 1 Action       | 60 feet             | Concentration, up to 1 minute   | V, S       |

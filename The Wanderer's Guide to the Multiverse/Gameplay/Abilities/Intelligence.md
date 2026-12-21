@@ -12,7 +12,7 @@ A creature’s knowledge about the world around them is represented by its Intel
 
 ## Skills 
 - [[Arcana]]
-- [[History]]
+- [[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]]
 - [[Investigation]]
 - [[Nature]] 
 - [[Religion]] 

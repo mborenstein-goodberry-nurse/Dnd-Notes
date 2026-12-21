@@ -7,7 +7,7 @@ Calligraphy treats writing as a delicate, beautiful art. Calligraphers produce t
 
 **_[[Arcana]]._** Although calligraphy is of little help in deciphering the content of magical writings, proficiency with these supplies can aid in identifying who wrote a script of a magical nature.
 
-**_[[History]]._** This tool proficiency can augment the benefit of successful checks made to analyze or investigate ancient writings, scrolls, or other texts, including runes etched in stone or messages in frescoes or other displays.
+**_[[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]]._** This tool proficiency can augment the benefit of successful checks made to analyze or investigate ancient writings, scrolls, or other texts, including runes etched in stone or messages in frescoes or other displays.
 
 **_Decipher Treasure Map._** This tool proficiency grants you expertise in examining maps. You can make an [[Intelligence]] check to determine a map's age, whether a map includes any hidden messages, or similar facts.
 

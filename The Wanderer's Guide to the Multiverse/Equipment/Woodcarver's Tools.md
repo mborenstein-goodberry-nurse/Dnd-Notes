@@ -5,7 +5,7 @@ Woodcarver's tools allow you to craft intricate objects from wood, such as woode
 
 **_Components._** Woodcarver's tools consist of a knife, a gouge, and a small saw.
 
-**_[[Arcana]], [[History]]._** Your expertise lends you additional insight when you examine wooden objects, such as figurines or arrows.
+**_[[Arcana]], [[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]]._** Your expertise lends you additional insight when you examine wooden objects, such as figurines or arrows.
 
 **_[[Nature]]._** Your knowledge of wooden objects gives you some added insight when you examine trees.
 

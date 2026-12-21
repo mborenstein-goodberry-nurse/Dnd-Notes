@@ -57,3 +57,7 @@ New folder: `Reconstruction/Sands of Desolation/Sources/Session Transcripts/Sess
 The 2,889-file supplied archive contained the twelve historical source paths and the four protected live transcript files. All destination paths are new and unique case-insensitively. Every historical TXT/SRT pair has identical content to its original in the simulated patch. Documentation payload is restricted to the listed reference/roadmap files. Earlier source references in the immutable inventory and legacy evidence ledger are intentionally preserved. The local Windows script must still be run and verified by the owner; no access to the actual Windows worktree or Obsidian rendering. The script accepts exact or LF-normalized baseline hashes for text, but verifies moved local source bytes against the exact pre-move hash.
 
 See [[SOD_Phase_2_Master_Session_Evidence_Crosswalk]], [[Campaign Inventory]], [[Live Session Integration - Pass 4 Validation Record]].
+
+## Owner local validation — December 21, 2026
+
+Owner screenshots confirm green preflight and application PASS, twelve historical transcript files moved byte-exact, four live S91 recordings unchanged, nine documentation files verified, and staged Git status showing eight modifications, one new review note and twelve renames (21 expected changes). Owner accepted and proceeded to Pass 1. Exact committed HEAD was not supplied; Pass 1 requires a clean worktree and matching Pass 0 document baseline before applying.

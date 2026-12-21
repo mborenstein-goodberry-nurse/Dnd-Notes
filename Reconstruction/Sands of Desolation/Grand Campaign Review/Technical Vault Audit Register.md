@@ -1,0 +1,107 @@
+# Technical Vault Audit Register
+
+> [!important] Restricted review workspace
+> Technical findings may reference private campaign records. Preserve historical evidence and knowledge boundaries; no player-facing export.
+
+**Checkpoint:** December 21, 2026. Stage 9 Pass 1 approved and package prepared; local application, Live Review and Git checkpoint pending. Stage count remains 8/10.
+
+## Coverage and boundaries
+
+- Integrated SOD-Migration reconstructed from the verified 2,889-file upload plus Pass 0 (12 moves, eight updated documents and one new review document): 2,890 files; 2,401 Markdown notes; 547 SOD/Astodan Markdown notes. Windows user supplied successful Pass 0 preflight, application, byte verification and Git staged rename screenshots. No direct access to local commits.
+- Static scan of 33,909 ordinary internal link occurrences in Markdown bodies and parsed YAML, excluding fenced code, inline examples/code and dynamic templates; path and anchor resolution approximate. Shared runtime queries, plugin rendering, assets and metadata standards belong to subsequent passes.
+- Intake: 33,747 paths resolve uniquely under this approximation, 83 ambiguous, 67 missing, 12 alias-only. For SOD/Astodan: 13,531 occurrences (13,513 unique, 16 ambiguous, 2 alias-only); all 89 checked anchors matched. No unrelated-campaign target found in scanned SOD links. Seven YAML parser exceptions in templates, deferred to Pass 2.
+- SOD journal 98 records: 0–91 plus six fractional records; 32 stable quest numbers 0–31; 80 actual mystery notes. No duplicate session/quest numbers, no exact duplicate SOD note bodies, no duplicate aliases within a SOD note, and no substantive record/status changes. Retain missing-journal records S39/S41.
+
+## Pass 1 — approved repairs
+
+| Scope | Occurrences | Disposition |
+| --- | ---: | --- |
+| SOD/Astodan | 18 | Qualify History, Shield, Session 0, Deck of Many Things, Bag of Beans table, Light, Freddy Jr. |
+| Shared rules | 51 | Qualify 46 History skill and 5 Dawn spell occurrences. |
+| Other campaigns | 23 | Repair existing targets and legacy setup/navigation; known Austin short-link risk included. |
+| Maintained historical register | 1 | Explicit SOD Session 0 destination in Historical Chronology Register. |
+| Duplicate Session 0 dependency | 1 | Redirect What is... brunch.... to real Adamarte setup journal before removing empty placeholder. |
+
+**Total:** 94 repaired link occurrences in 76 existing notes; one owner-approved empty generated Session 0 deletion. No new campaign content.
+
+## Intentional distinctions and chronology
+
+- Luz is a historical Reference; Wonder is the canonical NPC. Preserve Wonder's established alias and both records. Zayn Elrash alias Zayne is a different-world entity from What Lies Beneath Zayne. Preserve both; qualify links in context. Pong Lenis journal/NPC and campaign item/rules records also intentionally distinct. No record merges or broad alias rewriting.
+- S50 skips noncanonical S49.5 Halloween One-Shot; S69 skips S68.5 Omnomicon question session; S87 skips private S86.5 Soren mini-session. Preserve main navigation, all fractional notes and private knowledge boundaries.
+- Adamarte substantive setup note `0. 2025-11-29.md` retained as unique Session 0; generated `Session 0.md` removed with explicit owner approval. No other session numbers or content altered. An existing full-path reference in What is... brunch.... was updated to the retained record.
+
+## Residual other-campaign link candidates
+
+Leave missing or uncertain targets unresolved until that campaign’s own review. Do not create notes from filenames or infer identities. Image link candidates and Khoros map/place ambiguity transfer to Pass 3. Source line references below reflect Pass 1 intake.
+
+| Class | Target | Occurrences | Intake source(s) |
+| --- | --- | ---: | --- |
+| ambiguous | `Khoros` | 1 | Khoros.md:12 |
+| ambiguous | `image-1.png` | 1 | Session 97.md:78 |
+| ambiguous | `image-2.png` | 2 | What is... brunch....md:117; Session 97.md:79 |
+| ambiguous | `image-3.png` | 2 | What is... brunch....md:121; Session 97.md:80 |
+| ambiguous | `image-4.png` | 2 | What is... brunch....md:134; Session 97.md:81 |
+| ambiguous | `image-5.png` | 2 | What is... brunch....md:140; Session 98.md:80 |
+| ambiguous | `image.png` | 2 | Session 97.md:77; Too Many Jars of Life Essence.md:74 |
+| missing | `Andrea` | 1 | 010. 11-29-2025.md:59 |
+| missing | `Bandersnatch` | 3 | Shun the Fruminous Bandersnatch.md:105; Too Many Jars of Life Essence.md:62; Too Many Jars of Life Essence.md:73 |
+| missing | `Dante Ironcrown` | 1 | What is... brunch....md:66 |
+| missing | `Florian` | 2 | Eleni Hegilder.md:YAML:summary; Session 23.md:39 |
+| missing | `Hunter Shark (Creature)` | 1 | 7. 10-4-2025.md:97 |
+| missing | `Ingrid` | 1 | 010. 11-29-2025.md:85 |
+| missing | `MacBeth School of Barding Arts` | 1 | Khoros.md:28 |
+| missing | `Raggedy Anne` | 2 | Upgrade Ankheg.md:YAML:summary; Upgrade Ankheg.md:54 |
+| missing | `Saving Throws` | 1 | Backstreet's Back.md:63 |
+| missing | `Tidis Teawhistle` | 2 | Teawhistle Estate.md:YAML:summary; 1. 00-00-0000 In the beginning....md:YAML:summary |
+| missing | `Vitrail Triumvirate` | 2 | What is... brunch....md:86; What is... brunch....md:92 |
+| missing | `aurora.png` | 1 | 001. 02-07-2026.md:36 |
+| missing | `obsidian.png` | 1 | 001. 02-07-2026.md:34 |
+
+## Historical source references
+
+Archived batch records and retired Deferred Evidence Ledger preserve historical labels; the old links are not automatically redirected when identity, title or original record matters. Pass 0 exact source renumbering remains documented. Current Historical Chronology Register Session 0 link qualified only. Original archived source and evidence bytes unchanged. Historical link candidates below are provenance exceptions to active-note cleanup, not new lore findings.
+
+| Class | Target | Occurrences | Intake source(s) |
+| --- | --- | ---: | --- |
+| alias-only | `Damien/Soren` | 1 | Batch 17 - Reconstruction Record.md:189 |
+| alias-only | `Save Astrofen` | 2 | Batch 21 - Reconstruction Record.md:347; Batch 21 - Reconstruction Record.md:446 |
+| alias-only | `Weary Quest` | 2 | Batch 21 - Reconstruction Record.md:175; Batch 21 - Reconstruction Record.md:332 |
+| ambiguous | `Pong Lenis` | 1 | Batch 15 - Reconstruction Record.md:376 |
+| missing | `Campaigns/Sands of Desolation/Session Journal/It Begins....` | 1 | Batch 01 - Reconstruction Record.md:103 |
+| missing | `Campaigns/Sands of Desolation/Session Journal/Session 80` | 2 | Batch 22 - Reconstruction Record.md:887; Batch 23 - Reconstruction Record.md:23 |
+| missing | `Campaigns/Sands of Desolation/Session Journal/Session 81` | 1 | Batch 22 - Reconstruction Record.md:888 |
+| missing | `Campaigns/Sands of Desolation/Session Journal/Session 83` | 1 | Batch 22 - Reconstruction Record.md:890 |
+| missing | `Campaigns/Sands of Desolation/Session Journal/Session 84` | 2 | Batch 22 - Reconstruction Record.md:891; Deferred Evidence Ledger.md:20 |
+| missing | `Campaigns/Sands of Desolation/Session Journal/Session 86` | 1 | Batch 22 - Reconstruction Record.md:893 |
+| missing | `Campaigns/Sands of Desolation/Session Journal/Session 88` | 1 | Batch 22 - Reconstruction Record.md:895 |
+| missing | `Campaigns/Sands of Desolation/Session Journal/Session 89` | 1 | Batch 22 - Reconstruction Record.md:896 |
+| missing | `Campaigns/Sands of Desolation/Session Journal/Session 90` | 1 | Batch 22 - Reconstruction Record.md:897 |
+| missing | `Campaigns/Sands of Desolation/Session Journal/Session 92` | 1 | Batch 22 - Reconstruction Record.md:899 |
+| missing | `Campaigns/Sands of Desolation/The Party/Arthur Morgan` | 1 | Batch 23 - Reconstruction Record.md:1372 |
+| missing | `Ice Devil` | 1 | Batch 21 - Reconstruction Record.md:386 |
+| missing | `Omnomicon/Gameplay/Initiative` | 3 | Batch 21 - Reconstruction Record.md:365; Batch 21 - Reconstruction Record.md:388; Batch 21 - Reconstruction Record.md:413 |
+| missing | `Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Clarification_Ledger` | 1 | Deferred Evidence Ledger.md:14 |
+| missing | `Session 80` | 1 | Batch 21 - Reconstruction Record.md:860 |
+| missing | `Worlds/Astodan/People/Zoff` | 1 | Batch 09 - Reconstruction Record.md:252 |
+
+- 70 apparent anchor candidates are Markdown-export TOC slugs in the preserved Bullets and Broncos source *Austin the Kid, Notes and Backstory*. Do not change that historical export.
+- Two rules guide anchor candidates refer to the formatted heading **Barbarian Table**; matching plain heading with stripped emphasis confirms intended destination. No link content change needed.
+- Handbook examples (six), template placeholders/regex (five), and formatting cheat sheet examples (three candidates) are not active broken campaign records. Preserve examples; test generated template output in Pass 2.
+
+## Deferred technical queue
+
+| Pass | Finding | Status |
+| --- | --- | --- |
+| 2 | Seven raw-template frontmatter parse exceptions; metadata types, templates, schema and Handbook consistency | Queued |
+| 3 | 11 ambiguous other-campaign image occurrences; two missing legacy image occurrences; Khoros map vs Place heading; maps/portraits; S56 nested grid separator | Queued |
+| 4 | Dataview, Meta Bind, live dashboard and viewer behavior; excluded Reconstruction query scope; BNB zero-byte source retained as supplied | Queued |
+
+## Simulated post-patch verification
+
+- Rescan: 2,891 visible files / 2,402 Markdown notes; all 18 SOD/Astodan path-resolution candidates eliminated; all 51 ambiguous rules links eliminated. Other campaigns: 19 missing and 12 ambiguous candidates remaining (including deferred assets and Khoros), zero alias-only. No new candidate target introduced. Adamarte 19 journal notes with unique numbers; all SOD counts unchanged. Two new review/register files minus one approved placeholder deletion.
+
+## Local verification
+
+Pass 1 requires clean SOD-Migration, exact or LF-normalized expected source bytes, post-copy payload hashes and approved deletion verification; no automatic staging or commit. Owner spot-check links in Obsidian. Compare local staged paths and commit manually. No Production promotion, configuration changes, or branch retirement.
+
+See [[Stage 9 - Pass 1 Review]], [[Stage 9 - Pass 0 Transcript Renumbering]], [[Master Review Register]], [[Review Standards and Scope]].

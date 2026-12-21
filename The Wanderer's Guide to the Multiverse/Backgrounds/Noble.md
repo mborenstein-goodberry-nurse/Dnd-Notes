@@ -15,7 +15,7 @@ type: Background
 
 Source: Player's Handbook
 
-**Skill Proficiencies:** [[History]], [[Persuasion]]  
+**Skill Proficiencies:** [[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]], [[Persuasion]]  
 **Tool Proficiencies:** One type of [[Gaming Set]]  
 **Languages:** [[Languages|One of your choice]]  
 **Equipment:** A set of fine clothes, a signet ring, a scroll of pedigree, and a purse containing 25gp

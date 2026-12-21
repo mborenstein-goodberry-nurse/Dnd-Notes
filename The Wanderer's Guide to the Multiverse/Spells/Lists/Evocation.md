@@ -96,7 +96,7 @@
 | -------------------- | -------------- | --------------------- | ------------------------------- | ---------- |
 | [[Bigby's Hand]]     | 1 Action       | 120 feet              | Concentration, up to 1 minute   | V, S, M    |
 | [[Cone of Cold]]     | 1 Action       | Self (60-foot cone)   | Instantaneous                   | V, S, M    |
-| [[Dawn]]             | 1 Action       | 60 Feet               | Concentration, up to 1 minute   | V, S, M    |
+| [[The Wanderer's Guide to the Multiverse/Spells/Dawn\|Dawn]]             | 1 Action       | 60 Feet               | Concentration, up to 1 minute   | V, S, M    |
 | [[Destructive Wave]] | 1 Action       | Self (30-foot radius) | Instantaneous                   | V          |
 | [[Flame Strike]]     | 1 Action       | 60 feet               | Instantaneous                   | V, S, M    |
 | [[Hallow]]           | 24 Hours       | Touch                 | Until dispelled                 | V, S, M    |

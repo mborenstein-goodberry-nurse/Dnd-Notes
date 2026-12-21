@@ -106,7 +106,7 @@ The sun sets behind the continuing sandstorm as the party approaches an opening 
 
 [[Wasabi Meowgi]] enters the Necropolis independently and climbs the wall. Inside, the area is dimly lit by numerous will-o'-wisps; the sky appears to remain dark, and he can no longer see the party outside. He feels as though he has crossed into another plane or dimension. Realizing the significance of this, he hurriedly returns to warn the party. The wisps notice him, communicate a faint purple light between themselves and urge him to leave. A **[[Insight]] check of 21** indicates genuine concern rather than an immediate threat. The precise planar arrangement is not established.
 
-As he returns, [[Weary]] experiences a controlled Wild Magic surge (**good 8**), granting the ability to breathe underwater. The effect is temporary; its exact duration is not established. Wasabi reports what he saw; Diane's **[[History]] check of 23** recalls a similar feature from the earlier visit, whereas Weary rolls **12**.
+As he returns, [[Weary]] experiences a controlled Wild Magic surge (**good 8**), granting the ability to breathe underwater. The effect is temporary; its exact duration is not established. Wasabi reports what he saw; Diane's **[[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]] check of 23** recalls a similar feature from the earlier visit, whereas Weary rolls **12**.
 
 ### The living disappear
 

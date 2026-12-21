@@ -27,7 +27,7 @@ aliases: []
 > **Aliases:** `INPUT[inlineList:aliases]`
 
 ## Features & Abilities
-- Diane recalls with a **[[History]] check of 23** that the elixir assists the transformation of a mortal into undead.
+- Diane recalls with a **[[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]] check of 23** that the elixir assists the transformation of a mortal into undead.
 - S89 investigation establishes that the transformation normally takes effect upon death. Exact dose, other triggers, permanence, saving throws and reversal remain unverified.
 - An empty bottle was found among the abandoned stalls in [[Hallowed Bastion]]. [[Veldrin]] had eaten a pie nearby in [[Dying for Pie]]; contamination is suspected but not proven.
 - No intact dose was acquired or entered into party inventory.

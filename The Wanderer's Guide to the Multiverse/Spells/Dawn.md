@@ -11,7 +11,7 @@ Ritual: false
 Concentration: true
 aliases:
 ---
-### [[Dawn]]
+### [[The Wanderer's Guide to the Multiverse/Spells/Dawn|Dawn]]
 
 Source: Xanathar's Guide to Everything
 

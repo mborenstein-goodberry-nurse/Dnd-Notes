@@ -99,7 +99,7 @@ At the farm, [[Diane]] and [[Weary]] introduce themselves to Arthur's adoptive f
 
 Diane recounts the attack at [[Helm]] during the attempt to reunify Sirvana, explaining that the Pirate King shot [[Arthur Morgan|Arthur]]. She attempts to describe the separate consciousnesses of Arthur, Damien and Soren and their shared history, but Stan struggles to reconcile this with the boy he raised. He regards his son as kind and peaceful and does not believe the account of Arthur killing an enemy. The Material Plane party does not yet know what became of Damien and Soren in the Shadowfell.
 
-Weary retrieves [[Sprout]], the carrot golem Arthur formerly kept as a familiar, and presents him to Stan as a remembrance of his son. Sprout is believed to have remained with Stan. Stan questions how Arthur can be dead if his familiar remains. A **[[History]] check of 15** supports Diane's recollection of the normal relationship between a familiar and its master, but Sprout's unusual nature and the shared body complicate the explanation. No definitive explanation is established.
+Weary retrieves [[Sprout]], the carrot golem Arthur formerly kept as a familiar, and presents him to Stan as a remembrance of his son. Sprout is believed to have remained with Stan. Stan questions how Arthur can be dead if his familiar remains. A **[[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]] check of 15** supports Diane's recollection of the normal relationship between a familiar and its master, but Sprout's unusual nature and the shared body complicate the explanation. No definitive explanation is established.
 
 ### A radiant presence in the well
 

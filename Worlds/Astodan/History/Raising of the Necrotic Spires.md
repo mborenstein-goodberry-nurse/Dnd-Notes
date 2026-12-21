@@ -18,7 +18,7 @@ tags: []
 
 ## Historical overview
 
-In the pre-current-campaign adventure recorded retrospectively in [[Session 0]], [[Warrick]] attempted to summon an army of demons in the [[Resurgence]]. The ritual instead raised enormous necrotic spires around the world. [[Wonder]] was his accomplice. The spires’ purpose and consequences were not understood at the time. This event is distinct from the ancient [[Equalizer War]] catastrophe and formation of the [[The Wastes|Wastes]].
+In the pre-current-campaign adventure recorded retrospectively in [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]], [[Warrick]] attempted to summon an army of demons in the [[Resurgence]]. The ritual instead raised enormous necrotic spires around the world. [[Wonder]] was his accomplice. The spires’ purpose and consequences were not understood at the time. This event is distinct from the ancient [[Equalizer War]] catastrophe and formation of the [[The Wastes|Wastes]].
 
 ## Chronology
 
@@ -38,7 +38,7 @@ The spires appeared around the world and are associated with necrotic danger and
 
 ## Campaign History & Knowledge
 
-- **[[Session 0]] (Session 0):** Retrospective account records the attempted summoning, Wonder’s involvement, and the appearance of the spires. Their nature is unknown at the time.
+- **[[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] (Session 0):** Retrospective account records the attempted summoning, Wonder’s involvement, and the appearance of the spires. Their nature is unknown at the time.
 
 - **[[Lore Galore]] (Session 52):** Narci says Warrick admitted raising the spires while intending to summon an army of demons, describes him as repentant, and dates the appearance approximately a year earlier. Weary recalls witnessing the ritual.
 

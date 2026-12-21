@@ -5,7 +5,7 @@ Adventuring is a hard life. With a cook along on the journey, your meals will be
 
 **_Components._** Cook's utensils include a metal pot, knives, forks, a stirring spoon, and a ladle.
 
-**_[[History]]._** Your knowledge of cooking techniques allows you to assess the social patterns involved in a culture's eating habits.
+**_[[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]]._** Your knowledge of cooking techniques allows you to assess the social patterns involved in a culture's eating habits.
 
 **_[[Medicine]]._** When administering treatment, you can transform medicine that is bitter or sour into a pleasing concoction.
 

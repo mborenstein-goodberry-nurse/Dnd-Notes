@@ -100,7 +100,7 @@ world: Astodan
 | [[Campaigns/Sands of Desolation/Other/Lunitari's Opal Pendant\|Lunitari's Opal Pendant]] | Store up to **3** rolled surges before their effects are revealed; storing a fourth releases the previous three. The previously stored surge was discharged through Counterspell in Session 90. **0/3 stored** at S90 close and S91 start; **1/3 stored (Neutral 13)** at S91 close, effect unrevealed. Do not look up unrevealed effects. |
 | [[Guidance]] | See [[Campaigns/Sands of Desolation/Other/Guidance - Two Uses\|Guidance - Two Uses]] for the table's house rule. |
 | [[Counterspell]] / [[Dispel Magic]] | Reserve for suitable hostile spells or magical effects. Not every supernatural effect can be counterspelled. |
-| [[Shield]] / [[Absorb Elements]] | Reaction defenses; check available reactions and triggers. |
+| [[The Wanderer's Guide to the Multiverse/Spells/Shield\|Shield]] / [[Absorb Elements]] | Reaction defenses; check available reactions and triggers. |
 | [[Misty Step]] / [[Vortex Warp]] / [[Teleport]] | Mobility, repositioning, or escape as appropriate. |
 | [[Mind Sliver]] | Cantrip that can set up a later saving throw; no ordinary Wild Magic surge check. |
 | [[Fireball]] / [[Synaptic Static]] | Area damage options when positioning and targets permit. |

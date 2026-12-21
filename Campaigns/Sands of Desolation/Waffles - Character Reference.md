@@ -109,7 +109,7 @@ The sheet retains the original Crown tenets: **Law, Loyalty, Courage, Responsibi
 | :--- | :--- |
 | [[Spirit Guardians]] | Action; concentration up to 10 minutes; **15-ft.** radius, **3d8** radiant or necrotic at base level, WIS save for half; affected creatures' speed halved. Crown oath spell. |
 | [[Eldritch Blast]] | Action; **120 ft.**; four separate beams at character level 17, **1d10 force** each on hit. |
-| [[Shield]] | Reaction when hit or targeted by Magic Missile; **+5 AC** until start of next turn; blocks Magic Missile. |
+| [[The Wanderer's Guide to the Multiverse/Spells/Shield\|Shield]] | Reaction when hit or targeted by Magic Missile; **+5 AC** until start of next turn; blocks Magic Missile. |
 | [[Misty Step]] | Bonus action; teleport up to **30 ft.** to a visible unoccupied space. |
 | [[Arms of Hadar]] | Action; **10-ft.** radius, STR save; necrotic damage and loss of reactions on failure until the next turn. |
 | [[Aura of Vitality]] | Action to cast; concentration up to 1 minute; bonus action healing **2d6** to a creature within 30 ft. |

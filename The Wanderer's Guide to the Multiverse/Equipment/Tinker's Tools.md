@@ -5,7 +5,7 @@ A set of tinker's tools is designed to enable you to repair many mundane objects
 
 **_Components._** Tinker's tools include a variety of hand tools, thread, needles, a whetstone, scraps of cloth and leather, and a small pot of glue.
 
-**_[[History]]._** You can determine the age and origin of objects, even if you have only a few pieces remaining from the original.
+**_[[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]]._** You can determine the age and origin of objects, even if you have only a few pieces remaining from the original.
 
 **_[[Investigation]]._** When you inspect a damaged object, you gain knowledge of how it was damaged and how long ago.
 

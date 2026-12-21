@@ -92,7 +92,7 @@ party: Material Plane
 
 Leaving [[Crownsburrow]], the travelers approach [[Tangambalanga]] through the woods. While examining the trail, [[Veldrin]] is pushed by a necrotic hand and falls into excrement left by [[BearCrest]]. The party proceeds toward the settlement.
 
-Tangambalanga appears much more run-down than [[Weary]] remembers. Its exhausted and frightened residents form a small militia as the cart arrives. A guard, [[John Athen]], approaches. When Weary identifies himself as a member of the Quest household, John recognizes him as **Lord Quest**, lord of the keep overlooking the town. The estate is not Weary's original family home; his claim comes from the **Throne** draw from the [[Deck of Many Things]].
+Tangambalanga appears much more run-down than [[Weary]] remembers. Its exhausted and frightened residents form a small militia as the cart arrives. A guard, [[John Athen]], approaches. When Weary identifies himself as a member of the Quest household, John recognizes him as **Lord Quest**, lord of the keep overlooking the town. The estate is not Weary's original family home; his claim comes from the **Throne** draw from the [[Campaigns/Sands of Desolation/Other/Deck of Many Things|Deck of Many Things]].
 
 John reports that [[Weary's Keep]] is releasing monsters, that the settlement has suffered more than other regions of the Griffin Empire, and that many people have been lost since Weary left. The common folk are starving and creatures of the night take residents away. Weary promises to investigate and help. [[BearCrest]] casts **[[Mending]]** on John's damaged armor as the group leaves.
 
@@ -137,7 +137,7 @@ Food is scattered around the kitchen, much of it spoiled. [[Veldrin]] eats from 
 
 ### The Quest family
 
-[[Diane]] casts **[[Light]]** on the ladder into the cellar. Below, the party finds cells fashioned from bones and other remains. Their occupants rustle about for improvised weapons as the adventurers approach. [[Weary]] recognizes his father, [[Ernon Quest]], who is preparing a makeshift shiv to defend himself. Ernon confirms that Weary's mother, [[Divari Quest]], is also there. Both are alive.
+[[Diane]] casts **[[The Wanderer's Guide to the Multiverse/Spells/Light|Light]]** on the ladder into the cellar. Below, the party finds cells fashioned from bones and other remains. Their occupants rustle about for improvised weapons as the adventurers approach. [[Weary]] recognizes his father, [[Ernon Quest]], who is preparing a makeshift shiv to defend himself. Ernon confirms that Weary's mother, [[Divari Quest]], is also there. Both are alive.
 
 Weary promises to free them and recount his travels. The cell cannot be manipulated with **[[Mold Earth]]**. [[Weary]] attempts to use **Twinned Spell** with **[[Vortex Warp]]** on both parents, but the magic fails to transport them and expends the spell resources. He does not trigger a Wild Magic surge. Examination reveals **[[Abjuration]]** magic on the floor and a greater protective effect. An attempted **4th-level [[Dispel Magic]]** fails with a roll of **16**. [[BearCrest]] attempts to pick the lock with a roll of **9**, suffering **26 necrotic damage**. He receives **17 healing** from a **2nd-level [[Cure Wounds]]**.
 

@@ -504,3 +504,7 @@ December 20, 2026: owner explicitly accepted/imported/committed Pass 3C. Local r
 ## Stage 9 Pass 0 — canonical transcript housekeeping (prepared December 21, 2026)
 
 Live Session Integration complete. Approved canonical crosswalk used for six historical recording pairs (12 paths), legacy S91–94 → canonical S87–90. Source bytes, parts, timestamps and original labels remain traceable; genuine live S91 main/supplemental TXT/SRT are unchanged. Local preflight and owner execution, Live Review and Git checkpoint still required. [[Stage 9 - Pass 0 Transcript Renumbering]]. Begin Stage 9 technical audit only after verification; 8/10 stages accepted.
+
+## Stage 9 Pass 1 — links, aliases and record integrity (owner approved December 21, 2026)
+
+All nine proposals approved. Pass 0 local preflight, byte-preserving application and staged rename status owner-verified; exact committed HEAD not supplied. Pass 1 baseline reconstructed, ordinary links scanned, approved context-specific corrections prepared, Adamarte duplicate empty generated Session 0 explicitly approved for removal and dependent journal link redirected. Preserve all SOD numbering, quest/mystery statuses, intentional alias collisions and historical archives. [[Technical Vault Audit Register]], [[Stage 9 - Pass 1 Review]]. Local application and checkpoint pending; no Production promotion.

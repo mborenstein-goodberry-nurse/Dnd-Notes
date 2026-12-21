@@ -150,7 +150,7 @@ Diane completes **[[True Resurrection]]** and Weary's body is restored. The crow
 > [!note]- OOC context
 > Wiley confirms that the previously paired souls are no longer paired following Weary's death and resurrection. Player confirms this ends Diane and Weary’s soul-merging condition; True Resurrection also reverses the magical aging and Constitution loss. An additional unspecified consequence is a low-priority historical gap; no later cosmetic outcome is backdated.
 
-One adventurer plants a bean outside the keep, rolling **36** on the [[Bag of Beans]] table. A campfire with blue flames appears and will burn for **24 hours**. Its smoke is visible to the townspeople, marking the party's victory. The player recalls that Isabelle likely planted it; exact planter is not explicitly established.
+One adventurer plants a bean outside the keep, rolling **36** on the [[The Wanderer's Guide to the Multiverse/Treasure/Bag of Beans|Bag of Beans]] table. A campfire with blue flames appears and will burn for **24 hours**. Its smoke is visible to the townspeople, marking the party's victory. The player recalls that Isabelle likely planted it; exact planter is not explicitly established.
 
 ### The Quest family reunited
 

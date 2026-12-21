@@ -36,7 +36,7 @@ tags:
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Austin the Kid]] 
+> > > > - [[Campaigns/Bullets and Broncos/The Party/Austin the Kid|Austin the Kid]] 
 > > > > - [[Keera Miller]] 
 > > > > - [[Phyra]] 
 > > > > - [[Theseus]] 

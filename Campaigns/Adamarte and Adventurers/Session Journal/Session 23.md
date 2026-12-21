@@ -35,7 +35,7 @@ tags:
 > > > > ### Party
 > > > > - [[Adrian Marmalade]] 
 > > > > - [[Marlus Helgason]] 
-> > > > - [[Findy]] 
+> > > > - [[Campaigns/Adamarte and Adventurers/Da Party/Findy Findabair|Findy]] 
 > > > > - [[Florian]]
 > > >
 > > > > [!todo|brown no-title no-icon]

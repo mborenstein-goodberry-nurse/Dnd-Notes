@@ -5,7 +5,7 @@ date: 10-30-2026
 campaign: What Lies Beneath
 world: What Lies Beneath
 player: Zach
-race: "[[Halfling]]"
+race: "[[The Wanderer's Guide to the Multiverse/Races/Halfling|Halfling]]"
 class: "[[Cleric]]"
 subclass: "[[Grave Domain]]"
 level: 7
@@ -57,7 +57,7 @@ tags: []
 
 ## Description
 
-A pale [[Halfling]] wearing dark blue and black robes. Evard carries a gravekeeper’s shovel and identifies himself as a gravekeeper. His exact adventuring class has not yet been verified.
+A pale [[The Wanderer's Guide to the Multiverse/Races/Halfling|Halfling]] wearing dark blue and black robes. Evard carries a gravekeeper’s shovel and identifies himself as a gravekeeper. His exact adventuring class has not yet been verified.
 
 ## Background & History
 

@@ -46,7 +46,7 @@ party: Material Plane
 > > > > [!todo|green no-title no-icon]
 > > > > ### People & Encounters
 > > > > - [[Queen Isabel]], [[Isabelle]]
-> > > > - [[Fredrick]] <span class="new-tag">new</span>, [[Freddy Jr.]] <span class="new-tag">new</span>, [[Henry]] <span class="new-tag">new</span>
+> > > > - [[Fredrick]] <span class="new-tag">new</span>, [[Worlds/Astodan/People/Freddy Jr|Freddy Jr.]] <span class="new-tag">new</span>, [[Henry]] <span class="new-tag">new</span>
 > > > > - Gate guards, [[Leshy]]
 > > >
 > > > > [!todo|purple no-title no-icon]
@@ -99,7 +99,7 @@ Wasabi seeks a low-end tavern, locating a basement establishment on the outskirt
 
 [[Diane]], [[Weary]] and [[Phoebe]] join Wasabi. The strong drink Wolf's Fever leaves Wasabi drunk and sluggish, imposing **−2 to initiative** despite the effect not being poison. Phoebe discusses her resistance and monk abilities. Diane considers asking the [[Omnomicon]] why the knights remain transformed, but no answer is recorded.
 
-Wasabi approaches the knights and communicates with them in Abyssal through his monk ability. They ask for help removing the fused armor or escaping the city, fearing for their lives and initially distrusting Diane. Phoebe offers sympathy, showing the barnacles growing from her skin. Fredrick gives Wasabi a drink that removes the intoxication. The two knights reveal themselves as Fredrick's sons, [[Freddy Jr.]] <span class="new-tag">new</span> (FJ) and [[Henry]] <span class="new-tag">new</span>. They entrust themselves to the adventurers, who agree to help them leave.
+Wasabi approaches the knights and communicates with them in Abyssal through his monk ability. They ask for help removing the fused armor or escaping the city, fearing for their lives and initially distrusting Diane. Phoebe offers sympathy, showing the barnacles growing from her skin. Fredrick gives Wasabi a drink that removes the intoxication. The two knights reveal themselves as Fredrick's sons, [[Worlds/Astodan/People/Freddy Jr|Freddy Jr.]] <span class="new-tag">new</span> (FJ) and [[Henry]] <span class="new-tag">new</span>. They entrust themselves to the adventurers, who agree to help them leave.
 
 ### Escape from Griffin Home
 

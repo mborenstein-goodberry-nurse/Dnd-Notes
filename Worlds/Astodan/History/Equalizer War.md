@@ -39,7 +39,7 @@ A catastrophic spell ultimately destroyed the empire, reducing its heartland to 
 The original setting account attributes the empire’s devastation, lost history and ancient [[The Wastes|Wastes]] to a catastrophic ending spell. Later testimony places recovery of the Rejuvenation Engine after the war. It does not establish which expedition found it or who divided it. [[Infinite Mausoleum]] contains a chamber associated with a colony of the Sorcerer Kingdom; whether it is an original site or recreation remains unknown. The [[Raising of the Necrotic Spires]] is a separate much later event; the expansion of the Wastes in the current campaign is not the original catastrophe.
 
 ## Campaign History & Knowledge
-- **[[Session 0]] (Session 0):** Retrospective journal records Warrick’s ritual raising the Necrotic Spires. This is a distinct much later event, not the origin of the ancient Wastes.
+- **[[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] (Session 0):** Retrospective journal records Warrick’s ritual raising the Necrotic Spires. This is a distinct much later event, not the origin of the ancient Wastes.
 
 - **[[Cave Divers be Like]] (Session 7):** Drax tentatively dates [[The Hemisphere of Gideon|Gideon's hemisphere]] to the Equalizer era.
 - **[[Amorphous Dreams]] (Session 11):** Drax identifies it as one half of a rejuvenation engine. Its wartime role is not established at that point.

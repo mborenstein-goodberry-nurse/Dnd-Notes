@@ -26,7 +26,7 @@ As a cleric, you gain the following class features.
 
 **Saving Throws:** [[Wisdom]], [[Charisma]]
 
-**Skills:** Choose two from [[History]], [[Insight]], [[Medicine]], [[Persuasion]], and [[Religion]]
+**Skills:** Choose two from [[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]], [[Insight]], [[Medicine]], [[Persuasion]], and [[Religion]]
 
 #### Equipment
 
