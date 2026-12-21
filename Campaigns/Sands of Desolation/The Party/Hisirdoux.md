@@ -10,7 +10,7 @@ aliases: []
 tags: []
 attitude: Indifferent
 alignment: null
-statusAsOf: '[[Experimental Gloryholes]]'
+statusAsOf: '[[Lich, Please]]'
 player: Vanessa
 race: Cloud Goliath
 class: '[[Wizard]]'
@@ -332,6 +332,8 @@ if (mysteries.length) {
 
 - **[[Experimental Gloryholes]] (Session 90):** Learns the Undercommon security incantation with Grayson’s assistance and crosses the disinfection chamber. Instruction applied to the passage only, not permanent Undercommon proficiency.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Reads the advanced Undercommon door runes without Grayson’s assistance and bypasses locks with **[[Arcana]] 31 and 25**. Casts Shatter at ninth level in the throne-room fight. Exact breadth of permanent Undercommon proficiency beyond the demonstrated reading remains unverified.
+
 ### Discovery and return
 - S60 Ring of Screech amplifies voice; not proof of additional effects. Speaks with the dead orc during the Keep investigation. S61 green-glowing longsword and cursed skull associated with an entity in the manor; its identity and final custody unclear. Ability score reductions observed, precise source/duration/restoration unconfirmed. This skull is not Grayson’s removable skull.
 - S68 guard encounter and temporary red-moon hallucination; S70 returns to the throne-room encounter and S71 goes to wizard’s tower. No definite absence or individual action for every intervening session.
@@ -344,7 +346,7 @@ if (mysteries.length) {
 
 **Build (OOC):** Level 17 Cloud Goliath Evocation Wizard (S88); level 16 at S57. [[Lucky]] feat granted on return in S86. Cloud Goliath is the established ancestry, not a Giant class.
 - S88 pastry: one free Slow with random targets; no permanent addition to spell repertoire established.
-- S90 Undercommon incantation learned for the specific passage, not general language proficiency.
+- S90 Undercommon incantation learned for the specific passage. S91 demonstrates independent reading and rewriting of advanced Undercommon runes; exact breadth of language proficiency remains unverified.
 - Prior ability score reductions remain historical; exact values, duration and recovery unverified.
 
 ### Inventory

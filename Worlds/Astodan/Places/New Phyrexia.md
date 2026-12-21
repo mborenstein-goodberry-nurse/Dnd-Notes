@@ -696,3 +696,8 @@ if (results.length) {
 > [!warning]- ✧ Out-of-Character Knowledge
 > Keep player-only information separate from what the party knows.
 > Link the original OOC source note here when applicable.
+
+> [!warning]- Session 91 — current kingdom conditions (OOC)
+> Wiley says the pirate kingdom is thriving, in contrast to the Dwarven Forge. Graves Hellborne is Hostility’s Chosen and was part of Arcana Unleashed, which affords him protection. This does not establish the trio’s captors, safety, exact prison or rescue route. The party has not returned in S91.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

@@ -342,3 +342,8 @@ Havoc's title as **Archdemon of Hostility** is introduced to the party by Sessio
 
 > [!warning]- Private knowledge — Weary, Session 22
 > In [[Away to the Caldera!]], Havoc showed Weary the one-fifth slice of his soul that he retained and proposed four additional one-fifths of other people’s souls or the death of the Sovereign. He identified himself as Archdemon of Hostility; his title is publicly revealed in S23. He claimed Withengar and Iferit had escaped their prior predicaments. Exact terms of the later exchange with Grayson were never disclosed to the party. Mixed reflects both his harms and later conditional assistance, not moral alignment.
+
+> [!warning]- Session 91 — Demon Royale and the demon portal (OOC)
+> Wiley confirms Havoc lent Grayson a demon portal, not an irrevocable gift. Demons are not bound by deals in the same way as devils. Casino rivalry generated some hostility but not sufficient bloodshed; Grayson did not pursue the incumbent Chosen. Havoc withdrew his aid; the casino’s planar breach became its own threat, and the emerging demons are not all under Havoc’s control. Current whereabouts and remaining obligation unknown. See [[Worlds/Astodan/Places/The Demon Royale|The Demon Royale]] and [[What Became of Havoc]].
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

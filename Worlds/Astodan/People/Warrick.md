@@ -328,3 +328,8 @@ These events precede Sands of Desolation and are known from the player's retrosp
 
 > [!warning]- Private character knowledge — Weary and Graves
 > **[[A Nice Chat with the Pirate King]] — Later testimony about the earlier ritual:** During Weary’s private conversation with [[Graves Hellborne]], Graves described a warlock using an **uncorrupted living soul** to raise the Necrotic Spires and asserted that the spell could no longer be reversed. **Weary had personally witnessed Warrick perform the earlier ritual**; he deliberately concealed that knowledge from Graves. The soul’s identity is unknown, and Graves’s claimed mechanism and irreversibility remain testimony rather than verified facts.
+
+> [!warning]- Session 91 — ritual and succession clarification (OOC)
+> Wiley confirms Warrick’s spell going wrong enabled the necrotic spires to be raised; the spell needed a portal and a mortal caster capable of performing the required ritual, unlike the undead actor referred to in the discussion. This does not establish the sacrificial soul, exact caster requirements, original design or reversibility. Emily’s Vigor succession explanation adds context to Narci’s intent to train Warrick, not confirmation of his appointment.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

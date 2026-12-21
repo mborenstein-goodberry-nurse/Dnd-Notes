@@ -342,3 +342,6 @@ The combined form’s earlier attack on Diane’s childhood home is a supported 
 
 > [!warning]- Stage 2 — restricted supplemental evidence
 > November 27 retrospective recollection tentatively attributed Diane’s memory alteration to Drax while confusing the two names. Session 45 records Gavin acknowledging that he sealed her traumatic memories. Do not assign an additional memory spell to either dragon without evidence.
+
+> [!warning]- December 16, 2026 — restricted player clarification (OOC)
+> Emily describes Drax and [[Worlds/Astodan/People/Thrax|Thrax]] as having overrun or taken control of the [[Worlds/Astodan/Places/Dwarven Forge|Dwarven Forge]], characterizing it as effectively their kingdom. This is a player-reported territorial development without independent confirmation of its date, scope, political office, military or administrative mechanism, or the brothers’ present locations. Existing location, status, attitude and affiliations remain unchanged; this is not retroactive proof that their earlier Mechanical Wonders role amounted to rule over the kingdom. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].

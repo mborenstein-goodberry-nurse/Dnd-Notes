@@ -37,7 +37,7 @@ aliases: []
 
 ## Campaign History & Knowledge
 
-### Storage history (S90 checkpoint)
+### Storage history (S91 checkpoint)
 
 | Surge | Status / observed effect |
 | --- | --- |
@@ -45,8 +45,9 @@ aliases: []
 | Bad 67 | Released; mimicked speech only until long rest. |
 | Bad 93 | Released; mobile 10-foot antimagic field, negates magic up to fifth level, until long rest. |
 | Bad 8 | Stored S88; discharged S90 to empower Counterspell. Original rolled effect remains unrevealed. |
+| Neutral 13 | Stored in S91 after Globe of Invulnerability was counterspelled; effect unrevealed. |
 
-**Current storage: 0 / 3.** S88 speech and antimagic effects ended during the S89 long rest; the subsequent S90 neutral transformation was not stored.
+**Current storage: 1 / 3.** S90 ended with the pendant empty. S91 Neutral 13 is owner-confirmed and remains stored. S88 speech and antimagic effects ended during the S89 long rest; neither the S90 neutral transformation nor the later S91 gills surge was stored.
 
 > [!note] Living item description
 > This is an evidence-backed account, not a complete DM item card. Do not look up unrevealed surge effects. The pendant is private character knowledge unless disclosed in play.
@@ -58,3 +59,5 @@ aliases: []
 ### Stage 5 — reviewed evidence
 
 - [[Reconstruction/Sands of Desolation/Batch Records/Batch 26 - Reconstruction Record|Batch 26 - Reconstruction Record]] confirms no attunement required to date, capacity of three Good/Neutral/Bad surges, and the decision to store before the effect is revealed. [[Campaigns/Sands of Desolation/Session Journal/Mother's Wrath|Mother's Wrath]] (S88), [[Campaigns/Sands of Desolation/Session Journal/Krack a Lackin|Krack a Lackin]] (S89) and [[Campaigns/Sands of Desolation/Session Journal/Experimental Gloryholes|Experimental Gloryholes]] (S90) support the existing storage ledger and **0 / 3** checkpoint. The stored Bad 8 was released as raw energy; never decode its unrevealed rolled effect. Later surge behavior, ownership and transfer rules remain unresolved. Preserve private character knowledge.
+
+- **S91 update:** One stored unrevealed surge; capacity, prior discharge, ownership and private knowledge boundaries unchanged. *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

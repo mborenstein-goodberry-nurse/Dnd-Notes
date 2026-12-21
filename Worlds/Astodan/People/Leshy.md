@@ -6,7 +6,7 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Alive
-statusAsOf: '[[Krack a Lackin]]'
+statusAsOf: '[[Lich, Please]]'
 attitude: Helpful
 location: '[[Hallowed Bastion]]'
 home: null
@@ -298,6 +298,8 @@ if (mysteries.length) {
 - **[[Mother's Wrath]]** — Freed after taking 50 damage; fights alongside Phoebe, temporarily stabilizes his wound with a Constitution save of 28, suffers exhaustion, and throws Phoebe to the priest’s platform. Internal threat remains unresolved.
 
 - **[[Krack a Lackin]] (Session 89):** Phoebe extracts and kills a bony termite-like undead parasite attempting to replace his core. **26 current and maximum HP** lost. Removed tissue was necrotized; reinsertion not possible. Residual necrosis removal remains unverified; later clarification confirms the maximum HP loss is permanent.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Unable to fit through a doorway in Hallowed Bastion; remains outside that passage. Exact position afterward and removal of residual necrosis not established; permanent loss of 26 maximum HP remains.
 
 ## Additional Details
 

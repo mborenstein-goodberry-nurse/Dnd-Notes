@@ -11,7 +11,7 @@ aliases:
 tags: []
 attitude: Helpful
 alignment: null
-statusAsOf: '[[Experimental Gloryholes]]'
+statusAsOf: '[[Lich, Please]]'
 player: Dalton
 race: '[[Elf]]'
 class:
@@ -345,7 +345,7 @@ if (mysteries.length) {
 
 - **[[Hit the Ground Running]] (Session 68):** Advocates haste, suffers red-moon hallucinations and disadvantage on ability checks; [[Weary]]’s [[True Seeing]] removes both. Corroborates the Red Queen’s concealed appearance.
 
-- **[[Corrupted Castle Calamity]] (Session 69):** Uses bow blinking and explicitly invokes War Priest for a bonus attack; his bow’s exact properties remain unknown. Dalton subsequently confirms the War Domain Cleric multiclass. Biara’s Chainshot hits him and [[Boofie]].
+- **[[Corrupted Castle Calamity]] (Session 69):** Uses bow blinking and explicitly invokes War Priest for a bonus attack; his bow’s exact properties were not known at that checkpoint; see later clarification below. Dalton subsequently confirms the War Domain Cleric multiclass. Biara’s Chainshot hits him and [[Boofie]].
 
 - **[[What Goes Up, Must Come Down]] (Session 70):** Uses Action Surge and bow attacks to deal **166 damage**, defeating Biara. Takes Jimminey’s exoskeleton head and banjo, gives Biara’s locket to Diane, and offers Goose a vacant place in the party.
 
@@ -359,12 +359,14 @@ if (mysteries.length) {
 
 - **[[Daniel's Last Session]] (Session 83):** Questions Grayson’s allegiances after his return.
 - **[[Anyone and Everyone]] (Session 84):** Escapes the cleaner with his bow-linked teleportation; discovers the wind is blocked from this level.
-- **[[The Scales Tip]] (Session 85):** Helps deceive the patrol, destroys both death crystals and crosses the bridge with Boofie using his arrow-linked teleportation; descends with Phoebe. The DM reiterates that Boofie accompanies his teleportation (A49 TXT 161–163; also A47 TXT 309–317). Exact bow name and complete mechanics remain unknown.
+- **[[The Scales Tip]] (Session 85):** Helps deceive the patrol, destroys both death crystals and crosses the bridge with Boofie using his arrow-linked teleportation; descends with Phoebe. The DM reiterates that Boofie accompanies his teleportation (A49 TXT 161–163; also A47 TXT 309–317). Exact properties were unconfirmed at that checkpoint; see later clarification below.
 
 - **[[Mother's Wrath]]** — In S87 eats a fresh blueberry-blackberry pie that restores HP, then enters the arena, uses two Arrows of Slaying (probably [[Arrows of Undead Slaying]]), and is downed. Phoebe heals him for 15 HP in S88. Exposed skin still appears elvish; consequences of the possibly contaminated pie remain unknown. Advances to **level 17** with the Material Plane party.
 
 - **[[Krack a Lackin]] (Session 89):** Gains Chef; investigates suspected elixir exposure with Diane. No active transformation detected, precautions taken; future effects unverified.
 - **[[Experimental Gloryholes]] (Session 90):** Touches Everyone and alone sees its many tiny teeth; crosses the security chamber using his bow’s teleportation and defeats Experiment No. 3.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Telepathic contact with Anyone produces screaming voices; resists fear with **Wisdom save 19**. Expends both [[Arrows of Undead Slaying]]. Delivers the decisive arrow against the false lich, correcting initially omitted weapon damage.
 
 ### Personal history and personal mysteries
 Returns from Shadows Over Mourn after prior warfare and the Fey cave experience; history of previous generations of companions, not a confirmed exact lineage. Supports alliance efforts and encourages Thornwick. S82 image of his child from roughly 400 years before is a report, not a firm child identity or new profile.
@@ -378,11 +380,11 @@ Returns from Shadows Over Mourn after prior warfare and the Fey cave experience;
 
 ### Unique Abilities
 
-**Build (OOC):** Level 17 Elf; working Champion Fighter 16 / War Domain Cleric 1 (one cleric level confirmed by Dalton; exact fighter level derived from total). Advanced with Material Plane group S88. [[Chef]] feat established. Boofie's mental link, enlargement and arrow-linked teleportation accompaniment are observed; party telepathy source is not established at S90. Air elemental myrmidon summoning permanently relinquished S81. Suspected Elixir of Undeath exposure remains an unresolved possibility, not a new trait.
+**Build (OOC):** Level 17 Elf; working Champion Fighter 16 / War Domain Cleric 1 (one cleric level confirmed by Dalton; exact fighter level derived from total). Advanced with Material Plane group S88. [[Chef]] feat established. Boofie's mental link, enlargement and arrow-linked teleportation accompaniment are observed; party-directed telepathy is from the [[Telepathic]] feat, confirmed in Dalton’s later clarification. Dalton describes nearly dying in the catacombs as its narrative origin; Boofie’s link remains distinct. Air elemental myrmidon summoning permanently relinquished S81. Suspected Elixir of Undeath exposure remains an unresolved possibility, not a new trait.
 
 ### Inventory
 
-- [[Campaigns/Sands of Desolation/Other/Veldrin's Blink Bow|Veldrin's Blink Bow]] — arrow-linked teleportation and Boofie’s accompaniment demonstrated through S90; complete mechanics queued for Production evidence reconciliation.
+- [[Campaigns/Sands of Desolation/Other/Veldrin's Blink Bow|Veldrin's Blink Bow]] — **+2 bow** with **3 charges per long rest**, used to teleport to the point where an arrow lands. Boofie’s accompanying teleport is an existing DM allowance, not an established general passenger mechanic.
 
 **Artwork:** Dalton’s `Veldrin.jpg` supplied by Mason and embedded in the infobox.
 
@@ -390,7 +392,7 @@ Returns from Shadows Over Mourn after prior warfare and the Fey cave experience;
 
 **Inventory / ability change (S81):** [[Campaigns/Sands of Desolation/Other/Unidentified Magical Tricorn Hat|Unidentified Magical Tricorn Hat]] retained; ability to summon the air elemental myrmidon permanently relinquished. Exact name and hat properties unknown.
 
-**S89–90 abilities / inventory:** [[Chef]] feat confirmed; separate mental link with Boofie. [[Belt of Giant Strength|Belt of Stone Giant Strength]] recovered by the party; Veldrin is only a suspected recipient, not confirmed inventory. No Telepathic feat assigned at this checkpoint. Newer player confirmation of bow mechanics, party telepathy and belt custody is reserved for Production integration.
+**S89–91 abilities / inventory:** [[Chef]] feat confirmed; [[Telepathic]] feat confirmed by Dalton’s December 16 reply, separate from Boofie’s link. Dalton confirms that [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] received the [[Belt of Giant Strength|Belt of Stone Giant Strength]], **not Veldrin**. Both arrows of undead slaying were expended in S91. Dalton does not know any conclusive consequence of the suspected [[Elixir of Undeath]] exposure; do not infer transformation or cure. Source: [[Reconstruction/Sands of Desolation/Grand Campaign Review/Supplemental and Deferred Evidence Disposition Register|owner-relayed Dalton clarification, December 16, 2026 (DAL-01–04)]]; [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].
 
 > [!note]- Historical character metadata (OOC)
 > Earlier alignment field: **Lawful Good**. Unverified legacy classification, not a current confirmed alignment.

@@ -354,3 +354,6 @@ The combined form’s earlier attack on Diane’s childhood home is a supported 
 
 > [!warning]- Restricted character knowledge / retrospective evidence
 > Dalton’s uncertain retrospective recollection concerning the City of Brass and possible death is testimony only; no established death, new status or location. Compare the earlier shared-identity evidence, not a confirmed split chronology.
+
+> [!warning]- December 16, 2026 — restricted player clarification (OOC)
+> Emily describes Thrax and [[Worlds/Astodan/People/Drax|Drax]] as having overrun or taken control of the [[Worlds/Astodan/Places/Dwarven Forge|Dwarven Forge]], characterizing it as effectively their kingdom. This is a player-reported territorial development without independent confirmation of its date, scope, political office, military or administrative mechanism, or the brothers’ present locations. Existing location, status, attitude and affiliations remain unchanged; this is not retroactive proof that their earlier Mechanical Wonders role amounted to rule over the kingdom. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].

@@ -97,7 +97,7 @@ world: Astodan
 | Surge Check | A spell of level 1+ triggers a check once per turn; use your **current Surge Die**. Metamagic raises the trigger threshold by +1 for each Sorcery Point spent on a leveled spell. Cantrips do not trigger an ordinary surge check, even with Metamagic (S84 player-confirmed). |
 | d300 Surge Table | When a surge triggers, roll **d100 for the row** and **d20 for the outcome**: 1-5 Bad, 6-15 Neutral, 16-20 Good (unless a feature specifies otherwise). |
 | Instability tracking | Note the current Surge Die in the character sheet; a long rest restores one die stage. |
-| [[Campaigns/Sands of Desolation/Other/Lunitari's Opal Pendant\|Lunitari's Opal Pendant]] | Store up to **3** rolled surges before their effects are revealed; storing a fourth releases the previous three. The last stored surge was discharged through Counterspell in Session 90. **0/3 stored** at the S90 closing checkpoint. Newer pendant storage remains reserved for Production integration; do not look up unrevealed effects. |
+| [[Campaigns/Sands of Desolation/Other/Lunitari's Opal Pendant\|Lunitari's Opal Pendant]] | Store up to **3** rolled surges before their effects are revealed; storing a fourth releases the previous three. The previously stored surge was discharged through Counterspell in Session 90. **0/3 stored** at S90 close and S91 start; **1/3 stored (Neutral 13)** at S91 close, effect unrevealed. Do not look up unrevealed effects. |
 | [[Guidance]] | See [[Campaigns/Sands of Desolation/Other/Guidance - Two Uses\|Guidance - Two Uses]] for the table's house rule. |
 | [[Counterspell]] / [[Dispel Magic]] | Reserve for suitable hostile spells or magical effects. Not every supernatural effect can be counterspelled. |
 | [[Shield]] / [[Absorb Elements]] | Reaction defenses; check available reactions and triggers. |
@@ -141,9 +141,23 @@ Combined full-caster level 17. These are standard **total** long-rest slot capac
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Total | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | 1 |
 
-Higher-level multiclass slots do not establish access to spells of that level from either class. Roll20 remains authoritative for permitted upcasts, preparation and remaining resources. Production retains the dated December 18 Session 91 starting-slot snapshot for later integration; no post-S90 remaining resource count is assigned here.
+Higher-level multiclass slots do not establish access to spells of that level from either class. Roll20 remains authoritative for permitted upcasts, preparation and remaining resources. The dated Session 91 starting-slot snapshot below is distinct from these total capacities; it is not a live tracker.
 
-**S90 closing condition checkpoint:** Permanent Dex 19; S79 STR/INT swap and S84 STR/CON swap (STR 14 / CON 10, 32 maximum HP lost at level 16). Reptilian appearance has no observed mechanical effect and duration is unknown. Pendant empty. Later conditions and actual resources remain reserved for Production integration.
+**S90 closing condition checkpoint:** Permanent Dex 19; S79 STR/INT swap and S84 STR/CON swap (STR 14 / CON 10, 32 maximum HP lost at level 16). Reptilian appearance has no observed mechanical effect and duration is unknown. Pendant empty at S90 close (historical checkpoint).
+
+### Spell Slots — Session 91 Starting Snapshot
+
+*December 18, 2026 · Remaining / total as shown on Roll20 before play. This is a historical checkpoint, not a live tracker; update resources in Roll20.*
+
+| Spell level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Remaining / total | **4/4** | **3/3** | **2/3** | **3/3** | **2/2** | **1/1** | **1/1** | **1/1** | **1/1** |
+
+8th- and 9th-level slots are displayed even where there is no spell of that level listed. Use them only for casts permitted by the actual character sheet and table rules.
+
+HP, AC, class-feature uses, item charges and free-cast availability are not shown in the screenshots; verify those separately.
+
+**Session 91 closing condition checkpoint:** Permanent Dexterity **19** (S90); permanent **+2 Wisdom score** (S91, December 19 sheet displays WIS 16; whether it already includes the surge is unverified; do not add +2 again); gills from a resolved neutral surge, duration and mechanical effect unknown. Reptilian appearance from S90 had no observed mechanical change; resolution not established. Pendant: **1/3**, Neutral 13 stored and its effect unrevealed. Verify current Surge Die, Sorcery Points, HP and remaining spell slots directly on Roll20; the starting-slot snapshot above is historical.
 
 ### Equipment & Combat Reference
 
@@ -154,7 +168,7 @@ Higher-level multiclass slots do not establish access to spells of that level fr
 | [[The Wanderer's Guide to the Multiverse/Treasure/Ring of Spell Storing\|Ring of Spell Storing]] | Listed Dec 19; stores up to five spell levels. Current contents unknown; distinct from [[Campaigns/Sands of Desolation/Other/Ring of Spelling\|Ring of Spelling]]. |
 | [[The Wanderer's Guide to the Multiverse/Treasure/Boots of Elvenkind\|Boots of Elvenkind]] | Silent steps; advantage on relevant Stealth checks, dated sheet confirms item. |
 | [[Campaigns/Sands of Desolation/Other/Weary's Robe of Useful Items\|Weary's Robe of Useful Items]] | Separate robe and patch inventory from Diane's. |
-| [[Campaigns/Sands of Desolation/Other/Lunitari's Opal Pendant\|Lunitari's Opal Pendant]] | See S90 storage checkpoint above and the item note. Do not look up unrevealed effects. |
+| [[Campaigns/Sands of Desolation/Other/Lunitari's Opal Pendant\|Lunitari's Opal Pendant]] | See S90 and S91 storage checkpoints above and the item note. Do not look up unrevealed effects. |
 
 **General rules:** [[DM Screen/DM Screen#✧ Spellcasting|✨ Spellcasting reference]] · [[DM Screen/DM Screen#✧ Combat|⚔️ Combat reference]]
 
@@ -192,4 +206,4 @@ Higher-level multiclass slots do not establish access to spells of that level fr
 *For broad campaign context, visit [[Campaigns/Sands of Desolation/Sands of Desolation|the campaign home]]. For universal game rules, visit [[DM Screen/DM Screen|the DM Screen]].*
 
 > [!note]- Reference evidence
-> [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-19 Weary - Character Sheet.pdf|December 19 character sheet]] (pp. 1–3 and 6–8); owner-supplied Production reference December 19, including December 18 preparation screenshot transcription. Build evidence established by owner confirmation and S88 advancement. The later sheet is not a historical S90 snapshot; later pendant storage, Wisdom and physical condition changes remain reserved for Production integration.
+> [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-19 Weary - Character Sheet.pdf|December 19 character sheet]] (pp. 1–3 and 6–8); owner-supplied Production reference December 19, including December 18 preparation screenshot transcription. Build evidence established by owner confirmation and S88 advancement. The later sheet is not a historical S90 snapshot; S91 pendant storage, Wisdom and physical condition changes are separately dated above.

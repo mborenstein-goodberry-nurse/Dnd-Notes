@@ -8,12 +8,12 @@ tags: []
 ---
 # Grand Campaign Review — Progress Report
 
-**Checkpoint:** December 20, 2026 · Stage 8 Passes 1–2 closed; all Pass 3 substantive closeout decisions owner-approved; final Live Review/local Git checkpoint pending  
+**Checkpoint:** December 20, 2026 · Stage 8 closed; Live Session Integration Passes 1–2 accepted; Pass 3A owner-approved/imported; Pass 3B overlay prepared for Live Review  
 **Historical review cutoff:** Session 90 (legacy Session 94), December 11, 2026  
 **Live campaign checkpoint:** Session 91 — *Lich, Please*, December 18, 2026
 
 > [!info] Progress
-> **7 of 10 stages completed (70% by stage count).** Stage 6 passed final Live Review and the owner confirmed local import and Git checkpoint. All 32 quest records reviewed; Stage 7 all six passes complete; 80/80 mysteries substantively reviewed, final static/simulated QA and owner Live Review complete, local import and Git checkpoint owner-confirmed. Stage 8 Passes 1–2 Live Review/import/Git owner-approved; all 37 inherited IDs dispositioned and retrospective registry 44; Pass 3 historic workflow retirement owner-approved, final Live Review pending. Projected 8/10 stages (80% by stage count) after final acceptance. The 90-session, 27-batch historical reconstruction was completed before this separate Grand Review.
+> **8 of 10 stages completed (80% by stage count).** Stage 6 passed final Live Review and the owner confirmed local import and Git checkpoint. All 32 quest records reviewed; Stage 7 all six passes complete; 80/80 mysteries substantively reviewed, final static/simulated QA and owner Live Review complete, local import and Git checkpoint owner-confirmed. Stage 8 Passes 1–2 Live Review/import/Git owner-approved; all 37 inherited IDs dispositioned and retrospective registry 44; Pass 3 historic workflow retirement, final Live Review, local import and Git checkpoint owner-approved. Integration underway; historical cutoff remains S90. The 90-session, 27-batch historical reconstruction was completed before this separate Grand Review.
 >
 > Production remains the active live vault. SOD-Migration is the historical review workspace until graduation.
 
@@ -28,7 +28,7 @@ tags: []
 | 5 | Items, Equipment & Mechanics | Complete |
 | 6 | Grand Quest Review | Complete |
 | 7 | Grand Mystery Review | Complete |
-| 8 | Supplemental & Deferred Evidence | Substantive closeout approved; final Live Review pending |
+| 8 | Supplemental & Deferred Evidence | Complete |
 | 9 | Technical Vault Audit | Upcoming |
 | 10 | Final Consolidation & Graduation | Upcoming |
 
@@ -37,7 +37,7 @@ Stage 4's final Live Review was approved, including the removal of the empty Dus
 ## Estimated remaining effort
 
 > [!info] Workload outlook
-> **70% complete by stage count.** No revised measured workload percentage is available. Stages 3–5 were among the most intensive reviews; their approved findings reduce the research needed for later stages.
+> **80% complete by stage count.** No revised measured workload percentage is available. Stages 3–5 were among the most intensive reviews; their approved findings reduce the research needed for later stages.
 
 | Stage | Relative effort | Passes |
 | --- | --- | --- |
@@ -46,16 +46,16 @@ Stage 4's final Live Review was approved, including the removal of the empty Dus
 | 5 — Mechanics | High | 6 completed (including closeout) |
 | 6 — Quests | Moderate | 4 completed; closeout Live Review approved |
 | 7 — Mysteries | High | 6 completed; final Live Review and Git checkpoint approved |
-| 8 — Supplemental Evidence | Moderate | 3 passes substantively approved; final Live Review pending |
+| 8 — Supplemental Evidence | Moderate | 3 passes completed; owner Live Review and Git checkpoint confirmed |
 | 9 — Technical Audit | Moderate | 3–5 estimated |
 | 10 — Graduation | Low | 1–2 estimated |
 
-**Stage 7 is complete. Stage 8 — Supplemental & Deferred Evidence is underway.**
+**Stage 8 is complete. Live Session Integration is underway.**
 
 - **Stage 5:** Completed, 111/111 mechanical records reviewed. Earlier character and worldbuilding findings supported review.
 - **Stage 6:** 32/32 actual Quest records reviewed (31 at intake, one approved addition), excluding the Quest Board dashboard. Final query, link and metadata QA complete; closeout Live Review and local Git checkpoint approved.
 - **Stage 7:** 80 actual Mystery records (33 Unresolved, 30 Partially Answered, 17 Resolved), excluding the reference sheet; All six passes closed; 80/80 substantively reviewed (100%), one approved transition (The Necropolis Experiments); final content, static/simulated QA, owner Live Review and Git checkpoint complete. Stage 8 addresses residual questions rather than a renewed wholesale substantive review.
-- **Stage 8:** Focused reconciliation of remaining questions and outstanding clarifications after the preceding reviews.
+- **Stage 8:** Complete; 37 inherited IDs dispositioned, 44 retrospective answers, historical Deferred Evidence retired with original archive retained.
 - **Stage 9:** Technical checks may be extensive, but many can be automated; Mason's effort should primarily involve significant decisions and live Obsidian verification.
 - **Stage 10:** Procedural consolidation and graduation rather than a new substantive investigation.
 
@@ -130,9 +130,9 @@ Reconcile remaining historical player/DM clarifications, revisit outstanding que
 | --- | --- | --- |
 | 1 | Evidence inventory, reconciliation standards and branch boundaries | 37 inherited IDs mapped; prior 41 answers retained at intake; Live Review and Git checkpoint owner-approved |
 | 2 | Outstanding questions, retrospective answers and deduplication | All 37 inherited clusters dispositioned; 44 cumulative answers; 11 decisions and final Live Review/Git owner-approved |
-| 3 | Deferred Evidence retirement, final register and closeout | Seven decisions approved; historical workflow retired for Sands of Desolation, archives retained; final Live Review / Git checkpoint pending |
+| 3 | Deferred Evidence retirement, final register and closeout | Seven decisions approved; historical workflow retired, archives retained; final Live Review / Git checkpoint confirmed |
 
-Both Stage 8 initial snapshots received. Migration retains S90 cutoff and Stage 7 approval; Production contains S91, two separately approved supplemental lore updates and newer other-campaign material. Review newer evidence to avoid duplicate questions without prematurely merging it. No new outreach; evaluate remaining useful factual questions after integration/graduation with Mason. See [[Supplemental and Deferred Evidence Disposition Register]], [[Stage 8 - Pass 1 Review]], [[Stage 8 - Pass 1 Import Manifest]], [[Stage 8 - Pass 2 Review]] and [[Stage 8 - Pass 2 Import Manifest]]. Pass 2 did not change primary records or Mystery/Quest statuses. Provisional clarification queue retained for post-graduation verification, no outreach. Pass 3 substantive retirement/closeout approved; formal Stage 8 acceptance pending the final owner Live Review and Git checkpoint. Historical ledger retained in excluded Reconstruction with archive notice; Chapter 15 Session Questions, Campaign Mysteries, Low Priority govern normal live maintenance; general historical procedures unchanged for other campaigns. Post-graduation review of the provisional historical outreach list before any messages. See [[Stage 8 - Pass 3 Review]] and [[Stage 8 - Pass 3 Import Manifest]]. Next checkpoint [[Live Session Integration - Roadmap Addendum|Live Session Integration]] after Stage 8 final acceptance; then canonical transcript renumbering before Stage 9 and Stage 10 graduation.
+Both Stage 8 initial snapshots received. Migration retains S90 cutoff and Stage 7 approval; Production contains S91, two separately approved supplemental lore updates and newer other-campaign material. Review newer evidence to avoid duplicate questions without prematurely merging it. No new outreach; evaluate remaining useful factual questions after integration/graduation with Mason. See [[Supplemental and Deferred Evidence Disposition Register]], [[Stage 8 - Pass 1 Review]], [[Stage 8 - Pass 1 Import Manifest]], [[Stage 8 - Pass 2 Review]] and [[Stage 8 - Pass 2 Import Manifest]]. Pass 2 did not change primary records or Mystery/Quest statuses. Provisional clarification queue retained for post-graduation verification, no outreach. Pass 3 substantive retirement/closeout approved; formal Stage 8 acceptance owner-confirmed. Historical ledger retained in excluded Reconstruction with archive notice; Chapter 15 Session Questions, Campaign Mysteries, Low Priority govern normal live maintenance; general historical procedures unchanged for other campaigns. Post-graduation review of the provisional historical outreach list before any messages. See [[Stage 8 - Pass 3 Review]] and [[Stage 8 - Pass 3 Import Manifest]]. Current checkpoint [[Live Session Integration - Roadmap Addendum|Live Session Integration]]: Passes 1–2 accepted; Pass 3A accepted/imported; Pass 3B awaiting owner import and Live Review. Then canonical transcript renumbering before Stage 9 and Stage 10 graduation.
 
 ### Additional closeout checkpoints
 
@@ -171,7 +171,7 @@ Do not blindly overwrite either branch or assume overlays capture all local edit
 
 ### Graduation checklist
 
-- [ ] Complete Stages 5–8 and settle or explicitly disposition substantive decisions.
+- [x] Complete Stages 5–8 and settle or explicitly disposition substantive decisions.
 - [ ] Account for every post-cutoff live session up to the integration checkpoint.
 - [ ] Resolve or document overlapping Production/Migration changes.
 - [ ] Complete paired legacy transcript renumbering and reference validation.
@@ -224,3 +224,13 @@ If the remaining review, live integration, technical audit and graduation are co
 - [[Live Session Integration - Roadmap Addendum]]
 
 Suggested Obsidian location: `Reconstruction/Sands of Desolation/Grand Campaign Review`. This note is a checkpoint report, not a replacement for the master register or approved integration addendum.
+
+## Live Session Integration checkpoint
+
+Three-way intake complete and Pass 2 all ten decisions owner-approved. Approved live and recovered evidence is integrated now, not deferred to another substantive review after graduation. Pass 3A character/equipment/mechanics overlay accepted/imported; Pass 3B prepared; continue 3C and 4 after owner Live Review. [[Live Session Integration - Pass 2 Review]] · [[Live Session Integration - Pass 3A Review]]. Preserve Production and both local configurations.
+
+## Live Session Integration — Pass 3B checkpoint
+
+- Pass 3A spot checks approved and import reported by Mason; local commit not explicitly confirmed.
+- Pass 3B: 32 worldbuilding/history/divine overlaps reconciled; cumulative 48/70 (68.6%). Remaining 22 overlap records and 16/36 independent Production changes in 3C.
+- Stage count unchanged: 8/10 accepted. Stage 9 integrated audit, canonical transcript renaming and Stage 10 promotion/retirement remain separate. See [[Live Session Integration - Pass 3B Review]].

@@ -378,3 +378,8 @@ if (mysteries.length) {
 > Emily’s May 13, 2026 recollection named Drax and suggested an event within the group caused its breakup; her December 3 account tentatively names Thrax. Wiley’s December 4–5 clarification and Mason’s December 14 confirmation supersede the earlier conflicting roster: Thrax is the original historical member, not Drax as a sixth member. Exact identity of the person in Soren’s vision and the causal relationship to the group’s dissolution remain unresolved. Preserve the original source dialogue and artwork.
 
 **Historical membership standard:** The five corroborated members are Godric Griffith, Graves Hellborne, Thrax, Karnet and Zayn Elrash. The party disbanded before the Equalizer War; all five core profiles now record Former historical membership, not current allegiance, after the Pass 4 correction to Godric. Sylas supplied and supported the group but is not established as a formal core member; Drax is not an additional member on the retrospective evidence. Full roster recognition during S40 and the fifth figure’s identity in Soren’s private vision remain distinct questions.
+
+> [!warning]- Session 91 — former membership and protection (OOC)
+> Wiley reiterates Graves Hellborne’s former membership and indicates it affords him protection in the current crisis. This does not establish a reconstituted group, political alliance mandate or formal current membership.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

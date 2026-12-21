@@ -4,12 +4,12 @@ date: 04-23-2026
 world: Astodan
 tags: []
 attitude: Hostile
-summary: Guarded sunken necropolis with apparent planar boundary, self-repairing multi-level dungeon, undead experiments and soul-powered apparatus.
+summary: 'Guarded sunken necropolis with planar boundary, regenerative dungeon, undead experiments and soul-powered apparatus. False lich defeated in S91; true Xerac and expected army unaccounted for.'
 status: Active
 campaigns:
   - Sands of Desolation
 locationType: Large City
-statusAsOf: "[[Experimental Gloryholes]]"
+statusAsOf: "[[Lich, Please]]"
 parentLocation: "[[Gilded Lands]]"
 map:
 location:
@@ -76,6 +76,8 @@ The party identifies this place as the Necropolis in Session 70, describes Xerac
 
 The current expedition finds a magically sustained sandstorm around the city, an existing Forbiddance and an apparent planar boundary: inside, the sky remains dark and the exterior is no longer visible. Exact planar arrangement is unknown. Ordinary wisps guide visitors; [[Anyone]] and [[Everyone]] are distinct unidentified watchers. Grayson recalls the first-level grave guides and fourth-level undead laboratory; the party explores Level 2 and Level 3 before reaching the lower laboratory in S90.
 
+The expedition encounters organized patrols, experimental undead, isolated opponents and functioning infrastructure, but surprisingly few inhabitants compared with the site’s historical corpse collection and Grayson’s recollections of a normally staffed arena. Xerac has not personally confronted the party by S90; Everyone’s S89 report that the master is present in the dungeon remains testimony. The scale, destination and purpose of the apparent emptying remain unresolved; see [[The Emptying Necropolis]].
+
 ### Level 2 — observed areas
 - Pristine crossroads and concealed gelatinous-cube cleaner room; magical doors can switch between Knock and Arcane Lock with raw energy. Walls and doors regenerate in place, but detached fragments do not.
 - Four labelled tombs: Heart, Mind, Body, Soul; inscription Anyone above a doorway. Contents and relationship to the watcher unknown.
@@ -91,18 +93,24 @@ The current expedition finds a magically sustained sandstorm around the city, an
 - Larger coliseum: metal walls and elevated platforms above stone and sand, ethereal skeleton audience, six black-metal restraints holding Leshy. Radiant attacks break restraints and release necrotic vapor. Modified bear-like beast (Blitzbone) and basilisk (Death Gazer Gore). Undead priest uses gathered skeleton souls to revive them (50 and 34 reported), inflicts paralysis with soul blades, and becomes a flaming skull on death. All three defeated by S88; Leshy is freed. In S89 Phoebe removes an undead parasite from Leshy’s core; the damaged tissue cannot be restored, and his maximum HP loss is permanent (see [[Leshy]]). No verified statblocks.
 
 - **Regenerative masonry:** A check of **26** establishes necrotic regeneration based on undead rebirth; contiguous material of the same type and origin can repair itself. Detached pieces cannot regenerate on their own.
-- **Infusion Forge:** Suspended hammer, anvil, quarry, tanks supplied by the aquatic exhibit, essence-infusing runes and lever. The tanks are supplied by the aquarium; the full power and infusion process remains unverified in the historical sources. The recovered [[Necrotic Infusion Hammer]] and [[Necrotic Infusion Scroll]] work together; the large forge emits a shockwave on activation, destroys the bone/wood samples and erases some scroll inscriptions. The lever operator is protected by an aura. A **20 Investigation** check indicates dead or infused material, ritual setup and substantial magic are needed. Complete manufacturing process unverified.
+- **Infusion Forge:** Suspended hammer, anvil, quarry, tanks supplied by the aquatic exhibit, essence-infusing runes and lever. The tanks are supplied by the aquarium. Later player clarification identifies an additional arcane contribution by the undead kraken besides the water; exact transmission, nature and necessity remain unknown. The recovered [[Necrotic Infusion Hammer]] and [[Necrotic Infusion Scroll]] work together; the large forge emits a shockwave on activation, destroys the bone/wood samples and erases some scroll inscriptions. The lever operator is protected by an aura. A **20 Investigation** check indicates dead or infused material, ritual setup and substantial magic are needed. Complete manufacturing process unverified.
 - **Aquatic exhibit:** Phoebe’s deity enters and transforms the undead kraken, which shatters the containment structure. Flooding blocks the previous route to the unexplored portions, including the second arena and obelisks. No conclusion that the entire floor is destroyed.
 - **Rest area:** Ordinary repair smithy, medical station (six healing potions recovered), junction with freight elevator and spiral stairs down to Level 4.
 
-### Level 4 — laboratories (observed S90)
+### Level 4 — laboratories (observed S90–91)
 - **Entrance:** Iron locked door with Xerac and Skeletor shrines. Statues contain magical energy derived from corrupted faith of deceased souls, used for ritual, infusion and experimentation. Grayson infuses his flintlock.
 - **Disinfection chamber:** 45-foot by 5-foot bridge across a pit, large purple death crystals and wall apertures. Unauthorized passage triggers necrotic magic resembling Finger of Death and an unidentified bright light requiring a Wisdom save in Grayson’s case. Grayson’s former authorization is revoked. Undercommon runes permit passage; party destroys the crystals. Freight elevator route unverified.
 - **Containment corridor:** Six numbered experiment cells and an unmarked exit. No. 3 contains blood, bones, torture implements, spent Revivify scrolls and an undead/ooze-like experiment that mimics a loved one (Gavin in Diane’s case); defeated. Anyone says experiments alter life. Five other rooms remain unopened; exact purposes unknown.
-- **Hexagonal chamber:** Huge skeletal stone-armored statue with green gemstone eyes and swords. A **30 Arcana** check identifies it as a sacred statue associated with an Eidolon. Neither animation nor combat had occurred at session end.
+- **Hexagonal chamber:** Huge skeletal stone-armored statue with green gemstone eyes and swords. A **30 Arcana** check identifies it as a sacred statue associated with an Eidolon. Neither animation nor combat had occurred at S90 session end; the subsequent manifestation and bypass are recorded below.
+
+- **Shrine junction:** Six-armed statue manifests an Eidolon; gilded shrine to the rear, bone and flesh pits via worn right passage, regal left passage to the throne-room complex. Shrine bypassed; guardian not defeated.
+- **Runic doors and containment chamber:** Advanced Undercommon Glyph of Warding apparatus alters access to rooms; Hisirdoux rewrites/bypasses locks. Four necrotic chains restrain a screaming flesh-and-metal experiment with a shattered mind. Door locking mechanism destroyed, chains left intact; Grayson wedges a shovel at the door.
+- **Forbidden library and Genitorium:** Long library with introductory necromancy volumes and forbidden texts; wailing souls beyond Genitorium door. Watchers describe the chained creature as an early failed test that demonstrated what was possible. Its exact purpose and creator remain uncertain.
+- **Throne room:** False lich resembling Xerac, two undead honor guards, summoned Allips, four elemental containment crystals. Watchers siphon party healing and restore the lich; total **292 HP** of healing amassed. False lich defeated; watchers extinguish and remaining undead collapse/disintegrate. Actual Xerac and expected bulk of the undead army not found.
+- **Elemental crystals (post-session):** Undiluted elemental energy in ancient necrotic/interplanar-chaos shells. Grayson breaks a fragment off one crystal, triggering **85 raw arcane damage**; retains [[Necropolis Elemental Crystal Fragment]]. No equivalence to earlier Death Gems or security crystals established.
 
 ### Lower levels — testimony
-Grayson knows levels 3–4 from past service, usually reached via Xerac’s teleportation. Level 4 contains an undead laboratory and is the usual location of experimental zombies, described by Grayson as having pulsating greenish pustules and protruding bones. They are designed to explode near a threat and spread material that gradually takes over a host and creates additional zombies. Their exact name and mechanics remain unknown; these are campaign-specific observations, not a verified bestiary statblock. Level 3 is directly explored in Sessions 86–89 and Level 4 in S90; the experimental zombies specifically described above have not been verified as a standard statblock.
+Grayson knows levels 3–4 from past service, usually reached via Xerac’s teleportation. Level 4 contains an undead laboratory and is the usual location of experimental zombies, described by Grayson as having pulsating greenish pustules and protruding bones. They are designed to explode near a threat and spread material that gradually takes over a host and creates additional zombies. Their exact name and mechanics remain unknown; these are campaign-specific observations, not a verified bestiary statblock. Level 3 is directly explored in Sessions 86–89 and Level 4 in S90–91; the experimental zombies specifically described above have not been verified as a standard statblock.
 
 ## Notable Locations
 ```dataviewjs
@@ -729,6 +737,8 @@ if (results.length) {
 - **[[Krack a Lackin]] (Session 89):** Investigates regenerative material, activates the forge and sees the aquatic exhibit flood; reaches Level 4 stairs.
 - **[[Experimental Gloryholes]] (Session 90):** Investigates corrupted faith shrines, disables disinfection security, defeats Experiment No. 3 and reaches sacred statue chamber.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Bypasses the Eidolon shrine, opens advanced runic doors, investigates the chained experiment and forbidden library, defeats the false lich in the throne room, and studies its elemental crystals. These are local discoveries and victories, not proof the Necropolis is neutralized.
+
 ## Additional Details
 
 
@@ -738,3 +748,6 @@ if (results.length) {
 
 > [!warning]- Stage 2 — restricted supplemental evidence
 > Wiley confirms the gladiatorial beasts' names **Blitzbone** and **Death Gazer Gore**. The priest's name/title and interval since the arena’s last use remain undetermined. The earlier spellings remain in original sources; no complete creature statblocks are known or added. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-14 Supplemental Text Clarifications - Owner Relay|December 14 owner-relayed clarifications]].
+
+> [!warning]- December 15–16, 2026 — supplemental player knowledge
+> Wiley emphasizes that the site has collected corpses of the kingdom’s dead (victors, losers and beasts) throughout its history, yet the expected major undead force is not visible to the party. The reason for its absence and Xerac’s lack of intervention are not disclosed. The apparent absence does not mean no undead remain or that the site is abandoned. Mason subsequently confirms the aquatic exhibit’s creature was an undead kraken and contributed something arcane to the forge in addition to the aquarium supplying water. No exact process, effect of losing the kraken or subsequent destination is established. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-15 - Production Supplemental Update|December 15 Production supplemental update]].

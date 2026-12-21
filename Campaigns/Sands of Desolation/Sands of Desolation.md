@@ -421,6 +421,7 @@ if (sessions.length) {
 - [[Campaigns/Sands of Desolation/Other/Guidance - Two Uses|Guidance - Two Uses]] — another creature, caster rolls, two uses per casting.
 - [[Campaigns/Sands of Desolation/Other/Haste - Additional Cantrip Action|Haste - Additional Cantrip Action]] — additional action may cast a cantrip.
 - [[Campaigns/Sands of Desolation/Other/Vital Hit|Vital Hit]] — called attacks against vital points.
+- [[Campaigns/Sands of Desolation/Other/Invisibility - Nonoffensive Spellcasting|Invisibility - Nonoffensive Spellcasting]] — nonoffensive spells do not end Invisibility (reinstated S91).
 - **Flanking is not allowed** as a standing campaign rule.
 
 ### Character-specific and homebrew mechanics

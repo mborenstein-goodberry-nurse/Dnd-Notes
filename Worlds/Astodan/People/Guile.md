@@ -317,7 +317,7 @@ No Guile encounter is documented in reconstructed Sands of Desolation Sessions 0
 
 **Session 52 knowledge:** Narci describes each of the greater forces as having an associated greater entity and Chosen. The forces cannot ordinarily intervene unless the fabric of existence is severely threatened (A12, 01:32-01:35). The specific earlier-campaign associations and creation chronology below retain their original retrospective provenance.
 
-**Chosen count unresolved:** Narci describes the normal grant of power to one prepared individual (A12, 01:32). The retrospective account of two Chosen for Guile remains attributed to players; neither an exception nor an error is established.
+**Chosen count unresolved:** Narci describes the normal grant of power to one prepared individual (A12, 01:32). The retrospective account of two Chosen for Guile remains attributed to players. S91 restricted evidence further supports multiple Chosen; their exact count, identities and selection rules remain unconfirmed.
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Retrospective world lore and earlier-campaign testimony. Earlier retrospective evidence; only the specific facts documented in the Session 52 history are now shared in-character knowledge.*
@@ -338,3 +338,8 @@ No Guile encounter is documented in reconstructed Sands of Desolation Sessions 0
 **Status and scope (Stage 3):** Alive reflects the owner-approved continued-survival standard for an established Creator, not a new direct sighting. No unexplained location or alignment is assigned. Narci’s Session 52 testimony describes the greater forces and their Chosen; it does not establish that all gods, Chosen, vessels or patrons function identically.
 
 Kona’s apparent Session 43 communication is not evidence of patronage or conversion; [[Bahamut]] is his established deity. Guile’s two reported Chosen remain unverified as individuals.
+
+> [!warning]- Session 91 — Chosen succession (OOC)
+> Emily believes selection criteria change each time. She refers to one of his current Chosen having challenged those who acted against her people, providing further evidence for multiple current Chosen, but exact identities, formal count and selection rules remain incompletely established. Do not assign a good/evil pair or change arch-being identities. Emily’s written input and Wiley’s supplemental conversation are player-level evidence, not general party knowledge.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

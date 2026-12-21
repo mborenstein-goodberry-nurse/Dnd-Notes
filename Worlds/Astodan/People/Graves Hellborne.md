@@ -386,3 +386,8 @@ Spore remains documented here, not as a separate creature profile. Damascus rema
 
 > [!note]- Legacy alignment (OOC)
 > Prior recorded alignment: **Unaligned**. Independent confirmation was not located in the in-scope evidence review; current alignment metadata is Unknown. The prior value is retained here for provenance, not established canon.
+
+> [!warning]- Session 91 — Chosen identity and protection (OOC)
+> Wiley confirms Graves is Hostility’s Chosen and his historical membership in [[Arcana Unleashed]] affords protection. Emily confirms the current Chosen must be defeated in a prescribed one-on-one fight to the death by any successor. No direct confrontation, new Graves sighting, or change to present-day Arcana Unleashed membership is established.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

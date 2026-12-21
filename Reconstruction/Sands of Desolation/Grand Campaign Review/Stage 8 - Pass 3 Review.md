@@ -1,7 +1,7 @@
 # Stage 8 — Pass 3: Deferred Evidence Retirement and Stage 8 Closeout
 
 **Date:** December 20, 2026.
-**Status:** All seven substantive closeout decisions owner-approved; final Stage 8 Live Review/local import/Git checkpoint pending. Stage 8 substantive review finished; accepted stage count remains 7/10 until final owner confirmation, projected 8/10 (80% by stage count).
+**Status:** All seven substantive closeout decisions and final Stage 8 Live Review/local import/Git checkpoint owner-approved December 20, 2026. Stage 8 closed; 8/10 stages accepted (80% by stage count). See final owner checkpoint below.
 **Pass 2:** Owner explicitly approved all six Live Review checks and confirmed import/local Git commit.
 **Baseline:** Stage 8 Initial Migration upload plus previously approved/imported Stage 8 Passes 1 and 2 overlays. Production Stage 8 Initial reference-only; no local Git ancestry or worktree independently inspected. Historical cutoff canonical S90 (legacy S94), Dec 11, S49.5 excluded from substantive scope. Latest known Production checkpoint S91, Dec 18.
 
@@ -42,3 +42,7 @@
 No source, asset, primary campaign/world record, metadata status, shared Handbook/template/other campaign file or Production change. No branch operation or external message sent. All working review docs retained in the designated excluded reconstruction paths, except existing root progress report. Earlier local state owner-reported; no independent Git or live Obsidian validation. On owner final approval record Stage 8 completion and progress 8/10, then begin separate Live Session Integration checkpoint.
 
 See [[Stage 8 - Pass 3 Import Manifest]], [[Supplemental and Deferred Evidence Disposition Register]], [[Deferred Evidence Ledger]], [[Master Review Register]], [[Review Standards and Scope]], [[Live Session Integration - Roadmap Addendum]].
+
+## Final Stage 8 owner checkpoint
+
+December 20, 2026: Mason confirmed final Live Review, import and Git commit complete and current. All seven checks accepted. **Stage 8 closed; 8/10 stages complete (80% by stage count).** Owner PowerShell outputs confirm both worktrees clean at integration intake. Historical ledger and 44 retrospective answers preserved; no increment. See [[Live Session Integration - Pass 2 Review]] and [[Live Session Integration - Pass 3A Review]].

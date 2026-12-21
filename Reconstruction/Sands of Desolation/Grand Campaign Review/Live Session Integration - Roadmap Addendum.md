@@ -2,7 +2,7 @@
 
 **Roadmap addendum — approved by Mason, December 19, 2026.**
 
-**Status:** Scheduled next after Stage 8 final owner Live Review/import/Git checkpoint; Stage 8 Pass 3 substantive closeout decisions approved December 20, 2026. No integration performed yet.
+**Status:** Stage 8 final owner acceptance confirmed December 20, 2026. Live Session Integration Passes 1–2 approved; Pass 3A approved and imported by Mason; Pass 3B worldbuilding/history/divine overlay prepared for owner Live Review. Production not promoted.
 
 ## Placement
 
@@ -73,3 +73,12 @@ At integration start request/record the latest Production and SOD-Migration comm
 7. Post-graduation historical clarification review: compare final integrated questions against any newer answers and prior outreach, prepare useful recipient-specific factual questions for Mason only. Normal new live-session questions can be handled in Production throughout; no historical counter restart.
 
 The full semantic integration is its own checkpoint, not completed by Stage 8. Source renumbering is later and distinct. Use review-style numbered decisions, explicit import manifest, static/visual verification and owner Git checkpoint at each appropriate gate. No standalone new grand-review stage or arbitrary source rename is authorized by this handoff.
+
+## Accepted reconciliation intake and implementation sequence
+
+- Verified archive common ancestor and owner worktree output: [[Live Session Integration - Pass 2 Review]]. After line-ending normalization: 2,253 unchanged, 521 Migration-only changes (377 edits, 143 additions, 1 deletion), 36 Production-only changes (6 edits, 30 additions), 70 overlapping records (24 text-clean, 46 textual conflicts). Hidden configuration intentionally excluded.
+- Pass 3A: character, equipment, mechanics; import essential SOD independent evidence/journal/linked dependencies early to maintain cross-links. Other independent Production changes are deferred to 3C. [[Live Session Integration - Pass 3A Review]].
+- Pass 3B: worldbuilding, historical lore, divine relationships. Pass 3C: journals, quests, mysteries, theory notes and remaining independent Production changes. Pass 4: validation and final owner Live Review.
+- New approved evidence is integrated now; historical register remains frozen. After graduation, recheck only residual useful factual outreach against current Production; no repeat substantive review. Source renumbering is a separate later checkpoint; Stage 9 and Stage 10 remain upcoming.
+
+**Pass 3B checkpoint:** 32 overlapping worldbuilding, historical and divine records reconciled. Cumulative 48/70 overlaps; remaining 22 and 16 independent Production changes belong in 3C. No local Git operation verified; confirm commits before the next checkpoint. [[Live Session Integration - Pass 3B Review]].

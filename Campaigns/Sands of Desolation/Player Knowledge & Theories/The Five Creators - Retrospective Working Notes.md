@@ -60,13 +60,13 @@ Wiley confirmed in the November 18 recording that the gods **embody the concepts
 
 ## Chosen and arch-beings
 
-**Wiley confirmed (05:51-06:45):** The Five created arch-beings around **20-50 years after the Five's emergence** (approximate estimate). The arch-beings are the **eldest of their respective entity types**. Chosen came later, from sentient beings. The exact method of selecting or empowering a Chosen was not fully explained.
+**Wiley confirmed (05:51-06:45):** The Five created arch-beings around **20-50 years after the Five's emergence** (approximate estimate). The arch-beings are the **eldest of their respective entity types**. Chosen came later, from sentient beings. The exact method of selecting or empowering a Chosen was not fully explained at that checkpoint; see the restricted Session 91 succession update below.
 
 | Creator | Chosen (retrospective knowledge) | Associated arch-being(s) | Evidence |
 | --- | --- | --- | --- |
 | [[Worlds/Astodan/People/Guile\|Guile]] | Two; identities unverified (Jordi only suggested) | [[Worlds/Astodan/People/Iferit\|Iferit]] (Arch Fiend); [[Worlds/Astodan/People/Intrix\|Intrix]] (Archdevil, later restricted clarification) | Old player reference + fellow-player account; December 14 owner-relayed clarification |
 | [[Worlds/Astodan/People/Dread\|Dread]] | Jodie, reportedly appointed at prior campaign conclusion; current mantle unconfirmed | [[Worlds/Astodan/People/Withengar\|Withengar]] (Arch Devil) | Previous-campaign testimony / old reference |
-| [[Worlds/Astodan/People/Hostility\|Hostility]] | Unconfirmed current Chosen; see restricted historical hint below | [[Worlds/Astodan/People/Havoc\|Havoc]] (Arch Demon; relationship high-confidence player account; Wiley confirms demon) | Old reference + DM type confirmation |
+| [[Worlds/Astodan/People/Hostility\|Hostility]] | [[Graves Hellborne]] (confirmed S91, OOC) | [[Worlds/Astodan/People/Havoc\|Havoc]] (Arch Demon; relationship high-confidence player account; Wiley confirms demon) | Old reference + DM type confirmation; Chosen confirmed in Session 91 supplemental recording |
 | [[Worlds/Astodan/People/Vigor\|Vigor]] | [[Worlds/Astodan/People/Narci\|Narci]], blind monk | **[[Worlds/Astodan/People/Bastion\|Bastion]] (Arch Elemental)** | **Wiley confirmed Bastion** 08:39-08:50; Narci from player |
 | [[Worlds/Astodan/People/Purity\|Purity]] | Ghidorah, dragon reportedly in Islands of Moorne | **Unidentified**; not met in the player recollections | Fellow-player account; Aureal remains an unresolved old name |
 
@@ -114,9 +114,9 @@ A09, 02:04-02:13: Soren's unnamed patron calls him a child of change, directs hi
 
 ## Unresolved questions — await appropriate campaign evidence
 
-- Guile’s two Chosen remain unknown; Intrix’s type is now resolved in restricted evidence. Do not seek unrevealed identities.
+- Guile’s reported multiple Chosen remain individually unidentified; Intrix’s type is now resolved in restricted evidence. Do not seek unrevealed identities.
 - Purity's arch-being and the legacy Aureal/Arch Angel references remain unidentified. Await appropriate evidence rather than asking for unrevealed identities.
-- Exact status of Hostility's Chosen and circumstances of Havoc's binding remain unresolved; see the restricted former-Chosen evidence below. Avoid spoiler-seeking outreach.
+- Hostility’s current Chosen is identified in restricted S91 evidence; the circumstances of Havoc’s binding remain unresolved. Avoid spoiler-seeking outreach.
 - Historical eras, the Equalizer War and Wastes chronology, City of Brass/City of Rust distinction and Caldera overlap were reconciled to current evidence in Passes 1, 4 and 5. See [[Historical Chronology Register]] and [[Cosmology and Planar Continuity Register]]. Precise ancient dates, mechanisms, interplanar rules and layers remain unresolved. Prior review questions are retained as context, not instructions to seek spoilers.
 
 ## Source provenance
@@ -134,6 +134,25 @@ A09, 02:04-02:13: Soren's unnamed patron calls him a child of change, directs hi
 The Five and established named gods/arch-beings are recorded Alive unless meaningful contrary evidence exists; this is a cataloguing presumption, not a new manifestation. Divine domains, attitudes, alignments, individual mechanics and classifications remain independent. The Five’s constraints do not automatically extend to lesser gods. A personal champion, devotee or pact-holder is not necessarily a Chosen.
 
 > [!warning]- Restricted former-Chosen evidence
-> Intrix privately hints that Soren formerly served as a Chosen of Hostility. No identity, exact history or current mantle is established. Compare the prior shared-body history of Intrix/Iferit with Drax/Thrax and the trio only as parallels, not an identical mechanism. [[Private Encounter - The Trio in the Pirate Kingdom]].
+> Intrix privately hints that Soren formerly served as a Chosen of Hostility. Soren’s former identity and exact history remain unestablished; restricted S91 evidence identifies the current holder separately. Compare the prior shared-body history of Intrix/Iferit with Drax/Thrax and the trio only as parallels, not an identical mechanism. [[Private Encounter - The Trio in the Pirate Kingdom]].
 
 **Stage 4 disposition:** Existing retrospective DM-confirmed foundations remain distinguished from testimony and unresolved particulars. The five Creators, Chosen succession, vessel persistence, arch-being creation, mortal devotion and patronage are not a universal power hierarchy. Keep Legacy Arch Demon Notes as evidence and retain the private source boundaries; do not change character associations, generic rules or mystery status.
+
+## Session 91 — Chosen succession (OOC)
+
+| Creator | Succession evidence from Emily's written clarifications |
+| --- | --- |
+| [[Hostility]] | Prescribed one-on-one fight to the death; winner keeps or takes title. Wiley identifies the incumbent as [[Graves Hellborne]]. [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] serves Hostility directly but is not Chosen. |
+| [[Vigor]] | Mentor and mentee; successor defeats mentor in a nonlethal duel when ready. Narci's intent regarding Warrick predates this disclosure; transfer not established. |
+| [[Dread]] | Surpass incumbent's fear and chaos, often defeating/killing incumbent; exact formal procedure incompletely established. |
+| [[Guile]] | Criteria apparently change between appointments; one current Chosen challenged those acting against her people. Multiple Chosen supported, identities and exact count not fully confirmed. |
+| [[Purity]] | Same Chosen throughout known history; succession method unknown. Purity of heart is conjecture, not a confirmed rule. |
+
+Preserve the distinction between a Creator, an associated arch-being, a Chosen and a subordinate or direct servant. No assignment based on speculative suitability of PCs. These disclosures are OOC; earlier in-character knowledge tables retain their historical perspective.
+
+*Sources: Emily’s written Session 91 input and Wiley’s supplemental recording; [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*
+
+> [!warning]- December 16, 2026 — shared existential threat (OOC)
+> Emily reports that even gods with differing interests and usual personal ambitions are cooperating in response to a catastrophe that threatens their own existence and the world as it is known. She cites the effort by Phoebe and Alathrax to free [[Worlds/Astodan/People/God of the Deep|God of the Deep]] (**Cthulhu**) as a potential source of help and recalls Wiley warning that the party may become desperate enough to seek unlikely allies.
+>
+> This is broad player-reported setting context, consistent with Narci’s earlier statement that existential threats can permit intervention, not a formal organization, a complete list of cooperating gods or Chosen, a new hierarchy, a declaration that every deity is allied, or a confirmed commitment from any particular entity. Preserve distinctions among Creators, other gods, their Chosen and arch-beings. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].

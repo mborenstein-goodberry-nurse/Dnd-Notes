@@ -6,7 +6,7 @@ campaign: Sands of Desolation
 world: Astodan
 rarity: null
 attunement: false
-summary: Thornwick’s original cursed axe, recovered in altered form in S83 and transformed again by Wasabi in S84; Grayson holds it.
+summary: Thornwick’s original cursed axe, recovered in altered form in S83 and transformed again by Wasabi in S84; Grayson is the last confirmed holder, current custody uncertain.
 tags: []
 aliases: []
 ---
@@ -58,3 +58,5 @@ Wasabi becomes smoke and transforms into the axe; its appearance changes and Wil
 ### Stage 5 — reviewed evidence
 
 - **Metadata at S90:** the original weapon was described as Legendary by Dalton; this is retained as a historical property, not assigned to the new feline form. The present form’s rarity and attunement requirement remain unknown. Grayson’s failed attunement is not proof of a particular prerequisite or curse. Keep one continuity record; [[Campaigns/Sands of Desolation/Other/Fairy Avenger|Thorn’s Wick]] remains a separate weapon. See [[Campaigns/Sands of Desolation/Session Journal/Daniel's Last Session|Daniel's Last Session]] and [[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]].
+
+- **S91 follow-up (OOC):** The transformed axe is discussed; a possible subsequent transfer is raised but not verified. Grayson remains last confirmed holder (S84), not necessarily current holder. No new custodian, attunement, rarity or properties inferred. *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

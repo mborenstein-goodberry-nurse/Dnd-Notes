@@ -5,9 +5,9 @@ date: 12-14-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Undead
-statusAsOf: '[[Experimental Gloryholes]]'
-attitude: Indifferent
+status: Unknown
+statusAsOf: '[[Lich, Please]]'
+attitude: Hostile
 location: '[[Hallowed Bastion]]'
 home: null
 origin: null
@@ -20,7 +20,7 @@ relations:
   type: Reported creator of composite undead
   certainty: Anyone’s own testimony S86
 aliases: []
-summary: Greater undead watcher in the Necropolis; reports Xerac created them from many individuals.
+summary: 'Necropolis watcher; with its fellow watcher siphons healing to sustain the false lich in S91. Extinguishes after its defeat; ultimate fate unknown.'
 portrait: null
 tags: []
 ---
@@ -60,7 +60,7 @@ tags: []
 
 A medium-sized luminous orb resembling an unusually large will-o’-wisp. It and [[Everyone]] describe themselves as watchers, communicate with one another and understand Undercommon; the DM confirms each has triple-digit HP, with exact totals unknown. They indicate the visitors were expected and call gelatinous cubes cleaners. Grayson later recognizes both as resembling modified will-o’-wisps, distinct from the ordinary grave guides on the first level.
 
-Anyone is associated with a doorway inscribed Anyone near four tombs labelled Heart, Mind, Body and Soul. Their contents were not inspected; an amalgamation or link to Anyone's constituents is a party theory. Hisirdoux identifies Anyone as unusual greater undead. Anyone credits Xerac with making it from many individuals, believes fulfillment of its role may free part of it, and says its master listens through the watchers. The full purpose, means of creation, loyalty, and nature of the constituent individuals remain unverified.
+Anyone is associated with a doorway inscribed Anyone near four tombs labelled Heart, Mind, Body and Soul. Their contents were not inspected; an amalgamation or link to Anyone's constituents is a party theory. Hisirdoux identifies Anyone as unusual greater undead. Anyone credits Xerac with making it from many individuals, believes fulfillment of its role may free part of it, and says its master listens through the watchers. The full purpose, means of creation, loyalty, and nature of the constituent individuals remain unverified. In S91 the watchers siphon healing to sustain the false lich; both extinguish after its defeat.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -300,8 +300,10 @@ if (mysteries.length) {
 - **[[Krack a Lackin]] (Session 89):** Discusses the dead returning as part of the dungeon; Grayson's Arcana 18 identifies both as resembling modified wisps. Withdraws during flooding and reappears at the stairs to Level 4.
 - **[[Experimental Gloryholes]] (Session 90):** Accompanies the group to Level 4 and says the experiments are intended to alter life, without specifying the individual projects.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Describes an early flesh-and-metal experiment as a failed test that established possibility and denies being a guide. Participates with the other watcher in collecting healing energy and replenishing the false lich. Together the watchers amass **292 HP** of healing (not either watcher’s own HP). Both extinguish after its defeat; whether destroyed, released or otherwise departed remains unknown. Their last demonstrated actions were hostile; retain historical earlier attitudes in the record.
+
 ## Additional Details
 
 *Source: A45–49, approved journals and player review; [[Batch 25 - Reconstruction Record]].*
 
-**Attitude:** Indifferent; useful information and guidance do not establish friendship or an allegiance distinct from its reported watcher role. Xerac is the reported creator; neither that testimony nor the master-listening claim proves an entire command structure, all creation mechanics or Everyone’s identical origin. [[The Watchers and the Four Tombs]] remains Partially Answered.
+**Status and attitude:** Previously identified as greater undead in S86; current fate is Unknown after extinguishing in S91. Earlier Indifferent attitude reflects useful information and guidance before the demonstrated hostile actions in S91. Xerac is the reported creator; neither that testimony nor the master-listening claim proves an entire command structure, all creation mechanics or Everyone’s identical origin. [[The Watchers and the Four Tombs]] remains Partially Answered.

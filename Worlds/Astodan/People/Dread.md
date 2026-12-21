@@ -328,3 +328,8 @@ The Sands of Desolation journals through Session 21 do not document an audience 
 
 > [!warning]- Retrospective continuity — Jodie
 > The earlier-campaign account reports [[Jodie]] became Dread’s Chosen. Aldren sees Jodie at the northern spire in [[Quicky Licky Thornwicky]] (S78); no conversation, present mantle confirmation, or explanation of the appearance is established. Do not expose this connection as shared in-character knowledge.
+
+> [!warning]- Session 91 — Chosen succession (OOC)
+> Emily explains the aspirant must cause sufficient fear and chaos and exceed the incumbent Chosen’s fear; the confrontation often involves defeating or killing the incumbent. The full selection process is not exhaustively specified. This does not revise the earlier retrospective Jodie evidence. Emily’s written input and Wiley’s supplemental conversation are player-level evidence, not general party knowledge.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

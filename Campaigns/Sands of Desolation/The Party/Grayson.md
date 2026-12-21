@@ -4,8 +4,7 @@ subtype: PC
 date: 04-20-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Returning human adventurer in a metallic skeletal body; sustained by a personal life-force orb and seeking freedom
-  from former patron Xerac.
+summary: Returning human warlock in a skeletal body sustained by a personal life-force orb; formerly served Xerac and entered direct service to Hostility in S91.
 status: Active
 aliases:
 - Grayson Underwood
@@ -16,7 +15,7 @@ aliases:
 tags: []
 attitude: Friendly
 alignment: null
-statusAsOf: '[[Experimental Gloryholes]]'
+statusAsOf: '[[Lich, Please]]'
 player: Zach
 race: '[[Human]]'
 class: '[[Warlock]]'
@@ -36,6 +35,9 @@ relations:
 - person: '[[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]'
   type: Historical business contact and reported dice opponent
   certainty: S15 private business; S16 written accounts; Wiley clarifies soul regained from lich, precise wager unresolved
+- person: '[[Worlds/Astodan/People/Hostility|Hostility]]'
+  type: Direct service since the false lich’s defeat; not a Chosen appointment
+  certainty: Confirmed in Session 91; exact class/patron mechanics unverified
 image: '[[z_Assets/Sands of Desolation/Grayson.jpg]]'
 party: Material Plane
 ---
@@ -80,7 +82,7 @@ party: Material Plane
 
 **Level history (OOC):** Starting level 9 (Session 4); historical level 13 at the earlier reconstruction checkpoint, based on shared party progression. Present in Session 21; disappeared by Session 23.
 
-Grayson Underwood entered the story as a **human warlock** carrying a staff and a deck of cards, with a small imp described near him. His original appearance should not be confused with his **later skeletal body**, documented by the Caldera expedition; the transformation's exact cause and timing remain incompletely reconstructed. His historical patron was [[Worlds/Astodan/People/Xerac|Xerac]], whose service Grayson says he has left. His metallic skeleton reforms around a personal life-force orb; he says he needs to consume magical beings to sustain himself. His original race remains Human (owner-confirmed); current Warlock class is supported by S87 table discussion. Current subclass, other class levels and patron remain unverified.
+Grayson Underwood entered the story as a **human warlock** carrying a staff and a deck of cards, with a small imp described near him. His original appearance should not be confused with his **later skeletal body**, documented by the Caldera expedition; the transformation's exact cause and timing remain incompletely reconstructed. His historical patron was [[Worlds/Astodan/People/Xerac|Xerac]], whose service Grayson says he has left. His metallic skeleton reforms around a personal life-force orb; he says he needs to consume magical beings to sustain himself. His original race remains Human (owner-confirmed); current Warlock class is supported by S87 table discussion. Current subclass, other class levels and the exact mechanical patron change remain unverified. Direct service to [[Worlds/Astodan/People/Hostility|Hostility]] is confirmed in S91, not a formal Chosen appointment.
 
 His skeletal body collapses within Weary’s temporary antimagic field and reforms when removed; extradimensional storage ejects its contents. The limits of this vulnerability remain unknown.
 
@@ -362,6 +364,8 @@ if (mysteries.length) {
 - **[[Krack a Lackin]] (Session 89):** Collapses in antimagic; reforms and repacks ejected possessions. Identifies the forge hammer and scroll; likely receives two pieces of necrotic alloy, custody unconfirmed.
 - **[[Experimental Gloryholes]] (Session 90):** Infuses his flintlock using corrupted faith; discovers his former security authorization has been revoked, for an unknown reason. Teaches Hisirdoux the runes and helps destroy the death crystals.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Investigates the chained experiment, takes nine introductory necromancy volumes, and determines with **[[Insight]] 18** that the defeated lich was a copy. His bones heat and some metal reinforcement melts away; the Fox’s cursed coins fall out and a new mark confirms direct service to [[Hostility]]. Takes nonmagical honor guard armor. In the post-session scene he breaks an elemental crystal and retains its fragment; the release deals **85 raw arcane damage**, apparently dropping him to zero HP before rapid recovery. No death or successful firearm infusion established.
+
 ### Return, former service and physiology
 - The S21 skeletal form predates the S82 metallic skeletal revelation; cause, exact transformation and relationship between forms unknown. Bartemous Barry Bardington is an alias, not an additional person; claimed Wizard/Bard and age 45 are not verified build or age.
 - S23 disappearance following Havoc exchange, Weary's soul restored. S83 Grayson reports release by a being seeking chaos and war; no exact agreement/patron established. Former service to Xerac and pursuit are his testimony, not contemporary allegiance; Skeletor as his former master's master is not a universal hierarchy.
@@ -383,11 +387,11 @@ Grayson has a special curse that **reverses the rolled face on a die for 24 hour
 
 ### Inventory
 
-**Current build (OOC):** Human Warlock was his historical build. Owner confirms his race remains human; the Material Plane party advanced to level 17 in S88. S87 Part 3 TXT 567, 579–583 explicitly discusses his AC as a Warlock, metallic skeleton/light armor proficiency and a Warlock reaction spell; supports a current Warlock component alongside prior Devil’s Sight evidence. Other class levels, subclass and current patron remain unverified; this does not establish an exclusive single-class build. “Magic” may have been a table joke or transcription artifact; it is not a canonical alias. *Source: [[Dying for Pie]]; [[Batch 26 - Reconstruction Record]].*
+**Current build (OOC):** Human Warlock was his historical build. Owner confirms his race remains human; the Material Plane party advanced to level 17 in S88. S87 Part 3 TXT 567, 579–583 explicitly discusses his AC as a Warlock, metallic skeleton/light armor proficiency and a Warlock reaction spell; supports a current Warlock component alongside prior Devil’s Sight evidence. Other class levels, subclass and exact patron mechanics remain unverified; direct service to Hostility is confirmed in S91 without establishing a subclass change; this does not establish an exclusive single-class build. “Magic” may have been a table joke or transcription artifact; it is not a canonical alias. *Source: [[Dying for Pie]]; [[Batch 26 - Reconstruction Record]].*
 
 **Current physiology (S83–85):** personal life-force orb distinct from the assembled orb stolen by Skeletor; reassembly via revealed surges, necrotic immunity, radiant vulnerability, Devil’s Sight, removable skull containing Bag of Holding. Restoration of orb integrity and exact class mechanics remain unknown.
 
-**Custody:** [[Campaigns/Sands of Desolation/Other/Axe of the Dwarven Lords|Axe of the Dwarven Lords]] (transformed; attunement unsuccessful), unidentified old Undercommon scroll (banshee reference; up to ten targets), vial of boiling blood from Xerac’s shrine. No death crystal fragments acquired. *Source: A45–49 and approved Sessions 83–85; [[Batch 25 - Reconstruction Record]].*
+**Custody:** [[Campaigns/Sands of Desolation/Other/Axe of the Dwarven Lords|Axe of the Dwarven Lords]] (transformed; attunement unsuccessful; last confirmed holder S84, current custodian uncertain), unidentified old Undercommon scroll (banshee reference; up to ten targets), vial of boiling blood from Xerac’s shrine. No death crystal fragments acquired as of S85. The elemental fragment acquired in S91 is distinct. *Source: A45–49 and approved Sessions 83–85; [[Batch 25 - Reconstruction Record]].*
 
 **S89–90 inventory and physiology:** Antimagic expelled contents of his Bag of Holding and glove, including a corpse, [[Campaigns/Sands of Desolation/Other/Counterfeit Deck of Many Things|Counterfeit Deck of Many Things]], two Potions of Hill Giant Strength, a Potion of Growth, Rod of the Pact Keeper and firearm; no permanent loss established. His [[Campaigns/Sands of Desolation/Other/Grayson's Infused Flintlock|infused flintlock]] gained **3 charges**, each for **1d10 additional necrotic damage** (Zach clarification; recharge/duration unknown). Two pieces of alloy are likely but not confirmed in his custody.
 
@@ -396,3 +400,13 @@ Grayson has a special curse that **reverses the rolled face on a die for 24 hour
 
 > [!note]- Historical character metadata (OOC)
 > Earlier alignment field: **Neutral Evil**. Unverified legacy classification, not a current confirmed alignment.
+
+> [!warning]- December 15, 2026 — player-only clarification
+> Wiley states that Grayson was never told the location of Xerac’s phylactery (approximately 09:25–09:45). A hunch is mentioned, but no location is established. This does not determine whether Grayson could independently investigate it or what he has subsequently learned. Do not conflate Xerac’s phylactery with Grayson’s own life-force orb. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-15 - Production Supplemental Update|December 15 Production supplemental update]].
+
+**S91 appearance and inventory:** New skeletal shoulder and elbow spikes and clawed appearance after loss of metal reinforcement. Nine-volume introductory necromancy set, nonmagical honor guard armor, and [[Necropolis Elemental Crystal Fragment]] acquired. His Fox-associated coins are lost. The current custodian of [[Axe of the Dwarven Lords]] is uncertain: Grayson is the last documented holder, but a possible later transfer was discussed and not verified. Do not infer a new custodian. The fragment is not established as a Death Gem.
+
+> [!warning]- Session 91 — supplemental character mechanics and historical dealings (OOC)
+> AC remains **16**; psychic resistance, not immunity, confirmed. Cannibal Patron discussion indicates advantage on Medicine checks specifically to estimate a target’s current HP and a level + Charisma modifier consumption threshold; exact revised wording and Iron Gut’s poison-related feature await confirmation. DM ruling regarding Disguise Self was discussed for Grayson’s skeletal appearance; no universal spell-rule change inferred. The prior casino dealings with Havoc, withdrawal of aid and current Demon Royale condition are separately documented. Direct service to Hostility does not establish a formal Chosen appointment or changed alignment.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

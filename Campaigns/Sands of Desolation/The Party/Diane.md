@@ -15,7 +15,7 @@ subclass:
 level: 17
 startingLevel: 9
 status: Active
-statusAsOf: '[[Experimental Gloryholes]]'
+statusAsOf: '[[Lich, Please]]'
 home: '[[Helm]]'
 location: '[[Hallowed Bastion]]'
 affiliations: []
@@ -503,6 +503,8 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 - **[[Krack a Lackin]] (Session 89):** Receives Damien’s plea through her sending stone; Arthur, Damien and Soren are reportedly held in the Pirate Kingdom. Promises to come as soon as possible; no location within the kingdom or rescue route established.
 - **[[Experimental Gloryholes]] (Session 90):** Attempts to heal and resurrect a creature mimicking Gavin; survives its attack. Sends Gavin a message expressing her love and asking how he is doing; no reply yet.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Casts fifth-level Aid before the fight (**25 HP** for each of three targets as adjudicated) and ninth-level Spirit Guardians while in Dragon Starry Form. Healing contributed substantially to the watchers’ **292 HP** pool. Assists Weary with the post-session crystal investigation and emphasizes the need to rescue Arthur, Damien and Soren.
+
 ### Early encounters and family continuity
 - S3: [[Drax]] tends Diane’s wound and leaves a sigil; S7 enchantment encounter is not fully resolved until S12. The private S11 Thrax/Pleasure encounter and memory recovery remain limited to Diane’s knowledge. Drax/Thrax and combined Cerax are linked forms, not three interchangeable witnesses. The deliberate later Helm summit attack is separate from her childhood recollection.
 - S6, S32 and S38: traumatic vision, recovered fragments and recognition of Thrax's roar are distinct developments; S44 confirms Auriel as mother and S45 Gavin confirms sealing/restoring memories. The precise restoration spell, full pendant identity, final words and possible second adult in the flashback are not independently established. Joseph's absence from a recovered memory does not prove he was the other adult. S47 survival report does not establish his current whereabouts.
@@ -521,7 +523,7 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 
 ### Unique Abilities
 
-**Build (OOC):** Life Cleric 15 / Circle of Stars Druid 2, total level 17 (S88; owner-confirmed in Stage 3 Pass 8); original Cleric 7 / Druid 2, level 9. The [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-19 Diane - Character Sheet.pdf|December 19 character sheet]] identifies Variant Human and lists stable class features and feats. See [[Diane - Character Reference]] for detailed actions, feature limits and the dated sheet snapshot, including the unresolved Constitution-save discrepancy.
+**Build (OOC):** Life Cleric 15 / Circle of Stars Druid 2, total level 17 (S88; owner-confirmed in Stage 3 Pass 8); original Cleric 7 / Druid 2, level 9. The [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-19 Diane - Character Sheet.pdf|December 19 character sheet]] identifies Variant Human and lists stable class features and feats. See [[Diane - Character Reference]] for detailed actions, feature limits and the dated sheet snapshot, including the owner-confirmed Constitution saving throw of **+9** (the archived sheet’s +2 display is incorrect).
 - Life healing rulings: [[Campaigns/Sands of Desolation/Other/Blessed Healer - Active Spell Healing|Blessed Healer - Active Spell Healing]]; [[Campaigns/Sands of Desolation/Other/Guidance - Two Uses|Guidance - Two Uses]]. Starry Form Dragon protects concentration but not all Constitution saving throws; also has Archer and Chalice forms.
 - S45 immunity to being frightened by dragons is established; do not generalize to all fear. Separate historical item spell uses and live resources from permanent build.
 
@@ -550,3 +552,4 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 > [!warning]- Private supplemental evidence — Diane
 > Emily’s Discord response dated October 5, 2025 records Diane’s **Insight check of 20** regarding Rose’s remarks about sins and helping her friends. Diane believed Rose referred to losing her companions to slavery under Ingrail, but sensed an undertone that made her question whether Rose was digging into something deeper. This is Diane’s private impression, not proof Rose knew her earlier history. The source date is not necessarily the original encounter date.
 
+**S91 inventory:** The two undead-slaying arrows expended by Veldrin are no longer available. See [[Campaigns/Sands of Desolation/Other/Arrows of Undead Slaying|Arrows of Undead Slaying]] for uncertain earlier transfer/batch continuity. *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

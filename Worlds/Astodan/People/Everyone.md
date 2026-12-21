@@ -6,8 +6,8 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Unknown
-statusAsOf: '[[Experimental Gloryholes]]'
-attitude: Mixed
+statusAsOf: '[[Lich, Please]]'
+attitude: Hostile
 location: '[[Hallowed Bastion]]'
 home: null
 origin: null
@@ -17,7 +17,7 @@ relations:
   type: Fellow watcher
   certainty: Observed
 aliases: []
-summary: Unusual will-o’-wisp-like Necropolis watcher; guides visitors and observes their activities. Exact nature uncertain.
+summary: 'Necropolis watcher; with its fellow watcher siphons healing to sustain the false lich in S91. Extinguishes after its defeat; ultimate fate unknown.'
 portrait: null
 tags: []
 ---
@@ -57,7 +57,7 @@ tags: []
 
 A medium-sized luminous orb resembling an unusually large will-o’-wisp. It repeatedly asks visitors their identities, communicates with [[Anyone]], understands Undercommon, and describes its role as watching. Both watchers possess unusually substantial life force; triple-digit HP confirmed, exact totals unknown. Their appearance resembles modified will-o’-wisps rather than ordinary grave guides, but Everyone's precise creature type and origin remain unconfirmed.
 
-Everyone guides the forge expedition, promises information about regenerative material, and reports that the master knows the infusion process and is present in the dungeon. Anyone’s composite-origin claim does not independently establish that Everyone was created by the same mechanism. There is no confirmed formal rank or independently established full allegiance.
+Everyone guides the forge expedition, promises information about regenerative material, and reports that the master knows the infusion process and is present in the dungeon. Anyone’s composite-origin claim does not independently establish that Everyone was created by the same mechanism. There is no confirmed formal rank or independently established full allegiance. In S91 the pair siphons healing to sustain the false lich; both extinguish after its defeat.
 
 > [!note]- Private knowledge — Diane and Grayson, S84
 > Diane’s Perception check of 34 reveals Everyone glowing faint blue when she heals others. She privately tells Grayson. It does not establish transfer of healing or a relationship to Wonder’s former luminous state.
@@ -66,7 +66,7 @@ Everyone guides the forge expedition, promises information about regenerative ma
 > Touching Everyone with his little finger reveals tiny bite marks and missing flesh, **3 piercing damage** and additional damage of unconfirmed type/value. To Veldrin alone, its shimmering appearance fades to reveal numerous tiny teeth. His **Constitution save of 26** resists the poison associated with tasting the oily residue. Other companions’ perceptions and whether the injury was intentional remain unknown.
 
 > [!note]- OOC — Healing observations (Session 90)
-> Mason confirms that Wiley has been counting the HP Diane heals while Everyone observes. In Session 90 the DM explicitly asks for Diane's healing amount, corrected to **74 HP**. The table connects the question to earlier healing observations; the cumulative total, whether Everyone receives any healing, and the purpose of the tracking are not established.
+> Mason confirms that Wiley has been counting the HP Diane heals while Everyone observes. In Session 90 the DM explicitly asks for Diane's healing amount, corrected to **74 HP**. The table connects the question to earlier healing observations; the cumulative total, whether Everyone receives any healing, and the purpose of the tracking were not established at that checkpoint. S91 establishes the pair’s siphoning and transfer of 292 HP of healing to the false lich, not a personal HP total for either watcher.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -306,8 +306,10 @@ if (mysteries.length) {
 - **[[Krack a Lackin]] (Session 89):** Both watchers discuss the return of the dead. Grayson identifies them as resembling modified wisps; Everyone reports the master knows the infusion process and is present in the dungeon. That is attributed testimony, not a direct Xerac sighting. Moves away in flooding, then reappears at Level 4 stairs.
 - **[[Experimental Gloryholes]] (Session 90):** Accompanies the party into Level 4. Veldrin's private discovery is preserved above.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Describes an early flesh-and-metal experiment as a failed test that established possibility and denies being a guide. Participates with the other watcher in collecting healing energy and replenishing the false lich. Together the watchers amass **292 HP** of healing (not either watcher’s own HP). Both extinguish after its defeat; whether destroyed, released or otherwise departed remains unknown. Their last demonstrated actions were hostile; retain historical earlier attitudes in the record.
+
 ## Additional Details
 
 *Source: A45–49, approved journals and player review; [[Batch 25 - Reconstruction Record]].*
 
-**Status and attitude:** Unknown reflects genuine uncertainty regarding living/undead/other classification, not uncertainty about whether Everyone is active. Anyone’s greater-undead identification cannot automatically be extended to Everyone. Mixed reflects assistance alongside Veldrin’s injury, without establishing malicious intent or a particular illusion effect. The master’s reported presence does not change Xerac’s direct encounter checkpoint. [[The Watchers and the Four Tombs]] remains Partially Answered.
+**Status and attitude:** Unknown reflects both the uncertain creature classification and ultimate fate after S91. Anyone’s greater-undead identification cannot automatically be extended to Everyone. The historical Mixed attitude reflected earlier assistance and Veldrin’s injury; S91 establishes hostile actions. Extinguishing is not proof of permanent death or release. The master’s reported presence does not change Xerac’s direct encounter checkpoint. [[The Watchers and the Four Tombs]] remains Partially Answered.

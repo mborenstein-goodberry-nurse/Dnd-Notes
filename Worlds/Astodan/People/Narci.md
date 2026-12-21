@@ -327,3 +327,8 @@ if (mysteries.length) {
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
 > **Retrospective revelation — Vigor's Chosen:** Following the Session 21 reconstruction, the player confirmed with other campaign recollections that **Narci is Vigor's Chosen**, the blind female monk described in the pantheon's hierarchy. This is **retrospective player knowledge**, not an identity established to the party in [[Travel & Lore for Weary]]. Keep the full Chosen role out of Session 19's narrative; Session 52 now supplies in-character corroboration. The original retrospective testimony remains preserved.
+
+> [!warning]- Session 91 — succession context (OOC)
+> Emily explains Vigor’s mentor/mentee succession through a nonlethal duel. Her response to Mason’s inference regarding Narci training Warrick is suggestive, but the existing Session 57 letter already establishes intent to pass her mantle. No evidence a qualifying duel or transfer has occurred.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

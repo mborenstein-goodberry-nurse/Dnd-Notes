@@ -692,3 +692,6 @@ if (results.length) {
 > [!warning]- ✧ Out-of-Character Knowledge
 > Keep player-only information separate from what the party knows.
 > Link the original OOC source note here when applicable.
+
+> [!warning]- December 16, 2026 — restricted player clarification (OOC)
+> Emily’s historical account traces the ancient catastrophe to fear of the Scorpinox Empire’s technological power despite its sharing of knowledge and resources. The actual duration of the war is disputed; see [[Worlds/Astodan/History/Equalizer War|Equalizer War]]. Her separate explanation of [[Worlds/Astodan/People/Skeletor|Skeletor]]’s retaliatory objective connects the historic devastation to the present planar convergence at player level, not a claim that the ancient catastrophic spell and Warrick’s much later ritual were the same event. The modern extent, cause of local effects and army deployment remain investigative questions. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].

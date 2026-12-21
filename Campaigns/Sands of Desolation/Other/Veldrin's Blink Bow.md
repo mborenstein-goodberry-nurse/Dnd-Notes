@@ -8,7 +8,7 @@ rarity: null
 attunement: false
 aliases:
 - Blink Bow
-summary: Veldrin’s bow with demonstrated arrow-linked teleportation; Boofie accompanies him. Complete intrinsic properties queued for reconciliation.
+summary: +2 bow with three charges per long rest; teleports Veldrin to arrow impact. Boofie accompanies him by DM allowance.
 tags: []
 ---
 
@@ -30,8 +30,8 @@ tags: []
 
 ## Features & Abilities
 
-- [[Campaigns/Sands of Desolation/The Party/Veldrin|Veldrin]] teleports to the landing point of an arrow fired with his bow. [[Worlds/Astodan/People/Boofie|Boofie]] accompanies his demonstrated teleportation; no general passenger rule inferred.
-- Exact intrinsic attack/damage bonus, range, activation economy, charge count and recharge, rarity and attunement unverified within the frozen historical review.
+- [[Campaigns/Sands of Desolation/The Party/Veldrin|Veldrin]] teleports to the landing point of an arrow fired with his bow. [[Worlds/Astodan/People/Boofie|Boofie]] accompanies his demonstrated teleportation by a DM allowance carried forward from earlier play, not an intrinsic passenger rule.
+- **+2 bow; 3 charges per long rest.** Confirmed by Dalton in the December 16 owner-relayed clarification. Range, activation economy, exact charge cost per use, rarity and attunement remain unverified.
 - Do not infer a general connection between the bow and his mental link with Boofie or telepathy with other party members.
 
 ## Campaign History & Knowledge
@@ -41,4 +41,4 @@ tags: []
 - **[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]] (S85):** Crosses a bridge by arrow-linked teleportation accompanied by Boofie; DM reiterates the companion allowance (A49 TXT 161–163; also A47 TXT 309–317).
 - **[[Campaigns/Sands of Desolation/Session Journal/Experimental Gloryholes|Experimental Gloryholes]] (S90):** Shoots an arrow across the security chamber and teleports to its landing point with Boofie.
 
-*Sources: approved S60/S84/S85/S90 journals, [[Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record|Batch 21 - Reconstruction Record]] (“Veldrin blink bow” reference), and Veldrin’s historical profile. Later Production-side player clarification on full mechanics remains queued for approved reconciliation; do not silently amend the S90 freeze.*
+*Sources: approved S60/S84/S85/S90 journals, [[Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record|Batch 21 - Reconstruction Record]] (“Veldrin blink bow” reference), and Veldrin’s historical profile. Later owner-relayed clarification: [[Reconstruction/Sands of Desolation/Grand Campaign Review/Supplemental and Deferred Evidence Disposition Register|owner-relayed Dalton clarification, December 16, 2026 (DAL-01–04)]]. Historical observed uses retain their original dates.*

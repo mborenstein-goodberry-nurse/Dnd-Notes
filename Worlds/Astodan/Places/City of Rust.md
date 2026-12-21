@@ -689,3 +689,6 @@ As of Session 90, the scoped evidence does not confirm a visit inside the Materi
 > [!warning]- ✧ Out-of-Character Knowledge
 > Keep player-only information separate from what the party knows.
 > Link the original OOC source note here when applicable.
+
+> [!warning]- December 16, 2026 — restricted player clarification (OOC)
+> Emily describes the ancient Scorpinox Empire as wealthy, technologically advanced, rich in resources and generous in sharing its knowledge and technology; other kingdoms feared the power it might one day wield. Tension and skirmishes reportedly culminated in catastrophic destruction. The duration of the war is disputed between the older briefing and Emily’s account; see [[Worlds/Astodan/History/Equalizer War|Equalizer War]]. This supplies historical context for the former City of Brass, not a new archaeological discovery, a confirmed present enemy deployment to the City of Rust, or proof that the modern city contains any particular surviving structure. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].

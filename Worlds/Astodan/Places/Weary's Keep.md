@@ -701,3 +701,6 @@ if (results.length) {
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > Mason confirms the location as Tangambalanga using later knowledge; the Session 49 account may reflect a misunderstanding or changing information. Retain Session 44 as the historical location evidence and do not treat the later clarification as an in-world revelation here. The location is verified in Session 60 and the keep reclaimed in Session 62.
+
+> [!warning]- February 5, 2026 — contemporaneous player corroboration (OOC)
+> Mason and Emily discuss Wiley’s earlier hint concerning a feudal lord taking over the area. This supplements the reports in Sessions 58–59 and the subsequent recognition of Weary as Lord Quest in Session 60; it does not establish a separate lord. See [[Tangambalanga]] and [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-15 - Production Supplemental Update|December 15 Production supplemental update]].

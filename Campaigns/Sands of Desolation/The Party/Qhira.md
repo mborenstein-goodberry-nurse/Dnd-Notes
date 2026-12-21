@@ -9,7 +9,7 @@ race: null
 class: '[[Artificer]]'
 level: 17
 status: Active
-statusAsOf: '[[Experimental Gloryholes]]'
+statusAsOf: '[[Lich, Please]]'
 home: null
 location: '[[Hallowed Bastion]]'
 affiliations: []
@@ -325,6 +325,8 @@ if (mysteries.length) {
 - **[[Krack a Lackin]] (Session 89):** Learns why detached masonry does not regenerate. Attunes to the recovered [[Necrotic Infusion Hammer]] and retains its associated [[Necrotic Infusion Scroll]]. Forge activation erases part of the scroll. Proposes a necrotic weapon module; successful fabrication remains unconfirmed.
 - **[[Experimental Gloryholes]] (Session 90):** Accompanies the group into the Level 4 laboratory.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Uses servants and Spell-Storing Item to cast Invisibility on Diane and Veldrin, and supports the party with Flash of Genius and Sanctuary in the throne-room battle.
+
 ### Research and earlier history
 Previously accompanied Diane and Weary on Warrick's ritual adventure and earlier Wastes expedition; no exact earlier roster or race/class assumed. At S79 she rejoins at level 16 and describes roughly year-long research seeking rare steel for the Dwarven Forge. Lodging through a mining clan is not formal affiliation. An unidentified pursuer may threaten companions; no identity assigned.
 - Herc'Kane's magic recognized S85; recalls defeating him in the pyramid and his army being banished into a merged lair, not proof he died or is physically present in the Necropolis. S86 recollection of reality manipulation is attributed testimony.
@@ -343,3 +345,4 @@ Previously accompanied Diane and Weary on Warrick's ritual adventure and earlier
 
 **S89 inventory:** [[Campaigns/Sands of Desolation/Other/Necrotic Infusion Hammer|Necrotic Infusion Hammer]] and [[Campaigns/Sands of Desolation/Other/Necrotic Infusion Scroll|Necrotic Infusion Scroll]]; official names unknown. Scroll has 15-charge capacity and regains 1d12 at dawn; forge use partially erased it and current charges unknown. Proposed weapon module is not confirmed equipment.
 
+**S91 mechanics:** Observed Spell-Storing Item, servants, Flash of Genius and Sanctuary supplement the prior record; no new resource maximum, completed weapon module, or verified transfer of necrotic alloy. *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

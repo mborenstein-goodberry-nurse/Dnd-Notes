@@ -133,7 +133,19 @@ Combined full-caster level 17. These are standard **total** long-rest slot capac
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Total | 4 | 3 | 3 | 3 | 2 | 1 | 1 | 1 | 1 |
 
-Higher-level multiclass slots do not establish access to spells of that level from either class. Roll20 remains authoritative for permitted upcasts, preparation and remaining resources. Production retains the dated December 18 Session 91 starting-slot snapshot for later integration; no post-S90 remaining resource count is assigned here.
+Higher-level multiclass slots do not establish access to spells of that level from either class. Roll20 remains authoritative for permitted upcasts, preparation and remaining resources. The dated Session 91 starting-slot snapshot below is distinct from these total capacities; it is not a live tracker.
+
+### Spell Slots — Session 91 Starting Snapshot
+
+*December 18, 2026 · Remaining / total as shown on Roll20 before play. This is a historical checkpoint, not a live tracker; update resources in Roll20.*
+
+| Spell level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Remaining / total | **3/4** | **3/3** | **2/3** | **2/3** | **1/2** | **1/1** | **1/1** | **1/1** | **1/1** |
+
+8th- and 9th-level slots are displayed even where there is no spell of that level listed. Use them only for casts permitted by the actual character sheet and table rules.
+
+HP, AC, class-feature uses, item charges and free-cast availability are not shown in the screenshots; verify those separately.
 
 ### Equipment & Combat Reference
 
@@ -184,4 +196,4 @@ Higher-level multiclass slots do not establish access to spells of that level fr
 
 
 > [!note]- Reference evidence
-> [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-19 Diane - Character Sheet.pdf|December 19 character sheet]] (pp. 1–3 and 6–8); owner-supplied Production reference December 19, including December 18 preparation screenshot transcription. Build evidence recorded in S88 and owner confirmation; the later sheet is not a historical S90 snapshot. Preserve the Production starting resource snapshot during integration.
+> [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-19 Diane - Character Sheet.pdf|December 19 character sheet]] (pp. 1–3 and 6–8); owner-supplied Production reference December 19, including December 18 preparation screenshot transcription. Build evidence recorded in S88 and owner confirmation; the later sheet is not a historical S90 snapshot. The Production starting resource snapshot is retained separately above.

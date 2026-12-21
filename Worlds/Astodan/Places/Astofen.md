@@ -67,7 +67,7 @@ image: null
 
 ## Description
 
-An elven kingdom. As the Wastes expand and the waters recede, a land bridge is reportedly emerging between its minor island and the Wastes. [[Alathrax]] is traveling toward Astofen in response to a divine summons involving an unidentified ritual.
+An elven kingdom. As the Wastes expand and the waters recede, a land bridge is reportedly emerging between its minor island and the Wastes. [[Alathrax]] is traveling toward Astofen in response to a divine summons involving a ritual whose purpose remains unknown to the wider party.
 
 Queen Isabel reports deep turmoil in Session 70; the precise cause and regional scope remain unknown.
 
@@ -687,3 +687,6 @@ if (results.length) {
 > [!warning]- ✧ Out-of-Character Knowledge
 > Keep player-only information separate from what the party knows.
 > Link the original OOC source note here when applicable.
+
+> [!warning]- December 16, 2026 — restricted player clarification (OOC)
+> Emily identifies the private purpose of [[Campaigns/Sands of Desolation/The Party/Phoebe|Phoebe]] and [[Worlds/Astodan/People/Alathrax|Alathrax]]’s intended journey: to release their patron [[Worlds/Astodan/People/God of the Deep|God of the Deep]] (**Cthulhu**) properly so he may aid them against the coming war. The previously observed S89 manifestation was partial. This explains the intended ritual at player level, but does not establish its exact site or mechanism, the characters’ arrival, its success, the cause of the receding sea, or that the wider party knows the objective. The possibility of an enemy deployment to prevent the release is a theory only; see [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Missing Army Theory|The Missing Army Theory]] and [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].

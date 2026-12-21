@@ -15,7 +15,7 @@ subclass:
 level: 17
 startingLevel: 9
 status: Active
-statusAsOf: '[[Experimental Gloryholes]]'
+statusAsOf: '[[Lich, Please]]'
 home: '[[Tangambalanga]]'
 location: '[[Hallowed Bastion]]'
 affiliations: []
@@ -519,6 +519,8 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 
 - **[[All the Homies love Garth the Guild Guard]] (S58):** Weary and Diane disclose their respective connections to Lunitari and Apollo; the private instructions and audiences are not established as shared party knowledge.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Bend Magic and Crown of Stars result in a permanent **+2 Wisdom score**. A neutral surge from an interrupted Globe of Invulnerability is stored as Neutral 13; a later interrupted Synaptic Static triggers a neutral surge that produces gills. Duration and mechanical effect of the gills unknown. Falls to zero HP in the false lich fight and recovers; no death. Afterward investigates elemental energy with **[[Arcana]] 18**.
+
 ### Family, soul and patron continuity
 - S19: Weary offers assistance with Warrick's pact, and their later reconciliation distinguishes Weary's forgiveness from any reconciliation of Warrick with their parents (not established). Warrick witnessed the earlier ritual; preserve its private knowledge boundaries. S60 discovery of the captured parents, S62 liberation and S68 reunion are separate checkpoints; the Lord Quest estate from John Athen's account is distinct from the family home. Ernon and Divari remain Helpful.
 - Havoc consumed part of his soul; S23 Hero's Bane exchange returned the missing fragment. No full terms of Grayson's exchange established. S62 True Resurrection restores Weary, reverses magical aging and Constitution loss and ends soul pairing with Diane. S68 soul scar and renewed Constitution loss are separate; no independently recovered additional resurrection penalty. S70 residual duplicate essence merges into him, consequences unknown.
@@ -547,7 +549,7 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 
 **Build (OOC):** Wild Magic Sorcerer 16 / Trickery Cleric 1, total level 17 (S88; owner-confirmed in Stage 3 Pass 8); starting Sorcerer 9. The [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-19 Weary - Character Sheet.pdf|December 19 character sheet]] identifies Glasya Tiefling and records five Metamagic options, Eldritch Adept, Metamagic Adept, Infernal Constitution and Fey Touched. See [[Weary - Character Reference]] for class-specific spellcasting and dated sheet values.
 - Ordinary surge checks only on leveled spells, not cantrips (S84); Controlled Chaos is available, Sorcery Surges requires Sorcerer 18. Do not look up unrevealed surge results.
-- S79 permanent STR/INT swap; S84 permanent STR/CON swap and 32 maximum HP lost at level 16; S90 Dex 19 and reptilian visual transformation (duration unknown). The S90 pendant is empty; later sheet and Production updates must not overwrite the historical checkpoint.
+- S79 permanent STR/INT swap; S84 permanent STR/CON swap and 32 maximum HP lost at level 16; S90 Dex 19 and reptilian visual transformation (duration unknown). The pendant was empty at S90 close; S91 stores one unrevealed surge and permanently increases Wisdom by 2. The December 19 sheet displays WIS 16; whether the increase is already included is unverified. Gills appeared in S91; duration/effect unknown, distinct from earlier temporary aquatic effects. Historical checkpoints remain dated.
 
 ### Inventory
 
@@ -569,9 +571,13 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 
 **Lasting surge (S84):** Strength 10 → 14; Constitution 14 → 10. **32 maximum HP lost** at level 16. Confirmed permanent; distinct from earlier soul-scar losses and the temporary S83 underwater breathing. *Source: A47 and Mason’s clarification; [[Batch 25 - Reconstruction Record]].*
 
-- [[Campaigns/Sands of Desolation/Other/Lunitari's Opal Pendant|Lunitari's Opal Pendant]] — obtained S86; stored Bad 8 discharged as raw energy in S90, pendant now **empty**. S88 speech restriction and mobile antimagic field ended at the S89 long rest. The earlier Delayed Blast Fireball was probably suppressed by the field. No unrevealed outcome consulted.
+- [[Campaigns/Sands of Desolation/Other/Lunitari's Opal Pendant|Lunitari's Opal Pendant]] — obtained S86; stored Bad 8 discharged as raw energy in S90, leaving it empty at that checkpoint. In S91 it stores **Neutral 13 (1/3)**; effect unrevealed. S88 speech restriction and mobile antimagic field ended at the S89 long rest. The earlier Delayed Blast Fireball was probably suppressed by the field. No unrevealed outcome consulted.
 - **Permanent surge (S90): +2 Dexterity (19, +4 modifier).** Reptilian appearance has no observed mechanical effect.
 
 > [!warning]- Private Lunitari continuity (OOC / individual knowledge)
 > S6 private encounter, S32 second chance, S43 warning during discussion of Joseph and S58 public disclosure are separate knowledge checkpoints. S86 she calls him her champion, asks him to bring order to chaos, show greater devotion, resume Religion checks after long rests, use Wild Magic, make her proud and stop dying. No further specific mission, automatic Chosen classification, divine intervention rules or moral alignment inferred. Do not backdate public knowledge to private scenes. The concealed life-support apparatus seen beneath Graves's illusion during temporary Truesight is also restricted to Weary and any later demonstrated recipients.
 
+**S91 lasting surge:** **+2 Wisdom score**, permanent; December 19 sheet displays WIS 16, but do not add a second +2 without verifying whether the sheet already reflects it. Gills developed; duration and mechanical effect unknown. Reptilian appearance from S90 had no observed mechanical effect and no verified reversal. *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*
+
+> [!warning]- S91 coin clarification (OOC)
+> Wiley distinguishes the five current mysterious coins from the Fox’s coins removed in S52. Possible similarity to Phoebe’s other coins is tentative; not established as her soul gems. See [[Campaigns/Sands of Desolation/Other/The Fox's Cursed Coins|The Fox’s Cursed Coins]]. *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

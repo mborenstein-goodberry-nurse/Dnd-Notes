@@ -57,7 +57,7 @@ tags: []
 
 Personal assistant to [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]], as identified in the handwritten notes when Thornwick and Arthur rejoin the party in Sirvanna. A gnome recruited during Thornwick and Damien’s separate expedition through the Wastes. He served as a guide with knowledge of the region, comparable to Noisy Owlbear’s role. The precise circumstances of recruitment are disputed. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 11|Wastes expedition]].
 
-In Helm, Gork’s soul is exchanged to facilitate [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]]’s return. [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] reacts with grief and anger. The recipient of the soul and precise transaction remain unknown. In [[Campaigns/Sands of Desolation/Session Journal/Hit the Ground Running|Hit the Ground Running]] (Session 68), his body is present in the Material Plane party’s cart at [[Worlds/Astodan/Places/Crownsburrow|Crownsburrow]]. It is described as marionette-like and comatose; the table recalls that it has been healed when injured. No return of his soul or recovery of consciousness is confirmed.
+In Helm, Gork’s soul is exchanged to facilitate [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]]’s return. [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] reacts with grief and anger. The recipient of the soul and precise transaction were unknown at this historical checkpoint; see the restricted S91 soul-location disclosure below. In [[Campaigns/Sands of Desolation/Session Journal/Hit the Ground Running|Hit the Ground Running]] (Session 68), his body is present in the Material Plane party’s cart at [[Worlds/Astodan/Places/Crownsburrow|Crownsburrow]]. It is described as marionette-like and comatose; the table recalls that it has been healed when injured. No return of his soul or recovery of consciousness is confirmed.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -311,3 +311,8 @@ if (mysteries.length) {
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > The player recalls that [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] later became particularly attached to Gork. Vanessa clarifies that the attachment was partly Ozzy teasing Thornwick. The soul exchange is now anchored to Session 47 by Emily’s contemporary recap. Mason recalls proposing resurrection and being told it would not work; timing, reason and whether recovery is permanently impossible remain unconfirmed. Warrick was not involved in the recruitment account. The Session 68 cart encounter is now integrated; subsequent disposition remains unknown. The exchange does not establish consent or his attitude toward Ozzy.
+
+> [!warning]- Session 91 — location of Gork’s soul (OOC)
+> Wiley states that Gork remains in a soul stone at the former casino site, [[Worlds/Astodan/Places/The Demon Royale|The Demon Royale]], guarded by a lieutenant of Hell whose precise name is unclear. Grayson indicates he previously could not take the stone due to the guardian. The lieutenant maintains the portal but is not itself the portal. The unresponsive body is a separate entity/location; no restoration or death established. Preserve last confirmed body location and Unknown status.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

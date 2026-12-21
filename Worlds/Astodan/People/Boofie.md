@@ -6,7 +6,7 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Alive
-statusAsOf: '[[Experimental Gloryholes]]'
+statusAsOf: '[[Lich, Please]]'
 attitude: Helpful
 location: '[[Hallowed Bastion]]'
 home: null
@@ -314,12 +314,14 @@ if (mysteries.length) {
 
 - **[[Krack a Lackin]] / [[Experimental Gloryholes]]:** Communicates mentally with Veldrin and accompanies him through the Necropolis.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Accompanies Veldrin in the throne-room fight; a nonmagical attack is ineffective against the false lich.
+
 ## Additional Details
 
 ### Mechanical continuity (OOC)
 
 - **Companion:** enlarging moth, she/her; demonstrated size changes, gliding/fall assistance, scouting and mental communication with Veldrin. Healing attempts do not prove independent healing magic. Exact size tiers, statblock, progression, familiar/summon rules and teleport source are unknown.
-- S69 sustained **26 fire damage**; barely alive at S87 recording end but later present, no verified remaining HP. S89–90 mental link and accompaniment during arrow-linked teleportation established. Do not equate Boofie's link to party telepathy or assume full bow mechanics. Newer Blink Bow clarification and DM allowance reserved for Production integration; no automatic level or HP inferred.
+- S69 sustained **26 fire damage**; barely alive at S87 recording end but later present, no verified remaining HP. S89–90 mental link and accompaniment during arrow-linked teleportation established. Dalton clarifies that accompanying the Blink Bow teleport is an existing DM allowance; no general passenger rule. Veldrin’s party-directed Telepathic feat is distinct from Boofie’s mental connection, whose origin remains unknown. No automatic level or HP inferred. See [[Reconstruction/Sands of Desolation/Grand Campaign Review/Supplemental and Deferred Evidence Disposition Register|owner-relayed Dalton clarification, December 16, 2026 (DAL-01–04)]].
 
 *Canonical spelling: Boofie (owner confirmed). Boofy is a historical misspelling retained solely for backward link compatibility.*
 

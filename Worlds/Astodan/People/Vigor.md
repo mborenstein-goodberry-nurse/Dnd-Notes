@@ -339,3 +339,8 @@ if (mysteries.length) {
 **Status and scope (Stage 3):** Alive reflects the owner-approved continued-survival standard for an established Creator, not a new direct sighting. No unexplained location or alignment is assigned. Narci’s Session 52 testimony describes the greater forces and their Chosen; it does not establish that all gods, Chosen, vessels or patrons function identically.
 
 Narci’s proposed succession by [[Warrick]] in Session 57 is not a completed transfer. Vigor’s vessel survival is Narci’s description of Vigor, not evidence for all deities. Owlbear’s blessing and symbolic burial do not establish appointment as Chosen. The unclear bear-god mention is retained as evidence rather than a separate profile.
+
+> [!warning]- Session 91 — Chosen succession (OOC)
+> Emily explains mentor-to-mentee succession: the mentor trains a successor, and a nonlethal duel in which the mentee defeats their mentor establishes readiness. [[Narci]]’s prior intent to pass her mantle to [[Warrick]] is corroborated as a plausible application; no completed succession established. Emily’s written input and Wiley’s supplemental conversation are player-level evidence, not general party knowledge.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

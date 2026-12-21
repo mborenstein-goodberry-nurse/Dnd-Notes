@@ -40,4 +40,4 @@ aliases: []
 
 ### Stage 5 — reviewed evidence
 
-- Suspected exposure is not a confirmed ingestion, diagnosis or transformation. No intact elixir was added to party inventory. Later Production clarification is reserved for the approved reconciliation workflow.
+- Suspected exposure is not a confirmed ingestion, diagnosis or transformation. No intact elixir was added to party inventory. Dalton’s December 16 reply states he does not know whether any conclusive consequence occurred. No confirmed transformation, harmless outcome or cure; do not repeat the answered clarification request. Source: [[Reconstruction/Sands of Desolation/Grand Campaign Review/Supplemental and Deferred Evidence Disposition Register|owner-relayed Dalton clarification, December 16, 2026 (DAL-01–04)]].

@@ -58,7 +58,7 @@ tags: []
 
 ## Description
 
-A **Deep Scion** who says he drowned at sea and was restored by his lord. His trident carries the same divine presence as [[Phoebe]]'s amulet. He and Phoebe return from the previous campaign as a couple; Mason recalls that they are married. He traveled briefly with the adventurers before departing from [[Crownsburrow]] to pursue a divine summons in [[Astofen]] via the whirlpool near the [[Dwarven Forge]]. The ritual’s purpose and precise subsequent whereabouts remain unknown. His last directly observed departure is from Crownsburrow in Session 59; subsequent whereabouts are unverified.
+A **Deep Scion** who says he drowned at sea and was restored by his lord. His trident carries the same divine presence as [[Phoebe]]'s amulet. He and Phoebe return from the previous campaign as a couple; Mason recalls that they are married. He traveled briefly with the adventurers before departing from [[Crownsburrow]] to pursue a divine summons in [[Astofen]] via the whirlpool near the [[Dwarven Forge]]. The ritual’s purpose remains unknown to the wider party, and precise subsequent whereabouts remain unconfirmed. His last directly observed departure is from Crownsburrow in Session 59; subsequent whereabouts are unverified.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -301,3 +301,5 @@ if (mysteries.length) {
 > [!warning]- Private character knowledge and reconstruction provenance
 > In [[The Scales Tip]] (Session 85), the God of the Deep tells Phoebe that Alathrax is dealing with skeletal creatures at sea. This is a report to Phoebe, not a direct sighting or precise location. Emily explicitly describes them as a couple in legacy Session 63 / Recording 16 (A16, approx. 01:38:57–01:39:07); Batch 17 notes refer to Phoebe’s later marriage, and Mason recalls the marriage during Stage 3. Spouse is recorded as reported pending an unambiguous source.
 
+> [!warning]- December 16, 2026 — restricted player clarification (OOC)
+> Emily explains that Alathrax was intended to be the vessel for **Cthulhu** in an earlier campaign. He wore the amulet intended to open a doorway from the deity’s imprisonment into a vessel; [[Campaigns/Sands of Desolation/The Party/Phoebe|Phoebe]] fell in love with him and helped stop the ritual. The two now intend to travel to [[Worlds/Astodan/Places/Astofen|Astofen]] to release their patron properly so that he can aid them against the coming catastrophe. This clarifies the purpose of the divine summons associated with S58–59 at player level; it does not establish Alathrax’s arrival, a completed ritual, new location, or what he has told the wider party. See [[Worlds/Astodan/People/God of the Deep|God of the Deep]] and [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].

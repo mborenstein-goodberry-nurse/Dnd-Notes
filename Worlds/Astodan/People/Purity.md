@@ -324,3 +324,8 @@ The player tentatively recalls a brief meeting with Purity during a previous Ast
 **Status and scope (Stage 3):** Alive reflects the owner-approved continued-survival standard for an established Creator, not a new direct sighting. No unexplained location or alignment is assigned. Narci’s Session 52 testimony describes the greater forces and their Chosen; it does not establish that all gods, Chosen, vessels or patrons function identically.
 
 Aureal, Auriel Tabbris and Aurelia the Divine are distinct names/evidence records. The old Aureal/Arch Angel labels do not establish either angel as Purity’s arch-being.
+
+> [!warning]- Session 91 — Chosen succession (OOC)
+> Emily says Purity has always had the same Chosen, consistent with earlier retrospective knowledge. She is unsure how a successor would be selected if the incumbent died; purity of heart is her speculation, not a formal rule. Emily’s written input and Wiley’s supplemental conversation are player-level evidence, not general party knowledge.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*
