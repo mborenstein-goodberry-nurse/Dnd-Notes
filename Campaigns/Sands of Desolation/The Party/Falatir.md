@@ -14,15 +14,15 @@ attitude: Mixed
 alignment: Unknown
 statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Falatir''s Sacrifice|Falatir''s Sacrifice]]'
 player: Ben
-race: null
+race: Custom Lineage
 class:
 - '[[Sorcerer]]'
 - '[[Warlock]]'
 - '[[Cleric]]'
 subclass:
-- null
-- null
-- null
+- '[[Shadow Magic]]'
+- '[[Hexblade Warlock]]'
+- '[[Grave Domain]]'
 level: 11
 startingLevel: 9
 home: null
@@ -77,7 +77,7 @@ image: '[[Falatir - Ben Full Body Reference.png]]'
 
 **Level history (OOC):** Starting level 9 (Session 1); working final adventuring level 11 at the Session 37 reconstruction checkpoint, based on shared party progression. Last supported party level at disappearance in Session 9; level 12 timing remains uncertain.
 
-Falatir, also called **Fal**, was one of the original members of the Sands of Desolation adventuring company and a character played by Ben. He carried a private purpose throughout the party's early journey: finding the woman he had lost. Ben retrospectively confirms **Sorcerer 10 / Warlock 1 / Cleric 2**. Race and subclasses remain unknown. The supplied reference art depicts a pale, white-haired figure with dark armor and green spectral motifs; Ben prefers the full-body image and notes the crown may be omitted. The artwork is an appearance reference, not proof of race or equipment.
+Falatir, also called **Fal**, was one of the original members of the Sands of Desolation adventuring company and a character played by Ben. He carried a private purpose throughout the party's early journey: finding the woman he had lost. Ben retrospectively confirms **Sorcerer 10 / Warlock 1 / Cleric 2**. The level-13 sheet supplied by Ben on December 21 confirms Custom Lineage, Shadow Magic Sorcerer, Hexblade Warlock and Grave Domain Cleric. The level timing remains distinct from the level-11 disappearance-era checkpoint. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-21 Falatir - Character Sheet (Level 13).pdf|Falatir’s level-13 character sheet]]. The supplied reference art depicts a pale, white-haired figure with dark armor and green spectral motifs; Ben prefers the full-body image and notes the crown may be omitted. The artwork is an appearance reference, not proof of race or equipment.
 
 ## Background & History
 
@@ -344,13 +344,13 @@ if (mysteries.length) {
 >
 > **Status:** `Presumed Dead` is the player's selected assessment of Falatir's current state at the end of the Batch 6 historical checkpoint. His disappearance/sacrifice occurred in Session 9, hence `statusAsOf` still points to that last observed event. The status does **not** verify a corpse, a final death, or a release from Xerac's agreement. The later visitor's account of servitude is testimony, not proof.
 >
-> **Open questions:** The hidden coin is distinct from his wedding ring; no confirmed link establishes that it was the Fox's token or another earlier object. The wedding ring's later holder and the exact consequences of the Xerac contract remain unknown. Falatir’s race, subclasses and home are not reliably recorded; Ben later supplied his class mix and appearance reference.
+> **Open questions:** The hidden coin is distinct from his wedding ring; no confirmed link establishes that it was the Fox's token or another earlier object. The wedding ring's later holder and the exact consequences of the Xerac contract remain unknown. Falatir’s home remains unknown. Ben later supplied his race, subclasses, level-13 sheet and appearance reference; precise build timing remains unresolved.
 
 ## Additional Details
 
 ### Unique Abilities
 
-**Historical build (OOC):** Working level **11** at S9 disappearance (starting level 9, confirmed party milestone S6). Ben's retrospective clarification explicitly gives **Sorcerer 10 / Warlock 1 / Cleric 2** (total **13**); date of that build is not established. Preserve both as separate evidence instead of retroactively changing the S9 working level. Race, subclasses and distinctive mechanical features remain unknown. The soul-fragment cards, Xerac's contract and the Fox's involvement do not identify a Warlock patron or class ability. See [[2026-12-10 Batch 21 Supplemental Clarifications]] and [[SOD_Phase3_Party_Level_Progression]].
+**Historical build (OOC):** Working level **11** at S9 disappearance (starting level 9, confirmed party milestone S6). Ben's retrospective clarification explicitly gives **Sorcerer 10 / Warlock 1 / Cleric 2** (total **13**); date of that build is not established. Preserve both as separate evidence instead of retroactively changing the S9 working level. The level-13 PDF supplied December 21 confirms Custom Lineage, Shadow Magic, Hexblade and Grave Domain and provides a mechanical sheet snapshot below. Exact timing of the sheet’s build relative to S9 remains unknown. The soul-fragment cards, Xerac's contract and the Fox's involvement do not identify a Warlock patron or class ability. See [[2026-12-10 Batch 21 Supplemental Clarifications]] and [[SOD_Phase3_Party_Level_Progression]].
 
 ### Inventory
 
@@ -362,4 +362,34 @@ if (mysteries.length) {
 > [[2026-12-10 Batch 21 Supplemental Clarifications]]: Ben supplied the preferred full-body reference; no race inferred. The crown is reference artwork, not confirmed equipment.
 
 > [!note]- Historical relationship and alignment boundaries (OOC)
-> The Fox’s private S6 acquaintance/sponsor-like involvement is not confirmed warlock patronage, nor does Xerac’s signed contract establish warlock patronage. His conflict with Thornwick in S9 strained trust, not proof of permanent enmity. Neutral Evil is the legacy recorded alignment; independent confirmation was not located, so the alignment field is Unknown. Mixed attitude retained. His historical level 11 and Ben’s later reported level-13 class split remain separately recorded under the approved Stage 5 Pass 5 treatment; exact build timing is unresolved.
+> The Fox’s private S6 acquaintance/sponsor-like involvement is not confirmed warlock patronage, nor does Xerac’s signed contract establish warlock patronage. His conflict with Thornwick in S9 strained trust, not proof of permanent enmity. Neutral Evil is the legacy recorded alignment; the level-13 PDF explicitly lists **True Evil**. Because that is a nonstandard label and no direct equivalence is established, preserve the metadata alignment as Unknown and the sheet wording exactly. Mixed attitude retained. His historical level 11 and Ben’s sheet-confirmed level-13 class split remain separately recorded under the approved Stage 5 Pass 5 treatment; exact build timing is unresolved.
+
+
+> [!note]- Level 13 character sheet — received December 21, 2026 (OOC)
+> **Source:** [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-21 Falatir - Character Sheet (Level 13).pdf|Falatir’s level-13 character sheet]] (pp. 1–2), supplied directly by Ben; see [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-21 - Production Supplemental Update|December 21 Production supplemental update]]. This is a historical character-sheet snapshot with no established in-game effective date. It confirms the reported build, not an advancement after S9 or a change to Falatir’s fate.
+>
+> **Build:** Custom Lineage; Shadow Magic Sorcerer 10 / Hexblade Warlock 1 / Grave Domain Cleric 2; Haunted One background; sheet alignment **True Evil** (as written).
+>
+> | STR | DEX | CON | INT | WIS | CHA |
+> | :---: | :---: | :---: | :---: | :---: | :---: |
+> | 10 | 12 | 14 | 8 | 13 | 20 |
+>
+> **AC 19**, **maximum HP 66**, **initiative +1**, speed **30 ft.**, proficiency **+5**, displayed spell save **DC 18** and spell attack **+10**. Longsword **+10** to hit, **1d8 + 5** damage; Hexblade uses Charisma. Saving throws listed STR +0, DEX +1, CON +7, INT −1, WIS +1, CHA +10.
+>
+> **Features:** Eyes of the Dark (120-ft. darkvision; can see through Darkness cast with sorcery points), Strength of the Grave, Magical Guidance, Hound of Ill Omen, Hexblade’s Curse, Circle of Mortality, Eyes of the Grave, Channel Divinity: Path to the Grave. Feats: Lucky, Fey Touched. Metamagic: Twinned, Quickened, Subtle, Heightened.
+>
+> **Sheet inventory:** Monster Hunter Pack, Hexblade longsword, breastplate and shield, iron token, Horn of the Endless Maze; 83 gp and 1 sp. This does not establish their custody at S9 or afterwards. Languages listed Dwarfish and Common; Land Machines listed with proficiencies.
+>
+> **Listed spells (not a reconstructed prepared/known list):**
+>
+> | Level | Entries |
+> | :---: | :--- |
+> | 0 | Eldritch Blast, Booming Blade, Guidance, Mending, Thaumaturgy, Minor Illusion, Mold Earth, Mind Sliver, Blade Ward, Lightning Lure, Chill Touch |
+> | 1 | Protection from Evil and Good (Cleric), Detect Magic (Cleric), Healing Word (Cleric), Shield, Charm Person, Command, Silvery Barbs |
+> | 2 | Misty Step, Crown of Madness, Hold Person, Phantasmal Force, Darkness (slot or 2 sorcery points) |
+> | 3 | Slow, Haste, Counterspell, Fireball |
+> | 4 | Raulothim’s Psychic Lance |
+> | 5 | Summon Draconic Spirit, Dominate Person, Hold Monster |
+> | 6 | No spell listed |
+>
+> **Sheet verification:** Slots shown as 4+1 / 3 / 3 / 3 / 2 / 1 for levels 1–6; sorcery points listed **11/11** despite 10 listed Sorcerer levels. The combined spellcasting page is labeled Warlock/Cleric, Charisma, DC 18, +10. Preserve the displayed values as historical sheet evidence, not verified rules for every spell, resource maximum or actual S9 state. The sheet’s listed Perception +5 and passive Perception 15 are retained without recalculation. Exact subclass feature wording or custom adjustments not supplied remain unverified.

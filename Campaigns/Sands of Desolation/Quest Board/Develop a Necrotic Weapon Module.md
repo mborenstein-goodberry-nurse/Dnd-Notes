@@ -73,6 +73,7 @@ Qhira seeks materials for a year-long experiment, then investigates regenerative
 - **[[Krack a Lackin]] (Session 89):** Qhira obtains both tools and proposes creating a necrotic module during the long rest. The forge activation destroys the samples and erases portions of the scroll. The recovered scroll was initially full at 15 charges and regains 1d12 charges at dawn; the hammer acts as its conduit. The complete ritual, expenditure and remaining usable text are not established. Successful creation and the module’s properties are not confirmed.
 
 - **[[Experimental Gloryholes]] (Session 90):** Grayson infuses his own flintlock with stored necrotic energy. This is a distinct achievement; no completed Qhira module is established. Keep the practical objective Active.
+- **December 21, 2026 — player clarification (OOC):** Ben and Wiley have not yet settled whether Qhira completed the proposed module or the full hammer/scroll/module mechanics; she has not used it. The [[Campaigns/Sands of Desolation/Other/Gunblade Artificer|Gunblade Artificer]] allows custom modules agreed with the DM, but this particular module is not established as fabricated, installed, or usable. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-21 - Production Supplemental Update|December 21 Production supplemental update]].
 
 #### Rewards
 

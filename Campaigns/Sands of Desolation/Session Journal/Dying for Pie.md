@@ -69,7 +69,7 @@ party: Material Plane
 >
 > > [!tip|session-scenes]- Detailed scene overview (expand)
 > > **The lake and forge**
-> > - Qhira crosses the deteriorating bridges; a recording gap obscures her escape from the water. She finds the forge and quarry.
+> > - Qhira crosses the deteriorating bridges and escapes danger using *Fly* (later player clarification); she finds the forge and quarry.
 > > ---
 > > **The coliseums**
 > > - The others search for Leshy with Anyone; the deserted grounds are abnormal.
@@ -115,7 +115,9 @@ party: Material Plane
 Everyone flees toward the forge. Qhira stabilizes herself with a **21 Acrobatics check** as the central pillar rocks unnaturally. She pursues Everyone, but the floorboards give way beneath her and she falls toward the water.
 
 > [!note]- Recording gap
-> Parts 1 and 2 capture the bridge crossing, with overlapping dialogue at their boundary. Part 2 ends during the saving throw discussion. At the beginning of Part 3, Emily reports that the recording stopped and the table recaps that Qhira experienced danger in the water. Her exact escape and any consequences are not recorded; the next scene places her at the forge.
+> Parts 1 and 2 capture the bridge crossing, with overlapping dialogue at their boundary. Part 2 ends during the saving throw discussion. At the beginning of Part 3, Emily reports that the recording stopped and the table recaps that Qhira experienced danger in the water. Her exact escape is not recorded in the original audio; the next scene places her at the forge.
+>
+> **December 21, 2026 — player clarification:** Ben recalls using the Wizzened Apparatus to cast *Fly* while a kraken-like creature apparently tries to swallow Qhira. He recalls Anyone flying by quickly; the earlier recording identifies Everyone as the guide, and the retrospective reference is not silently substituted for that recorded identity. Qhira escapes and continues to the forge. His wording about the roll is ambiguous, so whether she entered the water, the creature’s exact identity and any further consequences remain unestablished. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-21 Ben - Supplemental Questions.txt|Ben’s December 21 responses]]; [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-21 - Production Supplemental Update|December 21 Production supplemental update]].
 
 ### The forge and Great Pit
 
@@ -162,7 +164,7 @@ The session ends mid-combat. [[Leshy]] is still partially chained; [[Phoebe]] re
 
 ## ✧ Questions & Mysteries
 
-- What moved beneath the underground lake, and how did Qhira escape?
+- What exactly moved beneath the underground lake? Qhira’s escape by *Fly* was clarified retrospectively; the kraken-like creature’s precise identity remains unconfirmed.
 - [[The Regenerative Material of the Necropolis]] — What powers the self-repairing stone and the containment metal at the forge?
 - Why are the arena grounds deserted, and who provided the fresh healing pie?
 - [[Leshy's Affliction]] — Why was Leshy restrained and kept alive by the gladiatorial beasts?

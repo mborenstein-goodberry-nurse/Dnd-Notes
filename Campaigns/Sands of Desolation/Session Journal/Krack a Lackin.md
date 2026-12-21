@@ -58,6 +58,7 @@ party: Material Plane
 > > > > ### Gains
 > > > > - [[Veldrin]]: [[Chef]] feat
 > > > > - [[Qhira]]: magical infusion hammer and scroll
+> > > > - [[Grayson]]: **2 pieces of necrotic alloy** (later player confirmation)
 > > > > - [[Diane]]: **6 [[Potion of Healing|healing potions]]** (strength unspecified)
 > > > > - Party: Belt of Stone Giant Strength (custody unverified)
 > > >
@@ -112,7 +113,7 @@ The party divides its attention. Veldrin and Diane return to the kitchen, which 
 
 An untrapped chest secured with *Arcane Lock* is opened with magical thieves' tools on a **natural 20**. Inside are a magical light hammer, an Undercommon scroll, a nonmagical chisel, necrotic alloy, **5 bone blocks** and **3 wooden blocks**. [[Grayson]] examines the magical objects with *Identify*. The scroll is a reusable magical creation scroll associated with greater undead and undead aberrations. It holds **15 charges** at maximum, was full when discovered, and regains **1d12 charges at dawn**. The light hammer acts as its conduit, channeling charges from the scroll into dead or necrotically infused objects. Only the hammer requires attunement. The two items must be used together; the complete ritual and expenditure requirements are not yet known.
 
-After negotiation, [[Qhira]] takes possession of the hammer and scroll and undertakes attunement. Two pieces of necrotic alloy are exchanged; Grayson is the likely recipient, although final custody is not certain. The hammer is subsequently identified as not cursed.
+After negotiation, [[Qhira]] takes possession of the hammer and scroll and undertakes attunement. [[Grayson]] receives **two pieces of necrotic alloy** (later confirmed by Ben). The hammer is subsequently identified as not cursed.
 
 The forge's lever is pulled. The suspended hammer strikes the anvil, releasing a shockwave for **49 thunder damage** on a failed save or **24 thunder damage** on a successful one. The lever operator is shielded by a magical aura. The bone and wood samples shatter or splinter. Portions of the scroll's runes and text disappear, apparently concerning greater undead aberrations. The party cannot recover or fully identify the missing text. A **[[Investigation]] check of 20** establishes that the ritual also requires suitably dead or infused material, a ritual setup and substantial magic. The exact process, including whether it can be replicated elsewhere, remains unresolved.
 
@@ -155,3 +156,6 @@ The party completes a **long rest** at the staircase. Exhaustion is reduced wher
 
 > [!warning]- December 16, 2026 — player clarification
 > Mason confirms that the aquatic exhibit’s creature was indeed an undead kraken. In addition to the aquarium supplying water, the kraken was providing an unspecified arcane contribution to the forge. The precise nature, method of transmission, necessity and effect of the kraken’s departure are not determined; the original account of the creature’s transformation stands. The party’s contemporaneous understanding of this contribution is not established. Mason suspects the ambiguous “forest” wording in the later transcript is a mistranscription of his reference to arcane material/energy at the forge; no forest destination is recorded as fact. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-15 - Production Supplemental Update|December 15 Production supplemental update]].
+
+> [!note]- December 21, 2026 — retrospective player clarification
+> Ben confirms the two pieces of necrotic alloy were received by Grayson. Subsequent use or custody is not established. Ben and Wiley have not yet established whether Qhira completed the proposed module or its exact mechanics; she has not used it. No change to the known hammer/scroll properties or rest outcome is inferred. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-21 Ben - Supplemental Questions.txt|Ben’s December 21 responses]]; [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-21 - Production Supplemental Update|December 21 Production supplemental update]].

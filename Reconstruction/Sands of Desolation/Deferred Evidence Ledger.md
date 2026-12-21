@@ -5,6 +5,8 @@
 >
 > Final Stage 8 disposition: **37/37 inherited tracking IDs reviewed; 44 cumulative retrospective answers**. See [[Supplemental and Deferred Evidence Disposition Register]] and [[Stage 8 - Pass 3 Review]]. Use Session Questions, Campaign Mysteries and Low Priority per Chapter 15 for new live sessions. Historical outreach is held for reassessment after integration and graduation; new live questions follow the ordinary session process. Stage 8 formal acceptance/local import remains pending the Pass 3 Live Review.
 
+> **Post-graduation supplement (December 21, 2026):** [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-21 - Production Supplemental Update|December 21 Production supplemental update]] records Ben’s answers and the remaining pending module decision. Historical counts and archived dispositions remain unchanged; no recurring evidence clock restarted.
+
 Collect sanitized source dialogue now; integrate only when the historical knowledge boundary permits. Review at each batch start; count relevant evidence opportunities, not simply consecutive batches. See the Batch 19 revised review standard below.
 
 | Source | Topics | Earliest relevance | Status |

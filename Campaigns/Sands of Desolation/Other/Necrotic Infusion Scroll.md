@@ -39,3 +39,7 @@ aliases: []
 ### Stage 5 — reviewed evidence
 
 - The **15 maximum / 1d12 at dawn** charges are associated with this reusable scroll, not the [[Campaigns/Sands of Desolation/Other/Necrotic Infusion Hammer|Necrotic Infusion Hammer]]. Qhira retains both. Portions of the instructions vanished when the forge was activated; no exact post-activation charge count, cost or completed module established.
+
+### December 21 — player clarification
+
+Ben and Wiley have not yet established official names or the complete infusion/module mechanics, or confirmed completion of Qhira’s proposed module. Retain the revealed S89 properties above; do not infer a new activation rule, charge expenditure or completed module. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-21 Ben - Supplemental Questions.txt|Ben’s December 21 responses]]; [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-21 - Production Supplemental Update|December 21 Production supplemental update]].
