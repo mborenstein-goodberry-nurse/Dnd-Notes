@@ -9,13 +9,13 @@ campaigns:
 locationType: Other
 status: Active
 statusAsOf: '[[The Gay Clicker]]'
-parentLocation: '[[Woods of Wonder]]'
+parentLocation: null
 map: null
 location: null
 mapmarker: null
 aliases: []
 image: null
-summary: "Protected expanded world within the Woods of Wonder; breached, siege repelled, orb lost."
+summary: "Protected expanded world accessed through the Woods of Wonder; breached, siege repelled, orb lost."
 ---
 # The Bauble
 
@@ -61,11 +61,15 @@ summary: "Protected expanded world within the Woods of Wonder; breached, siege r
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
-A magically expanded world within a small space, accessible through a shimmering threshold in the [[Woods of Wonder]]. It contains ancient mountains, elementals, primordials, the [[Tree of Life]] and [[Gaia's Cradle]]. [[Narci]] explains that it would manifest in a designated area if shattered, killing many trees; protections shield inhabitants from the nearby spire but not the surrounding land. The breach and ensuing siege were followed by the orb's theft. The damaged tree portal was restored enough for transit, but the Bauble's full repair is unverified.
+A magically expanded world within a small space, accessible through a shimmering threshold in the [[Woods of Wonder]]. It contains ancient mountains, elementals, primordials, the [[Tree of Life]] and [[Gaia's Cradle]], its only city. [[Narci]] explains that its interior would manifest in a designated area if shattered, killing many trees; protections shield inhabitants from the nearby spire but not all effects on the surrounding land.
+
+The Woods of Wonder is the known location of the entrance, not an established geographical parent for the entire interior. The Bauble's designated manifestation area and exact relationship to other planes are unverified; the Tree of Life and Gaia's Cradle remain geographically within the Bauble. Its breach, the [[Siege of Gaia's Cradle]] and the subsequent theft of the orb are distinct developments. The damaged tree portal was restored enough for transit, but complete repair of the Bauble and its protective magic is unverified.
 
 ## Notable Locations
 ```dataviewjs
@@ -679,4 +683,4 @@ if (results.length) {
 
 ## Additional Details
 
-Sources: A12 01:09–01:20 and 02:04–02:07. The name is confirmed by the player. Other is used as the existing location-type option for this unusual space. Active denotes that it still exists, not that its protection remains intact. Its designated manifestation site is not identified.
+Sources: A12 01:09–01:20 and 02:04–02:07; [[Lore Galore]] (S52) and [[The Gay Clicker]] (S57). The name is confirmed by the player. Other is used as the existing location-type option for this unusual space. Active/S57 denotes continued existence, not that its protection remains intact or the orb has been recovered. Helpful reflects the refuge and its defenders' assistance, not a guarantee of safety. The Woods of Wonder entrance is retained in prose; no parent, map coordinates, fixed planar classification or designated manifestation site is inferred.

@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 43
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "While Isabelle gathers support in Goldsmare, Ozzy and Damien rescue Thornwick. Revelations about their pasts and dream encounters with Lunitari and Intrix point toward the impending meeting in Helm."
 tags: []

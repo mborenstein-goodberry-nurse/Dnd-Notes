@@ -20,6 +20,8 @@ image: null
 tags: []
 party: Material Plane
 subclass: Gunblade (Homebrew)
+attitude: Helpful
+startingLevel: 16
 ---
 # Qhira
 
@@ -325,8 +327,22 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Uses servants and Spell-Storing Item to cast Invisibility on Diane and Veldrin, and supports the party with Flash of Genius and Sanctuary in the throne-room battle.
 
+### Research and earlier history
+Previously accompanied Diane and Weary on Warrick's ritual adventure and earlier Wastes expedition; no exact earlier roster or race/class assumed. At S79 she rejoins at level 16 and describes roughly year-long research seeking rare steel for the Dwarven Forge. Lodging through a mining clan is not formal affiliation. An unidentified pursuer may threaten companions; no identity assigned.
+- Herc'Kane's magic recognized S85; recalls defeating him in the pyramid and his army being banished into a merged lair, not proof he died or is physically present in the Necropolis. S86 recollection of reality manipulation is attributed testimony.
+- S85 detached brick does not regenerate; S86 containment metal/ingot and broken post distinct from regenerative masonry. In S87 crosses the lake and reaches the forge after a recording gap; no invented traversal or escape.
+- S89 regenerative mechanism ties to matching material and necrotic power; forge-use partially erases infusion scroll. No successful module confirmed. Three tiny wooden soldiers are character abilities, not separate NPCs or statblocks. Pending full build/race/module details remain open.
+
 ## Additional Details
+
+### Unique Abilities
+
+**Build (OOC):** Level 17 Artificer, homebrew Gunblade subclass; level 16 on return in S79, level 17 at S88. Race and full subclass rules unknown. Three tiny wooden soldiers are a demonstrated ability, not three independent NPC notes or established statblocks. Observed Resilient Sphere and Vortex Warp do not imply any additional class or resource limits.
+
+### Inventory
 
 **Inventory (S85):** Stonemasonry book, unread; obtained to research regenerative architecture. No confirmed death crystal fragments.
 
-**S89 inventory:** [[Necrotic Infusion Hammer]] and [[Necrotic Infusion Scroll]]; official names unknown. Proposed weapon module is not confirmed equipment.
+**S89 inventory:** [[Campaigns/Sands of Desolation/Other/Necrotic Infusion Hammer|Necrotic Infusion Hammer]] and [[Campaigns/Sands of Desolation/Other/Necrotic Infusion Scroll|Necrotic Infusion Scroll]]; official names unknown. Scroll has 15-charge capacity and regains 1d12 at dawn; forge use partially erased it and current charges unknown. Proposed weapon module is not confirmed equipment.
+
+**S91 mechanics:** Observed Spell-Storing Item, servants, Flash of Genius and Sanctuary supplement the prior record; no new resource maximum, completed weapon module, or verified transfer of necrotic alloy. *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

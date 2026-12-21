@@ -1,16 +1,13 @@
 ---
 type: Quest
-subtype: Other
+subtype: Fetch
 priority: 4
 questNum: 29
 date: 12-13-2026
 campaign: Sands of Desolation
 world: Astodan
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
+gameDate: Not set
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
@@ -25,13 +22,15 @@ people:
 - '[[Sprout]]'
 - '[[Damien Castellanos]]'
 - '[[Soren]]'
-places:
-- '[[Arthur''s Family Farm]]'
-- '[[Sparrow]]'
+places: 
+- "[[Arthur's Family Farm]]"
+- "[[Sparrow]]"
+- "[[Worlds/Astodan/Places/New Phyrexia|New Phyrexia (Pirate Kingdom)]]"
 organizations: []
 mysteries:
 - '[[The Separation of Arthur, Damien and Soren]]'
 party: Material Plane
+aliases: []
 ---
 ### [[Find and Return Arthur]]
 
@@ -43,22 +42,24 @@ party: Material Plane
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `INPUT[inlineSelect(option(Crafting), option(Delivery), option(Diplomacy), option(Errand/Shopping), option(Fetch), option(Infiltration), option(Investigation), option(Lore), option(Neutralization), option(Rescue), option(Restoration), option(Survival), option(Other)):subtype]`
 > >
-> > **Priority:** `INPUT[inlineSelect(option(1, Urgent and Important), option(2, Important), option(3, Urgent/Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
+> > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
-> > **Quest Giver:** `=this.questGiver`
+> > **Quest Giver:** `=choice(none(this.questGiver), "—", this.questGiver)`
 > >
 > > **Assigned:** `=this.assigned`
 > >
 > > **Party:** `=this.party`
 > >
 > > **Quest #:** `=this.questNum`
+> >
+> > **Aliases:** `INPUT[inlineList:aliases]`
 
 #### Overview
 
-At Arthur's family farm, [[Diane]] and [[Weary]] tell [[Stan Callahan-Morgan]] about the events at Helm. [[Sprout]]'s continued existence raises doubts about Arthur's apparent death. Diane promises to do everything in her power to find Arthur and bring him home if he survives. Stan requests a written contract; Diane signs and Weary signs as collateral. The agreement is magical, but its penalties and binding mechanics are not established. The party's knowledge of Arthur's survival and whereabouts remains incomplete.
+At Arthur's family farm, [[Diane]] and [[Weary]] tell [[Stan Callahan-Morgan]] about the events at Helm. [[Sprout]]'s continued existence raises doubts about Arthur's apparent death. Diane promises to do everything in her power to find Arthur and bring him home if he survives. Stan requests a written contract; Diane signs and Weary signs as collateral. The agreement is magical and non-fiendish; its penalties and exact binding mechanics are not established. The party's knowledge of Arthur's survival and whereabouts remains incomplete.
 
 #### Progression
 
@@ -72,7 +73,9 @@ At Arthur's family farm, [[Diane]] and [[Weary]] tell [[Stan Callahan-Morgan]] a
 
 - **[[Campaigns/Sands of Desolation/Session Journal/All's Well That Ends Well|All's Well That Ends Well]] (Session 80):** Contract accepted by Diane and Weary. The radiant octopus at the well raises questions about Arthur; its identity is confirmed in player reconstruction, but the characters' knowledge and the manifestation's nature remain uncertain.
 
-- **[[Krack a Lackin]] (Session 89):** Damien contacts Diane through her sending stone, asks for discreet help and reports that all three are locked in the Pirate Kingdom. Diane promises to come and asks for details; no reply follows. The party discusses resolving the Necropolis threat before leaving. No rescue route is chosen. The original agreement with Stan remains active; the rescue now concerns all three.
+- **[[Krack a Lackin]] (Session 89):** Damien contacts Diane through her sending stone, asks for discreet help and reports that all three are locked in the Pirate Kingdom. Diane promises to come and asks for details; no reply follows. The party discusses resolving the Necropolis threat before leaving. No rescue route is chosen. The original agreement with Stan remains active; the rescue now concerns all three, although their exact physical circumstances and safe rescue route remain unverified. The Pirate Kingdom is [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]].
+
+**S90 checkpoint:** Retain the original name and approved Side Quest priority. Diane’s promise and the reported captivity are not proof of rescue, successful return to Stan, or disclosure of any restricted trio evidence. The party discussed resolving the Necropolis threat first; no rescue expedition or precise location is established.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** In the post-session scene Diane reiterates that Arthur, Damien and Soren are in danger and need rescue, especially given their role in opposing planar convergence. Grayson proposes the Dwarven Forge; no agreed rescue route or further Sending reply.
 

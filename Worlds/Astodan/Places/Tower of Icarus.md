@@ -62,6 +62,8 @@ image:
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
@@ -675,8 +677,12 @@ if (results.length) {
 - **[[It Begins...|Session 1]]:** [[Queen Isabel]] named the Towers of Icarus as one of the destinations that might hold an artifact or magic capable of helping against the Wastes. [[Arthur Morgan|Arthur]] recalled traditions about celestial builders and expeditions that did not return; the towers' actual state was then unknown.
 - **[[Happy Hunger Games!|Session 3]]:** A powerful masked woman offered the captive party passage toward the towers if they survived the Blood Games, warning that earlier expeditions had not returned. Her precise identity remained unconfirmed.
 - **[[We Give a Celestial a Piss Kink|Session 4]]:** In cold, blighted woodland, the group found the towers hidden by enchantment until [[Weary]] cast *[[The Wanderer's Guide to the Multiverse/Spells/Dispel Magic|Dispel Magic]]*. A corrupted magical wellspring triggered a Wild Magic surge and summoned a hostile [[The Wanderer's Guide to the Multiverse/Bestiary/Glabrezu|Glabrezu]]. The shortest tower concealed a poison-dart trap and an invisible, wing-clipped captive later revealed as a [[The Wanderer's Guide to the Multiverse/Bestiary/Radiant Idol|Radiant Idol]]. The encounter turned violent; its audio ends during the fight.
-- **[[Battle for the Bulge|Session 5]]:** After defeating the first idol, the party remained unable to descend the stairs: a magical barrier appeared to be maintained from elsewhere. In the middle tower, they passed another captive Radiant Idol. [[Diane]] alone saw a moving [[The Golden Eye of Icarus|golden eye]] that followed them toward the central tower. Beyond its heavy doorway, [[Gideon]] the Judge challenged them with a mysterious hemisphere embedded in his chest. During the ensuing unrecorded battle, [[Thornwick]] succeeded on a Strength check to tear the hemisphere free. Gideon's precise fate remains unverified (currently **Presumed Dead**).
+- **[[Battle for the Bulge|Session 5]]:** After defeating the first idol, the party remained unable to descend the stairs: a magical barrier appeared to be maintained from elsewhere. In the middle tower, they passed another captive Radiant Idol. [[Diane]] alone saw a moving [[The Golden Eye of Icarus|golden eye]] that followed them toward the central tower. Beyond its heavy doorway, [[Gideon]] the Judge challenged them with a mysterious hemisphere embedded in his chest. During the ensuing unrecorded battle, [[Thornwick]] succeeded on a Strength check to tear the hemisphere free. Gideon’s fate is unclear at this point; he is presumed dead after this encounter, not confirmed killed.
 - **[[A Second Session has Hit the Towers|Session 6]]:** The remaining idol began rebuilding or preserving the central tower as the three structures collapsed inward, leaving one spire. Bridges broke apart during the party's escape. After the hemisphere was removed, life returned **slowly** to the blighted woodland; no evidence established that the whole Wastes were healed. The party departed toward the [[Dwarven Forge]].
+
+- **[[Lore Galore]] (Session 52):** Gideon reappears alive outside Gaia’s Cradle with the Sovereign; his earlier presumed death is superseded. This is not a new visit to the Tower.
+
+- **[[Thornwick Fingered Gideon... TO DEATH!!!]] (Session 56):** Gideon is confirmed killed during the siege of [[Gaia's Cradle]]. The condition of the Tower itself is not revisited.
 
 ## Additional Details
 
@@ -686,6 +692,6 @@ if (results.length) {
 > Link the original OOC source note here when applicable.
 
 > [!warning]- Session 91 — celestial focal point (OOC)
-> Wiley identifies the Towers of Icarus as a focal point to the heavens, contrasting them with [[Luciferian Caldera]] and the new infernal breach at [[The Demon Royale]]. This describes the site’s planar significance, not the origin of Gideon’s corruption, exact portal mechanics, or proof of the current spire’s full function.
+> Wiley identifies the Towers of Icarus as a focal point to the heavens, contrasting them with [[Luciferian Caldera]] and the new infernal breach at [[Worlds/Astodan/Places/The Demon Royale|The Demon Royale]]. This describes the site’s planar significance, not the origin of Gideon’s corruption, exact portal mechanics, or proof of the current spire’s full function.
 >
 > *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

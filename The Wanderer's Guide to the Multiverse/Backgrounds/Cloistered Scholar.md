@@ -9,7 +9,7 @@ type: Background
 
 Source: Sword Coast Adventurer's Guide
 
-**Skill Proficiencies:** [[History]], plus your choice of one from among [[Arcana]], [[Nature]], and [[Religion]]  
+**Skill Proficiencies:** [[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]], plus your choice of one from among [[Arcana]], [[Nature]], and [[Religion]]  
 **Tool Proficiencies:** None  
 **Languages:** [[Languages|Two of your choice]]  
 **Equipment:** The scholar's robes of your cloister, a writing kit (small pouch with a quill, a bottle of ink, folded parchment, and a small penknife), a borrowed book on the subject of your current study, and a pouch containing 10gp

@@ -5,7 +5,7 @@ world: Astodan
 status: Dead
 summary: Greater succubus exposed as Queen Isabel’s impostor; defeated in the castle and dissolved into fire and ash.
 attitude: Hostile
-alignment: Lawful Evil
+alignment: Unknown
 aliases:
 - Red Queen
 tags: []
@@ -16,14 +16,24 @@ statusAsOf: '[[What Goes Up, Must Come Down]]'
 location: '[[Isabel''s Castle]]'
 home: null
 origin: null
-affiliations: []
+affiliations:
+- organization: '[[Worlds/Astodan/Organizations/Red Church|Red Church]]'
+  role: Historical figurehead
+  status: Former
+  certainty: Confirmed during impersonation; defeated S70
 relations:
-- person: '[[Queen Isabel]]'
-  type: Impersonated
-  certainty: Confirmed
-- person: '[[Jimminey]]'
-  type: Holds infernal contract
-  certainty: Confirmed
+- person: '[[Worlds/Astodan/People/Queen Isabel|Queen Isabel]]'
+  type: Monarch whose identity and authority Biara usurped
+  certainty: Confirmed (Sessions 68–70)
+- person: '[[Worlds/Astodan/People/Alaric|Alaric]]'
+  type: Red Bishop who served the Red Queen; later aided Isabel’s rescue
+  certainty: Confirmed; knowing complicity unestablished
+- person: '[[Campaigns/Sands of Desolation/The Party/Jimminey|Jimminey]]'
+  type: Signatory whose contract of servitude Biara holds
+  certainty: Confirmed (Session 68)
+- person: '[[Worlds/Astodan/People/Pleasure|Pleasure]]'
+  type: Reported source of the manticores associated with Biara
+  certainty: Queen Isabel’s testimony (Session 70)
 portrait: '[[The_Red_Queen.jpg]]'
 ---
 # Biara
@@ -302,8 +312,15 @@ if (mysteries.length) {
 
 - **[[What Goes Up, Must Come Down]] (Session 70):** Her kiss damages Isabelle and reduces her maximum hit points; she heals. Veldrin’s **166 damage** sequence defeats her, she evaporates into fire and ash, her charm ends and remaining corrupted paladins burn. Jimminey is banished. The broken-heart locket is recovered.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/What Goes Up, Must Come Down|What Goes Up, Must Come Down]] (Session 70 — subsequent audience):** Queen Isabel reports that Rose was present and provided Biara with manticores. This is the queen’s account, not a new direct sighting of Pleasure. Alaric helps rescue the true queen; his earlier service does not establish knowing complicity.
+
 ## Additional Details
+
+The Red Church’s surviving membership and leadership are unknown. Biara’s defeat is established as of Session 70; permanent destruction on her native plane is not established. The broken-heart locket is distinct from the infernal contract; its meaning remains unresolved.
 
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
+
+> [!note]- Legacy alignment (OOC)
+> Prior recorded alignment: **Lawful Evil**. Independent confirmation was not located in the in-scope evidence review; current alignment metadata is Unknown. The prior value is retained here for provenance, not established canon.

@@ -5,10 +5,6 @@ date: 01-23-2026
 campaign: Sands of Desolation
 world: Astodan
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: The Material Plane party sets out to seek allies and reclaim Weary’s keep. At the Griffin Empire’s northern gate, Garth warns of Queen
   Isabel’s new religious following. The party reaches Bloomsburrow and exchanges stories over drinks, with unexpected magical consequences.
@@ -127,18 +123,18 @@ The party thanks [[Garth]] and proceeds through the gates.
 
 ### Getting acquainted in Bloomsburrow
 
-The group travels toward Tangambalanga, stopping for the evening in [[Bloomsburrow]]. The outer-ring settlement is home to a variety of races and is protected by members of the [[Old Guard]] resisting the influence of the [[Red Church]]. [[Crownsburrow]], a town at a four-way intersection, lies further along the route. [[Jimminey]] performs telepathically at the [[Bloomsburrow|Critterer Crawlies]] <span class="new-tag">new</span> and earns **30 gp**.
+The group travels toward Tangambalanga, stopping for the evening in [[Bloomsburrow]]. The outer-ring settlement is home to a variety of races and is protected by members of the [[Old Guard]] resisting the influence of the [[Red Church]]. [[Crownsburrow]], a town at a four-way intersection, lies further along the route. [[Jimminey]] performs telepathically at the [[Critterer Crawlies]] <span class="new-tag">new</span> and earns **30 gp**.
 
 Over drinks, the adventurers begin to learn about one another:
 
 - [[Jimminey]] explains that his ship crashed on this world after his brother shot him down. He had intended to return his brother to their parents and has been stranded here for two years. He communicates telepathically, including music. He says he is seven years old and does not sleep; the age chronology conflicts with the previous introduction.
 - [[Phoebe]] describes an underwater community destroyed following a conflict with a genie who claimed to be an ancestor. A strange fungus spread over her body, but she believes the protection of her deity, the [[God of the Deep]], now prevents it from killing her. She clarifies she encountered the deity after the genie incident; he did not help kill the genie.
 - [[Alathrax]] explains that he intends to travel toward Astofen to answer a divine summons concerning an impending ritual. He plans to separate from the group after traveling farther south with them. Its nature and participants remain unclear.
-- [[Veldrin]] names his deity as a goddess of the Fey, whose name is not clearly transcribed. The group also learns about his long isolation in a cave and his experience with warfare. Veldrin recounts finding [[Boofie]] in an abandoned castle and caring for earlier generations of companions. Boofy attempts to heal Diane’s scars.
+- [[Veldrin]] names his deity as a goddess of the Fey, whose name is not clearly transcribed. The group also learns about his long isolation in a cave and his experience with warfare. Veldrin recounts finding [[Boofie]] in an abandoned castle and caring for earlier generations of companions. Boofie attempts to heal Diane’s scars.
 - [[Isabelle]] says she does not currently follow a particular deity. When she attempts to reach out, she senses power in Phoebe's amulet. Further examination detects the same divine presence in [[Alathrax]]'s trident. A **Natural 1** Religion check precedes the response; a subsequent **Religion check of 29** identifies the power as neither benevolent nor malevolent at present. Phoebe calls her deity the god of the deep.
 - [[Diane]] and [[Weary]] explain their connections to Apollo and Lunitari, including how Weary encountered Lunitari after a Wild Magic surge. Weary recounts gaining the keep from a crown-bearing card in the Infinite Mausoleum and the need to secure it before taking possession.
 
-The barkeep warns Jimminey against visiting the [[Bloomsburrow|Barnacle Boys]] across the street. The party hears that Tangambalanga has declined since the disappearance of the Quest estate, with darkness looming over the keep. They also recall sightings of spires in other lands, raising the possibility that the phenomenon extends far beyond the Wastes.
+The barkeep warns Jimminey against visiting the Barnacle Boys across the street. The party hears that Tangambalanga has declined since the disappearance of the Quest estate, with darkness looming over the keep. They also recall sightings of spires in other lands, raising the possibility that the phenomenon extends far beyond the Wastes.
 
 ### An evening of wild magic
 
@@ -156,4 +152,4 @@ Weary and Bearcrest drink a strong beverage called the Mother of Berries and pas
 - How far have the necrotic spires spread, and can the two planes be separated?
 
 > [!note]- Reconstruction provenance (OOC)
-> Canonical Session 58; legacy Session 64. Reconstructed from the original journal and Recording A17 TXT/SRT (31-Oct-2026 10-17-01). The recording supplies the missing tavern conversation. Supplemental player clarification establishes Alathrax as a temporary NPC companion, Leshy as Phoebe's companion, Boofy as Veldrin's enlarging moth companion, and Evil Noisy Owlbear as Bearcrest's target. The axe's identity and the companions' precise mechanics remain uncertain. Diane's receipt of the Robe of Useful Items was subsequently corroborated in Session 59; Weary's Boots of Elvenkind attribution remains based on player recollection. Deity names and the exact identity of the unidentified ring are unverified. The detailed evidence index and original journal are preserved in the separate Session 58 reconstruction review.
+> Canonical Session 58; legacy Session 64. Reconstructed from the original journal and Recording A17 TXT/SRT (31-Oct-2026 10-17-01). The recording supplies the missing tavern conversation. Supplemental player clarification establishes Alathrax as a temporary NPC companion, Leshy as Phoebe's companion, Boofie as Veldrin's enlarging moth companion, and Evil Noisy Owlbear as Bearcrest's target. The axe's identity and the companions' precise mechanics remain uncertain. Diane's receipt of the Robe of Useful Items was subsequently corroborated in Session 59; Weary's Boots of Elvenkind attribution remains based on player recollection. Deity names and the exact identity of the unidentified ring are unverified. The detailed evidence index and original journal are preserved in the separate Session 58 reconstruction review.

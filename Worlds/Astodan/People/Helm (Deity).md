@@ -5,8 +5,9 @@ date: 12-12-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Unknown
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Here comes Trouble, and make it Double|Here comes Trouble, and make it Double]]'
+status: Alive
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Here comes Trouble, and make it Double|Here comes Trouble,
+  and make it Double]]'
 attitude: Unknown
 location: null
 home: null
@@ -295,3 +296,5 @@ if (mysteries.length) {
 ## Additional Details
 
 *Source: A35 and approved Session 72 reconstruction; campaign facts only.*
+
+Alive is presumed for an established deity, not a direct encounter. Caspian’s accidental invocation of Myrkul’s envoy in S72 does not establish that Helm refused assistance or that Caspian changed allegiance.

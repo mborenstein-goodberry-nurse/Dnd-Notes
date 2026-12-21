@@ -4,17 +4,18 @@ date: 04-23-2026
 world: Astodan
 tags: []
 attitude: Unhelpful
-summary: Formerly prosperous slaveholding kingdom marked by inequality; reportedly overrun by undead.
-status: Active
+summary: "Slaveholding kingdom overwhelmed by undead spilling from the Necropolis; devastated settlements observed, survival of government and overall regional condition uncertain."
+status: "Unknown"
 campaigns:
 - Sands of Desolation
 locationType: Kingdom
-statusAsOf: '[[The Scales Tip]]'
+statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]]"
 parentLocation: '[[The Grand Eye]]'
 map: null
 location: null
 mapmarker: Region/Nature
-aliases: []
+aliases:
+- "Gleaming Lands"
 image: null
 ---
 # Gilded Lands
@@ -61,11 +62,15 @@ image: null
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
 A kingdom on [[The Grand Eye]] marked by stark inequalities, slavery and human-supremacist prejudice. The wealthy [[Grand Exchange]] and [[Duke Ingrail]]'s estate contrast with the conditions of enslaved people. The [[Tower of Icarus]] lies in the borderlands toward the [[Dwarven Forge]]. Following the awakening of the Necropolis, the lands are reportedly overrun by undead; the condition of individual settlements and the government remains uncertain.
+
+The original worldbuilding (Google Docs, p. 42) says the kingdom was formerly called **Gleaming Lands**, before losing the [[Gleaming Lands–Griffin Empire War|war against the Griffin Empire]]. This is attributed historical information; the war’s date, circumstances and relationship (if any) to other wars remain unknown. The current condition is Unknown at the regional level: Queen Isabel reports the kingdom overwhelmed by undead (Session 79), and later travel confirms devastation in multiple settlements, but neither the survival of its government nor complete occupation or destruction of the whole kingdom is established.
 
 ## Notable Locations
 ```dataviewjs
@@ -698,3 +703,5 @@ if (results.length) {
 > [!warning]- ✧ Out-of-Character Knowledge
 > Keep player-only information separate from what the party knows.
 > Link the original OOC source note here when applicable.
+
+**Historical leadership reference:** The original world overview (p. 42) lists [[Pleasure]] among the five Gilded Lands governing figures collectively known as [[Hydra's Heart]]. This is an attributed historical office, not confirmed current leadership or evidence linking Hydra’s Heart to the Pirate King’s five guilds. Session 16 separately names her as leader of the [[Guild of Legends]].

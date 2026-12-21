@@ -56,6 +56,8 @@ Grimgor is the **grand chieftain** encountered by the party in [[Worlds/Astodan/
 
 He presented himself as **measured but security-minded**. Although he knew the adventurers had killed some of his guards in an earlier clash, he chose to speak with them rather than renew the fighting. He recognized their strength, cautioned them against abusing it, and insisted on safeguards against fiendish influence. These are observed actions, not evidence of an established personal friendship.
 
+The earlier world overview mentions a reputed overarching chieftain. Session 19 confirms Grimgor’s stated title and practical authority to grant passage; there is no established hierarchy over all Foo Fighter clans, including Kenneth Stormjaw’s Outskirts clan. His reports of cooperation between demons and devils are attributed to him, not treated as independently verified history.
+
 ## Relationships & Affiliations
 ```dataviewjs
 const current = dv.current();

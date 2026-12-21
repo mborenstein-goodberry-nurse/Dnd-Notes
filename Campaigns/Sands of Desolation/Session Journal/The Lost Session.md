@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 18
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "Historical record incomplete: no account of Session 18's events survives in the presently indexed journals, recordings, or handwritten notes."
 tags: []

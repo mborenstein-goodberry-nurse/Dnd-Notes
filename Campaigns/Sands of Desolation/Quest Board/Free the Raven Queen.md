@@ -1,6 +1,6 @@
 ---
 type: Quest
-subtype: Other
+subtype: Rescue
 priority: 4
 questNum: 22
 date: 12-10-2026
@@ -32,6 +32,7 @@ mysteries:
 - '[[The Fox''s Rise to Power]]'
 party: Shadowfell
 gameDate: Not set
+aliases: []
 ---
 ### [[Free the Raven Queen]]
 
@@ -43,18 +44,20 @@ gameDate: Not set
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `INPUT[inlineSelect(option(Crafting), option(Delivery), option(Diplomacy), option(Errand/Shopping), option(Fetch), option(Infiltration), option(Investigation), option(Lore), option(Neutralization), option(Rescue), option(Restoration), option(Survival), option(Other)):subtype]`
 > >
-> > **Priority:** `INPUT[inlineSelect(option(1, Urgent and Important), option(2, Important), option(3, Urgent/Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
+> > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
-> > **Quest Giver:** `=this.questGiver`
+> > **Quest Giver:** `=choice(none(this.questGiver), "—", this.questGiver)`
 > >
 > > **Assigned:** `=this.assigned`
 > >
 > > **Party:** `=this.party`
 > >
 > > **Quest #:** `=this.questNum`
+> >
+> > **Aliases:** `INPUT[inlineList:aliases]`
 
 #### Overview
 
@@ -77,7 +80,9 @@ Frail Grim seeks allies to break the Raven Queen’s chains and marks Jonks to e
 
 - **[[Rest in Embers]] (Session 67):** [[Chalar-Nali]] reports that the Queen is still imprisoned within the Shadowfell. She does not identify the location or a means of breaking the binding.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/A Change of Feathers|A Change of Feathers]] (Session 77):** Frell marks Jonks, whose fox-like features disappear and are replaced by raven-like ones. The next recap confirms his devotion to the Raven Queen. Her actual release or a method of breaking her binding is not established.
+- **[[Campaigns/Sands of Desolation/Session Journal/A Change of Feathers|A Change of Feathers]] (Session 77):** Frell marks Jonks, whose fox-like features disappear and are replaced by raven-like ones. The [[Quicky Licky Thornwicky|Session 78]] recap confirms his devotion to the Raven Queen. Her actual release or a method of breaking her binding is not established.
+
+**S90 checkpoint:** The reports of imprisonment and offers of assistance are leads, not established access to the Queen. Neither mark’s precise power nor a reliable location or release method is known. Jonks and Jonks Jr.’s voluntary involvement and Ozzy’s refusal remain distinct; the quest is Active.
 
 #### Rewards
 

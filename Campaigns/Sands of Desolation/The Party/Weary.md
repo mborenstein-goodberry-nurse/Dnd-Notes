@@ -6,8 +6,12 @@ campaign: Sands of Desolation
 world: Astodan
 player: Mason
 race: '[[Tiefling]]'
-class: '[[Sorcerer]]'
-subclass: '[[Wild Magic - Revised]]'
+class:
+- '[[Sorcerer]]'
+- '[[Cleric]]'
+subclass:
+- '[[Wild Magic - Revised]]'
+- '[[Trickery Domain]]'
 level: 17
 startingLevel: 9
 status: Active
@@ -34,22 +38,36 @@ relations:
 - person: '[[Wonder]]'
   type: Sister-in-law
   certainty: Confirmed
-- person: '[[Lunitari]]'
-  type: Private encounter after Wild Magic surge; patron influence not fully understood
-  certainty: Confirmed
+- person: '[[Worlds/Astodan/People/Lunitari|Lunitari]]'
+  type: Divine patron
+  certainty: S58 public disclosure; private instructions remain private
 - person: '[[Buster]]'
   type: Has imp companion
   certainty: Confirmed by player review (Session 31)
 - person: '[[Blinky]]'
   type: Has blink dog companion
   certainty: Confirmed
+- person: '[[Worlds/Astodan/People/Gavin Aceso|Gavin Aceso]]'
+  type: Father-in-law
+  certainty: Confirmed marriage and established trust; no assumption of Joseph acquaintance
+- person: '[[Worlds/Astodan/People/Dawn|Dawn]]'
+  type: Shared caravan horse companion
+  certainty: Confirmed; left safely at Western Border Gate S81
+- person: '[[Worlds/Astodan/People/Dusk|Dusk]]'
+  type: Horse companion; primary caretaker
+  certainty: Confirmed; left safely at Western Border Gate S81
+- person: '[[Worlds/Astodan/People/Collin Moore|Collin Moore]]'
+  type: Adversary who deliberately lured him into the corrupted keep
+  certainty: Observed S60/62; wider motives and employer not established
 aliases:
 - Weary Quest
 - Weary Consistently Chaotic Oddball Quest
-summary: Tiefling Wild Magic sorcerer, husband of Diane and Lord Quest of Tangambalanga; currently reptilian in appearance after a surge.
+summary: Tiefling Wild Magic sorcerer and Trickery cleric of Lunitari, Diane’s husband and Lord Quest of Tangambalanga; currently
+  reptilian in appearance after a surge.
 image: '[[z_Assets/Sands of Desolation/Weary Quest.jpg]]'
 tags: []
 party: Material Plane
+attitude: Helpful
 ---
 # Weary
 
@@ -92,7 +110,7 @@ party: Material Plane
 
 ## Description
 
-**Level history (OOC):** Starting level 9 (Session 0–1); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Original character plan establishes level 9. Level 14 by October 17, 2025, not applied to July checkpoint. Working level 14 at Batch 14 (exact award session unverified).
+**Level history (OOC):** Starting level 9 (Session 0–1); historical level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Original character plan establishes level 9. Level 14 by October 17, 2025, not applied to July checkpoint. Working level 14 at Batch 14 (exact award session unverified).
 
 The original character plan lists Weary as **Sorcerer 9 at the beginning of Sands of Desolation**.
 
@@ -117,7 +135,7 @@ His fidgeting, animated tail, flamboyant humor, and guardedness with strangers a
 
 As a child, Weary enjoyed the ease and power of his magical ability, but his unpredictable surges posed risks to himself and others. His father, [[Ernon Quest]], experimented with a blood vial and other methods to manage the problem, eventually forbidding Weary from using magic at all.
 
-His mother is named [[Divari Quest]] in the recovered family notes (which contain a contradictory parental-role label for Divari).
+His mother is [[Divari Quest]], and his father is [[Ernon Quest]]; the earlier contradictory parental-role label has been corrected by later confirmed family history.
 
 A bitter rivalry developed between Weary and his younger brother, [[Warrick]]. During a fight between them, Warrick pushed their father aside when he tried to intervene. Weary accidentally unleashed years of pent-up magic in a catastrophic surge, scarring Warrick, breaking one of his horns, and warping part of the family home. Overwhelmed by guilt, Weary fled.
 
@@ -386,16 +404,18 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 
 - **[[We Give a Celestial a Piss Kink]] (Session 4) — The hidden towers:** Weary cast *[[Dispel Magic]]* to expose the concealed [[Tower of Icarus]]. The corrupted magical wellspring triggered a harmful Wild Magic surge that summoned a hostile [[Glabrezu]]. Later, he attempted to join [[Arthur Morgan|Arthur]] and [[Cain]] in their antics around the imprisoned idol, but [[Diane]] stopped him.
 - **[[A Second Session has Hit the Towers]] (Session 6) — Hemisphere and escape:** After [[Thornwick]] recovered the [[The Hemisphere of Gideon|hemisphere]], Weary cast *[[Nystul's Magic Aura]]* to conceal its magical signature. He used *[[Vortex Warp]]* to move [[Diane]] across a gap and his [[Astral Shard]] to reposition himself. He then cast twinned *[[Polymorph]]* so that he and Diane could attempt to rescue their falling companions as giant owls. Later, his *[[Mordenkainen's Private Sanctum]]* triggered a neutral Wild Magic surge during the cave camp.
-- **Session 6 — Private encounter with [[Lunitari|Lunitari]]:** Weary experienced an apparent future life with an older [[Diane]], then recognized that the scenario was false. The visitor revealed herself as [[Lunitari]], associated with magic, illusions, knowledge and trickery, and said she had answered his magical call. Weary objected to her impersonation of his wife. The DM explained out of character that the earlier neutral surge had attracted a **neutral patron**; the exact ongoing obligations and effects were not disclosed. Weary did **not** share the encounter with the whole party at this checkpoint.
+> [!note]- Private encounter — Weary
+> - **Session 6 — Private encounter with [[Lunitari|Lunitari]]:** Weary experienced an apparent future life with an older [[Diane]], then recognized that the scenario was false. The visitor revealed herself as [[Lunitari]], associated with magic, illusions, knowledge and trickery, and said she had answered his magical call. Weary objected to her impersonation of his wife. The DM explained out of character that the earlier neutral surge had attracted a **neutral patron**; the exact ongoing obligations and effects were not disclosed. Weary did **not** share the encounter with the whole party at this checkpoint.
 
 > [!warning]- ✧ Reconstruction provenance (OOC)
 > Lunitari's name was explicitly spelled out in recording segment B10 (Session 6); the canonical filename is `Lunitari.md`. The patron outcome is OOC mechanical context rather than a publicly known party revelation. No additional spells, subclass abilities, or permanent new character powers have been inferred. Evidence: B06–B07, B09–B10 and the approved journals.
 
 - **[[We find Thornwick's Son]] (Session 13):** Created temporary leather treads for the caravan using [[Creation]] in [[The Wastes|the Wastes]]. His Wild Magic began behaving more unpredictably near the necrotic spire.
 - **[[Blueberry Weary]] (Session 14):** A Wild Magic surge inflated him into a round ball. His normal purple coloration inspired the table's **"blueberry"** nickname.
-- **[[The Session of Surge]] (Session 15):** Suffered several temporary surge effects including gills and an inability to breathe air; he ended his inflated form with [[Dispel Magic]]. Later gained **60-foot [[Truesight]]** and privately saw scars, tubing, machinery, and hidden equipment beneath [[Graves Hellborne]]'s illusory appearance. The Truesight was **still active at the close of Session 15**. Its later expiration belongs to the as-yet-unreconstructed Session 15.5/16 transition.
+- **[[The Session of Surge]] (Session 15):** Suffered several temporary surge effects including gills and an inability to breathe air; he ended his inflated form with [[Dispel Magic]]. Later gained **60-foot [[Truesight]]** and privately saw scars, tubing, machinery, and hidden equipment beneath [[Graves Hellborne]]'s illusory appearance. The Truesight was **still active at the close of Session 15**. It persisted through Session 15.5 and expired with the long rest preceding Session 16 ([[A Deal Broken]]).
 
-- **[[A Nice Chat with the Pirate King]] — Private conversation:** Still experiencing temporary Truesight, Weary observed that the concealed machinery beneath [[Graves Hellborne]]’s apparent form was **very clearly a life-support system**. Graves did not confirm that purpose verbally, and the reason he needs it or whether it provides **other functions or advantages** is unknown. During their discussion of [[The Necrotic Spires]], Weary personally knew that **his brother [[Warrick]] had cast the ritual**, having **witnessed it firsthand** in the earlier campaign. He intentionally **kept this knowledge from Graves**. Graves mentioned an uncorrupted living soul but did not identify it. The shorthand about Weary’s luck remains unexplained.
+> [!note]- Private encounter — Graves
+> - **[[A Nice Chat with the Pirate King]] — Private conversation:** Still experiencing temporary Truesight, Weary observed that the concealed machinery beneath [[Graves Hellborne]]’s apparent form was **very clearly a life-support system**. Graves did not confirm that purpose verbally, and the reason he needs it or whether it provides **other functions or advantages** is unknown. During their discussion of [[The Necrotic Spires]], Weary personally knew that **his brother [[Warrick]] had cast the ritual**, having **witnessed it firsthand** in the earlier campaign. He intentionally **kept this knowledge from Graves**. Graves mentioned an uncorrupted living soul but did not identify it. The shorthand about Weary’s luck remains unexplained.
 - **[[A Deal Broken]]:** A Wild Magic surge **accidentally deafened the party** during the storm pursuit. This was temporary scene-level disruption, not a continuing condition.
 - **[[Session of Nat 20s]]:** Traveled with the group into Foo Fighter territory and investigated a devastated Outskirts settlement.
 
@@ -411,7 +431,8 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 - **[[Leaving the Battlefield]] (Session 27):** Witnessed [[Wonder]] regain her body in [[The Sovereign|the Sovereign]]'s chamber. After leaving the [[Luciferian Caldera|Caldera]], she reunited with his brother [[Warrick]].
 - **[[A Fucking Hydra of all Things...]] (Session 30):** Drew Throne from the genuine [[Campaigns/Sands of Desolation/Other/Deck of Many Things|Deck of Many Things]]. Standard effect grants a claim to a monster-held keep and enhanced Persuasion; location and possession not established.
 - **[[We Be Fishing]] (Session 31):** Killed the [[Aboleth]] with [[Scorching Ray]] after lifting it into the air; acquired [[Buster]] through a Wild Magic surge.
-- **[[A Rest Before Battle]] (Session 32):** Received a second chance from [[Lunitari]]: take devotion seriously, cultivate magic and show her his best spell next meeting.
+> [!note]- Private encounter — Weary
+> - **[[A Rest Before Battle]] (Session 32):** Received a second chance from [[Lunitari]]: take devotion seriously, cultivate magic and show her his best spell next meeting.
 
 - **[[A Whole Thang]] (Session 34):** Experiences a Wild Magic surge while helping [[Noisy Owlbear|Owlbear]] after he sinks into the earth.
 
@@ -428,7 +449,8 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 - **Separate Wastes expedition:** A Wild Magic surge accidentally granted Thornwick a Wish, enabling him to escape a dangerous encounter and causing a lasting inability to undress. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 11|Wastes expedition]].
 - **[[Highlander Rules]] (Session 40):** Escapes the escalating combat alongside Diane, using Dimension Door to evacuate Arthur’s shared-body companions unwillingly.
 
-- **[[We Forget Consent]] (Session 43):** Lunitari warns in a dream of a crossroads and a possible dragon attack, recommending that he bring [[Joseph Caldwell]] to the meeting.
+> [!note]- Private encounter — Weary
+> - **[[We Forget Consent]] (Session 43):** Lunitari warns in a dream of a crossroads and a possible dragon attack, recommending that he bring [[Joseph Caldwell]] to the meeting.
 
 - **[[Touching Kona's Wood]] (Session 44):** Invites Joseph to Helm; likely reveals the Omnomicon to Kona. His keep is placed in the northeastern Griffin Empire (player recalls Tangambalanga).
 
@@ -495,11 +517,19 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 - **[[Krack a Lackin]] (Session 89):** His mobile antimagic field causes Grayson to collapse and reassemble outside it. Both the field and restricted speech end with the long rest.
 - **[[Experimental Gloryholes]] (Session 90):** Discharges the pendant to empower Counterspell and shatter a death crystal; a later surge permanently increases Dexterity by **2**, to **19**. A neutral surge changes his appearance without a known mechanical effect.
 
+- **[[All the Homies love Garth the Guild Guard]] (S58):** Weary and Diane disclose their respective connections to Lunitari and Apollo; the private instructions and audiences are not established as shared party knowledge.
+
 - **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Bend Magic and Crown of Stars result in a permanent **+2 Wisdom score**. A neutral surge from an interrupted Globe of Invulnerability is stored as Neutral 13; a later interrupted Synaptic Static triggers a neutral surge that produces gills. Duration and mechanical effect of the gills unknown. Falls to zero HP in the false lich fight and recovers; no death. Afterward investigates elemental energy with **[[Arcana]] 18**.
+
+### Family, soul and patron continuity
+- S19: Weary offers assistance with Warrick's pact, and their later reconciliation distinguishes Weary's forgiveness from any reconciliation of Warrick with their parents (not established). Warrick witnessed the earlier ritual; preserve its private knowledge boundaries. S60 discovery of the captured parents, S62 liberation and S68 reunion are separate checkpoints; the Lord Quest estate from John Athen's account is distinct from the family home. Ernon and Divari remain Helpful.
+- Havoc consumed part of his soul; S23 Hero's Bane exchange returned the missing fragment. No full terms of Grayson's exchange established. S62 True Resurrection restores Weary, reverses magical aging and Constitution loss and ends soul pairing with Diane. S68 soul scar and renewed Constitution loss are separate; no independently recovered additional resurrection penalty. S70 residual duplicate essence merges into him, consequences unknown.
+- S79 permanent Strength/Intelligence swap; S84 permanent Strength/Constitution swap leaves STR 14, CON 10 and costs 32 maximum HP at level 16. S83 temporary underwater breathing ends by S85. S86 unconsciousness is not confirmed death. S88 field and speech restriction expire S89; S90 stored bad surge discharged to empower Counterspell, crystal breaks and pendant empty, +2 Dexterity (19), cosmetic reptilian transformation duration unknown. No unrevealed surge outcome inferred.
+- Blinky last confirmed at Weary's Keep; Buster last confirmed at the Infinite Mausoleum, no assumed current presence. Dawn and Dusk left safely at Western Border Gate in S81 and no retrieval confirmed.
 
 ## Additional Details
 
-[[Aceso Aid]] — Weary and Diane's shared caravan, drawn in and described by the original character notes (p. 9). The player tentatively dates receiving it to after their marriage.
+[[Campaigns/Sands of Desolation/Other/Aceso Aid|Aceso Aid]] — Weary and Diane's shared caravan, drawn in and described by the original character notes (p. 9). The player tentatively dates receiving it to after their marriage.
 
 
 > [!warning]- ✧ Out-of-Character Knowledge
@@ -515,12 +545,23 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 > [!note]- Soul scar and memory loss (OOC)
 > The original Session 68 journal attributes the renewed Constitution loss to the scar on his mortal soul from his petrified body being shattered. Weary does not know the cause. Whether this is the previously undocumented resurrection consequence remains uncertain. The wild magic memory loss is separate; persistence beyond Session 68 is unknown.
 
+### Unique Abilities
+
+**Build (OOC):** Wild Magic Sorcerer 16 / Trickery Cleric 1, total level 17 (S88; owner-confirmed in Stage 3 Pass 8); starting Sorcerer 9. The [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-19 Weary - Character Sheet.pdf|December 19 character sheet]] identifies Glasya Tiefling and records five Metamagic options, Eldritch Adept, Metamagic Adept, Infernal Constitution and Fey Touched. See [[Weary - Character Reference]] for class-specific spellcasting and dated sheet values.
+- Ordinary surge checks only on leveled spells, not cantrips (S84); Controlled Chaos is available, Sorcery Surges requires Sorcerer 18. Do not look up unrevealed surge results.
+- S79 permanent STR/INT swap; S84 permanent STR/CON swap and 32 maximum HP lost at level 16; S90 Dex 19 and reptilian visual transformation (duration unknown). The pendant was empty at S90 close; S91 stores one unrevealed surge and permanently increases Wisdom by 2. The December 19 sheet displays WIS 16; whether the increase is already included is unverified. Gills appeared in S91; duration/effect unknown, distinct from earlier temporary aquatic effects. Historical checkpoints remain dated.
+
 ### Inventory
 
-- **Boots of Elvenkind** (probable, S58).
-- **One gallon** of unrefined beholder fluid (S59); see [[Beholder Piss]].
+- [[The Wanderer's Guide to the Multiverse/Treasure/Astral Shard|Astral Shard]] — demonstrated movement with Metamagic. [[The Wanderer's Guide to the Multiverse/Treasure/Ring of Spell Storing|Ring of Spell Storing]] listed on the Dec 19 sheet; distinct from [[Campaigns/Sands of Desolation/Other/Ring of Spelling|Ring of Spelling]]; stored spells and acquisition date unknown.
 
-- [[Gold-and-Silver Crown]] — recovered Session 61; retains necrotic magic in Session 62.
+- [[Campaigns/Sands of Desolation/Other/Hexing Bloodwell Vial +2|Hexing Bloodwell Vial +2]] — custom enhancement commissioned in S7; the dated Dec 19 sheet confirms the +2 form, not its completion date.
+- [[Campaigns/Sands of Desolation/Other/Weary's Robe of Useful Items|Weary's Robe of Useful Items]] — distinct from Diane’s robe; owner confirmed separate inventories on Dec 19. Patch listing from that dated sheet, not an S90 count.
+
+- **Boots of Elvenkind** (probable, S58).
+- **One gallon** of unrefined beholder fluid (S59); see [[Campaigns/Sands of Desolation/Other/Beholder Piss|Beholder Piss]].
+
+- [[Campaigns/Sands of Desolation/Other/Gold-and-Silver Crown|Gold-and-Silver Crown]] — recovered Session 61; retains necrotic magic in Session 62.
 - Sending stone — one given to [[Ernon Quest]] in Session 62.
 
 > [!note]- Residual duplicate essence (Session 70)
@@ -530,7 +571,13 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]]. This 
 
 **Lasting surge (S84):** Strength 10 → 14; Constitution 14 → 10. **32 maximum HP lost** at level 16. Confirmed permanent; distinct from earlier soul-scar losses and the temporary S83 underwater breathing. *Source: A47 and Mason’s clarification; [[Batch 25 - Reconstruction Record]].*
 
-- [[Lunitari's Opal Pendant]] — obtained S86; stored Bad 8 discharged as raw energy in S90, leaving the pendant empty at that checkpoint. In S91 it stores **Neutral 13 (1/3)**; effect unrevealed. S88 speech restriction and mobile antimagic field ended at the S89 long rest. The earlier Delayed Blast Fireball was probably suppressed by the field. No unrevealed outcome consulted.
+- [[Campaigns/Sands of Desolation/Other/Lunitari's Opal Pendant|Lunitari's Opal Pendant]] — obtained S86; stored Bad 8 discharged as raw energy in S90, leaving it empty at that checkpoint. In S91 it stores **Neutral 13 (1/3)**; effect unrevealed. S88 speech restriction and mobile antimagic field ended at the S89 long rest. The earlier Delayed Blast Fireball was probably suppressed by the field. No unrevealed outcome consulted.
 - **Permanent surge (S90): +2 Dexterity (19, +4 modifier).** Reptilian appearance has no observed mechanical effect.
 
-**S91 lasting surge:** **+2 Wisdom score**, permanent; resulting score not supplied. Gills developed; duration and any mechanical effect not established. Pending verification of the prior reptilian appearance, no automatic reversal inferred. *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*
+> [!warning]- Private Lunitari continuity (OOC / individual knowledge)
+> S6 private encounter, S32 second chance, S43 warning during discussion of Joseph and S58 public disclosure are separate knowledge checkpoints. S86 she calls him her champion, asks him to bring order to chaos, show greater devotion, resume Religion checks after long rests, use Wild Magic, make her proud and stop dying. No further specific mission, automatic Chosen classification, divine intervention rules or moral alignment inferred. Do not backdate public knowledge to private scenes. The concealed life-support apparatus seen beneath Graves's illusion during temporary Truesight is also restricted to Weary and any later demonstrated recipients.
+
+**S91 lasting surge:** **+2 Wisdom score**, permanent; December 19 sheet displays WIS 16, but do not add a second +2 without verifying whether the sheet already reflects it. Gills developed; duration and mechanical effect unknown. Reptilian appearance from S90 had no observed mechanical effect and no verified reversal. *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*
+
+> [!warning]- S91 coin clarification (OOC)
+> Wiley distinguishes the five current mysterious coins from the Fox’s coins removed in S52. Possible similarity to Phoebe’s other coins is tentative; not established as her soul gems. See [[Campaigns/Sands of Desolation/Other/The Fox's Cursed Coins|The Fox’s Cursed Coins]]. *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

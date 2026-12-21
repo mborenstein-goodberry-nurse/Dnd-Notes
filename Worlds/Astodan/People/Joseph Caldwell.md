@@ -13,12 +13,12 @@ home:
 origin:
 affiliations: []
 relations:
-  - person: "[[Campaigns/Sands of Desolation/The Party/Diane|Diane]]"
-    type: Biological daughter
-    certainty: Confirmed
-  - person: "[[Worlds/Astodan/People/Auriel Tabbris|Auriel Tabbris]]"
-    type: Other parent of Diane
-    certainty: Confirmed
+- person: '[[Campaigns/Sands of Desolation/The Party/Diane|Diane]]'
+  type: Biological daughter
+  certainty: Confirmed
+- person: '[[Worlds/Astodan/People/Auriel Tabbris|Auriel Tabbris]]'
+  type: Other biological parent of Diane
+  certainty: Confirmed parentage; relationship beyond parentage unknown
 aliases:
   - Joseph
 summary: Cleric associated with the stolen charm; Diane’s biological father; survived the attack on the Helm summit.
@@ -62,7 +62,9 @@ tags: []
 
 A cleric associated with the stolen charm previously found on [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]]. [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] invites him to Helm after [[Worlds/Astodan/People/Lunitari|Lunitari]] warns that his presence could influence the outcome of the threatened attack. Joseph attends the summit and introduces himself to [[Worlds/Astodan/People/Gavin Aceso|Gavin Aceso]]. He survives the attack on the summit and later discusses lore with Isabelle in Helm; the details of the conversation are unknown.
 
-The pendant may be connected to [[Worlds/Astodan/People/Auriel Tabbris|Auriel Tabbris]] and [[Campaigns/Sands of Desolation/The Party/Diane|Diane]]. Joseph is Diane’s biological father, confirmed by Wiley. Marriage to Auriel, the pendant’s identity and the exact revelation scene are not established. See [[Campaigns/Sands of Desolation/Mysteries/Diane’s Biological Father|Diane’s Biological Father]].
+The pendant may be connected to [[Worlds/Astodan/People/Auriel Tabbris|Auriel Tabbris]] and [[Campaigns/Sands of Desolation/The Party/Diane|Diane]]. Joseph is Diane’s biological father, confirmed by Wiley; Gavin’s earlier recollection that her missing father’s name began with J is consistent with this identification. Marriage to Auriel, the pendant’s identity and the exact revelation scene are not established. See [[Campaigns/Sands of Desolation/Mysteries/Diane’s Biological Father|Diane’s Biological Father]].
+
+In Session 43 Lunitari suggests calling someone from the court, giving Joseph as an example. This supports a possible court connection but identifies neither the court nor an official office or delegation. His attendance and survival of the summit do not establish that he signed as a political representative.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -310,3 +312,6 @@ if (mysteries.length) {
 ## Additional Details
 
 *Source: [[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] and Batch 13 player review.*
+
+> [!warning]- Reconstruction lead — not established
+> Diane’s childhood flashback may have included a second adult, per Mason’s tentative recollection. Available evidence does not establish the person as Joseph or establish a previous acquaintance with Gavin. See [[Auriel Tabbris]].

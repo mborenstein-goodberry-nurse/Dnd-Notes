@@ -4,7 +4,7 @@ date: 12-14-2026
 campaign: Sands of Desolation
 world: Astodan
 status: 'Partially Answered'
-summary: 'An undead termite-like parasite was consuming Leshy’s core and has been removed and killed. Why he was held in the arena, whether the residual necrosis can be removed, and whether his lost maximum HP can recover remain unknown.'
+summary: 'The undead termite-like parasite was removed and killed; Leshy permanently lost 26 maximum HP. Why he was held in the arena and whether residual necrosis can be removed remain unknown.'
 people:
 - '[[Leshy]]'
 - '[[Phoebe]]'
@@ -14,6 +14,7 @@ places:
 - '[[Hallowed Bastion]]'
 firstSeen: '[[Dying for Pie]]'
 lastSeen: '[[Krack a Lackin]]'
+aliases: []
 tags: []
 ---
 # [[Leshy's Affliction]]
@@ -25,6 +26,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
@@ -34,7 +37,7 @@ tags: []
 - **[[Dying for Pie]] (Session 87):** Leshy is found wounded, chained to the arena floor, and circled by beasts that appear to hold back from killing him.
 - **[[Mother's Wrath]] (Session 88):** Phoebe frees Leshy; a Medicine check of 27 reveals something moving in his chest and eating him from inside. Leshy temporarily stabilizes the wound but is withered and exhausted. No identity, cause or cure is established. His Animal Companions progression is distinct from this affliction.
 
-- **[[Krack a Lackin]] (Session 89):** Phoebe extracts and kills a bony termite-like undead parasite clutching parts of Leshy’s core and apparently attempting to replace it. The extraction costs **26 current and maximum HP**. A **Medicine check of 27** establishes that the removed pieces are necrotized and cannot be reinserted. Absorbing residual necrotic energy is discussed, but success and restoration of HP are unverified.
+- **[[Krack a Lackin]] (Session 89):** Phoebe extracts and kills a bony termite-like undead parasite clutching parts of Leshy’s core and apparently attempting to replace it. The extraction costs **26 current and maximum HP**. A **Medicine check of 27** establishes that the removed pieces are necrotized and cannot be reinserted. Absorbing residual necrotic energy is discussed, but success is unverified. Emily later confirms the loss of 26 maximum HP is permanent; clearing any remaining necrosis would not itself establish restored maximum HP.
 
 ## Discoveries
 
@@ -176,3 +179,6 @@ if (!hasAssociations) {
 
 - [[Leshy]]
 - [[Defeat the Necropolis]]
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Emily confirms 26 maximum HP loss is permanent. Residual necrosis, the parasite’s origin, capture and the arena’s purpose remain unresolved; retain Partially Answered. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-14 Supplemental Text Clarifications - Owner Relay|December 14 owner-relayed clarifications]].

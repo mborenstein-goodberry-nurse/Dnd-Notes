@@ -7,20 +7,20 @@ campaigns:
 - Sands of Desolation
 status: Alive
 statusAsOf: '[[The Gay Clicker]]'
-attitude: "Unknown"
-location: '[[Gaia''s Cradle]]'
+attitude: Unknown
+location: '[[Worlds/Astodan/Places/Tree of Life|Tree of Life]]'
 home: null
 origin: null
 affiliations: []
 relations:
-- person: '[[Bastion]]'
-  type: Fellow guardian of the great tree
-  certainty: Confirmed (Session 52)
-- person: '[[Narci]]'
-  type: Protective ally; exact authority unknown
-  certainty: Confirmed (Session 52)
+- person: '[[Worlds/Astodan/People/Bastion|Bastion]]'
+  type: Former apparent co-guardian; attacked with necrotic spike
+  certainty: S52 guardian testimony; S57 attack observed
+- person: '[[Worlds/Astodan/People/Narci|Narci]]'
+  type: Former apparent protective ally; current allegiance unknown
+  certainty: Narci’s S52 testimony; later actions S57
 aliases: []
-summary: "Elemental and former apparent co-guardian of the Tree of Life; attacked Bastion during the orb theft."
+summary: Elemental and former apparent co-guardian of the Tree of Life; attacked Bastion during the orb theft.
 portrait: null
 tags: []
 ---
@@ -300,4 +300,4 @@ if (mysteries.length) {
 
 ## Additional Details
 
-*Helpful is a provisional attitude based on his protective role at Gaia’s Cradle; no direct individual interaction establishes a stronger relationship.*
+**Attitude and location:** Unknown attitude; his last observed location is the Tree of Life in S57. His earlier protective role does not establish current allegiance, motive or control. No evidence identifies Bane with the skeletal ribcage object or classifies him as an arch-being.

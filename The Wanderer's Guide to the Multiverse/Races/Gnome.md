@@ -40,7 +40,7 @@ Source: Player's Handbook
 
 - **Ability Score Increase.** Your [[Constitution]] score increases by 1.
 
-- **Artificer's Lore.** Whenever you make an [[History|Intelligence (History)]] check related to magical, alchemical, or technological items, you can add twice your proficiency bonus instead of any other proficiency bonus that may apply.
+- **Artificer's Lore.** Whenever you make an [[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|Intelligence (History)]] check related to magical, alchemical, or technological items, you can add twice your proficiency bonus instead of any other proficiency bonus that may apply.
 
 - **Tinker.** You have proficiency with [[Tinker's Tools]]. Using those tools, you can spend 1 hour and 10 gp worth of materials to construct a Tiny clockwork device (AC 5, 1 hp). The device ceases to function after 24 hours (unless you spend 1 hour repairing it to keep the device functioning), or when you use your action to dismantle it; at that time, you can reclaim the materials used to create it. You can have up to three such devices active at a time. When you create a device, choose one of the following options:
     - _**Clockwork Toy.**_ This toy is a clockwork animal, monster, or person, such as a frog, mouse, bird, dragon, or soldier. When placed on the ground, the toy moves 5 feet across the ground on each of your turns in a random direction. It makes noises as appropriate to the creature it represents.

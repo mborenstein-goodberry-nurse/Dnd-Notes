@@ -6,7 +6,7 @@ campaign: The Privy Privateers
 status: On Hold
 role: player
 system: D&D 5e
-banner: z_Assets/RPG Group.jpg
+banner: z_Assets/System/RPG Group.jpg
 ---
 # The Story of The Privy Privateers
 
@@ -146,7 +146,7 @@ action QuickAdd: Macro - New God
 ## Journals
 ```dataview
 TABLE summary as "Summary" from "Campaigns/The Privy Privateers/Session Journal"
-where contains(type,"session")
+where lower(type) = "session journal"
 sort sessionNum ASC
 ```
 

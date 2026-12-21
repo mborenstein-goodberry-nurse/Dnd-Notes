@@ -3,13 +3,13 @@ type: Place
 date: 04-23-2026
 world: Astodan
 attitude: Indifferent
-summary: Elven kingdom whose minor island is reportedly becoming connected to the Wastes by receding waters.
+summary: "Elven island kingdom; receding waters reportedly expose a land connection toward the Wastes and Queen Isabel reports deep turmoil."
 tags: []
 campaigns:
 - Sands of Desolation
 locationType: Kingdom
 status: Unknown
-statusAsOf: '[[All the Homies love Garth the Guild Guard]]'
+statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/What Goes Up, Must Come Down|What Goes Up, Must Come Down]]"
 parentLocation: '[[The Grand Eye]]'
 map: null
 location: null
@@ -61,13 +61,17 @@ image: null
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
-An elven kingdom. As the Wastes expand and the waters recede, a land bridge is reportedly emerging between its minor island and the Wastes. [[Alathrax]] is traveling toward Astofen in response to a divine summons involving a ritual whose purpose is unknown to the wider party.
+An elven kingdom. As the Wastes expand and the waters recede, a land bridge is reportedly emerging between its minor island and the Wastes. [[Alathrax]] is traveling toward Astofen in response to a divine summons involving a ritual whose purpose remains unknown to the wider party.
 
 Queen Isabel reports deep turmoil in Session 70; the precise cause and regional scope remain unknown.
+
+The original world overview (Google Docs, p. 41) describes Astofen in the southwest as an island kingdom with a mainland settlement bordering the Wastes. The existing world map shows offshore islands. This historical description is distinct from the more recent reported land bridge from the minor island; the settlement and land bridge have not been identified as the same feature.
 
 ## Notable Locations
 ```dataviewjs

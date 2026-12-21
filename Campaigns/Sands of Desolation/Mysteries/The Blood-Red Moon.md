@@ -4,8 +4,7 @@ date: 12-10-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: What causes the blood-red moon and the hallucinations near Griffin Home, how far does the effect extend, and what
-  sustains it?
+summary: "What causes the blood-red moon near Griffin Home, what effects does it produce and how can they be overcome, how far does it extend, and what sustains it?"
 people:
 - '[[Weary]]'
 - '[[Veldrin]]'
@@ -17,6 +16,7 @@ places:
 - '[[Griffin Empire]]'
 firstSeen: '[[Hit the Ground Running]]'
 lastSeen: '[[Hit the Ground Running]]'
+aliases: []
 tags: []
 ---
 # [[The Blood-Red Moon]]
@@ -28,13 +28,15 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
 
 ## What We Know
 
-- **[[Hit the Ground Running]] (Session 68):** Near the capital, failed Wisdom saves cause hallucinations and disadvantage on ability checks. Affected characters perceive armored manticores as griffins. True Seeing ends Veldrin’s hallucinations and disadvantage. The cause, source, reach and duration remain unestablished; no confirmed link to Biara or the armor markings.
+- **[[Hit the Ground Running]] (Session 68):** Near the capital, failed **DC 15 Wisdom saving throws** cause hallucinations and disadvantage on all ability checks. Affected characters perceive armored manticores as griffins. True Seeing ends Veldrin’s hallucinations and disadvantage. The cause, source, reach and duration remain unestablished; no confirmed link to Biara or the armor markings.
 
 ## Discoveries
 

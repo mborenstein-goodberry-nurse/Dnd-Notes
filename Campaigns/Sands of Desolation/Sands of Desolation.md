@@ -78,6 +78,9 @@ action QuickAdd: Macro - New Note
 
 The formal split occurs in [[The Gay Clicker|Session 57]]. Both groups begin at **level 16**. The Material Plane party catches up to the Shadowfell party at **level 17** in [[Mother's Wrath]] (Session 88). See [[The Party|active party rosters]] and [[Campaigns/Sands of Desolation/Quest Board/Quest Board|quest assignments]]. See [[SOD Multi-Party Tracking]] for the campaign-local standard.
 
+### Character Reference
+[[Diane - Character Reference|☀️ Diane]] · [[Weary - Character Reference|✨ Weary]] · [[Waffles - Character Reference|🐍 Waffles]]
+
 ## [[Campaigns/Sands of Desolation/Quest Board/Quest Board|Quest Board]]
 ### Main Quest 
 ```dataviewjs
@@ -409,10 +412,24 @@ if (sessions.length) {
 ```
 
 
-## People
+## Campaign house rules
 
-### Character Reference
-[[Diane - Character Reference|☀️ Diane]] · [[Weary - Character Reference|✨ Weary]] · [[Waffles - Character Reference|🐍 Waffles]]
+### Campaign-wide rulings
+
+- [[Campaigns/Sands of Desolation/Other/Blessed Healer - Active Spell Healing|Blessed Healer - Active Spell Healing]] — active spell healing versus previously created Goodberries.
+- [[Campaigns/Sands of Desolation/Other/Expanded Wizard Spell Acquisition|Expanded Wizard Spell Acquisition]] — Wizards can copy and cast off-list spells from scrolls.
+- [[Campaigns/Sands of Desolation/Other/Guidance - Two Uses|Guidance - Two Uses]] — another creature, caster rolls, two uses per casting.
+- [[Campaigns/Sands of Desolation/Other/Haste - Additional Cantrip Action|Haste - Additional Cantrip Action]] — additional action may cast a cantrip.
+- [[Campaigns/Sands of Desolation/Other/Vital Hit|Vital Hit]] — called attacks against vital points.
+- [[Campaigns/Sands of Desolation/Other/Invisibility - Nonoffensive Spellcasting|Invisibility - Nonoffensive Spellcasting]] — nonoffensive spells do not end Invisibility (reinstated S91).
+- **Flanking is not allowed** as a standing campaign rule.
+
+### Character-specific and homebrew mechanics
+
+- [[Campaigns/Sands of Desolation/Other/Thirsting Blade - Waffles|Thirsting Blade - Waffles]] — character-specific pact-weapon attack exception.
+- [[Campaigns/Sands of Desolation/Other/Wild Magic - Revised|Wild Magic - Revised]] — revised Sorcerer subclass used by Weary.
+
+## People
 
 ### [[The Party]]
 ```button
@@ -646,7 +663,7 @@ renderRoster(party.filter(p => !rosterAssignment(p)));
 
 
 > [!note]- Former shared-body adventurers
-> [[Shared Body]] — historical physical/roster record, destroyed S78. Individual PC profiles: [[Arthur Morgan]], [[Damien Castellanos]], [[Soren]] (Presumed Dead from the traveling party’s perspective at S79).
+> [[Shared Body]] — historical physical/roster record, destroyed S78. Individual PC profiles: [[Arthur Morgan]], [[Damien Castellanos]], [[Soren]] (Presumed Dead at S79; **Missing** as of S89 after Damien’s Sending).
 
 ### [[Campaigns/Sands of Desolation/People|Other Characters]] 
 *Showing the 10 most recently seen NPCs. Select Other Characters for the full list.*
@@ -1450,6 +1467,3 @@ if (ordered.length) {
 Confirmed player characters for the present reconstruction: [[Weary]] and [[Diane]]. Both now use the v2 **PC** schema. Mason also confirms [[Waffles]] as his character, joining the Shadowfell party in Session 57. See [[The Party]] for the two rosters and [[SOD_Phase3_Party_Level_Progression|progression ledger]] for the historical level milestones.
 
 
-## Campaign house rules
-
-- [[Vital Hit]] — called attacks against vital points.

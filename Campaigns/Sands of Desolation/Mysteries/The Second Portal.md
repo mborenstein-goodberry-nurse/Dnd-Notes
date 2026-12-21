@@ -11,6 +11,7 @@ places:
 - '[[Griffin Empire]]'
 firstSeen: '[[All the Homies love Garth the Guild Guard]]'
 lastSeen: '[[All the Homies love Garth the Guild Guard]]'
+aliases: []
 tags: []
 ---
 # [[The Second Portal]]
@@ -22,6 +23,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
@@ -30,7 +33,7 @@ tags: []
 
 
 
-- **[[All the Homies love Garth the Guild Guard]]:** A second portal has reportedly awakened somewhere in the empire. Destination, exact location and permanence are unknown.
+- **[[All the Homies love Garth the Guild Guard]]:** Two portals are shown on the map. Narci intends to maintain the temporary grove portal for the Shadowfell party as long as possible; separately, a second portal has reportedly awakened somewhere within the Griffin Empire. Its destination, exact location and permanence are unknown. No later planar crossing conclusively identifies it.
 
 ## Discoveries
 

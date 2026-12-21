@@ -53,7 +53,7 @@ party: Material Plane
 > > > > [!todo|green no-title no-icon]
 > > > > ### People & Encounters
 > > > > - [[Anyone]], [[Everyone]], [[Boofie]], [[Leshy]]
-> > > > - Blitzcore, Deathgazer Goon (names provisional), undead priest, ethereal skeletons
+> > > > - Blitzbone, Death Gazer Gore, undead priest, ethereal skeletons
 > > >
 > > > > [!todo|purple no-title no-icon]
 > > > > ### Gains
@@ -140,8 +140,8 @@ Meanwhile, [[Everyone]] tells [[Qhira]] that her companions are fighting for the
 > [!summary|red] Initiative!
 > - [[Phoebe]]
 > - [[Veldrin]] and [[Boofie]]
-> - Blitzcore (modified swallowing beast; spelling provisional)
-> - Deathgazer Goon (modified basilisk; spelling provisional)
+> - Blitzbone (modified swallowing beast)
+> - Death Gazer Gore (modified basilisk)
 > - [[Grayson]]
 > - Undead priest and ethereal audience act during the encounter; [[Qhira]] is in transit, [[Leshy]] restrained.
 > - Exact later initiative slots are not reliably recoverable from this recording; carry forward to Session 88.
@@ -152,7 +152,7 @@ Meanwhile, [[Everyone]] tells [[Qhira]] that her companions are fighting for the
 
 In the stands, [[Grayson]] discovers that the audience is ethereal. When he tries to imitate them and passes through a spectator, the crowd falls silent and turns toward him. He recalls Skeletor employing ethereal skeletons in the Wastes. Grayson casts **5th-level Thunder Step** to escape the crowd, dealing **26 thunder damage** before resistance to nearby spectators. He attempts to pass the display off as theatre and flashes his Fox coin. An undead priest with burned flesh and exposed bones sees through the deception, calling him a deceiver. The crowd becomes hostile and ten of the ethereal skeletons close in. The priest's soul blade paralyzes Grayson without a saving throw on the recorded hit; the skeletons strike with spectral claws and psychic spikes. Grayson is battered despite his resistances.
 
-[[Phoebe]] turns her attention to Leshy's restraints. She brings Veldrin back up with a **natural 20 healing attack restoring 29 hit points**, then destroys three of the six chains with radiant strikes. Psychic damage has no effect on the chains; they hiss with necrotic vapor when broken. Veldrin later fails to resist the basilisk's gaze despite Indomitable and begins turning to stone. He attempts a called shot at its eye, prompting a new table ruling on vital hits. The basilisk bites him for **20 piercing and 14 poison damage**, knocking him unconscious again. It also strikes Boofie twice for **22 piercing damage each**, leaving him barely alive.
+[[Phoebe]] turns her attention to Leshy's restraints. She brings Veldrin back up with a **natural 20 healing attack restoring 29 hit points**, then destroys three of the six chains with radiant strikes. Psychic damage has no effect on the chains; they hiss with necrotic vapor when broken. Veldrin later fails to resist the basilisk's gaze despite Indomitable and begins turning to stone. He attempts a called shot at its eye, prompting a new table ruling on vital hits. The basilisk bites him for **20 piercing and 14 poison damage**, knocking him unconscious again. It also strikes Boofie twice for **22 piercing damage each**, leaving her barely alive.
 
 The session ends mid-combat. [[Leshy]] is still partially chained; [[Phoebe]] remains active, Veldrin is down, Boofie barely alive, and Grayson survives with **39 hit points** after the priest's next attack. Qhira has not yet reached the battle, but Wiley confirms she will enter combat next session. No death is confirmed. The priest's ability to trap a victim's soul if killed by a particular attack is discussed OOC; no soul capture occurs here.
 
@@ -167,3 +167,6 @@ The session ends mid-combat. [[Leshy]] is still partially chained; [[Phoebe]] re
 - Why are the arena grounds deserted, and who provided the fresh healing pie?
 - [[Leshy's Affliction]] — Why was Leshy restrained and kept alive by the gladiatorial beasts?
 - How are the ethereal audience and priest connected to the Necropolis and its master?
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Wiley confirms the gladiatorial beasts' names **Blitzbone** and **Death Gazer Gore**. The priest's name/title and interval since the arena’s last use remain undetermined. The earlier spellings remain in original sources; no complete creature statblocks are known or added. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-14 Supplemental Text Clarifications - Owner Relay|December 14 owner-relayed clarifications]].

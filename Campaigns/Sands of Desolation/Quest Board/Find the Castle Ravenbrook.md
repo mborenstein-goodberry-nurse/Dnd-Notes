@@ -1,16 +1,13 @@
 ---
 type: Quest
-subtype: Lore
+subtype: Investigation
 priority: 2
 questNum: 18
 date: 04-15-2026
 campaign: Sands of Desolation
 world: Astodan
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
+gameDate: Not set
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Completed
@@ -32,6 +29,7 @@ organizations: []
 mysteries:
 - '[[The Raven Queen''s Imprisonment]]'
 party: Shadowfell
+aliases: []
 ---
 ### [[Find the Castle Ravenbrook]]
 
@@ -43,18 +41,20 @@ party: Shadowfell
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `INPUT[inlineSelect(option(Crafting), option(Delivery), option(Diplomacy), option(Errand/Shopping), option(Fetch), option(Infiltration), option(Investigation), option(Lore), option(Neutralization), option(Rescue), option(Restoration), option(Survival), option(Other)):subtype]`
 > >
-> > **Priority:** `INPUT[inlineSelect(option(1, Urgent and Important), option(2, Important), option(3, Urgent/Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
+> > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
-> > **Quest Giver:** `=this.questGiver`
+> > **Quest Giver:** `=choice(none(this.questGiver), "—", this.questGiver)`
 > >
 > > **Assigned:** `=this.assigned`
 > >
 > > **Party:** `=this.party`
 > >
 > > **Quest #:** `=this.questNum`
+> >
+> > **Aliases:** `INPUT[inlineList:aliases]`
 
 #### Overview
 
@@ -71,7 +71,7 @@ Find Castle Ravenbrook, one of Narci’s suggested sources of help, and determin
 
 - **[[We Go Under Mourn]] (Session 63):** Narci suggests the castle; the party chooses it as their first destination.
 - **[[The Shadows Loom]] (Session 64):** Caspian guides the party toward the castle via Grobnak Peak.
-- **[[Castlevania]] (Session 65):** The party reaches the castle, meets Frail Grim and receives a suggested route via the sewers, undercity and upper city (as clarified by A28). The original objective is complete; actually entering the city is a separate step in [[Sever the Planar Connection]].
+- **[[Castlevania]] (Session 65):** The party reaches the castle, meets Frail Grim and receives a suggested route via the sewers, undercity and upper city (as clarified by A28 in the [[Waffles cries after a rock|Session 66]] opening recap). The original objective is complete; actually entering the city is a separate step in [[Sever the Planar Connection]].
 
 
 #### Rewards

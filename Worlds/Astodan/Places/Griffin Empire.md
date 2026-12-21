@@ -5,11 +5,11 @@ world: Astodan
 tags: []
 status: Active
 attitude: Helpful
-summary: Ringed kingdom restored to Queen Isabel following Biara’s defeat; pledged support to the party.
+summary: "Ringed kingdom restored to Queen Isabel after Biara’s defeat; capital rebuilding, residual resistance largely contained, and imperial support pledged."
 campaigns:
 - Sands of Desolation
 locationType: Kingdom
-statusAsOf: '[[Telephone with Emily (Missed Session)]]'
+statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]]"
 parentLocation: '[[The Grand Eye]]'
 map: null
 location: null
@@ -61,11 +61,15 @@ image: null
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
 A kingdom on [[The Grand Eye]] ruled by [[Queen Isabel]], with capital [[Griffin Home]] and [[Weary]]’s hometown [[Tangambalanga]]. Its three divisions are the lower level, upper level and capital (called phonetically Capitolium). Ringed walls protect it from the Wastes; the middle wall divides the lower and upper levels. Its original inclusivity and opposition to slavery are threatened by the [[Red Church]]’s influence. The [[Old Guard]] protects outer settlements; younger red-insignia troops and traditional guards coexist uneasily. [[Red Templars]] and [[Vindicators]] patrol the inner areas. The capital’s Red Queen is exposed as [[Biara]] in Session 68. Biara is defeated and the genuine queen freed in Session 70. The party clears remaining hostiles near the castle in Session 71; Emily recalls the kingdom being saved. The exact extent of restored administration, fate of individual factions and previously reported second portal remain unresolved. The [[Grand Arbiters]] are an established religious office, not necessarily created by Biara.
+
+By [[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]] (Session 79), ordinary activity and shops are returning to Griffin Home, griffins again fly over the capital, and the Empire and Old Guard have largely contained residual resistance. The kingdom is functioning and assisting against Necropolis undead, while its complete political recovery remains unverified.
 
 ## Notable Locations
 ```dataviewjs

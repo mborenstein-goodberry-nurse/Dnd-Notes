@@ -18,6 +18,7 @@ places:
 - '[[Tangambalanga]]'
 firstSeen: '[[Collin Fucks Me In-Game]]'
 lastSeen: '[[Collin Fucks Me In-Game]]'
+aliases: []
 tags: []
 ---
 # Collin Moore's Allegiance
@@ -29,6 +30,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
@@ -36,8 +39,8 @@ tags: []
 ## What We Know
 
 - **[[What the hell happened at Tangambalanga]] — earlier encounter:** Collin presents himself as an injured child, says merchants were attacked, and offers to guide the party to the captives. These are his claims, not independently established facts. The party leaves him near the prisoners.
-- **[[Collin Fucks Me In-Game]]:** Collin reveals the deception, says someone sent him and warned him the adventurers would be formidable, and claims to have tormented the captives. He commands or accompanies a group of undead. His exact relationship to the Wraith King is unknown.
-- A ghost possesses Jimminey during the attack. After Weary's death, Collin says this was not really his plan and retreats when the tentacled entity intervenes. The parents later say they never saw a child enter their cell area.
+- **[[Collin Fucks Me In-Game]]:** Collin reveals the deception, says someone sent him and warned him the adventurers would be formidable, and claims to have tormented the captives. He accompanies a group of undead and uses powerful magic in the confrontation. His authority over the undead and exact relationship to the Wraith King are unknown; no formal chain of command is established.
+- A ghost possesses Jimminey during the attack; the possession and Weary’s death do not establish that Collin directly controlled Jimminey. After Weary’s death, Collin says this was not really his plan and retreats when the tentacled entity intervenes. The parents later say they never saw a child enter their cell area. Session 60 supplies the earlier encounter; the deception and allegiance question emerge in Session 62.
 - The deception and hostile intent are established; his true nature, employer, original plan and whereabouts remain unknown. No specific employer is identified.
 
 ## Discoveries

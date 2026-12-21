@@ -10,7 +10,7 @@ Source: Xanathar's Guide to Everything
 
 ### Bonus Proficiency
 
-When you choose this archetype at 3rd level, you gain proficiency in one of the following skills of your choice: [[Animal Handling]], [[History]], [[Insight]], [[Performance]], or [[Persuasion]]. Alternatively, you learn [[Languages|one language of your choice]].
+When you choose this archetype at 3rd level, you gain proficiency in one of the following skills of your choice: [[Animal Handling]], [[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]], [[Insight]], [[Performance]], or [[Persuasion]]. Alternatively, you learn [[Languages|one language of your choice]].
 
 ### Born to the Saddle
 

@@ -1,0 +1,79 @@
+# Lore and Knowledge Continuity Register
+
+> [!warning] Restricted review workspace
+> Contains private character knowledge, retrospective sources and player hypotheses; under excluded Reconstruction. A collapsed callout is not access control. Do not distribute as shared party knowledge or publish to a player-facing reference.
+
+**Historical evidence freeze:** canonical S90 / legacy S94 (December 11, 2026), with already-approved retrospective clarification of historical evidence. Owner approved all thirteen Pass 6 decisions. New gameplay and revelations since the Grand Review started remain for supplemental/live-session integration.
+
+## Evidence dispositions and knowledge boundaries
+
+- **Unconfirmed:** hypothesis not verified, even if confidence high. **Partially Confirmed:** a separable component of the claim is independently established. **Confirmed:** central claim established. **Refuted:** affirmative evidence rules out claim. **Superseded:** newer explanation displaces an older hypothesis; retain original provenance.
+- These are editorial uses of the existing Player Knowledge status field, not a new data schema or an automated inference. Record individual claim dispositions inside compound notes. Confidence, confirmation, and character knowledge are independent.
+- OOC confirmation is not an in-character discovery. Preserve speaker, date and source, the actual distinctions between observation, testimony, recollection, speculation, and later clarification. Do not use journal dates as dates of private events unless established. No spoiler outreach or concealed-outcome decoding; no forced resolution because review is complete.
+- The one retrospective reference intentionally retains mixed-evidence status, distinct from the five theories. Existing mystery/quest status fields, biographies, private aliases, affiliations and character relations are not altered.
+
+## 1. Inventory and theory evidence
+
+| ID | Record | Disposition |
+| --- | --- | --- |
+| LK001 | [[Drax and Thrax Shared Identity Theory]] | Unconfirmed precise earlier identity; strongly corroborated by Emily December 3 and Wiley's verbal assent December 11. Established Cerax combination, exact earlier self/mechanism/date unknown. |
+| LK002 | [[Gideons Golden Eye Theory]] | Unconfirmed; Mason's ~90% confidence attributed. Diane's S5 sighting, retreat near Gideon's chamber, no established controller. No automatic link to later surveillance. |
+| LK003 | [[Graves Wives Shared Identity Theory]] | Unconfirmed shared identity, mother identity and mechanical nature treated separately. Private Omnomicon findings differ; no merger, public relationship or status change. |
+| LK004 | [[Karnet Is Skeletor Theory]] | Unconfirmed; Emily attempted explanation, Wiley smiled; circumstantial not assent. Existing NPC histories, artwork and memberships distinct. |
+| LK005 | [[The Five Creators - Retrospective Working Notes]] | Retrospective setting lore, mixed evidence. DM-confirmed foundations, S52 testimony and older/restricted details preserved; [[Cosmology and Planar Continuity Register]] is complementary. |
+| LK006 | [[Trio Origin Theory]] | Remaining hypotheses Unconfirmed; two incoming souls confirmed, blue-soul claim refuted and Arthur-as-blue-soul proposal superseded. Original nature and purpose unknown. |
+
+All six notes retain their identities and filenames; compact Player Knowledge infobox, explicit character-knowledge qualification and editable aliases with no invented values. No new stand-alone theory note necessary. The source records, inquiry/mystery dispositions and original player theory statements are retained.
+
+## 2. Souls, identities, bodies and restoration
+
+| ID | Case | Established or attributed evidence, with limit |
+| --- | --- | --- |
+| LK007 | Arthur, Damien, Soren — history | Separate persons formerly in shared body; S46 Arthur extracted, presumed dead at time; S78 original body destroyed. [[The Separation of Arthur, Damien and Soren]] preserves party vs private evidence. |
+| LK008 | Xander procedure | [[The Unforgetting]] S86.5 private visions; Emily/Wiley December 14 correction red Soren and green Damien entered Xander, no third blue soul. Original glow report preserved. Arthur identity, prior souls, procedure date/cause and original nature unknown. |
+| LK009 | Private recall and reconstruction | [[A Voice in the Void]] S80.5: Zayn reports recall/accident/Sylas intervention; no definitive recovery procedure. Restricted unnumbered [[Private Encounter - The Trio in the Pirate Kingdom]] reports Intrix reassembles dispersed Damien/Soren souls, completed when Intrix accidentally wakes Damien; earlier identities withheld, Arthur confined in a construct. No proven reunion, escape, permanent forms or common mechanism. S89 Sending is separate shared evidence; trio Missing. |
+| LK010 | Intrix and Iferit | Restricted earlier combined body/fused souls and separation from approved Stage 2/3 December 14 clarification; no character knows this. One Intrix patron, three manifestations, concealment reference separate. No proof of identical mechanics with trio or Drax/Thrax. |
+| LK011 | Drax, Thrax, Cerax | Combined form established; stronger OOC shared-identity corroboration than other hypotheses, exact original entity, mechanism, period, corruption and motivations unresolved. Thrax historical member, no Drax or Cerax membership inferred. [[Thrax and Drax’s Draconic Form]]. |
+| LK012 | Diane and Weary | [[Collin Fucks Me In-Game]] S62 True Resurrection restores Weary, reverses aging and Constitution loss, ends soul-merging condition. S68 prior/persistent soul scar and renewed Constitution loss distinct; S70 residual essence merges, effect unknown. Unrecovered extra resurrection consequence remains unverified. Not equivalent to trio. |
+| LK013 | Weary and Havoc | S21 recovery of Hero's Bane, S22 private proposal, S23 exchange restores Weary's missing soul, Havoc manifests; S27 independent appearance. Grayson's S82 return does not establish terms or Havoc's current location. [[What Became of Havoc]]. |
+| LK014 | Isabelle and Falatir | Falatir's S9 sacrifice associated with incomplete restoration; S12 visitor's two-of-five claim and servitude attributed, not objective count; S19 some memories restored by Narci, not a recovered soul shard. S27 fragment and S52 three of four recovered established historical account; last fragment unresolved. Fox's S52 absorption claim not proof of Falatir's fate. [[Restore Isabelle's Soul]], [[What Became of Falatir]]. |
+| LK015 | Gork | [[Zach Dies Again]] S47 Void draw and soul exchange on Ozzy's return; body subsequently transported, comatose S68. Recipient, consent, recovery method unknown; no proven permanent impossibility of resurrection. [[Gork’s Soul]], [[Restore Gork]]. |
+| LK016 | Fox-linked affliction, spiritual limbs and marks | S65 Frail reports Waffles taint, Wynn curse separately; Waffles patronage confirmed privately, exact aura/curse mechanism uncertain. S72 limbs lose spiritual connection while physically present; S75 first beacon destruction accompanies Waffles/Thornwick partial mobility, not universal cure or restored souls. S77–78 Jonks's Raven Queen devotion and changed features do not establish complete removal of influence. [[Waffles' Affliction]], [[Wynn's Curse and Exile]], [[The Fox's Rise to Power]]. |
+| LK017 | Family, visions and life support | S86.5 remembered mother, chest apparatus and Xander coin; two wives reported in private research, sister unnamed. Graves's S15.5 life-support machinery recognized by Weary using Truesight; connection to vision machine or other technology unproven. [[Graves Wives Shared Identity Theory]], [[Graves's Concealed Apparatus]], [[Graves’s Son]], [[The Identity of Soren’s Mother]]. |
+| LK018 | Divine host versus identity | [[Krack a Lackin]] S89 Phoebe's amulet transfers her deity to the undead kraken at least momentarily; deity thanks her, announces rebuilding, breaks containment. Name Cthulhu spoken but unrecognized; canonical God of the Deep profile retains alias. Permanent form, origin, host's fate and rebuilding unresolved; no general deity/undead soul mechanic. [[The Rebuilding of the God of the Deep]]. |
+| LK019 | Jimminey | S70 contract and transformation/banishment, S86.5 ice-devil identification attributed to Emily and private Soren scene. Retired roster, recognition and consequences unconfirmed; no equation with other transformations. [[Jimminey's Infernal Contract]]. |
+
+These are comparisons of distinct phenomena. None independently establishes a universal soul-splitting, replacement, absorption, divinity, magical affliction or resurrection rule. Keep details private where only one character or player knows them.
+
+## 3. Arcana Unleashed and historical identity
+
+| ID | Subject | Boundaries |
+| --- | --- | --- |
+| LK020 | Historical roster and purpose | [[Arcana Unleashed]] core: Thrax, Godric Griffith, Graves Hellborne, Zayn Elrash, Karnet; Sylas historical supplier/associate, not confirmed core member. S40 portrait and S52 Narci testimony; disbanded prior to Equalizer War, one member left, exact departure/mission unestablished. No new membership via the Drax/Thrax or Karnet/Skeletor hypotheses. [[The Purpose of Arcana Unleashed]]. |
+| LK021 | Longevity and historical dates | War duration and approximate time since war distinct. Continued presence/influence of some individuals, Godric's disappearance afterward and patronage of Wynn do not establish ordinary physical survival of all, shared longevity or ascension mechanism. [[The Longevity of Arcana Unleashed]], [[Godric Griffith's Ascension]], [[Historical Chronology Register]]. |
+| LK022 | Procedure and political history | Private S86.5 vision includes Graves, Zayn, Karnet, Godric and reportedly Drax as fifth figure; keep this reported identity distinct from confirmed Thrax roster. Exact chronology and historical reliability of scenes, Sylas's role, connection to group's dissolution, and relation to Isabelle's earlier death unresolved; no public disclosure of private guilt or new causal theory. [[Trio Origin Theory]], [[Fragmentation of Sirvana]]. |
+
+## 4. Undead relationships and the Necropolis
+
+| ID | Subject | Evidence and limit |
+| --- | --- | --- |
+| LK023 | Xerac's iterations and alleged hierarchy | S76 demilich described as Xerac iteration and speaks favorably of Skeletor; the party destroys that iteration, not proven final death or mechanics. S80 nameless tricorn envoy calls Xerac master and professes devotion to Skeletor; S83 Grayson describes Skeletor as former master's master. No complete command structure, phylactery theory, identity of Fox's claimed lich above, or equivalence to God of Undeath proved. [[Xerac's Iterations]], [[The God of Undeath]]. |
+| LK024 | Anyone, Everyone and tombs | S84 labelled Heart/Mind/Body/Soul tombs uninspected, watchers expected arrivals. S86 Anyone identified as unusual greater undead, says Xerac made them from multiple people and fulfillment might free part. Do not extend to Everyone automatically. S87 Anyone says master listens, S89 Everyone reports master present; no direct Xerac sighting or proof of omniscience. Veldrin-only bite/teeth observation S90; Diane/Grayson earlier healing observations and OOC HP tracking remain limited, no established healing transfer. [[The Watchers and the Four Tombs]]. |
+| LK025 | Soul use, necromancy and experimentation | S85 Death Gems in Danse Macabre apparatus, two broken release souls; second holy souls resist Grayson and depart toward Elysium as Diane identifies. S88 arena priest gathers fifty ethereal skeleton souls to revive fallen beast; not treated as a spell. S90 unauthorized-entry crystal attacks destroyed, no release/custody established, statues store corrupted faith for rituals/experiments. Experiment 3 mimics Gavin, identified undead/ooze traits; other cells unopened. No proven common mechanism or identity of sources. [[The Necropolis Death Gems]], [[The Necropolis Experiments]]. |
+| LK026 | Herc'Kane's signature, regenerative material | Qhira recognizes signature S85, recalls prior reality-shaping ability S86; no verified survival/presence/command. Regenerative stone is repaired in place, detached samples do not regenerate, necrotic rebirth explanation S89; forge containment metal not automatically regenerative. [[Herc'Kane's Magic in the Necropolis]], [[The Regenerative Material of the Necropolis]]. |
+| LK027 | Shrine scales and surveillance | [[Xerac's Shifting Scales]] S85 suspected missing-book detection; S86 removal/return changes balance, books appear tied to statue. Blood's role, threshold, consequences unknown. Retain partial answer and local player hypothesis without new primary theory; no proven relation to death gems or detectors elsewhere. |
+| LK028 | Divine revival and control claims | [[The God of Undeath]] announced by Vinear S57, threatened opponents and promised revival; no verified identity or completed revival. Distinguish messenger, Skeletor, Fox, Xerac and Cthulhu; orb theft/convergence sequence not proof of a single mastermind. Existing status, allegiance and knowledge boundaries retained. |
+
+## 5. Supernatural artifacts, conditions and planar phenomena
+
+| ID | Subject | Evidence and limit |
+| --- | --- | --- |
+| LK029 | [[Rejuvenation Engine]] | Ancient kingdom utility purpose and recovered after war per Narci S52; consumes matter/raw magic, possible life-force risk S51, safe operation and world-shaping/restoring Wastes unverified. Guardians' motive attributed. Theft in S57 separate from actual use; see [[The Rejuvenation Engine's Potential]]. |
+| LK030 | [[Death Gem]], [[Full Soul Gem]] and Phoebe's gems | Embedded S85 gems, distant crystals S84, S90 security crystals, filled soul gem and Phoebe's gems remain distinct unless evidence links them; no fragments collected by cutoff. The possible lead for [[Free the Souls in Phoebe’s Gems]] is not proven solution or acquisition. |
+| LK031 | Necrotic spires and planes | Prior campaign ritual, Graves's private S15.5 report of uncorrupted living soul, Warrick's S19 claims and Narci S52 testimony remain attributed. Two of three identified Shadowfell beacons destroyed by S78; actual separation unconfirmed, no general cure. [[Raising of the Necrotic Spires]], [[The Necrotic Spires]], [[Cosmology and Planar Continuity Register]]. |
+| LK032 | Infusion and craft | S89 regeneration explanation and infusion tools recovered; suitable materials/ritual and full process unresolved. No generalized enchantment or inventory/charges revision. Stage 5 handles item/mechanical records; no hidden surge lookup. [[The Regenerative Material of the Necropolis]]. |
+| LK033 | Surveillance and separate phenomena | Diane's S5 eye, later active scrying and possible pursuers not universal watcher; Narci's identified firefly separate; no evidence establishes one controller. [[The Golden Eye of Icarus]], [[Who Is Scrying on the Party]], [[Who Is Following Veldrin]], [[Who Is Pursuing Qhira]]. |
+
+## 6. Pass boundaries and remaining work
+
+The Stage 3 character continuity dependencies regarding Warrick, shared souls, undead hierarchy, Anyone/Everyone, the named tombs, nameless envoy, Isabelle/Jimminey and trio recovery have been assessed for lore continuity; their unresolved questions remain open. No new record of an unnamed creature, sister, identity, realm, artifact or theory is justified. Carry concrete item/equipment properties and mechanics into Stage 5; preserve the existing journals and mysteries for subsequent review and integration. Future live revelations may settle hypotheses, but must enter through the scheduled supplemental/live evidence reconciliation, with prior historical observations retained. Pass 7 validates the cumulative worldbuilding inventory and relationships.

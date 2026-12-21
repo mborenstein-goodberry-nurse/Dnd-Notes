@@ -4,12 +4,12 @@ subtype: PC
 date: 04-14-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: 'Cloud Goliath Evocation Wizard; returned at the Necropolis and granted the Lucky feat.'
+summary: Cloud Goliath Evocation Wizard; returned at the Necropolis and granted the Lucky feat.
 status: Active
 aliases: []
 tags: []
 attitude: Indifferent
-alignment: Chaotic Neutral
+alignment: null
 statusAsOf: '[[Lich, Please]]'
 player: Vanessa
 race: Cloud Goliath
@@ -66,7 +66,7 @@ startingLevel: 16
 
 
 
-Goliath wizard, seven feet eight inches tall.
+Cloud Goliath Evocation Wizard, seven feet eight inches tall. Later evidence establishes she/her; earlier pronoun variation is historical transcription, not a new identity.
 
 Cloud Goliath ancestry confirmed in Session 88; **Lucky** granted in Session 86. No additional ancestry traits or spell choices inferred.
 
@@ -74,7 +74,7 @@ Cloud Goliath ancestry confirmed in Session 88; **Lucky** granted in Session 86.
 
 
 
-His family was murdered; he learned to value magic through his father.
+Her family was murdered; she learned to value magic through her father. The killer and circumstances are not established.
 
 ## Personality & Motivations
 
@@ -334,13 +334,26 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Reads the advanced Undercommon door runes without Grayson’s assistance and bypasses locks with **[[Arcana]] 31 and 25**. Casts Shatter at ninth level in the throne-room fight. Exact breadth of permanent Undercommon proficiency beyond the demonstrated reading remains unverified.
 
+### Discovery and return
+- S60 Ring of Screech amplifies voice; not proof of additional effects. Speaks with the dead orc during the Keep investigation. S61 green-glowing longsword and cursed skull associated with an entity in the manor; its identity and final custody unclear. Ability score reductions observed, precise source/duration/restoration unconfirmed. This skull is not Grayson’s removable skull.
+- S68 guard encounter and temporary red-moon hallucination; S70 returns to the throne-room encounter and S71 goes to wizard’s tower. No definite absence or individual action for every intervening session.
+- S86 return, Lucky feat and shrine scales; S88 destroys flaming skull with Shatter. Pastry benefit grants one free Slow with random targets, no permanent spell change. S90 Undercommon inscription learned for the chamber, not permanent language proficiency.
+
 ## Additional Details
 
 
 ### Unique Abilities
 
+**Build (OOC):** Level 17 Cloud Goliath Evocation Wizard (S88); level 16 at S57. [[Lucky]] feat granted on return in S86. Cloud Goliath is the established ancestry, not a Giant class.
+- S88 pastry: one free Slow with random targets; no permanent addition to spell repertoire established.
+- S90 Undercommon incantation learned for the specific passage. S91 demonstrates independent reading and rewriting of advanced Undercommon runes; exact breadth of language proficiency remains unverified.
+- Prior ability score reductions remain historical; exact values, duration and recovery unverified.
+
 ### Inventory
 
-- [[Ring of Screech]]; **3rd-level [[Spell Scroll]] of [[Fireball]]**; [[Trembling Tome]] (Session 60).
+- [[Campaigns/Sands of Desolation/Other/Ring of Screech|Ring of Screech]]; **3rd-level [[Spell Scroll]] of [[Fireball]]**; [[Campaigns/Sands of Desolation/Other/Trembling Tome|Trembling Tome]] (Session 60).
 
-- [[Green-Glowing Longsword]] (Session 61); [[Cursed Skull]] retrieved, final custody unconfirmed in Session 62.
+- [[Campaigns/Sands of Desolation/Other/Green-Glowing Longsword|Green-Glowing Longsword]] (Session 61); [[Campaigns/Sands of Desolation/Other/Cursed Skull|Cursed Skull]] retrieved, final custody unconfirmed in Session 62.
+
+> [!note]- Historical character metadata (OOC)
+> Earlier alignment field: **Chaotic Neutral**. Unverified legacy classification, not a current confirmed alignment.

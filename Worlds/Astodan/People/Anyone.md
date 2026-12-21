@@ -16,8 +16,11 @@ relations:
 - person: '[[Everyone]]'
   type: Fellow watcher
   certainty: Observed
+- person: '[[Worlds/Astodan/People/Xerac|Xerac]]'
+  type: Reported creator of composite undead
+  certainty: Anyone’s own testimony S86
 aliases: []
-summary: 'Necropolis watcher; participates in siphoning party healing to sustain the false lich. Extinguishes after its defeat; ultimate fate unknown.'
+summary: 'Necropolis watcher; with its fellow watcher siphons healing to sustain the false lich in S91. Extinguishes after its defeat; ultimate fate unknown.'
 portrait: null
 tags: []
 ---
@@ -55,9 +58,9 @@ tags: []
 
 ## Description
 
-A medium-sized glowing orb resembling an unusually large will-o’-wisp. Associated with a doorway labelled Anyone in the chamber of four tombs marked Heart, Mind, Body and Soul; their contents are unknown. Communicates with [[Everyone]], understands Undercommon and describes its role as watching. Has triple-digit HP (exact value unknown). Exact origin and full abilities are not independently established. At S91 the watcher assists the false lich against the party.
+A medium-sized luminous orb resembling an unusually large will-o’-wisp. It and [[Everyone]] describe themselves as watchers, communicate with one another and understand Undercommon; the DM confirms each has triple-digit HP, with exact totals unknown. They indicate the visitors were expected and call gelatinous cubes cleaners. Grayson later recognizes both as resembling modified will-o’-wisps, distinct from the ordinary grave guides on the first level.
 
-Hisirdoux identifies Anyone as an unusual greater undead in will-o’-wisp form. Anyone says Xerac made them from many individuals and that fulfilling their role may free part of them. Their ultimate fate, precise allegiance and full abilities remain unknown.
+Anyone is associated with a doorway inscribed Anyone near four tombs labelled Heart, Mind, Body and Soul. Their contents were not inspected; an amalgamation or link to Anyone's constituents is a party theory. Hisirdoux identifies Anyone as unusual greater undead. Anyone credits Xerac with making it from many individuals, believes fulfillment of its role may free part of it, and says its master listens through the watchers. The full purpose, means of creation, loyalty, and nature of the constituent individuals remain unverified. In S91 the watchers siphon healing to sustain the false lich; both extinguish after its defeat.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -289,18 +292,18 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Anyone and Everyone]] (Session 84):** Encounters the party, describes gelatinous cubes as cleaners and indicates their arrival was expected; travels beyond Organ Storage/Collection.
-- **[[The Scales Tip]] (Session 85):** Greets Phoebe and Veldrin beyond the bridge and indicates the stairs.
+- **[[Anyone and Everyone]] (Session 84):** Identifies itself near the four tombs; it and Everyone expect the adventurers and describe their role as watchers, cube cleaners, and things having a place. Grayson recalls earlier names and Xerac's experiments but did not see their creation. Both travel beyond the heavy door into side areas.
+- **[[The Scales Tip]] (Session 85):** Greets Phoebe and Veldrin with Everyone and indicates the stairs.
+- **[[Part of the Ship, Part of the Crew]] (Session 86):** Describes boiling blood as nourishment, the arena fights and death as the most direct way to meet their master. Hisirdoux's greater-undead identification and Anyone's composite creation testimony are established here.
+- **[[Dying for Pie]] (Session 87):** Accompanies Phoebe, Veldrin and Grayson; natural 20 Insight finds no deception in its claimed ignorance of Leshy’s whereabouts. Says the master listens through them, without establishing surveillance mechanics.
+- **[[Mother's Wrath]] (Session 88):** Present during the arena rescue.
+- **[[Krack a Lackin]] (Session 89):** Discusses the dead returning as part of the dungeon; Grayson's Arcana 18 identifies both as resembling modified wisps. Withdraws during flooding and reappears at the stairs to Level 4.
+- **[[Experimental Gloryholes]] (Session 90):** Accompanies the group to Level 4 and says the experiments are intended to alter life, without specifying the individual projects.
 
-- **[[Part of the Ship, Part of the Crew]]** — Explains arena fights and says death is the most direct way to meet their master; discusses their composite origin.
-- **[[Dying for Pie]]** — Accompanies Phoebe, Veldrin and Grayson; indicates their master listens through them.
-- **[[Mother's Wrath]]** — Present during the arena rescue.
-
-- **[[Krack a Lackin]] (Session 89):** Discusses the dead returning as part of the dungeon. Moves away during the flooding, then reappears at the Level 4 stairs; no death established.
-- **[[Experimental Gloryholes]] (Session 90):** Explains that the experiments are intended to alter life; their individual purposes remain unknown.
-
-- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Describes an early flesh-and-metal experiment as a failed test that established possibility and denies being a guide. Participates with the other watcher in collecting healing energy and replenishing the false lich. Both extinguish after its defeat; whether destroyed, released or otherwise departed remains unknown. Their last demonstrated actions were hostile; retain historical earlier attitudes in the record.
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Describes an early flesh-and-metal experiment as a failed test that established possibility and denies being a guide. Participates with the other watcher in collecting healing energy and replenishing the false lich. Together the watchers amass **292 HP** of healing (not either watcher’s own HP). Both extinguish after its defeat; whether destroyed, released or otherwise departed remains unknown. Their last demonstrated actions were hostile; retain historical earlier attitudes in the record.
 
 ## Additional Details
 
 *Source: A45–49, approved journals and player review; [[Batch 25 - Reconstruction Record]].*
+
+**Status and attitude:** Previously identified as greater undead in S86; current fate is Unknown after extinguishing in S91. Earlier Indifferent attitude reflects useful information and guidance before the demonstrated hostile actions in S91. Xerac is the reported creator; neither that testimony nor the master-listening claim proves an entire command structure, all creation mechanics or Everyone’s identical origin. [[The Watchers and the Four Tombs]] remains Partially Answered.

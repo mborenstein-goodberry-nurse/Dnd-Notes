@@ -141,6 +141,7 @@ The Sessions count in the Index is the highest positive whole `sessionNum` among
 | `fc-category` | Text: `Sessions` | Feature. Calendarium event category. |
 | `summary` | Text: blank (Session 0 has starter summary) | Optional/feature. Dashboard preview, Journal Viewer and journal overview. |
 | `displayDate` | Optional text; not initialized | Feature. Overrides `date` in the Campaign Dashboard journal preview only. |
+| `party` | Optional: empty, Material Plane, Shadowfell, Joint | Sands of Desolation normal journals only; generated empty, never inferred. Historical party level remains body text. |
 | `tags` | Blank / list | Optional. |
 | Banner fields | Conditional | See [[#Presentation and plugin properties]]. |
 
@@ -155,11 +156,11 @@ gameDate: "January 3, Year 1"
 summary: "The party investigated the midnight ward."
 ```
 
-`fc-date.month` is one-based in the generated YAML; the calendar API's month is incremented by one during creation. It is not a month name. Use the campaign's actual calendar rather than imposing the Gregorian calendar on it. Session 0 can omit `fc-date` and use `gameDate: "Not set"` if no valid calendar is available. Standard Session Journal creation throws an error in that situation. Automatically created calendars provide an editable starting point.
+`fc-date.month` is one-based in the generated YAML; the calendar API's month is incremented by one during creation. It is not a month name. Use the campaign's actual calendar rather than imposing the Gregorian calendar on it. Session 0, normal Session Journals and Quests omit `fc-date` and use `gameDate: "Not set"` if no valid calendar date is available. Normal Session Journal creation warns and continues with valid numbering and other properties. Generated dates require integer year, zero-based nonnegative API month and day at least 1; year zero and negative years can be valid in a custom calendar. Legacy 0/0/0 mappings are invalid placeholders, not dates. Automatically created calendars provide an editable starting point.
 
 ### Numbering, counting and links
 
-- The next normal journal number is based on the highest existing session number plus one, not the total count or the first gap. Fractional entries can affect that calculation. Correct historical numbering deliberately and check the next creation result.
+- The next normal journal number is floor(highest valid existing session number) + 1, not the total count or first gap. Blank/invalid values are ignored. Fractional entries remain deliberate; correct historical numbering and check the next creation result.
 - Dashboard preview selects matching `type` and `campaign` under the journal folder, sorts by numeric `sessionNum` descending and shows up to ten.
 - The full Journal Viewer selects journal-type notes in that folder and sorts by number; unlike the preview, it does not separately filter on `campaign`. Its count is entries, including Session 0 and fractional sessions.
 - Campaign Index counts the highest whole session number. These displays need not agree numerically.
@@ -167,7 +168,7 @@ summary: "The party investigated the midnight ward."
 
 ### Dashboard content is not frontmatter
 
-The five detail cards (Party, Locations, People & Encounters, Gains, Conditions), the detailed scene overview, Log, and Questions & Mysteries are body Markdown/callouts. They are not automatically filled by creating `party`, `gains`, `conditions`, `people`, or `locations` properties. Keep the summary short; place detailed information in the appropriate body sections. NEW markers are formatting conventions, not fields. Older journal properties such as `location`, `long_rest`, `short_rest` and `art` occur in legacy records; the current dashboard does not rely on them.
+The five detail cards (Party, Locations, People & Encounters, Gains, Conditions), the detailed scene overview, Log, and Questions & Mysteries are body Markdown/callouts. They are not automatically filled by creating `party`, `gains`, `conditions`, `people`, or `locations` properties. Keep the summary short; place detailed information in the appropriate body sections. NEW markers are formatting conventions, not fields. The optional SOD party field is the operational grouping exception and does not fill the cards. Older journal properties such as `location`, `long_rest`, `short_rest` and `art` occur in legacy records; the current dashboard does not rely on them.
 
 ## Party Member
 
@@ -197,6 +198,7 @@ The five detail cards (Party, Locations, People & Encounters, Gains, Conditions)
 | `summary` | Text: blank | Optional record information. |
 | `image` | Asset link or path: blank | Optional/feature. Party table thumbnail. Individual overview does not automatically render this portrait in the reviewed template. |
 | `startingLevel` | Optional number; not initialized | Observed in existing notes; useful for progression history, no confirmed current overview/table consumer. |
+| `party` | Optional: empty, Material Plane, Shadowfell | Sands of Desolation PCs only; initialized empty and displayed in the PC overview. Do not infer assignment. |
 
 ### Status values and sorting
 
@@ -410,8 +412,10 @@ Member lists are derived from person `affiliations`, not a `members` property on
 | `fc-category` | `Quests` | Feature. Calendar event category. |
 | `pixel-banner-flag-color` | `blue` | Presentation/plugin-specific field; not a quest priority. |
 | `status` | Text: `Active` | Feature. Active/completed queries and toggle. |
-| `questGiver` | Single person link: template starts `[]` | Feature. Set to a scalar link when known; related people queries expect one giver. |
+| `questGiver` | Single person link: template starts `[]` | Feature. Set to a scalar link when known; related people queries expect one giver. The overview displays — for an empty/unset value, without changing metadata. |
 | `assigned` | Text or single journal link: blank | Optional. Displayed in quest overview; record assignment context. |
+| `party` | Optional: empty, Shared, Material Plane, Shadowfell | Sands of Desolation only: template initializes empty, displayed in overview, used for Quest Board groups. Other campaigns omit by default; do not assume responsibility. |
+| `aliases` | List of alternate names: `[]` | Optional. Editable in the regular quest infobox; preserve established aliases. |
 | `people` | List of person links: `[]` | Feature. Involved people (separate from giver), reverse Related Quests. |
 | `places` | List of Place links: `[]` | Feature. Related places and descendant-aware Place quests. |
 | `organizations` | List of Organization links: `[]` | Feature. Related organizations and their reverse quest tables. |
@@ -425,15 +429,15 @@ Member lists are derived from person `affiliations`, not a `members` property on
 | `priority` | Input selector label | Dashboard label |
 | --- | --- | --- |
 | 0 | Reserved for Setup Quest | Initial Setup |
-| 1 | Urgent and Important | Time-Critical |
+| 1 | Time-Critical | Time-Critical |
 | 2 | Important | Important |
-| 3 | Urgent/Scheduled | Scheduled |
+| 3 | Scheduled | Scheduled |
 | 4 | Side Quest | Side Quest |
 | 5 | Neutral | Neutral |
 
 Main Quest = active quest with the lowest numerical `priority`, then lowest `questNum`. Dashboard additionally breaks ties by filename. The Setup Quest has both values zero, so it intentionally appears as Main Quest while active. Do not exclude it in an attempt to repair this behavior. The full Quest Board scans campaign notes across `Campaigns` and matches `campaign`, while the dashboard scans the current Quest Board folder; misplaced records can produce different results. The board's Completed list sorts by descending quest number.
 
-**Mission type selector (`subtype`):** Lore, Errand/Shopping, Fetch, Delivery, Infiltration, Investigation, Survival, Other. The generated Setup Quest separately has `missionType: Setup` and `subtype: Setup`. `missionType` is not the ordinary quest selector's property.
+**Mission type selector (`subtype`):** Crafting, Delivery, Diplomacy, Errand/Shopping, Fetch, Infiltration, Investigation, Lore, Neutralization, Rescue, Restoration, Survival, Other. Alphabetical, Other last; default Other. Definitions and distinctions are in [[06 - Quests and Mysteries#Mission type standard]]. Classify by primary intended outcome. Setup is reserved for administrative setup quests, not exposed in regular dropdowns. The generated Setup Quest separately has `missionType: Setup` and `subtype: Setup`. `missionType` is not the ordinary quest selector's property.
 
 **Status:** The normal control toggles between `Active` and `Completed`. Other statuses can be stored manually but are excluded from those specific lists. `Undiscovered` is recognized by the Mystery reverse quest filter; it is not a universal privacy/spoiler mechanism. A note may still appear in other views or search. Preserve factual progress in the body, not by inventing unsupported status values.
 
@@ -498,8 +502,8 @@ The related quests table is derived from Quest `mysteries` links (excluding Undi
 | `scale_pixels` | Positive number: 48 | Length of calibration scale measured in pixels. |
 | `scale_pixels_range` | Positive number: 50 | Distance represented by calibration scale. |
 | `mapCalc1` | Number: 1.0416666666666667 | Meta Bind calculated units per pixel. Script independently recalculates from source inputs. |
-| `mapUnit` | Text: `miles` | Unit for Leaflet scale. Selector: feet, miles, km, meters. Script fallback for blank is feet. |
-| `mapImage` | Asset path/link; not initialized | Selected background image. Blank preserves existing Leaflet image. |
+| `mapUnit` | Text: `miles` | Unit for Leaflet scale. Selector: pixels, feet, miles, km, meters. Map Setup requires a nonblank explicit unit. |
+| `mapImage` | Asset path/link; new maps initialize `z_Assets/System/Template Map.jpg` | Selected background image. Blank preserves existing Leaflet image. |
 | `mapDisplayHeight` | Positive number: 500 | Map viewport height in px. |
 | `mapMinZoom` | Number: -0.5 | Minimum zoom. |
 | `mapMaxZoom` | Number: 1 | Maximum zoom. |
@@ -511,11 +515,11 @@ The Leaflet code block is separate from YAML. **Apply Map Settings** (`z_Scripts
 
 | Mode | Generated active discovery |
 | --- | --- |
-| `assigned` | `linksTo` the map's basename; incoming links can qualify notes, not only the `map` field. |
+| `assigned` | `linksTo` the map's full vault-relative path; incoming links can qualify notes, not only the `map` field. |
 | `all` | `markerFolder: Worlds/<World>/Places` |
 | `manual` | Both automatic discovery lines commented out. |
 
-The initial template contains a placeholder `linksTo: [[Map]]`; applying settings replaces it with the current map name for assigned mode. Existing manual pins reside in Leaflet's plugin data, not in Place frontmatter. Retain IDs, plugin data and image geometry when maintaining older maps.
+The initial template and Apply Map Settings use the current Map note's explicit vault-relative path for assigned mode. Places created from a Map receive that path as their primary map. Map Setup requires explicit numeric settings, unit and marker mode rather than silently falling back to template geometry on a legacy note. Existing manual pins reside in Leaflet's plugin data, not in Place frontmatter. Retain IDs, plugin data and image geometry when maintaining older maps.
 
 ## Character Reference and viewers
 
@@ -541,8 +545,8 @@ These are more loosely structured than the primary campaign records. Some templa
 | Mechanics Guide Creature (lookup) | `type: Creature`, `subtype: Creature`, `aliases: []`, `source` blank | Looks up a registered creature by the generated note title. Does not declare `statblock: inline`. |
 | Mechanics Guide Feat | `type: Feat`, `subtype: Normal` | Change `subtype` to `Racial` when appropriate; source and prerequisite belong in the body. |
 | Mechanics Guide Magic Item | `type: Magic Item`, `subtype` blank, `rarity: []`, `attunement: false` | Reusable Treasure record, distinct from a campaign Item. Source and variant-specific requirements belong in the body. |
-| Item | `type: Item`, `date`, `campaign`, `world`, `tags`; body controls for `subtype`, `rarity` | Controls can set fields absent initially. Item types: Armor, Potion, Ring, Rod, Scroll, Staff, Wand, Weapon, Wondrous Item. Rarities: Common, Uncommon, Rare, Very Rare, Legendary, Artifact. |
-| Vehicle | `type: Vehicle`, `date`, `campaign`, `world`, `summary`, `status`, `tags`; body controls `transport`, `transportType` | Transport: Land, Water, Air, Space, Time, Dimensional, Other. Type: Animal, Cart, Construct, Ship, Airship, Spaceship, Timeship, Other. Status/summary free text. |
+| Item | `type: Item`, `date`, `campaign`, `world`, `subtype`, `rarity`, `attunement: false`, `aliases: []`, `summary`, `tags: []` | Editable Type, Rarity, Attunement and Aliases. Item types: Armor, Equipment, Consumable, Material, Potion, Ring, Rod, Scroll, Staff, Wand, Wondrous Item; unknown is blank. Rarities: Common, Uncommon, Rare, Very Rare, Legendary, Artifact; unknown is blank. Boolean false is the working default until a requirement is confirmed, not evidence of its absence. |
+| Vehicle | `type: Vehicle`, `date`, `campaign`, `world`, `summary`, `status`, `transport: null`, `transportType: null`, `aliases: []`, `tags` | Transport: Land, Water, Air, Space, Time, Dimensional, Other. Type: Animal, Cart, Construct, Ship, Airship, Spaceship, Timeship, Other. Free-text status/summary and editable aliases. |
 | Old Place | `type: Group`, `date`, `campaign`, `world`, `attitude`, `tags`; controls for `status`, `size`, `summary` | Legacy classification, not current `Place`/`locationType`. Do not use this as a substitute for the current Place template. |
 
 ### Magic item reference properties

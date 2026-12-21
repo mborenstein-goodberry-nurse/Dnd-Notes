@@ -7,7 +7,7 @@ campaigns:
 - Sands of Desolation
 status: Alive
 statusAsOf: '[[Diamonds are a Girl''s Best Friend]]'
-attitude: Friendly
+attitude: Mixed
 location: '[[Zorth''s Emporium]]'
 home: null
 origin: null
@@ -18,7 +18,7 @@ relations:
   certainty: Confirmed
 aliases:
 - Zarth
-summary: "Long-lived, legless goblin merchant whose stationary cave shop has shifting entrances; serves an unidentified master."
+summary: Long-lived, legless goblin merchant whose stationary cave shop has shifting entrances; serves an unidentified master.
 portrait: null
 tags: []
 ---
@@ -293,18 +293,20 @@ if (mysteries.length) {
 - **[[Travel & Lore for Weary]] (Session 19):** Grayson visited Zorth's shop and asked about magical wares. Zorth displayed a purported [[The Wanderer's Guide to the Multiverse/Treasure/Deck of Many Things|Deck of Many Things]] and a magical hand axe. He sold the **two objects together for 75 gp** and claimed the axe came from a northern mausoleum. He could not identify or duplicate a small metal ball Grayson showed him. The authenticity of the deck and the axe's properties were not established during the purchase.
 - **[[Into the Fiery Butthole]] (Session 20 — discovery elsewhere; Zorth not present):** Grayson drew from the purchased deck and found it to be a **nonmagical counterfeit** with crude illustrations; no real Deck of Many Things effect occurred. This is a later discovery about **Zorth's prior sale**, not a second encounter with him. The hand axe remains unidentified.
 
-- **[[To the Infinidungeon!]] (Session 28 — second encounter):** The party meets the same legless goblin merchant again in a goblinoid settlement tentatively called **Machaimia**. He offers rare magical wares and presents another purported [[The Wanderer's Guide to the Multiverse/Treasure/Deck of Many Things|Deck of Many Things]]; **this particular deck is not acquired or proven to be the same counterfeit** sold to Grayson in Session 19. He discusses an enchanter's caravan near [[Infinite Mausoleum]] and claims an earlier expedition into the mausoleum cost him his legs. A Ring of Spelling, glass cube, and dubious goggles feature in the purchases; their exact ownership and some item identities are unconfirmed.
+- **[[To the Infinidungeon!]] (Session 28 — second encounter):** The party meets the same legless goblin merchant again in a goblinoid settlement with signs read as **Machaimia**; its official name is unverified. He offers rare magical wares and presents another purported [[The Wanderer's Guide to the Multiverse/Treasure/Deck of Many Things|Deck of Many Things]]; **this particular deck is not acquired or proven to be the same counterfeit** sold to Grayson in Session 19. He discusses an enchanter's caravan near [[Infinite Mausoleum]] and claims an earlier expedition into the mausoleum cost him his legs. A Ring of Spelling, glass cube, and dubious goggles feature in the purchases; their exact ownership and some item identities are unconfirmed.
 
 - **[[Death of a Wanderer]] (Session 36 — possible encounter):** Ozzy visits a shop with a legless goblin, likely Zorth; the original notes do not name the merchant or establish what happens there.
-- **[[We Forget Consent]] (Session 43):** Legless goblin shopkeeper and [[Ozzy]]’s former employer. He recognizes her after three years; a memory orb reveals prior thefts, another goblin employee dies, and the orb is destroyed. The mechanics remain unclear.
+- **[[We Forget Consent]] (Session 43):** Legless goblin shopkeeper and [[Ozzy]]’s former employer. He recognizes her after three years; a memory orb reveals prior thefts, the original notes report Ozzy killing a goblin employee identified as Three with the orb, and the orb is destroyed. The mechanics remain unclear.
 - **[[The Whole Burrito]] (Session 49):** In Renline, Zorth offers [[Jonks]] a fire [[Elemental Gem]] in exchange for Ozzy’s whereabouts. Jonks likely does not disclose them; no transfer of the gem is established.
 
 
-- **[[Lore Galore]] (Session 52):** Wynn and Weary inspect the coins at Zorth’s shop (A11 00:00–00:19). Wynn experiences discomfort; Weary receives them and later struggles to relinquish them. Narci identifies their connection to the Fox. Friendly attitude retained from the approved prior checkpoint pending review; the coin incident raises concern but is not proof of deliberate malice.
+- **[[Lore Galore]] (Session 52):** Wynn and Weary inspect the coins at Zorth’s shop (A11 00:00–00:19). Wynn experiences discomfort; Weary receives them and later struggles to relinquish them. Narci identifies their connection to the Fox. Mixed attitude reflects the counterfeit sale, cursed coin distribution, and helpful trade and information; his knowledge of the curse or intention to deceive is not established.
 
-- **[[Diamonds are a Girl's Best Friend]] (Session 59):** Explains his stationary cave shop and shifting entrances. Regenerate restores his legs momentarily before they detach; he attributes this to his master. Recognizes Phoebe’s amulet and fears a tattoo could provoke conflict. Says his master is not physically present, awaits stellar alignment, and mentions a restricted mural/calendar. An Insight check of 29 reveals unusually long life and knowledge. Offers Phoebe a free ring if she does not return; speaks an unfamiliar language as the party leaves.
+- **[[Diamonds are a Girl's Best Friend]] (Session 59):** Recognizes the group’s association with Ozzy and says he misses her. Explains his stationary cave shop and shifting entrances. Regenerate restores his legs momentarily before they detach; he attributes this to his master. Recognizes Phoebe’s amulet and fears a tattoo could provoke conflict. Says his master is not physically present, awaits stellar alignment, and mentions a restricted mural/calendar. An Insight check of 29 reveals unusually long life and knowledge. Offers Phoebe a free ring if she does not return; speaks an unfamiliar language as the party leaves.
 
 ## Additional Details
+
+Narci later identifies the Fox as a maker of cursed coins; Zorth distributed five such coins in S52. This does not establish that he knew their effects, serves the Fox, or that the Fox is his unnamed master. Existing Mixed attitude and assistant-numbering uncertainty remain unchanged.
 
 
 **Business and merchandise:** His stationary cave shop is accessed via shifting entrances; actual cave location and wider trading connections remain unknown. The counterfeit sold to Grayson is tracked separately as [[Counterfeit Deck of Many Things]]. The second displayed deck was not acquired and its authenticity remains unknown.
@@ -314,6 +316,9 @@ if (mysteries.length) {
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Player-only information.* In December 2026, Wiley confirmed both Zarth and Zorth are accepted spellings. Mason selected Zorth and explicitly confirmed the earlier merchant recorded as Zoff and the later merchant are the same NPC. Zoff is a superseded transcription, not an established in-world alias. The original sources retain their historical spelling. This consolidation does not imply the party knew all of his history at earlier encounters.
 
-**Numbered assistants:** One is his top goblin; Two was killed by Zorth; Three is his strong bouncer; Four is mysterious; Five has magical tattoos; Six is unusually intelligent; Seven, Eight and Nine are connected in an unspecified way. Individual profiles deferred.
+**Numbered assistants:** One is his top goblin; Two was killed by Zorth; Three is his strong bouncer; Four is mysterious; Five has magical tattoos; Six is unusually intelligent; Seven, Eight and Nine are connected in an unspecified way. Session 43’s original account identifies the slain goblin as Three; in Session 59 Zorth describes Two as the one he killed and Three as his bouncer. The numbering discrepancy and whether the deaths refer to the same event are unresolved; no duplicate or separate assistant profiles are created.
 
 **Open questions:** [[Who Is Zorth's Master]], [[Zorth's True Nature]] and [[The Stellar Alignment]].
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Globby Glore was the crossed-out signage; Machaimia is the replacement lettering and is tentatively recalled by Wiley as an Owlbear-founded religion. Meshites is what the residents called themselves. No confirmed official settlement name or equivalence of these terms.

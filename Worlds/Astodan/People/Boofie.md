@@ -13,8 +13,8 @@ home: null
 origin: null
 affiliations: []
 relations:
-- person: '[[Veldrin]]'
-  type: Companion
+- person: '[[Campaigns/Sands of Desolation/The Party/Veldrin|Veldrin]]'
+  type: Companion’s caretaker
   certainty: Confirmed
 aliases:
 - Boofy
@@ -56,7 +56,7 @@ tags: []
 
 ## Description
 
-A moth companion of [[Veldrin]], found lonely in an abandoned castle. Veldrin has cared for earlier generations of his companions. Boofie can increase in size and appears to try to heal wounds; the precise familiar, summoning and healing mechanics are unknown.
+A moth companion of [[Veldrin]], found lonely in an abandoned castle. Veldrin has cared for earlier generations of his companions. She can increase in size and appears to try to heal wounds; the precise familiar, summoning and healing mechanics are unknown.
 
 In S89–90 Veldrin hears Boofie’s voice through their mental connection. The link’s mechanics and origin are not established as a feat.
 
@@ -293,6 +293,10 @@ if (mysteries.length) {
 
 - **[[All the Homies love Garth the Guild Guard]] (Session 58):** Found in an abandoned castle and followed Veldrin from his cave. Attempts to heal Diane’s scars and helps her glide down after Reverse Gravity. Familiar/summon mechanics unknown.
 
+- **[[What the hell happened at Tangambalanga]] (Session 60):** Comforts Collin while Weary subtly casts Healing Word, scouts the keep, and detects an unseen spectral orc; she guides Veldrin’s attacks. The healing does not establish independent healing magic.
+
+- **[[Hit the Ground Running]] (Session 68):** Helps guide the horses onward with an Animal Handling check of 20; experiences hallucinations after the blood-red moon.
+
 - **[[Corrupted Castle Calamity]] (Session 69):** Struck by Biara’s Chainshot alongside Veldrin for **26 fire damage** each.
 
 - **[[What Goes Up, Must Come Down]] (Session 70):** Assists Veldrin’s descent during the fall.
@@ -314,4 +318,12 @@ if (mysteries.length) {
 
 ## Additional Details
 
+### Mechanical continuity (OOC)
+
+- **Companion:** enlarging moth, she/her; demonstrated size changes, gliding/fall assistance, scouting and mental communication with Veldrin. Healing attempts do not prove independent healing magic. Exact size tiers, statblock, progression, familiar/summon rules and teleport source are unknown.
+- S69 sustained **26 fire damage**; barely alive at S87 recording end but later present, no verified remaining HP. S89–90 mental link and accompaniment during arrow-linked teleportation established. Dalton clarifies that accompanying the Blink Bow teleport is an existing DM allowance; no general passenger rule. Veldrin’s party-directed Telepathic feat is distinct from Boofie’s mental connection, whose origin remains unknown. No automatic level or HP inferred. See [[Reconstruction/Sands of Desolation/Grand Campaign Review/Supplemental and Deferred Evidence Disposition Register|owner-relayed Dalton clarification, December 16, 2026 (DAL-01–04)]].
+
 *Canonical spelling: Boofie (owner confirmed). Boofy is a historical misspelling retained solely for backward link compatibility.*
+
+Boofie uses she/her pronouns (Batch 20 player evidence and Emily’s Session 71 recording); prior masculine pronouns are superseded. Her connection to Veldrin is established; no specific feat or summoning mechanism is inferred.
+

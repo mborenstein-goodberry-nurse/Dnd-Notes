@@ -5,14 +5,27 @@ date: 12-14-2026
 campaign: Sands of Desolation
 world: Astodan
 rarity: null
-attunement: null
-summary: Embedded spell-storing gems in Danse Macabre apparatus; two destroyed and
-  souls released.
+attunement: false
+summary: Embedded spell-storing gems in Danse Macabre apparatus; two destroyed and souls released.
 tags: []
+aliases: []
 ---
+
 # Death Gem
 
-**Type:** Magical gem (descriptive name)
+> [!fas-infobox] ✧ Item Overview
+>
+> *`=this.summary`*
+>
+> **Type:** `INPUT[inlineSelect(option(null, Unknown), option(Armor), option(Equipment), option(Consumable), option(Material), option(Potion), option(Ring), option(Rod), option(Scroll), option(Staff), option(Wand), option(Weapon), option(Wondrous Item)):subtype]`
+>
+> **Rarity:** `INPUT[inlineSelect(option(null, Unknown), option(Common), option(Uncommon), option(Rare), option(Very Rare), option(Legendary), option(Artifact)):rarity]`
+>
+> **Attunement:** `INPUT[toggle:attunement]` `VIEW[{attunement} ? "Required" : "Not required"][math]`
+>
+> *Attunement was presumed not required at the Stage 5 review; not independently confirmed.*
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 **Rarity / attunement:** Unknown.
 
@@ -29,3 +42,7 @@ tags: []
 *Source: A48–49 and approved Session 85; [[Batch 25 - Reconstruction Record]].*
 
 - [[Experimental Gloryholes]] (S90): Party destroys the security crystals; no sample collected. Collecting one for Phoebe’s souls was discussed after S90, not completed. [[Batch 27 - Reconstruction Record]].
+
+### Stage 5 — reviewed evidence
+
+- Retain the destructive S85 checkpoint and qualified S90 security-crystal comparison. Unlike the [[Campaigns/Sands of Desolation/Other/Full Soul Gem|Full Soul Gem]] and Phoebe’s personal soul gems, no Death Gem or security-crystal fragment was confirmed acquired by the party. Exact spell retrieval and capacity remain unknown. Future collection discussed after S90 is not an established completed action.

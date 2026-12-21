@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 24
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "The party regroups at the Luciferian Caldera and learns that the mysterious woman of light is a manifested soul with no memory of her identity. Jonks unexpectedly summons his lost companion Jonks Jr. as a tanarukk, then sends him to divert approaching fiends. The party scouts a route deeper into the Caldera and attempts to conceal the glowing woman as they approach the crater rim."
 tags: []

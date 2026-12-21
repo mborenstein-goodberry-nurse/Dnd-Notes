@@ -5,10 +5,6 @@ date: 10-31-2025
 campaign: Sands of Desolation
 world: Astodan
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: null
 tags: []

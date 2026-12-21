@@ -62,6 +62,8 @@ summary: Gavin Aceso’s modest home in central Helm; site of Diane’s reunion 
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description

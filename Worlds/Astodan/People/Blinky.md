@@ -13,8 +13,8 @@ home: null
 origin: null
 affiliations: []
 relations:
-- person: '[[Weary]]'
-  type: Companion of
+- person: '[[Campaigns/Sands of Desolation/The Party/Weary|Weary]]'
+  type: Companion’s summoner
   certainty: Confirmed
 aliases: []
 summary: Weary’s blink dog companion, acquired through Wild Magic.
@@ -290,3 +290,11 @@ if (mysteries.length) {
 - **[[Battle for Weary's Keep]] (Session 61):** Appears after a surge of **2**; companion starts at **level 8**. Name recalled by the player; no exact naming scene is established.
 
 ## Additional Details
+
+### Mechanical continuity (OOC)
+
+- **Companion:** talking blink dog summoned by Weary via a deliberate Wild Magic surge (S61), starting companion level **8**; uses a companion sheet. Subsequent progression and sheet statistics unverified, not presumed tied to Weary's level.
+- Demonstrated ability to appear/disappear and enter the Ethereal Plane; exact ranges, recharge, action economy and limitations unknown. No full statblock or later presence claimed. Last documented at Weary's Keep (S61).
+
+Last established alive in Session 61; subsequent whereabouts and continued presence are not independently confirmed.
+

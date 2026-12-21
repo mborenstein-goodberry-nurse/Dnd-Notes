@@ -210,3 +210,7 @@ Original archive target: 88 main sessions (legacy 92). Current inventory: 90 mai
 | 79 | 83 | 07-31-2026 | [[Old Friends, New Allies]] | A41; approved |
 
 Original recording/source labels and archive snapshots unchanged. Next S80–82, A42–44. August 15 Arthur mini-session to assess chronologically, not counted as a new main session.
+
+## Grand Review Pass 0 — canonical transcript housekeeping (December 21, 2026)
+
+The confirmed legacy 91→87, 92→88, 93→89, 94→90 mappings above govern the source renames. The paired files move into `Sources/Session Transcripts/Sessions 87-90`; original transcription timestamp and part labels, title spelling, source bytes and archived evidence labels remain intact. The later canonical Session 91 and supplemental files remain in `Session 91 Onwards`. See [[Stage 9 - Pass 0 Transcript Renumbering]] for the exact path mapping and verification.

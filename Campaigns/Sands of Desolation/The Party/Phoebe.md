@@ -10,7 +10,7 @@ aliases:
 - Phoebe Thalasso
 tags: []
 attitude: Helpful
-alignment: Chaotic Neutral
+alignment: null
 statusAsOf: '[[Lich, Please]]'
 player: Emily
 race: Water Genasi
@@ -27,6 +27,9 @@ relations:
 - person: '[[God of the Deep]]'
   type: Divine patron
   certainty: Confirmed by Phoebe’s testimony
+- person: '[[Worlds/Astodan/People/Alathrax|Alathrax]]'
+  type: Spouse (reported)
+  certainty: Couple confirmed by Emily S57; marriage recalled by Mason, not independently verified
 image: '[[z_Assets/Sands of Desolation/Phoebe Sketch.jpg]]'
 party: Material Plane
 startingLevel: 16
@@ -84,7 +87,7 @@ Her deity temporarily transfers from her amulet into the body of the undead krak
 
 Describes an underwater community destroyed in a conflict with a genie claiming to be their ancestor; the aftermath spread fungus across her body. She encountered her deity later, and says his protection now prevents the fungus killing her.
 
-Her deity continues to communicate through her amulet, directs her deeper into the Necropolis and reports Alathrax’s activities at sea.
+Her deity continues to communicate through her amulet and directs her deeper into the Necropolis. Her private interactions and the reports about Alathrax are preserved below, not assumed to be group knowledge.
 
 ## Personality & Motivations
 
@@ -366,25 +369,44 @@ if (mysteries.length) {
 - **[[Krack a Lackin]] (Session 89):** Extracts and kills Leshy’s parasite, then transfers her deity into the undead kraken. The entity thanks her and begins its rebuilding, destroying its enclosure.
 - **[[Experimental Gloryholes]] (Session 90):** Pulls Grayson back from the disinfection chamber, suffers **113 necrotic damage** crossing it and aids Diane against Experiment No. 3.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Participates in the false lich battle. Leshy cannot fit through a doorway; precise position afterward not established. No new resolution of Leshy’s prior maximum HP loss or Phoebe’s soul-gem objective.
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Participates in the false lich battle. Leshy cannot fit through a doorway; precise position afterward not established. No further resolution of Leshy’s residual necrosis or Phoebe’s soul-gem objective; the prior permanent maximum HP loss remains established.
+
+### Family, divine intervention and rescue
+Alathrax and Phoebe are a confirmed couple; the owner recalls their marriage, retained as reported. Alathrax departed toward Astofen in S59. Leshy is her beloved treant companion, previously shrub-like; “son” is affectionate and does not identify a separate child.
+- Her former underwater community was destroyed in conflict with a genie claiming ancestry; Cthulhu was encountered later, not established as the genie's killer. Her account attributes survival of her fungal condition to divine protection. The God of the Deep and Cthulhu are one profile (name spoken but not recognized); amulet and trident were associated with the same presence in S58.
+- S62 tentacled intervention attributed to her deity, exact manifested form unconfirmed. S85 temporary charm; S89 host transfer to kraken temporary, no assumption of permanent undead form or destruction of amulet.
+- S87–89: Leshy rescued, parasite extracted and killed; Emily confirms **26 maximum HP permanently lost**. No full recovery of necrosis proven. Zonk's attributed lead concerning casino soul coins and absolute sanctification by Sir Alabaster remains a lead, not completed soul release; death gems may assist, no acquisition confirmed.
 
 ## Additional Details
 
+
+### Unique Abilities
+
+**Build (OOC):** Level 17 Water Genasi Way of Mercy Monk (S88); prior Sea Elf label was an archive error, not a transformation. Stunning Strike in S69 demonstrates a DC 18 Constitution save at that encounter; no present save DC inferred. Encounter-specific immunities and divine manifestations do not establish additional classes or permanent traits.
+- S85 temporary animal-conjuration charm: see Inventory; do not assume it remains available.
+- S89 [[Leshy]] permanently lost 26 maximum HP; companion mechanics reviewed separately in Pass 5.
+
+### Inventory
+
+
+- [[Campaigns/Sands of Desolation/Other/Phoebe's Elemental Bracers|Phoebe's Elemental Bracers]] — unnamed elemental gauntlets incorporated into Bracers of Defense; mechanics incomplete, including attunement of the modified bracers.
+- [[The Wanderer's Guide to the Multiverse/Treasure/Ring of Free Action|Ring of Free Action]] and **one pint of refined beholder fluid** (Session 59).
+- Soul gems; precise historical quantity not established.
+
+**Temporary blessing (S85):** [[Campaigns/Sands of Desolation/Other/Charm of Animal Conjuring|Charm of Animal Conjuring]] — three uses of 3rd-level Conjure Animals as an action, limited to amphibious or sea life. Likely expires at the next long rest; precise duration unconfirmed.
+
+**[[Campaigns/Sands of Desolation/Other/Phoebe's Amulet|Amulet (S89)]]:** Still unnamed; deity transferred into the kraken at least temporarily. Do not assume the amulet was destroyed or that its remaining abilities are known. See the restricted December 16 clarification and linked amulet record for earlier doorway/vessel history and partial release.
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Emily identifies Phoebe’s deity associated with the amulet as Cthulhu; the name was spoken in character but not recognized by the party. The amulet’s official item name and later powers remain unknown. Leshy’s 26 maximum HP loss is permanent. This does not establish full recovery from residual necrosis. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-14 Supplemental Text Clarifications - Owner Relay|December 14 owner-relayed clarifications]].
+
+> [!note]- Historical character metadata (OOC)
+> Earlier alignment field: **Chaotic Neutral**. Unverified legacy classification, not a current confirmed alignment.
+
+> [!warning]- Private divine knowledge (OOC / individual)
+> S85 deity reports skeletal creatures at sea in connection with Alathrax and gives instructions; his actual whereabouts and condition are not independently confirmed. S86 deity's power reportedly wanes away from the ocean. These are Phoebe's private interactions, not party-wide knowledge or universal deity mechanics. Retain the S81 private consultation and the S89 temporary transfer separately.
 
 > [!warning]- December 16, 2026 — restricted player clarification (OOC)
 > Emily identifies Phoebe’s patron, [[Worlds/Astodan/People/God of the Deep|God of the Deep]], as **Cthulhu**. In the earlier Cthulhu campaign, [[Worlds/Astodan/People/Alathrax|Alathrax]] was to serve as the deity’s vessel. The necklace he wore was intended as a doorway from Cthulhu’s imprisonment in another dimension into a vessel; Emily describes it as the same amulet now used by her characters. Phoebe fell in love with Alathrax and helped the earlier party stop the ritual rather than permit an Eldritch God to emerge through him.
 >
 > Emily reports that Cthulhu foresaw a larger catastrophe, tried to force his own freedom, and later acknowledged that coercion and mind control were not the right path. Phoebe and Alathrax now intend to reach [[Worlds/Astodan/Places/Astofen|Astofen]] to release him properly so he can aid them against the coming war. The S89 transfer into the undead kraken released only a fraction of his power, according to Emily; the full release has not occurred. This is private player-supplied history and character intent, not a new session discovery or shared party knowledge. The amulet’s formal name, precise portal mechanics, current powers and the host’s ultimate fate remain unknown. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].
-
-### Unique Abilities
-
-### Inventory
-
-
-- [[Phoebe's Elemental Bracers]] — unnamed elemental gauntlets incorporated into Bracers of Defense; mechanics incomplete.
-- **Ring of Free Action** and **one pint of refined beholder fluid** (Session 59).
-- Soul gems; precise historical quantity not established.
-
-**Temporary blessing (S85):** [[Charm of Animal Conjuring]] — three uses of 3rd-level Conjure Animals as an action, limited to amphibious or sea life. Likely expires at the next long rest; precise duration unconfirmed.
-
-**Amulet (S89):** Still unnamed; deity transferred into the kraken at least temporarily. Do not assume the amulet was destroyed or that its remaining abilities are known. See the restricted December 16 clarification above for the amulet’s historical purpose.

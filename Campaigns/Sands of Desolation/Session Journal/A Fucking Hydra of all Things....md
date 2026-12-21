@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 30
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "Noisy Owlbear defeats the Dracohydra, but his hostile double convinces Jonks and Nocturne that the original is dangerous. After a confrontation within the party, the group discovers a deck of magical cards and several companions draw from it, with Mirage’s alignment changes and several other consequences remain unclear."
 tags: []

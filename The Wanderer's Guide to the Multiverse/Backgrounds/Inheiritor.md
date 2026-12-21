@@ -5,7 +5,7 @@ type: Background
 
 Source: Sword Coast Adventurer's Guide
 
-**Skill Proficiencies:** [[Survival]], plus one from among [[Arcana]], [[History]], and [[Religion]]  
+**Skill Proficiencies:** [[Survival]], plus one from among [[Arcana]], [[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]], and [[Religion]]  
 **Tool Proficiencies:** Your choice of a [[Gaming Set]] or a [[Musical Instrument|musical instrument]]  
 **Languages:** [[Languages|Any one of your choice]]  
 **Equipment:** Your inheritance, a set of traveler's clothes, the tool you choose for this background’s tool proficiency, and a pouch containing 15gp

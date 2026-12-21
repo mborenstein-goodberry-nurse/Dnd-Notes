@@ -17,12 +17,15 @@ module.exports = async (params) => {
         return;
     }
 
-    const number = (key, fallback) => {
+    // Do not silently replace a legacy map's geometry with template defaults.
+    const number = (key) => {
         const raw = frontmatter[key];
-        if (raw === undefined || raw === null || raw === "") {
-            return fallback;
+        if (raw === undefined || raw === null || (typeof raw === "string" && !raw.trim())) {
+            throw new Error(`Missing map setting: ${key}. Complete Map Setup explicitly before applying; leave legacy map geometry unchanged.`);
         }
-
+        if (typeof raw !== "number" && typeof raw !== "string") {
+            throw new Error(`Invalid map setting: ${key}`);
+        }
         const value = Number(raw);
         if (!Number.isFinite(value)) {
             throw new Error(`Invalid map setting: ${key}`);
@@ -32,17 +35,20 @@ module.exports = async (params) => {
 
     try {
         // Read configuration from the Map Note
-        const width = number("map_width_x", 1080);
-        const height = number("map_height_y", 748);
-        const scalePixels = number("scale_pixels", 48);
-        const scaleRange = number("scale_pixels_range", 50);
-        const displayHeight = number("mapDisplayHeight", 500);
-        const minZoom = number("mapMinZoom", -0.5);
-        const maxZoom = number("mapMaxZoom", 1);
-        const defaultZoom = number("mapDefaultZoom", -0.5);
-        const zoomDelta = number("mapZoomDelta", 0.25);
+        const width = number("map_width_x");
+        const height = number("map_height_y");
+        const scalePixels = number("scale_pixels");
+        const scaleRange = number("scale_pixels_range");
+        const displayHeight = number("mapDisplayHeight");
+        const minZoom = number("mapMinZoom");
+        const maxZoom = number("mapMaxZoom");
+        const defaultZoom = number("mapDefaultZoom");
+        const zoomDelta = number("mapZoomDelta");
 
-        const unit = String(frontmatter.mapUnit || "feet");
+        const unit = typeof frontmatter.mapUnit === "string" ? frontmatter.mapUnit.trim() : "";
+        if (!unit) {
+            throw new Error("Missing map unit. Complete Map Setup explicitly before applying.");
+        }
 
         if (width <= 0 || height <= 0 ||
             scalePixels <= 0 || scaleRange <= 0 ||
@@ -70,6 +76,9 @@ module.exports = async (params) => {
             .split("|")[0];
 
         const scale = scaleRange / scalePixels;
+        if (!Number.isFinite(scale) || scale <= 0) {
+            throw new Error("Invalid calculated map scale.");
+        }
 
         // Map values to their Leaflet configuration keys
         const updates = {
@@ -147,7 +156,7 @@ module.exports = async (params) => {
 
         // Manage map-specific marker discovery
         const markerMode = String(
-            frontmatter.mapMarkerMode || "assigned"
+            frontmatter.mapMarkerMode ?? ""
         ).trim().toLowerCase();
 
         if (!["assigned", "all", "manual"].includes(markerMode)) {
@@ -161,12 +170,12 @@ module.exports = async (params) => {
         }
 
         const markerFolder = `Worlds/${world}/Places`;
-        const mapName = file.basename;
+        const mapPath = file.path.replace(/\.md$/i, "");
 
         // Only one automatic discovery method should be active
         const linksLine = markerMode === "assigned"
-            ? `linksTo: [[${mapName}]]`
-            : `# linksTo: [[${mapName}]]`;
+            ? `linksTo: [[${mapPath}]]`
+            : `# linksTo: [[${mapPath}]]`;
 
         const folderLine = markerMode === "all"
             ? `markerFolder: ${markerFolder}`
@@ -226,7 +235,7 @@ module.exports = async (params) => {
             return;
         }
 
-        const replacement = match[0].replace(original, newBlock);
+        const replacement = match[0].replace(original, () => newBlock);
 
         const newContent =
             content.slice(0, match.index) +

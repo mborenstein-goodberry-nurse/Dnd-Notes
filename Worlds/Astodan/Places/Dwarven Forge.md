@@ -3,13 +3,13 @@ type: Place
 date: 04-23-2026
 world: Astodan
 attitude: Unknown
-summary: "Dwarven kingdom of mines, craftsmanship and trade; home to the Mechanical Wonders."
+summary: "Dwarven kingdom of mines, craftsmanship and trade; assists against Necropolis undead despite reports of a newly opened Hell Pit."
 tags: []
 campaigns:
 - Sands of Desolation
 locationType: Kingdom
 status: Active
-statusAsOf: '[[Diamonds are a Girl''s Best Friend]]'
+statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]]"
 parentLocation: '[[The Grand Eye]]'
 map: null
 location: null
@@ -61,6 +61,8 @@ image: null
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
@@ -681,7 +683,9 @@ if (results.length) {
 
 - **[[Diamonds are a Girl's Best Friend]] (Session 59):** Bearcrest’s scent trail points toward this region; Zonk reports a casino accepting soul coins and other valuables. Alathrax intends to reach Astofen via a nearby whirlpool.
 
-- **[[What Goes Up, Must Come Down]] (Session 70):** Isabel reports the Hell Pit; party agrees to investigate after the Necropolis.
+- **[[What Goes Up, Must Come Down]] (Session 70):** Isabel reports the [[Hell Pit]]; party agrees to investigate after the Necropolis.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Queen Isabel reports that the Griffin Empire and the Dwarven Forge have helped contain the undead emerging from the Necropolis despite their own difficulties. The Forge remains Active; the cause, exact location and condition of the Hell Pit remain unknown.
 
 ## Additional Details
 
@@ -694,6 +698,6 @@ if (results.length) {
 > Emily describes the Dwarven Forge as overrun or taken over by [[Worlds/Astodan/People/Drax|Drax]] and [[Worlds/Astodan/People/Thrax|Thrax]], effectively their kingdom. The earlier campaign reports concerning fighting and the kingdom’s assistance containing undead are not replaced by this new player-level report. No in-character discovery, date of seizure, exact territory, occupation status, formal title, rulers’ current locations or undead force assignment is established. Preserve the existing status and other place metadata pending corroboration. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].
 
 > [!warning]- Session 91 — regional siege (OOC)
-> Wiley describes the region as fighting an expanding demon infestation on one side and undead on the other, with its back to the sea. The kingdom is trapped; no confirmed universal destruction. [[The Demon Royale]] is now a demon portal/focal point. This can coexist with Emily’s earlier report that Drax and Thrax effectively took over the Forge; dates, current control and occupation extent remain uncertain. No new in-character visit or route established. Retain the existing place status.
+> Wiley describes the region as fighting an expanding demon infestation on one side and undead on the other, with its back to the sea. The kingdom is trapped; no confirmed universal destruction. [[Worlds/Astodan/Places/The Demon Royale|The Demon Royale]] is now a demon portal/focal point. This can coexist with Emily’s earlier report that Drax and Thrax effectively took over the Forge; dates, current control and occupation extent remain uncertain. No new in-character visit or route established. Retain the existing place status.
 >
 > *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

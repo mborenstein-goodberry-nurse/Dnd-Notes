@@ -7,18 +7,18 @@ campaigns:
 - Sands of Desolation
 status: Alive
 statusAsOf: '[[All''s Well That Ends Well]]'
-attitude: Indifferent
+attitude: Friendly
 location: '[[Arthur''s Family Farm]]'
 home: '[[Arthur''s Family Farm]]'
 origin: null
 affiliations: []
 relations:
-- person: '[[Arthur Morgan]]'
+- person: '[[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]]'
   type: Adoptive son
   certainty: Confirmed
-- person: '[[Sprout]]'
-  type: Likely current caretaker
-  certainty: Probable
+- person: '[[Worlds/Astodan/People/Sprout|Sprout]]'
+  type: Probable ward
+  certainty: Probable; received in Session 80
 aliases: []
 summary: Arthur’s adoptive father, farmer near Sparrow.
 portrait: null
@@ -292,4 +292,9 @@ if (mysteries.length) {
 
 - **[[All's Well That Ends Well]] (Session 80):** Receives Sprout from Weary and asks Diane and Weary to sign a magical promise to find and return Arthur if he survives. The Grey Roots ranch was reported in the preceding session; whether that is the official farm name is not established.
 
+- **Session 80, continued:** Stan struggles to reconcile the account of Arthur’s apparent death and shared body with Sprout’s survival. Diane signs a written magical promise to find and return Arthur if he survives; Weary signs as collateral. The document is not fiendish; penalties and exact mechanics are unknown. See [[Find and Return Arthur]].
+
 ## Additional Details
+
+His attitude is Friendly (owner-confirmed during Stage 3 Live Review). The farm’s attitude is a separate place classification. His unnamed wife is Arthur’s adoptive mother, not individually met or named here.
+

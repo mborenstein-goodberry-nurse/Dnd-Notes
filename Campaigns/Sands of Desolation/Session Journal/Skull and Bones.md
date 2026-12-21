@@ -6,7 +6,7 @@ campaign: Sands of Desolation
 world: Astodan
 fc-calendar: Sands of Desolation
 fc-category: Sessions
-summary: 'The Shadowfell party resurrects a younger Xerac at an ancient battlefield encampment, defeats his demilich iteration, recovers information about the spires and travels north. Damien gains Avoidance through Reap.'
+summary: 'The Shadowfell party escapes through tunnels to an ancient battlefield, resurrects a younger Xerac, defeats his demilich iteration, recovers spire intelligence and travels north. Damien gains Avoidance through Reap.'
 tags: []
 gameDate: Unknown (historical date not verified)
 party: Shadowfell
@@ -38,6 +38,7 @@ party: Shadowfell
 > > > > ### Locations
 > > > > - [[Shadowfell (Astodan)|Shadowfell]]
 > > > > - Camp near [[City of Brass (Shadowfell)|City of Brass]]
+> > >
 > >
 > > > [!grid|col-2]
 > > > > [!todo|green no-title no-icon]
@@ -55,13 +56,16 @@ party: Shadowfell
 > >
 > > > [!todo|red no-title no-icon]
 > > > ### Conditions
-> > > - [[Jonks]]: two hands on one arm and ongoing fox-like transformation
+> > > - [[Jonks]]: two hands on one arm; fur, whiskers and fox-like limb reported in contemporaneous notes
 > > > - [[Waffles]]: mobility remains impaired
 > >
 >
 > > [!tip|session-scenes]- Detailed scene overview (expand)
+> > **The cave and battlefield**
+> > - The group escapes unusual grave-dirt terrain and vampiric mist, shelters in a cave and finds tunnels to an ancient battlefield (Emily’s contemporaneous account).
+> > ---
 > > **The resurrected commander**
-> > - At an ancient battlefield encampment, Jonks counters Wynn’s attempt to question a corpse. Wynn resurrects the commander instead; the commander is a younger Xerac.
+> > - At the battlefield encampment, Jonks counters Wynn’s attempt to question a corpse. Wynn resurrects the commander instead; later clarification identifies him as a younger Xerac.
 > > ---
 > > **Intelligence from the skull**
 > > - A demilich discusses spire defenses and Skeletor; the surviving recording begins during the exchange.
@@ -81,7 +85,14 @@ party: Shadowfell
 ## Log
 
 > [!note]- Reconstruction context
-> The original journal states that Mason missed this session, but the recording includes Waffles' actions and a roll addressed to Mason. Mason recalls likely arriving late; his exact arrival time and attendance for the full session are not established. A37 starts mid-conversation and records the end of the session; A38 is predominantly out-of-character conversation, with a brief reference to travel through tunnels. The opening battlefield encounter is partially recovered by Wiley’s later clarification, recorded below. The surviving recording still begins mid-conversation.
+> The original journal states that Mason missed this session, but the recording includes Waffles' actions and a roll addressed to Mason. Mason recalls likely arriving late; his exact arrival time and attendance for the full session are not established. A37 starts mid-conversation and records the end of the session; A38 is predominantly out-of-character conversation, with a brief reference to travel through tunnels. Emily’s contemporaneous July 9 Discord notes recover a portion of the earlier events below. Wiley’s December 15 clarification corrects and extends the battlefield encounter; exact transition, sequence and all attendees remain uncertain.
+
+### Grave dirt, the cave and the ancient battlefield
+
+From Emily’s contemporaneous account, the group leaves the burning forest and crater, encountering terrain with gradually formed spikes of grave dirt and a vampiric mist described as eating away at its life. The party shelters in a cave for a long rest but becomes blocked in. They find a way out through tunnels leading to an ancient battlefield. [[Jonks]] grows fur and whiskers, and his arm stump develops into a fox-like limb. The initial player notes described a countered resurrection attempt; Wiley’s later clarification establishes the corrected sequence below.
+
+> [!note]- Reconstruction source and OOC boundary
+> Emily’s July 9, 2026 Discord notes record these events contemporaneously; the surviving A37 recording starts later, and A38 briefly refers to tunnel travel. The exact cause of the cave blockage remains unknown; the earlier account does not identify the battlefield leader, whose identity is clarified separately below. Emily speculates that this may be Skeletor’s former army and that the area mirrors the Wastes on the Material Plane; these are player hypotheses, not confirmed faction or geography. She reports having designed a banner; this is not proof of its in-world association. The subsequently recorded Cult of Bones banner identification remains controlling.
 
 ### The resurrected commander
 
@@ -96,7 +107,7 @@ At a camp in the [[Shadowfell (Astodan)|Shadowfell]], near the [[City of Brass (
 
 ### The demilich falls
 
-As the skull moves away, the party attacks. The fighting includes a **natural 20**, an attack using hidden arm blades and a final **78 radiant damage**. The skull is destroyed. The table identifies the [[The Wanderer's Guide to the Multiverse/Bestiary/Demilich|demilich]] as an iteration of [[Xerac]] and discusses the existence of multiple copies. The defeat of this iteration does not establish Xerac's final destruction. The later explanation of its survival is recorded below as player-only knowledge.
+As the skull moves away, the party attacks. The fighting includes a **natural 20**, an attack using hidden arm blades and a final **78 radiant damage**. The skull is destroyed. The table identifies the [[The Wanderer's Guide to the Multiverse/Bestiary/Demilich|demilich]] as an iteration of [[Xerac]] and discusses the existence of multiple copies. The defeat of this iteration does not establish Xerac’s final destruction. The later explanation of its survival is recorded below as player-only knowledge.
 
 [[Damien Castellanos|Damien]] uses Reap on the fallen demilich and acquires **Avoidance**: when subjected to an effect that allows a saving throw for half damage, he instead takes **no damage on a successful save and half damage on a failed save**. A remark about gaining a phylactery is not established as an actual item award. [[Jonks]] expresses frustration that he was prevented from raising the lich. His two hands remain attached to the same arm.
 

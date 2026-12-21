@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 32
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: The Curator explains the objective of freeing the core. During a rest, several party members pray and receive guidance; the next room is a ruined elven city where Diane confronts a buried memory. At golden doors, Mirage repairs part of the Curator’s corruption, causing him to reboot.
 tags: []

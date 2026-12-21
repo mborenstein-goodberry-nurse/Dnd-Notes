@@ -14,14 +14,14 @@ people:
 - '[[Frail Grim]]'
 - '[[Chalar-Nali]]'
 - '[[Tessa]]'
-organizations:
-- '[[Shadar-Kai]]'
+organizations: []
 places:
 - '[[Shadowfell (Astodan)]]'
 - '[[Castle Ravenbrook]]'
 - '[[Ember''s Rest]]'
 firstSeen: '[[The Gay Clicker]]'
 lastSeen: '[[Rest in Embers]]'
+aliases: []
 tags: []
 ---
 # [[Wynn's Curse and Exile]]
@@ -33,6 +33,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
@@ -41,13 +43,14 @@ tags: []
 
 
 
-- **[[The Gay Clicker]]:** Wynn says the disguised Fox branded him to sever divine light; Raven Queen banished him, for unknown reasons. Fox’s coins hurt the brand. His sister was the last family member he saw.
+- **[[Lore Galore]] (Session 52 — earlier account):** Wynn attributes his banishment to the Fox. This earlier general attribution supplies context; the detailed curse and exile disclosure is S57. His more specific later account identifies the Raven Queen as the one who exiled him; the Fox’s possible indirect role remains unknown.
+- **[[The Gay Clicker]] (Session 57):** Wynn says the disguised Fox branded him to sever divine light; Raven Queen banished him, for unknown reasons. Fox’s coins hurt the brand. His sister was the last family member he saw.
 
 
 - **[[We Go Under Mourn]] (Session 63):** Wynn says the Raven Queen never explained his exile, but he believes the Fox was involved. His parents were unaware of his banishment at the time; their present fate is unknown. His former village has persistent amber twilight. Thornwick senses necrotic energy around the brand.
 - **[[Castlevania]] (Session 65):** Frail confirms that Wynn is cursed and expresses surprise at his survival. She dates the Fox's takeover to shortly after his banishment, approximately one year earlier, and suggests he may have had a purpose on the Material Plane. The exact exile date remains approximate (Wynn earlier describes it as years ago). Purpose, curse mechanism, family whereabouts and any causal connection remain unknown. Waffles' similar aura is comparison evidence only; see [[Waffles' Affliction]].
 
-- **[[Rest in Embers]] (Session 67):** Wynn returns to [[Ember's Rest]], finds [[Tessa]] alive and injured, and learns that his parents are presumed dead (no remains recovered). He is absent from the family portrait. [[Chalar-Nali]], who oversaw the exile, urges him to recognize the pain behind it rather than punishment and declines to explain the reason. The family whereabouts question has advanced; exile, intended purpose and curse mechanism remain unresolved.
+- **[[Rest in Embers]] (Session 67):** Wynn returns to his Shadar-Kai community at [[Ember's Rest]], finds [[Tessa]] alive and injured, and learns that his parents are presumed dead (no remains recovered). He is absent from the family portrait. [[Chalar-Nali]], who oversaw the exile, urges him to recognize the pain behind it rather than punishment and declines to explain the reason. The family whereabouts question has advanced; exile, intended purpose and curse mechanism remain unresolved.
 
 ## Discoveries
 

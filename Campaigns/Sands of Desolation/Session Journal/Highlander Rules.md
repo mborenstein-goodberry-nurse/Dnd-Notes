@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 40
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "The party attends the ball, sees a curious portrait, and Kona rescues Kris and Kaleb, and Thornwick is captured during the ensuing conflict."
 tags: []

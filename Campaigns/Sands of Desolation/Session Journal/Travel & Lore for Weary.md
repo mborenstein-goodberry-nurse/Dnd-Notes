@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 19
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "The party secures passage from the Foo Fighter grand chieftain, buys unusual magical goods, and travels to a secluded shaman. Weary reunites with Warrick, who speaks about the spires, their missing family, and the cursed sword, while the others receive guidance for reaching the Luciferian Caldera."
 tags: []

@@ -5,26 +5,29 @@ date: 04-23-2026
 world: Astodan
 status: Dead
 attitude: Hostile
-summary: Bastard who forced us into slavery
-alignment: Unaligned
+summary: Slaveholding duke and merchant who betrayed the company and forced them into the Blood Games; killed by Session 4.
+alignment: Unknown
 aliases:
-  - Duke
+- Duke
 tags: []
 campaigns:
-  - Sands of Desolation
-statusAsOf: "[[Happy Hunger Games!]]"
-location: "[[Hallowed Bastion]]"
-home: "[[Ingrail's Estate]]"
-origin:
+- Sands of Desolation
+statusAsOf: '[[Happy Hunger Games!]]'
+location: '[[Worlds/Astodan/Places/Ingrail''s Estate|Ingrail''s Estate]]'
+home: '[[Ingrail''s Estate]]'
+origin: null
 affiliations: []
 relations:
-  - person: "[[Joey]]"
-    type: "Subordinate overseer"
-    certainty: Confirmed
-  - person: "[[Pleasure|Rose]]"
-    type: "Defers to; exact relationship unknown"
-    certainty: Confirmed
-portrait:
+- person: '[[Worlds/Astodan/People/Joey|Joey]]'
+  type: Former subordinate overseer
+  certainty: Confirmed S2.5–3
+- person: '[[Worlds/Astodan/People/Pleasure|Pleasure]]'
+  type: Superior to whom Ingrail visibly deferred
+  certainty: Observed S3; title and exact arrangement unknown
+- person: '[[Worlds/Astodan/People/Xerac|Xerac]]'
+  type: Lich who reported Ingrail supplied him with corpses
+  certainty: Xerac’s testimony S4
+portrait: null
 ---
 # Duke Ingrail
 
@@ -59,6 +62,8 @@ portrait:
 > **Aliases:** `INPUT[inlineList:aliases]`
 
 ## Description
+
+A tea-and-coffee merchant and duke in the [[Grand Exchange]], Ingrail operated a slaveholding estate where enchanted collars and suppressing restraints were used to control captives. His hospitality was a deception: the adventurers were poisoned, imprisoned and forced into labor and the Blood Games. The rose-masked woman exercised authority over him, but their exact political arrangement is unknown. His death is confirmed in the Session 4 aftermath, with the precise circumstances unverified.
 
 
 ## Relationships & Affiliations
@@ -294,8 +299,8 @@ if (mysteries.length) {
 
 - **Session 2:** Approached the party as a tea-and-coffee merchant in the [[Grand Exchange]], offered dinner and lodging, and presented his enchanted-collar-wearing servants as happy. He later used poison and suppressing restraints in an attempted enslavement; the next session confirms his success.
 - **Session 2.5:** The party was imprisoned beneath his estate, where guards spoke of a coming arena fight.
-- **Session 3 / confirmed by the start of Session 4:** Presided over forced labor and the Blood Games; appeared deferential and afraid before the powerful rose-masked woman. **Ingrail was killed**, as confirmed by the player during the Batch 2 worldbuilding review. The available recordings do not establish the precise moment or method of his death. His last documented personal appearance remains in Session 3.
-- **Retrospective attribution (uncertain):** The player recalls **[[Arthur Morgan|Arthur]]** killing Ingrail, possibly while disguised as **Billy**. The killer/disguise detail is not independently corroborated and does **not** confirm the identity of Billy.
+- **Session 3 / confirmed by the start of Session 4:** Presided over forced labor and the Blood Games; appeared deferential and afraid before the powerful rose-masked woman. **Ingrail was killed**, as confirmed by the player during the Batch 2 worldbuilding review; Mason’s Pass 7 clarification identifies the killer as the shared body in the Billy disguise. The available recordings do not establish the precise moment or method of his death. His last documented personal appearance remains in Session 3.
+- **Session 4 — aftermath:** Xerac describes Ingrail as a source of corpses. The report establishes Xerac’s claim, not the details of the arrangement.
 
 
 
@@ -304,3 +309,12 @@ if (mysteries.length) {
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Emily’s October 1, 2024 hint, in response to discussion of whether Ingrail took orders from Elrash, says the relevant man was a friend of Elrash, not under him, and asks where Elrash originally came from. The original image and antecedent are missing; do not establish the exact relationship, overwrite the party’s historical impressions or create an employer hierarchy.
+
+> [!warning]- Restricted character knowledge / retrospective evidence
+> Arthur privately disclosed the shared body’s guard disguise Billy to Thornwick, corroborated by Mason’s recollection. Mason now confirms the killer was Billy; Damien is suspected to have controlled the body at the time but is not confirmed. Billy was a disguise, not a separate person. See [[Shared Body]] and [[Who Is Billy]]; do not backdate party-wide knowledge.
+
+> [!note]- Legacy alignment (OOC)
+> Prior recorded alignment: **Unaligned**. Independent confirmation was not located in the in-scope evidence review; current alignment metadata is Unknown. The prior value is retained here for provenance, not established canon.

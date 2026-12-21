@@ -5,12 +5,11 @@ date: 04-30-2026
 world: Astodan
 status: Alive
 attitude: Mixed
-alignment: Chaotic Good
 aliases:
 - Lunatir
 - Lunatari
 tags: []
-summary: 'Goddess of magic and illusions; chooses Weary as champion and privately grants him an opal pendant.'
+summary: Goddess of magic, illusions, knowledge and trickery; Weary’s established patron.
 campaigns:
 - Sands of Desolation
 statusAsOf: '[[Part of the Ship, Part of the Crew]]'
@@ -19,9 +18,9 @@ home: null
 origin: null
 affiliations: []
 relations:
-- person: '[[Weary]]'
-  type: Appeared privately following his wild-magic surge
-  certainty: Confirmed
+- person: '[[Campaigns/Sands of Desolation/The Party/Weary|Weary]]'
+  type: Devotee and recipient of patron influence
+  certainty: S58 public disclosure
 portrait: null
 ---
 # Lunitari
@@ -58,12 +57,7 @@ portrait: null
 
 ## Description
 
-
-
-**Lunitari** (spelled **L-U-N-I-T-A-R-I aloud by the DM** in Session 6) identified herself as a goddess associated with magic, illusions, knowledge, and trickery. She first appeared to [[Weary]] through a personalized vision, presenting herself as an older Diane before revealing a tall woman in red robes with gold-orange trim. Weary disliked her using Diane's face. A neutral wild-magic surge gave Weary the **influence of a neutral patron**, not proof of a long-standing worship relationship.
-
-> [!note]- Private knowledge (Weary)
-> Calls Weary her champion, tasked with bringing order to chaos and allowing chaos to burn itself into something greater. Her exact divine mechanics remain unverified.
+**Lunitari** (spelled L-U-N-I-T-A-R-I aloud by the DM in S6) identified herself as a goddess associated with magic, illusions, knowledge and trickery. She responded to Weary’s Wild Magic surge and their connection was discussed openly in Session 58. Her relationship with Weary includes assistance and reprimands; her exact divine nature and mechanics remain unverified.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -296,16 +290,11 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
+- **Session 6:** First contact following Weary’s neutral Wild Magic surge; private encounter, recorded below. Canonical spelling Lunitari is established in B10; Lunatir and Lunatari are retained aliases.
 
+- **[[All the Homies love Garth the Guild Guard]] (S58):** Weary and Diane openly explain their respective patron/deity connections, including Weary’s initial Wild Magic encounter. This does not imply disclosure of every private conversation.
 
-- **Session 6:** Contacted Weary after his Private Sanctum wild-magic surge during a protected camp. Explained her playful illusion, then departed. The experience was private and Weary did not tell the whole party.
-- **Name provenance:** The DM spelled the name **Lunitari** in recording segment B10 (Session 6). The canonical filename is now `Lunitari.md`; the former spelling `Lunatir` and variant `Lunatari` are retained as aliases.
-
-- **[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]] (Session 32):** Reprimanded Weary for neglecting devotion, granted a second chance, instructed him to cultivate magic and demonstrate his best spell at their next meeting.
-
-- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Warns Weary of a crossroads and potential dragon attack, suggesting Joseph Caldwell’s presence may alter the outcome. No guarantee or exact instruction beyond this is established.
-
-- **[[Part of the Ship, Part of the Crew]]** — Privately reprimands Weary after his collapse, requests greater devotion and use of Wild Magic, and grants [[Lunitari's Opal Pendant]]. No specific mission is assigned.
+- Further private interactions and associated developments are preserved below.
 
 ## Additional Details
 
@@ -315,3 +304,18 @@ if (mysteries.length) {
 
 > [!note]- OOC later progression evidence
 > See [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 10|Batch 12 supplemental evidence]] for player-confirmed later multiclass/patron information. Exact timing remains unverified; the historical checkpoint is unchanged.
+
+> [!warning]- Private knowledge — Weary; encounters and instructions
+> **S6:** A vision of an apparently older Diane and future domestic life ends when Weary objects to the illusion. Lunitari reveals herself as a tall woman in red robes with gold-orange trim; his apparent purple skin in the illusion is not a real transformation. The DM’s neutral patron surge classification does not establish nine-point alignment or prior worship.
+> 
+> **[[A Rest Before Battle]] (S32):** Reprimands lack of devotion; grants a second chance, asks him to cultivate magic and show her his best spell the next time they meet.
+> 
+> **[[We Forget Consent]] (S43):** Warns of a crossroads expected in two days, suggests summoning Joseph Caldwell to tip the scales, and warns of a dragon attack on Diane and the party. Weary invites Joseph in S44; Joseph attends and survives S47. The purpose and effect of his presence remain unresolved.
+> 
+> **S69:** Weary interprets events as a dream possibly related to Lunitari after his amnesia; this is not proof of her involvement.
+> 
+> **[[Part of the Ship, Part of the Crew]] (S86):** Questions his loyalty, says he is her champion to bring order to chaos and allow chaos to burn itself into something greater. His conduct threatens her influence and ability to help. She requests greater devotion, maintaining long-rest Religion checks, more use of Wild Magic surges, making her proud, and ceasing to die. She warns that she may need another servant or a rite to bring order, but no replacement or specific additional mission is established. Gives [[Lunitari's Opal Pendant]], warning that another claiming it could receive his powers. The detailed mechanics remain in that item note.
+> 
+> **S88–90:** Later demonstrations of the pendant culminate in S90, when Weary discharges the stored negative surge as raw energy to empower Counterspell, leaving the pendant empty. The alternative redirection to a counterspelled target is proposed, not demonstrated. No new divine encounter is established by the ensuing Religion check or Dexterity surge.
+> 
+> Champion here does not establish a Chosen role of one of the Five. Mixed reflects aid, reprimands and threatened replacement. The prior Chaotic Good metadata was unsupported; exact alignment is unconfirmed.

@@ -61,11 +61,13 @@ summary: "Walled elemental city within the Bauble; siege repelled, damage uncert
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
-The only city within [[The Bauble]], a large walled settlement backed against ancient mountains near the [[Tree of Life]]. Elementals and primordials inhabit the surrounding landscape. [[Narci]] receives and guides the party here, and a chamber serves as a meeting or war room. A Necrotic Spire affects a mountainside. The combined celestial and demonic siege was repelled in [[Thornwick Fingered Gideon... TO DEATH!!!|Session 56]], but the extent of the damage and restoration remains unknown.
+The only city within [[The Bauble]], a large walled settlement backed against ancient mountains near the [[Tree of Life]]. Elementals and primordials inhabit the surrounding landscape. [[Narci]] receives and guides the party here, and a chamber serves as a meeting or war room. A Necrotic Spire affects a mountainside. The combined celestial and demonic [[Siege of Gaia's Cradle|siege]] was repelled in [[Thornwick Fingered Gideon... TO DEATH!!!|Session 56]], but the extent of the damage and restoration remains unknown.
 
 ## Notable Locations
 ```dataviewjs
@@ -685,4 +687,4 @@ if (results.length) {
 
 ## Additional Details
 
-Sources: A12 01:13–01:20, 01:51–01:53, 02:04–02:10. Reclassify from Camp/Outpost to City based on Narci’s explicit description. The DM does not establish the city as a kingdom. The siege outcome is outside this checkpoint.
+Sources: A12 01:13–01:20, 01:51–01:53, 02:04–02:10. Reclassify from Camp/Outpost to City based on Narci’s explicit description. The DM does not establish the city as a kingdom. The siege was repelled in Session 56; the full extent of damage and subsequent repairs remains unknown.

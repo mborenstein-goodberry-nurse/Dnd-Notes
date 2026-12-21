@@ -61,11 +61,13 @@ image: null
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
-A settlement at a four-way crossroads in the northern [[Griffin Empire]], with merchants including [[Zonk]], a Loxodon jeweler. One of the relocating entrances to [[Zorth's Emporium]] was encountered here.
+A settlement at a four-way crossroads in the northern [[Griffin Empire]], with merchants including [[Zonk]], a Loxodon jeweler. One of the relocating entrances to [[Zorth's Emporium]] was encountered here. In Session 68 the crossroads was unusually empty under red banners and the armed presence of the Red Church; the party’s encounter with its forces does not establish every resident’s allegiance.
 
 ## Notable Locations
 ```dataviewjs

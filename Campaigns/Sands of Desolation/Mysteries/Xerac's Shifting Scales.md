@@ -16,6 +16,7 @@ places:
 - '[[Hallowed Bastion]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]]'
 lastSeen: '[[Part of the Ship, Part of the Crew]]'
+aliases: []
 tags: []
 ---
 # [[Xerac's Shifting Scales]]
@@ -27,6 +28,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
@@ -39,7 +42,7 @@ tags: []
 > [!note]- OOC — Player theory
 > Mason suspects that the statue's scales detect missing books. The removal of library materials and the apparent activation of the shelving's abjuration are possible evidence for this interpretation, but the detection mechanism, whether it responds to books or other materials, and the relationship to the blood and other shrine features remain unconfirmed.
 
-- **[[Part of the Ship, Part of the Crew]] (Session 86):** Hisirdoux observes that removing a book alters the balance; holding it above the cauldron causes the scales to waver, and returning it prompts apparent reassessment. Magical energies of the books appear tied to the statue. Anyone and Everyone describe the blood as nourishment. The exact trigger, threshold, consequences and blood’s role are unknown.
+- **[[Part of the Ship, Part of the Crew]] (Session 86):** Hisirdoux’s check of 23 establishes that removing a book alters the balance; holding it above the cauldron causes the scales to waver, and returning it prompts apparent reassessment. Magical energies of the books appear tied to the statue, whereas the cauldron itself shows no magic. Anyone and Everyone describe the blood as nourishment. This supports the missing-book hypothesis but does not establish precisely what the scales measure. The exact trigger, threshold, consequences and blood’s role are unknown.
 
 ## Discoveries
 

@@ -46,7 +46,7 @@ party: Material Plane
 > > > > [!todo|green no-title no-icon]
 > > > > ### People & Encounters
 > > > > - [[Queen Isabel]], [[Isabelle]]
-> > > > - [[Fredrick]] <span class="new-tag">new</span>, [[Freddy Jr.]] <span class="new-tag">new</span>, [[Henry]] <span class="new-tag">new</span>
+> > > > - [[Fredrick]] <span class="new-tag">new</span>, [[Worlds/Astodan/People/Freddy Jr|Freddy Jr.]] <span class="new-tag">new</span>, [[Henry]] <span class="new-tag">new</span>
 > > > > - Gate guards, [[Leshy]]
 > > >
 > > > > [!todo|purple no-title no-icon]
@@ -99,7 +99,7 @@ Wasabi seeks a low-end tavern, locating a basement establishment on the outskirt
 
 [[Diane]], [[Weary]] and [[Phoebe]] join Wasabi. The strong drink Wolf's Fever leaves Wasabi drunk and sluggish, imposing **−2 to initiative** despite the effect not being poison. Phoebe discusses her resistance and monk abilities. Diane considers asking the [[Omnomicon]] why the knights remain transformed, but no answer is recorded.
 
-Wasabi approaches the knights and communicates with them in Abyssal through his monk ability. They ask for help removing the fused armor or escaping the city, fearing for their lives and initially distrusting Diane. Phoebe offers sympathy, showing the barnacles growing from her skin. Fredrick gives Wasabi a drink that removes the intoxication. The two knights reveal themselves as Fredrick's sons, [[Freddy Jr.]] <span class="new-tag">new</span> (FJ) and [[Henry]] <span class="new-tag">new</span>. They entrust themselves to the adventurers, who agree to help them leave.
+Wasabi approaches the knights and communicates with them in Abyssal through his monk ability. They ask for help removing the fused armor or escaping the city, fearing for their lives and initially distrusting Diane. Phoebe offers sympathy, showing the barnacles growing from her skin. Fredrick gives Wasabi a drink that removes the intoxication. The two knights reveal themselves as Fredrick's sons, [[Worlds/Astodan/People/Freddy Jr|Freddy Jr.]] <span class="new-tag">new</span> (FJ) and [[Henry]] <span class="new-tag">new</span>. They entrust themselves to the adventurers, who agree to help them leave.
 
 ### Escape from Griffin Home
 
@@ -121,7 +121,7 @@ The following day the group reaches [[Sparrow]] in the late afternoon. Diane and
 
 At the farmers' market, Wasabi finds the local apothecary, Jerry. Recreational drugs are reportedly illegal within the empire, although medicinal preparations are sold. Wasabi purchases **12 arcane smokes** (two packets of six) and receives an arcane tonic for **175 gp** total, with financial help from the group. He immediately uses one; a surge creates a moving [[Fog Cloud]] centered on him. He later disperses the fog by exhaling, ending that high, and additional use causes exhaustion.
 
-Diane visits Arthur's General Store <span class="new-tag">new</span> and speaks with Tom. He identifies Arthur as the boy formerly living with the Grey Roots (spelling provisional), an older couple whose ranch can be reached by turning at the large oak. Diane intends to visit but does not reach the ranch this session.
+Diane visits [[Arthur's General Store]] <span class="new-tag">new</span> and speaks with Tom. He identifies Arthur as the boy formerly living with the Grey Roots (spelling provisional), an older couple whose ranch can be reached by turning at the large oak. Diane intends to visit but does not reach the ranch this session.
 
 Preparing for the Necropolis, Diane buys a cheese wheel, shovel, sledgehammer, two flasks of Holy Water and **30 iron spikes for 3 gp**. Tom offers an [[Arcane Portable Ram|arcane portable ram]] for **10 gp**, intended to help break doors secured by [[Arcane Lock]]. He arranges installation of the spikes and refers the party to Barry, the smith. Diane barters a velvet cloak and her silver dagger previously used against Joseph Caldwell for studded leather armor for both riding horses, avoiding the quoted **135 gp per horse** charge. Weary retrieves **100 gp** from a [[Robe of Useful Items]] patch. The cart and horses are outfitted. Final ration shopping remains outstanding despite discussion of existing supplies.
 

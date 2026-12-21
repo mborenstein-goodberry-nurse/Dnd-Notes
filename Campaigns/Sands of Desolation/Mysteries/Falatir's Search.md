@@ -16,6 +16,7 @@ organizations: []
 places: []
 firstSeen: '[[It Begins...|Session 1]]'
 lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
+aliases: []
 tags: []
 ---
 # [[Falatir's Search]]
@@ -27,6 +28,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## The Question
 
@@ -188,6 +191,10 @@ if (!hasAssociations) {
 ```
 
 ## Related Notes
+
+- [[What Became of Falatir]] — his fate and bargain remain unresolved.
+- [[Restore Isabelle's Soul]] — three of four fragments recovered; Active, on hold following Isabelle's departure in Session 79.
+- [[Falatir's Concealed Coin]] — independent unresolved identity/purpose of the coin.
 
 - [[It Begins...|Session 1]] — Falatir's search and the shadowy figure.
 - [[Falatir]] — companion associated with this question.

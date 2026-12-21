@@ -4,7 +4,7 @@ date: 12-10-2026
 campaign: Sands of Desolation
 world: Astodan
 status: 'Partially Answered'
-summary: 'The expected bulk of the harvested undead army is absent from Hallowed Bastion even at the defeat of a false lich. Real Xerac’s whereabouts, deployment, timing, strategy and relationship to convergence remain unresolved. The prior reported hierarchy involving Skeletor remains a lead.'
+summary: 'The expected bulk of the harvested undead army remains absent after the false lich’s defeat. Xerac and the Wastes are aligned; Grayson’s reported hierarchy is a lead. Real Xerac’s whereabouts, deployment, timing, strategy and relation to convergence remain unresolved.'
 people:
 - '[[Diane]]'
 - '[[Weary]]'
@@ -22,6 +22,7 @@ places:
 - '[[The Wastes]]'
 firstSeen: '[[Omnomicon Question Session]]'
 lastSeen: '[[Lich, Please]]'
+aliases: []
 tags: []
 ---
 # [[The Emptying Necropolis]]
@@ -33,6 +34,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
@@ -47,7 +50,8 @@ tags: []
 
 - **Established campaign knowledge (player clarification, December 13, 2026):** [[Xerac]] and [[The Wastes]] are aligned. The exact session in which this alignment was established is not yet identified in this review; it is not a new Session 79 discovery.
 
-- **Working interpretation (player inference):** The timing of the Necropolis emptying and undead offensive may be intended to help conquer the Material Plane while the planes merge. The known alignment, ongoing [[The Necrotic Spires|planar convergence]] and undead offensive support this possibility. The precise strategy, causal relationship, command structure and reason for the timing are not independently confirmed. The knowledge question remains **Partially Answered**; the operational response remains [[Defeat the Necropolis]] and [[Oppose the Undead in the Material Plane]].
+> [!note]- Working interpretation (player inference)
+> The timing of the Necropolis emptying and undead offensive may be intended to help conquer the Material Plane while the planes merge. The known alignment, ongoing [[The Necrotic Spires|planar convergence]] and undead offensive support this possibility. The precise strategy, causal relationship, command structure and reason for the timing are not independently confirmed. The knowledge question remains **Partially Answered**; the operational response remains [[Defeat the Necropolis]] and [[Oppose the Undead in the Material Plane]].
 
 - **[[Campaigns/Sands of Desolation/Session Journal/All's Well That Ends Well|All's Well That Ends Well]] (Session 80):** A skeletal envoy names Xerac as its master, professes devotion to Skeletor and offers conditional passage through the undead-held lands. The exchange provides a lead about overlapping allegiances, not proof of the full command hierarchy or the strategic purpose of the emptying.
 - **[[Campaigns/Sands of Desolation/Session Journal/Penny in the Air...|Penny in the Air...]]–[[Campaigns/Sands of Desolation/Session Journal/The Penny Drops|The Penny Drops]] (Sessions 81–82):** Phoebe scouts the sunken Necropolis; the party witnesses violent winds and a funnel of sand above it. They reunite on an overlooking dune. The storm's origin and any connection with the undead outbreak or planar convergence remain unknown. The expedition itself is tracked in [[Defeat the Necropolis]].
@@ -61,13 +65,13 @@ tags: []
 - **[[Krack a Lackin]] (Session 89):** The forge and regenerative infrastructure remain functional; Everyone reports the master is in the dungeon. Phoebe’s deity escapes the aquatic enclosure, flooding the area.
 - **[[Experimental Gloryholes]] (Session 90):** The party finds stored corrupted faith, an active security chamber and numbered experiments. Anyone says the experiments are intended to alter life. These demonstrate ongoing infrastructure and local activity, not the destination or strategic reason for the earlier emptying.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** The party defeats the false lich and immediate opposition, but does not encounter the expected bulk of the harvested undead army. Grayson recognizes the false lich as a magical likeness; the real Xerac is unaccounted for; the purpose and deployment of the army remain unresolved.
+
 > [!warning]- December 15, 2026 — DM discussion (player knowledge)
 > Wiley explicitly draws attention to the contrast between Hallowed Bastion’s widely known accumulation of the kingdom’s dead and the relatively few undead encountered during the expedition. Corpses of victors, losers and beasts have been harvested over the kingdom’s history, yet the expected army is conspicuously absent; he also asks why Xerac has not personally confronted the party and why the wider offensive has not overrun more borders. These questions emphasize the existing mystery, not its solution. Limited local enemies and the prior reports of undead spilling into the Gilded Lands remain established. Everyone’s claim in S89 that the master is in the dungeon is not disproved. No destination, strategic operation, strength, location or reason for non-intervention is confirmed. The clarified discrepancy should guide investigation through play, not be treated as a new session discovery. Alternatives developed during the review are tracked independently in [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Missing Army Theory|The Missing Army Theory]]. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-15 - Production Supplemental Update|December 15 Production supplemental update]].
 
 > [!warning]- December 16, 2026 — expanded player hypotheses (OOC)
 > Mason and Emily discuss possible undead concentrations toward the City of Rust and Astofen, existing regional fighting, and other destinations. A private divine ritual at Astofen provides a possible strategic motive for interference, not proof of any deployment or enemy knowledge of that ritual. The new alternatives and supporting context are recorded in [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Missing Army Theory|The Missing Army Theory]]. The Necropolis’s actual emptying, Xerac’s relative absence, command structure and relation to convergence remain unresolved. Status remains Partially Answered; no change to quest progress or character-accessible evidence. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].
-
-- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** The party defeats the false lich and immediate opposition, but does not encounter the expected bulk of the harvested undead army. Grayson deduces the real Xerac is elsewhere; the purpose and deployment of the army remain unresolved.
 
 ## Discoveries
 
@@ -207,10 +211,13 @@ if (!hasAssociations) {
 
 ## Related Notes
 
+- [[Defeat the Necropolis]] and [[Oppose the Undead in the Material Plane]] — operational objectives, distinct from this question.
+- [[Xerac's Iterations]] — reported allegiances do not establish the full hierarchy or purpose of the emptying.
+
 - [[Omnomicon]]
 
 - [[The Necropolis Death Gems]]
 - [[The Watchers and the Four Tombs]]
 - [[The Necropolis Experiments]]
 
-- [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Missing Army Theory|The Missing Army Theory]]
+- [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Missing Army Theory|The Missing Army Theory]] — speculative alternatives, not an established deployment.

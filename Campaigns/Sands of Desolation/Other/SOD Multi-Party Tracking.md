@@ -15,7 +15,7 @@ world: Astodan
 - Session journals keep a single `**Party:** Material Plane (Level 16)`-style line below the summary (or Joint/Shadowfell as appropriate). The session's Party card lists participation, not total membership. Historical level is written in the journal; do not compute it from present character levels. Journal index and campaign journal overview show Party.
 - Assigned quests display Party in their infobox. The campaign overview shows Party in the existing quest tables. Quest Board keeps the existing campaign-wide main quest priority logic. Active lists shared/unassigned quests, then separate Shadowfell and Material Plane tables; main quest appears only above them, with an assignment reminder if needed. Completed quests stay together. Party assignment does not preclude the other group helping.
 - Both groups start at level 16 in Session 57. Advancement after the split is maintained separately in the progression ledger and character metadata. No inference of attendance from assignment or level.
-- New notes receive this property manually for now. No change to shared templates, QuickAdd, plugins, other campaigns or generic Archivist's Handbook. Revisit after live use and revise this local standard as decisions change.
+- Stage 6 and Stage 9 Pass 2 approved conditional empty `party: null` initialization for new SOD quests, PCs and normal session journals. The field is optional, and assignment remains manual and evidence-based; historical session level stays in the journal body. Other campaigns and setup journals omit this field. No retroactive assignments or plugin configuration changes.
 
 ## References
 

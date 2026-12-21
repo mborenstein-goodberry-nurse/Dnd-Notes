@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 36
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "Noisy Owlbear dies after touching the joined hemispheres in the cart, and Diane is unable to revive him. Seeking answers about Isabelle and the spirit walk, the party visits a library, where a Wild Magic surge starts a fire and Ozzy kills a guard. Thrax meets the company as it leaves and takes it to the Mechanical Wonders guild hall."
 tags: []

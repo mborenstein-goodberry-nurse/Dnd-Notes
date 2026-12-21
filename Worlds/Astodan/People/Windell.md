@@ -55,6 +55,8 @@ tags: []
 
 A blue Dragonborn woman encountered with a shimmering, partially invisible silver Dragonborn at [[Worlds/Astodan/Places/Yomen's Rest|Yomen's Rest]]. The silver companion records positions of the [[Worlds/Astodan/Places/Templars of Fate|Templars of Fate]]; the two are reportedly being paid 20 platinum and came from the Grand Bridge. The silver Dragonborn is wanted; Windell’s own legal status and employer are unknown.
 
+The exchange concerns information about Templar positions: the companion, not necessarily Windell herself, is directly observed recording them. Although the pair’s paid work may amount to intelligence-gathering, no employment, rank, commission or membership in the Heralds of Draconia is established.
+
 ## Relationships & Affiliations
 ```dataviewjs
 const current = dv.current();
@@ -291,4 +293,3 @@ if (mysteries.length) {
 ## Additional Details
 
 *No organization, rank or formal spy affiliation is established. The tavern is the last named place where Windell is observed.*
-

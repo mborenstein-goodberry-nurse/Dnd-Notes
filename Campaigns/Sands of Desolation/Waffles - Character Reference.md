@@ -25,7 +25,7 @@ world: Astodan
 
 ## ✧ Character at a Glance
 
-**Character:** [[Waffles]] · **Class / Subclass:** [[Paladin]] ([[Oath of the Crown]]) / [[Warlock]] ([[Hexblade Warlock]]) · **Starting level:** **16** · **Current level:** **17** (Paladin 13 / Warlock 4, player-confirmed) · **Race:** [[Yuan Ti]] (Type 1 Malison) · **Background:** City Watch · **Alignment:** Lawful Neutral
+**Character:** [[Waffles]] · **Class / Subclass:** [[Paladin]] ([[Oath of the Crown]]) / [[Warlock]] ([[Hexblade Warlock]]) · **Starting level:** **16** · **Current level:** **17** (Paladin 13 / Warlock 4, player-confirmed) · **Race:** [[Yuan Ti]] (Type 1 Malison) · **Background:** City Watch · **Alignment:** Lawful Neutral (December 13 sheet; attributed snapshot, profile metadata remains unverified)
 
 > [!tip] Roleplay compass
 > **First instinct:** Face problems head-on; protect those fighting beside you.
@@ -34,7 +34,7 @@ world: Astodan
 >
 > **Internal tension:** Loyalty to companions and personal honor conflict with the obligations and influence of the Fox. A past mistake in battle weighs on him.
 
-**Your character sheet remains the source of truth** for changing numbers like HP, AC, spell slots, resources, and abilities prepared or used. This note is a cheat sheet, not a duplicate sheet. The mechanical snapshot below comes from the supplied level-17 sheet, not an assumption that every feature was available in Session 57.
+**Your character sheet remains the source of truth** for changing numbers like HP, AC, spell slots, resources, and abilities prepared or used. This note is a cheat sheet, not a duplicate sheet. The mechanical snapshot below comes from the existing approved December 13 level-17 sheet transcription, not an assumption that every feature was available in Session 57.
 
 *[[#✧ Quick Access|↑ Back to Quick Access]]*
 
@@ -45,10 +45,10 @@ world: Astodan
 | Feature | When to use it | At-the-table reminder |
 | :--- | :--- | :--- |
 | Divine Sense | Action | Detect celestials, fiends, undead and consecrated/desecrated places or objects within **60 ft.**, subject to the feature's cover limits. **1 + CHA modifier** uses per long rest. |
-| Lay on Hands | Action; touch | Heal from a pool of **5 × paladin level**; spend **5 HP** of the pool per disease or poison cured. Replenishes on a long rest; no effect on undead or constructs. |
+| Lay on Hands | Action; touch | Heal from a pool of **65 HP** (5 × paladin level); spend **5 HP** of the pool per disease or poison cured. Replenishes on a long rest; no effect on undead or constructs. |
 | Divine Smite | On a melee weapon hit | Spend a spell slot: **2d8** radiant for 1st level, +1d8 per slot level above 1st (max **5d8**); +1d8 against fiends or undead (max **6d8**). |
 | Divine Health | Passive | Immune to disease. |
-| Extra Attack | Attack action | Two attacks normally; **three with the pact weapon** under the confirmed [[Thirsting Blade - Waffles|custom Thirsting Blade ruling]]. |
+| Extra Attack | Attack action | Two attacks normally; **three with the pact weapon** under the confirmed [[Campaigns/Sands of Desolation/Other/Thirsting Blade - Waffles\|custom Thirsting Blade ruling]]. |
 | Aura of Protection | Passive while conscious | You and friendly creatures within **10 ft.** add your CHA modifier to saving throws (sheet: **+4**). |
 | Aura of Courage | Passive while conscious | You and friendly creatures within **10 ft.** cannot be frightened while you are conscious. Standard Paladin 10 feature, player-confirmed; omitted accidentally from the supplied sheet. |
 | Divine Allegiance | Reaction | When a creature within **5 ft.** takes damage, take that damage instead. The transferred damage cannot be reduced or prevented. |
@@ -109,7 +109,7 @@ The sheet retains the original Crown tenets: **Law, Loyalty, Courage, Responsibi
 | :--- | :--- |
 | [[Spirit Guardians]] | Action; concentration up to 10 minutes; **15-ft.** radius, **3d8** radiant or necrotic at base level, WIS save for half; affected creatures' speed halved. Crown oath spell. |
 | [[Eldritch Blast]] | Action; **120 ft.**; four separate beams at character level 17, **1d10 force** each on hit. |
-| [[Shield]] | Reaction when hit or targeted by Magic Missile; **+5 AC** until start of next turn; blocks Magic Missile. |
+| [[The Wanderer's Guide to the Multiverse/Spells/Shield\|Shield]] | Reaction when hit or targeted by Magic Missile; **+5 AC** until start of next turn; blocks Magic Missile. |
 | [[Misty Step]] | Bonus action; teleport up to **30 ft.** to a visible unoccupied space. |
 | [[Arms of Hadar]] | Action; **10-ft.** radius, STR save; necrotic damage and loss of reactions on failure until the next turn. |
 | [[Aura of Vitality]] | Action to cast; concentration up to 1 minute; bonus action healing **2d6** to a creature within 30 ft. |
@@ -136,8 +136,8 @@ Selected from the supplied spell-page screenshot; preparation may change. Crown 
 
 | Item / Power | Quick reminder |
 | :--- | :--- |
-| [[Shadow Sword]] | **5-ft. melee** or **30/60-ft. ranged bolt**, DEX attack; **7d6 + 5 necrotic** per sheet. Ranged bolt is not a melee hit for Divine Smite. Likely current pact weapon; formerly the rapier (player recollection, not definitive). |
-| [[Shadow Dagger]] | Returning weapon; item note records **4d4 + DEX piercing + 3d12 necrotic**, saving throw disadvantage until end of wielder's next turn, **20/60-ft.** range. Player confirms the reconstructed item note is correct; the sheet damage entry is erroneous. |
+| [[Campaigns/Sands of Desolation/Other/Shadow Sword\|Shadow Sword]] | **5-ft. melee** or **30/60-ft. ranged bolt**, DEX attack; **7d6 + 5 necrotic** per sheet. Ranged bolt is not a melee hit for Divine Smite. Likely current pact weapon; formerly the rapier (player recollection, not definitive). |
+| [[Campaigns/Sands of Desolation/Other/Shadow Dagger\|Shadow Dagger]] | Returning weapon; item note records **4d4 + DEX piercing + 3d12 necrotic**, saving throw disadvantage until end of wielder's next turn, **20/60-ft.** range. Player confirms the reconstructed item note is correct; the sheet damage entry is erroneous. |
 | [[Cloak of Displacement]] | Attacks against you have disadvantage until you take damage; restores at start of your next turn. Suppressed if incapacitated, restrained or unable to move. |
 | [[Winged Boots]] | Flying speed equals walking speed; **4 hours** total, minimum 1 minute per use; recover 2 hours per 12 hours unused. |
 | Shield (equipment) | Defensive equipment; distinct from the Shield spell. |
@@ -175,7 +175,7 @@ Selected from the supplied spell-page screenshot; preparation may change. Crown 
 ---
 
 > [!note]- Reference sources & pending verification
-> Player-supplied Waffles Character Sheet (PDF, pp. 1–6 for stats, features and equipment; pp. 7–12 and separate spell screenshot for spells), December 13, 2026. Character lore: [[Waffles]], [[Waffles' Affliction]], and the Batch 19–20 supplemental clarifications. Weapon details: [[Shadow Sword]] and [[Shadow Dagger]].
+> Existing approved reference records the player-supplied Waffles Character Sheet (PDF, pp. 1–6 for stats, features and equipment; pp. 7–12 and separate spell screenshot for spells), December 13, 2026. Raw PDF not available for this pass; current Production reference is byte-identical to Migration. Character lore: [[Waffles]], [[Waffles' Affliction]], and the Batch 19–20 supplemental clarifications. Weapon details: [[Campaigns/Sands of Desolation/Other/Shadow Sword|Shadow Sword]] and [[Campaigns/Sands of Desolation/Other/Shadow Dagger|Shadow Dagger]].
 >
 > Player clarifications: Paladin 13 / Warlock 4; two invocations; custom Thirsting Blade ruling (three attacks per Attack action with pact weapon); reconstructed Shadow Dagger mechanics authoritative; Snake Bite uses DEX for hit and damage; unexplained Strength saving throw proficiency to be removed by player; Shadow Sword likely replaced rapier as pact weapon; no greater steed yet; Type 1 Malison is a homebrew playable variant but does not warrant its own note; no additional Fox mechanics known beyond Warlock features and established lore. Saving throw proficiencies: Constitution (Resilient), Wisdom and Charisma; Strength is not proficient. Aura of Courage is confirmed by the player; its absence from the sheet was accidental. The sheet is a current snapshot, not a historical progression update.
 

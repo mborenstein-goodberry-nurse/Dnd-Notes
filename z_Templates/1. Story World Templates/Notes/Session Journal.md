@@ -1,47 +1,57 @@
 ---
 <%*
-// Use the campaign's name to select its matching Calendarium calendar.
+// Capture the matching calendar's current in-game date once, when available.
+// An unavailable calendar must not abort Templater or fabricate an event date.
 const campaignCalendar = tp.user.getThisCampaign(tp);
-let calendarAPI = null;
+let sessionCalDate = null;
+let sessionCalDateDisplay = "Not set";
 try {
-    calendarAPI = window.Calendarium?.getAPI?.(campaignCalendar) ?? null;
+    const calendarAPI = window.Calendarium?.getAPI?.(campaignCalendar);
+    const date = calendarAPI?.getCurrentDate?.();
+    if (date && [date.year, date.month, date.day].every(Number.isInteger) && date.month >= 0 && date.day >= 1) {
+        const display = calendarAPI.toDisplayDate(date);
+        if (typeof display === "string" && display.trim()) {
+            sessionCalDate = date;
+            sessionCalDateDisplay = display;
+        }
+    }
 } catch (error) {
-    // Calendarium throws when a named calendar does not exist.
-    console.warn(`No Calendarium calendar for "${campaignCalendar}":`, error);
+    console.warn(`Calendarium date unavailable for "${campaignCalendar}":`, error);
 }
 
-if (!calendarAPI) {
-    throw new Error(`No Calendarium calendar named "${campaignCalendar}" was found. Open Settings > Calendarium, create a calendar with that exact name, set its current date, then create a new Session Journal.`);
+if (!sessionCalDate) {
+    const message = `No valid current in-game date for "${campaignCalendar}". Session will be created with in-game date Not set. Configure its matching calendar if you use one.`;
+    console.warn(message);
+    // A notice is helpful, but notification failure must never abort generation.
+    try {
+        if (typeof tp.obsidian?.Notice === "function") new tp.obsidian.Notice(message, 10000);
+    } catch (error) {
+        console.warn("Unable to display calendar notice:", error);
+    }
 }
 
-// Capture the in-game date ONCE when this session note is created.
-const sessionCalDate = calendarAPI.getCurrentDate();
-if (!sessionCalDate || ![sessionCalDate.year, sessionCalDate.month, sessionCalDate.day].every(Number.isFinite)) {
-    throw new Error(`Calendarium returned no valid current date for "${campaignCalendar}".`);
-}
-
-const sessionCalDateDisplay = calendarAPI.toDisplayDate(sessionCalDate);
+const calendarDateYaml = sessionCalDate
+    ? `fc-date:\n  year: ${sessionCalDate.year}\n  month: ${sessionCalDate.month + 1}\n  day: ${sessionCalDate.day}\n`
+    : "";
+const sessionNumber = tp.user.getThisGameNum(tp);
+const partyYaml = campaignCalendar === "Sands of Desolation" ? "party: null\n" : "";
 -%>
 type: Session Journal
 date: <% tp.date.now("MM-DD-YYYY") %>
-campaign: <% tp.user.getThisCampaign(tp) %>
-world: <% tp.user.getThisWorld(tp) %>
-sessionNum: <% tp.user.getThisGameNum(tp) %>
-fc-calendar: <% campaignCalendar %>
-fc-date:
-  year: <% sessionCalDate.year %>
-  month: <% sessionCalDate.month + 1 %>
-  day: <% sessionCalDate.day %>
-gameDate: <% JSON.stringify(sessionCalDateDisplay) %>
+campaign: <% JSON.stringify(tp.user.getThisCampaign(tp)) %>
+world: <% JSON.stringify(tp.user.getThisWorld(tp)) %>
+sessionNum: <% sessionNumber %>
+fc-calendar: <% JSON.stringify(campaignCalendar) %>
+<% calendarDateYaml %>gameDate: <% JSON.stringify(sessionCalDateDisplay) %>
 fc-category: Sessions
-summary:
+<% partyYaml %>summary:
 <%* tR += await tp.user.getCampaignBanner(tp, 380) -%>
 tags:
 ---
 <div class="session-hero">
   <img class="session-hero-frame" src="z_Assets/System/Medieval-Banner.png" alt="">
 </div> 
-<% await tp.file.rename(`Session `+tp.user.getThisGameNum(tp)) %>
+<% await tp.file.rename(`Session `+sessionNumber) %>
 
 ## ✧ Session Notes
 > [!fas-infobox|full-width no-title session-dashboard] Session Overview
@@ -80,7 +90,7 @@ tags:
 > > -
 >
 <%*
-const previousSessionLink = tp.user.getLastGameTitleAlias(tp);
+const previousSessionLink = tp.user.getLastGameTitleAlias(tp, sessionNumber);
 if (previousSessionLink && previousSessionLink !== "No games found") {
     tR += `> > [!footer]\n> > **Previous Session:** [[${previousSessionLink}]]\n`;
 }

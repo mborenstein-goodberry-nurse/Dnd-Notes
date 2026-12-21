@@ -61,12 +61,14 @@ summary: Twisted Shadowfell counterpart of the ancient City of Brass; the Fox’
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
 
-A distant city identified by [[Narci]] as the [[City of Rust|City of Brass]]’s Shadowfell counterpart and the Fox’s refuge. It is not the same location as the [[Material Plane]] ruin. [[Thornwick]] senses a presence he associates with his son in a keep there; the identity and condition are unverified.
+A distant city identified by [[Narci]] as the [[City of Rust|City of Brass]]’s Shadowfell counterpart and the Fox’s refuge. It is not the same location as the [[Material Plane]] ruin. [[Thornwick]] senses a presence he associates with his son in a keep there; the identity and condition are unverified. Three Necrotic Spires surround rather than stand within the city; two have been destroyed by Session 78. A secret approach is promised but entry into the city has not been confirmed.
 
 ## Notable Locations
 ```dataviewjs
@@ -672,11 +674,19 @@ if (results.length) {
 
 - **[[We Go Under Mourn]] (Session 63):** [[Narci]] identifies the refuge as the expedition’s objective.
 
+- **[[The Shadows Loom]] (Session 64):** The party observes the distorted city from a distance. Thornwick senses a familiar presence he associates with his son, apparently chained in a keep; this is not confirmation of the identity or condition of the captive.
+
 - **[[Castlevania]] (Session 65):** The party seeks a safer approach from [[Frail Grim]]; A28 supplies the route. They have not yet entered the city.
 
 - **[[Waffles cries after a rock]] (Session 66):** Frail’s recommended sewer route passes through the undercity to the upper city; alternative gatehouse or wall approaches discussed, none attempted.
 
 - **[[Rest in Embers]] (Session 67):** [[Chalar-Nali|Char]] describes three spires surrounding but not inside the city and gives the party a map. Journey toward the city estimated at four days.
+
+- **[[Skull and Bones]] (Session 76):** The party camps near the city and questions a floating skull about the remaining spires. It reiterates the objective of destroying at least two spires to receive a secret route and travels toward the northern spire.
+
+- **[[A Change of Feathers]] (Session 77):** [[Frell]] and [[Slick]] agree to assist in the attack on the spire, after which the party can learn of a secret entrance to the city.
+
+- **[[Quicky Licky Thornwicky]] (Session 78):** The northern spire is destroyed; two of three spires have been destroyed, satisfying the objective of [[Destroy the Spires]]. Two Light Bombs remain. No entry to or liberation of the city, or confirmed effect on planar convergence, is established.
 
 ## Additional Details
 

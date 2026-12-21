@@ -49,7 +49,7 @@ As an artificer, you gain the following class features.
 **Weapons:** [[Simple Weapon|Simple Weapons]] 
 **Tools:** [[Thieves' Tools]], [[Tinker's Tools|tinker’s tools]], one type of [[Artisan's Tools|artisan’s tools]] of your choice  
 **Saving Throws:** [[Constitution]], [[Intelligence]]  
-**Skills:** Choose two from [[Arcana]], [[History]], [[Investigation]], [[Medicine]], [[Nature]], [[Perception]], [[Sleight of Hand]]
+**Skills:** Choose two from [[Arcana]], [[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]], [[Investigation]], [[Medicine]], [[Nature]], [[Perception]], [[Sleight of Hand]]
 
 ##### Equipment
 

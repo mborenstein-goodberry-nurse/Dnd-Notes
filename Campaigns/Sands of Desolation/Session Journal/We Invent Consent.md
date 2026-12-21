@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 42
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "Kris reports years taken from him, Thornwick’s capture is reported, and the party seeks allies in Goldsmare, where Isabelle is recognized as queen and the reunification of Sirvana becomes the next quest."
 tags: []

@@ -13,8 +13,8 @@ home: null
 origin: null
 affiliations:
 - organization: '[[Vindicators]]'
-  status: Active
-  certainty: Confirmed
+  status: Unknown
+  certainty: Confirmed Session 68 membership; post-Biara standing unknown
   role: Vindicator
 relations: []
 aliases: []
@@ -56,7 +56,7 @@ tags: []
 
 ## Description
 
-A [[Vindicators|Vindicator]] encountered at [[Crownsburrow]]. He inspects the cart, questions the adventurers and attempts to take [[Weary]] before a grand bishop. [[Jimminey]]’s Suggestion persuades him to let them proceed; he identifies himself and promises passage to the Red Queen. His genuine attitude after the spell is unknown. Guards at the capital recognize his report.
+A [[Vindicators|Vindicator]] encountered at [[Crownsburrow]]. He inspects the cart, questions the adventurers and attempts to take [[Weary]] before a grand bishop. [[Jimminey]]’s Suggestion persuades him to let them proceed; he identifies himself and promises passage to the Red Queen. His genuine attitude after the spell is unknown. Guards at the capital recognize his report. No later fate, transformation in the castle or post-Biara allegiance is established.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -289,7 +289,7 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Hit the Ground Running]] (Session 68):** A [[Vindicators|Vindicator]] encountered at [[Crownsburrow]]. He inspects the cart, questions the adventurers and attempts to take [[Weary]] before a grand bishop. [[Jimminey]]’s Suggestion persuades him to let them proceed; he identifies himself and promises passage to the Red Queen. His genuine attitude after the spell is unknown. Guards at the capital recognize his report.
+- **[[Campaigns/Sands of Desolation/Session Journal/Hit the Ground Running|Session 68]]:** Inspects the cart and attempts to take Weary before a grand bishop over remarks about war. Jimminey casts Suggestion (DC 16 Wisdom save; Vandur rolls a natural 1). He apologizes, identifies himself, promises the travelers passage to the Red Queen and dismisses the other guards. Capital guards recognize his report. Magical coercion is not evidence of a change in loyalty.
 
 ## Additional Details
 

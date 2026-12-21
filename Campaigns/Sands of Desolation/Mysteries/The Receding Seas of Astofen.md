@@ -12,8 +12,9 @@ people:
 organizations: []
 places:
 - '[[Astofen]]'
-firstSeen: '[[Omnomicon Question Session]]'
-lastSeen: '[[What Goes Up, Must Come Down]]'
+firstSeen: "[[Campaigns/Sands of Desolation/Session Journal/All the Homies love Garth the Guild Guard|All the Homies love Garth the Guild Guard]]"
+lastSeen: "[[Campaigns/Sands of Desolation/Session Journal/Omnomicon Question Session|Omnomicon Question Session]]"
+aliases: []
 tags: []
 ---
 # [[The Receding Seas of Astofen]]
@@ -25,15 +26,19 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
 
 ## What We Know
 
-- **[[Omnomicon Question Session]] (Session 68.5):** In response to Diane’s question about kingdoms in need, the Omnomicon reports that the sea appears to be receding around Astofen. No cause, extent, independent observation or adopted intervention is established.
-
-- **[[What Goes Up, Must Come Down]] (Session 70):** Queen Isabel reports deep turmoil in Astofen, without identifying a cause or confirming the receding seas. [[Save Astofen]] tracks the agreed intervention. The original question remains Unresolved.
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** The Material Plane party learns that the Wastes have expanded and receding waters have begun exposing a land bridge between the Wastes and Astofen. This is reported information, not their firsthand survey of the coast.
+- **[[Diamonds are a Girl's Best Friend]] (Session 59 — context):** Alathrax leaves to pursue his mission in Astofen, planning to swim toward the whirlpool near the Dwarven Forge. No established link between his mission and the receding seas.
+- **[[Omnomicon Question Session]] (Session 68.5):** In response to Diane’s question about kingdoms in need, the Omnomicon reiterates that the sea appears to be receding around Astofen. No cause, extent or independent observation is established.
+- **[[What Goes Up, Must Come Down]] (Session 70 — context):** Queen Isabel reports deep turmoil in Astofen, without identifying a cause or confirming the receding seas. [[Save Astofen]] tracks the agreed intervention.
+- The latest meaningful discovery about the waters is S68.5; S70 is relevant quest context, not a further discovery about the phenomenon. The cause and any connection to the spreading Wastes or planar convergence remain unresolved.
 
 > [!warning]- December 16, 2026 — restricted player clarification (OOC)
 > Emily reveals a private objective for Phoebe and Alathrax’s journey to [[Worlds/Astodan/Places/Astofen|Astofen]]: to release their divine patron properly. The possibility that enemy forces intend to prevent this is considered in [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Missing Army Theory|The Missing Army Theory]]. Neither the ritual nor a military deployment has been established as the cause of the retreating sea or the reported turmoil. In-character mystery remains Unresolved. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].

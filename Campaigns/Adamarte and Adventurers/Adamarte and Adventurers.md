@@ -95,7 +95,7 @@ where file.name != "Quest Board"
 sort questNum DESCENDING 
 sort priority ASCENDING
 ```
-## [[Campaigns/Adamarte and Adventurers/Session Journal/Session Journal|Journals]] 
+## Journals 
 ```dataview
 TABLE date as "Date", sessionNum as "Session", summary as "Summary" 
 from "Campaigns/Adamarte and Adventurers/Session Journal"
@@ -108,7 +108,7 @@ LIMIT 10
 ## People
 
 ### The Party 
-**Me**: [[New Folder/Da Party/Adrian Marmalade|Adrian Marmalade]] 
+**Me**: [[Campaigns/Adamarte and Adventurers/Da Party/Adrian Marmalade|Adrian Marmalade]] 
 **Others**:
 ```dataview
 TABLE attitude as "Attitude", summary as "Summary" 

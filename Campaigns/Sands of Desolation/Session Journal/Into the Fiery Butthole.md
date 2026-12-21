@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 20
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "The party enters the mountain tunnel toward the Luciferian Caldera with newcomer Linus Lightfoot, survives a fiendish ambush, and reaches a volcanic chamber where Havoc's missing sword draws several companions into a dangerous confrontation."
 tags: []
@@ -58,7 +54,7 @@ gameDate: Unknown (historical date not verified)
 > > > [!todo|red no-title no-icon]
 > > > ### Conditions
 > > > - Diane and others: drawn to sword
-> > > - Grayson: grappled; Potion Mix #5 (duration unknown) — the contemporaneous notes say he used it, but Wiley later remembered it had **not** yet been used; this conflict remains unresolved
+> > > - Grayson: grappled; Potion Mix #5 (duration unknown) — the contemporaneous notes say he used it, but Wiley later remembered it had **not** yet been used; the contemporaneous account is preferred; exact mechanics remain unverified
 >
 > > [!tip|session-scenes]- Detailed scene overview (expand)
 > > **A new traveling companion—and a fraudulent deck**
@@ -149,3 +145,6 @@ As Grayson climbed the heap of bodies, **hands from within the mound seized him*
 > Linus's arrival is an in-session party introduction. He lacks a Party Member note in the supplied snapshot; creation and metadata are deferred to the Batch 7 worldbuilding pass. The note labels his broad character concept as stated at the table but does not treat OOC jokes and speculative backstory as confirmed events.
 
 <!-- Phase 3 / Batch 7 / Session 20 — player-reviewed clarification pass: planar overlap confirmed retrospectively; sword unchanged; Potion Mix #5 duration unknown. Worldbuilding deferred until after Session 21. -->
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Stage 2 source reconciliation: favor Zach’s contemporaneous account that Grayson consumed Potion Mix #5. Retain Wiley's later tentative recollection it had not yet been used as conflicting testimony; exact effects, duration and modifiers remain unknown.

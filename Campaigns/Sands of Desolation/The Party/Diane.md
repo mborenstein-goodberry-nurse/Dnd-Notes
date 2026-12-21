@@ -32,14 +32,36 @@ relations:
 - person: '[[Joseph Caldwell]]'
   type: Biological father
   certainty: Confirmed
+- person: '[[Worlds/Astodan/People/Apollo|Apollo]]'
+  type: Deity worshipped
+  certainty: S0 background; S58 disclosure
+- person: '[[Worlds/Astodan/People/Ernon Quest|Ernon Quest]]'
+  type: Father-in-law
+  certainty: Confirmed family relationship via marriage; personal meeting only where recorded
+- person: '[[Worlds/Astodan/People/Divari Quest|Divari Quest]]'
+  type: Mother-in-law
+  certainty: Confirmed family relationship via marriage; personal meeting only where recorded
+- person: '[[Worlds/Astodan/People/Warrick|Warrick]]'
+  type: Brother-in-law
+  certainty: Confirmed family relationship via marriage; personal meeting only where recorded
+- person: '[[Worlds/Astodan/People/Wonder|Wonder]]'
+  type: Sister-in-law
+  certainty: Confirmed family relationship via marriage; personal meeting only where recorded
+- person: '[[Worlds/Astodan/People/Dawn|Dawn]]'
+  type: Horse companion; primary caretaker
+  certainty: Confirmed; left safely at Western Border Gate S81
+- person: '[[Worlds/Astodan/People/Dusk|Dusk]]'
+  type: Shared caravan horse companion
+  certainty: Confirmed; left safely at Western Border Gate S81
 aliases:
 - Diane Aceso Quest
 - Diane Quest
-summary: Devotee of Apollo and Life Domain cleric with two Circle of Stars druid levels; Weary's wife and traveling
-  companion.
+summary: Life cleric of Apollo and Stars druid, raised by Gavin; wife of Weary, biological daughter of Auriel Tabbris and
+  Joseph Caldwell.
 image: '[[z_Assets/Sands of Desolation/Diane Quest.png]]'
 tags: []
 party: Material Plane
+attitude: Helpful
 ---
 # Diane
 
@@ -82,7 +104,7 @@ party: Material Plane
 
 ## Description
 
-**Level history (OOC):** Starting level 9 (Session 0–1); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Original character plan establishes level 9. Working level 14 at Batch 14 (exact award session unverified).
+**Level history (OOC):** Starting level 9 (Session 0–1); historical level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Original character plan establishes level 9. Working level 14 at Batch 14 (exact award session unverified).
 
 At the start of Sands of Desolation, Diane was a **level 9 character (Life cleric 7 / Stars druid 2)**, according to the original character plan.
 
@@ -103,7 +125,7 @@ Diane's original notes list **[[Helm|Meridian]]** as her hometown. They place Me
 
 Diane was adopted at a young age by [[Gavin Aceso]] and grew up relatively sheltered. She aspired to serve as a cleric, strengthened by her connection to the sun and Apollo.
 
-A dragon attacked her village, burning large parts of it and severely burning Diane. The attack left visible scars and profound trauma. The dragon's identity and the details of the attack are not established in this pre-campaign account.
+A dragon attacked her village, burning large parts of it and severely burning Diane. The attack left visible scars and profound trauma. The original account did not identify the dragon. Later memories suggest the red-and-black two-headed dragon; the precise identity and motives remain unresolved. Gavin Aceso is her adoptive father; Auriel Tabbris, a Solar of Apollo, and Joseph Caldwell are her biological parents. Their relationship beyond shared parentage is not established.
 
 Before the original Astodan-series campaign, Diane met [[Weary]] at a tavern. They began traveling together, bringing her into a wider world she had previously experienced only in limited ways.
 
@@ -368,19 +390,21 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 - **[[We Give a Celestial a Piss Kink]] (Session 4) — Tower approach:** Diane restrained [[Weary]] when he tried to join the antics at the concealed [[Radiant Idol]] pedestal. She interpreted a Celestial inscription suggesting the prisoner was bound until someone desired its worth.
 - **[[Battle for the Bulge]] (Session 5) — The eye:** In the middle tower, Diane alone saw a **moving golden eye** following the group along the ceiling. Other companions could not perceive it. She also felt an overwhelming, frightening presence toward the central tower; she eventually continued after a companion helped calm her. The eye disappeared near Gideon's chamber. Its relationship to [[Gideon]] remains an [[The Golden Eye of Icarus|open mystery]], not a confirmed identification.
 - **[[A Second Session has Hit the Towers]] (Session 6) — Escape and the road:** [[Weary]] teleported Diane across a broken bridge, and later twinned *[[Polymorph]]* transformed them both into giant owls to rescue falling companions. Diane suggested heading toward the [[Dwarven Forge]] to seek [[Drax]] before attempting the [[Luciferian Caldera]]. She told the group about the earlier rose-masked woman's encounter, without confirming the woman's identity.
-- **Session 6 — Private vision:** During the cave watch, Diane experienced a terrifying vision of her childhood village burning, including her mother's death and her father's rescue of her. [[Weary]] comforted her afterward. Diane later prayed to Apollo and felt reassured. This is a revisiting of her past, **not evidence of another present-day attack**.
+> [!note]- Private memory — S6
+> - **Session 6 — Private vision:** During the cave watch, Diane experienced a terrifying vision of her childhood village burning, including her mother's death and her father's rescue of her. [[Weary]] comforted her afterward. Diane later prayed to Apollo and felt reassured. This is a revisiting of her past, **not evidence of another present-day attack**.
 
 > [!warning]- ✧ Reconstruction provenance (OOC)
 > The golden eye's controller is not identified in the recordings. Diane's traumatic memory is her individual experience; do not assume the party witnessed it or that the vision resolves ambiguities in the older pre-campaign biographies. Evidence: B07–B10 and the approved Sessions 4–6 journals.
 
-- **[[Amorphous Dreams]] (Session 11):** Dreamed of the rose-masked woman, later named **[[Pleasure]]** to Diane by [[Thrax]]. In a separate private conversation, Thrax helped Diane recover a childhood memory of a **red-and-black, two-headed dragon** destroying her home. [[Gavin Aceso]], her adoptive father, carried her from the danger. The dragon's identity and the original cause of her memory seal remain unverified. Neither this private encounter nor the identification of Pleasure automatically becomes party-wide knowledge.
+> [!note]- Private S11 dream and recovered memory
+> - **[[Amorphous Dreams]] (Session 11):** Dreamed of the rose-masked woman, later named **[[Pleasure]]** to Diane by [[Thrax]]. In a separate private conversation, Thrax helped Diane recover a childhood memory of a **red-and-black, two-headed dragon** destroying her home. [[Gavin Aceso]], her adoptive father, carried her from the danger. The dragon's identity and the original cause of her memory seal remain unverified. Neither this private encounter nor the identification of Pleasure automatically becomes party-wide knowledge.
 - **[[We Meet the Fox]] (Session 12):** During a later camp watch, Diane broke [[Weary]]'s enchantment using *[[Dispel Magic]]* and suffered her own frightening dragon-related vision. She expressed doubts about the memories recovered with [[Thrax]]. In a private conversation [[Arthur Morgan|Arthur]] revealed to Diane and Weary that he and [[Damien Castellanos|Damien]] were distinct consciousnesses sharing one body. Do not generalize this secret to the whole party.
 
 - **[[We find Thornwick's Son]] (Session 13):** Her second *[[Scrying]]* attempt revealed [[Thornwick]]'s son alive in an unidentified castle, in the company of an intelligent winged undead. The undead detected and destroyed the scrying sensor. After entering [[The Wastes|the Wastes]], Diane struggled to channel stronger divine magic but could still cast [[Goodberry]]. She recognized the augmented undead as similar to enemies encountered with [[Weary]] on the approach to [[Resurgence|the Resurgence]] in an earlier campaign (retrospective recollection).
 - **[[The Session of Surge]] (Session 15):** Helped keep [[Weary]] alive when a Wild Magic surge gave him gills and prevented him from breathing air. She cast [[Cure Wounds]] during the emergency in [[New Phyrexia]].
 
 - **[[A Deal Broken]] — First message in New Phyrexia:** As Diane and the party left [[Graves Hellborne|Graves]]’s meeting room, [[Pleasure]] approached to meet him and **Pleasure personally slipped a physical note into Diane’s pocket** (player-confirmed clarification). It referred to her home, [[Sun Home]], and suggested a future encounter. Diane alone could read its contents; it appeared blank to [[Noisy Owlbear]]. Pleasure is the known **deliverer**, but whether she authored the note remains unconfirmed.
-- **[[A Deal Broken]] — Second message at the Foo Fighter boundary:** Diane received a **direct, Sending-like warning** not to trespass as the storm failed to cross into Foo Fighter territory. The warning was distinct from the physical note; its sender and actual spell remain unknown in-character.
+- **[[A Deal Broken]] — Second message at the Foo Fighter boundary:** Diane received a **direct mental warning** not to trespass as the storm failed to cross into Foo Fighter territory. The warning was distinct from the physical note; its sender and actual spell remain unknown in-character.
 - **[[Session of Nat 20s]]:** Traveled into Foo Fighter territory and encountered the aftermath of the Outskirts settlement massacre; the attacker’s identity was not established by the party.
 
 > [!warning]- ✧ Player-only lead about the boundary warning
@@ -470,7 +494,8 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 - **[[The Penny Drops]] (Session 82):** Recognizes Weary within the hostile dragon and refuses to attack him. Removes his blindness using Lesser Restoration; survives the descent.
 
 - **[[Daniel's Last Session]] (Session 83):** Finds existing Forbiddance, establishes Private Sanctum; Regenerate fails to save Wasabi as dark tendrils envelop him.
-- **[[Anyone and Everyone]] (Session 84):** Uses Aura of Vitality scroll and Goodberry to heal companions; observes Everyone glowing faint blue each time she heals. The table clarifies Blessed Healer and Guidance.
+> [!note]- Private observation — S84
+> - **[[Anyone and Everyone]] (Session 84):** Uses Aura of Vitality scroll and Goodberry to heal companions. Privately observes Everyone glowing faint blue when she heals and shares that observation with Grayson, not the entire party. The table clarifies Blessed Healer and Guidance; healing transfer is unverified.
 - **[[The Scales Tip]] (Session 85):** Recognizes holy souls departing for Elysium, investigates library and shrine, confirms boiling blood and notices the shifting scales.
 
 - **[[Mother's Wrath]]** — Warns the party after identifying an empty [[Elixir of Undeath]] bottle by Veldrin’s pie; the contamination remains suspected. Uses seventh-level Spirit Guardians and Starry Form (Dragon), but the priest repeatedly paralyzes her. Recovers before the final victory. Advances to **level 17** with the Material Plane party.
@@ -479,6 +504,13 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 - **[[Experimental Gloryholes]] (Session 90):** Attempts to heal and resurrect a creature mimicking Gavin; survives its attack. Sends Gavin a message expressing her love and asking how he is doing; no reply yet.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Casts fifth-level Aid before the fight (**25 HP** for each of three targets as adjudicated) and ninth-level Spirit Guardians while in Dragon Starry Form. Healing contributed substantially to the watchers’ **292 HP** pool. Assists Weary with the post-session crystal investigation and emphasizes the need to rescue Arthur, Damien and Soren.
+
+### Early encounters and family continuity
+- S3: [[Drax]] tends Diane’s wound and leaves a sigil; S7 enchantment encounter is not fully resolved until S12. The private S11 Thrax/Pleasure encounter and memory recovery remain limited to Diane’s knowledge. Drax/Thrax and combined Cerax are linked forms, not three interchangeable witnesses. The deliberate later Helm summit attack is separate from her childhood recollection.
+- S6, S32 and S38: traumatic vision, recovered fragments and recognition of Thrax's roar are distinct developments; S44 confirms Auriel as mother and S45 Gavin confirms sealing/restoring memories. The precise restoration spell, full pendant identity, final words and possible second adult in the flashback are not independently established. Joseph's absence from a recovered memory does not prove he was the other adult. S47 survival report does not establish his current whereabouts.
+- S62: the unsuccessful Divine Intervention request is not evidence Apollo refused; the subsequent intervention is attributed to Phoebe's deity. True Resurrection consumed the scroll, restored Weary and ended their soul pairing. S80 the contract to find Arthur is magical, non-fiendish on Diane's check; unknown penalties, Weary collateral.
+- S81: Dawn and Dusk were deliberately left at the Western Border Gate when the balloon was constructed to keep them safe (owner clarification); no confirmed retrieval. Diane has no companion named Moana and cannot cast Find Familiar.
+- S89–90: Damien's plea reports all three alive and in danger in the Pirate Kingdom; no exact prison location. The mimic of Gavin is not Gavin. Her message to the real Gavin has no recorded reply.
 
 ## Additional Details
 
@@ -489,18 +521,35 @@ See [[Campaigns/Sands of Desolation/Session Journal/Session 0|Session 0]] for th
 > **Diane and Weary**
 > ![[z_Assets/Sands of Desolation/Diane and Weary.jpg|360]]
 
+### Unique Abilities
+
+**Build (OOC):** Life Cleric 15 / Circle of Stars Druid 2, total level 17 (S88; owner-confirmed in Stage 3 Pass 8); original Cleric 7 / Druid 2, level 9. The [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-19 Diane - Character Sheet.pdf|December 19 character sheet]] identifies Variant Human and lists stable class features and feats. See [[Diane - Character Reference]] for detailed actions, feature limits and the dated sheet snapshot, including the owner-confirmed Constitution saving throw of **+9** (the archived sheet’s +2 display is incorrect).
+- Life healing rulings: [[Campaigns/Sands of Desolation/Other/Blessed Healer - Active Spell Healing|Blessed Healer - Active Spell Healing]]; [[Campaigns/Sands of Desolation/Other/Guidance - Two Uses|Guidance - Two Uses]]. Starry Form Dragon protects concentration but not all Constitution saving throws; also has Archer and Chalice forms.
+- S45 immunity to being frightened by dragons is established; do not generalize to all fear. Separate historical item spell uses and live resources from permanent build.
+
 ### Inventory
 
-- **Robe of Useful Items** (confirmed S59); ten additional patches remain attached: two rowboats, silver coffer, iron door, two bags of 100 gp, random spell scroll, window, pit, portable ram. Gem patch spent; three diamonds and one other gem remain.
-- [[Abjuration Revival Diamond]] and [[Molten Bronze Skin]] (breastplate tentative).
-- **One pint** of [[Beholder Piss]] and [[Zorth's Unidentified Blue Potion]].
+- [[Campaigns/Sands of Desolation/Other/Omnomicon|Omnomicon]] — shared access shown; specific current custody not established. Amulet of the Devout +2 and Sentinel Shield listed on the Dec 19 sheet (dated supplemental equipment; see personal reference).
+
+- [[Campaigns/Sands of Desolation/Other/Diane's Robe of Useful Items|Diane's Robe of Useful Items]] (confirmed S59); ten additional patches remain attached: two rowboats, silver coffer, iron door, two bags of 100 gp, random spell scroll, window, pit, portable ram. Gem patch spent; three diamonds and one other gem remain.
+- [[Campaigns/Sands of Desolation/Other/Abjuration Revival Diamond|Abjuration Revival Diamond]] and [[Campaigns/Sands of Desolation/Other/Molten Bronze Skin|Molten Bronze Skin]] (breastplate tentative).
+- [[Campaigns/Sands of Desolation/Other/Luminous War Pick|Luminous War Pick]] — historical identification S59; mechanics documented on the Dec 19 sheet.
+- **One pint** of [[Campaigns/Sands of Desolation/Other/Beholder Piss|Beholder Piss]] and [[Campaigns/Sands of Desolation/Other/Zorth's Unidentified Blue Potion|Zorth's Unidentified Blue Potion]].
 
 - Scroll of [[True Resurrection]] — consumed restoring [[Weary]] in Session 62; no longer available.
 
-**New custody (S70):** [[Broken-Heart Locket]] and [[Isabel’s Family Tree]]; neither item’s full significance is yet established.
+**New custody (S70):** [[Campaigns/Sands of Desolation/Other/Broken-Heart Locket|Broken-Heart Locket]] and [[Campaigns/Sands of Desolation/Other/Isabel’s Family Tree|Isabel’s Family Tree]]; neither item’s full significance is yet established.
 
-**Session 79 inventory update:** 30 iron spikes (**3 gp**), arcane portable ram (**10 gp**), two flasks of holy water, shovel, sledgehammer and cheese wheel; two sets of horse armor acquired by barter, velvet cloak and silver dagger surrendered. Cart spikes installed. Weary retrieves one **100 gp** patch from a Robe of Useful Items; ownership of the robe used in this scene is not independently established here, so no specific patch count is decremented. Horse companion progression approved; exact level pending.
+**Session 79 inventory update:** 30 iron spikes (**3 gp**), arcane portable ram (**10 gp**), two flasks of holy water, shovel, sledgehammer and cheese wheel; two sets of horse armor acquired by barter, velvet cloak and silver dagger surrendered. Cart spikes installed. Weary retrieves one **100 gp** patch from a Robe of Useful Items; ownership of the robe used in this scene is not independently established here, so no specific patch count is decremented. Owner confirms separate robes, each with its own inventory (Dec 19): [[Campaigns/Sands of Desolation/Other/Diane's Robe of Useful Items|Diane's Robe of Useful Items]] and [[Campaigns/Sands of Desolation/Other/Weary's Robe of Useful Items|Weary's Robe of Useful Items]]. Horse companion progression approved; exact level pending.
 
-**S84–85 inventory:** Aura of Vitality scroll consumed. Acquires scrolls of [[Inflict Wounds]], [[Harm]], and [[Gentle Repose]]; fourth unidentified scroll given to Grayson. See [[Blessed Healer - Active Spell Healing]] for the campaign ruling.
+**S84–85 inventory:** Aura of Vitality scroll consumed. Acquires scrolls of [[Inflict Wounds]], [[Harm]], and [[Gentle Repose]]; fourth unidentified scroll given to Grayson. See [[Campaigns/Sands of Desolation/Other/Blessed Healer - Active Spell Healing|Blessed Healer - Active Spell Healing]] for the campaign ruling.
 
 **S89 inventory:** Six healing potions from the Necropolis medical station; exact potency unspecified.
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Retrospective clarification: the warning at the Foo Fighter border was direct mental communication and **not** the spell Sending. It is distinct from Pleasure’s physical letter; sender and precise mechanism remain unknown.
+
+> [!warning]- Private supplemental evidence — Diane
+> Emily’s Discord response dated October 5, 2025 records Diane’s **Insight check of 20** regarding Rose’s remarks about sins and helping her friends. Diane believed Rose referred to losing her companions to slavery under Ingrail, but sensed an undertone that made her question whether Rose was digging into something deeper. This is Diane’s private impression, not proof Rose knew her earlier history. The source date is not necessarily the original encounter date.
+
+**S91 inventory:** The two undead-slaying arrows expended by Veldrin are no longer available. See [[Campaigns/Sands of Desolation/Other/Arrows of Undead Slaying|Arrows of Undead Slaying]] for uncertain earlier transfer/batch continuity. *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

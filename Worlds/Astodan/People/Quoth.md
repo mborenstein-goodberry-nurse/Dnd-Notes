@@ -13,9 +13,9 @@ home: null
 origin: null
 affiliations: []
 relations:
-- person: '[[Zayn Elrash]]'
-  type: Companion
-  certainty: Confirmed
+- person: '[[Worlds/Astodan/People/Zayn Elrash|Zayn Elrash]]'
+  type: Long-standing companion and former animal-companion caretaker
+  certainty: Prior campaign and retrospective owner confirmation
 aliases: []
 summary: Returning raven companion of Zayn Elrash; current form not confirmed.
 portrait: null
@@ -287,9 +287,15 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-Earlier undated encounter: Arthur and Thornwick found Quoth tending the badly injured Zayn. Exact session remains unverified.
+Earlier undated encounter: Arthur and Thornwick found Quoth tending the badly injured Zayn on life support in the Pirate King’s castle basement. Arthur used Lay on Hands to help Zayn. Exact session remains unverified.
 
 ## Additional Details
+
+### Mechanical continuity (OOC)
+
+> [!note]- Restricted historical companion evidence (OOC)
+> **Historical companion progression:** Zayn's raven from the prior campaign; previous animal-companion AC reached **32**, later **28**, per owner recollection. DM said Quoth no longer had that extreme AC at the earlier encounter. Current AC and statblock unknown; possible humanoid raven-like form remains qualified.
+> The private assignment recorded below does not establish success, location, a new class or any specific mechanical capability.
 
 > [!note]- Private character knowledge / OOC
 > In [[A Voice in the Void]], Arthur hears Zayn instruct Quoth to locate his parents. The note-taker believes Quoth now has a humanoid raven-like form; exact form and statistics unknown. Historical AC reached **32**, reduced to **28** in the prior campaign; Wiley said Quoth no longer had that extreme AC at the earlier encounter. Do not treat either value as current.

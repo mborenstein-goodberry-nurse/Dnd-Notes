@@ -13,11 +13,11 @@ home: null
 origin: null
 affiliations: []
 relations:
-- person: '[[Phoebe]]'
-  type: Companion
+- person: '[[Campaigns/Sands of Desolation/The Party/Phoebe|Phoebe]]'
+  type: Companion’s caretaker
   certainty: Confirmed
 aliases: []
-summary: Phoebe’s Treant companion; parasite removed, with necrotized core tissue and 26 maximum HP lost (recovery unverified).
+summary: Phoebe’s Treant companion; parasite removed, with necrotized core tissue and permanent loss of 26 maximum HP.
 portrait: null
 tags: []
 ---
@@ -55,9 +55,7 @@ tags: []
 
 ## Description
 
-A large tree creature accompanying [[Phoebe]], formerly a small shrub. Identified as a treant in the recording; uses the Animal Companions module (player-confirmed). Phoebe affectionately refers to Leshy as her son.
-
-Approximately 24–25 feet tall; uses the **Animal Companions module** (owner confirmed). In S88 an unidentified entity is moving within his chest and consuming him internally. He exhibits withered, undead-like characteristics; no definitive undead transformation established. In S89 the parasite is removed and killed; remaining necrosis and HP recovery are unverified.
+A **treant** companion of [[Phoebe]], formerly a small shrub, now approximately 24–25 feet tall. He uses the Animal Companions module (player-confirmed). Phoebe affectionately calls him her son; this is not evidence of a separate child. In S88 he exhibits withered, undead-like characteristics as a parasite consumes him internally. In S89 Phoebe removes and kills the parasite, leaving unresolved necrotized tissue and a permanent loss of **26 maximum HP**, confirmed by Emily. No definitive undead transformation or further cure is established.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -299,9 +297,9 @@ if (mysteries.length) {
 - **[[Dying for Pie]]** — Found chained in the larger coliseum, badly wounded; Phoebe begins freeing him.
 - **[[Mother's Wrath]]** — Freed after taking 50 damage; fights alongside Phoebe, temporarily stabilizes his wound with a Constitution save of 28, suffers exhaustion, and throws Phoebe to the priest’s platform. Internal threat remains unresolved.
 
-- **[[Krack a Lackin]] (Session 89):** Phoebe extracts and kills a bony termite-like undead parasite attempting to replace his core. **26 current and maximum HP** lost. Removed tissue was necrotized; reinsertion not possible. Residual necrosis removal and subsequent maximum HP restoration unverified.
+- **[[Krack a Lackin]] (Session 89):** Phoebe extracts and kills a bony termite-like undead parasite attempting to replace his core. **26 current and maximum HP** lost. Removed tissue was necrotized; reinsertion not possible. Residual necrosis removal remains unverified; later clarification confirms the maximum HP loss is permanent.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Unable to fit through a doorway in Hallowed Bastion; remains outside that passage. Exact position afterward and recovery of previously lost maximum HP not established.
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Unable to fit through a doorway in Hallowed Bastion; remains outside that passage. Exact position afterward and removal of residual necrosis not established; permanent loss of 26 maximum HP remains.
 
 ## Additional Details
 
@@ -311,9 +309,13 @@ if (mysteries.length) {
 | --- | --- |
 | Base creature | Treant |
 | System | Animal Companions module |
-| Attacks | Four |
+| Attacks | Four (documented; exact action/resource limits not established) |
 | Critical range | 19–20 |
-| Known feat | [[Skill Expert]] |
+| Known feat | [[Skill Expert]] (chosen skill/expertise not verified) |
 | Height | Approx. 24–25 feet |
+| Permanent injury (S89) | **−26 maximum HP** after parasite extraction; also lost 26 current HP at that event. Absolute HP and residual necrosis recovery unverified. |
 
-Full statblock, feature levels and exact module version are not established. No separate general Bestiary entry.
+Full statblock, feature levels and exact module version are not established. The S88 Constitution save of 28, exhaustion and wound stabilization are historical observations, not current scores or conditions. No definitive undead transformation or separate general Bestiary entry.
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Emily confirms the 26 maximum HP loss from the S89 parasite extraction is permanent. This is a later player clarification; removal of residual necrosis and the circumstances of Leshy's captivity remain unresolved. Do not infer his absolute current/maximum HP or a separate cure. Source: [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-14 Supplemental Text Clarifications - Owner Relay|December 14 owner-relayed clarifications]].

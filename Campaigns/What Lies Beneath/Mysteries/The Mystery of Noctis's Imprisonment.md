@@ -15,6 +15,7 @@ places:
   - "[[The Banished Lands]]"
 firstSeen: "[[The Things That Haunt Us]]"
 lastSeen: "[[Through the Eyes of Creation]]"
+aliases: []
 tags: []
 ---
 
@@ -27,6 +28,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## The Question
 

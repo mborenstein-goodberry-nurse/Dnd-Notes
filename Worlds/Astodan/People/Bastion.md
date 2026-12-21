@@ -20,10 +20,10 @@ relations:
   type: Ally; grants sight within the Bauble
   certainty: Confirmed (Session 52)
 - person: '[[Worlds/Astodan/People/Bane|Bane]]'
-  type: Fellow guardian of the great tree
-  certainty: Confirmed (Session 52)
+  type: Former apparent co-guardian; attacked Bastion with a necrotic spike
+  certainty: S52 guardian testimony; S57 attack observed
 aliases: []
-summary: "Ancient Arch Elemental associated with Vigor; guardian of the Tree of Life and ally of Narci."
+summary: Ancient Arch Elemental associated with Vigor; guardian of the Tree of Life and ally of Narci.
 portrait: null
 tags: []
 ---
@@ -61,7 +61,7 @@ tags: []
 
 ## Description
 
-Bastion is an **Arch Elemental** associated with [[Vigor]] in Astodan's divine hierarchy. The party meets him in [[Lore Galore|Session 52]] as an enormous, wood-like golem who communicates mentally to avoid deafening listeners. He guards the [[Tree of Life]] and grants [[Narci]] sight within [[The Bauble]]. He survived Bane's necrotic attack during the theft of the orb. His association with Vigor was corroborated by retrospective DM clarification.
+Bastion is an ancient **Arch Elemental** associated with [[Vigor]], guardian of the [[Tree of Life]] and ally of [[Narci]]. Session 52 describes a mountain-like stone elemental; the earlier description likens him to an enormous wood-like golem. His exact composition is not established. He communicates mentally to avoid deafening listeners, transports the company into [[The Bauble]], and grants Narci sight while there. He survived Bane’s necrotic spike at the tree in Session 57, with no spreading necrotic infection observed.
 
 ## Relationships & Affiliations
 ```dataviewjs

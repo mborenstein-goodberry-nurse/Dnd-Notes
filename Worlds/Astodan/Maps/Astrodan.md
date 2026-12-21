@@ -4,6 +4,8 @@ date: 04-30-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
+aliases:
+- Astodan World Map
 ---
 ```leaflet  
 markerFolder: Worlds/Astodan/Places

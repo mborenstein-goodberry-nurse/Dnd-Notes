@@ -5,7 +5,7 @@ date: 12-06-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Unknown
+status: Alive
 statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Touching Kona''s Wood|Touching Kona''s Wood]]'
 attitude: Unknown
 location: null
@@ -294,3 +294,5 @@ if (mysteries.length) {
 ## Additional Details
 
 *Source: [[Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood|Touching Kona's Wood]] and Batch 13 player review.*
+
+Alive is presumed for an established deity, not a direct encounter. Kona’s apparent communication with Guile in S43 does not establish a second patron or a conversion.

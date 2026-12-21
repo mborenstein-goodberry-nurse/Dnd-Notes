@@ -15,6 +15,7 @@ places:
 - '[[The Bauble]]'
 firstSeen: '[[Lore Galore]]'
 lastSeen: '[[The Gay Clicker]]'
+aliases: []
 tags: []
 ---
 # Gideon and the Sovereign's Alliance
@@ -26,6 +27,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
@@ -39,7 +42,7 @@ tags: []
 - **[[Let us Battle!]]:** The attackers demand the return of something they claim to have safeguarded for millennia; the journal identifies them as the guardians of the orb halves. Their demand does not explain their alliance.
 - **[[Thornwick Fingered Gideon... TO DEATH!!!]]:** Both guardians are defeated inside [[Gaia's Cradle]]; both are killed and surviving invaders flee. Their purpose was not yet established.
 
-- **[[The Gay Clicker]]:** Narci concludes the guardians were protecting the orb halves from the undead. This answers the central question of their alliance. Their means of return, the mechanics of the breach and the origin of the alliance remain historical loose ends, not reasons to keep the central mystery open.
+- **[[The Gay Clicker]]:** Narci concludes the guardians were protecting the orb halves from the undead. Their earlier demand to recover the artifact they claimed to have guarded, the observed cooperation and the ensuing undead theft support Narci’s explanation of their common purpose. This is a sufficiently supported in-world explanation to close the central mystery, not independent proof of every motive. Their means of return, original guardianship, the mechanics of the breach and the origin of the alliance remain open historical questions.
 
 > [!warning]- Contemporaneous corroboration — January 9, 2026 (OOC)
 > Emily described the opponents as “the good guys” in a Discord exchange during Session 56, before Narci’s Session 57 explanation. Mason identifies the likely referents as Gideon and the Sovereign. This supports the already established protective purpose but is not a separate in-world disclosure or moral-alignment determination. The central mystery remains resolved and the historical loose ends remain open. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/Emily's Hints 2026 Q1.txt|Emily’s Q1 2026 Discord hints]]; [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-15 - Production Supplemental Update|December 15 Production supplemental update]].

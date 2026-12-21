@@ -18,7 +18,8 @@ organizations: []
 places:
 - '[[Hallowed Bastion]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]]'
-lastSeen: '[[Lich, Please]]'
+lastSeen: '[[Experimental Gloryholes]]'
+aliases: []
 tags: []
 ---
 # [[The Necropolis Death Gems]]
@@ -30,13 +31,15 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
 
 ## What We Know
 
-- **[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]] (Session 85):** Arcana identifies embedded Death Gems and Danse Macabre circles. Grayson enters the first circle and is ordered to return to the arena; breaking the first gem ends the control and releases souls. The second gem releases further souls, which resist Grayson's consumption and burn him with radiant damage. Diane identifies their destination as Elysium. No fragments are known collected.
+- **[[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]] (Session 85):** Arcana identifies embedded Death Gems and Danse Macabre circles. An average Death Gem can store several spells of approximately 4th–6th level; exact capacity and retrieval mechanics remain unknown. Grayson enters the first circle and is ordered to return to the arena; breaking the first gem ends the control and releases souls. The second gem releases further souls, which resist Grayson's consumption and burn him with radiant damage. Diane identifies their destination as Elysium. No fragments are known collected.
 - The source of the holy souls, how they are bound, the full scope of the apparatus and its connection to other Necropolis crystals or global spires are unknown. The much larger inaccessible purple crystals seen in [[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]] are a possible comparison only, not confirmed to be the same devices.
 
 - **[[Mother's Wrath]] (Session 88):** The arena priest gathers the souls of 50 ethereal skeletons to revive a fallen beast. The effect is not treated as a spell. This is another observed use of souls within the Necropolis; no connection to the Death Gems, the spires or Phoebe’s own gems is established.
@@ -182,6 +185,8 @@ if (!hasAssociations) {
 ```
 
 ## Related Notes
+
+- [[Full Soul Gem]] and [[Free the Souls in Phoebe’s Gems]] — distinct items and an open rescue objective; the Necropolis crystals are only a possible lead. No Death Gem acquisition, crystal fragment collection or successful procedure is established through S90. The S91 elemental fragment is a distinct comparison; it is not confirmed as a Death Gem or as equivalent to Phoebe’s gems. See [[Necropolis Elemental Crystal Fragment]].
 
 - [[Death Gem]]
 - [[The Emptying Necropolis]]

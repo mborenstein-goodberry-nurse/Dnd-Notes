@@ -5,7 +5,7 @@ date: 11-18-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Unknown
+status: Alive
 statusAsOf: null
 attitude: Unknown
 location: null
@@ -303,3 +303,9 @@ No direct Withengar appearance has been reconstructed in Sands of Desolation Ses
 > **Arch-being origins (DM Wiley, 05:51-06:45):** The Five created arch-beings approximately 20-50 years after their own appearance, with each being the eldest of its entity type. Do not infer individual chronology beyond that general account.
 >
 > **Source:** [[Campaigns/Sands of Desolation/Other/Arch Demon Notes|Arch Demon Notes]]; [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Five Creators - Retrospective Working Notes|The Five Creators - Retrospective Working Notes]].
+
+> [!warning]- Private history — Session 22
+> In [[Away to the Caldera!]], Havoc tells Weary that Withengar escaped a prior predicament. This corroborates the earlier player recollection without identifying a release method. Session 52’s written journal lists the arch-being; the recording does not independently establish a direct appearance. Alive is presumed under the approved status standard, not a new sighting or allegiance.
+
+> [!warning]- Private Session 50 boundary
+> The unnamed patron’s remarks mention a name transcribed as Withengar; this does not establish a direct encounter or service to Intrix.

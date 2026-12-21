@@ -62,6 +62,8 @@ summary: Likely tavern in Helm reserved for the party ahead of Isabelle’s poli
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description

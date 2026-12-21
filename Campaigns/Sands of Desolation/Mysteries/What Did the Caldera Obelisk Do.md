@@ -7,13 +7,14 @@ status: Partially Answered
 summary: What was the obelisk’s function, why was Wonder’s soul confined there, and who built
   or operated it?
 people:
-  - "[[Worlds/Astodan/People/Luz|Luz]]"
+  - "[[Worlds/Astodan/People/Wonder|Wonder]]"
   - "[[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]]"
 organizations: []
 places:
   - "[[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]"
 firstSeen: "[[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]]"
 lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]]'
+aliases: []
 tags: []
 ---
 # [[Campaigns/Sands of Desolation/Mysteries/What Did the Caldera Obelisk Do|What Did the Caldera Obelisk Do]]
@@ -25,6 +26,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
@@ -33,7 +36,7 @@ tags: []
 
 - In [[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]], a large obelisk projected lightning and was destroyed during an investigation, releasing or revealing an unidentified figure of white light. Fiends in the area were alerted.
 - In [[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]], [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] interpreted the obelisk as a **reverse lightning rod**, drawing beings from abyssal / infernal realms toward the material world. This is his knowledge-check conclusion, not the complete explanation of the site.
-- The figure proved to be a manifested soul, but the **reason for her confinement is unknown**. This question overlaps with [[Campaigns/Sands of Desolation/Mysteries/Who Is Luz|Who Is Luz]] without proving an identity or origin.
+- The figure proved to be a manifested soul, but the **reason for her confinement is unknown**. At that checkpoint, her identity and origin were not established. See [[Campaigns/Sands of Desolation/Mysteries/Who Is Luz|Who Is Luz]] for the later identity discovery.
 
 
 
@@ -181,4 +184,4 @@ if (!hasAssociations) {
 - [[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]
 
 > [!warning]- Source boundary
-> The obelisk's function is inferred from the character's check, not direct proof of who constructed it or why it held Luz.
+> The obelisk's function is inferred from the character's check, not direct proof of who constructed it or why it held Wonder’s soul (then called Luz).

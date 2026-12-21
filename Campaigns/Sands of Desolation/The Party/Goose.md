@@ -4,14 +4,14 @@ date: 05-01-2026
 campaign: Sands of Desolation
 world: Astodan
 attitude: Friendly
-alignment: Unaligned
+alignment: null
 tags: []
 home: null
 affiliations: []
 relations: []
 subtype: PC
-summary: Raccoonfolk druid and potion seller introduced at Weary’s Keep.
-status: Active
+summary: Raccoonfolk druid and potion seller once associated with the Material Plane group; player has departed.
+status: Player Departed
 aliases:
 - Goose Wilder
 statusAsOf: '[[What Goes Up, Must Come Down]]'
@@ -23,7 +23,7 @@ level: null
 startingLevel: null
 location: '[[Isabel''s Castle]]'
 image: null
-party: Material Plane
+party: null
 ---
 # Goose
 
@@ -68,7 +68,7 @@ party: Material Plane
 
 
 
-Small raccoonfolk individual found in a trash can. Druid (original Session 70 journal); subclass and exact ancestry designation remain unconfirmed.
+Small raccoonfolk individual found in a trash can. Raccoonfolk confirmed by the owner; Druid established by Session 70 journal. Subclass and level unknown.
 
 ## Background & History
 
@@ -325,4 +325,13 @@ if (mysteries.length) {
 
 ### Unique Abilities
 
+**Historical build (OOC):** Raccoonfolk Druid; individual level and subclass unknown. S70 used Charm Monster on a Black Guard and threw a potion at transformed Jimminey whose fire immunity negated the damage. Specific potion, charges, manufacturing method and spell preparation unknown. No additional ancestry traits or class assigned.
+
 ### Inventory
+
+Collected trash and offered potions for sale; no dependable stock, prices or retained quantities established.
+
+> [!note]- Historical character metadata (OOC)
+> Earlier alignment field: **Unaligned**. Unverified legacy classification, not a current confirmed alignment.
+
+**Party history and status (OOC):** Formerly associated with the Material Plane expedition. Invitations in S62 and S70 were recorded but enduring membership not established; last confirmed appearance S70 at Isabel's Castle. Mason confirms in the Pass 8 final review that River has left the game: **Player Departed**, not Unknown, Missing, Dead or a confirmed in-world departure. Current party assignment cleared; historical location and session references retained. No fictional departure scene invented. Caspian is a separate character, also Player Departed.

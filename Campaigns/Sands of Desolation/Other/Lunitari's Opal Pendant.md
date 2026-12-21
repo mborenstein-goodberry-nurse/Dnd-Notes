@@ -7,17 +7,27 @@ rarity: null
 attunement: false
 summary: Opal pendant granted privately by Lunitari to Weary; stores and releases Wild Magic surges.
 tags: []
+aliases: []
 ---
-### Lunitari's Opal Pendant
 
-**Type:** Wondrous Item (campaign homebrew)  
-**Rarity:** Unknown  
-**Attunement:** Not currently required  
+# Lunitari's Opal Pendant
+
+> [!fas-infobox] ✧ Item Overview
+>
+> *`=this.summary`*
+>
+> **Type:** `INPUT[inlineSelect(option(null, Unknown), option(Armor), option(Equipment), option(Consumable), option(Material), option(Potion), option(Ring), option(Rod), option(Scroll), option(Staff), option(Wand), option(Weapon), option(Wondrous Item)):subtype]`
+>
+> **Rarity:** `INPUT[inlineSelect(option(null, Unknown), option(Common), option(Uncommon), option(Rare), option(Very Rare), option(Legendary), option(Artifact)):rarity]`
+>
+> **Attunement:** `INPUT[toggle:attunement]` `VIEW[{attunement} ? "Required" : "Not required"][math]`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
+
 **Owner:** [[Weary]]  
 **Origin:** [[Lunitari]]; [[Part of the Ship, Part of the Crew]]
 
-#### Known Features / Abilities
-
+## Features & Abilities
 - **Capacity:** Stores up to **three** Good, Neutral or Bad Wild Magic surges.
 - **Timing:** Choose to store a surge during the surge stage immediately following spellcasting, after rolling its number but before the DM reveals its effect.
 - **Overflow:** Attempting to store a fourth releases the previous three simultaneously; the fourth remains stored.
@@ -25,7 +35,9 @@ tags: []
 - **Ownership:** Lunitari warned that claiming it could transfer Weary’s powers to the claimant; whether this means Wild Magic abilities, her blessing, or both is unknown.
 - **Discharge (observed S90):** During Counterspell against a death crystal, Weary released the stored negative surge as raw energy, shattering the crystal. Wiley also raised the possibility of inflicting a negative effect on a counterspelled target. General activation cost, positive/neutral interactions and ability to choose individual surges remain unverified.
 
-#### Storage history (S91 checkpoint)
+## Campaign History & Knowledge
+
+### Storage history (S91 checkpoint)
 
 | Surge | Status / observed effect |
 | --- | --- |
@@ -44,4 +56,8 @@ tags: []
 
 *Additional source: [[Krack a Lackin]], [[Experimental Gloryholes]] and Mason’s clarification; [[Batch 27 - Reconstruction Record]].*
 
-*Additional source: [[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] and [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*
+### Stage 5 — reviewed evidence
+
+- [[Reconstruction/Sands of Desolation/Batch Records/Batch 26 - Reconstruction Record|Batch 26 - Reconstruction Record]] confirms no attunement required to date, capacity of three Good/Neutral/Bad surges, and the decision to store before the effect is revealed. [[Campaigns/Sands of Desolation/Session Journal/Mother's Wrath|Mother's Wrath]] (S88), [[Campaigns/Sands of Desolation/Session Journal/Krack a Lackin|Krack a Lackin]] (S89) and [[Campaigns/Sands of Desolation/Session Journal/Experimental Gloryholes|Experimental Gloryholes]] (S90) support the existing storage ledger and **0 / 3** checkpoint. The stored Bad 8 was released as raw energy; never decode its unrevealed rolled effect. Later surge behavior, ownership and transfer rules remain unresolved. Preserve private character knowledge.
+
+- **S91 update:** One stored unrevealed surge; capacity, prior discharge, ownership and private knowledge boundaries unchanged. *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

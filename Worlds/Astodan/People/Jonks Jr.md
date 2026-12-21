@@ -14,12 +14,16 @@ origin: null
 affiliations: []
 relations:
 - person: '[[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]]'
-  type: Loyal companion; formerly raised/commanded by Jonks
+  type: Creator and former commander; close companion
   certainty: DM confirmed identity and loyalty (Session 24)
+- person: '[[Worlds/Astodan/People/Raven Queen|Raven Queen]]'
+  type: Deity associated with his mark
+  certainty: S65; no established soul destination
 aliases:
 - JJ
 - Jonks Junior
-summary: Jonks’s loyal companion, formerly undead and later summoned as a tanarukk; bore a Raven Queen mark and died in Session 74.
+summary: Jonks’s loyal companion, formerly undead and later summoned as a tanarukk; bore a Raven Queen mark and died
+  in Session 74.
 portrait: null
 tags: []
 ---
@@ -294,6 +298,7 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Session of Nat 20s|Session of Nat 20s]] (Session 17):** Jonks receives a corpse after the Foo Fighter territory massacre and intends to animate it. The player retrospectively confirms this was the creation of Jonks Jr.; the original journal did not document the successful animation. Soren’s confession was heard by at least Diane, Grayson, Thornwick and Weary; it does not establish further details about JJ’s creation.
 - **DM retrospective clarification (November 2026):** Wiley recalled that Jonks Jr. was animated from **a demon**. This does not identify the demon's exact type or confirm the precise timing of the first reanimation; later sources describe the same loyal companion as a tanarukk.
+- **[[Into the Fiery Butthole]] (Session 20):** JJ is used to scout the tunnel.
 - **Later, exact session not yet confirmed:** Jonks Jr., formerly an undead companion, is lost in the collapse of a cavern leading toward an infernal realm (recounted in [[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]).
 - **[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]:** Appears as a tanarukk; Wiley confirms his identity. He helps Jonks and leaves to lead searching fiends away.
 
@@ -304,14 +309,19 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** Shatters the shelf while attempting to strike the engine at Jonks’s direction; later disguised as a Dragonborn to help pull the damaged [[Campaigns/Sands of Desolation/Other/Aceso Aid|Aceso Aid]] into Renline. His precise later location is not established.
 
-- **[[Castlevania]] (Session 65):** Summoned during Jonks’s amnesia; receives a separate permanent mark from Frail Grim associated with the Raven Queen. Effect unknown.
+- **[[Castlevania]] (Session 65):** Summoned during Jonks’s amnesia and provides comfort; receives a separate permanent mark from Frail Grim associated with the Raven Queen. Effect unknown.
 
 - **[[Two Against the Night]] (Session 74):** Dies during the encounter involving Jonks, Soren and a Nightwalker, as reported in the following session. The Nightwalker is a plausible cause, not confirmed.
 
 ## Additional Details
 
+### Mechanical continuity (OOC)
+
+- **Historical companion:** undead from S17 animation (Wiley later recalls a demon), lost in cavern collapse, returned as the same individual in tanarukk form via Summon Greater Demon, DM-confirmed. No full statblock or guaranteed summoning/recovery mechanic.
+- S65 permanent Raven Queen-associated mark, effect unknown; S74 confirmed death in the Nightwalker encounter, exact cause unconfirmed. Not currently assumed undead or resummonable. JK/KJ (Kona's former corpse) was distinct and consumed S50.
+
 > [!warning]- Classification
-> The **current form is demonic / tanarukk**, not evidence that he remains an undead creature. His earlier loss was not a permanent-death confirmation. Wiley discussed possible future summoning but did not specify the mechanics.
+> His **last living form was demonic / tanarukk**. He is Dead as of Session 74, not currently established as undead or summonable. His earlier loss was not a permanent-death confirmation. Wiley discussed possible future summoning but did not specify the mechanics.
 
 
 > [!warning]- ✧ Out-of-Character Knowledge

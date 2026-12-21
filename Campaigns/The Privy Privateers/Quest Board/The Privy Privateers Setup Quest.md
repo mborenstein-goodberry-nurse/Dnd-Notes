@@ -1,5 +1,6 @@
 ---
 type: Quest
+subtype: Setup
 date: 12-02-2025
 campaign: The Privy Privateers
 world: Andrew's Pirate World
@@ -17,11 +18,11 @@ This is your first quest: to set up the campaign!
 #### Progression
 - [ ] Create a Calendar (Title it the Campaign's Title)
 - [ ] Create your Character
-	- [ ] Create Character in [[Campaign/undefined/Da Party|Da Party]]
-	- [ ] Link it in [[Campaign/undefined/undefined|The Campaign]]
+	- [ ] Create Character in [[Campaigns/The Privy Privateers/The Privy Privateers#The Party|Da Party]]
+	- [ ] Link it in [[Campaigns/The Privy Privateers/The Privy Privateers|The Campaign]]
 - [ ] If there are any custom rules or modules:
 	- [ ] Put them in World Almanac/Other
-	- [ ] Link them in [[Campaign/undefined/undefined|The Campaign]]
+	- [ ] Link them in [[Campaigns/The Privy Privateers/The Privy Privateers|The Campaign]]
 - [ ] If there is a map available, create it in Maps
 - [ ] Enjoy!
 

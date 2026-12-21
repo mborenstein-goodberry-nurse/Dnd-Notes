@@ -17,10 +17,14 @@ relations:
   type: Biological daughter
   certainty: Confirmed
 - person: '[[Worlds/Astodan/People/Joseph Caldwell|Joseph Caldwell]]'
-  type: Other parent of Diane
-  certainty: Confirmed
+  type: Other biological parent of Diane
+  certainty: Confirmed parentage; relationship beyond parentage unknown
+- person: '[[Worlds/Astodan/People/Apollo|Apollo]]'
+  type: Greater angel of Apollo; Solar
+  certainty: S45 evidence
 aliases: []
-summary: Solar associated with Apollo, Diane’s biological mother; died shielding her daughter during the dragon attack on Helm.
+summary: Solar associated with Apollo, Diane’s biological mother; died shielding her daughter during the dragon attack
+  on Helm.
 portrait: null
 tags: []
 ---
@@ -61,7 +65,7 @@ tags: []
 
 A greater angel of Apollo, identified as a Solar, and the biological mother of [[Campaigns/Sands of Desolation/The Party/Diane|Diane]]. Her recovered memories depict Auriel as a strong woman with radiant golden hair and golden eyes tinged with blue. She lived with Diane in a modest log cabin in [[Worlds/Astodan/Places/Helm|Helm]], where Diane remembers her carving a small metal pendant and playing with her.
 
-When a twin-headed dragon attacked Helm, armor materialized around Auriel; she shielded Diane from acid and fought the dragon with a sword. She died in the encounter, and [[Worlds/Astodan/People/Gavin Aceso|Gavin Aceso]] rescued and raised Diane. Her final words remain unresolved. [[Worlds/Astodan/People/Joseph Caldwell|Joseph Caldwell]] is Diane’s biological father; the nature of their relationship beyond shared parentage remains unknown. See [[Campaigns/Sands of Desolation/Mysteries/Diane’s Biological Father|Diane’s Biological Father]] and [[Campaigns/Sands of Desolation/Mysteries/The Burning of Diane’s Home|The Burning of Diane’s Home]].
+When a twin-headed dragon attacked Helm, armor materialized around Auriel; she shielded Diane from acid and fought the dragon with a sword. She died in the encounter before Sands of Desolation, and [[Worlds/Astodan/People/Gavin Aceso|Gavin Aceso]] rescued and raised Diane. Her final words remain unresolved. [[Worlds/Astodan/People/Joseph Caldwell|Joseph Caldwell]] is Diane’s biological father; the nature of their relationship beyond shared parentage remains unknown. See [[Campaigns/Sands of Desolation/Mysteries/Diane’s Biological Father|Diane’s Biological Father]] and [[Campaigns/Sands of Desolation/Mysteries/The Burning of Diane’s Home|The Burning of Diane’s Home]].
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -301,3 +305,6 @@ if (mysteries.length) {
 ## Additional Details
 
 *Source: [[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] and Batch 13 player review.*
+
+> [!warning]- Reconstruction lead — not established
+> Mason recalls a possible second adult in Diane’s childhood flashback. The available Session 45 journal and evidence do not establish that person’s identity; the Session 45 / legacy Session 50 recording is not present in this baseline. Do not infer Joseph’s presence, marriage, shared household, the pendant’s identity or Auriel’s final words.

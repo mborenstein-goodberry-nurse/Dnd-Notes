@@ -5,7 +5,7 @@ date: 12-13-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Unknown
+status: Alive
 statusAsOf: '[[Quicky Licky Thornwicky]]'
 attitude: Helpful
 location: '[[Shadowfell (Astodan)]]'
@@ -13,9 +13,9 @@ home: null
 origin: null
 affiliations: []
 relations:
-- person: '[[Frell]]'
-  type: Guardian accompanying
-  certainty: Confirmed
+- person: '[[Worlds/Astodan/People/Frell|Frell]]'
+  type: Charge accompanied
+  certainty: Confirmed (Sessions 77–78)
 aliases: []
 summary: Shield guardian accompanying Frell.
 portrait: null
@@ -55,7 +55,7 @@ tags: []
 
 ## Description
 
-A [[Shield Guardian]] accompanying Frell. Carries the reluctant raven-like creature toward the Quicky Licky. Name and exact mechanical capabilities remain provisional.
+A [[Shield Guardian]] accompanying Frell. Carries the reluctant raven-like creature toward the Quicky Licky. The exact mechanical capabilities, nature of the bond to Frell, and later whereabouts remain unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -290,4 +290,12 @@ if (mysteries.length) {
 - **[[A Change of Feathers|A Change of Feathers]]:** Meets the group alongside Frell.
 - **[[Quicky Licky Thornwicky]]:** Accompanies Frell toward the mushroom and spire.
 
+- **Session 78:** Frell and Slick cooperate with the northern-spire assault and promise information about a secret city entrance. The spire condition is met, but disclosure of the route and Slick’s subsequent activities are not established.
+
 ## Additional Details
+
+### Mechanical continuity (OOC)
+
+- **Construct:** [[The Wanderer's Guide to the Multiverse/Bestiary/Shield Guardian|Shield Guardian]] species reference; observed carrying a raven-like creature and cooperating with Frell's northern spire expedition. Individual stats, talisman/bond rules, stored spells and custom modifications not established. Alive status denotes presumed functioning after S78, not a confirmed later sighting.
+
+**Status qualification:** Alive denotes presumed continued functioning of the shield guardian after its last observed activity in S78, not biological life or a confirmed later sighting.

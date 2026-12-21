@@ -61,6 +61,8 @@ summary: Tavern in Goldsmare where Giles recognizes Isabelle.
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description

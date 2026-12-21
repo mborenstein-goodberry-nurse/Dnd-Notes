@@ -5,8 +5,8 @@ date: 11-18-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Unknown
-statusAsOf: null
+status: Alive
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
 attitude: Unknown
 location: null
 home: null
@@ -320,6 +320,10 @@ The player tentatively recalls a brief meeting with Purity during a previous Ast
 > **DM-confirmed background:** DM Wiley confirmed during the November 18, 2026 PEAK conversation (05:51-06:45) that the Five made the arch-beings roughly 20-50 years after their own origins; this was an approximate estimate, not an exact date. Each arch-being is the eldest of its type. Chosen arose later from sentient beings. At 34:11-35:44, Wiley explained that the Five created other gods as buffers for mortal devotion, avoiding the additional power and competition that directly receiving worship might create. Nothing before the Five is established by recorded history (03:00-03:40).
 >
 > **Reference:** [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Five Creators - Retrospective Working Notes|The Five Creators - Retrospective Working Notes]].
+
+**Status and scope (Stage 3):** Alive reflects the owner-approved continued-survival standard for an established Creator, not a new direct sighting. No unexplained location or alignment is assigned. Narci’s Session 52 testimony describes the greater forces and their Chosen; it does not establish that all gods, Chosen, vessels or patrons function identically.
+
+Aureal, Auriel Tabbris and Aurelia the Divine are distinct names/evidence records. The old Aureal/Arch Angel labels do not establish either angel as Purity’s arch-being.
 
 > [!warning]- Session 91 — Chosen succession (OOC)
 > Emily says Purity has always had the same Chosen, consistent with earlier retrospective knowledge. She is unsure how a successor would be selected if the incumbent died; purity of heart is her speculation, not a formal rule. Emily’s written input and Wiley’s supplemental conversation are player-level evidence, not general party knowledge.

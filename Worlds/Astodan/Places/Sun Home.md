@@ -63,16 +63,19 @@ tags: []
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
-The original pre-session world overview describes the **Sun Home Theocracy** as a sub-kingdom of [[Sirvanna]] devoted to Apollo. It is led by **Aurelia the Divine**, described as an angel of Apollo. Its military and religious institutions favor clerics, paladins, and monks; the source describes an alliance with the Templars of Fate.
+The original pre-session world overview describes the **Sun Home Theocracy** as a sub-kingdom of [[Sirvanna]] devoted to Apollo. It was described in that source as led by [[Worlds/Astodan/People/Aurelia the Divine|Aurelia the Divine]], said to be one of Apollo’s highest angels. No later confirmation of her office or summit attendance is established. Its military and religious institutions favor clerics, paladins, and monks; the source describes an alliance with the Templars of Fate.
 
 *Source: original Google Docs worldbuilding, pp. 40 and 46.*
 
 A sub-kingdom or domain of [[Sirvanna]] where the Sun Religion and devotion to Apollo are especially prominent. [[Diane]] was raised here by her adoptive father [[Gavin Aceso]].
 
+The parent association with [[Worlds/Astodan/Places/Sirvanna|Sirvana]] is geographic and historical, not proof of current political subordination. Ben recalls its support before the summit; its assembled delegation was receptive and signed the treaty. The agreement survived the Helm attack, but the proposed reunification and Syndicalist Republic have not been confirmed as implemented. See [[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] and [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-10 Batch 21 Supplemental Clarifications|Ben’s December 10 clarification]].
 
 ## Notable Locations
 ```dataviewjs

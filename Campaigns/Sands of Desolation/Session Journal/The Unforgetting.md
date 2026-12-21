@@ -6,7 +6,7 @@ campaign: Sands of Desolation
 world: Astodan
 fc-calendar: Sands of Desolation
 fc-category: Sessions
-summary: Soren undergoes an ordeal in Hell and witnesses visions of a family crisis, the joining of three souls, and his mother's departure.
+summary: Soren undergoes an ordeal in Hell and witnesses visions of a family crisis, two souls entering a body, and his mother’s departure.
 tags: []
 gameDate: Unknown (historical date not verified)
 party: null
@@ -64,8 +64,8 @@ party: null
 > > **A family dinner**
 > > - A young man collapses; Soren recognizes the woman attempting to save him as his mother.
 > > ---
-> > **Three souls**
-> > - Five figures witness an operation in which two souls enter the body and displace the existing soul.
+> > **The soul-transfer vision**
+> > - Five figures witness an operation in which two souls enter the body; a blue glow in the original report is not a third soul.
 > > ---
 > > **A mother's farewell**
 > > - A masked woman departs after giving Soren a coin bearing a name in Druidic.
@@ -81,7 +81,7 @@ party: null
 ## Log
 
 > [!note] Private character knowledge
-> Based on Emily's written account sent September 27, 2026; the actual play date and in-game date are unverified. No direct recording is available. The visions are experiences reported from Soren's perspective, not independently verified historical events. Soren cannot hear the dialogue in the visions. Neither traveling party is established to know this account. The September account calls the fifth figure Drax; the existing roster identifies Thrax as the original fifth member, so the identity in this vision is unresolved. The December 3 exchange is reserved for Batch 27. Dialogue is paraphrased except for short phrases explicitly reported.
+> Based on Emily's written account sent September 27, 2026; the actual play date and in-game date are unverified. No direct recording is available. The visions are experiences reported from Soren's perspective, not independently verified historical events. Soren cannot hear the dialogue in the visions. Neither traveling party is established to know this account. The September account calls the fifth figure Drax; the existing roster identifies Thrax as the original fifth member, so the identity in this vision is unresolved. The December 3 exchange was reviewed in Batch 27; later OOC clarifications are preserved separately. Dialogue is paraphrased except for short phrases explicitly reported.
 
 ### The King of Hell
 
@@ -95,11 +95,11 @@ Soren observes a reddish-brown-haired young man, whom he assumes to be himself d
 
 Soren focuses on the woman: dark hair resembling Damien's, blue eyes, a dark rose tattoo beneath her left eye, a crack down her face glowing blue and pulsating as she casts, and tears that turn to steam. He recognizes her as his mother and hides her appearance from the devil. He can see but cannot hear the events.
 
-### Three souls
+### The soul-transfer vision
 
 Soren experiences the young man's viewpoint while strapped to a table in a room filled with mirrors. Graves appears to argue with [[Zayn Elrash]], who seems to be trying to dissuade him. [[Karnet]] appears worn and unhappy; [[Godric Griffith]] kneels in prayer. A fifth figure stands apart in thought, identified in Emily's September account as Drax. Emily identifies the group as [[Arcana Unleashed]]; the exact identity of the fifth figure in this scene remains unverified.
 
-Zayn eventually gestures for Graves to pull a lever. Graves does so. Pain floods Soren's body, the room shakes, and the mirrors shatter. A weak blue glow is visible in his chest. The heavens appear to open and two glowing orbs, red and green, descend into the body. The blue soul is pushed deep within, almost as though erased, while the other two fight for control. The skin becomes milky white. Emily interprets this as the change into a Changeling. The mother bursts in, apparently shouting and striking Graves in anger. Soren conceals the entry of the two souls from the devil. None of the colors is reliably assigned to a named individual.
+Zayn eventually gestures for Graves to pull a lever. Graves does so. Pain floods Soren's body, the room shakes, and the mirrors shatter. A weak blue glow is visible in his chest. The heavens appear to open and two glowing orbs, red and green, descend into the body. In Emily’s September account the blue glow seemed pushed deep within, almost erased, while the two descending souls fought for control. The later correction is documented below; do not take the glow as a third soul. The skin becomes milky white. Emily interprets this as the change into a Changeling. The mother bursts in, apparently shouting and striking Graves in anger. Soren conceals the entry of the two souls from the devil. The colors were not reliably assigned in the September report itself.
 
 ### A mother's farewell
 
@@ -112,19 +112,22 @@ Graves puts the girl to bed. Soren realizes he is attached to a machine at his c
 Soren awakens covered in blood but without pain. The devil withdraws the needle, leaving a massive permanent scar across his chest. He identifies himself as **Quintex, the Unforgetting**. Quintex says the other part of Soren's patron is with [[Damien Castellanos|Damien]], seeking information. Soren's successful Insight check reassures him that Damien is all right. Quintex touches his cheek and tells him to rest; Soren passes out from blood loss.
 
 > [!note]- OOC source context, separate Omnomicon evidence and player theories
-> Emily recognized Quintex as an aspect of the patron and described a possible three-in-one relationship. Mason clarifies that Arthur, Damien and Soren each have a different patron; Soren's patron's name is not established, and Quintex's precise relationship to that patron remains unresolved. Emily identifies the ice devil as Daniel's former character, and Mason confirms that this is [[Jimminey]] (Jiminey Frickit). These identifications are player knowledge, not established recognitions by Soren. Mason does not recall a prior encounter with Quintex. Damien's own scene is not supplied in this September account; Mason will check whether a separate account exists.
+> Emily originally described a possible three-in-one patron relationship. The December 14 clarification supersedes the earlier distinct-patron interpretation: one patron, Intrix, manifests in three forms; Quintex is his concealment alias (restricted OOC). Emily identifies the ice devil as Daniel’s former character [[Jimminey]]; recognition by Soren remains unverified. Mason did not recall an earlier encounter with Quintex. The later private account is now available; see [[Reconstruction/Sands of Desolation/Grand Campaign Review/Private Encounter - The Trio in the Pirate Kingdom|restricted private encounter]].
 >
 > Emily's separate notes of Damien's earlier Omnomicon inquiry report that Graves had two recorded wives: Sanica Priest of the Isles of Dreams, who died before having children, and Evangeline Tempest of the old kingdoms of Sirvana, who had a son and daughter and died of an unknown disease. Graves reportedly withdrew in guilt following Sanica's death. Sanica is identified by Emily as the masked head priestess from Shadows Over Mourn. Mason recalls an island shaman who helped the previous campaign's party remove their slugs, but has withdrawn his attribution to Sanica and suspects the recollection may instead refer to Evangeline; the identity remains unconfirmed. Sanica and Evangeline are to remain separate person profiles; Emily's theory that they were one individual remains unconfirmed. The original inquiry's date and exact wording are not established. A fragment reads “Iron Tempestial”; its context is unknown.
 >
-> Emily theorizes that Arthur is the original soul and could have been called Xander; that the mother could be Sanica or a robotic being; that the two recorded wives may actually have been one person; and that Arthur may now occupy a robotic body while the other souls have been separated. She also wonders whether the operation began the breakup of Arcana Unleashed and how Sylas created or affected the amalgamation. These are unresolved hypotheses, not established lore. Her account reiterates Arthur's connection to Zayn and Graves and the report that they have Soren and Damien's physical body; see [[A Voice in the Void]].
+> The September theories included Arthur as the original blue soul/Xander, the mother as Sanica or a mechanical being, the two wives as one person, and Arthur occupying a robotic body. The December 14 correction establishes no blue soul, only red Soren and green Damien entering Xander’s body. Arthur’s origin is still unresolved; his imprisonment in a mechanical construct is privately confirmed, not his original nature. The mother and wives’ identities, the cause of the group’s dissolution, and Sylas’s role remain uncertain. See [[Trio Origin Theory]] and [[Reconstruction/Sands of Desolation/Grand Campaign Review/Private Encounter - The Trio in the Pirate Kingdom|restricted private encounter]].
 
 ## ✧ Questions & Mysteries
 
 > [!note]- Private character questions
-> - [[The Separation of Arthur, Damien and Soren]] — Who were the original blue soul and the two arriving souls? Why was the procedure performed, and how does it relate to Sylas's reported intervention and the later separation?
+> - [[The Separation of Arthur, Damien and Soren]] — What is Arthur’s origin, and why were Damien and Soren’s souls placed in Xander’s body? Why was the procedure performed, and how does it relate to Sylas's reported intervention and the later separation?
 > - [[Graves’s Son]] — What is the relationship between the young man, Graves, Xander and the trio? Who is the sister?
 > - [[The Identity of Soren’s Mother]] — Who is Soren's mother, what was afflicting her, and why did she leave? What is the significance of her tattoo, mask and steam-like tears?
 > - [[The Purpose of Arcana Unleashed]] — Why were these figures present for the procedure, and what is its relationship, if any, to the party's dissolution?
-> - Who is Soren's patron, how (if at all) are the three distinct patrons connected, what is Quintex's role, and what happened during Damien's separate experience?
+> - What does Intrix intend, and what is the exact chronology and mechanism of the trio’s separation? The patron, alias and subsequent private account are established only in restricted evidence ([[Reconstruction/Sands of Desolation/Grand Campaign Review/Private Encounter - The Trio in the Pirate Kingdom|restricted private encounter]]).
 > - What does the coin's name and spiral signify, and does the coin still exist?
 > - [[Graves's Concealed Apparatus]] — What is the relationship, if any, between the chest machine in the vision and Graves's later apparatus?
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Emily, after checking with Wiley on December 14, establishes that only two souls entered Xander's body: Soren (red) and Damien (green); there was no blue soul. Retain the original described visual impression without establishing a third original soul. Arthur’s origin remains unresolved. The later private encounter account has no established play date or session number; see [[Reconstruction/Sands of Desolation/Grand Campaign Review/Private Encounter - The Trio in the Pirate Kingdom|restricted private encounter]]. Source: Emily’s December 14, 2026 voice report (paired TXT/SRT; one source) and [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-14 Supplemental Text Clarifications - Owner Relay|December 14 owner-relayed clarifications]].

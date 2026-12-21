@@ -61,6 +61,8 @@ image: null
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
@@ -72,7 +74,7 @@ A northern settlement of the [[Griffin Empire]] within its outer ring, with dive
 
 **Points of Interest**
 
-- **Critterer Crawlies:** Tavern welcoming new talent; Jimminey performed telepathically here and earned **30 gp**. The barkeep reported Tangambalanga's decline. The party shared their backstories and the evening's Wild Magic pranks here.
+- **[[Critterer Crawlies]]:** Tavern welcoming new talent; Jimminey performed telepathically here and earned **30 gp**. The barkeep reported Tangambalanga's decline. The party shared their backstories and the evening's Wild Magic pranks here.
 - **Barnacle Boys:** Tavern across the street; the Critterer Crawlies barkeep advised Jimminey against visiting it. No visit is confirmed.
 
 ```dataviewjs
@@ -678,7 +680,7 @@ if (results.length) {
 
 
 
-- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Material Plane group stops at this outer-ring settlement with diverse residents and Old Guard protection. Visits [[Bloomsburrow|Critterer Crawlies]].
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Material Plane group stops at this outer-ring settlement with diverse residents and Old Guard protection. Visits [[Critterer Crawlies]].
 
 ## Additional Details
 

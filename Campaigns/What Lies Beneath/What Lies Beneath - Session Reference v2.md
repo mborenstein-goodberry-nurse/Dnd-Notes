@@ -96,7 +96,7 @@ These are the **2014 Oath of Redemption spells available through paladin level 5
 | [[Revelar]] | [[Darian Pageweather]] |
 | [[Shayann]] | [[Noctis]] |
 
-**Other recent encounters:** [[Fern]] · [[Evard]] · [[Nox]]
+**Other recent encounters:** [[Fern]] · [[Campaigns/What Lies Beneath/The Party/Evard Underburrow|Evard]] · [[Nox]]
 
 *[[#✧ Quick Access|↑ Back to Quick Access]]*
 
@@ -118,7 +118,7 @@ These are the **2014 Oath of Redemption spells available through paladin level 5
 
 | Thread | Current question |
 | :--- | :--- |
-| [[Mind Gourger]] | What does the encounter mean for the stolen artifact's recovery? |
+| [[Worlds/What Lies Beneath/People/The Mind Gourger\|Mind Gourger]] | What does the encounter mean for the stolen artifact's recovery? |
 | [[Campaigns/What Lies Beneath/Session Journal/The Things That Haunt Us\|Nightmare visions]] | Will choices or outcomes affect future situations? |
 | [[Noctis]] | What explains the change in Noctis's behavior after the visions? |
 | [[The Wasteland]] | What is the relationship, if any, between its black ichor and the visions? |

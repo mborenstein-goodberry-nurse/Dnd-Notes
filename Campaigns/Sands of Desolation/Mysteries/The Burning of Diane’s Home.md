@@ -8,10 +8,16 @@ summary: What was Thrax’s role in the attack on Diane’s childhood home?
 people:
 - '[[Campaigns/Sands of Desolation/The Party/Diane|Diane]]'
 - '[[Worlds/Astodan/People/Thrax|Thrax]]'
+- '[[Worlds/Astodan/People/Drax|Drax]]'
+- '[[Worlds/Astodan/People/Cerax|Cerax]]'
+- '[[Worlds/Astodan/People/Gavin Aceso|Gavin Aceso]]'
+- '[[Worlds/Astodan/People/Auriel Tabbris|Auriel Tabbris]]'
 organizations: []
-places: []
+places:
+- '[[Sun Home]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn that shit]]'
 lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]]'
+aliases: []
 tags: []
 ---
 
@@ -24,6 +30,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
@@ -31,9 +39,12 @@ tags: []
 ## What We Know
 
 
+> [!note]- Earlier private memory context — Diane
+> In [[Campaigns/Sands of Desolation/Session Journal/Amorphous Dreams|Session 11]], Thrax helped Diane recover a childhood memory of a red-and-black, two-headed dragon destroying her home and Gavin rescuing her. This is a personal recollection rather than an identification of the dragon at that checkpoint; see [[Diane’s Altered Memories]].
+
 - Diane recognizes Thrax’s roar in Session 38. Her tentative retrospective recollection of recognizing his responsibility is not definitive proof; disclosure is unknown.
 
-- [[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]]: Diane’s recovered memories show a twin-headed dragon, corruption, a purple right eye and her mother Auriel’s death. Gavin describes fire and acid and rescues Diane. The player retrospectively identifies Thrax and Drax as the combined dragon and believes it was the same creature; the actual cause of its corruption and motive for the earlier attack remain unresolved. The Session 46 summit attack is deliberate, but does not establish the childhood attack’s motive.
+- [[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]]: Diane’s recovered memories show a twin-headed dragon, corruption, a purple right eye and her mother Auriel’s death. Gavin describes fire and acid and rescues Diane. The player retrospectively identifies Thrax and Drax as the combined dragon and believes it was the same creature; the actual cause of its corruption and motive for the earlier attack remain unresolved. The Session 46 summit attack is deliberate, but does not establish the childhood attack’s motive. The combined draconic form of Thrax and Drax is established retrospectively as Cerax; the childhood attacker identification is strongly supported but not an independently verified chronology. The association links are comparative/current retrospective context, not proof of what Diane or other party members knew at the original encounter.
 
 ## Discoveries
 
@@ -172,6 +183,9 @@ if (!hasAssociations) {
 
 
 ## Related Notes
+
+- [[Diane’s Altered Memories]] — memory recovery; separate resolved question.
+- [[Thrax and Drax’s Draconic Form]] — combined identity, nature and corruption still under investigation.
 
 
 - [[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn that shit]]

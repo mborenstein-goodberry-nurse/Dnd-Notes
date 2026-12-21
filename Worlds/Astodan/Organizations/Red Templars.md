@@ -4,16 +4,16 @@ date: 12-10-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Active
+status: Unknown
 statusAsOf: '[[Hit the Ground Running]]'
 attitude: Complicated
 organizationType: Military
-parentOrganization: '[[Griffin Empire]]'
+parentOrganization: null
 relations: []
 headquarters: '[[Griffin Empire]]'
 leader: null
 aliases: []
-summary: Red-insignia armored troops of the Griffin Empire; distinct from the older guard.
+summary: Red-insignia armored troops historically observed in the Griffin Empire; post-Biara condition unknown.
 image: '[[Red Templar.jpg]]'
 tags: []
 alignment: Unaligned
@@ -82,6 +82,8 @@ alignment: Unaligned
 >     dv.paragraph("");
 > }
 > ```
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 
@@ -297,13 +299,48 @@ if (quests.length) {
 ```
 
 
+```dataviewjs
+const current = dv.current();
+
+function matchesOrganization(value, sourcePath) {
+    if (!value) return false;
+    const raw = value.path ?? String(value)
+        .trim().replace(/^!?\[\[/, "").replace(/\]\]$/, "").split("|")[0];
+    const resolved = app.metadataCache.getFirstLinkpathDest(raw, sourcePath);
+    return resolved?.path === current.file.path;
+}
+
+const mysteries = dv.pages('"Campaigns"')
+    .where(m =>
+        String(m.type ?? "").toLowerCase() === "mystery" &&
+        m.world === current.world &&
+        Array.from(m.organizations ?? [])
+            .some(org => matchesOrganization(org, m.file.path))
+    )
+    .sort(m => m.file.name, "asc");
+
+if (mysteries.length) {
+    dv.header(2, "Related Mysteries");
+    dv.table(
+        ["Mystery", "Campaign", "Status"],
+        mysteries.map(m => [
+            m.file.link,
+            m.campaign ?? "-",
+            m.status ?? "Unknown"
+        ])
+    );
+}
+```
+
 ## Campaign History & Knowledge
 
 - **[[Hit the Ground Running]] (Session 68):** Patrol and guard routes toward the capital. Younger red-insignia soldiers show tension with seasoned traditional guards. Individual loyalties and exact rank structure remain unknown.
 
 - **[[What Goes Up, Must Come Down]] (Session 70):** Biara falls and the genuine queen returns. The fate and allegiance of the wider Red Templars are unverified; do not equate them all with the Black Guards.
 
+- **[[Old Friends, New Allies]] (Session 79):** General resistance is largely contained while the capital rebuilds. This does not establish the Red Templars’ collective fate, allegiance or ongoing operations. S68 remains the last direct observation.
+
 ## Additional Details
 
-**Metadata scope:** [[Griffin Empire]] is the broad geographic base; no exact headquarters building is confirmed. The parent link records broad affiliation with the [[Griffin Empire]] as a state, not a confirmed direct reporting chain.
+**Metadata scope:** [[Griffin Empire]] is the broad geographic base; no exact headquarters building is confirmed. The troops were broadly affiliated with the [[Griffin Empire]] as a state, not a confirmed direct reporting chain. Parent Organization remains unset; the empire is a Place.
 

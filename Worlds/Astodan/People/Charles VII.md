@@ -15,8 +15,8 @@ affiliations: []
 relations: []
 aliases:
 - The Butcher
-summary: Former player character returned as the Butcher, an undead minotaur; apparently
-  reappears as a skeleton.
+summary: Former adventurer returned as the undead minotaur called the Butcher; a similar skeletal patrol leader later
+  appears (probable identification).
 portrait: null
 tags: []
 ---
@@ -54,7 +54,9 @@ tags: []
 
 ## Description
 
-Former adventurer (earlier PC, owner-confirmed) encountered as a horned undead minotaur carrying a battleaxe, called the Butcher by the wisps. After Wasabi defeats him and Grayson consumes his remains, a similar intelligent minotaur skeleton leads an undead patrol. The second identification is strongly suggested, not conclusively established. Earlier class, player and original race unknown.
+A former adventurer (earlier PC, owner-confirmed) who returns as a large horned undead minotaur carrying a battleaxe, named the Butcher by the wisps. Wasabi defeats the Butcher in Session 83 and Grayson consumes its flesh and bones. This does not establish that Grayson consumed its soul or prevented future reanimation.
+
+In Session 85, an intelligent minotaur skeleton resembling Charles leads an undead patrol and demands proof of loyalty to Xerac. The identification is strongly suggested but not conclusively established; no evidence confirms that Charles is a lieutenant, direct experiment, or direct servant of Xerac. Minotaur describes his observed undead form rather than establishing his original race. Earlier player, class and original race remain unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -286,9 +288,11 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Daniel's Last Session]] (Session 83):** Warned of by wisps as the Butcher; defeated by Wasabi, then consumed by Grayson.
-- **[[The Scales Tip]] (Session 85):** An apparent skeletal return demands proof of loyalty to Xerac; Grayson deceives the patrol. Mechanism of return unknown.
+- **[[Daniel's Last Session]] (Session 83):** The wisps warn Wasabi of the Butcher. Charles attacks as the horned undead minotaur; Wasabi defeats him in the opposed-roll encounter. Wasabi bites the fallen creature's brain; Grayson consumes its flesh and bones through his ribcage. No proven soul consumption or permanent destruction.
+- **[[The Scales Tip]] (Session 85, probable identification):** A similar intelligent minotaur skeleton leads two zombies, demands a Xerac signet on flesh or bone and is deceived by Grayson. The party recognizes a resemblance to Charles. Its definite identity and the mechanism of any second return are unknown.
 
 ## Additional Details
 
 *Source: A45–49, approved journals and player review; [[Batch 25 - Reconstruction Record]].*
+
+**Status checkpoint:** Undead/Hostile at Hallowed Bastion; S85 is a probable reappearance rather than confirmed second identification. Direct S83 defeat remains documented. No separate note for the patrol skeleton and no universal repeated reanimation or link to Xerac’s iterations is established.

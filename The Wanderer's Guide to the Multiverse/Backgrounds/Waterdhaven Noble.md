@@ -9,7 +9,7 @@ type: Background
 
 Source: Sword Coast Adventurer's Guide
 
-**Skill Proficiencies:** [[History]], [[Persuasion]]  
+**Skill Proficiencies:** [[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]], [[Persuasion]]  
 **Tool Proficiencies:** One type of [[Gaming Set]] or one [[Musical Instrument]]  
 **Languages:** [[Languages|One of your choice]]  
 **Equipment:** A set of fine clothes, a signet ring or brooch, a scroll of pedigree, a skin of fine _zzar_ or wine, and a purse containing 20gp

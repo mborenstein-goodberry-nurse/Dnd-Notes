@@ -62,6 +62,8 @@ summary: Magical forest near Gilbert’s Guild Gate; home to dryads and the entr
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
@@ -679,4 +681,4 @@ if (results.length) {
 
 ## Additional Details
 
-Sources: A09 (destination discussion); A12 00:35–00:38 and 01:04–01:14. The forest’s political jurisdiction, exact boundaries and map coordinates remain unconfirmed.
+Sources: A09 (destination discussion); A12 00:35–00:38 and 01:04–01:14. Geographical containment within the Heralds of Draconia is owner-confirmed; the forest’s precise jurisdiction, boundaries and map coordinates remain unconfirmed.

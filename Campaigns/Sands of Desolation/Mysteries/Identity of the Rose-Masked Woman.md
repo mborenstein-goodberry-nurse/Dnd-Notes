@@ -6,7 +6,6 @@ world: Astodan
 status: Resolved
 summary: Who was the powerful rose-masked woman Diane encountered in the Gilded Lands?
 people:
-- '[[Pleasure|Rose]]'
 - '[[Diane]]'
 - '[[Weary]]'
 - '[[Duke Ingrail]]'
@@ -17,6 +16,7 @@ places:
 - '[[Grand Exchange]]'
 firstSeen: '[[Happy Hunger Games!|Session 3]]'
 lastSeen: "[[Campaigns/Sands of Desolation/Session Journal/Amorphous Dreams|Amorphous Dreams]]"
+aliases: []
 tags: []
 ---
 # [[Identity of the Rose-Masked Woman]]
@@ -28,6 +28,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## The Question
 
@@ -182,10 +184,13 @@ if (!hasAssociations) {
 
 ## Related Notes
 
-- [[Pleasure|Rose]] — observed woman, identity unconfirmed
+- [[Pleasure|Rose]] — historical nickname; identified as Pleasure by Thrax privately in Session 11
 - [[It Begins...]] — signed Pleasure letter
 - [[Happy Hunger Games!]] — direct meeting
 - [[A Second Session has Hit the Towers]] — Diane tells the party about her encounter
 
 > [!warning]- ✧ Out-of-Character / Reconstruction Provenance
-> Session 3 recording B03, original Google Docs notes pp. 27 and 33, and the reconstructed Session 6 road conversation. The original player notes explicitly ask whether Rose is Pleasure; do not mark this mystery resolved from later lore. `lastSeen` moves to Session 6 to reflect the **party-wide disclosure**, not fresh proof of Rose's identity.
+> Session 3 recording B03, original Google Docs notes pp. 27 and 33, and the reconstructed Session 6 road conversation. The original player notes explicitly ask whether Rose is Pleasure; the original Session 6 disclosure did not resolve the identity. Session 11 subsequently resolves it privately to Diane; the current lastSeen correctly reflects that evidence. Preserve uncertainty about wider party disclosure and motives.
+
+> [!warning]- Private supplemental evidence — Diane
+> Emily’s Discord response dated October 5, 2025 records Diane’s **Insight check of 20** regarding Rose’s remarks about sins and helping her friends. Diane believed Rose referred to losing her companions to slavery under Ingrail, but sensed an undertone that made her question whether Rose was digging into something deeper. This is Diane’s private impression, not proof Rose knew her earlier history. The source date is not necessarily the original encounter date.

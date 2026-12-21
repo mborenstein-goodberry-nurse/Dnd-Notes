@@ -62,11 +62,17 @@ summary: Gilded, wealth-conscious central sub-kingdom of Sirvanna; site of the r
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
 The central sub-kingdom within [[Worlds/Astodan/Places/Sirvanna|Sirvanna]]. The party found it gilded, elitist and wealth-conscious, with stone credit cards and guards hostile toward foreigners. The royal ball took place in Sirvanna Proper. Its formal capital status and the name of its central city are not established. [[Worlds/Astodan/Places/Goldsmare|Goldsmare]] is provisionally located within this sub-kingdom based on player recollection.
+
+House Greymont is identified as ruling in Session 35; Sylas’s title as head of house and reigning king is confirmed in Session 43. Isabelle’s later return to Sirvana in Session 79 does not establish that he was removed or that the proposed reunification was implemented.
+
+The existing parent association identifies its geographic and historical place within the broader Sirvana realm. Sylas and a formal delegation from his ruling house were not established at the Session 45 summit; the surviving treaty signed by assembled leaders does not establish his assent, deposition, or implementation of Isabelle’s proposed Syndicalist Republic.
 
 ## Notable Locations
 ```dataviewjs

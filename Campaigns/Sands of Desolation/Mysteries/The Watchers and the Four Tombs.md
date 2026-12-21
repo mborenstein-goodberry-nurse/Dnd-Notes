@@ -4,7 +4,7 @@ date: 12-14-2026
 campaign: Sands of Desolation
 world: Astodan
 status: 'Partially Answered'
-summary: 'Anyone and Everyone funnel siphoned party healing to a false lich; Anyone reports Xerac created them from multiple individuals. Their origin, assignment, connection to four tombs, and fate after extinguishing remain unresolved.'
+summary: 'Anyone and Everyone siphon party healing to sustain the false lich; Anyone reports Xerac created it from multiple individuals. Both resemble modified wisps. The full assignment, concealed forms, expectation of the party, four tombs and fate after extinguishing remain uncertain.'
 people:
 - '[[Anyone]]'
 - '[[Everyone]]'
@@ -17,6 +17,7 @@ places:
 - '[[Hallowed Bastion]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]]'
 lastSeen: '[[Lich, Please]]'
+aliases: []
 tags: []
 ---
 # [[The Watchers and the Four Tombs]]
@@ -28,6 +29,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
@@ -40,11 +43,11 @@ tags: []
 - **[[Part of the Ship, Part of the Crew]] (Session 86):** Hisirdoux identifies Anyone as an unusual greater undead in will-o'-wisp form. Anyone says Xerac made them from many individuals and that fulfilling their role may free part of them. Whether Everyone has the same origin and whether the four tombs are related remain unknown.
 - **[[Dying for Pie]] (Session 87):** Anyone says they listen and their master listens through them. A natural 20 Insight check finds no deception in their claim not to know Leshy’s location. Everyone guides Qhira and offers information about the forge; neither watcher’s complete purpose is established.
 
-- **[[Krack a Lackin]] (Session 89):** Grayson’s **Arcana check of 18** identifies the pair as resembling modified will-o’-wisps. They move away during the flooding and reappear at the staircase. Everyone reports that the master knows the infusion process and is present in the dungeon.
-- **[[Experimental Gloryholes]] (Session 90):** Veldrin touches Everyone and withdraws an injured finger marked with tiny bites. The shimmering concealment changes for Veldrin specifically; the other characters’ view is not established. Anyone describes the experiments as altering life, without giving their individual purposes. The four tombs and the watchers’ exact roles remain unexplained.
+- **[[Krack a Lackin]] (Session 89):** Grayson’s **Arcana check of 18** identifies the pair as resembling modified will-o’-wisps. This does not establish Everyone’s precise creature type or that its creation shares Anyone’s reported mechanism. They move away during the flooding and reappear at the staircase. Everyone reports that the master knows the infusion process and is present in the dungeon.
+- **[[Experimental Gloryholes]] (Session 90):** Veldrin touches Everyone and withdraws an injured finger marked with tiny bites. The shimmering concealment fades for Veldrin specifically, revealing a body covered in tiny teeth; the other characters’ view is not established. Anyone describes the experiments as altering life, without giving their individual purposes. The four tombs and the watchers’ exact roles remain unexplained.
 
 > [!note]- OOC — Healing observations (Session 90)
-> Mason confirms that Wiley has been counting the HP Diane heals while Everyone observes. In Session 90 the DM explicitly asks for Diane's healing amount, corrected to **74 HP**. The table connects the question to earlier healing observations; the cumulative total, whether Everyone receives any healing, and the purpose of the tracking are not established.
+> Mason confirms that Wiley has been counting the HP Diane heals while Everyone observes. In Session 90 the DM explicitly asks for Diane's healing amount, corrected to **74 HP**. The table connects the question to earlier healing observations; the cumulative total, whether Everyone receives any healing, and the purpose of the tracking were not established at that checkpoint. S91 later establishes the pair’s transfer of 292 HP to the false lich, not either watcher’s individual HP.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Anyone and Everyone siphon the party’s accumulated healing energy and replenish the false lich, **292 HP** in total. Anyone’s telepathic contact produces myriad screaming voices; the watchers extinguish after the copy’s defeat. The healing role is now established, not the nature of the four tombs or ultimate fate.
 

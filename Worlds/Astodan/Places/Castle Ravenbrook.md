@@ -6,11 +6,10 @@ tags: []
 attitude: Indifferent
 status: Active
 summary: Castle of the Raven Queen, occupied by her curator Frail Grim and guardian Bernard.
-ali: null
 campaigns:
 - Sands of Desolation
 locationType: Manor/Castle
-statusAsOf: '[[Castlevania]]'
+statusAsOf: '[[Waffles cries after a rock]]'
 parentLocation: '[[Shadowfell (Astodan)]]'
 map: null
 location: null
@@ -62,6 +61,8 @@ image: null
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description

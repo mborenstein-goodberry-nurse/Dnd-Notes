@@ -4,18 +4,27 @@ subtype: NPC
 date: 12-03-2026
 world: Astodan
 campaigns:
-  - Sands of Desolation
+- Sands of Desolation
 status: Undead
-statusAsOf: "[[The Gay Clicker]]"
+statusAsOf: '[[The Gay Clicker]]'
 attitude: Hostile
-location:
-home:
-origin:
+location: '[[Worlds/Astodan/Places/Tree of Life|Tree of Life]]'
+home: null
+origin: null
 affiliations: []
-relations: []
+relations:
+- person: '[[Worlds/Astodan/People/Narci|Narci]]'
+  type: Guardian grievously wounded during the theft of the orb
+  certainty: Confirmed S57
+- person: '[[Worlds/Astodan/People/Xerac|Xerac]]'
+  type: Reported subordinate in former master’s hierarchy
+  certainty: Grayson’s testimony S83
+- person: '[[Worlds/Astodan/People/Nameless Tricorn Skeleton|Nameless Tricorn Skeleton]]'
+  type: Self-professed devotee
+  certainty: Skeleton testimony S80
 aliases: []
-summary: "Four-armed undead skeletal orb thief, identified retrospectively after the Tree of Life encounter."
-portrait: "[[z_Assets/Sands of Desolation/Skeletor - Dalton Artwork.png]]"
+summary: Four-armed undead skeletal orb thief, identified retrospectively after the Tree of Life encounter.
+portrait: '[[z_Assets/Sands of Desolation/Skeletor - Dalton Artwork.png]]'
 tags: []
 ---
 # Skeletor
@@ -289,6 +298,7 @@ No verified encounter through Session 42; see the subsequent Session 57 encounte
 
 - **[[The Gay Clicker]] (Session 57):** A four-armed necrotic skeletal figure grievously wounds Narci, feeds part of her body to the orb, and escapes through an arcane gate with it. A metallic object is embedded in its ribcage. The player identifies the creature as Skeletor retrospectively; recognition by the party is not established.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Castlevania|Castlevania]] (Session 65 — possible association):** During an episode of amnesia Aldren fears an invasion involving Skeletor and the Icar Legion (name uncertain); this is not confirmation of an earlier invasion or of Skeletor’s role.
 - **[[Telephone with Emily (Missed Session)]] (Session 71):** Not seen in this session. Ben fairly confidently recalls that Isabelle discussed the encounter and theft of the orbs with Queen Isabel, who wanted them recovered. No new whereabouts or actions established. *Source: [[2026-12-10 Batch 21 Supplemental Clarifications]].*
 
 - **[[Skull and Bones|Skull and Bones]] (July 9, 2026):** A demilich speaks favorably of Skeletor, claims he has retreated and refers to a prophesied reclamation. Testimony only; no direct sighting or verified new location.
@@ -297,7 +307,12 @@ No verified encounter through Session 42; see the subsequent Session 57 encounte
 
 - **[[Daniel's Last Session]] (Session 83):** Grayson identifies Skeletor as his former master’s master, supporting a possible hierarchy with Xerac. Testimony only, no new sighting.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Dying for Pie|Dying for Pie]] (Session 87):** Grayson recalls Skeletor employing ethereal skeletons in the Wastes; no present command or physical presence is established.
+- **[[Campaigns/Sands of Desolation/Session Journal/Experimental Gloryholes|Experimental Gloryholes]] (Session 90):** A likeness of Skeletor is found opposite Xerac’s shrine at the fourth-level entrance. This does not identify the deity announced by Vinear or establish that Skeletor personally designed the facilities.
+
 ## Additional Details
+
+The metallic object embedded in Skeletor’s ribcage is distinct from the spike associated with Bane and Bastion. The latest direct encounter remains S57 at the Tree of Life. Neither later testimony nor a shrine establishes his current whereabouts or that he commands every undead faction.
 
 **Artwork:** Dalton’s depiction of Skeletor shows a four-armed horned skeleton with dark wings, robes, a book and luminous magical effects. These are visual reference details, not proof of specific powers or equipment in play. *Source: [[2026-12-11 Batch 21 Dalton Supplemental Clarifications]].*
 

@@ -77,7 +77,7 @@ Small shipment of Rage Root coming your way, stay vigilant. - Komodo.
 We relearn about Komodo and the tribe/lizard folk that follow the Mad Dog Gang 
 The Zaropans have been resistant to pay their "protection" dues lately so you should give them a reason to start those back up – Dane
 Are the slaves from the southbound wagon train ready for processing? - Shephard 
-![[image-5.png]]
+![[z_Assets/image-5.png]]
 I cage the hawks so we can find the others easier 
 Notes in the trash have records of some raid commands, a lizardfolk contractor, and the possible location of Dame's second location: a primary storage center. Between two peaks, across the mossy crag. Travel down through the ivy laden cave entrance. take a left at the bustling brook and there you'll find the storage center. for sending birds still use the codeword "bank". 
 we find an elder slave who can translate orcish 

@@ -15,14 +15,16 @@ function getThisGameNum(tp) {
 
             if (String(fm?.type || "").toLowerCase() !== "session journal") return null;
 
-            const n = Number(fm?.sessionNum);
-            return Number.isFinite(n) ? n : null;
+            const value = fm?.sessionNum;
+            if (typeof value !== "number" && (typeof value !== "string" || !value.trim())) return null;
+            const n = Number(value);
+            return Number.isFinite(n) && n >= 0 ? n : null;
         })
         .filter(n => n !== null);
 
     if (sessionNums.length === 0) return "0";
 
-    return String(Math.max(...sessionNums) + 1);
+    return String(Math.floor(Math.max(...sessionNums)) + 1);
 }
 
 module.exports = getThisGameNum;

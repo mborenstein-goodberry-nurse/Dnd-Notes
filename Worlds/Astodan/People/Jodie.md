@@ -5,7 +5,7 @@ date: 12-13-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Unknown
+status: Alive
 statusAsOf: '[[Quicky Licky Thornwicky]]'
 attitude: Unknown
 location: '[[Shadowfell (Astodan)]]'
@@ -52,10 +52,10 @@ tags: []
 
 ## Description
 
-Aldren sees Jodie as the light recedes following the spire explosion. No conversation or purpose is established.
+A former adventurer from an earlier Astodan campaign. Aldren sees Jodie as the light recedes following the northern spire explosion in Session 78. No conversation, motive, current mantle or role in the blast is established. The invisible shimmer Aldren saw before the detonation is not definitively identified as Jodie.
 
 > [!note]- Retrospective player knowledge
-> Mason confirms this is the previous-campaign adventurer. Earlier player testimony identifies Jodie as [[Dread]]’s Chosen; do not treat that as information known to the Sands party. Historical artwork exists, but its current appearance is not established.
+> Mason confirms this is the previous-campaign adventurer. Earlier player testimony identifies Jodie as [[Dread]]’s Chosen at the conclusion of that campaign; it does not confirm that Jodie still holds the mantle or that the current Sands party knows this history. Historical artwork is retained without asserting a present identical appearance.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -287,6 +287,8 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Quicky Licky Thornwicky]]:** Seen by Aldren after the explosion.
+- **[[Quicky Licky Thornwicky]] (Session 78):** Seen by Aldren after the northern spire is destroyed. Earlier shimmer and later appearance are not definitively the same figure. Exact purpose and involvement remain unknown.
 
 ## Additional Details
+
+**Status:** Alive under the owner-approved continued-survival standard and direct S78 sighting, without evidence of death or another state. Unknown attitude; no conversation or demonstrated assistance or hostility. [[Jodie at the Northern Spire]] remains Unresolved.

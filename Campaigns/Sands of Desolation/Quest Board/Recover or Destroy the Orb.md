@@ -1,22 +1,19 @@
 ---
 type: Quest
-subtype: Other
+subtype: Fetch
 priority: 1
 questNum: 13
 date: 12-09-2026
 campaign: Sands of Desolation
 world: Astodan
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
+gameDate: Not set
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
-summary: Locate and recover or destroy the stolen Rejuvenation Engine; Queen Isabel reportedly wants it recovered.
+summary: "Recover or destroy the stolen Rejuvenation Engine. Skeletor was its last established possessor in S57; current whereabouts and a safe method remain unknown. Queen Isabel reportedly wants it recovered."
 tags: []
-questGiver: []
+questGiver: '[[Narci]]'
 assigned: '[[The Gay Clicker]]'
 people:
 - '[[Narci]]'
@@ -29,6 +26,7 @@ mysteries:
 - '[[The God of Undeath]]'
 - '[[The Rejuvenation Engine''s Potential]]'
 party: Shared
+aliases: []
 ---
 ### [[Recover or Destroy the Orb]]
 
@@ -40,23 +38,25 @@ party: Shared
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `INPUT[inlineSelect(option(Crafting), option(Delivery), option(Diplomacy), option(Errand/Shopping), option(Fetch), option(Infiltration), option(Investigation), option(Lore), option(Neutralization), option(Rescue), option(Restoration), option(Survival), option(Other)):subtype]`
 > >
-> > **Priority:** `INPUT[inlineSelect(option(1, Urgent and Important), option(2, Important), option(3, Urgent/Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
+> > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
-> > **Quest Giver:** `=this.questGiver`
+> > **Quest Giver:** `=choice(none(this.questGiver), "—", this.questGiver)`
 > >
 > > **Assigned:** `=this.assigned`
 > >
 > > **Party:** `=this.party`
 > >
 > > **Quest #:** `=this.questNum`
+> >
+> > **Aliases:** `INPUT[inlineList:aliases]`
 
 #### Overview
 
 
-Narci identifies the stolen orb as one of two urgent problems following the siege. Custody and means of destruction unknown.
+[[Narci]] identifies the stolen [[Rejuvenation Engine]] as one of two urgent problems following the siege. It is the assembled pair of hemispheres, not a separate orb or a verified means of healing the Wastes. Skeletor is its last established possessor; the current location, custody and safe recovery or destruction method are unverified.
 
 #### Progression
 
@@ -68,9 +68,12 @@ Narci identifies the stolen orb as one of two urgent problems following the sieg
 #### Developments
 
 
-- **[[The Gay Clicker]]:** Objective established.
+- **[[Lore Galore]] (Session 52):** The joined engine is entrusted to an elemental attendant for intended safekeeping at the Tree of Life; no established installation or use against the Wastes.
+- **[[The Gay Clicker]] (Session 57):** The four-armed skeletal figure takes the engine through an arcane gate after wounding Narci. Mason retrospectively identifies the thief as [[Skeletor]]; the party’s recognition of him at the time is unverified. Narci directs its recovery or destruction.
 
 - **[[Telephone with Emily (Missed Session)]] (Session 71):** Ben recalls with some confidence that Queen Isabel was informed of the encounter with Skeletor and the stolen orbs, and wanted them back. No recovery, destruction or change to Narci’s original objective is established.
+
+**S90 checkpoint:** Retain Time-Critical, Shared, Other, and the campaign-wide Main Quest. The delivery objective ([[Deliver the Hemispheres to Queen Isabel]]) depends on recovery; destruction would require reassessment of that quest rather than fulfill delivery. Neither recovery nor destruction is confirmed.
 
 #### Rewards
 

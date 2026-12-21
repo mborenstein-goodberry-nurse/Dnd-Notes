@@ -13,17 +13,20 @@ home: null
 origin: null
 affiliations: []
 relations:
-- person: '[[Cinderfang]]'
-  type: Killed prior to party encounter; used skull as weapon
-  certainty: Confirmed (party discovery and player clarification, Session 25)
-- person: '[[Gideon]]'
-  type: Allied guardian; protective purpose explained by Narci
-  certainty: Confirmed (Session 52)
+- person: '[[Worlds/Astodan/People/Cinderfang|Cinderfang]]'
+  type: Former adversary killed before the company met the Sovereign
+  certainty: Confirmed discovery S25; exact date of death unknown
+- person: '[[Worlds/Astodan/People/Gideon|Gideon]]'
+  type: Allied guardian of destructive hemisphere
+  certainty: Observed S52–56; purpose explained S57
+- person: '[[Worlds/Astodan/People/Havoc|Havoc]]'
+  type: Archdemon who offered assistance following his defeat
+  certainty: S27; private bargain terms remain restricted
 aliases:
 - Sovereign
 - The Unifier
 - The Infernal Champion
-summary: "Fiend guardian of the life-associated hemisphere; allied with Gideon to protect the orb; slain in Session 56."
+summary: Fiend guardian of the life-associated hemisphere; allied with Gideon to protect the orb; slain in Session 56.
 portrait: null
 tags: []
 ---
@@ -298,11 +301,13 @@ if (mysteries.length) {
 - **[[Free of the Sword]]:** Havoc describes the party's coming fight with the Sovereign.
 - **[[A Soul of Light]]:** The party scouts its approach into the Caldera while seeking the second hemisphere.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]] (Session 22 — inscriptions and reported bargain):** Ancient Abyssal inscriptions name the Unifier, Great Sovereign and Infernal Champion in connection with the Equalizer War and two engines; precise relationship uncertain. Havoc seeks the Sovereign’s defeat, or alternatively soul fragments, for release.
 - **[[Sovereign Fight]] (Session 25):** First documented direct confrontation. The party discovers that the Sovereign previously killed [[Cinderfang]] and sees the dragon's skull wielded in the fight; when he killed the dragon is unknown.
 - **[[Sovereign Fight Part 2]] (Session 26):** After a brutal prolonged struggle, [[Thornwick]] deals the finishing blow. The body falls in the chamber and the life-associated engine hemisphere is recovered from a yellow sphere. The party worries that some of his nine hearts or pods may remain; do not conflate the witnessed defeat with proof that no future threat is possible.
 - **[[Leaving the Battlefield]] (Session 27):** The party sees his corpse near a chamber opening; operating the throne's **expel** control sends it through an aperture beneath the floor. The Caldera's fiendish occupation has apparently vanished by the time the company departs.
 
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27 — aftermath):** Wonder’s body is restored from a chamber sphere; Isabelle recovers a soul fragment after the corpse is expelled. Their presence in the stronghold does not identify who separated their souls. Havoc claims destruction of at least five hearts satisfies a condition and offers aid; the full terms of his freedom remain unknown.
 - **[[Lore Galore]] (Session 52):** Appears alive outside the city with [[Gideon]] and combined angelic and demonic armies. A12 02:04–02:09; visible lashes/wounds remain. His witnessed defeat and apparent corpse in Sessions 26–27 remain historical observations.
 
 - **[[Let us Battle!]] (Session 53):** Remains behind the advancing army with [[Gideon]], bearing earlier injuries. The attackers demand the return of something they claim to have safeguarded for millennia; the journal identifies them as guardians of the orb halves. Motives and means of return remain unknown.
@@ -311,10 +316,13 @@ if (mysteries.length) {
 
 - **[[The Gay Clicker]] (Session 57):** Two remaining beating hearts destroyed after his death in Session 56. Speak with Dead provides no useful answers; head subsequently destroyed. Narci concludes the guardians protected the orb halves.
 
+
 ## Additional Details
 
+Dead as of S56; two remaining discovered beating hearts are destroyed in S57, with no others found. Previous return remains unexplained but does not justify reversing the latest observed death. Narci explains the guardians’ common protective purpose without establishing a shared patron or organization.
+
 > [!warning]- Unverified claims
-> The pre-Session-25 cautions remain relevant to earlier chapters. In Session 26 his defeat and the recovered hemisphere are established, but the **exact creature type, divine hierarchy, relationship to the Five Creators, Equalizer War involvement, and the fate of any remaining hearts** are not established. The earlier Dead status reflected the witnessed defeat at the Session-26 checkpoint; Session 52 confirms his return, but not its mechanism. His fiend identity is confirmed in Session 52; he dies again in Session 56 and the remaining hearts are destroyed in Session 57.
+> The pre-Session-25 cautions remain relevant to earlier chapters. In Session 26 his defeat and the recovered hemisphere are established, but at the earlier checkpoint the **exact creature type, divine hierarchy, relationship to the Five Creators, Equalizer War involvement, and the fate of any remaining hearts** were not established. The earlier Dead status reflected the witnessed defeat at the Session-26 checkpoint; Session 52 confirms his return, but not its mechanism. His fiend identity is confirmed in Session 52; he dies again in Session 56 and the remaining hearts are destroyed in Session 57.
 
 
 > [!warning]- ✧ Out-of-Character Knowledge

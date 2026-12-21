@@ -12,9 +12,12 @@ location: null
 home: null
 origin: null
 affiliations: []
-relations: []
+relations:
+- person: '[[Worlds/Astodan/People/Vinear|Vinear]]'
+  type: Self-identified messenger who proclaims the entity’s revival
+  certainty: Vinear’s testimony S57
 aliases: []
-summary: "Unidentified entity whose revival and remaking of the world are proclaimed by Vinear."
+summary: Unidentified entity whose revival and remaking of the world are proclaimed by Vinear.
 portrait: null
 tags: []
 ---
@@ -52,7 +55,7 @@ tags: []
 
 ## Description
 
-An unidentified power represented by [[Vinear]], who proclaims its intended revival and remaking of the world. Its identity, physical form and relationship to the orb thief, the Fox and the Necrotic Spires are unresolved.
+An unidentified power whose proclamation is delivered by [[Vinear]] in S57. The speaker announces intended revival and remaking of the world, threatens opponents and offers mercy to those who pray to him. These are reported intentions, not proof the revival occurred or the entity is definitively identified. Hostile reflects the threats; Unknown remains appropriate because a positive identity is lacking. No established identity with [[Myrkul]], [[Skeletor]] or [[Xerac]], and no confirmed command relationship with them or [[The Fox]].
 
 ## Relationships & Affiliations
 ```dataviewjs

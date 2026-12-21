@@ -4,12 +4,12 @@ date: 04-03-2026
 world: Astodan
 tags: []
 status: Active
-attitude: Mixed
-summary: Capital of the Griffin Empire; Biara defeated, genuine Queen Isabel rescued, remaining hostiles near castle cleared.
+attitude: Friendly
+summary: Capital of the Griffin Empire; Queen Isabel restored, rebuilding underway and resistance largely contained.
 campaigns:
 - Sands of Desolation
 locationType: City
-statusAsOf: '[[Telephone with Emily (Missed Session)]]'
+statusAsOf: '[[Old Friends, New Allies]]'
 parentLocation: '[[Griffin Empire]]'
 map: null
 location: null
@@ -61,13 +61,17 @@ image: null
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
-Capital of the [[Griffin Empire]], containing a mages’ spire and [[Isabel's Castle]]. Known phonetically as Capitolium in the sector terminology, spelling unconfirmed. The streets bear red banners and red-robed scribes preach the queen’s gospel. Armored manticores guard the gates and perches in place of the expected griffins; hallucinating travelers perceive them as griffins. [[Isabelle]] detects fear even among the guards. [[Sir Alabaster]] is reportedly imprisoned by [[Alaric]]. The ruling impostor [[Biara]] is revealed in the castle.
+Capital of the [[Griffin Empire]], containing a mages’ spire and [[Isabel's Castle]]. The sector terminology includes a name heard phonetically as Capitolium; the spelling and whether it is an alternative name for the whole city are unconfirmed. Under the impostor [[Biara]], red banners and scribes preaching the queen’s gospel filled the streets. Manticores replaced griffins at the gates, and [[Isabelle]] detected fear even among the guards. [[Sir Alabaster]] was reportedly imprisoned by [[Alaric]].
 
-The genuine queen returns in Session 70. In Session 71, the party clears manticores and death knights near the castle; Evil Noisy Owlbear later kills BearCrest at an unnamed alchemist’s establishment. The wizard’s tower is visited by Hisirdoux. No complete political or security settlement is established.
+The genuine [[Queen Isabel]] was restored in Session 70 (see [[Restoration of Queen Isabel]]). In Session 71 the party fought hostile forces near the castle, attended the feast and investigated local events. Hisirdoux visited the wizard’s tower. [[Evil Noisy Owlbear]] killed [[BearCrest]] during the encounter at an alchemist’s establishment; in Session 79, BearCrest and the royal alchemist were reported found dead in Griffin Hall’s sub-basement. The cause of the alchemist’s death and precise relationship between the establishment and the named hall are not independently established.
+
+**As of Session 79:** The capital is rebuilding. Griffins fly over the city again, shops reopen, and the Old Guard and imperial forces largely contain residual resistance. The city is friendly toward the adventurers, though recovery does not establish a complete political or security settlement.
 
 ## Notable Locations
 ```dataviewjs
@@ -677,9 +681,9 @@ if (results.length) {
 
 - **[[What Goes Up, Must Come Down]] (Session 70):** Biara defeated in the castle; Queen Isabel rescued.
 
-- **[[Telephone with Emily (Missed Session)]] (Session 71):** Street battle clears remaining hostile forces near the castle; feast and investigations follow.
+- **[[Telephone with Emily (Missed Session)]] (Session 71):** Street battle clears remaining hostile forces near the castle; feast and investigations follow. [[Evil Noisy Owlbear]] kills [[BearCrest]] at an alchemist’s establishment; the cause of the alchemist’s death is not established.
 
-- **[[Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Reconstruction continues; griffins and shops return, Old Guard and imperial forces largely contain remaining resistance. [[Fredrick]] shelters his sons, two cursed Hell Knights who escape with the party’s help.
+- **[[Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** BearCrest and the royal alchemist are reported found dead in Griffin Hall’s sub-basement. Reconstruction continues; griffins and shops return, Old Guard and imperial forces largely contain remaining resistance. [[Fredrick]] shelters his sons, two cursed Hell Knights who escape with the party’s help.
 
 ## Additional Details
 

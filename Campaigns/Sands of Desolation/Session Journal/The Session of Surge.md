@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 15
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: In New Phyrexia, the party reunites with Joey, finds the Pirate King's court full of secrets, seeks sturdier caravan treads, and suffers a chain of Wild Magic surges that overwhelms any serious business.
 tags: []
@@ -45,7 +41,7 @@ gameDate: Unknown (historical date not verified)
 > > > > - **Market (Extortionists' territory)**
 > > > > - **Tavern**
 > > > > - **Fountain and smithy**
-> > > > - **Pirate King's castle**
+> > > > - **[[Pirate King's Castle|Pirate King's castle]]**
 > >
 > > > [!grid|col-2]
 > > > > [!todo|green no-title no-icon]
@@ -57,7 +53,7 @@ gameDate: Unknown (historical date not verified)
 > > >
 > > > > [!todo|purple no-title no-icon]
 > > > > ### Gains & Conditions
-> > > > - **At the tavern:** Amorpha steals a **Brutalizers necklace** from Joey; Graves later estimates its value at **50–100 gp**, depending on the buyer
+> > > > - **At the tavern:** Amorpha steals a **[[Brutalizers|Brutalizers necklace]]** from Joey; Graves later estimates its value at **50–100 gp**, depending on the buyer
 > > > > - **Caravan:** The magically created treads are deteriorating; the old notes report a tread merchant eventually taking **Owlbear's acorn** as payment after Weary's transformation frightens him
 > > > > - **At the fountain:** Weary's surge leaves him **unable to breathe air** and with **gills**; improvised water and a temporary helmet keep him breathing. Diane casts [[The Wanderer's Guide to the Multiverse/Spells/Cure Wounds|Cure Wounds]]; Weary later uses [[The Wanderer's Guide to the Multiverse/Spells/Dispel Magic|Dispel Magic]] to end his inflated form, provoking another surge
 > > > > - **In the court:** Thornwick becomes tiny, then gains a condition requiring him to **touch an ally at least once per minute** or fall unconscious; an ally's touch revives him at **1 HP**
@@ -97,7 +93,7 @@ gameDate: Unknown (historical date not verified)
 
 The company's day in [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]] begins with a practical problem: [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] is still inflated into the purple-blue ball produced by last session's Wild Magic surge. Attempts to lubricate him and maneuver him out of the caravan accomplish little until he uses magic to escape. Once on the street, his awkward, rounded body sends him rolling, and companions must stop him before he gets farther away. A sturdy **wheelbarrow** is found and pressed into service. [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]], newly introduced to the adventuring company, takes an enthusiastic interest in his predicament.
 
-Meanwhile, the temporary caravan treads Weary previously fashioned with [[The Wanderer's Guide to the Multiverse/Spells/Creation|Creation]] are deteriorating. Diane and the others decide to seek sturdier treads in the market, while another part of the group pursues the **[[Worlds/Astodan/Organizations/Phantom Blades|Phantom Blades]]** lead from the previous session. The markets lie within territory associated with the **Extortionists**, one of the Pirate King's five guilds. The group's navigation is less straightforward than hoped.
+Meanwhile, the temporary caravan treads Weary previously fashioned with [[The Wanderer's Guide to the Multiverse/Spells/Creation|Creation]] are deteriorating. Diane and the others decide to seek sturdier treads in the market, while another part of the group pursues the **[[Worlds/Astodan/Organizations/Phantom Blades|Phantom Blades]]** lead from the previous session. The markets lie within territory associated with the **[[Extortionists]]**, one of the Pirate King's five guilds. The group's navigation is less straightforward than hoped.
 
 ### ✧ A Face from the Blood Games
 

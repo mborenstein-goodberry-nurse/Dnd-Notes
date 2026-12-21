@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 37
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "The company awakens at the Mechanical Wonders guild hall, where Thrax requests a delivery from the industrial center. The party meets Kona, who is investigating disappearances and identifies the requested alloy as attuned to necromancy. Arthur and Thornwick reunite with the group, which ends the session amid renewed unrest near the guild."
 tags: []

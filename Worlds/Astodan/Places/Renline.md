@@ -62,6 +62,8 @@ summary: Draconian village with many dragon-descended inhabitants; home to the D
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description

@@ -4,7 +4,7 @@ date: 12-07-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Partially Answered
-summary: Gork’s soul was exchanged to bring Ozzy back, and his body remains unresponsive with the Material Plane party. Who received his soul, where is it, and can it be recovered?
+summary: "Gork’s soul was exchanged to bring Ozzy back. His unresponsive body was last confirmed with the Material Plane party in Session 68. Who received his soul, where is it, and can it be recovered?"
 people:
 - '[[Worlds/Astodan/People/Gork|Gork]]'
 - '[[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]]'
@@ -16,6 +16,7 @@ places:
 - '[[Worlds/Astodan/Places/Crownsburrow|Crownsburrow]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]]'
 lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Hit the Ground Running|Hit the Ground Running]]'
+aliases: []
 tags: []
 ---
 
@@ -28,6 +29,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
@@ -51,7 +54,7 @@ tags: []
 - **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** No new recovery or verification of the body or soul occurs during the main session.
 
 > [!warning]- Session 91 supplemental evidence (OOC)
-> Wiley identifies Gork confined in a soul stone at [[The Demon Royale]], guarded by a lieutenant of Hell. Grayson indicates he previously could not take it. This answers part of the location question at archivist level only; recipient, exchange mechanism and recovery plan remain unknown. Do not assign this revelation to either party wholesale.
+> Wiley identifies Gork confined in a soul stone at [[Worlds/Astodan/Places/The Demon Royale|The Demon Royale]], guarded by a lieutenant of Hell. Grayson indicates he previously could not take it. This answers part of the location question at archivist level only; recipient, exchange mechanism and recovery plan remain unknown. Do not assign this revelation to either party wholesale.
 >
 > *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*
 

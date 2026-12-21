@@ -10,7 +10,7 @@ aliases:
 - Thornwick Nightshade
 tags: []
 attitude: Helpful
-alignment: Chaotic Good
+alignment: null
 statusAsOf: '[[Quicky Licky Thornwicky]]'
 player: Dalton
 race: '[[Fairy]]'
@@ -20,7 +20,11 @@ level: 17
 startingLevel: 9
 home: '[[Feywild]]'
 location: '[[Shadowfell (Astodan)]]'
-affiliations: []
+affiliations:
+- organization: '[[Worlds/Astodan/Organizations/Fey Fairy Alliance|Fey Fairy Alliance]]'
+  role: Former king
+  status: Former
+  certainty: Thornwick testimony and preexisting kingdom record; formal name unverified
 relations:
 - person: '[[Baba Eris Whitewood]]'
   type: Enemy; Thornwick attributes his exile and skull curse to her
@@ -28,6 +32,24 @@ relations:
 - person: '[[Gork]]'
   type: Has sidekick
   certainty: Confirmed (December 4–5 clarification)
+- person: '[[Worlds/Astodan/People/Johnwick Nightshade|Johnwick Nightshade]]'
+  type: Son
+  certainty: Confirmed; name verified by retrospective DM clarification
+- person: '[[Worlds/Astodan/People/Thornwick''s Genie Patron|Thornwick''s Genie Patron]]'
+  type: Efreeti pact patron
+  certainty: Thornwick testimony S64–65; S72 manifestation
+- person: '[[Worlds/Astodan/People/The Fox|The Fox]]'
+  type: Personal enemy; inflicted soul-linked wing injury
+  certainty: S72/75 direct hostility; other connections uncertain
+- person: '[[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]]'
+  type: Companion and rescuer
+  certainty: S43 rescue and S64 gratitude/leverage disclosure
+- person: '[[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]]'
+  type: Companion and rescuer; committed to help find Johnwick
+  certainty: S43 rescue and S66 commitment
+- person: '[[Worlds/Astodan/People/Thrax|Thrax]]'
+  type: Adversarial contact who discussed his axe and missing son
+  certainty: S38; claim of knowledge not independently verified
 image: '[[z_Assets/Sands of Desolation/Thornwick.jpg]]'
 party: Shadowfell
 ---
@@ -76,7 +98,7 @@ Thornwick Nightshade is a **fairy and exiled king** whose face bears a **skull f
 
 ## Background & History
 
-Thornwick says [[Baba Eris Whitewood]] ruined his kingdom, exiled him from the Fey realm, and attached the skull to his face. Her defeat did not resolve his curse. Recovering his signet ring restored memories of his family, including a missing son. [[Diane]] once scryed on his son in an unidentified castle near a winged undead being. Later apparent sightings or sensed presences have not reunited them. During the planar merger he sensed a tether to his son deep in the Shadowfell and subsequently believes he senses him chained within a keep in the distant city. This identification is not independently verified. He was rescued from [[The Pit]] by [[Ozzy]] and [[Damien Castellanos]]; his assistant [[Gork]]'s soul was later exchanged for Ozzy's return.
+Thornwick says [[Baba Eris Whitewood]] ruined his kingdom, exiled him from the Fey realm, and attached the skull to his face. Her defeat did not resolve his curse. Recovering his signet ring restored memories of his family, including a missing son. [[Diane]] once scryed on his son in an unidentified castle near a winged undead being. Baba Eris claimed to raise Johnwick against his father; later deceptive or uncertain sightings and sensed presences have not reunited them. No present condition or precise captor established. During the planar merger he sensed a tether to his son deep in the Shadowfell and subsequently believes he senses him chained within a keep in the distant city. This identification is not independently verified. He was rescued from [[The Pit]] by [[Ozzy]] and [[Damien Castellanos]]; his assistant [[Gork]]'s soul was later exchanged for Ozzy's return.
 
 > [!warning]- Supplemental recollection (OOC)
 > Dalton tentatively recalls [[Thrax]] saying the son would not be in the City of Brass and might already be dead. His recollection is explicitly hazy; neither location nor death is established. See [[Where Is Thornwick's Son]] and [[2026-12-11 Batch 21 Dalton Supplemental Clarifications]].
@@ -336,7 +358,7 @@ if (mysteries.length) {
 - **Personal mystery:** [[Where Is Thornwick's Son|Where is Thornwick's missing son?]] This remains unresolved by the end of Session 12.
 - **[[We Meet the Fox]] (Session 12):** Learned the axe has a curse affecting non-dwarf wielders and changing their stature. [[Diane]] used *[[Greater Restoration]]* to undo the immediate physical transformation. His **separate fused skull-mask curse remained**. A dark visitor taunted him about his kingdom and son and induced him to agree to play an unclear game; no precise binding terms were established. The visitor's identity as [[The Fox|the Fox]] is confirmed only out of character.
 
-- **[[We find Thornwick's Son]] (Session 13):** [[Diane]] successfully scryed upon Thornwick's missing son, tentatively called **Johnwick Nightshade** (spelling unverified), showing him alive in an unknown castle near a winged intelligent undead figure. The figure noticed and destroyed the scrying sensor. Thornwick was relieved yet uneasy. [[The Fox]]'s connection to Thornwick's mask and [[Grayson]]'s coin remains a lead, not proof that the two objects are identical.
+- **[[We find Thornwick's Son]] (Session 13):** [[Diane]] successfully scryed upon Thornwick's missing son, [[Johnwick Nightshade]], showing him alive in an unknown castle near a winged intelligent undead figure. The figure noticed and destroyed the scrying sensor. Thornwick was relieved yet uneasy. [[The Fox]]'s connection to Thornwick's mask and [[Grayson]]'s coin remains a lead, not proof that the two objects are identical.
 - **[[The Session of Surge]] (Session 15):** While in [[New Phyrexia]], Wild Magic briefly made Thornwick miniature and imposed an ally-contact condition. These were temporary effects; their exact carryover should not be assumed.
 
 - **[[Travel & Lore for Weary]] (Session 19):** Received counsel from [[Narci]] about his missing son, responsibility, and what kind of father he would be.
@@ -394,6 +416,13 @@ if (mysteries.length) {
 
 - **[[Quicky Licky Thornwicky]] (Session 78):** Shadowfell party advancement to **Level 17** is confirmed in the opening recap (exact award timing unverified). Receives the Quicky Licky blessing and shared telepathic link.
 
+### Wastes expedition and rescue continuity
+The separate, undated Wastes expedition with Damien after S28 and before S37 explored floating islands and encountered an apparent son in a cave who decayed and called him a failed father. This is not a confirmed sighting of Johnwick. A previously granted Wild Magic Wish causes clothing to reappear, repair or reassert itself whenever removed/destroyed. Evil Noisy Owlbear's private attempt to turn the pair against Diane and Weary failed; Gork was recruited as a guide, details disputed. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 11|Wastes expedition]].
+- S40 capture at the Greymont ball, Missing through S42, escaped S43 after Ozzy and Damien infiltrated The Pit. First Wish transports Thornwick, Damien and possessions to the party; second transports Ozzy. Sylas observed in Oni form by the infiltrators, no race/class or laboratory geography inferred. Ozzy later says leverage motivated her use of a Wish; Thornwick expresses gratitude.
+- S47 loss of Gork evokes grief and anger. Gork's soul exchanged for Ozzy's return; no consent, destruction or permanent impossibility of recovery established. Gork's body last seen by Material Plane party S68; Thornwick's awareness of that is not established.
+- S50 three Wishes: reported change of Johnwick's heart, safe transport outside Renline, weapon promised and received S53. Efreeti unable to restore Arthur. S64 Thornwick explains he wants his son to be well, even if he cannot forgive or reunite; unknown pact price/aura. S72 Fox severs wing connections; Damien assists in relearning walking. Patron offers aid after 2–3 days or possible stronger boon after one week without flight or relying on genie repair. S75 one wing restored at spire's destruction, S78 flies with impairment; no established fulfillment, breach or boon.
+- S75 Fox claims Johnwick wants to see his father and lacks mouth and legs, unverified; Thornwick vows to erase the Fox. S78 risks his life to activate paired bombs, asks others to save his son if he dies. Northern spire satisfies condition for secret entrance; route not yet disclosed. [[Reunite Thornwick with His Son]] remains active.
+
 ## Additional Details
 
 
@@ -401,13 +430,15 @@ if (mysteries.length) {
 
 ### Unique Abilities
 
+**Build (OOC):** Level 17 Fairy Fighter; S78 recap confirms level. The undated Dalton attack reference (see source and artwork below) supports Fighter — Rune Knight (Giant's Might, Fire Rune), Rogue — Swashbuckler (Fancy Footwork, Sneak Attack), Barbarian (Rage, Reckless Attack; subclass unknown), and Warlock — The Genie (Genie's Wrath). These are feature-based components; exact level split and feat selection/progression remain unverified. Attack sheet also lists Sharpshooter and Great Weapon Master, Action Surge (one per short rest), thrown Sneak Attack (3d6), Fire Rune (2d6 fire), Trip Attack (1d6, DC 18 STR save or prone for large or smaller), Genie's Wrath (5 fire once per turn), and Hex (concentration, 1d6 necrotic); treat these as undated source entries, not universal or present weapon values. Combined attack calculations are not intrinsic properties of Thorn's Wick; do not apply Waffles's custom stacking rule to Thornwick. Impaired flight and S43 ability-score swap remain qualified; temporary S78 Haste and thought link are not permanent.
+
 - **Inability to Undress:** A lasting magical effect from a Wish accidentally granted by Weary’s Wild Magic surge. Clothing reappears, repairs or reasserts itself if he tries to remove or destroy it. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 11|Wastes expedition]].
 
 ### Inventory
 
-- [[Fairy Avenger|Thorn's Wick]] (Fairy Avenger), received Session 53; original [[Axe of the Dwarven Lords]] lost Session 47.
+- [[Campaigns/Sands of Desolation/Other/Fairy Avenger|Thorn's Wick]] (Fairy Avenger), received Session 53; original [[Campaigns/Sands of Desolation/Other/Axe of the Dwarven Lords|Axe of the Dwarven Lords]] lost Session 47.
 
-- [[Spiked Chain]] and **3 [[Light Bomb|Light Bombs]]** (Session 67).
+- [[Campaigns/Sands of Desolation/Other/Spiked Chain|Spiked Chain]] (S67); three [[Campaigns/Sands of Desolation/Other/Light Bomb|Light Bombs]] originally assigned to Thornwick and three to Damien. Four total expended across two spires; **two remain in party custody**, exact current custodian unconfirmed.
 
 > [!note]- Additional character art
 > **Thornwick on his axe**
@@ -421,4 +452,17 @@ if (mysteries.length) {
 > ![[z_Assets/Sands of Desolation/Thornwick - Attack Sheet - Dalton.png|360]]
 > See [[2026-12-11 Batch 21 Dalton Supplemental Clarifications]] for a transcription summary and build evidence. Do not assign exact multiclass levels or backdate the listed features from this sheet alone.
 
-**Original axe update (S83–84, other party):** [[Axe of the Dwarven Lords]] recovered by Grayson, handed to Weary for eventual return, loaned to Wasabi and subsequently transformed. Grayson has custody; Thornwick’s knowledge of these developments is unestablished. Thorn’s Wick remains his distinct replacement weapon.
+**Original axe update (S83–84, other party):** [[Campaigns/Sands of Desolation/Other/Axe of the Dwarven Lords|Axe of the Dwarven Lords]] recovered by Grayson, handed to Weary for eventual return, loaned to Wasabi and subsequently transformed. Grayson has custody; Thornwick’s knowledge of these developments is unestablished. Thorn’s Wick remains his distinct replacement weapon.
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Dalton’s feature/attack reference and historical clarifications support Fighter (Rune Knight), Rogue (Swashbuckler), Barbarian (subclass unknown), and Warlock (The Genie) components. Exact level split, complete current build and the weapon’s intrinsic properties cannot be established from the feature sheet alone. Preserve confirmed Fighter metadata; do not assign unsupported numerical levels or extra class/subclass values.
+
+> [!note]- Historical character metadata (OOC)
+> Earlier alignment field: **Chaotic Good**. Unverified legacy classification, not a current confirmed alignment.
+
+> [!warning]- Private historical knowledge
+> S6 Fox token evokes sorrow; its relation to Thornwick’s past remains unresolved. Arthur privately confides his disguise; no disclosure to the wider party established. S11–13 dark visitor taunts him, he accepts an unclear game, privately senses a presence associated with his skull mask and Grayson’s coin. Possible knowledge of the Fox’s name is not confirmed party-wide. No proof of identical tokens, a single curse, or that the Fox was responsible for the Wastes false-son encounter.
+
+**Last established inventory and conditions:** family signet ring (historical recovery), [[Campaigns/Sands of Desolation/Other/Thornwick's Pact Ring|pact ring]] worn at neck (interior lounge observed S67), Belt of Giant Strength protected by an earlier Wish; Dalton’s December 16 clarification confirms Thornwick received the Stone Giant Strength belt recovered in S89, not Veldrin (relationship to prior protected belt unverified), Full Soul Gem with **50 souls** stored in Bag of Holding S65, Spiked Chain and Thorn's Wick. The original legendary Axe of the Dwarven Lords was displaced, recovered by Grayson and transformed; not returned. Thorn's Wick hovers, but shared mechanics of the axes or replacement rarity are unconfirmed. Skull curse, clothing Wish and impaired flight remain; S43 Int/Wis swap duration unknown. Temporary S78 Haste / four-person thought link are not lasting abilities.
+
+**S89 belt custody clarification (owner-relayed December 16):** Dalton identifies Thornwick as recipient of the [[Belt of Giant Strength|Belt of Stone Giant Strength]], not Veldrin. Preserve the earlier Wish-protected belt history; no assumption that the two accounts identify the same item or both are simultaneously equipped. Source: [[Reconstruction/Sands of Desolation/Grand Campaign Review/Supplemental and Deferred Evidence Disposition Register|owner-relayed Dalton clarification, December 16, 2026 (DAL-01–04)]].

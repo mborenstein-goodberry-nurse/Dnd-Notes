@@ -107,7 +107,7 @@ aliases:
 | ------------------------ | ------------- | -------------- | -------- | ------------------------------- | ---------- |
 | [[Commune]]              | _Divination_  | 1 Minute _R_   | Self     | 1 minute                        | V, S, M    |
 | [[Contagion]]            | _Necromancy_  | 1 Action       | Touch    | 7 days                          | V, S       |
-| [[Dawn]]                 | _Evocation_   | 1 Action       | 60 Feet  | Concentration, up to 1 minute   | V, S, M    |
+| [[The Wanderer's Guide to the Multiverse/Spells/Dawn\|Dawn]]                 | _Evocation_   | 1 Action       | 60 Feet  | Concentration, up to 1 minute   | V, S, M    |
 | [[Dispel Evil and Good]] | _Abjuration_  | 1 Action       | Self     | Concentration, up to 1 minute   | V, S, M    |
 | [[Flame Strike]]         | _Evocation_   | 1 Action       | 60 feet  | Instantaneous                   | V, S, M    |
 | [[Geas]]                 | _Enchantment_ | 1 Minute       | 60 feet  | 30 days                         | V          |

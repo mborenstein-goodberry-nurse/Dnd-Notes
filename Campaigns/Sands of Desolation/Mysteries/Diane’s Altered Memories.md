@@ -15,6 +15,7 @@ places:
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]]'
 lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon
   On]]'
+aliases: []
 tags: []
 ---
 
@@ -27,15 +28,20 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
 
 ## What We Know
 
-- [[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]]: Diane experienced flashes of childhood and a vision of her village burning; she pushed past a Modify Memory effect. Exact recovered content and whether the spell fully ended remain unknown. Earlier private memories are documented in Diane’s history; no later revelations are imported.
+- **Session 32 — [[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]]:** Diane experienced flashes of childhood and a vision of her village burning; she pushed past a Modify Memory effect. At this checkpoint the exact recovered content and whether the spell fully ended were unknown. This is the first explicit discovery of the memory alteration; earlier private recovered fragments are documented below.
 
 - **Session 45:** [[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] confirms Gavin sealed Diane’s traumatic memories with Modify Memory and helped restore them. She remembers Auriel’s death and the attack. The exact restoring spell remains unknown; the father and pendant questions are separate mysteries.
+
+> [!note]- Earlier private memory — Diane (Sessions 11–12)
+> In [[Campaigns/Sands of Desolation/Session Journal/Amorphous Dreams|Session 11]], Thrax helped Diane recover a childhood memory of a red-and-black, two-headed dragon destroying her home and Gavin carrying her to safety. She questioned the recovered memories in [[Campaigns/Sands of Desolation/Session Journal/We Meet the Fox|Session 12]]. These are earlier personal experiences, not a confirmed discovery of the memory seal at that point or evidence that all companions knew of them. Session 45 establishes Gavin's role; the precise restoring spell, Auriel's final words and dragon attack circumstances remain open.
 
 ## Discoveries
 
@@ -174,6 +180,9 @@ if (!hasAssociations) {
 
 
 ## Related Notes
+
+- [[Diane’s Biological Father]] — separately resolved parentage; pendant and other circumstances remain uncertain.
+- [[The Burning of Diane’s Home]] — separate attack and identity questions.
 
 - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] — earlier private childhood memories and later recovery attempts.
 - [[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]] — memory alteration confronted.

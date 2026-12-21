@@ -5,12 +5,8 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 46
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
-summary: "The twin-headed dragon attacks the summit in Helm, killing the assembled leaders. During the battle, Graves kills Arthur within the shared body and ultimately escapes with the dragon; the treaty had been signed before the attack; the document reportedly survives."
+summary: "The twin-headed dragon attacks the summit in Helm, killing the assembled vassal-state leaders. During the battle, Graves kills Arthur within the shared body and ultimately escapes with the dragon; the treaty had been signed before the attack; the document reportedly survives."
 tags: []
 gameDate: Unknown (historical date not verified)
 ---
@@ -56,11 +52,11 @@ gameDate: Unknown (historical date not verified)
 > > > ### Conditions
 > > > - [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]]: extracted and killed within the shared body
 > > > - Shared body: leg lost; Damien and Soren knocked unconscious
-> > > - All assembled leaders killed by the dragon
+> > > - Assembled vassal-state leaders killed by the dragon; individual identities incomplete
 >
 > > [!tip|session-scenes]- Detailed scene overview (expand)
 > > **Attack on the summit**
-> > - The twin-headed dragon declares its opposition to the gathering and kills the assembled leaders with its breath attack.
+> > - The twin-headed dragon declares its opposition to the gathering and kills the assembled vassal-state leaders with its breath attack.
 > > ---
 > > **Battle and escape**
 > > - The party fights to survive and escape while [[Worlds/Astodan/Places/Helm|Helm]]'s defenses reportedly begin activating. Outside the meeting venue, Graves confronts the shared body, shoots off its leg, then extracts Arthur using a device; Damien and Soren fall unconscious and Isabelle works to get them to safety.
@@ -89,7 +85,7 @@ Arthur dies as a distinct individual within the body shared with [[Campaigns/San
 
 The party continues the battle. [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]] is recalled as being [[The Wanderer's Guide to the Multiverse/Gameplay/Conditions/Paralyzed|paralyzed]] at some point, but the cause, duration, and order of events are not known. By the end of the encounter, Graves mounts the twin-headed dragon or is picked up by it, and they fly away together.
 
-The political contract associated with [[Campaigns/Sands of Desolation/Quest Board/Reunite the Kingdom of Sirvana|reunification of Sirvana]] reportedly survives the attack. Wiley confirms all assembled leaders signed the treaty before the dragon killed them. The document’s survival is a player recollection; its subsequent custody is not established here. The session ends immediately after the battle; no further aftermath is recovered.
+The political contract associated with [[Campaigns/Sands of Desolation/Quest Board/Reunite the Kingdom of Sirvana|reunification of Sirvana]] reportedly survives the attack. Wiley confirms the assembled vassal-state leaders signed the treaty before the dragon killed them. This is not a statement that every signatory or named ruler died. The document’s survival is a player recollection; its subsequent custody is not established here. The session ends immediately after the battle; no further aftermath is recovered.
 
 ## ✧ Questions & Mysteries
 
@@ -107,7 +103,7 @@ The political contract associated with [[Campaigns/Sands of Desolation/Quest Boa
 >
 > **Attendance:** Arthur and Jonks are confirmed by the player; Diane, Weary, Isabelle and Thornwick are carried forward provisionally from the immediately preceding cliffhanger, not independently confirmed for this date. Kona is tentatively recalled; Ozzy and other attendance are unresolved. The Party card groups Diane and Weary, compresses the ordinary entries for layout, and places qualified entries at the bottom. Arthur's death is recorded separately from the shared body's roster status.
 >
-> **Evidence distinctions:** The dragon's statement and Graves's virus description are approximate recollections, not exact dialogue. The dual identity of Thrax and Drax comes from the Session 45 retrospective clarification; the point of in-character discovery remains unknown. The player subsequently confirms that all assembled leaders died in the breath attack, while tentatively recalling that the contract was signed by all by the end. Wiley confirms signing preceded the deaths; individual names and later custody remain unresolved. Do not infer resurrection or replacement signatories. The player and Emily initially assumed Graves meant Damien by his son, but later revelations have made them unsure. No identity is established; later revelations are not imported into this historical narrative. Defense activation, paralysis sequence, and mode of Graves's departure are qualified as uncertain. No permanent condition is inferred from paralysis.
+> **Evidence distinctions:** The dragon's statement and Graves's virus description are approximate recollections, not exact dialogue. The dual identity of Thrax and Drax comes from the Session 45 retrospective clarification; the point of in-character discovery remains unknown. The player subsequently confirms that all assembled leaders died in the breath attack, while tentatively recalling that the contract was signed by all by the end. Wiley confirms signing preceded the deaths; individual names and later custody remain unresolved. Do not infer resurrection or replacement signatories. Later clarification confirms Isabelle signed and survived, Joseph is seen alive in Session 47, and Giles retained the agreement. Gavin and Janus are not individually identified as casualties; the original background rulers are not individually identified as attendees. The player and Emily initially assumed Graves meant Damien by his son, but later revelations have made them unsure. No identity is established; later revelations are not imported into this historical narrative. Defense activation, paralysis sequence, and mode of Graves's departure are qualified as uncertain. No permanent condition is inferred from paralysis.
 >
 > **Following journal and progression:** The original October 10 journal, [[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]], independently records Arthur dying to the Pirate King's gun and mentions a guard under the name Dallas coming to secure the contract (Wiley later corrects this to Giles McCreedy; custody belongs to Session 47). The player was absent October 10; authorship of the recap is not established and it is not identified as Zach's handwritten notes. Do not place Giles’s contract handoff or Kona's death in Session 46 from this recap alone. The October 10 note says the party leveled up two sessions earlier (literally September 26), without giving the level. The player suspects advancement after the October 3 battle but doubts the recap's timing; October 10 was also a previous candidate. Level 14 is established by October 17; exact award date remains unresolved. Retain level 13 provisionally and review the ledger during worldbuilding.
 >

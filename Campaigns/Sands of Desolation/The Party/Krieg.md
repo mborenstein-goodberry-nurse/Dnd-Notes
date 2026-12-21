@@ -9,19 +9,19 @@ status: Player Departed
 aliases: []
 tags: []
 attitude: Unknown
-alignment: Unaligned
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Isabelle 2, Electric Boogaloo|Isabelle 2, Electric Boogaloo]]"
+alignment: Unknown
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Isabelle 2, Electric Boogaloo|Isabelle 2, Electric Boogaloo]]'
 player: Alex
-race: "[[Tiefling]]"
+race: '[[Tiefling]]'
 class: Unknown
-subclass:
+subclass: null
 level: 9
 startingLevel: 9
-home:
-location:
+home: null
+location: '[[Worlds/Astodan/Places/Anvil''s Flame|Anvil’s Flame]]'
 affiliations: []
 relations: []
-image:
+image: null
 ---
 # Krieg
 
@@ -61,7 +61,7 @@ image:
 
 ## Description
 
-**Level history (OOC):** Starting level 9 (Session 4); current/final level 9 at the Session 37 reconstruction checkpoint, based on shared party progression. Last definite individual appearance Session 4; Session 6 attendance only probable, retirement recapped in Session 10. Level 11 or 12 at retirement is possible; retain conservative 9 pending confirmation.
+**Level history (OOC):** Starting level 9 (Session 4); current/final level 9 at the Session 37 reconstruction checkpoint, based on shared party progression. Last definite individual appearance as the tiefling PC Session 4; Session 6 attendance only probable. Transformation recapped in Session 10; imp form accompanies the company in Session 11. Level 11 or 12 at player departure is possible; retain conservative 9 pending confirmation.
 
 
 
@@ -69,12 +69,11 @@ Known as **Krieg**, expressly compared at the table to the spelling in *Blitzkri
 
 ## Background & History
 
-
-
-Introduced with Grayson and Cain when Xerac gave the party responsibility for the newcomers. An alternate OOC nickname was mentioned but its exact spelling and in-world status were not established.
+Introduced with [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] and [[Campaigns/Sands of Desolation/The Party/Cain|Cain]] when [[Worlds/Astodan/People/Xerac|Xerac]] gave the party responsibility for the newcomers. An alternate OOC nickname was mentioned but its spelling and in-world status are unestablished. By Session 10 he had become an imp/sidekick, the in-world explanation for Alex leaving active play; in Session 11 he still accompanied the company. The permanence and mechanics of this transformation are unknown.
 
 ## Personality & Motivations
 
+His introduction presents a confident tiefling despite uncertainty about his circumstances. No lasting personal goal or additional allegiance is established.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -310,14 +309,23 @@ if (mysteries.length) {
 - **Sessions 5–6:** Listed with the party during the Towers expedition, but the recordings do not independently establish Krieg's attendance at the Gideon battle or during the later cave camp. His last confirmed individual appearance remains Session 4.
 
 - The opening recap to [[Isabelle 2, Electric Boogaloo|Session 10]] says Krieg became an **imp/sidekick**. The user recalls this as the in-world explanation for player Alex leaving the campaign. The exact timing may have been late Session 9; there is no direct Session 10 recording.
-- Keep **`subtype: PC` and `player: Alex`** to preserve historical identity. `Retired` means no longer an active player-controlled character, **not** a confirmed departure from the fictional party. The historical tiefling race remains documented; the scope/permanence of the imp transformation was not established.
+- Keep **`subtype: PC` and `player: Alex`** to preserve historical identity. `Player Departed` records Alex’s departure from active play, **not** a confirmed departure from the fictional party. The historical tiefling race remains documented; the scope/permanence of the imp transformation was not established.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Amorphous Dreams|Amorphous Dreams]] (Session 11):** Continues with the company as a small imp companion in Anvil’s Flame. Last documented in-world appearance; the Session 10 recap remains the transformation/player-departure checkpoint. No subsequent in-world appearance or separate companion identity is established. S91 supplemental testimony is recorded separately below.
 
 ## Additional Details
 
 
 ### Unique Abilities
 
+**Historical build (OOC):** Tiefling, working level 9 at last supported active PC checkpoint (S4); class unknown. Later level 11–12 is possible but unverified. S10 recap establishes transformation to an imp/sidekick and S11 companion appearance. Keep the same historical PC identity; no presumed Imp statblock, independent companion note, reversible transformation or later advancement.
+
 ### Inventory
+
+Individual gear, sidekick progression and later custody unknown.
+
+> [!note]- Legacy alignment (OOC)
+> Prior recorded alignment: **Unaligned**. Independent confirmation was not located in the in-scope evidence review; current alignment metadata is Unknown. The prior value is retained here for provenance, not established canon.
 
 > [!warning]- Session 91 — whereabouts after the casino’s collapse (OOC)
 > Wiley clarifies Krieg is not alive in Astodan at present, but is not necessarily permanently dead. He has returned to the Abyss (corrected from Hell). No verified current form, exact location or means of return; Player Departed status remains unchanged.

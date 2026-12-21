@@ -3,8 +3,8 @@ type: Mystery
 date: 12-14-2026
 campaign: Sands of Desolation
 world: Astodan
-status: 'Partially Answered'
-summary: 'Xerac’s research alters life; a chained flesh-and-metal test demonstrated possibility, and corrupted faith and elemental energies are observed. Its exact purpose, creators, Experiment No. 3’s mimicry and links between apparatus remain unresolved.'
+status: "Partially Answered"
+summary: 'Experiments seek to alter life; corrupted faith supplies ritual energy, a chained flesh-and-metal test demonstrated possibility, and concentrated elemental magic was found. Precise objectives, Experiment No. 3’s mimicry, individual creators and apparatus relationships remain unresolved.'
 people:
 - '[[Xerac]]'
 - '[[Skeletor]]'
@@ -16,8 +16,9 @@ people:
 organizations: []
 places:
 - '[[Hallowed Bastion]]'
-firstSeen: '[[Experimental Gloryholes]]'
+firstSeen: "[[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]]"
 lastSeen: '[[Lich, Please]]'
+aliases: []
 tags: []
 ---
 # [[The Necropolis Experiments]]
@@ -29,16 +30,21 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
 
 ## What We Know
 
-- **[[Experimental Gloryholes]] (Session 90):** The entrance statues store energy from the corrupted faith of deceased souls, intended for rituals, infusions and experimentation. Grayson obtains **3 charges** for **1d10 additional necrotic damage** through his firearm infusion. Six numbered cells are found; Experiment No. 3 mimics Gavin Aceso, is hostile, and is identified as combining undead and ooze characteristics after its defeat. Anyone says the experiments are intended to alter life. Five cells remain unopened. The exact method, purpose and relationship to other apparatus are unknown.
+- **[[Anyone and Everyone]] (Session 84):** Grayson recalls that Xerac experimented on new undead in the Level 4 laboratory to improve their durability and usefulness. This is former-service testimony, not proof of the exact purpose of every numbered experiment.
+- **[[Experimental Gloryholes]] (Session 90):** The entrance statues store energy from the corrupted faith of deceased souls, intended for rituals, infusions and experimentation. Grayson obtains **3 charges** for **1d10 additional necrotic damage** through his firearm infusion. Six numbered cells are found; Experiment No. 3 mimics Diane’s adoptive father Gavin Aceso, is hostile, and is identified as combining undead and ooze characteristics after its defeat. Anyone says the experiments are intended to alter life. Five cells remain unopened. The exact method, purpose and relationship to other apparatus are unknown.
 
 > [!note]- OOC — Player theory
 > Mason suspects Experiment No. 3 prompted Diane’s thought that Arthur could be in a cell; this is not confirmed.
+
+- **Scope:** The reported broad purpose, stored faith’s intended use and observed mimicry answer meaningful portions of the question. The precise objectives, mechanisms and individual cells remain unknown.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** A chained screaming flesh-and-metal creation is described by the watchers as a failed early test which established possibility. The party disables its door mechanism without unchaining it. The Genitorium wails with souls. Throne-room crystals store concentrated elemental magic in ancient necrotic/interplanar-chaos shells; possible applications do not establish their creator or role in every experiment.
 

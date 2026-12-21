@@ -74,11 +74,11 @@ Some Q&A:
 > Andrew: They raid settlements and caravans
 
 Got some hunting rules from groupme, will screenshot to write out later 
-![[image.png]]
-![[image-1.png]]
-![[image-2.png]]
-![[image-3.png]]
-![[image-4.png]]
+![[z_Assets/image.png]]
+![[z_Assets/image-1.png]]
+![[z_Assets/image-2.png]]
+![[z_Assets/image-3.png]]
+![[z_Assets/image-4.png]]
 
 ## ✧ Questions & Mysteries
 

@@ -5,7 +5,7 @@ world: Astodan
 status: Alive
 summary: Wynn’s sister; survived the destruction of Ember’s Rest with her left arm missing.
 attitude: Friendly
-alignment: Unaligned
+alignment: Unknown
 aliases: []
 tags: []
 campaigns:
@@ -291,8 +291,13 @@ if (mysteries.length) {
 
 - **[[Rest in Embers]] (Session 67):** Rescued by [[Wynn]] and treated by the adventurers; remains in the settlement while they depart toward the spires.
 
+- **Session 67, continued:** Ozzy asks Tessa about Wynn’s banishment but does not obtain its explanation. Wynn spends time with Tessa before rejoining the expedition; she remains with Char and the survivors.
+
 ## Additional Details
 
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
+
+> [!note]- Legacy alignment (OOC)
+> Prior recorded alignment: **Unaligned**. Independent confirmation was not located in the in-scope evidence review; current alignment metadata is Unknown. The prior value is retained here for provenance, not established canon.

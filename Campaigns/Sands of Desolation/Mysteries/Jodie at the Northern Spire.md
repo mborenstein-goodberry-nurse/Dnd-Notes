@@ -13,6 +13,7 @@ places:
 - '[[Shadowfell (Astodan)]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]]'
 lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]]'
+aliases: []
 tags: []
 ---
 # [[Jodie at the Northern Spire]]
@@ -24,6 +25,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
@@ -34,6 +37,11 @@ tags: []
 
 > [!note]- Supplemental identification
 > Mason confirms that this is Jodie from the earlier campaign. This does not establish what Aldren or the others know about her earlier history, or why she appeared.
+
+- The invisible shimmer Aldren observes before the detonation is not definitively identified as Jodie. Her appearance does not establish prior presence, responsibility for the explosion or her current purpose.
+
+> [!note]- Historical context
+> Jodie’s reported association with [[Dread]] in the earlier campaign does not establish that she currently holds that mantle, or that the Shadowfell party knows her history.
 
 ## Discoveries
 

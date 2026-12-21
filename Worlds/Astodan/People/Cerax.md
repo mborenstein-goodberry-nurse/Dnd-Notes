@@ -19,6 +19,9 @@ relations:
 - person: '[[Worlds/Astodan/People/Thrax|Thrax]]'
   type: Constituent of combined draconic form
   certainty: Confirmed retrospective; name provisional
+- person: '[[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]'
+  type: Associate who departed Helm with this form
+  certainty: Observed S46; wider arrangement unknown
 aliases:
 - Serrax
 - Zarax
@@ -297,7 +300,14 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Session 46):** The combined dragon attacks the Helm summit and departs with Graves (identity established retrospectively).
 - **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci recognizes the two-headed dragon when asked about it (A12 01:56:20–01:56:40). No new sighting or whereabouts established.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45 — childhood flashback):** The red-and-black dragon with a purple right eye is believed to be the same creature. Its apparent confusion and pain are distinguishable from its deliberate later attack; precise identity, motive and corruption mechanism remain unverified.
+
 ## Additional Details
+
+Cerax is retained for linking the combined form, not counted as a third soul or separate historical Arcana Unleashed member. Earlier shared identity is supported but cannot automatically be called Cerax. The two attacks on Helm are distinct; the historical childhood attacker and the summit attacker are not interchangeable descriptions of intent.
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > This is a form/identity reference, not an additional individual or separate soul. The original journal spells the name Serrax; automated transcript has Zarax. Wiley supplies Cerax provisionally on December 8, 2026, pending a check of his notes; earlier spellings are retained as search aliases only, not in-world aliases. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-08 Batch 15 Supplemental Clarifications|December 8 supplemental clarifications]].
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Strong retrospective corroboration of Drax and Thrax’s earlier shared identity does not establish that the earlier identity was Cerax, their exact separation, or their corruption. Retain the combined-form reference (not a third individual) and provisional spelling.

@@ -1,11 +1,16 @@
 # Deferred Evidence Ledger
+ 
+> [!important] Historical archive — workflow retired
+> **Owner-approved December 20, 2026 (Grand Campaign Review Stage 8, Pass 3).** The Sands of Desolation historical Deferred Evidence / Await Evidence workflow is retired. All original counters, questions, source references, answers and decisions remain below as historical records, not an active recurring review queue. Historical directives in the preserved text, including batch lookahead, 0/2–2/2 review and arc extensions, are superseded for normal Sands of Desolation live-session maintenance.
+>
+> Final Stage 8 disposition: **37/37 inherited tracking IDs reviewed; 44 cumulative retrospective answers**. See [[Supplemental and Deferred Evidence Disposition Register]] and [[Stage 8 - Pass 3 Review]]. Use Session Questions, Campaign Mysteries and Low Priority per Chapter 15 for new live sessions. Historical outreach is held for reassessment after integration and graduation; new live questions follow the ordinary session process. Stage 8 formal acceptance/local import remains pending the Pass 3 Live Review.
 
 Collect sanitized source dialogue now; integrate only when the historical knowledge boundary permits. Review at each batch start; count relevant evidence opportunities, not simply consecutive batches. See the Batch 19 revised review standard below.
 
 | Source | Topics | Earliest relevance | Status |
 |---|---|---|---|
 | [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/Deferred Evidence/2026-12-03 Drax and Thrax - Soul Split.txt\|Drax and Thrax — Dec 3]] | Membership conflict; soul-split theory | Membership: Session 40; mechanism: unknown | Thrax historical membership reaffirmed by owner in B27; Dec 3 OOC corroboration integrated, exact mechanism unrevealed |
-| [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-01 Arcana Unleashed Clarification.txt\|Arcana Unleashed — Dec 1]] | Portraits, Zayn and Graves cybernetics, Soren | Portrait: Session 40; later lore undated | Historical portrait reference integrated; later lore deferred |
+| [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-01 Arcana Unleashed Clarification.txt\|Arcana Unleashed — Dec 1]] | Portraits, Zayn and Graves cybernetics, Soren | Portrait: Session 40; later lore undated | Historical portrait reference integrated; restricted cybernetics reviewed in Stage 2; source qualifications retained |
 | [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Clarification_Ledger\|Batch 12 player clarifications]] | Anuberath, Skeletor, Asriel; Sorcerer Kingdom and Mausoleum | Session 42 notes; later OOC clarification | Kingdom identity and colony connection confirmed; brothers’ precise roles and chamber nature unresolved |
 | [[Campaigns/Sands of Desolation/Session Journal/We Forget Consent\|We Forget Consent]] (2025-09-12; legacy 48) | Gyles McCreedy; Gork | When this session is reconstructed | Review original journal; likely Giles spelling variant; later developments deferred |
 | [[Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood\|Touching Kona's Wood]] (2025-09-19; legacy 49) and [[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On\|The Meetings Keep Dragon On]] (2025-09-26; legacy 50) | Gyles | When each session is reconstructed | Review original journals; do not backdate |
@@ -14,10 +19,10 @@ Collect sanitized source dialogue now; integrate only when the historical knowle
 | [[Campaigns/Sands of Desolation/Session Journal/Hit the Ground Running\|Hit the Ground Running]] (2026-04-03; legacy 74) | Gork | When this session is reconstructed | Session 68 reviewed; body condition/location integrated; soul still unresolved |
 | [[Campaigns/Sands of Desolation/Session Journal/Halloween One-Shot\|Halloween One-Shot]] and [[Campaigns/Sands of Desolation/Session Journal/Session 84\|Session 84]] | Skeletor | When these records are evaluated | Verify chronology and canon before integrating |
 
-| [[Emily's Discord Hints 2024.txt\|Emily's Discord Hints 2024]] | Source collection; contents not yet classified | Undetermined; assess against relevant session | Deferred — unreviewed for lore integration |
-| [[Emily's Hints 2026 Q2.txt\|Emily's Hints 2026 Q2]] | Dated source collection; May 8 notes corroborate S71 journal | May 8, 2026 / S71 for lines 18–118; other entries individually | May 8 portion reviewed in B21; other dated entries remain deferred |
-| [[Emily's Hints 2026 Q3\|Emily's Hints 2026 Q3]] | Dated source collection; July 9 and July 17 notes | S76 and S77 respectively; later entries individually | July entries reviewed in B22–23; August 15 private mini-session queued for chronological review, not imported into S78 |
-| [[Emily's Trio Flashback 2026 Sep to Nov.txt\|Emily's Trio Flashback 2026 Sep to Nov]] | Dated private character account and OOC theories | September 27 report / S86.5; December 3 exchange held for B27 | September account integrated as The Unforgetting in B26; actual play date unknown; December exchange reviewed in B27, OOC theory updated |
+| [[Emily's Discord Hints 2024.txt\|Emily's Discord Hints 2024]] | Source collection; contents not yet classified | Undetermined; assess against relevant session | Reviewed in Stage 2: private historical clues integrated; uncertain referents retained |
+| [[Emily's Hints 2026 Q2.txt\|Emily's Hints 2026 Q2]] | Dated source collection; May 8 notes corroborate S71 journal | May 8, 2026 / S71 for lines 18–118; other entries individually | May 8 reviewed in B21; remaining dated entries reviewed in Stage 2, Karnet and Soren evidence integrated |
+| [[Emily's Hints 2026 Q3\|Emily's Hints 2026 Q3]] | Dated source collection; July 9 and July 17 notes | S76 and S77 respectively; later entries individually | July/August entries reviewed; S80.5 already integrated, Stage 2 restores additional S76 opening; no backdating to S78 |
+| [[Emily's Trio Flashback 2026 Sep to Nov.txt\|Emily's Trio Flashback 2026 Sep to Nov]] | Dated private character account and OOC theories | September 27 report / S86.5; December 3 exchange held for B27 | September account integrated as The Unforgetting in B26; actual play date unknown; December exchange reviewed B27 and reconciled in Stage 2 |
 | [[Emily's VM 5.12.2026 (transcribed on 03-Dec-2026 18-12-43).txt\|Emily's VM 5.12.2026 (transcribed on 03-Dec-2026 18-12-43)]] and [[Emily's VM 5.12.2026 (transcribed on 03-Dec-2026 18-12-43).srt\|timestamped SRT]] | Voice message; TXT and SRT are paired formats of one source | Session 71 / May 8, 2026 (message May 12) | Integrated in B21; liberation, Phoebe’s actions and BearCrest’s death corroborated; queen briefing supplied separately by Ben |
 
 New conversations gathered later can be added with date, source, entities, knowledge boundary and integration status.
@@ -299,6 +304,12 @@ Initial retrospective register, seeded from documented reconstruction review rec
 | B26 / S87–88 regenerative masonry | What makes the stone regenerate? | S89 / B27 | Undead regenerative rebirth, restricted to connected material of the same type and origin; complete manufacturing and enchantment process remains open | Legacy S93 TXT 155–157; [[Reconstruction/Sands of Desolation/Batch Records/Batch 27 - Reconstruction Record#Deferred Evidence review — Batch 27 (December 14, 2026)|B27 review]] |
 | B26 / S88 pendant | Can a stored surge be voluntarily expended or redirected? | S90 / B27 | Negative surge discharged as raw energy through Counterspell, destroying a death crystal; negative effect on counterspelled target offered as an alternative | Legacy S94 TXT 181, 203–205; owner confirmation; [[Reconstruction/Sands of Desolation/Batch Records/Batch 27 - Reconstruction Record#Deferred Evidence review — Batch 27 (December 14, 2026)|B27 review]] |
 
+| B13–27 / Soren patron, Emily B26 pending | Who is Soren’s patron? | Stage 2, December 15, 2026 | Intrix, one patron of the trio manifesting in three forms | December 14 voice report; owner-relayed text; restricted OOC, no in-character recognition inferred |
+| B26 / The Unforgetting, Emily pending | What is Quintex’s connection to the patron? | Stage 2, December 15, 2026 | Concealment alias of Intrix | December 14 owner-relayed text; historical identity reference retained, restricted |
+| B26 / Soren’s flashback, Emily pending | Whose souls entered the body? | Stage 2, December 15, 2026 | Soren (red) and Damien (green) entered Xander’s body; no blue soul | Emily’s December 14 voice report after checking with Wiley; Arthur’s origin remains unresolved |
+| B27 / S89, Emily pending | Can Leshy’s lost maximum HP recover? | Stage 2, December 15, 2026 | Loss of 26 maximum HP permanent | December 14 owner-relayed Emily clarification; residual necrosis and capture unresolved |
+| B27 / S89–90, Emily pending | What is the deity’s name? | Stage 2, December 15, 2026 | Cthulhu, named in character but not recognized by the party | December 14 owner-relayed Emily clarification supersedes tentative OOC-only interpretation; official amulet item name unknown |
+
 Initial seed: eight individually tracked answers; three added in Batch 20 and eight in the initial Batch 21 review and four in the late Dalton clarification (twenty-three total). B21 additions include three historical evidence resolutions and five prior player-clarification answers; not a count of complete multi-part investigations or a resolution-rate denominator. Same-batch clarifications (Wasabi, Jimminey status, queen briefing), within-batch clone mechanics, and already registered treaty chronology are documented separately, not double-counted. Add new rows as questions resolve, preserving original context and knowledge boundaries.
 
 Batch 22 adds three distinct resolutions (26 total). The prior twenty-three entries and historical tally explanation remain intact. Batch 23 adds three distinct resolutions (29 total): two separately tracked spire/inventory confirmations, plus the B21 Wasabi subclass question. Custody remains open; no same-batch character corrections, theories or partial advances counted.
@@ -577,3 +588,86 @@ Checkpoint: normalized S90 (December 11, 2026). Sources: incoming Batch 27 Initi
 ### Register and handoff
 
 36 counted retrospective resolutions (34 prior + 2): regenerative material's operating principle and demonstrated voluntary pendant discharge. These are separately tracked narrow answers, not complete resolutions of the manufacturing or pendant mysteries. Thrax membership was already marked confirmed in incoming ledger, and speech/antimagic duration was previously answered; no duplicate counts. Zach's firearm, other same-batch clarifications, trio survival lead and mystery developments do not add to the factual register. No outstanding evidence clocks closed merely because S90 is the current endpoint. Preserve all earlier dispositions and sources. Only ledger, cumulative record, Watchers mystery and Everyone profile changed in this patch; no journal edits, no quest changes, no new mystery status changes. Final static audit requires a fresh imported vault export; live Obsidian render, import and Git synchronization remain unverified. Campaign-wide review and workflow transition explicitly reserved for later.
+
+## Grand Campaign Review — Stage 2 (December 15, 2026)
+
+**Cutoff:** canonical S90 (legacy 94), December 11, 2026. Later evidence about historical sessions is allowed; no post-cutoff gameplay. Stage 1’s 36 recorded retrospective resolutions plus five distinct narrow questions answered above = **41**. Thrax membership, axe recovery, Veldrin’s deity and domain, and other previously counted answers are not counted again. The private encounter is a substantial source recovery/mystery advance, not a duplicate resolution count. The original historical tally and clocks are retained above.
+
+**New evidence:** [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-14 Supplemental Text Clarifications - Owner Relay|December 14 owner-relayed clarifications]]; Emily’s December 14, 2026 voice report (paired TXT/SRT; one source); [[Reconstruction/Sands of Desolation/Grand Campaign Review/Private Encounter - The Trio in the Pirate Kingdom|restricted private encounter]]. Pass 2 reviewed older November 27 and December 4 recordings, dated supplements, historical hints, and the Drax/Thrax evidence. The two November 27 conversations each have three byte-identical archived copies of each TXT/SRT format; paired formats and copies are one conversation each, not independent corroboration. Original source bytes remain unchanged.
+
+### Reconciliation of inherited carryover (IDs refer to Master Review Register)
+
+| ID(s) | Stage 2 disposition |
+| --- | --- |
+| D001 | Lunitari’s purpose partly known; why she selected Weary remains campaign/profile lore. |
+| D002 | Axes and Veldrin deity/domain prior narrow resolutions preserved; exact weapon mechanics optional follow-up. |
+| D003 | Fox soul-separation addressee remains deferred at owner direction until relevant gameplay; no spoilers. |
+| D004–D007 | Goose subclass/acceptance, cursed skull custody, concealed surges, additional resurrection consequence, BearCrest, Caspian, Shadowfell time, Beaconer Plant, Ozzy orb and whistle/scrolls retain earlier dispositions. Low priority if incidental; unresolved important lore remains open. |
+| D008–D011 | Thornwick pact/efreeti, Raven Queen marks, shadow weapon distribution, infernal contract, Capitolium, duplicate Weary essence, Broken-Heart Locket, Garth promotion and queen’s sources remain qualified unresolved. No duplicate mystery notes or escalation. |
+| D012–D015 | Veldrin bow full mechanics, Necroegg, bomb custody, genie challenge, demilich phylactery, Damien Phantom Blades remain partial or optional as before. Bomb quantity already resolved; no duplicate count. |
+| D016–D020 | Frell/Krell, Slick, Jonks transformation, Qhira race/Gunblade, historical STR/INT swap, companion levels/ram, Potion of Polychromide remain open to the extent already recorded. S76 recovered opening advances Jonks’s history without establishing ultimate mechanism. |
+| D021–D025 | Grayson’s Warlock component prior narrow answer; full build optional. Veldrin child, hidden surges, transformed axe full properties and Phoebe charm expiry remain unresolved. Do not look up unrevealed surges. |
+| D026 | Patron, Quintex connection and soul colors resolved in restricted evidence. Separate December 14 private encounter reconstructed; imprisonment advances separation mystery. Graves’s son, Arthur’s origin, exact apparatus/recall mechanism and chronology remain mysteries. |
+| D027–D028 | Veldrin contaminated pie consequence and caged presence remain unresolved; no new identification or cure. |
+| D029–D031 | Preserve all prior narrow resolutions for voluntary negative pendant discharge, connected material regeneration, speech/antimagic expiry. Remaining pendant modes and full materials process open. |
+| D032 | Thrax membership already resolved; shared-person theory strongly corroborated, exact mechanism and chronology unknown. |
+| D033 | Existing new Await Evidence items retained, without advancing clocks: reptilian duration, other pendant uses/ownership, telepathy source, Grayson's revoked authorization, Sending aftermath and statue encounter. |
+| D034 | Emily’s pending patron/Quintex/soul colors/private report and Leshy loss answered; deity named Cthulhu. Other questions remain pending/nonblocking as listed below. Zach firearm already answered; no repeat demand. |
+| D035–D036 | Preserve campaign mysteries and low-priority gaps; no hidden-story outreach. Everyone’s tracking of healing remains OOC evidence, not proof of motive. |
+| D037 | Source collections reviewed; integrate approved historical hints, preserve raw evidence, distinguish unresolved lore. |
+
+### Outstanding direct follow-ups (no resend)
+
+- Ben: missing lake encounter, Qhira race/Gunblade features, proposed module completion, hammer/scroll properties and alloy exchange. Earlier outreach sent or planned; answers not present.
+- Dalton: Veldrin bow name/mechanics, belt custody, party-directed telepathy distinct from Boofie, elixir outcome, Thornwick weapon properties. No new reply supplied.
+- Emily: official amulet item name (distinct from deity identity), demilich phylactery vs joke, Damien's suspected Phantom Blades membership if useful. Do not ask again for already answered patron, soul colors, or Leshy maximum HP.
+- Wiley: priest name/title and last arena usage undetermined; Death Gazer Gore and Blitzbone now confirmed. No hidden-story questions or repeated demand for unavailable answers.
+- Preserve older factual gaps: Fox Coins, controller of shared body in specific ambiguous scenes, S19 contest winner, exact planar mergers, bargain terms, hemisphere assembler, Machaimia meaning/settlement name, and sender/mechanism of Diane’s mental warning (not Sending). Cinderfang’s bindings method resolved, bargain unresolved; Potion Mix #5 consumption favored on contemporaneous Zach evidence with conflicting retrospective testimony retained.
+- Missing S39/S41 narratives, incidental attendance/loot/combat attributions, departed characters’ uncertain features and unrevealed Wild Magic surges remain documented low-priority gaps. Do not manufacture a narrative or search for spoilers.
+
+### Transition
+
+This is the first reconciliation, not the final semantic audit of all original historical question mentions. Freeze historical evidence clocks during the Grand Review. Stage 8 revisits outstanding items after substantive review; retire Await Evidence only upon approved transition to live session workflow. Preserve the historical ledger and distinguish actual answers from partial and intentional narrative mysteries. New Discord discoveries gathered into Production are deferred to post-review integration.
+
+
+## Grand Campaign Review — Stage 8, Pass 1 (December 20, 2026)
+
+Owner approved the eight evidence inventory and reconciliation standards. Preserve the entire preceding ledger and all historical clock/count dispositions. The 41 prior Stage 2 retrospective answers remain unchanged; D001–D037 are tracking IDs with potentially multiple topics, not a count of unanswered questions.
+
+Use the new restricted [[Supplemental and Deferred Evidence Disposition Register]] for the Stage 8 final semantic review of these entries and prior commitments. Pass 1 maps all 37 inherited IDs to review lanes, without treating the intake as final substantive disposition. Pass 2 will separate actual answered questions, partial answers, useful factual Clarification Needed, gameplay Campaign Mysteries and Low Priority gaps, with no repeat count or hidden-story outreach. Keep Await Evidence clocks frozen until approved Pass 3 retirement of the historical two-batch process; preserve this ledger permanently.
+
+Known post-cutoff owner-relayed Dalton answers and Production's December 15/16 and S91 supplemental records are queued for cross-branch reconciliation and outreach suppression. No later gameplay is inserted into the frozen S90 historical review. No outreach now; validate candidate factual questions after integration/graduation first. See [[Stage 8 - Pass 1 Review]], [[Review Standards and Scope]], [[Live Session Integration - Roadmap Addendum]].
+
+
+## Grand Campaign Review — Stage 8, Pass 2 (December 20, 2026)
+
+Owner confirmed all six Pass 1 Live Review checks, import/commit, then approved all eleven Pass 2 substantive decisions. See [[Stage 8 - Pass 2 Review]] and [[Supplemental and Deferred Evidence Disposition Register]] for exactly one approved crosswalk disposition per D001–D037 inherited cluster, with individual subtopics separately identified. The prior full ledger and original clocks/counts remain intact. No new Await Evidence clocks, hidden story outreach or unrevealed-surge lookup.
+
+### Three additional retrospective answers (44 total)
+
+The earlier **41** distinct recorded resolutions are preserved. Three previously unanswered factual clarifications from Dalton’s December 16 owner-relayed response (recorded in the approved Pass 1 intake as attributed paraphrase; owner again approved them in Pass 2) are now counted:
+
+| New total entry | Origin | Question | Answer | Evidence and treatment |
+| --- | --- | --- | --- | --- |
+| 42 | D012 / D034, B21 follow-up | What is Veldrin’s bow and its primary teleportation mechanic? | Blink Bow +2; three charges per long rest. Boofie accompaniment is existing DM allowance. | DAL-01 in [[Supplemental and Deferred Evidence Disposition Register]], earlier arrow-impact teleport observed. Known, suppressed for outreach; later integration. |
+| 43 | D034, B27 follow-up | Who received the Belt of Stone Giant Strength? | Thornwick, not Veldrin. | DAL-02 owner-relayed player reply; reconcile current custody. |
+| 44 | D033 / D034, B27 follow-up | What grants Veldrin party telepathy? | Telepathic feat; reported near-death catacombs narrative origin. | DAL-03; distinct from Boofie link; integrate subsequently. |
+
+Elixir outcome remains unknown (DAL-04). No increment for earlier Frell spelling correction, prior count, partial mystery advance, uncertain or later gameplay. Stage 8 classifications are review/outreach dispositions only; no character items, Quest or Mystery statuses change with this overlay. Production supplemental evidence and S91 developments have been cross-checked for outreach suppression, not added to S90 gameplay. Retain all past question/response/source evidence and qualified uncertainties.
+
+### Remaining workflow
+
+Use approved provisional clarification queue after integration/graduation only, checking already received answers and prior sent/intended status before owner elects outreach. Preserve unresolved campaign mysteries and low-priority gaps in their appropriate records; retain concealed outcomes. Formal historical two-batch Await Evidence retirement and closeout reserved for Pass 3. Pass 2 owner Live Review/local checkpoint pending; no branch operations performed.
+
+
+## Grand Campaign Review — Stage 8, Pass 3: Historical Deferred Evidence retirement (December 20, 2026)
+
+Owner accepted all six Pass 2 Live Review checks and expressly confirmed import/local Git commit; then approved all seven Pass 3 substantive closeout decisions.
+
+**Final substantive disposition:** 37/37 inherited IDs D001–D037 reviewed (each can contain multiple topics), **44 cumulative distinct retrospective answers** (41 previous + three Dalton resolutions approved Pass 2), no new count in Pass 3. All 90/90 historical main sessions and 27/27 planned reconstruction batches reviewed; gaps S39/S41 and other evidence limitations remain documented, not erased. Canonical S90/legacy S94 cutoff, S49.5 exclusion and private/OOC knowledge limits preserved. Retiring the workflow is not equivalent to resolving all in-world mysteries or closing quests.
+
+Historic evidence counters, approved extensions, review windows and original dispositions permanently retained as archive, **not active**; no further 0/2 or 2/2 scheduling, mandatory rechecks, escalation or historical next-recording lookahead for normal Sands of Desolation live play. New evidence can still be recorded with appropriate dates, uncertainty, attribution and knowledge boundaries. Existing general historical reconstruction procedures remain valid for other historical projects and unchanged in the Handbook.
+
+The [[Supplemental and Deferred Evidence Disposition Register]] is the final Stage 8 crosswalk and answer/outreach/retained-uncertainty register; the provisional historical clarification queue is not a live deadline. After integration and graduation, compare outstanding factual candidates with the integrated data, previously sent/intended status and already received answers, seek owner approval before outreach; no hidden-story questions or unrevealed surge lookup. Genuine mysteries remain in their own records; low priority history remains retrievable. Current-session documentation/mechanics questions can be asked normally through Chapter 15 with owner discretion.
+
+No primary campaign/world note, historical source, status or Production file changed by this closeout. Stage 8 substantive content owner-approved, Pass 3 final Live Review/import/local Git gate pending. Next separate Live Session Integration and canonical transcript renumbering before Stage 9; final branch parity/promotion and retirement only on verified Stage 10 graduation. [[Stage 8 - Pass 3 Review]], [[Live Session Integration - Roadmap Addendum]], [[Master Review Register]].

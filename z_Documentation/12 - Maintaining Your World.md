@@ -116,6 +116,10 @@ As explained in [[z_Documentation/08 - Maps, Images, and Assets|Chapter 8]], map
 
 Review `status`, `attitude`, `headquarters`, `leader`, `parentOrganization` and any directly relevant relations. A leader's death does not establish the successor; the loss of one member does not establish that an organization disbanded. A Person's affiliation records membership and role; the Organization's leader property records leadership. Update both where both facts are established, rather than assuming one automatically writes the other.
 
+**Organization status presumption.** Treat an established organization as `Active` unless meaningful evidence calls its continued existence or operations into question. Mere lack of recent encounters, uncertain leadership, lost political authority, or the death of an individual member or leader does not establish organizational dissolution. Use `Unknown` if existence is inadequately supported or substantial contrary evidence creates genuine uncertainty; explain why in prose. Use `Inactive` only for confirmed cessation of operations without established dissolution, `Disbanded` for confirmed dissolution, and `Destroyed` for confirmed elimination as a functioning organization.
+
+Keep `statusAsOf` tied to the latest relevant actual observation or attributed report, not the file-edit date. An Active status may be a reasonable continued-existence presumption with a historical checkpoint; it does not assert recently verified operations, leadership, membership, headquarters, attitude, or political authority. Preserve the distinction between observation and presumption in the history and description.
+
 ### Quests and Mysteries: close only what the evidence supports
 
 Maintain the objective in the Quest and the question in the Mystery. Add useful progression or discovery entries with journal links. Use the actual quest status selector and preserve the objective's original meaning. A change in priority can legitimately alter the Main Quest without changing any other Quest's status.

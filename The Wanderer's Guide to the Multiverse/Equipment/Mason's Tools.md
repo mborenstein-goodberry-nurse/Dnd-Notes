@@ -5,7 +5,7 @@ Mason's tools allow you to craft stone structures, including walls and buildings
 
 **_Components._** Mason's tools consist of a trowel, a hammer, a chisel, brushes, and a square.
 
-**_[[History]]._** Your expertise aids you in identifying a stone building's date of construction and purpose, along with insight into who might have built it.
+**_[[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]]._** Your expertise aids you in identifying a stone building's date of construction and purpose, along with insight into who might have built it.
 
 **_[[Investigation]]._** You gain additional insight when inspecting areas within stone structures.
 

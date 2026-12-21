@@ -11,6 +11,7 @@ places:
 - '[[Shadowfell (Astodan)]]'
 firstSeen: '[[We Go Under Mourn]]'
 lastSeen: '[[We Go Under Mourn]]'
+aliases: []
 tags: []
 ---
 # [[The Green Haze Above the Shadowfell]]
@@ -22,6 +23,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

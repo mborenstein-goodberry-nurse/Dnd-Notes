@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 27
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "In the Sovereign's chamber, Wonder regains her body and Isabelle recovers a soul fragment. The company secures both engine hemispheres, climbs out of the Caldera, meets the summoned centaur guide Nocturne, and survives a bitter dispute over joining the halves before making its way back to Foo Fighters territory, where Wonder and Warrick reunite."
 tags: []

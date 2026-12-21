@@ -12,7 +12,13 @@ location: '[[Griffin Home]]'
 home: null
 origin: null
 affiliations: []
-relations: []
+relations:
+- person: '[[Worlds/Astodan/People/Queen Isabel|Queen Isabel]]'
+  type: Sovereign he reportedly served as personal aide
+  certainty: Zonk testimony (Session 59)
+- person: '[[Worlds/Astodan/People/Alaric|Alaric]]'
+  type: Reported captor
+  certainty: Zonk testimony (Session 59)
 aliases: []
 summary: "Priest and personal aide to Queen Isabel, reportedly imprisoned by Alaric."
 portrait: null
@@ -53,6 +59,8 @@ tags: []
 ## Description
 
 A priest associated with [[Griffin Home]] and personal aide to [[Queen Isabel]]. According to [[Zonk]], he knows absolute sanctification, which may permit the release of imprisoned souls, and has been imprisoned by [[Alaric]]. Neither the imprisonment nor its cause has been independently verified.
+
+His name is supported by direct table spelling in the recording for Session 59 (legacy Session 65, Recording 18). Griffin Home is his last reported location, not a personally observed appearance. His release or survival after the queen’s rescue is unconfirmed; his knowledge remains a possible lead for Phoebe’s soul gems.
 
 ## Relationships & Affiliations
 ```dataviewjs

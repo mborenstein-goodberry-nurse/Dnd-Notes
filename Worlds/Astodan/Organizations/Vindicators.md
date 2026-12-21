@@ -8,7 +8,7 @@ status: Unknown
 statusAsOf: '[[What Goes Up, Must Come Down]]'
 attitude: Hostile
 organizationType: Military
-parentOrganization: '[[Griffin Empire]]'
+parentOrganization: null
 relations: []
 headquarters: '[[Griffin Empire]]'
 leader: null
@@ -82,12 +82,16 @@ alignment: Unaligned
 >     dv.paragraph("");
 > }
 > ```
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 
 ## Description
 
 An identified military group or rank within the [[Griffin Empire]], encountered at [[Crownsburrow]] and in the capital. They wear ornate armor, some with concealed Infernal markings. [[Vandur Hillcrest]] identifies himself as a Vindicator. Their formal chain of command and relationship to the [[Red Templars]] remain uncertain.
+
+Vandur’s historical membership is confirmed; neither his later affiliation nor his personal transformation or death is established by the group’s involvement in the castle.
 
 ## Purpose & Activities
 
@@ -297,13 +301,47 @@ if (quests.length) {
 ```
 
 
+```dataviewjs
+const current = dv.current();
+
+function matchesOrganization(value, sourcePath) {
+    if (!value) return false;
+    const raw = value.path ?? String(value)
+        .trim().replace(/^!?\[\[/, "").replace(/\]\]$/, "").split("|")[0];
+    const resolved = app.metadataCache.getFirstLinkpathDest(raw, sourcePath);
+    return resolved?.path === current.file.path;
+}
+
+const mysteries = dv.pages('"Campaigns"')
+    .where(m =>
+        String(m.type ?? "").toLowerCase() === "mystery" &&
+        m.world === current.world &&
+        Array.from(m.organizations ?? [])
+            .some(org => matchesOrganization(org, m.file.path))
+    )
+    .sort(m => m.file.name, "asc");
+
+if (mysteries.length) {
+    dv.header(2, "Related Mysteries");
+    dv.table(
+        ["Mystery", "Campaign", "Status"],
+        mysteries.map(m => [
+            m.file.link,
+            m.campaign ?? "-",
+            m.status ?? "Unknown"
+        ])
+    );
+}
+```
+
 ## Campaign History & Knowledge
 
 - **[[Hit the Ground Running]] (Session 68):** Inspect travelers, enforce restrictions, and escort the party to the Red Queen. Eight transform into half-devil hybrids when [[Biara]] is exposed. The [[Omnomicon]] subsequently describes the transformative reinforcement runes; not all Vindicators are proven to bear them.
 
 - **[[What Goes Up, Must Come Down]] (Session 70):** Four Black Guards banished for 24 hours; remaining corrupted paladins burn on Biara’s defeat. This does not establish the fate of every Vindicator.
 
+- **[[Old Friends, New Allies]] (Session 79):** The capital rebuilds and residual resistance is largely contained, without a new confirmed checkpoint for the Vindicators or Vandur Hillcrest’s individual affiliation.
+
 ## Additional Details
 
-**Metadata scope:** [[Griffin Empire]] is the broad geographic base; no exact headquarters building is confirmed. The parent link records broad affiliation with the [[Griffin Empire]] as a state; the encountered Vindicators serve the Red Queen, but their precise reporting hierarchy remains unknown.
-
+**Metadata scope:** [[Griffin Empire]] is the broad geographic base; no exact headquarters building is confirmed. The affiliation with the [[Griffin Empire]] is historical state allegiance; the encountered Vindicators served the Red Queen, but precise reporting hierarchy remains unknown. Parent Organization is unset. The Black Guards in S69–70 are the encountered transformed combatants, not proof of an independent organization or a universal Vindicator transformation.

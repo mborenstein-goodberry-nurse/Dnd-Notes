@@ -1,16 +1,13 @@
 ---
 type: Quest
-subtype: Other
+subtype: Crafting
 priority: 4
 questNum: 30
 date: 12-14-2026
 campaign: Sands of Desolation
 world: Astodan
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
+gameDate: Not set
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
@@ -30,6 +27,7 @@ organizations: []
 mysteries:
 - '[[The Regenerative Material of the Necropolis]]'
 party: Material Plane
+aliases: []
 ---
 ### [[Develop a Necrotic Weapon Module]]
 
@@ -41,22 +39,24 @@ party: Material Plane
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `INPUT[inlineSelect(option(Crafting), option(Delivery), option(Diplomacy), option(Errand/Shopping), option(Fetch), option(Infiltration), option(Investigation), option(Lore), option(Neutralization), option(Rescue), option(Restoration), option(Survival), option(Other)):subtype]`
 > >
-> > **Priority:** `INPUT[inlineSelect(option(1, Urgent and Important), option(2, Important), option(3, Urgent/Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
+> > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
-> > **Quest Giver:** `=this.questGiver`
+> > **Quest Giver:** `=choice(none(this.questGiver), "—", this.questGiver)`
 > >
 > > **Assigned:** `=this.assigned`
 > >
 > > **Party:** `=this.party`
 > >
 > > **Quest #:** `=this.questNum`
+> >
+> > **Aliases:** `INPUT[inlineList:aliases]`
 
 #### Overview
 
-Qhira investigates regenerative masonry and resolves to learn how to infuse its energy into her weapon. The practical objective is distinct from understanding the full ritual and properties of the material.
+Qhira seeks materials for a year-long experiment, then investigates regenerative masonry and resolves to learn how to infuse its energy into her weapon. The weapon module is a specific practical goal, not proof that the broader experiment is complete. The practical objective is distinct from understanding the full ritual and properties of the material.
 
 #### Progression
 
@@ -67,7 +67,12 @@ Qhira investigates regenerative masonry and resolves to learn how to infuse its 
 
 #### Developments
 
-- **[[Krack a Lackin]] (Session 89):** Qhira obtains both tools and proposes creating a necrotic module during the long rest. The forge activation destroys the samples and erases portions of the scroll. Successful creation and the module’s properties are not confirmed.
+- **[[Old Friends, New Allies]] (Session 79):** Qhira joins the expedition seeking material from the Necropolis for a year-long experiment.
+- **[[Penny in the Air...]] (Session 81):** Diane discusses defeating Xerac to permit Qhira’s retrieval of the steel she seeks.
+- **Sessions 85–89:** The group explores the regenerative material and its forge; the complete requirements for fabrication remain unverified.
+- **[[Krack a Lackin]] (Session 89):** Qhira obtains both tools and proposes creating a necrotic module during the long rest. The forge activation destroys the samples and erases portions of the scroll. The recovered scroll was initially full at 15 charges and regains 1d12 charges at dawn; the hammer acts as its conduit. The complete ritual, expenditure and remaining usable text are not established. Successful creation and the module’s properties are not confirmed.
+
+- **[[Experimental Gloryholes]] (Session 90):** Grayson infuses his own flintlock with stored necrotic energy. This is a distinct achievement; no completed Qhira module is established. Keep the practical objective Active.
 
 #### Rewards
 

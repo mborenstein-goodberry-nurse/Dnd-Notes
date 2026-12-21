@@ -10,8 +10,9 @@ people:
 organizations: []
 places:
 - '[[Zorth''s Emporium]]'
-firstSeen: '[[Diamonds are a Girl''s Best Friend]]'
+firstSeen: "[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]]"
 lastSeen: '[[Diamonds are a Girl''s Best Friend]]'
+aliases: []
 tags: []
 ---
 # [[Zorth's True Nature]]
@@ -23,15 +24,18 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
 
 ## What We Know
 
-
-
-- **[[Diamonds are a Girl's Best Friend]]:** A 29 Insight check reveals unusual knowledge and claimed longevity. His shop is stationary with moving entrances; he keeps a captive beholder and has numbered goblin assistants. Regenerate fails permanently due to his master’s restriction.
+- **[[Travel & Lore for Weary]] (Session 19 — background):** Grayson encounters the legless goblin merchant; his precise nature is not established.
+- **[[To the Infinidungeon!]] (Session 28):** Zorth claims an expedition into the Infinite Mausoleum cost him his legs. This is attributed testimony, not a verified cause.
+- **[[Diamonds are a Girl's Best Friend]] (Session 59):** A 29 Insight check reveals unusual knowledge and claimed longevity. Zorth says his shop is stationary in a cave with moving entrances; he describes a captive beholder and numbered goblin assistants. Diane’s Regenerate restores his legs briefly before they detach. Zorth attributes this restriction to his master.
+- His age, source of knowledge, other magical resources and precise nature remain unestablished. Unusual properties alone do not establish that Zorth is something other than a goblin. See [[Zorth]], [[Zorth's Emporium]], [[Who Is Zorth's Master]] and [[The Stellar Alignment]].
 
 ## Discoveries
 

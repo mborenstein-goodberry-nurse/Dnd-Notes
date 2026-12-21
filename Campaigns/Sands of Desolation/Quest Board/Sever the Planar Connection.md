@@ -1,16 +1,13 @@
 ---
 type: Quest
-subtype: Other
+subtype: Neutralization
 priority: 1
 questNum: 14
 date: 12-09-2026
 campaign: Sands of Desolation
 world: Astodan
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
+gameDate: Not set
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
@@ -37,6 +34,7 @@ mysteries:
 - '[[The Necrotic Spires]]'
 - '[[The Fox''s Rise to Power]]'
 party: Shadowfell
+aliases: []
 ---
 ### [[Sever the Planar Connection]]
 
@@ -48,18 +46,20 @@ party: Shadowfell
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `INPUT[inlineSelect(option(Crafting), option(Delivery), option(Diplomacy), option(Errand/Shopping), option(Fetch), option(Infiltration), option(Investigation), option(Lore), option(Neutralization), option(Rescue), option(Restoration), option(Survival), option(Other)):subtype]`
 > >
-> > **Priority:** `INPUT[inlineSelect(option(1, Urgent and Important), option(2, Important), option(3, Urgent/Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
+> > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
-> > **Quest Giver:** `=this.questGiver`
+> > **Quest Giver:** `=choice(none(this.questGiver), "—", this.questGiver)`
 > >
 > > **Assigned:** `=this.assigned`
 > >
 > > **Party:** `=this.party`
 > >
 > > **Quest #:** `=this.questNum`
+> >
+> > **Aliases:** `INPUT[inlineList:aliases]`
 
 #### Overview
 
@@ -68,7 +68,8 @@ party: Shadowfell
 #### Progression
 
 - [x] Enter the Shadowfell
-- [x] Identify the Fox’s refuge
+- [x] Identify the city associated with the Fox’s refuge
+- [ ] Locate the precise refuge and establish access, if that route is pursued
 - [x] Find a possible route into the city
 - [x] Obtain a proposed means of disrupting the convergence
 - [x] Carry out [[Destroy the Spires]]
@@ -89,6 +90,13 @@ party: Shadowfell
 
 - **[[Campaigns/Sands of Desolation/Session Journal/A Change of Feathers|A Change of Feathers]]–[[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]] (Sessions 77–78):** Frell and Slick offer help and a secret entry route. The northern beacon falls, fulfilling [[Destroy the Spires]]. No global change in convergence is established. The route has not yet been disclosed.
 - **Supplemental clarification (December 13, 2026):** The third beacon remains and two Light Bombs are available. Destroying the remaining beacon or attempting to destroy the Fox’s lair are possible courses of action, not committed plans or proven means of severance.
+
+**S90 checkpoint:** The city and potential access routes are identified, not the precise refuge or confirmed entry. [[Destroy the Spires]] is Completed at its established two-beacon minimum. The third stands; two Light Bombs remain. No choice between the potential next courses of action or demonstrable severance of the connection is established. The original return portal is not a substitute for determining whether the planes remain connected.
+
+> [!warning]- Session 91 supplemental evidence (OOC)
+> Wiley describes natural planar focal points at Luciferian Caldera and the Tower of Icarus, a minor infernal merge at the former Demon Royale and a mortal/portal requirement in the ritual enabling the spires. These are context, not evidence the Shadowfell connection is severed, that all breaches work the same way, or that another beacon was destroyed.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*
 
 #### Rewards
 
@@ -179,8 +187,3 @@ for (const [heading, values] of categories) {
 ```
 
 #### Additional Details
-
-> [!warning]- Session 91 supplemental evidence (OOC)
-> Wiley describes natural planar focal points at Luciferian Caldera and the Tower of Icarus, a minor infernal merge at the former Demon Royale and a mortal/portal requirement in the ritual enabling the spires. These are context, not evidence the Shadowfell connection is severed, that all breaches work the same way, or that another beacon was destroyed.
->
-> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

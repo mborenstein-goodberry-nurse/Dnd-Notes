@@ -16,6 +16,7 @@ places:
 - '[[Weary''s Keep]]'
 firstSeen: '[[What the hell happened at Tangambalanga]]'
 lastSeen: '[[Collin Fucks Me In-Game]]'
+aliases: []
 tags: []
 ---
 # The Artifacts of Weary's Keep
@@ -27,17 +28,19 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
 
 ## What We Know
 
-- **[[What the hell happened at Tangambalanga]]:** Hisirdoux acquires the [[Ring of Screech]], which amplifies her voice through Thaumaturgy. It becomes heavier near Jimminey, who has recovered the [[Inscribed Golden Necklace]]. No causal link is established.
-- **[[Battle for Weary's Keep]]:** The ring glows green. The [[Green-Glowing Longsword]] and [[Gold-and-Silver Crown]] appear to share its metal; Jimminey's pocket also glints. Hisirdoux recovers the [[Cursed Skull]], which is cursed and associated with an entity in the manor. Damaging the skull is not expected to harm that entity. Weary wears the crown without an immediate effect.
+- **[[What the hell happened at Tangambalanga]]:** Hisirdoux acquires the [[Ring of Screech]], which permits unlimited use of Thaumaturgy solely to amplify her voice. It becomes heavier near Jimminey, who has recovered the [[Inscribed Golden Necklace]]. The necklace has no confirmed function, and no causal link is established.
+- **[[Battle for Weary's Keep]]:** The ring glows green. The [[Green-Glowing Longsword]] and [[Gold-and-Silver Crown]] appear to share its metal; Jimminey's pocket also glints. Hisirdoux recovers the [[Cursed Skull]], which is cursed and associated with an entity in the manor. Her Arcana check of 27 identifies the curse and associated entity; damaging the skull is not expected to harm that entity. The sword is identified as a magical longsword, but no additional combat properties are established. Weary wears the crown without an immediate effect.
 - Hostile actions coincide with ability-score reductions. The party cannot establish whether the artifacts cause these losses. The sword-and-crown combination is a theory, not a tested function.
-- **[[Collin Fucks Me In-Game]]:** The crown still radiates necrotic energy after the keep begins to recover. Ernon does not recognize it. The skull's final custody remains unclear.
-- The ring's voice amplification is known, but the other functions, origins, possible common purpose and connection to the local corruption remain unresolved. The [[Trembling Tome]] is a separate discovery; no connection to this possible group of objects is established.
+- **[[Collin Fucks Me In-Game]]:** The crown survives Weary’s destruction and still radiates necrotic energy after the keep begins to recover (Arcana 23). Ernon does not recognize it. The skull's final custody remains unclear.
+- Some individual properties are known, but the remaining functions, origins, possible common purpose and connection to the local corruption remain unresolved. “Artifacts” is a narrative grouping, not an established item rarity. The [[Trembling Tome]] is a separate discovery; no connection to this possible group of objects is established.
 
 ## Discoveries
 

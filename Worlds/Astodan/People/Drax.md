@@ -5,11 +5,10 @@ date: 04-30-2026
 world: Astodan
 status: Alive
 attitude: Hostile
-alignment: Unaligned
+alignment: Unknown
 aliases: []
 tags: []
-summary: Drax, Founder of Mechanical Wonders and brother of Thrax; retrospectively identified as part of the twin-headed
-  dragon that attacked the summit.
+summary: Drax, Founder of Mechanical Wonders and brother of Thrax; retrospectively identified as part of the twin-headed dragon that attacked the summit.
 campaigns:
 - Sands of Desolation
 statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]]'
@@ -17,17 +16,20 @@ location: '[[Worlds/Astodan/Places/Helm|Helm]]'
 home: null
 origin: null
 affiliations:
-- organization: '[[Mechanical Wonders]]'
+- organization: '[[Worlds/Astodan/Organizations/Mechanical Wonders|Mechanical Wonders]]'
   role: Founder
-  status: Active
-  certainty: Confirmed
+  status: Unknown
+  certainty: Founder confirmed S7; current standing after S46 unknown
 relations:
 - person: '[[Worlds/Astodan/People/Thrax|Thrax]]'
-  type: Brother; shared draconic form
-  certainty: Brotherhood confirmed in earlier sessions; shared form confirmed retrospectively
+  type: Presented as brother; co-constituent of combined draconic form
+  certainty: Earlier presentation and retrospective combined-form identification
 - person: '[[Worlds/Astodan/People/Cerax|Cerax]]'
-  type: Constituent of shared draconic form
-  certainty: Confirmed retrospective; name provisional
+  type: Combined form in which Drax is a constituent
+  certainty: Corroborated retrospective; name provisional
+- person: '[[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]'
+  type: Associate observed departing Helm with combined form
+  certainty: S46; wider arrangement unknown
 portrait: null
 ---
 
@@ -68,7 +70,7 @@ portrait: null
 At his first recorded appearance in Session 3, Drax presented as an imposing **red dragonborn**, wearing armor beneath his clothing and carrying two swords. His true draconic nature was **not known to the party then**. Later records establish other aspects of his identity, but those were not known at this first encounter.
 
 - **Session 7:** Diane reunited with Drax at the [[Worlds/Astodan/Organizations/Mechanical Wonders|Mechanical Wonders]]' forge in [[Worlds/Astodan/Places/Anvil's Flame|Anvil's Flame]]. He and his brother [[Worlds/Astodan/People/Thrax|Thrax]] were introduced as Founders. Drax judged the hemisphere extraordinarily old (possibly from the Equalizer War), fitted a protective metal plate, and **returned it to the party**.
-- The brothers offered further analysis in exchange for help against the duergar raids. Drax accepted **300 gp** for three commissioned effects: +1 scale mail for Diane (100 gp), +1 bloodwell vial for Weary (50 gp), and *[[The Wanderer's Guide to the Multiverse/Spells/Hex|Hex]]* once per long rest added to the vial (150 gp). A companion supplied 10 gp toward the total; the payer's identity is unknown. **Drax took the equipment for work; completion or delivery was not witnessed** ([[Campaigns/Sands of Desolation/Session Journal/Cave Divers be Like|Session 7]]).
+- The brothers offered further analysis in exchange for help against the duergar raids. Drax accepted **300 gp** for three commissioned effects: +1 scale mail for Diane (100 gp), +1 bloodwell vial for Weary (50 gp), and *[[The Wanderer's Guide to the Multiverse/Spells/Hex|Hex]]* once per long rest added to the vial (150 gp). A companion supplied 10 gp toward the total; the payer's identity is unknown. **Drax took the equipment for work; completion by S12 was later confirmed, but exact delivery was not witnessed** ([[Campaigns/Sands of Desolation/Session Journal/Cave Divers be Like|Session 7]]).
 - `location` is the **last confirmed meeting place**, not a claim Drax remains there permanently.
 
 ## Relationships & Affiliations
@@ -320,6 +322,8 @@ if (mysteries.length) {
 
 ## Additional Details
 
+The combined form’s earlier attack on Diane’s childhood home is a supported identification theory rather than exact confirmed chronology; its apparent confusion, corruption or pain does not establish its motive. The deliberate Helm summit attack is a separate event. The guild’s collective involvement is not established.
+
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
@@ -332,6 +336,12 @@ if (mysteries.length) {
 
 > [!warning]- Private evidence — [[The Unforgetting]]
 > Emily’s September account identifies the fifth figure as Drax, standing apart in thought. The existing roster names Thrax as original fifth member; identity in this vision is unresolved. No membership or shared-identity conclusion inferred. Reported vision from Soren’s perspective, not independently verified historical fact or party knowledge.
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> December 3 Emily corroborates a similar soul split and says she helped develop that story; December 11 Zach states the two were one person and Wiley replies “Yep.” Strong restricted evidence of earlier shared identity, not an exact timeline, original identity, split mechanism or confirmation of identical processes. Compare the separate Intrix/Iferit and trio cases. Thrax is the confirmed historical member of Arcana Unleashed; no additional membership for Drax. The September Soren vision identifies the figure as Drax, which is retained as reported, not definitively corrected. See [[Drax and Thrax Shared Identity Theory]].
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> November 27 retrospective recollection tentatively attributed Diane’s memory alteration to Drax while confusing the two names. Session 45 records Gavin acknowledging that he sealed her traumatic memories. Do not assign an additional memory spell to either dragon without evidence.
 
 > [!warning]- December 16, 2026 — restricted player clarification (OOC)
 > Emily describes Drax and [[Worlds/Astodan/People/Thrax|Thrax]] as having overrun or taken control of the [[Worlds/Astodan/Places/Dwarven Forge|Dwarven Forge]], characterizing it as effectively their kingdom. This is a player-reported territorial development without independent confirmation of its date, scope, political office, military or administrative mechanism, or the brothers’ present locations. Existing location, status, attitude and affiliations remain unchanged; this is not retroactive proof that their earlier Mechanical Wonders role amounted to rule over the kingdom. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].

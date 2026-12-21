@@ -14,6 +14,7 @@ places:
 - '[[Zorth''s Emporium]]'
 firstSeen: '[[Diamonds are a Girl''s Best Friend]]'
 lastSeen: '[[Diamonds are a Girl''s Best Friend]]'
+aliases: []
 tags: []
 ---
 # [[Who Is Zorth's Master]]
@@ -25,6 +26,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
@@ -33,7 +36,12 @@ tags: []
 
 
 
-- **[[Diamonds are a Girl's Best Friend]]:** Zorth says his master prevents his legs from being restored, is not physically present, and limits gifts to Phoebe. He fears causing a war and references undisclosed arrangements. The identity, nature and relationship to the God of the Deep are unresolved.
+- **[[Diamonds are a Girl's Best Friend]]:** Zorth says his master prevents his legs from being restored, is not physically present, and refuses to tattoo Phoebe after recognizing her amulet. He fears disadvantaging his master or provoking conflict, and references the expected stellar alignment and a restricted mural/calendar. The identity, nature and relationship to the God of the Deep are unresolved.
+
+- Zorth distributed the Fox’s cursed coins in Session 52, but this does not establish that he serves the Fox or knew their effects. See [[Zorth]] and [[The Stellar Alignment]].
+
+> [!note]- Private knowledge boundary
+> Phoebe privately consults her deity during the Session 59 encounter; the wider party’s access to that conversation is unestablished. Do not infer shared knowledge or an identified master from this consultation.
 
 ## Discoveries
 

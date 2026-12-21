@@ -5,12 +5,12 @@ world: Astodan
 tags: []
 attitude: Hostile
 summary: Duke Ingrail's estate in the Gilded Lands, where the party was betrayed, imprisoned, and enslaved.
-status: Active
+status: Unknown
 campaigns:
   - Sands of Desolation
 locationType: Manor/Castle
 statusAsOf: "[[Happy Hunger Games!]]"
-parentLocation: "[[Grand Exchange]]"
+parentLocation: '[[Gilded Lands]]'
 map:
 location:
 mapmarker: Landmark
@@ -61,13 +61,15 @@ image:
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
 An estate owned by [[Duke Ingrail]] in the [[Gilded Lands]], reached after the party met him in the [[Grand Exchange]]. Ingrail presented the household as hospitable, with well-kept servants wearing enchanted brass collars. Beneath that appearance, the property housed guards, means of magical restraint, and holding cells used to imprison captives.
 
-The precise size, layout, and position of the estate relative to the Grand Exchange are not established by the early-session evidence. Its **current status** is likewise unverified; it was functioning during the party's capture in 2024.
+The precise size, layout, and position of the estate relative to the Grand Exchange are not established by the early-session evidence. Its **current status** is likewise unverified; it was functioning during the party's capture. Duke Ingrail’s later death and wider reports of undead in the Gilded Lands do not establish the estate's ownership, survival or condition.
 
 
 ## Notable Locations
@@ -676,7 +678,7 @@ if (results.length) {
 - **[[Prison Scheming|Session 2.5]]:** Captives were confined in cells below the estate. [[Diane]] and [[Weary]] were held separately; a guard known as Billy secretly helped Weary.
 - **[[Happy Hunger Games!|Session 3]]:** Diane served an elite gathering at the estate, where she met a powerful rose-masked woman and received help from [[Drax]]. Other captives were put to forced labor before the Blood Games.
 
-
+- **[[Old Friends, New Allies]] (Session 79):** Queen Isabel reports widespread undead in the Gilded Lands; no new visit or specific condition of the estate is established.
 
 ## Additional Details
 

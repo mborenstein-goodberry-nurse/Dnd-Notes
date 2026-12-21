@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 21
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "The party destroys the living mound in the Caldera and recovers the sentient sword tied to Weary's missing soul. Jonks's hand is corrupted as he pulls it free, Weary makes an uncertain bargain with the blade, and the group rests amid unanswered questions."
 tags: []

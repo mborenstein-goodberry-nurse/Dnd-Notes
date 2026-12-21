@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 17
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "The company enters Foo Fighter territory, investigates a devastated goblin-and-orc settlement, and hears troubling accounts of its slaughter. A clan chieftain, an unknown killer, the Iron Shadows, and a coin from the Fox raise new questions."
 tags: []
@@ -62,7 +58,7 @@ gameDate: Unknown (historical date not verified)
 > > - Bodies lie throughout the village; its fountain contains blood. The barn appears unremarkable beyond two bodies found there. Accounts say only **two survivors** remain: a child and a goblin chief.
 > > ---
 > > **The chieftain and the investigation**
-> > - **Kenneth Stormjaw** is identified as chieftain of the **Outskirts clan**. The travelers learn that roughly **20–30 clans** exist within Foo Fighter territory.
+> > - **Kenneth Stormjaw** is identified as chieftain of the **[[Outskirts Clan|Outskirts clan]]**. The travelers learn that roughly **20–30 clans** exist within Foo Fighter territory.
 > > - The surviving accounts leave unclear whether one person or multiple attackers destroyed the settlement. A vision or other magical glimpse describes an apparently human, blood-covered figure with a facial scar, red eyes, red hair, and fists as a primary weapon. The exact means of this glimpse is not recorded.
 > > - Jonks wonders if the figure could be the wealthy necromancer he previously fled; the identification is his suspicion, **not established fact**. Arthur is recorded counterspelling an unspecified spell during these events; its caster and purpose are unclear. Diane discusses lore involving fire, but the substance of the explanation does not survive.
 > > ---

@@ -53,7 +53,7 @@ tags: []
 
 ## Description
 
-A well-known human blacksmith working on chainmail when [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] visits. He says he is one of the few humans living here, does not travel, and works by exchanging craftsmanship for future services rather than money. He estimates one to three days depending on complexity and requests that favors be completed within a year.
+A well-known human blacksmith working on chainmail in [[Gilbert's Guild Gate]]. In conversation with [[Ozzy]], he says he is one of the few humans living here and does not travel. He offers custom magical craftsmanship in exchange for future services rather than money, estimating one to three days depending on the complexity of the request. He asks for favors to be completed within one year. His precise residence and any formal guild membership are unconfirmed.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -286,8 +286,10 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Ozzy discusses a magical dagger with radiant damage but declines the favor arrangement and departs without commissioning a weapon (A11 00:19–00:23).
+- **[[Lore Galore]] (Session 52):** Ozzy discusses a possible radiant dagger, including interest in a radiant healing dagger in the future. Frank offers the favor-based arrangement; Ozzy declines for now and leaves without commissioning a weapon (A11 00:19–00:23). No outstanding debt, agreement or weapon acquisition is established.
 
 ## Additional Details
 
 *Indifferent is a provisional attitude classification: cordial commercial discussion, no commitment or personal assistance established.*
+
+Alive is retained under the approved continued-survival standard. His last documented encounter is S52. A single cordial commercial discussion does not establish a lasting partnership or personal allegiance.

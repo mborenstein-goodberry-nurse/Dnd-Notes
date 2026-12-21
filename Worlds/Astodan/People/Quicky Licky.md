@@ -52,7 +52,7 @@ tags: []
 
 ## Description
 
-A giant sentient mushroom that speaks telepathically and produces myconids. Its origin is unknown even to itself. Wants to spread its blessing, expand its hive and rule the surrounding area. Grants consenting visitors [[Haste]] until the end of the day and links their thoughts; a severe crash follows and a second taste could be fatal. These are observed unique effects, not a reusable statblock.
+An enormous sentient mushroom, almost as large as the northern spire, growing in the [[Shadowfell (Astodan)|Shadowfell]] among the myconids it produces. It speaks telepathically, produces spores and nectar, and knows neither how it arrived here nor its origin. It wants to spread its blessing and grow its hive until it rules the area. A consenting taste grants Haste until the end of the day and links recipients' thoughts; a severe crash is expected afterward and a second taste could be fatal. These are unique observed or reported campaign effects, not a complete statblock, formal organization or general myconid ability.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -284,7 +284,9 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[A Change of Feathers|A Change of Feathers]]:** Mushroom discovered near the northern spire.
-- **[[Quicky Licky Thornwicky]]:** Thornwick, Wynn, Aldren and Waffles receive the blessing; refuses harvesting and military assistance.
+- **[[A Change of Feathers]] (Session 77):** The party discovers the enormous mushroom and nearby myconids while traveling toward the northern spire.
+- **[[Quicky Licky Thornwicky]] (Session 78):** Waffles' Nature check of 18 establishes the unusual mushroom and blessing. Four adventurers approach amid spores and psychic pressure. Persuasion 24 secures permission to taste it; the myconids escort Thornwick, Wynn, Aldren and Waffles to the base. All four gain Haste until day's end and linked thoughts. Medicine 21 suggests a severe crash, with a second taste potentially fatal. None takes a second lick. It refuses to bless those who did not approach, allow harvesting, or lend its myconids to the assault.
 
 ## Additional Details
+
+**Attitude:** Mixed reflects conditional assistance, refusal of further help and danger from overconsumption. It did not join the party’s cause. No permanent devotion, affiliation, harvesting agreement or allegiance is established.

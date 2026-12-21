@@ -1,16 +1,17 @@
 ---
 type: Mystery
 date: <% tp.date.now("MM-DD-YYYY") %>
-campaign: <% tp.user.getThisCampaign(tp) %>
-world: <% tp.user.getThisWorld(tp) %>
+campaign: <% JSON.stringify(tp.user.getThisCampaign(tp)) %>
+world: <% JSON.stringify(tp.user.getThisWorld(tp)) %>
 status: Unresolved
-summary: {{VALUE: What is the question?}}
+summary: {{VALUE:mysteryQuestionYaml}}
 people: []
 organizations: []
 places: []
 firstSeen:
 lastSeen:
 <%* tR += await tp.user.getCampaignBanner(tp, 380) -%>
+aliases: []
 tags: []
 ---
 
@@ -23,6 +24,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

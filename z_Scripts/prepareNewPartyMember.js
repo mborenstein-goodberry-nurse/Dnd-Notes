@@ -77,6 +77,7 @@ module.exports = async (params) => {
 
     params.variables.character = character;
     params.variables.player = player;
+    params.variables.playerYaml = JSON.stringify(player).replace(/</g, "\\u003c").replace(/\{/g, "\\u007b");
     params.variables.campaign = campaign;
     params.variables.world = world;
     params.variables.level = level;

@@ -266,7 +266,7 @@ if (unassigned.length) {
 
 
 > [!note]- Former shared-body adventurers
-> [[Shared Body]] — historical physical/roster record, destroyed S78. Individual PC profiles: [[Arthur Morgan]], [[Damien Castellanos]], [[Soren]] (Presumed Dead from the traveling party’s perspective at S79).
+> [[Shared Body]] — historical physical/roster record, destroyed S78. Individual PC profiles: [[Arthur Morgan]], [[Damien Castellanos]], [[Soren]] (Presumed Dead at S79; **Missing** as of S89 after Damien’s Sending).
 
 ## Full historical roster
 

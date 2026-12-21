@@ -4,8 +4,7 @@ date: 12-06-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Unresolved
-summary: Who did Graves mean by his son when demanding him back from Arthur, and what is the significance of his later reference to his boys and
-  apology to Arthur?
+summary: "Who did Graves mean when he demanded the return of his son from Arthur?"
 people:
 - '[[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]'
 - '[[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]]'
@@ -19,6 +18,7 @@ places:
 - '[[New Phyrexia]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]]'
 lastSeen: '[[The Unforgetting]]'
+aliases: []
 tags: []
 ---
 
@@ -31,6 +31,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
@@ -193,3 +195,6 @@ if (!hasAssociations) {
 - [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]]
 - [[Campaigns/Sands of Desolation/Other/Soren|Soren]]
 - [[Worlds/Astodan/People/Intrix|Intrix]]
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> The December 14 report establishes the arriving souls as Damien and Soren in Xander’s body, without a blue soul. The private encounter includes an unnamed sister who assists Damien, Graves’s deception about Arthur and Arthur’s imprisonment. This does not resolve which soul Graves meant by his son, the mother’s identity or the chronology of the procedure. See [[Reconstruction/Sands of Desolation/Grand Campaign Review/Private Encounter - The Trio in the Pirate Kingdom|restricted private encounter]].

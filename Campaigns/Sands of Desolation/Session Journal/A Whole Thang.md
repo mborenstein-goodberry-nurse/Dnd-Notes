@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 34
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: After leaving the Infinite Mausoleum, Mirage and Jingles are apparently lost. The party divides recovered belongings, and Owlbear conducts a burial and receives guidance from Vigor. After resting, Owlbear draws Comet and finds Sprout in the cart. The party crosses into Sirvana proper and encounters hostile guards.
 tags: []

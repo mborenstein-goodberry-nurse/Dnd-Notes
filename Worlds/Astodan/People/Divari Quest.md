@@ -7,7 +7,7 @@ campaigns:
 - Sands of Desolation
 status: Alive
 statusAsOf: '[[Hit the Ground Running]]'
-attitude: Friendly
+attitude: Helpful
 location: '[[Tangambalanga]]'
 home: '[[Tangambalanga]]'
 origin: null
@@ -22,6 +22,18 @@ relations:
 - person: '[[Warrick]]'
   type: Son
   certainty: Confirmed
+- person: '[[Campaigns/Sands of Desolation/The Party/Diane|Diane]]'
+  type: Daughter-in-law
+  certainty: Confirmed
+- person: '[[Worlds/Astodan/People/Wonder|Wonder]]'
+  type: Daughter-in-law
+  certainty: Confirmed
+- person: '[[Worlds/Astodan/People/Wraith King|Wraith King]]'
+  type: Probable former captor
+  certainty: Matching S60/62 descriptions; identity inferred
+- person: '[[Worlds/Astodan/People/Collin Moore|Collin Moore]]'
+  type: Adversary who claims to have tormented the captives
+  certainty: Collin’s claim S62; parents deny seeing a child
 aliases: []
 summary: Weary's mother; found alive and freed from Weary's Keep.
 portrait: null
@@ -61,9 +73,9 @@ tags: []
 
 ## Description
 
-Divari Quest is described as a **blue female tiefling** and the wife of [[Ernon Quest]], in [[Tangambalanga]], [[Griffin Empire]]. The same original note inconsistently labels her as “[[Weary]]'s Father,” apparently a copy-editing error. The family context identifies Ernon and Divari as Weary's parents; the precise wording of the source's parental label should be checked if later materials differ.
+Divari Quest is a **blue female tiefling**, the mother of [[Weary]] and [[Warrick]], and wife of [[Ernon Quest]]. The Quest family operated a prominent metalworking business in [[Tangambalanga]], [[Griffin Empire]]. Her motherhood is explicitly corroborated in Session 60 when Ernon identifies her in the bone-cell dungeon.
 
-*Source: original Google Docs notes, p. 38.*
+*Sources: original Google Docs notes, p. 38; [[What the hell happened at Tangambalanga]].*
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -304,10 +316,14 @@ See [[The Disappearance of Weary's Family]].
 
 - **[[Collin Fucks Me In-Game]] (Session 62):** Freed after the corruption subsides. Ernon explains that they feared [[Warrick]], hid in the mountains, then descended after hearing of newly available land; a wraith imprisoned them. The captor rarely spoke and did not harm them. Ernon receives a sending stone from [[Weary]] for future contact.
 
-- **[[Hit the Ground Running]] (Session 68):** The original journal records the parents reunited with [[Weary]] during the town’s recovery; their other son [[Warrick]]’s fate is not established here.
+- **[[Hit the Ground Running]] (Session 68):** The original journal records the parents reunited with [[Weary]] during the town’s recovery; no reunion or reconciliation with their other son [[Warrick]] is established here.
 
 ## Additional Details
 
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
+
+> [!note]- Reconstruction provenance
+> The original note’s inconsistent “father” label is a superseded copy-editing error; the original source is retained unchanged.
+

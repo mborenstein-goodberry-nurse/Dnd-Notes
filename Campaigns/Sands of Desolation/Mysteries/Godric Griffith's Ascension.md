@@ -11,8 +11,9 @@ people:
 organizations:
 - '[[Arcana Unleashed]]'
 places: []
-firstSeen: '[[The Gay Clicker]]'
+firstSeen: "[[Campaigns/Sands of Desolation/Session Journal/Bring Back Bang!|Bring Back Bang!]]"
 lastSeen: '[[The Gay Clicker]]'
+aliases: []
 tags: []
 ---
 # [[Godric Griffith's Ascension]]
@@ -24,6 +25,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
@@ -32,11 +35,14 @@ tags: []
 
 
 
-- **[[The Gay Clicker]]:** Wynn names Godric as patron; the party recognizes the historical king and Arcana Unleashed member. Current nature and means of gaining divine power are unknown.
+- **[[Highlander Rules]] (Session 40 — historical background):** Isabelle identifies Godric in the historical Arcana Unleashed portrait.
+- **[[Bring Back Bang!]] (Session 55):** Wynn receives Godric’s Blessing; its precise properties and duration are undocumented. This is an earlier meaningful clue, not proof of the means of ascension.
+- **[[The Gay Clicker]] (Session 57):** Wynn names Godric as patron; the party recognizes the historical king and Arcana Unleashed member. Wynn reports researching Godric through the Templars of Fate and Arbiters of Reason with little success. His current nature and means of gaining divine power remain unknown; the patron testimony is not an independently confirmed ascension or direct sighting.
+- **[[What Goes Up, Must Come Down]] (Session 70 — genealogical context):** Queen Isabel’s family tree is recovered. Wiley subsequently confirms her relationship as Godric’s great-great-granddaughter; neither establishes his current nature or ascension mechanism.
 
 
 > [!warning]- Retrospective lore — December 10, 2026
-> Mason reports that Godric disappeared after the Equalizer War. This is supplemental lore, not an in-character discovery at Session 63 or earlier. The manner and date of disappearance and how he can now act as Wynn's patron remain unknown. The broader longevity question is tracked in [[The Longevity of Arcana Unleashed]]. Retain Session 57 as the latest confirmed in-character discovery.
+> Mason reports that Godric disappeared after the Equalizer War. This is supplemental lore, not an in-character discovery at any historical session. The manner and date of disappearance and how he can now act as Wynn's patron remain unknown. The broader longevity question is tracked in [[The Longevity of Arcana Unleashed]]. Retain Session 57 as the latest confirmed in-character discovery.
 
 ## Discoveries
 

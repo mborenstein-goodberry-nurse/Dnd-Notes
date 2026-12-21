@@ -5,7 +5,7 @@ date: 11-18-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Unknown
+status: Alive
 statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]]'
 attitude: Unknown
 location: null
@@ -32,7 +32,8 @@ relations:
   type: Associated arch-being
   certainty: Player account (retrospective)
 aliases: []
-summary: One of the Five Creators, described by Narci as operating in the shadows; Kona apparently received communication in Session 43.
+summary: One of the Five Creators, described by Narci as operating in the shadows; Kona apparently received communication
+  in Session 43.
 portrait: null
 tags: []
 ---
@@ -304,19 +305,19 @@ if (mysteries.length) {
 
 No Guile encounter is documented in reconstructed Sands of Desolation Sessions 0-21. The player recalls meeting Guile in an earlier Astodan-series campaign; its precise date and circumstances have not been recovered.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Kona apparently receives communication; content unknown. Intrix is identified as the dream visitor and one of Guile’s associated arch-beings; exact subtype remains uncertain.
+- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Kona apparently receives communication; content unknown. Intrix is identified as the dream visitor and one of Guile’s associated arch-beings; exact subtype was not known from the Session 43 encounter.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci describes Guile as operating in the shadows and says his relative age is uncertain (A12, 01:34:55-01:35:15). This does not establish that he is the oldest, youngest, or leader.
 
 ## Additional Details
 
-**Scope:** No confirmed physical appearance, residence or character status. Kona apparently receives communication in Session 43; direct contact is not established.
+**Scope:** No confirmed physical appearance or residence. Alive is a continued-survival presumption, not a direct sighting. Kona apparently receives communication in Session 43; direct contact is not established.
 
 **Knowledge boundary:** Guile's role within the Five and the identities of his Chosen and arch-beings are retrospective knowledge, not an in-character discovery by Session 21.
 
 **Session 52 knowledge:** Narci describes each of the greater forces as having an associated greater entity and Chosen. The forces cannot ordinarily intervene unless the fabric of existence is severely threatened (A12, 01:32-01:35). The specific earlier-campaign associations and creation chronology below retain their original retrospective provenance.
 
-**Chosen count unresolved:** Narci describes the normal grant of power to one prepared individual (A12, 01:32). The retrospective account of two Chosen for Guile remains attributed to players; neither an exception nor an error is established.
+**Chosen count unresolved:** Narci describes the normal grant of power to one prepared individual (A12, 01:32). The retrospective account of two Chosen for Guile remains attributed to players. S91 restricted evidence further supports multiple Chosen; their exact count, identities and selection rules remain unconfirmed.
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Retrospective world lore and earlier-campaign testimony. Earlier retrospective evidence; only the specific facts documented in the Session 52 history are now shared in-character knowledge.*
@@ -325,11 +326,18 @@ No Guile encounter is documented in reconstructed Sands of Desolation Sessions 0
 >
 > **Standing among the Five (player clarification, November 18, 2026):** Guile is **not the eldest** and is **not an established leader** of the Five. The player tentatively recalls that Guile listens carefully to the other creators before making decisions; this behavior is not a formal rank. The recording opening is too fragmented to establish a separate in-world creator; its unnamed-creator reference may have been out-of-universe.
 >
-> **Chosen and arch-beings (player/fellow-player account):** Guile reportedly has **two Chosen**, associated with his preference for considering more than one mind before deciding. The exact identities are not confirmed; a prior discussion floated **Jordi** as a possibility, not a fact. Guile has two associated arch-beings: [[Worlds/Astodan/People/Iferit|Iferit]] and [[Worlds/Astodan/People/Intrix|Intrix]]; identities are based on earlier player notes, and Intrix's type remains unverified.
+> **Chosen and arch-beings (player/fellow-player account):** Guile reportedly has **two Chosen**, associated with his preference for considering more than one mind before deciding. The exact identities are not confirmed; a prior discussion floated **Jordi** as a possibility, not a fact. Guile has two associated arch-beings: [[Worlds/Astodan/People/Iferit|Iferit]] and [[Worlds/Astodan/People/Intrix|Intrix]]; identities are based on earlier player notes, and Intrix’s type was unverified in these earlier notes; see the restricted later evidence.
 >
 > **DM-confirmed background:** DM Wiley confirmed during the November 18, 2026 PEAK conversation (05:51-06:45) that the Five made the arch-beings roughly 20-50 years after their own origins; this was an approximate estimate, not an exact date. Each arch-being is the eldest of its type. Chosen arose later from sentient beings. At 34:11-35:44, Wiley explained that the Five created other gods as buffers for mortal devotion, avoiding the additional power and competition that directly receiving worship might create. Nothing before the Five is established by recorded history (03:00-03:40).
 >
 > **Reference:** [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Five Creators - Retrospective Working Notes|The Five Creators - Retrospective Working Notes]].
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Emily identifies [[Intrix]] as the Archdevil of Guile and ruler of Hell, paired with [[Iferit]] in a purposeful balance. Intrix is described as the less-good counterpart, not a confirmed D&D alignment. Intrix and Iferit’s earlier fused-soul history is explicitly unknown to characters. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-14 Supplemental Text Clarifications - Owner Relay|December 14 owner-relayed clarifications]] and the December 14 voice report. The two Chosen question remains unresolved.
+
+**Status and scope (Stage 3):** Alive reflects the owner-approved continued-survival standard for an established Creator, not a new direct sighting. No unexplained location or alignment is assigned. Narci’s Session 52 testimony describes the greater forces and their Chosen; it does not establish that all gods, Chosen, vessels or patrons function identically.
+
+Kona’s apparent Session 43 communication is not evidence of patronage or conversion; [[Bahamut]] is his established deity. Guile’s two reported Chosen remain unverified as individuals.
 
 > [!warning]- Session 91 — Chosen succession (OOC)
 > Emily believes selection criteria change each time. She refers to one of his current Chosen having challenged those who acted against her people, providing further evidence for multiple current Chosen, but exact identities, formal count and selection rules remain incompletely established. Do not assign a good/evil pair or change arch-being identities. Emily’s written input and Wiley’s supplemental conversation are player-level evidence, not general party knowledge.

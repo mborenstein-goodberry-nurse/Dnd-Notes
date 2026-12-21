@@ -5,7 +5,7 @@ Using cartographer's tools, you can create accurate maps to make travel easier f
 
 **_Components._** Cartographer's tools consist of a quill, ink, parchment, a pair of compasses, calipers, and a ruler.
 
-**_[[Arcana]], [[History]], [[Religion]]._** You can use your knowledge of maps and locations to unearth more detailed information when you use these skills. For instance, you might spot hidden messages in a map, identify when the map was made to determine if geographical features have changed since then, and so forth.
+**_[[Arcana]], [[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]], [[Religion]]._** You can use your knowledge of maps and locations to unearth more detailed information when you use these skills. For instance, you might spot hidden messages in a map, identify when the map was made to determine if geographical features have changed since then, and so forth.
 
 **_[[Nature]]._** Your familiarity with physical geography makes it easier for you to answer questions or solve issues relating to the terrain around you.
 

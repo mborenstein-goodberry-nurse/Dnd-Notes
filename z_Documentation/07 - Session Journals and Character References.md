@@ -62,7 +62,7 @@ Session 0 can exist without a valid campaign calendar. When the template cannot 
 
 The creation command expects the active note to be at the campaign root. Starting it from a nested note can produce an incorrect destination. Regular journals belong immediately inside `Campaigns/<Campaign>/Session Journal/`; keep them there unless you are deliberately changing the framework.
 
-If the calendar is missing or invalid, normal journal creation reports an error instead of deliberately generating an undated journal. See the troubleshooting section before retrying, especially if a partial note was left behind.
+If the calendar or its current date is unavailable, normal journal creation warns and generates a valid numbered journal with `gameDate: "Not set"` and no `fc-date`. If the actual in-game date becomes known later, enter it deliberately; do not create a duplicate journal.
 
 ### Session numbers, titles and the previous-session link
 
@@ -70,7 +70,7 @@ The filename and the `sessionNum` property serve different purposes. You can ren
 
 The numbering script searches immediately within the campaign's Session Journal folder for notes whose `type` is Session Journal and whose `sessionNum` converts to a finite number. It takes the highest number and adds one; if it finds no eligible numbers, it returns 0. In a normally initialized campaign, Session 0 already exists, so the next number is 1. This is not a gap-filling algorithm. If Session 2 is missing and Session 3 exists, it will produce Session 4, not Session 2.
 
-**Recommended:** use unique whole numbers for normal sessions. An interlude may be numbered 2.5 when it needs to sit between Sessions 2 and 3, but be aware that if 2.5 is the highest number at creation, the script returns 3.5. Correct the new note's number and default filename if you actually intend Session 3. The script does not automatically normalize fractional numbers or detect every duplicate. Do not create several new journals in quick succession without checking that the previous note has been indexed.
+**Recommended:** use unique whole numbers for normal sessions. An interlude may be numbered 2.5 when it needs to sit between Sessions 2 and 3. Normal creation now returns the next whole number above the maximum (for example 3 after 2.5). Create fractional records deliberately by editing their number and filename and review navigation. Blank/invalid values are ignored; the helper does not automatically detect every duplicate. Do not create several new journals in quick succession without checking that the previous note has been indexed.
 
 When it can find the note numbered exactly one less than the new journal, the template inserts a **Previous Session** footer with a link displaying the previous journal's title. This is created once, not a live navigation query. After inserting historical sessions, renumbering, or correcting gaps, review the footer manually. An interlude or a missing previous number may leave this link absent or pointing past an interlude. This is not a reason to invent a journal for a session that did not happen.
 
@@ -93,8 +93,8 @@ The fields at the top of the note are its properties (the underlying YAML frontm
 | `date` | Real-world date, template uses `MM-DD-YYYY` | Date of the session, initially the date the note was created; correct if creating the journal later. |
 | `summary` | Brief text, optionally with wikilinks | Appears in the Session Overview and the campaign's journal tables. |
 | `fc-calendar` | Exact matching calendar name | Identifies the campaign calendar for Calendarium. |
-| `fc-date` | Mapping containing numeric `year`, `month`, `day` | Stores the in-game calendar event date. The template converts the internal zero-based month index to a one-based month value. |
-| `gameDate` | Readable in-game date string | Appears in the journal's Session Overview; separate from the calendar event date. |
+| `fc-date` | Optional mapping containing numeric `year`, `month`, `day` | Stores the in-game calendar event date. The template converts the internal zero-based month index to a one-based month value. |
+| `gameDate` | Readable in-game date string, or `Not set` | Appears in the journal's Session Overview; separate from the calendar event date. |
 | `fc-category` | `Sessions` | Categorizes the record for Calendarium. |
 | `displayDate` | Optional display text | The Campaign Dashboard uses it in preference to `date`. It is not created by the journal template; the full viewer and overview still use `date`. |
 | `banner`, `banner-height`, `content-start-position` | Optional generated appearance properties | A regular journal copies a non-default campaign banner at creation, when one is available. |
@@ -409,17 +409,17 @@ If a Dataview result seems stale, **reload or reopen the affected note first**. 
 
 | Symptom | What to check |
 |---|---|
-| New Session reports no calendar | Inspect the Session Journal folder for an incomplete `New Session` note. In Settings → Calendarium, find or create the calendar with the exact campaign name and set a valid current date. Review any partial note before retrying; avoid duplicating it. |
+| New Session warns of unavailable calendar/date | The numbered journal is valid with `Not set` and no `fc-date`. Configure a matching calendar if you use one; update the existing note only if its actual date is known. Older partial template notes need separate review. |
 | Journal creation still fails with a calendar present | Check the plugin is enabled and has a valid current year, month and day. Confirm QuickAdd and Templater are enabled. Create from the campaign dashboard, not a nested journal. |
 | Template commands appear as literal text or properties are incomplete | The template may not have finished processing. Check Templater and the creation command; preserve any manually entered notes before replacing an incomplete file. |
 | New journal starts at 0 or has the wrong number | Confirm Session 0 and existing journals are directly inside the Session Journal folder with the expected type and numeric session numbers. Check whether metadata is indexed. The algorithm uses the maximum, not the first available gap. |
-| A fractional interlude causes unexpected numbering | Check the previous maximum; the next number is maximum plus one. Correct the new journal to the intended number and filename if necessary, then inspect its previous-session link. |
+| A fractional interlude causes unexpected numbering | Normal creation uses floor(highest valid session number) + 1; after 2.5 expect 3. Check the generated filename, property and Previous Session link; use fractional numbers deliberately. |
 | Previous Session is missing or points to the wrong note | Check the exact preceding number and whether there are duplicate numbers or gaps. The footer was generated once; adjust it to the intended journal when necessary. |
 | A journal is absent from the dashboard but visible in the full viewer | The preview shows only ten rows and requires the matching `campaign` field. Verify its number, type, campaign and folder. |
 | The Index count differs from the viewer count | Compare the highest whole session number with the number of journal files. Session 0, fractional interludes, gaps and duplicates can produce differences. |
 | Journal date differs between views | Check whether `displayDate` exists. Only the campaign preview uses this optional override. The full viewer and standard overview use `date`. |
 | In-game date does not change after advancing the calendar | The journal stores a creation-time snapshot. Correct `fc-date` and `gameDate` only if the recorded date itself was wrong. |
-| A Session 0 shows Not set for the in-game date | This is supported if there was no valid calendar date at creation. Enter the known date later if appropriate. |
+| A Session Journal shows Not set for the in-game date | This is supported if there was no valid calendar date at creation. Enter the known date later if appropriate. |
 | A dashboard card merges into another or loses its styling | Check the nested callout prefixes and separator lines; compare with an untouched journal template. Check the relevant theme and CSS snippets if the markup is correct. |
 | Overview summary is empty but the Log is filled | Enter `summary` separately; it is not extracted from the Log. |
 | Mystery does not list the relevant journal | Check the actual wikilink or first/last discovery reference and the journal's type and folder. Review Chapter 6 for the query scope. |

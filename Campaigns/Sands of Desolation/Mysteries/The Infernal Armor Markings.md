@@ -20,6 +20,7 @@ places:
 - '[[Griffin Home]]'
 firstSeen: '[[Hit the Ground Running]]'
 lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]]'
+aliases: []
 tags: []
 ---
 # [[The Infernal Armor Markings]]
@@ -31,15 +32,18 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
 
 ## What We Know
 
-- **[[Hit the Ground Running]] (Session 68):** Weary detects concealed Infernal markings on armor; the Vindicators’ runes flare as they mutate into half-devil hybrids. A second familiar glyph is examined. The origin and identity remain unknown.
+- **[[Hit the Ground Running]] (Session 68):** Weary detects concealed Infernal control and reinforcement runes on the manticore’s armor and some soldiers’ armor using True Seeing; the Vindicators’ runes flare as they mutate into half-devil hybrids. A second familiar glyph is examined. The origin and identity remain unknown.
 - **[[Omnomicon Question Session]] (Session 68.5):** The Omnomicon says the reinforcement runes increase power at the cost of sanity and humanity, turning wearers into devils; the marking glyph identifies the owner or artist of the item. It does not identify either. No literal D/C monogram is established; “DC glyph” was player shorthand for the check. See [[Infernal Armor Markings]] for established lore.
 
+- **[[What Goes Up, Must Come Down]] (Session 70):** Biara falls and the charm ends; the runes burn away the flesh of the remaining corrupted paladins in the encounter. This does not establish that every Hell Knight was destroyed.
 - **[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Fredrick’s sons, FJ and Henry, retain their minds and seek removal of armor fused with demonic flesh or safe passage out of Griffin Home. The party helps them escape; their curse remains unresolved. No examination establishes that their armor bears the same glyphs as the Vindicators’ armor, or that its maker or mechanism is identical.
 
 ## Discoveries

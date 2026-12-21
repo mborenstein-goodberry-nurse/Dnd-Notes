@@ -1,6 +1,6 @@
 ---
 type: Quest
-subtype: Other
+subtype: Restoration
 priority: 4
 questNum: 21
 date: 12-09-2026
@@ -10,7 +10,7 @@ fc-calendar: Sands of Desolation
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Completed
-summary: Clear the undead threat from Weary’s Keep and free Ernon and Divari Quest; reclaimed in Session 62.
+summary: "Completed in Session 62: cleared the immediate threat from Weary’s Keep, freed Ernon and Divari Quest and reclaimed the keep. Wider corruption and recovery remain separate."
 tags: []
 questGiver: []
 assigned: '[[What the hell happened at Tangambalanga]]'
@@ -32,6 +32,7 @@ mysteries:
 - '[[Collin Moore''s Allegiance]]'
 party: Material Plane
 gameDate: Not set
+aliases: []
 ---
 ### [[Reclaim Weary's Keep]]
 
@@ -43,22 +44,24 @@ gameDate: Not set
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `INPUT[inlineSelect(option(Crafting), option(Delivery), option(Diplomacy), option(Errand/Shopping), option(Fetch), option(Infiltration), option(Investigation), option(Lore), option(Neutralization), option(Rescue), option(Restoration), option(Survival), option(Other)):subtype]`
 > >
-> > **Priority:** `INPUT[inlineSelect(option(1, Urgent and Important), option(2, Important), option(3, Urgent/Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
+> > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
-> > **Quest Giver:** `=this.questGiver`
+> > **Quest Giver:** `=choice(none(this.questGiver), "—", this.questGiver)`
 > >
 > > **Assigned:** `=this.assigned`
 > >
 > > **Party:** `=this.party`
 > >
 > > **Quest #:** `=this.questNum`
+> >
+> > **Aliases:** `INPUT[inlineList:aliases]`
 
 #### Overview
 
-After [[John Athen]] reports attacks and starvation in [[Tangambalanga]], [[Weary]] promises to investigate and help. He holds a claim to [[Weary's Keep]] through the Throne card. Finding his parents imprisoned beneath it gives him an immediate rescue objective. The party seeks to clear the immediate undead threat, free the captives and secure the keep. This does not require identifying the ultimate cause of the corruption or restoring the whole town.
+After [[John Athen]] reports attacks and starvation in [[Tangambalanga]], [[Weary]] promises to investigate and help. He holds a claim to [[Weary's Keep]] through the Throne card. Finding his parents imprisoned beneath it in S60 (completing [[Find Weary's Family]]) gives him an immediate rescue objective. The party seeks to clear the immediate undead threat, free the captives and secure the keep. This does not require identifying the ultimate cause of the corruption or restoring the whole town.
 
 #### Progression
 
@@ -70,9 +73,10 @@ After [[John Athen]] reports attacks and starvation in [[Tangambalanga]], [[Wear
 
 #### Developments
 
-- **[[What the hell happened at Tangambalanga]]:** Weary is recognized as Lord Quest, promises to help the town, and finds his parents. The cell resists attempts to free them.
-- **[[Battle for Weary's Keep]]:** The Wraith King is defeated, but the necrotic leak and imprisonment are not yet resolved.
-- **[[Collin Fucks Me In-Game]]:** Collin betrays the party and retreats after divine intervention. Diane restores Weary to life. The immediate corruption recedes, the parents are freed, and the DM confirms the keep has been reclaimed.
+- **[[What the hell happened at Tangambalanga]] (Session 60):** Weary is recognized as Lord Quest, promises to help the town, and finds his parents. The cell resists attempts to free them.
+- **[[Battle for Weary's Keep]] (Session 61):** The Wraith King is defeated, but the necrotic leak and imprisonment are not yet resolved.
+- **[[Collin Fucks Me In-Game]] (Session 62):** Collin betrays the party and retreats after divine intervention. Diane restores Weary to life. The immediate corruption recedes, the parents are freed, and the DM confirms the keep has been reclaimed. Completed.
+- **[[Hit the Ground Running]] (Session 68):** The family reunites as the lands of Tangambalanga recover. The completed rescue/reclamation is distinct from broader town recovery and the unresolved source of the corruption.
 
 #### Rewards
 

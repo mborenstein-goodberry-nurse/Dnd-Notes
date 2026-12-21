@@ -5,7 +5,7 @@ Source: Ghosts of Saltmarsh
 
 **_You have spent your life aboard fishing vessels or combing the shallows for the bounty of the ocean. Perhaps you were born into a family of fisher folk, working with your kin to feed your village. Maybe the job was a means to an end - a way out of an undesirable circumstance that forced you to take up life aboard a ship. Regardless of how you began, you soon fell in love with the sea, the art of fishing, and the promise of the eternal horizon._**
 
-**Skill Proficiencies:** [[History]], [[Survival]]  
+**Skill Proficiencies:** [[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]], [[Survival]]  
 **Languages:** [[Languages|One of your choice]]  
 **Equipment:** Fishing tackle, a net, a favorite fishing lure or oiled leather wading boots, a set of traveler's clothes, and a belt pouch containing 10 gp
 

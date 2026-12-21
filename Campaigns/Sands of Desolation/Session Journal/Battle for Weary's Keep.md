@@ -119,7 +119,7 @@ Isabelle casts **6th-level [[Summon Beast]]**, gives the summoned land beast her
 
 ### Veldrin turns against the party
 
-[[Veldrin]] begins shooting his own companions. His initial shot toward [[Isabelle]] is deflected by her **[[Shield]]** spell; subsequent attacks endanger [[Weary]] and the rest of the group. His unnatural pallor and behavior become increasingly apparent, but the adventurers do not yet know what has caused the change. He continues to attack them rather than the undead.
+[[Veldrin]] begins shooting his own companions. His initial shot toward [[Isabelle]] is deflected by her **[[The Wanderer's Guide to the Multiverse/Spells/Shield|Shield]]** spell; subsequent attacks endanger [[Weary]] and the rest of the group. His unnatural pallor and behavior become increasingly apparent, but the adventurers do not yet know what has caused the change. He continues to attack them rather than the undead.
 
 [[Hisirdoux]] attempts a spell to compel Veldrin to dance, but he is immune to being charmed. Following her hostile action she feels something on her person draining her: her **[[Strength]] score decreases by 2**, **[[Intelligence]] by 1** and **[[Wisdom]] by 3**. These reductions are described as temporary, although the means of restoring them is not established.
 

@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 8
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: A session missed by Diane. Wiley recalls giants and duergar fighting the party as it began clearing mines and reclaiming the Mechanical Wonders' equipment.
 tags: []

@@ -10,7 +10,7 @@ campaigns:
 locationType: "Continent"
 status: Unknown
 statusAsOf: '[[Diamonds are a Girl''s Best Friend]]'
-parentLocation: "Astodan"
+parentLocation: null
 map: null
 location: null
 mapmarker: null
@@ -61,6 +61,8 @@ image: null
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description

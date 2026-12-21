@@ -4,17 +4,15 @@ date: 12-14-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Unresolved
-summary: Who is the woman Soren recognizes as his mother, what afflicted her, and why did she leave? How does she
-  relate to Graves’s two recorded wives?
+summary: "Who is the woman Soren recognizes as his mother, what afflicted her, and why did she leave?"
 people:
 - '[[Soren]]'
 - '[[Graves Hellborne]]'
-- '[[Sanica Priest]]'
-- '[[Evangeline Tempest]]'
 organizations: []
 places: []
 firstSeen: '[[The Unforgetting]]'
 lastSeen: '[[The Unforgetting]]'
+aliases: []
 tags: []
 ---
 # [[The Identity of Soren’s Mother]]
@@ -26,6 +24,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
@@ -34,7 +34,7 @@ tags: []
 
 > [!note]- Private character and OOC evidence — not shared party knowledge
 > - **[[The Unforgetting]] (Session 86.5):** Soren recognizes a woman with dark hair, blue eyes, a rose tattoo, a glowing facial crack and tears turning to steam as his mother. In a later vision she wears a mask, with black ichor emerging near the tattoo, gives him a coin bearing Xander, and leaves.
-> - Emily’s separate Omnomicon notes identify two recorded wives of Graves. Emily identifies Sanica as a masked head priestess and theorizes that the wives may have been one person; Mason withdrew his attribution of the slug-removing shaman to Sanica and suspects Evangeline instead, but this is uncertain. No wife is established as Soren’s mother, no link to the separate Rose-masked woman mystery is proven, and the mechanical-being hypothesis remains speculative.
+> - Emily’s separate private Omnomicon research reports two deceased wives of Graves: [[Sanica Priest]], reportedly a masked head priestess who died without children, and [[Evangeline Tempest]], reportedly mother of a son and daughter who died of an unknown disease. Emily theorizes the wives may have been one person; Mason withdrew his attribution of the slug-removing shaman to Sanica and suspects Evangeline instead, but this is uncertain. The candidate links belong in this restricted comparison, not speculative visible associated-person metadata. No wife is established as Soren’s mother, no link to the separate Rose-masked woman mystery is proven, and the mechanical-being hypothesis remains speculative.
 
 ## Discoveries
 
@@ -177,3 +177,6 @@ if (!hasAssociations) {
 - [[Graves Wives Shared Identity Theory]]
 - [[Graves’s Son]]
 - [[Trio Origin Theory]]
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> The latest private account identifies the arriving souls as Damien and Soren in Xander’s body. A sister assists Damien in the Pirate Kingdom, unnamed. No new identification of the mother, wives or identity of the original body’s family is established. See [[Reconstruction/Sands of Desolation/Grand Campaign Review/Private Encounter - The Trio in the Pirate Kingdom|restricted private encounter]].

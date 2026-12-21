@@ -53,9 +53,7 @@ tags: []
 
 ## Description
 
-Pong has poisonous skin and a large family. He and his family provide lodging, repairs and provisions at the Drinkie Pad. He locates records relating to Weary’s keep and lands; the exact location is not changed on this evidence.
-
-A Grung serving drinks at the [[Worlds/Astodan/Places/Drinkie Pad|Drinkie Pad]] in [[Worlds/Astodan/Places/Renline|Renline]]. He is yellow with black spots and wears mesh mittens; his name is translated as “Great Warrior.”
+A yellow Grung with black spots and mesh mittens who runs the [[Worlds/Astodan/Places/Drinkie Pad|Drinkie Pad]] in [[Worlds/Astodan/Places/Renline|Renline]]. His name is translated as “Great Warrior.” He has poisonous skin and a large unnamed family. They provide lodging, provisions and repairs to [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] and [[Campaigns/Sands of Desolation/The Party/Weary|Weary]], including restoration of the [[Campaigns/Sands of Desolation/Other/Aceso Aid|Aceso Aid]]. Pong locates records concerning Weary’s keep and lands; their exact map placement remains uncertain.
 
 ## Relationships & Affiliations
 ```dataviewjs

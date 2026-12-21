@@ -14,6 +14,7 @@ places:
   - "[[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]"
 firstSeen: "[[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]]"
 lastSeen: "[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]]"
+aliases: []
 tags: []
 ---
 # [[Campaigns/Sands of Desolation/Mysteries/Who Is Luz|Who Is Luz]]
@@ -25,6 +26,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*

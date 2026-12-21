@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 51
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "The party rests in Renline and commissions repairs to the coach. Weary feeds the hungry orb with raw magic, and the group discovers that the pink resin is actively spreading through the wood."
 tags: []

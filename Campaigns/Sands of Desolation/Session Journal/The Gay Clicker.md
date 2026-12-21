@@ -5,10 +5,6 @@ date: 01-16-2026
 campaign: Sands of Desolation
 world: Astodan
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: The defenders destroy the Sovereign’s remaining hearts, but a four-armed skeletal figure steals the orb from the Tree of Life. Narci
   survives the attack and explains the guardians’ purpose as the Shadowfell begins merging with the Material Plane. Reinforcements join, the adventurers

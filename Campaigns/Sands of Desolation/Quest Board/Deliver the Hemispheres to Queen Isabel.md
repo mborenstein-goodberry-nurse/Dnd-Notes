@@ -7,15 +7,11 @@ date: 11-19-2026
 campaign: Sands of Desolation
 world: Astodan
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
+gameDate: Not set
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active
-summary: Deliver the recovered hemispheres to the genuine Queen Isabel. Isabel is restored and reportedly informed
-  of the theft; delivery remains on hold while the orb is missing.
+summary: "Both halves were recovered and joined; the engine was stolen in S57. Queen Isabel was reportedly informed in S71. Delivery is on hold pending recovery."
 tags: []
 questGiver: '[[Queen Isabel]]'
 assigned: null
@@ -34,6 +30,7 @@ mysteries:
 - '[[The Rejuvenation Engine''s Potential]]'
 - '[[Queen Isabel''s Transformation]]'
 party: Shared
+aliases: []
 ---
 ### [[Deliver the Hemispheres to Queen Isabel]]
 
@@ -45,18 +42,20 @@ party: Shared
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `INPUT[inlineSelect(option(Crafting), option(Delivery), option(Diplomacy), option(Errand/Shopping), option(Fetch), option(Infiltration), option(Investigation), option(Lore), option(Neutralization), option(Rescue), option(Restoration), option(Survival), option(Other)):subtype]`
 > >
-> > **Priority:** `INPUT[inlineSelect(option(1, Urgent and Important), option(2, Important), option(3, Urgent/Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
+> > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
-> > **Quest Giver:** `=this.questGiver`
+> > **Quest Giver:** `=choice(none(this.questGiver), "—", this.questGiver)`
 > >
 > > **Assigned:** `=this.assigned`
 > >
 > > **Party:** `=this.party`
 > >
 > > **Quest #:** `=this.questNum`
+> >
+> > **Aliases:** `INPUT[inlineList:aliases]`
 
 #### Overview
 
@@ -87,12 +86,14 @@ The new objective is to **bring the recovered hemispheres back to Queen Isabel a
 
 - **[[Lore Galore]] (Session 52):** Narci says she has communicated with Queen Isabel and that a group is traveling toward Gaia’s Cradle. The joined [[Rejuvenation Engine]] is transferred to an elemental attendant for intended safekeeping at the Tree of Life. The delivery to the queen is not completed, and no release from the original assignment is established. Keep Active.
 
-- **[[The Gay Clicker]]:** The combined orb is stolen before delivery. Narci’s explanation casts doubt on the original mission; delivery is on hold, neither completed nor formally abandoned. See [[Recover or Destroy the Orb]].
+- **[[The Gay Clicker]] (Session 57):** The combined orb is stolen by a four-armed skeletal figure, retrospectively identified as Skeletor, before delivery. Narci’s explanation casts doubt on the original mission; delivery is on hold, neither completed nor formally abandoned. See [[Recover or Destroy the Orb]].
 
 - **[[Hit the Ground Running]] (Session 68):** The party reaches the castle but the orb is still missing; [[Biara]] is exposed as the impostor. Neither possession of the relics nor delivery to the genuine queen is established. Remains Active but on hold.
 
 - **[[What Goes Up, Must Come Down]] (Session 70):** The genuine queen is freed. No orb delivery occurs.
 - **[[Telephone with Emily (Missed Session)]] (Session 71):** Ben later recalls with some confidence that Isabelle reported the encounter with Skeletor and the theft; Isabel regarded the loss as serious and wanted the orbs back. No explicit cancellation, delivery or release from the objective is established. Retain Active/on hold, priority 5. [[Recover or Destroy the Orb]] tracks the current recovery-or-destruction objective separately.
+
+**S90 checkpoint:** The assembled engine must be recovered for the physical delivery goal to be possible. If [[Recover or Destroy the Orb]] instead ends in destruction, reassess Q006 with the owner; destruction is not successful delivery. Queen Isabel is the source of the original retrieval instructions, not an independently established delivery commission. No current custody or release from the objective is established.
 
 #### Rewards
 

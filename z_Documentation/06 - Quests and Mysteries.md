@@ -68,6 +68,8 @@ A property holds structured information that the vault can read. The prose below
 | `date` | Real-world creation date | Records when this note was made, not necessarily when the party accepted the objective. |
 | `questGiver` | A single link to the known giver, or empty | Shown in the overview and used to identify the giver in related-quest displays. |
 | `assigned` | Link to the Session Journal in which the quest was assigned, or empty | Shown in the overview. Set this when the assignment session is known. |
+| `party` | Optional: Shared, Material Plane, Shadowfell, or empty | Sands of Desolation: generated empty and shown in the overview; the party assignment controls the Quest Board groups. Use Shared only when both parties have an established responsibility. Do not assign retrospectively just because of participation. |
+| `aliases` | List of alternate names: `[]` | Editable Aliases control; preserve established alternate names and old spellings without creating duplicate records. |
 | `people` | List of links | People significantly involved in the quest, including PCs or NPCs. |
 | `places` | List of links | Locations relevant to the objective. Can populate reverse lists on those places and their parent regions. |
 | `organizations` | List of links | Groups involved in the quest. Populates related-quest lists on Organization notes. |
@@ -75,21 +77,43 @@ A property holds structured information that the vault can read. The prose below
 | `fc-calendar`, `fc-date`, `fc-category`, `gameDate` | Calendar information | Records the in-game date at creation where available; see below. |
 | `tags` | Optional tags | Additional categorization. Not a replacement for the `type`, `campaign`, or relationship fields. |
 
-The `questGiver` field is initialized as an empty list in the current template, but its relationship queries read it as a single link. When a giver is known, use a single linked value; put additional involved people in `people` and explain their roles in the prose. The underlying representation for a single giver is `questGiver: "[[Mira Vale]]"`. Do not put several links into this field and assume the current tables will recognize them all.
+The `questGiver` field is initialized as an empty list in the current template, but its relationship queries read it as a single link. When a giver is known, use a single linked value; put additional involved people in `people` and explain their roles in the prose. The underlying representation for a single giver is `questGiver: "[[Mira Vale]]"`. Do not put several links into this field and assume the current tables will recognize them all. The Quest Overview displays an em dash (—) for an empty or unset giver and a clickable link when a giver is known. This is a presentation fallback; leave the underlying metadata empty rather than entering a placeholder string.
 
-**Mission Type choices:** Lore, Errand/Shopping, Fetch, Delivery, Infiltration, Investigation, Survival, and Other. Choose the best fit; this is descriptive and does not affect the Main Quest algorithm. The special generated Setup Quest uses `Setup`.
+### Mission type standard
+
+The 13 regular choices are alphabetical, with Other last. The special campaign Setup Quest uses `Setup` exclusively and does not offer the regular mission type selector. New regular quests default to Other until classified.
+
+| Mission Type | Primary objective |
+| --- | --- |
+| Crafting | Create, modify, or improve an item, magical effect, or other tangible creation. |
+| Delivery | Transport something already in the party’s possession to a designated recipient or destination. |
+| Diplomacy | Establish alliances, negotiate agreements, or reconcile opposing individuals or factions. |
+| Errand/Shopping | Purchase goods, arrange services, or complete a routine task on someone’s behalf. |
+| Fetch | Locate, acquire, and secure a designated person, object, or resource, returning it if required. |
+| Infiltration | Gain access to or penetrate a restricted, guarded, or hostile location. |
+| Investigation | Discover facts, determine whereabouts, identify causes, or establish what happened. |
+| Lore | Acquire knowledge about history, mythology, magic, or the nature of the world. |
+| Neutralization | Defeat, destroy, disable, or contain an identified threat. |
+| Rescue | Free or save an individual or group from captivity, danger, or unwilling confinement. |
+| Restoration | Return a person, place, or thing to a desired condition, function, or state. |
+| Survival | Endure, escape, or overcome an immediate danger to oneself or one’s companions. |
+| Other | Complete an objective that does not meaningfully fit any established mission type. |
+
+**Classify by the primary intended outcome, not every action required to achieve it or a fallback plan.** Fetch acquires/retrieves; Delivery transports an already-acquired target; Rescue frees a target from danger; Restoration restores a condition rather than freedom. Investigation answers a specific question, while Lore gains broader knowledge. Infiltration seeks access, not merely entry as a step toward a different objective. Neutralization stops a threat, while Survival prioritizes enduring or escaping it. Crafting creates/improves, while Restoration returns to a desired condition; commissioned purchases or services are Errand/Shopping. Keep Other for genuinely unmatched or underspecified objectives. Do not force unused categories onto quests.
+
+Mission type is descriptive and does not affect priority, party assignment, completion status or the Main Quest algorithm.
 
 ### Dates and the assignment session
 
 The template reads the current date of the Calendarium calendar named for the campaign. When successful, it writes the date into `fc-date` (year, month, day) and its readable form into `gameDate`, with `fc-calendar` identifying the calendar and `fc-category` set to `Quests`. These record the date at creation, not an independently verified date of assignment or completion.
 
-Unlike a standard Session Journal, a Quest can be created without a configured calendar: the template omits `fc-date` and uses `gameDate: "Not set"` if it cannot obtain the date. If you create the note after the session in which the objective was assigned, check whether the recorded date represents what you intend. Set `assigned` to the actual journal, and only correct the in-game date if known. Do not invent a date to fill an empty field. Changing the current calendar later does not rewrite an existing quest's stored date.
+Like a Session Journal, a Quest can be created without a configured calendar: the template omits `fc-date` and uses `gameDate: "Not set"` if it cannot obtain the date. If you create the note after the session in which the objective was assigned, check whether the recorded date represents what you intend. Set `assigned` to the actual journal, and only correct the in-game date if known. Do not invent a date to fill an empty field. Changing the current calendar later does not rewrite an existing quest's stored date.
 
 ### Use the Quest Overview and body
 
 | Section | What to put there |
 |---|---|
-| Quest Overview | Short summary, completion toggle, mission type, priority, giver, assignment and number. Some values are read from properties, others are editable controls. |
+| Quest Overview | Short summary, completion toggle, mission type, priority, giver, assignment, number and editable aliases. Sands of Desolation also displays its optional Party field; set the assignment in Properties when supported by evidence. Other campaigns do not receive this field automatically. |
 | Overview | The objective, its background, and the known conditions for success. |
 | Progression | Actionable steps, optionally written as checkboxes. |
 | Developments | Significant changes, obstacles, and outcomes, preferably in chronological order with session links. |
@@ -117,9 +141,9 @@ The vault does not require you to designate a separate Main Quest. It chooses th
 | Priority | Overview selector | Quest Board / Dashboard label | Use |
 |---:|---|---|---|
 | 0 | Reserved for Setup | Initial Setup | Initial campaign preparations |
-| 1 | Urgent and Important | Time-Critical | A significant objective demanding immediate attention |
+| 1 | Time-Critical | Time-Critical | A significant objective demanding immediate attention |
 | 2 | Important | Important | A major objective that is not necessarily immediate |
-| 3 | Urgent/Scheduled | Scheduled | An objective with a deadline or appointed time |
+| 3 | Scheduled | Scheduled | An objective with a deadline or appointed time |
 | 4 | Side Quest | Side Quest | A secondary objective |
 | 5 | Neutral | Neutral | Default or unprioritized objective |
 
@@ -163,7 +187,7 @@ Some existing records may have `status: Undiscovered`, a convention used to reta
 5. Set `firstSeen` to the journal where the question first arose, `lastSeen` to the most recent meaningful discovery if known, and add the relevant people, places, and organizations.
 6. Fill in what the party actually knows. Return to the dashboard to confirm that it appears in the open mystery preview, or open the full Mystery Viewer.
 
-The creation script can identify the campaign from an active note inside its campaign folder, creates the Mysteries folder if needed, and rejects empty names, invalid filename characters, and duplicate mystery filenames. Prefer a short title without a question mark; write the full question in `summary`. If you already have a note for the same question, update it rather than creating a near-duplicate every time a new clue appears.
+The creation script can identify the campaign from an active note inside its campaign folder, creates the Mysteries folder if needed, and rejects empty names, invalid filename characters, and duplicate mystery filenames. Prefer a short title without a question mark; the creation script prompts for the full question and safely serializes it into `summary`. If you already have a note for the same question, update it rather than creating a near-duplicate every time a new clue appears.
 
 ### Understand Mystery properties
 

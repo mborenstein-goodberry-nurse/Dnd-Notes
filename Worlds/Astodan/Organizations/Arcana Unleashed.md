@@ -48,7 +48,7 @@ tags: []
 > **Status**
 > `INPUT[inlineSelect(option(Unknown), option(Active), option(Disbanded), option(Destroyed), option(Inactive)):status]`
 >
-> **Status As Of:** `VIEW[{statusAsOf}]`
+> **Status As Of:** `=this.statusAsOf`
 >
 > **Attitude**
 > `INPUT[inlineSelect(option(Unknown), option(Friendly), option(Neutral), option(Hostile), option(Complicated)):attitude]`
@@ -82,17 +82,16 @@ tags: []
 >     dv.paragraph("");
 > }
 > ```
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 
 ## Description
 
-In Session 52, [[Worlds/Astodan/People/Narci|Narci]] describes [[Worlds/Astodan/People/Sylas|Sylas]] as an armorer, mechanic and supplier for the old adventuring party. This establishes a historical association, not formal party membership.
+An adventuring party that existed and disbanded before the [[Equalizer War]], represented in the historical painting encountered at the royal ball. The war is dated approximately a millennium before the campaign by retrospective evidence; the group's founding date, activities and individual fates are not fully established.
 
-
-An adventuring party that existed and disbanded before the [[Equalizer War]], represented in a historical painting encountered at the royal ball. A retrospective dating clue places the war roughly a millennium before the present, raising the unresolved question of how former members or their influence persist today. The exact chronology and individual fates remain uncertain.
-
-Historical roster check (Batch 27): Mason confirms **Thrax**, not Drax, was a member. This corroborates the existing retrospective identification, not a new in-character revelation.
+[[Narci]] describes [[Sylas]] as the party's historical scientist, armorer, mechanic and supplier in Session 52. His association does not establish core membership. The historical roster and private later memories are distinguished in the restricted notes below.
 
 ## Purpose & Activities
 
@@ -303,10 +302,43 @@ if (quests.length) {
 ```
 
 
+```dataviewjs
+const current = dv.current();
+
+function matchesOrganization(value, sourcePath) {
+    if (!value) return false;
+    const raw = value.path ?? String(value)
+        .trim().replace(/^!?\[\[/, "").replace(/\]\]$/, "").split("|")[0];
+    const resolved = app.metadataCache.getFirstLinkpathDest(raw, sourcePath);
+    return resolved?.path === current.file.path;
+}
+
+const mysteries = dv.pages('"Campaigns"')
+    .where(m =>
+        String(m.type ?? "").toLowerCase() === "mystery" &&
+        m.world === current.world &&
+        Array.from(m.organizations ?? [])
+            .some(org => matchesOrganization(org, m.file.path))
+    )
+    .sort(m => m.file.name, "asc");
+
+if (mysteries.length) {
+    dv.header(2, "Related Mysteries");
+    dv.table(
+        ["Mystery", "Campaign", "Status"],
+        mysteries.map(m => [
+            m.file.link,
+            m.campaign ?? "-",
+            m.status ?? "Unknown"
+        ])
+    );
+}
+```
+
 ## Campaign History & Knowledge
 
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** The company sees the [[Campaigns/Sands of Desolation/Other/Painting - Arcana Unleashed|portrait]]. The portrait depicts Thrax, Karnet, the Pirate King and Godric Griffith, correcting the handwritten misidentifications.
+- **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** The company sees the [[Campaigns/Sands of Desolation/Other/Painting - Arcana Unleashed|portrait]]. The party encounters the incomplete historical portrait. Retrospective identification corrects earlier handwritten misidentifications; the full five-member roster is preserved in the restricted evidence below, not treated as knowledge gained in S40.
 
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci names the old party in connection with Sylas (A12 01:55–01:56). A **History check of 23** recalls the portrait in his home. Isabelle asks whether its members arranged her death; Narci recounts her mentor’s account of interrupted peace talks and fragmentation of the kingdom, but does not identify the assassin or confirm who commissioned the killing (A12 01:58–02:00).
@@ -337,13 +369,15 @@ if (quests.length) {
 > Full five-member portrait supplied by Mason on December 10, 2026. One member left and the party broke up before the Equalizer War; the departing member and causal sequence are unknown. Wiley and Emily encouraged asking what the party’s original purpose was. This is an OOC hint, not a revealed answer or evidence of what the party knew at Session 65. Original incomplete portrait is retained in [[Painting - Arcana Unleashed]].
 
 > [!warning]- Private evidence — [[The Unforgetting]]
-> Soren sees Graves, Zayn, Karnet, Godric and a fifth figure (called Drax in the September report) present at a procedure involving three souls. Emily identifies the group as Arcana Unleashed. The historical roster remains Thrax as original fifth member; this scene’s identity and date remain unresolved. Emily theorizes the procedure contributed to the group’s dissolution; neither purpose nor causal connection is confirmed. See [[Trio Origin Theory]]. December 3 exchange reserved for Batch 27.
+> Soren sees Graves, Zayn, Karnet, Godric and a fifth figure (called Drax in the September report) present at a procedure in which two souls entered Xander’s body. Emily identifies the group as Arcana Unleashed. The historical roster remains Thrax as original fifth member; this scene’s identity and date remain unresolved. Emily theorizes the procedure contributed to the group’s dissolution; neither purpose nor causal connection is confirmed. See [[Trio Origin Theory]]. December 3 exchange reviewed in Batch 27; later evidence confirms red Soren and green Damien entered Xander’s body, and no blue soul.
 
-## Related Mysteries
+> [!warning]- ✧ Historical roster — retrospective evidence
+> The five corroborated historical members are [[Godric Griffith]], [[Graves Hellborne]], [[Zayn Elrash]], [[Karnet]], and [[Thrax]]. [[Sylas]] is an associated supplier, not a sixth confirmed core member; [[Drax]] is not established as a core member. The roster is retrospective, not an assertion of what all characters learned during Session 40. The identities/date of the S88 private scene and the party’s original purpose remain unresolved.
 
-- [[The Purpose of Arcana Unleashed]]
-- [[The Longevity of Arcana Unleashed]]
-- [[Godric Griffith's Ascension]]
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Emily’s May 13, 2026 recollection named Drax and suggested an event within the group caused its breakup; her December 3 account tentatively names Thrax. Wiley’s December 4–5 clarification and Mason’s December 14 confirmation supersede the earlier conflicting roster: Thrax is the original historical member, not Drax as a sixth member. Exact identity of the person in Soren’s vision and the causal relationship to the group’s dissolution remain unresolved. Preserve the original source dialogue and artwork.
+
+**Historical membership standard:** The five corroborated members are Godric Griffith, Graves Hellborne, Thrax, Karnet and Zayn Elrash. The party disbanded before the Equalizer War; all five core profiles now record Former historical membership, not current allegiance, after the Pass 4 correction to Godric. Sylas supplied and supported the group but is not established as a formal core member; Drax is not an additional member on the retrospective evidence. Full roster recognition during S40 and the fifth figure’s identity in Soren’s private vision remain distinct questions.
 
 > [!warning]- Session 91 — former membership and protection (OOC)
 > Wiley reiterates Graves Hellborne’s former membership and indicates it affords him protection in the current crisis. This does not establish a reconstituted group, political alliance mandate or formal current membership.

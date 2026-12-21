@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 31
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: An accidental dungeon selection strands the party in the middle of an ocean. They build a boat, survive chaotic magical effects and an Aboleth attack, then reach an island where a magical bean raises a pyramid containing a Mummy Lord.
 tags: []

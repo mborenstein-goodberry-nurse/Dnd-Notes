@@ -17,6 +17,7 @@ places:
 - '[[Worlds/Astodan/Places/Helm|Helm]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]]'
 lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
+aliases: []
 tags: []
 ---
 
@@ -29,6 +30,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
@@ -47,10 +50,10 @@ tags: []
 - **Scope:** The identity of the combined form is known; the mechanism, corruption and motives remain unanswered.
 
 > [!warning]- OOC supplemental evidence — December 11, 2026
-> Mason reports that while showing the notes and artwork, Zach asked which Thrax was depicted, then said “Oh, that’s right, that’s when Thrax and Drax were one person.” Wiley replied “Yep.” This strongly supports a shared-person interpretation for the period being discussed, beyond the already documented twin-headed form, but does not establish which period, the original identity, chronology, mechanism, or whether the statement describes Cerax. See [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Drax and Thrax Shared Identity Theory|Drax and Thrax Shared Identity Theory]]. Keep the two NPC records and existing Arcana Unleashed membership attribution separate. No new in-character discovery date.
+> Mason reports that while showing the notes and artwork, Zach asked which Thrax was depicted, then said “Oh, that’s right, that’s when Thrax and Drax were one person.” Wiley replied “Yep.” This strongly supports a shared-person interpretation for the period being discussed, beyond the already documented twin-headed form, but does not establish which period, the original identity, chronology, mechanism, or whether the statement describes Cerax. See [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Drax and Thrax Shared Identity Theory|Drax and Thrax Shared Identity Theory]]. Keep the two NPC records and Cerax’s combined-form profile separate. Thrax has an established historical identity and membership in Arcana Unleashed; Drax has no confirmed equivalent historical record or membership. The shared-person evidence does not grant Drax Thrax’s history, prove Drax was a member, or establish Cerax as an additional member. No new in-character discovery date.
 
 > [!warning]- OOC supplemental evidence — December 3 and 14, 2026
-> Emily affirmed that the suggested soul separation was similar to the trio’s and said she helped Wiley develop that story. She tentatively identified Thrax as the Arcana Unleashed member; Mason confirmed Thrax’s membership on December 14. These statements and the December 11 exchange strengthen the existing shared-identity theory, but do not establish original identity, procedure, chronology, transformation or new character knowledge. See [[Drax and Thrax Shared Identity Theory]]. No change to the in-character discovery date or mystery status.
+> Emily affirmed that the suggested soul separation was similar to the trio’s and said she helped Wiley develop that story. She tentatively identified Thrax as the Arcana Unleashed member; Mason confirmed Thrax’s membership on December 14, not Drax’s. These statements and the December 11 exchange strengthen the existing shared-identity theory, but do not establish original identity, procedure, chronology, transformation or new character knowledge. See [[Drax and Thrax Shared Identity Theory]]. No change to the in-character discovery date or mystery status.
 
 ## Discoveries
 
@@ -190,7 +193,12 @@ if (!hasAssociations) {
 
 ## Related Notes
 
+- [[The Longevity of Arcana Unleashed]] and [[The Purpose of Arcana Unleashed]] — Thrax’s established history is not interchangeable with Drax’s.
+
 - [[Worlds/Astodan/People/Thrax|Thrax]]
 - [[Worlds/Astodan/People/Drax|Drax]]
 - [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]
 - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]]
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> The shared-person interpretation is strongly corroborated by the December 3/11 accounts; the transformation, chronology, original identity and corruption remain open. Compare the restricted Intrix/Iferit and trio cases without equating mechanisms. Cerax is a combined form, provisional spelling, not a separate soul. No status change.

@@ -63,6 +63,8 @@ summary: Laboratory known as the Pit, where Thornwick was imprisoned and rescued
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description

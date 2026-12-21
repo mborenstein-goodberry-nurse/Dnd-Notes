@@ -24,6 +24,7 @@ places:
 - '[[Isabel''s Castle]]'
 firstSeen: '[[All the Homies love Garth the Guild Guard]]'
 lastSeen: '[[What Goes Up, Must Come Down]]'
+aliases: []
 tags: []
 ---
 # [[Queen Isabel's Transformation]]
@@ -35,6 +36,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
@@ -49,7 +52,7 @@ tags: []
 - **[[Omnomicon Question Session]] (Session 68.5):** The [[Omnomicon]] reports that [[Alaric]] was already a Grand Arbiter and priest of the empire; the leadership change strengthened his faith’s influence. This answers part of his rise, not the Red Church’s full aims or the original queen’s fate. The impostor’s identity is resolved, but the broader investigation remains Partially Answered. The confrontation is tracked in [[Survive and Defeat Biara]]; alliance efforts in [[Unite the Griffin Empire]].
 
 - **[[Corrupted Castle Calamity]] (Session 69):** Alaric struggles with the revelation and initially does not side decisively with the party.
-- **[[What Goes Up, Must Come Down]] (Session 70):** Biara is defeated; Alaric assists the search. The genuine Isabel is found alive in an antimagic cage behind a magically concealed wall and freed. The primary question is answered. How the takeover was accomplished, the Red Church’s broader aims and Alabaster’s imprisonment remain historical loose ends; no separate adopted investigation established.
+- **[[What Goes Up, Must Come Down]] (Session 70):** Biara is defeated; Alaric assists the search. The genuine Isabel is found alive in an antimagic cage behind a magically concealed wall and freed. The primary question is answered. How the takeover was accomplished, the Red Church’s broader aims and Alabaster’s imprisonment remain historical loose ends; no separate adopted investigation established. Biara’s deception and Alaric’s later assistance do not establish his knowing participation or that every Red Church member knew of the impersonation.
 
 ## Discoveries
 
@@ -188,6 +191,8 @@ if (!hasAssociations) {
 ```
 
 ## Related Notes
+
+- [[Return Queen Isabel]] — genuine queen rescued in Session 70.
 - [[Survive and Defeat Biara]]
 - [[Unite the Griffin Empire]]
 - [[The Infernal Armor Markings]]

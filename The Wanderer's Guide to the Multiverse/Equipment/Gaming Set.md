@@ -5,7 +5,7 @@ Proficiency with a gaming set applies to one type of game, such as Three-Dragon 
 
 **_Components._** A gaming set has all the pieces needed to play a specific game or type of game, such as a complete deck of cards or a board and tokens.
 
-**_[[History]]._** Your mastery of a game includes knowledge of its history, as well as of important events it was connected to or prominent historical figures involved with it.
+**_[[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]]._** Your mastery of a game includes knowledge of its history, as well as of important events it was connected to or prominent historical figures involved with it.
 
 **_[[Insight]]._** Playing games with someone is a good way to gain understanding of their personality, granting you a better ability to discern their lies from their truths and read their mood.
 

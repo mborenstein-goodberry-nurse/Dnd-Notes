@@ -16,7 +16,7 @@ relations:
 headquarters: null
 leader: null
 aliases: []
-summary: Noble house controlling the Waveland fiefdom; probably founded by Dimitri and Kalder Waveland.
+summary: Noble house associated with the Waveland fiefdom; probably founded by Dimitri and Kalder Waveland.
 image: null
 tags: []
 ---
@@ -86,6 +86,8 @@ tags: []
 >     dv.paragraph("");
 > }
 > ```
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 
@@ -93,6 +95,7 @@ tags: []
 
 The Waveland family is associated with [[Worlds/Astodan/Places/Waveland|Waveland]]. The Omnomicon names [[Worlds/Astodan/People/Dimitri Waveland|Dimitri Waveland]] and [[Worlds/Astodan/People/Kalder Waveland|Kalder Waveland]] as founders of Waveland; Wiley believes they founded the house. Their exact kinship and present leadership are unknown. Wiley confirms Waveland is a house with a fiefdom.
 
+The two founders are recorded with reciprocal co-founder relationships; no specific family relationship or current office is established.
 
 ## Purpose & Activities
 
@@ -303,6 +306,39 @@ if (quests.length) {
 ```
 
 
+```dataviewjs
+const current = dv.current();
+
+function matchesOrganization(value, sourcePath) {
+    if (!value) return false;
+    const raw = value.path ?? String(value)
+        .trim().replace(/^!?\[\[/, "").replace(/\]\]$/, "").split("|")[0];
+    const resolved = app.metadataCache.getFirstLinkpathDest(raw, sourcePath);
+    return resolved?.path === current.file.path;
+}
+
+const mysteries = dv.pages('"Campaigns"')
+    .where(m =>
+        String(m.type ?? "").toLowerCase() === "mystery" &&
+        m.world === current.world &&
+        Array.from(m.organizations ?? [])
+            .some(org => matchesOrganization(org, m.file.path))
+    )
+    .sort(m => m.file.name, "asc");
+
+if (mysteries.length) {
+    dv.header(2, "Related Mysteries");
+    dv.table(
+        ["Mystery", "Campaign", "Status"],
+        mysteries.map(m => [
+            m.file.link,
+            m.campaign ?? "-",
+            m.status ?? "Unknown"
+        ])
+    );
+}
+```
+
 ## Campaign History & Knowledge
 
 
@@ -313,3 +349,6 @@ if (quests.length) {
 
 > [!warning]- ✧ Out-of-Character Knowledge
 >
+
+The fiefdom and the noble house are related but separate records: [[Worlds/Astodan/Places/Waveland|Waveland]] is the geographic fiefdom. Charter funding does not prove current suzerainty, fealty, alliance, or a reporting relationship.
+

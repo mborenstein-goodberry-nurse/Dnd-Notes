@@ -16,7 +16,10 @@ affiliations:
   role: Probable founder
   status: Unknown
   certainty: Tentative DM clarification
-relations: []
+relations:
+- person: '[[Worlds/Astodan/People/Dimitri Waveland|Dimitri Waveland]]'
+  type: Co-founder of Waveland (probably the house)
+  certainty: Omnomicon (Session 44); DM tentative on precise entity; kinship unknown
 aliases: []
 summary: Probable co-founder of House Waveland, named by the Omnomicon; current status unknown.
 portrait: null
@@ -58,6 +61,8 @@ tags: []
 ## Description
 
 Named by the [[Campaigns/Sands of Desolation/Other/Omnomicon|Omnomicon]] as a founder of [[Worlds/Astodan/Places/Waveland|Waveland]], alongside [[Worlds/Astodan/People/Dimitri Waveland|Dimitri Waveland]]. The Waveland charter was funded by [[Worlds/Astodan/Organizations/House Greymont|House Greymont]], but the Waveland family does not owe it fealty and no alliance is known. The shared surname associates the founders with [[Worlds/Astodan/Organizations/House Waveland|House Waveland]]; Wiley believes they founded House Waveland rather than an independent city-state. Their exact kinship, present whereabouts and survival remain unknown.
+
+The charter’s funding is a historical financial connection, not proof of an alliance, fealty, shared government or present political cooperation.
 
 ## Relationships & Affiliations
 ```dataviewjs

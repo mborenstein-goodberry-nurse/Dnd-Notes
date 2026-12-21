@@ -5,7 +5,7 @@ Although the cobbler's trade might seem too humble for an adventurer, a good pai
 
 **_Components._** Cobbler's tools consist of a hammer, an awl, a knife, a shoe stand, a cutter, spare leather, and thread.
 
-**_[[Arcana]], [[History]]._** Your knowledge of shoes aids you in identifying the magical properties of enchanted boots or the history of such items.
+**_[[Arcana]], [[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]]._** Your knowledge of shoes aids you in identifying the magical properties of enchanted boots or the history of such items.
 
 **_[[Investigation]]._** Footwear holds a surprising number of secrets. You can learn where someone has recently visited by examining the wear and the dirt that has accumulated on their shoes. Your experience in repairing shoes makes it easier for you to identify where damage might come from.
 

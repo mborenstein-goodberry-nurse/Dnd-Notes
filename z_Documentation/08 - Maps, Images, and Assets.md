@@ -83,6 +83,8 @@ The campaign subfolder under `z_Assets` is a recommended organization, not an au
 4. Open the image from Obsidian to confirm that it is readable.
 5. Link or select that image in the appropriate note, as described below.
 
+For ambiguous attachment names, use the exact vault-relative path rather than guessing the artwork. Preserve original artwork and legacy filenames when multiple notes or plugin data may refer to them.
+
 The default attachment and Image Converter settings are preferences, not a guarantee of the destination if you change those settings. The current Image Converter presets preserve the original filename and use no conversion or resize by default. Avoid changing those presets inadvertently when importing a carefully calibrated map.
 
 **Recommended:** Use Obsidian to move or rename linked assets where practical. Automatic internal link updating is enabled in the supplied configuration, but it is still worth checking custom properties, HTML image paths, and plugin-managed marker data after a move. A file referenced by multiple notes should not be deleted just because one note no longer needs it.
@@ -105,7 +107,7 @@ The interactive maps are powered by the Obsidian Leaflet community plugin. The v
 
 The initial map uses the shared `z_Assets/System/Template Map.jpg` image and example settings. It is a starting point, not a map of your world. Replacing the image alone is not sufficient: its dimensions and measurement scale should match the new artwork.
 
-The creation script rejects duplicate Map note filenames within the same world and invalid filename characters. Use the original Map note when you intend to update an existing map. Two campaigns sharing one world can refer to the same map.
+New Map notes initialize their selected image and assigned-place discovery to the actual note path. Places created from a Map link to that exact path. The creation script rejects duplicate Map note filenames within the same world and invalid filename characters. Use the original Map note when you intend to update an existing map. Two campaigns sharing one world can refer to the same map.
 
 > [!tip] Where to start creation
 > Open the Campaign Dashboard before using **New Map**. The creation script reads the active note's `world` property and takes the campaign name from its parent folder. Using it from an arbitrary nested note may produce the wrong campaign association, even if a Map note is successfully created.
@@ -162,7 +164,7 @@ For image-based maps, Leaflet's latitude and longitude are map-space coordinates
 | Control | Property | Starting value | What it means |
 |---|---|---:|---|
 | Pixels in Scale | `scale_pixels` | 48 | Length of a known distance on the original image, measured in pixels. |
-| Map Units | `mapUnit` | miles | Unit used by Leaflet for distance measurement. Choices: feet, miles, km, meters. |
+| Map Units | `mapUnit` | miles | Unit used by Leaflet for distance measurement. Choices: pixels, feet, miles, km, meters. |
 | Units in Scale | `scale_pixels_range` | 50 | The actual in-world distance represented by those pixels. |
 | Units per Pixel | `mapCalc1` | approximately 1.04167 | Calculated ratio of Units in Scale divided by Pixels in Scale. |
 
@@ -187,7 +189,7 @@ The vault also includes a visual reference at [[z_Assets/System/Map Scale How To
 
 | Control | Property | Starting value | What it controls |
 |---|---|---|---|
-| Map Image | `mapImage` | Not initially set | Image selected from `z_Assets`. The map block starts with the template artwork. |
+| Map Image | `mapImage` | `z_Assets/System/Template Map.jpg` | The new map property and Leaflet block start with the same template artwork. Select an existing image to change it. |
 | Map Height (px) | `mapDisplayHeight` | 500 | Height of the interactive map viewport, not the underlying image. |
 | Minimum Zoom | `mapMinZoom` | -0.5 | How far the viewer may zoom out. |
 | Maximum Zoom | `mapMaxZoom` | 1 | How far the viewer may zoom in. |
@@ -229,7 +231,7 @@ unit: miles
 scale: 0.05
 recenter: false
 darkMode: false
-linksTo: [[Northmarch Map]]
+linksTo: [[Worlds/Example World/Maps/Northmarch Map]]
 # markerFolder: Worlds/Example World/Places
 ```
 ````
@@ -281,7 +283,7 @@ Use the **Map Marker** selector in the Place Overview to set `mapmarker`. The co
 
 | Mode | Leaflet configuration | Behavior |
 |---|---|---|
-| Assigned Places | `linksTo: [[Map note name]]` | Uses Dataview's incoming links to discover notes that link to the map and have supported marker data. |
+| Assigned Places | `linksTo` the exact vault-relative Map note path | Uses Dataview's incoming links to discover notes that link to the map and have supported marker data. |
 | All World Places | `markerFolder: Worlds/<World>/Places` | Searches the world's Places folder for notes with supported marker data, regardless of their map assignment. |
 | Manual Only | Both discovery lines commented out | Turns off these two automatic discovery methods; manually placed markers remain. |
 
@@ -542,7 +544,7 @@ For maps, also distinguish the note's saved properties from the currently render
 | New Map creates an unexpected note or fails | Start from the main Campaign Dashboard. Check its world property, the name entered, and whether that Map note already exists. Confirm the QuickAdd and Templater commands are available. |
 | The map is missing from the Campaign Dashboard | Reload the dashboard, restart if needed, and verify `type: Map`, the world Maps folder, and the singular `campaign` or list `campaigns` association. |
 | The placeholder map is still visible | Choose an existing asset in Map Image and click Apply Map Settings. Check that `mapImage` resolves and the image setting in the Leaflet block changed. |
-| Apply Map Settings reports an invalid value | Review dimensions, scale values, viewport height, zoom increment, and zoom limits. Use numbers rather than strings containing units. Ensure default zoom lies within minimum and maximum. |
+| Apply Map Settings reports a missing or invalid value | Complete explicit Map Setup dimensions, scale values, viewport height, zoom increment, zoom limits, unit and marker mode. Use numbers rather than strings containing units. Ensure default zoom lies within minimum and maximum. Do not apply template defaults to a legacy calibrated map. |
 | Applying settings appears to do nothing | Confirm the active note is a Map and has a `leaflet` block. Let the property change save, then apply again. Reopen the note; the command may report that settings are already up to date. |
 | The map is stretched, clipped, or poorly centered | Check the original image dimensions and generated bounds/center. Adjust the viewport or zoom separately. Do not use the rendered size as the actual image size. |
 | Distances are far too large or small | Recheck the known distance and measured pixel length, unit choice, and whether the original file was resized. Apply settings again. If no reliable scale exists, treat measurements as approximate or unknown. |

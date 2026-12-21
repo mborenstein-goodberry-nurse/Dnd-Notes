@@ -109,7 +109,7 @@ The [[Vindicators|Vindicator]] directs the party south toward the capital and at
 
 After approximately **1 hour**, the party reaches the middle wall, separating the lower and upper levels of the [[Griffin Empire]] from one another. Siege weapons line the walls but are in need of refurbishment. A mix of conventional guards and [[Red Templars]] patrol the area; with a **natural 20 on a [[Perception]] check**, [[Diane]] observes the tension between them. The red-insignia soldiers tend to be younger than the more seasoned guards.
 
-By midafternoon [[Diane]] seeks a settlement in which to rest, but [[Veldrin]] and [[Boofie]] encourage the horses to continue toward the capital. Boofy succeeds on an **[[Animal Handling]] check of 20**, and Dawn and Dusk continue toward the capital instead of stopping. Diane attempts to contact [[Queen Isabel]] again through [[Sending]] and receives no answer.
+By midafternoon [[Diane]] seeks a settlement in which to rest, but [[Veldrin]] and [[Boofie]] encourage the horses to continue toward the capital. Boofie succeeds on an **[[Animal Handling]] check of 20**, and Dawn and Dusk continue toward the capital instead of stopping. Diane attempts to contact [[Queen Isabel]] again through [[Sending]] and receives no answer.
 
 ### Beneath the red moon
 

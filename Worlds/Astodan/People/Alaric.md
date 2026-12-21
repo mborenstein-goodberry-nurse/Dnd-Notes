@@ -5,7 +5,7 @@ world: Astodan
 status: Alive
 summary: Red Bishop and Grand Arbiter who served Biara, questioned his faith and assisted in Queen Isabel’s rescue.
 attitude: Mixed
-alignment: Unaligned
+alignment: Unknown
 aliases:
 - Alaric the Red Bishop
 tags:
@@ -19,14 +19,23 @@ home: null
 origin: null
 affiliations:
 - organization: '[[Red Church]]'
-  status: Active
-  certainty: Confirmed
+  status: Unknown
+  certainty: Confirmed historical office; post-Session 70 standing unknown
   role: Red Bishop
 - organization: '[[Grand Arbiters]]'
-  status: Active
-  certainty: Confirmed
+  status: Unknown
+  certainty: Confirmed historical office; post-Session 70 standing unknown
   role: Grand Arbiter; reportedly bolsters troops
-relations: []
+relations:
+- person: '[[Worlds/Astodan/People/Queen Isabel|Queen Isabel]]'
+  type: Sovereign whose rescue he assisted
+  certainty: Confirmed (Session 70)
+- person: '[[Worlds/Astodan/People/Biara|Biara]]'
+  type: Red Queen figurehead he served
+  certainty: Confirmed (Session 68); degree of knowing complicity unresolved
+- person: '[[Worlds/Astodan/People/Sir Alabaster|Sir Alabaster]]'
+  type: Priest reportedly imprisoned by Alaric
+  certainty: Zonk testimony (Session 59)
 portrait: '[[Alarac the Red Bishop.jpg]]'
 ---
 # Alaric
@@ -64,6 +73,8 @@ portrait: '[[Alarac the Red Bishop.jpg]]'
 ## Description
 
 Alaric, the **Red Bishop**, is a priest of the [[Griffin Empire]] and a leading figure in the [[Red Church]]. [[Garth]] describes him as cruel; [[Zonk]] reports that he imprisoned [[Sir Alabaster]]. He demands an offering of servitude before the party can meet the Red Queen, accepts [[Jimminey]]’s signature alone, and presents the contract to [[Biara]]. Under truesight he appears human; the contract appears to him to be in Common according to the DM. When Biara’s illusion drops, he collapses clutching his head. The extent of his understanding, control or complicity remains unresolved. After Biara’s defeat, he weeps, believes the queen is still alive, and assists in finding and freeing her. His ultimate allegiance and office standing are not established. The [[Omnomicon]] identifies him as a pre-existing [[Grand Arbiters|Grand Arbiter]] and priest whose influence grew with the leadership change; it associates him with bolstering troops.
+
+Both historical offices are confirmed; his current membership and standing after Biara’s overthrow are unknown, not proof of resignation or dismissal. His collapse, later attack and assistance support retaining a Mixed attitude.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -303,9 +314,9 @@ if (mysteries.length) {
 
 - **[[Omnomicon Question Session]] (Session 68.5):** [[Omnomicon]] reports prior [[Grand Arbiters|Grand Arbiter]] status and increased religious influence after the change of leadership.
 
-- **[[Corrupted Castle Calamity]] (Session 69):** Shaken by Biara’s revelation; BearCrest and Veldrin urge him to protect his people. Attacks BearCrest, then casts Sanctuary.
+- **[[Corrupted Castle Calamity]] (Session 69):** Shaken by Biara’s revelation; BearCrest and Veldrin urge him to protect his people. His Guiding Bolt misses BearCrest; he then casts Sanctuary.
 
-- **[[What Goes Up, Must Come Down]] (Session 70):** Weeps after Biara’s defeat, lends his necklace from the queen for the search, and lights one magical brazier with Guiding Bolt. Assists in her rescue.
+- **[[What Goes Up, Must Come Down]] (Session 70):** Weeps after Biara’s defeat, lends his necklace gifted by the queen for the search, and lights one magical brazier with Guiding Bolt; Phoebe lights both. Assists in her rescue.
 
 ## Additional Details
 
@@ -314,3 +325,6 @@ if (mysteries.length) {
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
 >
 > Wiley confirms the spelling Alaric and that the Red Bishop was **not** the person associated with the rumors in Session 52. At that time he followed the Red Queen, regarded the rumors as heresy, and was turning the queen into a religious figurehead. The party’s knowledge of this role at the [[Lore Galore|Session 52]] checkpoint is not established. [[2026-12-08 Batch 15 Supplemental Clarifications|December 8 supplemental clarifications]].
+
+> [!note]- Legacy alignment (OOC)
+> Prior recorded alignment: **Unaligned**. Independent confirmation was not located in the in-scope evidence review; current alignment metadata is Unknown. The prior value is retained here for provenance, not established canon.

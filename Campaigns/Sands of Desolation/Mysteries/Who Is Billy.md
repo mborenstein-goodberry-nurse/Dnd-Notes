@@ -4,7 +4,7 @@ date: 11-05-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Resolved
-summary: Who was the guard known as Billy? Arthur Morgan, as revealed privately to Thornwick.
+summary: Who was the guard called Billy?
 people:
 - '[[Arthur Morgan]]'
 - '[[Diane]]'
@@ -14,10 +14,11 @@ people:
 - '[[Thornwick]]'
 organizations: []
 places:
-- "[[Ingrail's Estate]]"
+- '[[Ingrail''s Estate]]'
 - '[[Grand Exchange]]'
 firstSeen: '[[Prison Scheming|Session 2.5]]'
 lastSeen: '[[Happy Hunger Games!|Session 3]]'
+aliases: []
 tags: []
 ---
 
@@ -30,6 +31,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## The Question
 
@@ -40,8 +43,7 @@ tags: []
 - During [[Prison Scheming|Session 2.5]], the guard **Billy** accompanied Joey and looked familiar to Diane; his eyes and clothes resembled [[Arthur Morgan|Arthur]].
 - Billy warned Diane and, in a separate encounter, slipped [[Weary]] a lockpick.
 - Billy continued to appear among Ingrail's guards in [[Happy Hunger Games!|Session 3]], while Arthur was not openly among the gladiators.
-- **Retrospective DM clarification (November 2026):** Wiley recalls Arthur revealed he had been Billy **only to Thornwick**, not to the whole original party. The exact scene and how he revealed it were not recalled. The user independently identifies Arthur as Billy. This does not imply Diane or Weary knew his identity during captivity.
-- The original scenes supported suspicion of a disguise. The later private disclosure establishes the answer; the precise disclosure session and Arthur’s motives remain uncertain.
+- The original scenes supported suspicion of a disguise. A later private disclosure resolves the identity question; see the collapsed attribution and knowledge boundary below. Session 3 remains the latest dateable evidence; the private disclosure scene is not securely dated.
 
 ## Discoveries
 
@@ -186,4 +188,4 @@ if (!hasAssociations) {
 - [[Happy Hunger Games!]] — guard at the estate and arena
 
 > [!warning]- ✧ Out-of-Character / Reconstruction Provenance
-> Original Session 2.5 notes and PDF p. 28; B02/B03 Session 3 recordings. On November 8, 2026, the player confirmed that Duke Ingrail was killed and **tentatively recalled Arthur as the killer, possibly disguised as Billy**. The player subsequently confirmed Arthur was Billy, and Wiley recalled a private disclosure to Thornwick only. The identity question is **Resolved** on the strength of that private disclosure; the timing and other characters’ knowledge remain uncertain.
+> Original Session 2.5 notes and PDF p. 28; B02/B03 Session 3 recordings. On November 8, 2026, the player confirmed that Duke Ingrail was killed and **tentatively recalled Arthur as the killer, possibly disguised as Billy**. The player subsequently confirmed Arthur was Billy, and Wiley recalled a private disclosure to Thornwick only. The owner independently identifies the shared body as Billy: a guard disguise, not a separate person or consciousness. The identity question is **Resolved** on the strength of Arthur’s private disclosure to Thornwick alone; the precise scene, other characters’ knowledge and controller and motives of particular acts remain uncertain. This does not establish that Diane or Weary knew his identity during captivity. In Pass 7 Mason confirms that Billy killed Duke Ingrail and suspects Damien was controlling the shared body, but cannot confirm that controller. The original tentative recollection is preserved as historical attribution, not established Arthur agency. See [[Shared Body]].

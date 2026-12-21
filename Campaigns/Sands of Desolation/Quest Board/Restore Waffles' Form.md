@@ -1,6 +1,6 @@
 ---
 type: Quest
-subtype: Other
+subtype: Restoration
 priority: 4
 questNum: 24
 date: 12-10-2026
@@ -25,6 +25,7 @@ mysteries:
 - '[[Waffles'' Affliction]]'
 party: Shadowfell
 gameDate: Not set
+aliases: []
 ---
 ### [[Restore Waffles' Form]]
 
@@ -36,18 +37,20 @@ gameDate: Not set
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `INPUT[inlineSelect(option(Crafting), option(Delivery), option(Diplomacy), option(Errand/Shopping), option(Fetch), option(Infiltration), option(Investigation), option(Lore), option(Neutralization), option(Rescue), option(Restoration), option(Survival), option(Other)):subtype]`
 > >
-> > **Priority:** `INPUT[inlineSelect(option(1, Urgent and Important), option(2, Important), option(3, Urgent/Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
+> > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
-> > **Quest Giver:** `=this.questGiver`
+> > **Quest Giver:** `=choice(none(this.questGiver), "—", this.questGiver)`
 > >
 > > **Assigned:** `=this.assigned`
 > >
 > > **Party:** `=this.party`
 > >
 > > **Quest #:** `=this.questNum`
+> >
+> > **Aliases:** `INPUT[inlineList:aliases]`
 
 #### Overview
 
@@ -65,8 +68,10 @@ gameDate: Not set
 - **[[Waffles cries after a rock]] (Session 66):** Waffles recounts his transformation to a small group, and Aldren promises to help. Waffles is unsure whether he can resist the Fox’s control.
 - **[[Rest in Embers]] (Session 67):** Chalar-Nali warns that active Fox curses may make individuals susceptible to Light Bombs. Applicability to Waffles is unknown.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Here comes Trouble, and make it Double|Here comes Trouble, and make it Double]] (Session 72):** The Fox severs Waffles’ ability to use his legs through soul-linked magic. Damien constructs braces permitting half-speed movement; snake form remains mobile.
+- **[[Campaigns/Sands of Desolation/Session Journal/Here comes Trouble, and make it Double|Here comes Trouble, and make it Double]] (Session 72):** The Fox severs Waffles’ ability to use his legs through soul-linked magic; they are physically present but magically/spiritually disconnected. Damien constructs braces permitting half-speed movement; snake form remains mobile.
 - **[[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]] (Session 75):** The destruction of the first spire restores use of Waffles’ right leg. His left remains unusable. This is partial recovery, not restoration of his desired form or proof that his binding has ended.
+
+**S90 checkpoint:** Right-leg mobility returned in S75; the left remains impaired on the available evidence. This later mobility injury and partial recovery differ from the original objective of restoring Waffles’ desired form. Neither original-form restoration nor release from the Fox’s influence is established. Aldren’s help is a voluntary promise, not a formal quest assignment.
 
 #### Rewards
 

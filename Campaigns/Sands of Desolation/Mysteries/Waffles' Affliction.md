@@ -20,6 +20,7 @@ places:
 - '[[Ember''s Rest]]'
 firstSeen: '[[We Go Under Mourn]]'
 lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]]'
+aliases: []
 tags: []
 ---
 # [[Waffles' Affliction]]
@@ -31,6 +32,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
@@ -44,7 +47,7 @@ tags: []
 > [!note]- Supplemental character knowledge (December 10, 2026; not a dated party discovery)
 > Mason confirms that [[The Fox]] is Waffles's warlock patron and warped his Oath of the Crown tenets. This is a strong possible explanation for the taint but does not prove the detected aura is a distinct curse, an ordinary pact effect, or a shared mechanism with Wynn's brand. The extent of the Fox's influence, whether there is magical compulsion, consequences of breaking the tenets and the reason the aura weakens with distance from Wynn remain open. See [[2026-12-10 Batch 19 Waffles Supplemental Clarification]].
 
-- **[[Waffles cries after a rock]] (Session 66):** Waffles tells a small group that the Fox transformed him and denies making a bargain. Aldren witnessed an earlier revival; Waffles does not know whether he could resist control. Their companions understand him as cursed, not evil. Aldren’s restoration promise is a separate objective in [[Restore Waffles' Form]].
+- **[[Waffles cries after a rock]] (Session 66):** Waffles tells a small group that the Fox transformed him and denies making a bargain. The conversation is outside the cart, not known to the entire party. Aldren witnessed an earlier revival; Waffles does not know whether he could resist control. Their companions understand him as cursed, not evil. Aldren’s restoration promise is a separate objective in [[Restore Waffles' Form]].
 - **[[Rest in Embers]] (Session 67):** Chalar-Nali warns that active Fox curses may make beings susceptible to [[Light Bomb|Light Bombs]]. Whether Waffles is vulnerable is unknown; no common mechanism with Wynn’s brand is established.
 
 > [!note]- Private character clarification (OOC; conversation shortly before Session 66)
@@ -52,7 +55,7 @@ tags: []
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Here comes Trouble, and make it Double|Here comes Trouble, and make it Double]] (Session 72):** The Fox severs Waffles’ ability to use his legs, rather than physically breaking them. He retains movement in snake form. The Fox calls him a betrayer; Waffles denies it. The underlying pact, compulsion and meaning of the taint remain unresolved.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]] (Session 75):** The destruction of the first spire coincides with restoration of his right leg, but the left remains unusable. This does not establish that his earlier transformation or binding has been reversed.
+- **[[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]] (Session 75):** The destruction of the first spire coincides with restoration of his right leg, but the left remains unusable. The lost soul-linked limb function is distinct from his original transformation, historical bargain, pact and binding. This does not establish that his earlier transformation or binding has been reversed.
 
 ## Discoveries
 

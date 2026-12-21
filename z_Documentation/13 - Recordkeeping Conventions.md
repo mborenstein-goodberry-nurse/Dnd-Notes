@@ -30,7 +30,7 @@ The vault uses properties and links to generate many of its displays. Some forma
 
 | Kind | Examples |
 |---|---|
-| Functional requirement | Correct `type` and `subtype` where queried; matching campaign/world associations; supported status values; numeric session numbers; valid YAML and structured relationship fields; a matching Calendarium calendar for regular session creation. |
+| Functional requirement | Correct `type` and `subtype` where queried; matching campaign/world associations; supported status values; numeric session numbers; valid YAML and structured relationship fields; a valid matching Calendarium calendar when capturing an in-game date. |
 | Recommended convention | Chronological history entries; a neutral journal voice; meaningful links; short overview cards; title-only display for session references; consistent uncertainty wording. |
 | Flexible presentation | Length of a description, number of scenes, headings in a personal reference, use of additional illustrations, whether a minor encounter warrants a separate note. |
 
@@ -52,7 +52,7 @@ A session has several different dates and identifiers:
 | `fc-date` and `gameDate` | Structured calendar date and readable in-game date captured by the regular journal template at creation |
 | Note creation or modification time | When a file was made or edited, not necessarily when the party played or learned something |
 
-Keep these distinct. Never substitute a guessed game date just to fill an empty field. If the starting date is uncertain, make that uncertainty explicit in the journal and review the calendar properties; the ordinary template requires a valid calendar at creation. A historical entry added today may describe a much earlier event.
+Keep these distinct. Never substitute a guessed game date just to fill an empty field. If the starting date is uncertain, make that uncertainty explicit in the journal and review the calendar properties; the ordinary template warns and uses `Not set` without `fc-date` when no valid date is available. A historical entry added today may describe a much earlier event.
 
 The recommended order of Campaign History & Knowledge, quest developments, and Mystery discoveries is oldest established event first, newest last. Pre-campaign background belongs before numbered sessions if its timing is known. Fractional session numbers can be useful when an interlude belongs between two whole sessions, but they affect automatic next-session numbering; review the caveats in Chapter 7. Do not silently renumber historical journals merely to eliminate a gap.
 

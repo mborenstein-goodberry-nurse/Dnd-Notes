@@ -8,7 +8,7 @@ status: Unknown
 statusAsOf: '[[What Goes Up, Must Come Down]]'
 attitude: Hostile
 organizationType: Religious
-parentOrganization: '[[Biara]]'
+parentOrganization: null
 relations: []
 headquarters: '[[Griffin Empire]]'
 leader: null
@@ -82,12 +82,16 @@ alignment: Unaligned
 >     dv.paragraph("");
 > }
 > ```
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 
 ## Description
 
 An emerging religious movement centered on the Red Queen in the [[Griffin Empire]]. [[Garth]] and [[Zonk]] reported red bishops and paladins, increasing influence and exclusion of nonhumans. [[Alaric]], the Red Bishop, is a priest and established [[Grand Arbiters|Grand Arbiter]]. In [[Hit the Ground Running|Session 68]] red-robed scribes spread the queen’s gospel in the capital and [[Biara]] is exposed. The organization’s wider membership, true purpose and members’ knowledge of the deception remain unresolved.
+
+Alaric’s historical role remains confirmed; his individual office and the surviving movement’s standing after Biara’s defeat are unknown, not presumed dissolution or dismissal.
 
 ## Purpose & Activities
 
@@ -297,9 +301,42 @@ if (quests.length) {
 ```
 
 
+```dataviewjs
+const current = dv.current();
+
+function matchesOrganization(value, sourcePath) {
+    if (!value) return false;
+    const raw = value.path ?? String(value)
+        .trim().replace(/^!?\[\[/, "").replace(/\]\]$/, "").split("|")[0];
+    const resolved = app.metadataCache.getFirstLinkpathDest(raw, sourcePath);
+    return resolved?.path === current.file.path;
+}
+
+const mysteries = dv.pages('"Campaigns"')
+    .where(m =>
+        String(m.type ?? "").toLowerCase() === "mystery" &&
+        m.world === current.world &&
+        Array.from(m.organizations ?? [])
+            .some(org => matchesOrganization(org, m.file.path))
+    )
+    .sort(m => m.file.name, "asc");
+
+if (mysteries.length) {
+    dv.header(2, "Related Mysteries");
+    dv.table(
+        ["Mystery", "Campaign", "Status"],
+        mysteries.map(m => [
+            m.file.link,
+            m.campaign ?? "-",
+            m.status ?? "Unknown"
+        ])
+    );
+}
+```
+
 ## Campaign History & Knowledge
 
-- **[[All the Homies love Garth the Guild Guard]]:** Emerging religious following centered on the Red Queen. [[Garth]] reports red bishops and growing influence in the inner city; [[Zonk]] reports red paladins. Nature and goals unresolved.
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Emerging religious following centered on the Red Queen. [[Garth]] reports red bishops and growing influence in the inner city; [[Zonk]] reports red paladins. Nature and goals unresolved.
 
 - **[[Hit the Ground Running]] (Session 68):** Scribes publicly spread the Red Queen’s gospel; [[Alaric]] presents an infernal contract to [[Biara]].
 
@@ -307,9 +344,10 @@ if (quests.length) {
 
 - **[[What Goes Up, Must Come Down]] (Session 70):** Biara is defeated; Alaric assists in rescuing Queen Isabel. No dissolution, legal status, or collective allegiance change is established.
 
+- **[[Old Friends, New Allies]] (Session 79):** The capital is rebuilding and the Old Guard and imperial forces largely contain residual resistance. The Red Church’s legal status, surviving membership and collective attitude are not specifically established.
+
 ## Additional Details
 
-**Metadata scope:** [[Griffin Empire]] is the broad geographic base; no exact headquarters building is confirmed. The parent link records the movement’s allegiance to the Red Queen, exposed as [[Biara]] in [[Hit the Ground Running]]. Its formal legal standing and operational chain of command remain unknown.
+**Metadata scope:** [[Griffin Empire]] is the broad geographic base; no exact headquarters building is confirmed. The movement historically followed the Red Queen, exposed as [[Biara]] in [[Hit the Ground Running]]. Biara was its figurehead, not a parent organization; current leadership unknown. Its formal legal standing and operational chain of command remain unknown.
 
 The previous hostile orientation describes the encountered movement; its post-defeat organization and attitude remain unverified.
-

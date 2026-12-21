@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 50
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "An Efreeti sets the party’s coach ablaze in Renline, and Jonks worsens the disaster. Thornwick secures three wishes, the group struggles to regroup, and Soren receives guidance toward the Woods of Wonder."
 tags: []

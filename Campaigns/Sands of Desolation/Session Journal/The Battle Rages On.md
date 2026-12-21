@@ -5,10 +5,6 @@ date: 12-12-2025
 campaign: Sands of Desolation
 world: Astodan
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "The defenders defeat the northern assault and rush toward the east gate. Weary receives a troubling vision of the Tree of Life, and the party engages a new siege force."
 tags: []

@@ -296,4 +296,8 @@ if (mysteries.length) {
 
 - **[[What Goes Up, Must Come Down]] (Session 70):** Mentioned in the queen’s audience: party praises his loyalty and recommends commendation. Garth is not established as present; last observed location and statusAsOf remain unchanged.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Session 79]]:** The Old Guard helps contain residual resistance as Griffin Home rebuilds. The order’s participation does not establish Garth’s personal presence or change his last-seen status.
+
 ## Additional Details
+
+His recognition of the Quest family name does not establish a pre-existing personal relationship with Weary. His Old Guard affiliation is confirmed; the recommendation of commendation is not evidence of formal promotion.

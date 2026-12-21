@@ -13,10 +13,10 @@ home: null
 origin: null
 affiliations: []
 relations:
-- person: '[[Freddy Jr.]]'
+- person: '[[Henry]]'
   type: Son
   certainty: Confirmed
-- person: '[[Henry]]'
+- person: '[[Worlds/Astodan/People/Freddy Jr|Freddy Jr]]'
   type: Son
   certainty: Confirmed
 aliases:
@@ -59,7 +59,7 @@ tags: []
 
 ## Description
 
-Eyepatch-wearing tavern keeper in a basement establishment on the outskirts of Griffin Home. Helps his cursed sons hide and supplies Wasabi a drink to remove intoxication. Spelling provisionally accepted.
+Eyepatch-wearing tavern keeper in a basement establishment on the outskirts of [[Griffin Home]]. A protective father to [[Freddy Jr|Freddy Jr.]] and [[Henry]], he helps his cursed sons hide, explains their predicament to the adventurers, and supplies Wasabi a drink to remove intoxication. Spelling Fredrick is provisionally accepted; Frederick is retained for compatibility.
 
 ## Relationships & Affiliations
 ```dataviewjs

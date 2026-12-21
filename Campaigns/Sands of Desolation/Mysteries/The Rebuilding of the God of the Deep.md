@@ -14,6 +14,7 @@ places:
 - '[[Hallowed Bastion]]'
 firstSeen: '[[Krack a Lackin]]'
 lastSeen: '[[Krack a Lackin]]'
+aliases: []
 tags: []
 ---
 # [[The Rebuilding of the God of the Deep]]
@@ -25,13 +26,18 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
 
 ## What We Know
 
-- **[[Krack a Lackin]] (Session 89):** Phoebe presents her amulet to the undead kraken. It fails a **DC 19 Wisdom saving throw (15)** and transforms into a larger entity resembling her deity. The deity is transferred into the host at least for the moment, thanks Phoebe and announces that he will begin his rebuilding. The entity breaks containment and floods the area. The nature of the host, intended rebuilding, future relationship with Phoebe and name of the deity are not established in character.
+- **[[Krack a Lackin]] (Session 89):** Phoebe presents her amulet to the undead kraken. It fails a **DC 19 Wisdom saving throw (15)** and transforms into a larger entity resembling her deity. The deity is transferred into the host at least for the moment, thanks Phoebe and announces that he will begin his rebuilding. The entity breaks containment and floods the area. The nature of the host, intended rebuilding and future relationship with Phoebe remain unresolved; the name was not established by this specific encounter.
+
+> [!warning]- Retrospective identity boundary
+> Emily’s December 14 owner-relayed clarification identifies the deity as Cthulhu, whose name was spoken in character but unrecognized by the party. The canonical God of the Deep profile retains that alias; neither identity nor transfer establishes his permanent form, the host’s eventual fate, transfer mechanism or rebuilding plans. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-14 Supplemental Text Clarifications - Owner Relay|December 14 owner-relayed clarifications]].
 
 > [!warning]- December 16, 2026 — restricted player clarification (OOC)
 > Emily identifies [[Worlds/Astodan/People/God of the Deep|God of the Deep]] as **Cthulhu** and explains that the S89 transfer released only a fraction of his power. Phoebe and Alathrax intend to reach [[Worlds/Astodan/Places/Astofen|Astofen]] to release him properly. This adds context to the manifestation and their private goal; it does not establish precisely what “rebuilding” means, the host’s fate, the remaining function of the amulet, or how the full release would work. The in-character mystery remains Unresolved. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].

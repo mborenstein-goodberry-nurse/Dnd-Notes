@@ -4,7 +4,7 @@ date: 12-13-2026
 campaign: Sands of Desolation
 world: Astodan
 status: 'Partially Answered'
-summary: 'Damien reports that all three survive and are imprisoned in the Pirate Kingdom. Their present forms, precise whereabouts, recall mechanism, separation and original shared existence remain unexplained.'
+summary: 'Damien reports that all three survive and are imprisoned in the Pirate Kingdom. Their precise whereabouts, present forms, recall mechanism and means of rescue remain unresolved; private evidence is recorded separately.'
 people:
 - '[[Arthur Morgan]]'
 - '[[Damien Castellanos]]'
@@ -22,6 +22,7 @@ places:
 - '[[Arthur''s Family Farm]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]]'
 lastSeen: '[[Krack a Lackin]]'
+aliases: []
 tags: []
 ---
 # [[The Separation of Arthur, Damien and Soren]]
@@ -33,6 +34,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
@@ -59,9 +62,9 @@ At the Session 80.5 checkpoint, the traveling parties' Presumed Dead roster stat
 
 
 > [!note]- Private character evidence — Session 86.5 (not shared party knowledge)
-> - **[[The Unforgetting]]:** Soren reports visions of an ailing young man, an operation in which two souls descend into a body and displace an existing blue soul, and a later family farewell. The apparent participants include Graves, Zayn, Karnet, Godric and a tentatively identified Drax. The three soul identities, purpose and date of the procedure, relationship to Sylas’s intervention and actual historical reliability remain unresolved. See [[Trio Origin Theory]]; no party-facing status or recovery objective changes at that checkpoint.
+> - **[[The Unforgetting]]:** Soren reports visions of an ailing young man, two souls descending into a body, and a family farewell. Later Emily/Wiley clarification identifies Xander’s body and the arriving souls as red Soren and green Damien; no blue soul. The apparent participants include Graves, Zayn, Karnet, Godric and a tentatively identified Drax. The date, purpose, mechanism, Arthur’s origins and historical reliability of the visions remain unresolved. See [[Trio Origin Theory]].
 
-- **[[Krack a Lackin]] (Session 89):** Damien sends Diane a plea for help, reporting that Arthur, Soren and he are locked in the Pirate Kingdom and warning her not to reveal that she knows they are there. Diane replies asking for their whereabouts and promising help. No response follows. This is party-facing evidence of reported survival, not independent confirmation of the trio’s physical state, location or captors. Their status is now Missing; the original body remains destroyed. See [[Find and Return Arthur]].
+- **[[Krack a Lackin]] (Session 89):** Damien sends Diane a plea for help, reporting that Arthur, Soren and he are locked in the Pirate Kingdom and warning her not to reveal that she knows they are there. Diane replies asking for their whereabouts and promising help. No response follows. Diane subsequently tells the Material Plane companions that the trio are reportedly alive, imprisoned and in danger; the party discusses the need to resolve the Necropolis threat before departing. Damien’s warning concerns alerting the captors to their knowledge, not necessarily withholding the plea from companions. This is shared Material Plane evidence of reported survival, not independent confirmation of the trio’s physical state, location or captors. The Shadowfell party is not established to know the message. Their status is now Missing; the original body remains destroyed. See [[Find and Return Arthur]].
 
 ## Discoveries
 
@@ -204,3 +207,6 @@ if (!hasAssociations) {
 - [[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]]
 - [[Shared Body]]
 - [[Graves’s Son]]
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> The December 14 account privately establishes that Intrix reassembled Damien and Soren’s souls; their sister removed Damien’s magic-suppressing ankle monitor. Graves showed Damien a fake Arthur and the real Arthur is conscious but trapped inside a war construct. The single patron bridges their communication. No escape or complete reunion is established. Independent physical forms, precise site, origin of Arthur and recall mechanism remain open. The S89 message and Diane’s report to the Material Plane party do not disclose this private encounter; Shadowfell knowledge is not established. Distinguish the earlier Veldrin encounter and personal experiences from shared knowledge. See [[Reconstruction/Sands of Desolation/Grand Campaign Review/Private Encounter - The Trio in the Pirate Kingdom|restricted private encounter]].

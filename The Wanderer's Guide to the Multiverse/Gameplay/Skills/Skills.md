@@ -11,7 +11,7 @@
 
 ### Intelligence 
 - **[[Arcana]]**
-- **[[History]]** 
+- **[[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]]** 
 - **[[Investigation]]** 
 - **[[Nature]]** 
 - **[[Religion|Religion]]** 

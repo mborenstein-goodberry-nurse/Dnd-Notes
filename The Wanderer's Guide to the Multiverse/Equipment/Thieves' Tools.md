@@ -5,7 +5,7 @@ Perhaps the most common tools used by adventurers, thieves' tools are designed f
 
 **_Components._** Thieves' tools include a small file, a set of lock picks, a small mirror mounted on a metal handle, a set of narrow-bladed scissors, and a pair of pliers.
 
-**_[[History]]._** Your knowledge of traps grants you insight when answering questions about locations that are renowned for their traps.
+**_[[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]]._** Your knowledge of traps grants you insight when answering questions about locations that are renowned for their traps.
 
 **_[[Investigation]] and [[Perception]]._** You gain additional insight when looking for traps, because you have learned a variety of common signs that betray their presence.
 

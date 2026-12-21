@@ -15,18 +15,25 @@ subclass:
 level: 16
 startingLevel: 11
 status: Retired
+attitude: Helpful
 statusAsOf: '[[Old Friends, New Allies|Old Friends, New Allies]]'
 home: null
 location: '[[Sirvanna|Sirvana]]'
 affiliations:
 - organization: '[[House Veldrama]]'
   status: Unknown
-  certainty: Confirmed
-  role: House member
+  certainty: Confirmed association; exact legal or familial connection unknown
+  role: Former monarch associated with the house and its reunification campaign
 relations:
 - person: '[[Falatir]]'
   type: Husband
   certainty: Confirmed
+- person: '[[Worlds/Astodan/People/Giles McCreedy|Giles McCreedy]]'
+  type: Former royal guard and political supporter
+  certainty: S42 recognition and Wiley clarification; signed treaty custody, no confirmed current office
+- person: '[[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona Threeman]]'
+  type: Political ally and fellow adventurer
+  certainty: S43–45 outreach and pamphlets; no formal House membership inferred
 aliases:
 - Isabelle Veldrama
 summary: Falatir’s wife and former adventurer; retired in Session 79 to address turmoil in Sirvana with her autodog.
@@ -75,7 +82,7 @@ party: Material Plane
 
 ## Description
 
-**Level history (OOC):** Starting level 11 (Session 10); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Level 11 is the last confirmed party milestone before her introduction; level 12 is possible if awarded before Session 11. Working level 14 at Batch 14 (exact award session unverified).
+**Level history (OOC):** Starting level 11 (Session 10); level 13 at the Session 37 reconstruction checkpoint; final adventuring level 16 at retirement (S79), based on shared party progression. Level 11 is the last confirmed party milestone before her introduction; level 12 is possible if awarded before Session 11. Working level 14 at Batch 14 (exact award session unverified).
 
 Isabelle Veldrama is a [[Human|human]] druid, [[Falatir]]'s wife, and Ben's replacement party character. Her physical appearance, age, and distinctive clothing are **not reliably described** by the surviving reconstructed sources. Her abilities involve animal companions and at least one primordial or wildfire-associated companion; her recorded subclasses are Circle of Wildfire and Peace Domain.
 
@@ -84,11 +91,11 @@ Isabelle Veldrama is a [[Human|human]] druid, [[Falatir]]'s wife, and Ben's repl
 
 Isabelle had a life with Falatir before the campaign's events. She died under circumstances she could not fully recall, prompting Falatir's search for fragments of her soul. In a private dream or recovered memory, she experienced an earlier formal gathering, an arrow striking her chest, and dying in someone's arms. The killer's identity was not established; the recollection included an indistinct figure with dark hair.
 
-Falatir gave up his own life in connection with Isabelle's return, after which she joined the adventuring company. **The exact mechanism and completeness of her restoration remain uncertain.** A powerful, unnamed dark visitor later *claimed* that only two of five soul fragments had been collected and that Falatir had entered servitude through his bargain. That account is testimony from the visitor, not independently established fact.
+Falatir gave up his own life in connection with Isabelle's return, after which she joined the adventuring company. **The exact mechanism remains uncertain; her restoration was still incomplete at the latest established checkpoint.** A powerful, unnamed dark visitor later *claimed* that only two of five soul fragments had been collected and that Falatir had entered servitude through his bargain. That account is testimony from the visitor, not independently established fact. Narci restored memories, not another soul fragment, S19. S27 Isabelle recovered the Sovereign-chamber fragment; S52 Wiley confirmed three of four recovered (initial card, Xerac, Sovereign), leaving one unresolved.
 
 Isabelle’s possible ties to the former monarchy of [[Sirvanna|Sirvana]] were raised early and not established then. Session 42 establishes her former royal title through the tavern encounter. She found the technology of [[Anvil's Flame]] strikingly unfamiliar and researched Sirvanna's past to understand her place in the present world.
 
-Ben recalls that [[House Veldrama]] existed before Isabelle’s rise. She was an ordinary girl of modest means before coming to power through Falatir’s attraction to her. The exact political mechanism and whether she was born into the house are not established. *Source: [[2026-12-10 Batch 21 Supplemental Clarifications]].*
+Ben recalls that [[House Veldrama]] existed before Isabelle’s rise. She was an ordinary girl of modest means before coming to power through Falatir’s attraction to her. The exact political mechanism and whether she was born into the house are not established. Narci’s S52 account from her mentor describes peace talks with the sorcerer/Scorpinox kingdom before Isabelle’s death and the kingdom fragmenting afterward; neither the killer nor Arcana Unleashed’s intent is established. Isabelle Veldrama is distinct from Queen Isabel Griffin of the Griffin Empire. *Source: [[2026-12-10 Batch 21 Supplemental Clarifications]].*
 
 ## Personality & Motivations
 
@@ -406,9 +413,20 @@ if (mysteries.length) {
 
 ## Additional Details
 
+### Unique Abilities
+
+**Historical build (OOC):** Human, final working level 16 at voluntary retirement S79; starting working 11 (12 possible). Circle of Wildfire Druid / Peace Domain Cleric supported by fiery companion and Emboldening Bond in S62; player agrees, class split unverified. Haste and Sanctuary demonstrated S70. Fiery bird died in S62; continuation/resummoning unverified. S70 **42 psychic damage and 42 maximum HP reduction**; no established permanence or current HP. No additional class inferred from commissioned construct or spells.
+
+### Inventory
+
+- Unnamed autodog (steel defender commissioned for 500 gp S11, bonded S12) accompanied Isabelle to Sirvana S79. Its full individual stats and bond mechanics are unknown; do not infer Artificer levels or create a separate note.
+- [[Campaigns/Sands of Desolation/Other/Deck of Many Things|Deck of Many Things]] question (likely Vizier) gained S47; use unconfirmed. Living armor taken for the night S51; continued use/attunement unknown. Jingles's intact nose jar entrusted S51.
+- Instrument of the Bards bandore-to-lyre commission S52: **25 gp paid, 25 gp outstanding** at that checkpoint; delivery, subtype and later custody unknown.
+- Remaining [[Campaigns/Sands of Desolation/Other/Bag of Beans|beans]] after S31 retained by Isabelle; likely one planted S62, exact remaining stock unknown. Soul fragments three of four recovered, not a complete restored-soul mechanic.
+
 > [!warning]- ✧ Out-of-Character / Reconstruction Provenance
 > - **Source scope:** Reconstructed Sessions 9–12 and Batch 4 review. Session 10 has only its original short journal; Session 11–12 details were reconstructed from recordings and reviewed notes.
-> - **Not independently established:** Isabelle's physical appearance, exact death circumstances or killer, her exact druid subclass, and the exact fate of Falatir. The Session 52 clarification establishes four fragments, three recovered; the older five-fragment claim is preserved as attributed testimony.
+> - **Not independently established:** Isabelle's physical appearance, exact death circumstances or killer, her exact class-level split (Wildfire/Peace supported, not independently inspected), and the exact fate of Falatir. The Session 52 clarification establishes four fragments, three recovered; the older five-fragment claim is preserved as attributed testimony.
 > - **Identity boundary:** The dark visitor was later identified as [[The Fox|the Fox]] out of character, but did not introduce itself to Isabelle by that name during Session 12. Keep the visitor's claims attributed.
 > - **Chronology:** The specific words exchanged when Isabelle joined in Session 10 are unrecorded. Do not project later explanations back into Sessions 9–10.
 
@@ -416,3 +434,4 @@ if (mysteries.length) {
 
 **Helm summit (Sessions 45–47, retrospective):** Ben recalls support from [[Sun Home]] and the Templars before the summit, believes all delegations ultimately supported her, and confirms all signed including Isabelle. The contract survived; Wiley previously identified [[Giles McCreedy]] as its custodian. This concerns Sirvana, not the Griffin Empire.
 
+**Retrospective continuity:** Former reign before death; restoration S9–27; public recognition and reunification effort S42–46; continued travels and voluntary retirement S79. The signed agreement survived in Giles’s custody, but implementation, removal of Sylas and reunification are unestablished. Her proposed Syndicalist Republic is not an implemented government. Returned to Sirvana with her unnamed autodog; retirement does not resolve her missing soul fragment, Falatir’s fate, or political objectives. Narci’s counsel and restoration of memories do not establish a binding allegiance; Sylas’s opposition is political in this context.

@@ -4,14 +4,14 @@ subtype: PC
 date: 03-31-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Shadar-Kai Divine Soul sorcerer exiled from Ember’s Rest; bears the Fox’s curse, serves Godric Griffith
-  and has reunited with his sister Tessa.
+summary: Shadar-Kai Divine Soul sorcerer exiled from Ember’s Rest; bears the Fox’s curse, serves Godric Griffith and has reunited
+  with his sister Tessa.
 status: Active
 aliases:
 - Wynn
 - Wynn Vozen
 tags: []
-alignment: Neutral
+alignment: null
 attitude: Friendly
 statusAsOf: '[[Quicky Licky Thornwicky]]'
 player: Zach
@@ -32,6 +32,12 @@ relations:
 - person: '[[Chalar-Nali]]'
   type: Leader of ancestral settlement; oversaw banishment
   certainty: Confirmed (Session 67)
+- person: '[[Worlds/Astodan/People/Raven Queen|Raven Queen]]'
+  type: Former sovereign who banished Wynn
+  certainty: Wynn’s S57 testimony
+- person: '[[Worlds/Astodan/People/The Fox|The Fox]]'
+  type: Adversary; source of fox-head curse
+  certainty: Wynn testimony S57; Frail examination S65
 image: null
 startingLevel: 14
 party: Shadowfell
@@ -350,12 +356,27 @@ if (mysteries.length) {
 
 - **[[Quicky Licky Thornwicky]] (Session 78):** Shadowfell party advancement to **Level 17** is confirmed in the opening recap (exact award timing unverified). Receives the Quicky Licky blessing and shared telepathic link.
 
+### Exile and family continuity
+S52 attributed his banishment to the Fox; S57 lifted restriction allows him to explain Raven Queen banished him after the disguised Fox branded him to sever divine light. S63 brand separate from Barrier Tattoo; S65 Frail confirms curse and reports takeover began shortly after exile, approximately one year before the expedition; exact chronology and motives unresolved. Char's S67 account attributes banishment to pain rather than punishment, not a full explanation; family portrait omits him. His parents did not know at time of exile; both presumed dead after Ember’s Rest destruction, no remains identified. Tessa rescued with left arm missing and wounds closed by healing, no full restoration or confirmed permanent injury; stays with Char.
+- Research through Templars and Arbiters of Reason yielded little; no formal membership. Godric's Blessing S55 remains without confirmed effects/duration. Divine magic via Godric does not verify ascension or physical location.
+- S76 Wynn attempts resurrection of unidentified battlefield leader, Jonks counters; no successful resurrection. S78 Raven Queen-associated blink and Vortex Warp extraction of Thornwick/Waffles, protective and healing magic; Quicky Licky Haste until end of day and limited thought link temporary. Raven Queen-related blink does not equal renewed devotion. S50 reduction in Strength modifier not conclusively his, keep attribution uncertain.
+
 ## Additional Details
 
 
 ### Unique Abilities
 
+**Build (OOC):** Level 17 Shadar-Kai Divine Soul Sorcerer (S78 recap); starting level 14 inferred, exact award timing uncertain. Green necrotic-looking healing is visual manifestation, not a universal necrotic damage type. Barrier Tattoo is separate from the Fox-head curse/brand; the coins provoke pain but exact rules remain unknown. Godric's Blessing (S55) and Raven Queen-associated blink are evidenced, not a full rules specification. S78 Quicky Licky Haste and limited thought link were temporary.
+
 ### Inventory
 
 > [!warning]- Reconstruction provenance (OOC)
 > Class/subclass explicitly recorded in the later original journal *Pong Lenis* (November 14, 2025; canonical Session 51); metadata only, not earlier in-character knowledge. Working starting level 14 inferred from party progression. The placeholder’s earlier “banished” summary is not established at introduction; Wynn explicitly identifies the Fox as the entity that banished him in Session 52. Further circumstances remain unknown.
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Emily’s July 9, 2026 notes for [[Skull and Bones]] record Wynn attempting to resurrect a leader found at the ancient battlefield; Jonks countered the attempt. No successful restoration or leader identification is established.
+
+> [!note]- Historical character metadata (OOC)
+> Earlier alignment field: **Neutral**. Unverified legacy classification, not a current confirmed alignment.
+
+**Ability and equipment continuity:** Barrier Tattoo distinct from full fox-head brand emitting necrotic magic and reacting painfully to Fox coins. Green necrotic-like healing is an appearance, not uniform damage type. Curse confirmed, not same mechanics as Waffles. Sorcerer (Divine Soul) level 17, starting 14 inferred.

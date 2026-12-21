@@ -62,6 +62,8 @@ summary: Artisan town on the route toward the Griffin Empire, beside the Woods o
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
@@ -675,8 +677,8 @@ if (results.length) {
 
 - **[[Lore Galore]] (Session 52):** The party arrives after leaving Renline, visits the artisans and investigates the nearby magical forest before departing.
 
-- **[[All the Homies love Garth the Guild Guard]] (Session 58):** The group passes the previously visited mercantile settlement en route to the Griffin Empire. Mason confirms Guildgate spelling; retain existing filename and add alias.
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** The group passes the previously visited mercantile settlement en route to the Griffin Empire. The group passes through the established artisan town en route to the Griffin Empire.
 
 ## Additional Details
 
-Sources: original legacy Session 58 journal (arrival and statue); A11 00:19–00:23 (blacksmith); A12 00:35–00:38 (forest and town). Existing Small Town classification retained. The exact kingdom and coordinates are not established; the map discussion is ambiguous.
+Sources: original legacy Session 58 journal (arrival and statue); A11 00:19–00:23 (blacksmith); A12 00:35–00:38 (forest and town). Existing Small Town classification retained. The Heralds of Draconia is the owner-confirmed geographical parent; precise coordinates and local jurisdiction remain unverified.

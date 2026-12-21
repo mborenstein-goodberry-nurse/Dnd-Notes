@@ -64,11 +64,13 @@ tags: []
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
-In the original pre-session world notes, the Resurgence is led by **the Great Prophet Saladin** (also written *Saladine*) and described as a fanatical theocracy whose worship and doctrine revolve around damnation to Hades and salvation through approved conduct. The notes describe recurring lesser-demon and devil summoning, conflict with neighboring Sun Home and the Templars of Fate, and commercially valuable resources that help explain why it was tolerated. These are the source's pre-campaign political descriptions, not independently verified divine truths.
+In the original pre-session world notes, the Resurgence is led by [[Worlds/Astodan/People/Great Prophet Saladin|Great Prophet Saladin]] (also written *Saladine*) and described as a fanatical theocracy whose worship and doctrine revolve around damnation to Hades and salvation through approved conduct. The notes describe recurring lesser-demon and devil summoning, conflict with neighboring Sun Home and the Templars of Fate, and commercially valuable resources that help explain why it was tolerated. These are the source's pre-campaign political descriptions, not independently verified divine truths.
 
 *Source: original Google Docs worldbuilding, pp. 40 and 46.*
 
@@ -76,6 +78,10 @@ A sub-kingdom of [[Sirvanna]] known for recurrent demon-summoning rituals. Neigh
 
 
 The Resurgence was identified as a former constituent of Sirvanna and a target for renewed recognition of Isabel in [[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]]. The party emerged from the [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]] somewhere in its eastern outskirts, according to retrospective player clarification; the precise exit site is unknown.
+
+The original p. 40 overview also says “Found by Sylas Graymont” under the Resurgence. This is an ambiguous historical reference to [[Sylas]]; the intended meaning and relationship to Saladin are unresolved, not a verified founding or ruling role.
+
+The parent association with [[Worlds/Astodan/Places/Sirvanna|Sirvana]] is geographic and historical, not proof of current political subordination. Its assembled delegation believed Isabelle and signed the treaty alongside the other assembled vassal-state leaders. The agreement survived the Helm attack, but the proposed reunification and Syndicalist Republic have not been confirmed as implemented. See [[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] and [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-10 Batch 21 Supplemental Clarifications|Ben’s December 10 clarification]].
 
 ## Notable Locations
 ```dataviewjs

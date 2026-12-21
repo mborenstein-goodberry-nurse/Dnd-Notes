@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 45
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "Gavin restores Diane’s memories of the attack on Helm and confirms Auriel’s identity. Isabelle secures the assembled delegates’ support before a twin-headed dragon tears open the roof of the meeting venue."
 tags: []
@@ -141,7 +137,7 @@ The Pirate King privately beckons [[Campaigns/Sands of Desolation/Other/Damien C
 | Templars of Fate | Receptive |
 | Sun Home | Receptive |
 
-Isabelle detects no magical items through her examination. None of the delegates are old enough to have witnessed her original rule. Her speech wins the support of the [[Worlds/Astodan/Places/Resurgence|Resurgence]] and the [[Worlds/Astodan/Places/Arbiters of Reason|Arbiters of Reason]]. The [[Worlds/Astodan/Places/The Dominion|Dominion]], described as the financial backers of the kingdom, demands immediate proof and a name to swear by; [[Worlds/Astodan/People/Giles McCreedy|Giles]] is not considered sufficient. Isabelle reveals that [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] was present during her rule, and the Dominion agrees. All assembled leaders sign the treaty before the attack (DM-confirmed); this does not establish support from absent kingdoms.
+Isabelle detects no magical items through her examination. None of the delegates are old enough to have witnessed her original rule. Her speech wins the support of the [[Worlds/Astodan/Places/Resurgence|Resurgence]] and the [[Worlds/Astodan/Places/Arbiters of Reason|Arbiters of Reason]]. The [[Worlds/Astodan/Places/The Dominion|Dominion]], described as the financial backers of the kingdom, demands immediate proof and a name to swear by; [[Worlds/Astodan/People/Giles McCreedy|Giles]] is not considered sufficient. Isabelle reveals that [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] was present during her rule, and the Dominion agrees. All assembled vassal-state leaders sign the treaty before the attack (DM-confirmed); this does not establish support from absent kingdoms.
 
 ### The dragon arrives
 
@@ -171,4 +167,4 @@ Before the meeting can conclude peacefully, a twin-headed ancient dragon tears o
 > **Review:** [[Reconstruction/Sands of Desolation/Batch Records/Batch 13 - Reconstruction Record#Source 04|Session 45 player review]].
 
 > [!warning]- Supplemental clarification (December 6, 2026)
-> Wiley confirms Joseph Caldwell is Diane’s biological father and that the party had learned the connection by this historical period; the precise scene is not recovered. Gavin is mayor of Helm and sits on the theocracy’s council. The restoration spell remains unknown. All assembled leaders signed the treaty before dying; reunification under Isabelle was the aim. Emily explains that Damien vouched for Isabelle out of guilt for killing her and destroying her empire; the extent of that history disclosed at the summit is not established. The dragon identity was previously suspected; the precise confirmation point is unclear (see supplemental ledger).
+> Wiley confirms Joseph Caldwell is Diane’s biological father and that the party had learned the connection by this historical period; the precise scene is not recovered. Gavin is mayor of Helm and sits on the theocracy’s council. The restoration spell remains unknown. All assembled leaders signed the treaty before dying; reunification under Isabelle was the aim. This refers to assembled vassal-state leaders; Ben’s later clarification confirms Isabelle also signed and survived. Do not infer individual participation or deaths from a title alone. Emily explains that Damien vouched for Isabelle out of guilt for killing her and destroying her empire; the extent of that history disclosed at the summit is not established. The dragon identity was previously suspected; the precise confirmation point is unclear (see supplemental ledger).

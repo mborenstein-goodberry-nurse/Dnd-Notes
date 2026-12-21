@@ -61,6 +61,8 @@ summary: Route toward Castle Ravenbrook identified by a deceased traveler.
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description

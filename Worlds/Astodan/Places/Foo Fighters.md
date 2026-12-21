@@ -11,7 +11,7 @@ campaigns:
   - Sands of Desolation
 locationType: Kingdom
 status: Active
-statusAsOf:
+statusAsOf: '[[Leaving the Battlefield]]'
 parentLocation: "[[The Grand Eye]]"
 map:
 location:
@@ -62,17 +62,19 @@ image:
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
 ### Pre-session setting background (player-provided)
 
-The **Foo Fighters** are described in the player's original worldbuilding as an **orc-claimed empire**, despite the vault's `locationType: Kingdom`. Its orc groups formerly fought frequent wars against one another but are now **united under a green banner**. Law and centralized order are said to be limited; the existence of an overarching chieftain is **reported, not confirmed**. The kingdom is said to wage war against nearby nations **roughly once every three years**; this is an approximate reputation, not a verified schedule.
+The **Foo Fighters** are described in the player's original worldbuilding as an **orc-claimed empire**, despite the vault's `locationType: Kingdom`. Its orc groups formerly fought frequent wars against one another but are now **united under a green banner**. Law and centralized order are said to be limited; the original source reports a reputed overarching chieftain. The Session 19 encounter confirms Grimgor’s stated title of Grand Chieftain and practical authority to grant passage, not the extent of his jurisdiction over all clans. The kingdom is said to wage war against nearby nations **roughly once every three years**; this is an approximate reputation, not a verified schedule.
 
 ### What the party encountered (Sessions 16–17)
 
-The party reached this territory after escaping a skeletal pursuer and a supernatural storm. The storm stopped at the border. Within the territory, the company encountered a devastated settlement belonging to the **Outskirts clan**, led by [[Worlds/Astodan/People/Kenneth Stormjaw|Kenneth Stormjaw]]. The session notes report **approximately 20–30 clans** in the territory. The **Iron Shadows** were described as behaving like secret police and included a reported hobgoblin enforcer; their official authority, precise organization, and role in the massacre have not been established.
+The party reached this territory after escaping a skeletal pursuer and a supernatural storm. The storm stopped at the border. Within the territory, the company encountered a devastated settlement belonging to the **[[Outskirts Clan|Outskirts clan]]**, led by [[Worlds/Astodan/People/Kenneth Stormjaw|Kenneth Stormjaw]]. The session notes report **approximately 20–30 clans** in the territory. The **Iron Shadows** were described as behaving like secret police and included a reported hobgoblin enforcer; their official authority, precise organization, and role in the massacre have not been established.
 
 The setting's broad **orc political identity** should not obscure the **goblin inhabitants** and clans encountered in Session 17. Kenneth's local chieftainship does not prove that he is the kingdom's rumored overarching chieftain.
 
@@ -682,7 +684,7 @@ if (results.length) {
 ## Campaign History & Knowledge
 
 - **Pre-session player worldbuilding (undated):** Orc-claimed empire; formerly divided by frequent wars, now united under a green banner. Little formal law/order, a reputed chieftain, and approximate triennial conflicts with neighboring countries. These are setting notes, **not discoveries attributable to Session 16 or 17**.
-- **[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]] — Border:** The company fled a giant skeletal pursuer and a storm that stopped at the territory’s boundary. Diane received a direct, Sending-like warning against trespassing, from an unidentified speaker.
+- **[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]] — Border:** The company fled a giant skeletal pursuer and a storm that stopped at the territory’s boundary. Diane received a direct mental warning against trespassing, from an unidentified speaker.
 - **[[Campaigns/Sands of Desolation/Session Journal/Session of Nat 20s|Session of Nat 20s]] — Outskirts clan:** The adventurers investigated a brutal massacre at an Outskirts clan settlement, encountering chief [[Worlds/Astodan/People/Kenneth Stormjaw]] and a surviving child. They learned that the territory reportedly held about 20–30 clans. A scarred, bloodied, red-haired, red-eyed figure was depicted as a possible attacker; the party did not identify him. Jonks wondered whether the figure might be his former master. The Iron Shadows behaved like secret police, but their status and involvement in the attack are unconfirmed.
 
 > [!warning]- ✧ Out-of-character provenance
@@ -692,7 +694,7 @@ if (results.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Into the Fiery Butthole|Into the Fiery Butthole]] (Session 20):** The party reaches the dangerous mountain tunnel into the Caldera, leaving Warrick with the cart. The tunnel opens into a fiend-occupied, volcanically active region.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27):** The party returns to Foo Fighters territory after the trek out of the Caldera with the engine hemispheres. [[Worlds/Astodan/People/Wonder|Wonder]] reunites with [[Worlds/Astodan/People/Warrick|Warrick]] after their departure.
-- **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** The company travels northeast through a goblinoid town tentatively heard as **Machaimia** (the older name **Globby Glore** appears crossed out on signage); its people call themselves **Meshites**. The player recognizes [[Worlds/Astodan/People/Zorth|Zorth]] as the legless merchant at a magic shop. The town's official spelling and precise political relationship to Foo Fighters remain unverified; no separate Place note is created yet.
+- **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** The company travels northeast through a goblinoid town, with signage tentatively heard as **Machaimia** (the older name **Globby Glore** appears crossed out on signage); its people call themselves **Meshites**. The player recognizes [[Worlds/Astodan/People/Zorth|Zorth]] as the legless merchant at a magic shop. The town's official spelling and precise political relationship to Foo Fighters remain unverified; no separate Place note is created yet.
 
 ## Additional Details
 
@@ -700,3 +702,9 @@ if (results.length) {
 > [!warning]- ✧ Out-of-Character Knowledge
 > Keep player-only information separate from what the party knows.
 > Link the original OOC source note here when applicable.
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Retrospective clarification: the warning at the Foo Fighter border was direct mental communication and **not** the spell Sending. It is distinct from Pleasure’s physical letter; sender and precise mechanism remain unknown.
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Globby Glore was the crossed-out signage; Machaimia is the replacement lettering and is tentatively recalled by Wiley as an Owlbear-founded religion. Meshites is what the residents called themselves. No confirmed official settlement name or equivalence of these terms.

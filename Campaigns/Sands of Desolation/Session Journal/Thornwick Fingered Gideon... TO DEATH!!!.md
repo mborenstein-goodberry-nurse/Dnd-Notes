@@ -5,10 +5,6 @@ date: 01-09-2026
 campaign: Sands of Desolation
 world: Astodan
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "Gideon and the Sovereign emerge from the ground inside Gaia's Cradle and engage the defenders. Thornwick kills Gideon, the Sovereign is killed, and the surviving invaders flee."
 tags: []

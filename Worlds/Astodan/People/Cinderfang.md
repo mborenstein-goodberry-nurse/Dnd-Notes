@@ -4,32 +4,32 @@ subtype: NPC
 date: 11-19-2026
 world: Astodan
 campaigns:
-  - Sands of Desolation
+- Sands of Desolation
 status: Dead
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Sovereign Fight|Sovereign Fight]]"
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Sovereign Fight|Sovereign Fight]]'
 attitude: Mixed
-location: "[[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]"
-home:
-origin:
+location: '[[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]'
+home: null
+origin: null
 affiliations: []
 relations:
-  - person: "[[Worlds/Astodan/People/The Sovereign|The Sovereign]]"
-    type: Killed by the Sovereign before the party met him; skull used as a weapon
-    certainty: Confirmed (party discovery and player clarification, Session 25)
-  - person: "[[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]]"
-    type: Former enslaved servant of Cinderfang
-    certainty: Confirmed (Jonks testimony)
-  - person: "[[Worlds/Astodan/People/Ursula|Ursula]]"
-    type: Caused Ursula's death; intent disputed
-    certainty: Confirmed death; disputed intent
-  - person: "[[Worlds/Astodan/People/Skylia the Inferno|Skylia the Inferno]]"
-    type: Supplanted as red-dragon ruler by Skylia
-    certainty: Reported historical lore (Session 22)
+- person: '[[Worlds/Astodan/People/The Sovereign|The Sovereign]]'
+  type: Adversary who killed Cinderfang
+  certainty: Confirmed S25 discovery, actual death earlier
+- person: '[[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]]'
+  type: Former enslaved servant
+  certainty: Jonks’s testimony
+- person: '[[Worlds/Astodan/People/Ursula|Ursula]]'
+  type: Former servant’s wife whose death Cinderfang caused
+  certainty: Death confirmed; intent disputed
+- person: '[[Worlds/Astodan/People/Skylia the Inferno|Skylia the Inferno]]'
+  type: Reported successor who displaced him
+  certainty: S22 historical lore
 aliases:
-  - Cinderfame
-  - Cinderfane
-summary: Former red-dragon master of Jonks, freed from corruption near the Caldera and later killed by the Sovereign (discovered Session 25).
-portrait:
+- Cinderfame
+- Cinderfane
+summary: Former red-dragon master of Jonks; freed from restraints near the Caldera and later killed by the Sovereign (discovered S25).
+portrait: null
 tags: []
 ---
 # Cinderfang
@@ -68,7 +68,7 @@ tags: []
 
 Cinderfang is an enormous **red dragon** formerly served by [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]]. Jonks identified the abandoned volcanic lair as Cinderfang's and recalled the death of his wife, [[Worlds/Astodan/People/Ursula|Ursula]], whom the dragon crushed. Cinderfang admitted causing her death but claimed it was accidental; Jonks had no reason to trust his explanation.
 
-In [[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]], the dragon was found **embedded and restrained in an unnatural hill of flesh**, suffering prolonged demonic corruption. Jonks attacked him with a blast from a Wand of Fireballs. Cinderfang endured the attack and seemed to want release from his imprisonment. The party questioned him, then ultimately freed him; neither the method nor the terms of any agreement survive in the available recording.
+In [[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]], the dragon was found **embedded and restrained in an unnatural hill of flesh**, suffering prolonged demonic corruption. Jonks attacked him with a blast from a Wand of Fireballs. Cinderfang endured the attack and seemed to want release from his imprisonment. Linus charmed him with Charm Monster and the party questioned him, then ultimately freed him from his bindings; Wiley later confirms the party cut his bindings; the terms of their agreement remain unknown.
 
 Cinderfang announced an intention to **kill the Sovereign and burn the Caldera**. This is his stated goal, not confirmation that he became a dependable ally. The party next saw him enter the Caldera, but he had not returned by [[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]].
 
@@ -303,7 +303,7 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]]: **DM retrospective clarification:** the party cut Cinderfang's bindings and reached an agreement based on Jonks's prior relationship; its terms are unknown.** Jonks recognizes the old lair and the place Ursula died. The party finds Cinderfang bound in a flesh-covered hill. Jonks attacks; Cinderfang reveals his hatred of the Sovereign and the party frees him (method unclear).
+- **[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]]:** DM retrospective clarification: the party cut Cinderfang’s bindings and reached an agreement based on Jonks’s prior relationship; its terms are unknown. Jonks recognizes the old lair and the place Ursula died. The party finds Cinderfang bound in a flesh-covered hill. Jonks attacks; Cinderfang reveals his hatred of the Sovereign and the party frees him by cutting his bindings (retrospective DM clarification).
 - **[[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]]:** Later recap places Cinderfang entering the Caldera after being freed.
 - **[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]:** The group reports that he has not reappeared.
 
@@ -311,8 +311,10 @@ if (mysteries.length) {
 
 ## Additional Details
 
+Cinderfang’s history as a red-dragon tyrant and Jonks’s enslaver does not establish dominion over every red dragon. The deal secured release from physical restraints, not proof of complete removal of corruption. No formal alliance with the party resulted.
+
 > [!warning]- Source and naming uncertainty
-> The speech-to-text alternates between Cinderfang, Cinderfame and Cinderfane; **Cinderfang** follows the reviewed journals. Confirm the spelling with the DM if possible. His release is confirmed by the later recap, but the process is not recorded.
+> The speech-to-text alternates between Cinderfang, Cinderfame and Cinderfane; **Cinderfang** follows the reviewed journals. Confirm the spelling with the DM if possible. His release is confirmed by the later recap, but the recording does not record the precise process; Wiley later confirms the bindings were cut.
 
 
 > [!warning]- ✧ Out-of-Character Knowledge — later than Session 24

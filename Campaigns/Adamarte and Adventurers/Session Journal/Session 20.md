@@ -5,10 +5,6 @@ campaign: Adamarte and Adventurers
 world: Lily's World
 sessionNum: 20
 fc-calendar: Adamarte and Adventurers
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary:
 tags:

@@ -4,36 +4,39 @@ subtype: NPC
 date: 11-18-2026
 world: Astodan
 campaigns:
-  - Sands of Desolation
+- Sands of Desolation
 status: Alive
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]]"
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]]'
 attitude: Helpful
-location:
-home:
-origin:
+location: null
+home: null
+origin: null
 affiliations: []
 relations:
-  - person: "[[Worlds/Astodan/People/Guile|Guile]]"
-    type: Fellow Creator
-    certainty: Confirmed (retrospective cosmology)
-  - person: "[[Worlds/Astodan/People/Dread|Dread]]"
-    type: Fellow Creator
-    certainty: Confirmed (retrospective cosmology)
-  - person: "[[Worlds/Astodan/People/Hostility|Hostility]]"
-    type: Fellow Creator
-    certainty: Confirmed (retrospective cosmology)
-  - person: "[[Worlds/Astodan/People/Purity|Purity]]"
-    type: Fellow Creator
-    certainty: Confirmed (retrospective cosmology)
-  - person: "[[Worlds/Astodan/People/Bastion|Bastion]]"
-    type: Associated arch-being
-    certainty: DM confirmed (retrospective)
-  - person: "[[Worlds/Astodan/People/Narci|Narci]]"
-    type: Patron of; Narci is his Chosen
-    certainty: Confirmed (Session 52; servant in Session 19)
+- person: '[[Worlds/Astodan/People/Guile|Guile]]'
+  type: Fellow Creator
+  certainty: Confirmed (retrospective cosmology)
+- person: '[[Worlds/Astodan/People/Dread|Dread]]'
+  type: Fellow Creator
+  certainty: Confirmed (retrospective cosmology)
+- person: '[[Worlds/Astodan/People/Hostility|Hostility]]'
+  type: Fellow Creator
+  certainty: Confirmed (retrospective cosmology)
+- person: '[[Worlds/Astodan/People/Purity|Purity]]'
+  type: Fellow Creator
+  certainty: Confirmed (retrospective cosmology)
+- person: '[[Worlds/Astodan/People/Bastion|Bastion]]'
+  type: Associated arch-being
+  certainty: DM confirmed (retrospective)
+- person: '[[Worlds/Astodan/People/Narci|Narci]]'
+  type: Patron of; Narci is his Chosen
+  certainty: Confirmed (Session 52; servant in Session 19)
+- person: '[[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]]'
+  type: Recipient of reported blessing and guidance
+  certainty: Sessions 32 and 34; not a Chosen appointment
 aliases: []
 summary: One of the Five Creators, patron of Narci and associated with Bastion; appeared to Owlbear in the Infinite Mausoleum.
-portrait:
+portrait: null
 tags: []
 ---
 # Vigor
@@ -327,11 +330,15 @@ if (mysteries.length) {
 >
 > **Chosen:** [[Worlds/Astodan/People/Narci|Narci]], the blind female monk and shaman encountered in Session 19, is **Vigor's Chosen**, confirmed by the player after checking earlier-campaign knowledge. This identity was not established in-character in Session 19; it is corroborated in Session 52.
 >
-> **Arch-being: [[Worlds/Astodan/People/Bastion|Bastion]], Arch Elemental.** Wiley confirmed this at **08:39-08:50** of the November 18 recording. **Solas was a proposed name for someone else**, not Vigor's arch-being. The fellow player's recollection of meeting Vigor's elemental before Skeletor took an orb is not yet tied to a known session.
+> **Arch-being: [[Worlds/Astodan/People/Bastion|Bastion]], Arch Elemental.** Wiley confirmed this at **08:39-08:50** of the November 18 recording. **Solas was a proposed name for someone else**, not Vigor's arch-being. The S52 encounter and S57 orb theft are now documented; an earlier-campaign recollection remains unplaced.
 >
 > **Category history:** Wiley says the Five created the arch-beings roughly **20-50 years** after their own origins; the arch-beings are the eldest of their respective types. Chosen came later from sentient beings (05:51-06:45). The Five created lesser gods to receive mortal worship on their behalf, avoiding the extra power and competition direct devotion might cause (34:11-35:44).
 >
 > **Source register:** [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Five Creators - Retrospective Working Notes|The Five Creators - Retrospective Working Notes]].
+
+**Status and scope (Stage 3):** Alive reflects the owner-approved continued-survival standard for an established Creator, not a new direct sighting. No unexplained location or alignment is assigned. Narci’s Session 52 testimony describes the greater forces and their Chosen; it does not establish that all gods, Chosen, vessels or patrons function identically.
+
+Narci’s proposed succession by [[Warrick]] in Session 57 is not a completed transfer. Vigor’s vessel survival is Narci’s description of Vigor, not evidence for all deities. Owlbear’s blessing and symbolic burial do not establish appointment as Chosen. The unclear bear-god mention is retained as evidence rather than a separate profile.
 
 > [!warning]- Session 91 — Chosen succession (OOC)
 > Emily explains mentor-to-mentee succession: the mentor trains a successor, and a nonlethal duel in which the mentee defeats their mentor establishes readiness. [[Narci]]’s prior intent to pass her mantle to [[Warrick]] is corroborated as a plausible application; no completed succession established. Emily’s written input and Wiley’s supplemental conversation are player-level evidence, not general party knowledge.

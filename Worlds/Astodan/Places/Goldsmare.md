@@ -61,6 +61,8 @@ summary: Less lavish city than Sirvanna’s center; its public supports Isabelle
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
