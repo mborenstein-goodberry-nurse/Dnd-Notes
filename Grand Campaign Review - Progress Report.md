@@ -8,14 +8,14 @@ tags: []
 ---
 # Grand Campaign Review — Progress Report
 
-**Checkpoint:** December 21, 2026 · Stage 10 final review accepted · operational graduation verification pending  
+**Checkpoint:** December 21, 2026 · Stage 10 complete · verified graduation · Production-only  
 **Historical review cutoff:** Session 90 (legacy Session 94), December 11, 2026  
 **Live campaign checkpoint:** Session 91 — *Lich, Please*, December 18, 2026
 
 > [!info] Progress
 > **10 of 10 review stages accepted (100% by review stage count).** Stage 6 passed final Live Review and the owner confirmed local import and Git checkpoint. All 32 quest records reviewed; Stage 7 all six passes complete; 80/80 mysteries substantively reviewed, final static/simulated QA and owner Live Review complete, local import and Git checkpoint owner-confirmed. Stage 8 Passes 1–2 Live Review/import/Git owner-approved; all 37 inherited IDs dispositioned and retrospective registry 44; Pass 3 historic workflow retirement, final Live Review, local import and Git checkpoint owner-approved. Live Session Integration through canonical S91 completed; transcript renumbering and Stage 9 Passes 0–4 completed and owner-accepted, including the approved missing-calendar follow-up and committed runtime verification. Historical cutoff remains S90. The 90-session, 27-batch historical reconstruction was completed before this separate Grand Review.
 >
-> Production has received the audited vault and remains the sole active SOD maintenance workspace. Final parity, remote tag and retirement remain pending local execution.
+> Production has received the audited vault and remains the sole active SOD maintenance workspace. Final parity and remote tag verified; local Migration retired on both computers; the remote Migration archive is retained.
 
 ## Grand Review roadmap
 
@@ -30,7 +30,7 @@ tags: []
 | 7 | Grand Mystery Review | Complete |
 | 8 | Supplemental & Deferred Evidence | Complete |
 | 9 | Technical Vault Audit | Complete — owner-approved static and runtime verification, fix committed |
-| 10 | Final Consolidation & Graduation | Accepted — both passes approved; operational graduation verification pending |
+| 10 | Final Consolidation & Graduation | Complete — graduation verified, local Migration retired; remote archive retained |
 
 Stage 4's final Live Review was approved, including the removal of the empty Duskhaven note. Its absence is confirmed in the Stage 5 baseline snapshot.
 
@@ -177,12 +177,12 @@ Do not blindly overwrite either branch or assume overlays capture all local edit
 - [x] Complete paired legacy transcript renumbering and reference validation.
 - [x] Complete Stage 9 static QA and owner-side Obsidian Live Review.
 - [x] Complete Stage 10 final review acceptance.
-- [ ] Fast-forward SOD-Migration to the final Production documentation commit and verify parity.
-- [ ] Create and verify the approved annotated SOD-Grand-Review-v2 tag and remote Production checkpoint.
-- [ ] Verify committed work and branch parity before removing the SOD-Migration worktree and retiring its branch.
-- [ ] Resume campaign maintenance exclusively in Production.
+- [x] Fast-forward SOD-Migration to the final Production documentation commit and verify parity.
+- [x] Create and verify the approved annotated SOD-Grand-Review-v2 tag and remote Production checkpoint.
+- [x] Verify committed work and branch parity before removing the SOD-Migration worktree and retiring its branch.
+- [x] Resume campaign maintenance exclusively in Production.
 
-The tag and retirement are owner-approved operational steps; their execution is verified separately.
+All graduation gates verified or owner-confirmed. Remote SOD-Migration is intentionally preserved as a historical archive; optional local stale Git bookkeeping cleanup is nonblocking.
 
 ## Long-term branch structure
 
@@ -293,3 +293,13 @@ December 21, 2026: both fresh owner exports match the previously verified baseli
 December 21, 2026: Pass 1 V3 preflight and application owner-confirmed (2,737 Production and 2,892 Migration visible files; 857 differing visible Git paths; exactly six approved hidden differences). Pending merged tree verified: 2,893 visible paths, audited content plus five review-document updates, two retained Production configuration files, four removed OneDrive duplicate workspaces, all other local config unchanged, Migration untouched. Owner reported focused Production Live Review spot checks successful. Fresh Production Merged export independently matched all 2,893 expected paths: 2,801 byte-identical, 92 LF/CRLF-only variants, zero content differences, missing or extra paths. Owner screenshot confirms no unstaged/untracked changes before commit and exact pending staged tree, then clean two-parent Production merge commit `53470af4` with parents `6f7de7f` and `b068739`; Production was 49 commits ahead of origin at this checkpoint. Pass 2 all six decisions approved. Stage 10 substantive final acceptance is complete (10/10); local final documentation commit, parity, annotated tag, remote verification and safe retirement remain operational checkpoints, not claimed as executed in this note.
 
 All review decisions approved; SOD remains in Production. Expected final visible inventory after this documentation-only record is 2,894. Follow [[Stage 10 - Pass 2 Graduation]] for verified fast-forward parity, annotated `SOD-Grand-Review-v2` tag, normal remote push and guarded Migration retirement. Existing historical exceptions, original archived evidence, restricted knowledge and the provisional post-graduation clarification queue remain intact. Next actual live session is 92. No additional gameplay review or source change.
+
+## Final graduation execution — December 21, 2026
+
+**Grand Campaign Review complete — 10/10 stages accepted and operational graduation verified.** Owner confirmed Pass 2 application: 5 existing review documents modified, 1 new graduation record, 2,888 unaffected baseline files byte-exact, and expected 2,894 visible files. Clean final Production documentation commit `4028a393` (parent `53470af4`) was pushed normally. Owner supplied successful SOD-Migration fast-forward and verification: both full commit and tree IDs equal, both worktrees clean; only the two approved tracked Production configuration versions and the review-document updates were transferred.
+
+Annotated permanent tag `SOD-Grand-Review-v2` was created at `4028a393` and pushed. The remote Production ref and peeled annotated tag were verified to resolve to the same graduation commit. Remote SOD-Migration still pointed to its final independent audited commit `b068739`.
+
+**Owner decision superseding the original remote-retirement proposal:** retain `origin/SOD-Migration` at `b068739` as a sentimental, historical archive, not an active maintenance branch. Do not delete it or push the fast-forwarded local ref to it. Owner reported retiring the local SOD-Migration worktree and branch on the work computer, and pulled Production to the personal computer. Personal computer screenshots established exact parity before retirement; after removal, SOD-Migration no longer appeared in the worktree/branch lists, and its worktree folder did not exist. The original removal and optional pruning encountered Windows/OneDrive permission-denied errors for stale worktree-administration log directories (SOD-Migration, Framework-Promotion, Production-Integration). No successful prune is claimed; those unregistered stale records are nonblocking optional housekeeping and should not be manually removed from shared Git internals. Production, BNB-Migration, Development and master remained registered on the personal computer.
+
+Production is now the sole active SOD vault; Session 92 is the next live session. Preserve the historical archive, documented uncertainties, approved live-only workflow and the separate post-graduation question review. No additional campaign content changed. This final acknowledgment records operations after the tagged checkpoint; keep the original tag fixed at `4028a393`.

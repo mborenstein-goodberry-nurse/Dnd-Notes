@@ -1,6 +1,6 @@
 # Stage 10 — Pass 2: Graduation & Migration Retirement
 
-**December 21, 2026 · All six owner decisions approved. 10/10 review stages accepted.** Final documentation checkpoint and the approved operational graduation sequence remain pending owner-side execution and verification.
+**December 21, 2026 · Complete. All six decisions approved; 10/10 stages accepted; graduation verified.** The owner subsequently superseded the remote-branch deletion decision: retain the historical remote archive.
 
 ## Final acceptance
 
@@ -26,7 +26,7 @@ The controlled merge preserved the 70 reconciled overlapping records, 36 indepen
 2. **Branch parity:** after the clean final documentation commit in Production, fast-forward SOD-Migration only to that exact commit. This brings the retained Production graph and Various Complements history into Migration intentionally; no additional configuration change or merge conflict is authorized. Verify full identical commit and tree, clean worktrees, original merge parents reachable.
 3. **Graduation tag:** create annotated permanent tag `SOD-Grand-Review-v2` on the verified final Production documentation commit. Do not overwrite, move or delete an existing tag. 
 4. **Remote checkpoint:** normally push Production and the new tag. Verify the remote Production ref and peeled annotated tag resolve to the same final commit; verify remote SOD-Migration still references the expected audited tip or otherwise stop and reconcile. No force push.
-5. **Migration retirement:** only after exact parity and durable remote verification, close Migration, check for untracked/ignored files worth retaining, remove only its worktree without force, delete its fully merged local branch without force, and delete its remote branch only after confirming the expected remote ref. Preserve BNB-Migration, Development, master and other worktrees and branches. Stop on an unexpected ref, local status, worktree refusal or remote failure.
+5. **Migration retirement:** only after exact parity and durable remote verification, close Migration, check for untracked/ignored files worth retaining, remove only its worktree without force, delete its fully merged local branch without force, and retain the remote branch at its last independent audited tip per the later owner decision (supersedes the initial remote-deletion plan). Preserve BNB-Migration, Development, master and other worktrees and branches. Stop on an unexpected ref, local status, worktree refusal or remote failure.
 6. **Permanent live workflow:** strictly maintain SOD in Production starting with actual Session 92. Use Chapter 15 session workflow (prepare from latest vault, capture live evidence, import owner changes and paired transcript/supplemental inputs, review primary records, verify and commit). Retain the archived Reconstruction tree with search and query exclusion. Retire the SOD historical Await Evidence/two-batch escalation workflow only; shared reconstruction procedure for other campaigns remains available. Review residual historical clarification candidates against integrated facts and prior outreach after graduation; do not send any without owner instruction. Campaign mysteries remain discoverable in play.
 
 ## Remaining uncertainties and boundaries (not graduation blockers)
@@ -39,10 +39,20 @@ The controlled merge preserved the 70 reconciled overlapping records, 36 indepen
 
 ## Local final execution checklist
 
-- [ ] Apply and verify this documentation-only package in Production; commit the final six docs.
-- [ ] Fast-forward SOD-Migration to that exact final commit and verify both refs/trees and clean worktrees.
-- [ ] Create annotated tag SOD-Grand-Review-v2; push Production and tag normally; verify remote references match.
-- [ ] Check any ignored local Migration data before worktree removal; retain anything needed privately. Remove safely without force, delete merged local SOD-Migration branch and approved remote ref only after verification.
-- [ ] Confirm Production and remote tagged checkpoint remain; verify other worktrees intact. Resume Production-only SOD workflow.
+- [x] Apply and verify this documentation-only package in Production; commit the final six docs.
+- [x] Fast-forward SOD-Migration to that exact final commit and verify both refs/trees and clean worktrees.
+- [x] Create annotated tag SOD-Grand-Review-v2; push Production and tag normally; verify remote references match.
+- [x] Check any ignored local Migration data before worktree removal; retain anything needed privately. Remove safely without force, delete merged local SOD-Migration branch after verification; preserve the remote archive.
+- [x] Confirm Production and remote tagged checkpoint remain; verify other worktrees intact. Resume Production-only SOD workflow.
 
-This is the final owner-approved record; the checkboxes describe operations to be confirmed in the local execution output. Do not claim parity, tag, push or worktree/branch removal solely because this note was committed. The annotated tag records the graduated documentation commit after verification; the final owner execution acknowledgement establishes retirement. See [[Stage 10 - Pass 1 Review]], [[Master Review Register]], [[Review Standards and Scope]], [[Technical Vault Audit Register]], [[Live Session Integration - Roadmap Addendum]].
+The checkboxes record the subsequently verified execution and owner acknowledgments. The permanent annotated tag remains at the verified graduation documentation commit; the appended execution acknowledgment records local retirement and the remote archive decision. See [[Stage 10 - Pass 1 Review]], [[Master Review Register]], [[Review Standards and Scope]], [[Technical Vault Audit Register]], [[Live Session Integration - Roadmap Addendum]].
+
+## Final graduation execution — December 21, 2026
+
+**Grand Campaign Review complete — 10/10 stages accepted and operational graduation verified.** Owner confirmed Pass 2 application: 5 existing review documents modified, 1 new graduation record, 2,888 unaffected baseline files byte-exact, and expected 2,894 visible files. Clean final Production documentation commit `4028a393` (parent `53470af4`) was pushed normally. Owner supplied successful SOD-Migration fast-forward and verification: both full commit and tree IDs equal, both worktrees clean; only the two approved tracked Production configuration versions and the review-document updates were transferred.
+
+Annotated permanent tag `SOD-Grand-Review-v2` was created at `4028a393` and pushed. The remote Production ref and peeled annotated tag were verified to resolve to the same graduation commit. Remote SOD-Migration still pointed to its final independent audited commit `b068739`.
+
+**Owner decision superseding the original remote-retirement proposal:** retain `origin/SOD-Migration` at `b068739` as a sentimental, historical archive, not an active maintenance branch. Do not delete it or push the fast-forwarded local ref to it. Owner reported retiring the local SOD-Migration worktree and branch on the work computer, and pulled Production to the personal computer. Personal computer screenshots established exact parity before retirement; after removal, SOD-Migration no longer appeared in the worktree/branch lists, and its worktree folder did not exist. The original removal and optional pruning encountered Windows/OneDrive permission-denied errors for stale worktree-administration log directories (SOD-Migration, Framework-Promotion, Production-Integration). No successful prune is claimed; those unregistered stale records are nonblocking optional housekeeping and should not be manually removed from shared Git internals. Production, BNB-Migration, Development and master remained registered on the personal computer.
+
+Production is now the sole active SOD vault; Session 92 is the next live session. Preserve the historical archive, documented uncertainties, approved live-only workflow and the separate post-graduation question review. No additional campaign content changed. This final acknowledgment records operations after the tagged checkpoint; keep the original tag fixed at `4028a393`.
