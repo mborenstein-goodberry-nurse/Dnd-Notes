@@ -8,7 +8,7 @@ tags: []
 ---
 # Grand Campaign Review — Progress Report
 
-**Checkpoint:** December 20, 2026 · Stage 8 closed; Live Session Integration Passes 1–2 accepted; Pass 3A owner-approved/imported; Pass 3B owner-approved/imported; Pass 3C overlay prepared for Live Review  
+**Checkpoint:** December 20, 2026 · Stage 8 closed; Live Session Integration Passes 1–4 complete; actual local trees validated  
 **Historical review cutoff:** Session 90 (legacy Session 94), December 11, 2026  
 **Live campaign checkpoint:** Session 91 — *Lich, Please*, December 18, 2026
 
@@ -240,3 +240,9 @@ Three-way intake complete and Pass 2 all ten decisions owner-approved. Approved 
 - 3B owner-approved/imported; local commit state remains unverified.
 - 22 remaining overlaps reconciled; cumulative 70/70 (100% prepared); 36/36 independent Production changes carried forward, 16 in 3C byte-exact.
 - 32 Quests and 80 Mysteries retained, statuses unchanged; four direct S91 anchors advanced. 8/10 stages accepted; Pass 4 validation next, then canonical renumbering, Stage 9 and Stage 10. [[Live Session Integration - Pass 3C Review]].
+
+## Live Session Integration — verified complete
+
+- Mason approved, imported and committed 3C; local Pass 4 screenshot returned PASS. Production 2,737 visible files, integrated Migration 2,887; all comparison discrepancies zero, both worktrees clean, original ancestry and tracked config intact.
+- All 70 overlaps and 36 independent Production changes integrated; 521 independent Migration changes accounted for. 32 quests / 80 mysteries retained, S91 integrated; historical S90 register unchanged.
+- Complete integration checkpoint [[Live Session Integration - Pass 4 Validation Record]]. Stage count remains **8/10**. Next canonical transcript renumbering, Stage 9 technical audit, Stage 10 merge/promotion and branch retirement. The closeout overlay itself only changes documentation and is not part of the earlier verified 2,887-file tree.

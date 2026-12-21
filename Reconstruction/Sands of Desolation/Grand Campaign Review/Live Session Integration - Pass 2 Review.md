@@ -46,96 +46,96 @@ All counts exclude hidden configuration and normalize CRLF/LF only for text comp
 
 | Overlapping path | Initial integration allocation |
 | --- | --- |
-| Campaigns/Sands of Desolation/Diane - Character Reference.md | 3A — owner-approved/imported |
-| Campaigns/Sands of Desolation/Mysteries/Gideon and the Sovereign's Alliance.md | 3C — prepared (journals/quests/mysteries) |
-| Campaigns/Sands of Desolation/Mysteries/Gork’s Soul.md | 3C — prepared (journals/quests/mysteries) |
-| Campaigns/Sands of Desolation/Mysteries/The Emptying Necropolis.md | 3C — prepared (journals/quests/mysteries) |
-| Campaigns/Sands of Desolation/Mysteries/The Fox's Token.md | 3C — prepared (journals/quests/mysteries) |
-| Campaigns/Sands of Desolation/Mysteries/The Necropolis Death Gems.md | 3C — prepared (journals/quests/mysteries) |
-| Campaigns/Sands of Desolation/Mysteries/The Necropolis Experiments.md | 3C — prepared (journals/quests/mysteries) |
-| Campaigns/Sands of Desolation/Mysteries/The Necrotic Spires.md | 3C — prepared (journals/quests/mysteries) |
-| Campaigns/Sands of Desolation/Mysteries/The Rebuilding of the God of the Deep.md | 3C — prepared (journals/quests/mysteries) |
-| Campaigns/Sands of Desolation/Mysteries/The Receding Seas of Astofen.md | 3C — prepared (journals/quests/mysteries) |
-| Campaigns/Sands of Desolation/Mysteries/The Regenerative Material of the Necropolis.md | 3C — prepared (journals/quests/mysteries) |
-| Campaigns/Sands of Desolation/Mysteries/The Watchers and the Four Tombs.md | 3C — prepared (journals/quests/mysteries) |
-| Campaigns/Sands of Desolation/Mysteries/What Became of Havoc.md | 3C — prepared (journals/quests/mysteries) |
-| Campaigns/Sands of Desolation/Mysteries/Xerac's Iterations.md | 3C — prepared (journals/quests/mysteries) |
-| Campaigns/Sands of Desolation/Other/Arrows of Undead Slaying.md | 3A — owner-approved/imported |
-| Campaigns/Sands of Desolation/Other/Lunitari's Opal Pendant.md | 3A — owner-approved/imported |
-| Campaigns/Sands of Desolation/Other/The Fox's Cursed Coins.md | 3A — owner-approved/imported |
-| Campaigns/Sands of Desolation/Player Knowledge & Theories/The Five Creators - Retrospective Working Notes.md | 3B — owner-approved/imported |
-| Campaigns/Sands of Desolation/Player Knowledge & Theories/Trio Origin Theory.md | 3B — owner-approved/imported |
-| Campaigns/Sands of Desolation/Quest Board/Defeat the Hell Pit.md | 3C — prepared (journals/quests/mysteries) |
-| Campaigns/Sands of Desolation/Quest Board/Defeat the Necropolis.md | 3C — prepared (journals/quests/mysteries) |
-| Campaigns/Sands of Desolation/Quest Board/Find and Return Arthur.md | 3C — prepared (journals/quests/mysteries) |
-| Campaigns/Sands of Desolation/Quest Board/Free the Souls in Phoebe’s Gems.md | 3C — prepared (journals/quests/mysteries) |
-| Campaigns/Sands of Desolation/Quest Board/Oppose the Undead in the Material Plane.md | 3C — prepared (journals/quests/mysteries) |
-| Campaigns/Sands of Desolation/Quest Board/Restore Gork.md | 3C — prepared (journals/quests/mysteries) |
-| Campaigns/Sands of Desolation/Quest Board/Sever the Planar Connection.md | 3C — prepared (journals/quests/mysteries) |
-| Campaigns/Sands of Desolation/Session Journal/Krack a Lackin.md | 3C — prepared (journals/quests/mysteries) |
-| Campaigns/Sands of Desolation/Session Journal/Skull and Bones.md | 3C — prepared (journals/quests/mysteries) |
-| Campaigns/Sands of Desolation/The Party/Diane.md | 3A — owner-approved/imported |
-| Campaigns/Sands of Desolation/The Party/Grayson.md | 3A — owner-approved/imported |
-| Campaigns/Sands of Desolation/The Party/Hisirdoux.md | 3A — owner-approved/imported |
-| Campaigns/Sands of Desolation/The Party/Krieg.md | 3A — owner-approved/imported |
-| Campaigns/Sands of Desolation/The Party/Phoebe.md | 3A — owner-approved/imported |
-| Campaigns/Sands of Desolation/The Party/Qhira.md | 3A — owner-approved/imported |
-| Campaigns/Sands of Desolation/The Party/Shared Body.md | 3A — owner-approved/imported |
-| Campaigns/Sands of Desolation/The Party/Veldrin.md | 3A — owner-approved/imported |
-| Campaigns/Sands of Desolation/The Party/Weary.md | 3A — owner-approved/imported |
-| Campaigns/Sands of Desolation/Weary - Character Reference.md | 3A — owner-approved/imported |
-| Worlds/Astodan/History/Equalizer War.md | 3B — owner-approved/imported |
-| Worlds/Astodan/Organizations/Arcana Unleashed.md | 3B — owner-approved/imported |
-| Worlds/Astodan/People/Alathrax.md | 3B — owner-approved/imported |
-| Worlds/Astodan/People/Anyone.md | 3B — owner-approved/imported |
-| Worlds/Astodan/People/Boofie.md | 3A — owner-approved/imported |
-| Worlds/Astodan/People/Drax.md | 3B — owner-approved/imported |
-| Worlds/Astodan/People/Dread.md | 3B — owner-approved/imported |
-| Worlds/Astodan/People/Everyone.md | 3B — owner-approved/imported |
-| Worlds/Astodan/People/God of the Deep.md | 3B — owner-approved/imported |
-| Worlds/Astodan/People/Gork.md | 3B — owner-approved/imported |
-| Worlds/Astodan/People/Graves Hellborne.md | 3B — owner-approved/imported |
-| Worlds/Astodan/People/Guile.md | 3B — owner-approved/imported |
-| Worlds/Astodan/People/Havoc.md | 3B — owner-approved/imported |
-| Worlds/Astodan/People/Hostility.md | 3B — owner-approved/imported |
-| Worlds/Astodan/People/Leshy.md | 3A — owner-approved/imported |
-| Worlds/Astodan/People/Narci.md | 3B — owner-approved/imported |
-| Worlds/Astodan/People/Purity.md | 3B — owner-approved/imported |
-| Worlds/Astodan/People/Skeletor.md | 3B — owner-approved/imported |
-| Worlds/Astodan/People/Thrax.md | 3B — owner-approved/imported |
-| Worlds/Astodan/People/Vigor.md | 3B — owner-approved/imported |
-| Worlds/Astodan/People/Warrick.md | 3B — owner-approved/imported |
-| Worlds/Astodan/People/Xerac.md | 3B — owner-approved/imported |
-| Worlds/Astodan/Places/Astofen.md | 3B — owner-approved/imported |
-| Worlds/Astodan/Places/City of Rust.md | 3B — owner-approved/imported |
-| Worlds/Astodan/Places/Dwarven Forge.md | 3B — owner-approved/imported |
-| Worlds/Astodan/Places/Hallowed Bastion.md | 3B — owner-approved/imported |
-| Worlds/Astodan/Places/Luciferian Caldera.md | 3B — owner-approved/imported |
-| Worlds/Astodan/Places/New Phyrexia.md | 3B — owner-approved/imported |
-| Worlds/Astodan/Places/Tangambalanga.md | 3B — owner-approved/imported |
-| Worlds/Astodan/Places/The Wastes.md | 3B — owner-approved/imported |
-| Worlds/Astodan/Places/Tower of Icarus.md | 3B — owner-approved/imported |
-| Worlds/Astodan/Places/Weary's Keep.md | 3B — owner-approved/imported |
+| Campaigns/Sands of Desolation/Diane - Character Reference.md | 3A — accepted and validated |
+| Campaigns/Sands of Desolation/Mysteries/Gideon and the Sovereign's Alliance.md | 3C — accepted and validated |
+| Campaigns/Sands of Desolation/Mysteries/Gork’s Soul.md | 3C — accepted and validated |
+| Campaigns/Sands of Desolation/Mysteries/The Emptying Necropolis.md | 3C — accepted and validated |
+| Campaigns/Sands of Desolation/Mysteries/The Fox's Token.md | 3C — accepted and validated |
+| Campaigns/Sands of Desolation/Mysteries/The Necropolis Death Gems.md | 3C — accepted and validated |
+| Campaigns/Sands of Desolation/Mysteries/The Necropolis Experiments.md | 3C — accepted and validated |
+| Campaigns/Sands of Desolation/Mysteries/The Necrotic Spires.md | 3C — accepted and validated |
+| Campaigns/Sands of Desolation/Mysteries/The Rebuilding of the God of the Deep.md | 3C — accepted and validated |
+| Campaigns/Sands of Desolation/Mysteries/The Receding Seas of Astofen.md | 3C — accepted and validated |
+| Campaigns/Sands of Desolation/Mysteries/The Regenerative Material of the Necropolis.md | 3C — accepted and validated |
+| Campaigns/Sands of Desolation/Mysteries/The Watchers and the Four Tombs.md | 3C — accepted and validated |
+| Campaigns/Sands of Desolation/Mysteries/What Became of Havoc.md | 3C — accepted and validated |
+| Campaigns/Sands of Desolation/Mysteries/Xerac's Iterations.md | 3C — accepted and validated |
+| Campaigns/Sands of Desolation/Other/Arrows of Undead Slaying.md | 3A — accepted and validated |
+| Campaigns/Sands of Desolation/Other/Lunitari's Opal Pendant.md | 3A — accepted and validated |
+| Campaigns/Sands of Desolation/Other/The Fox's Cursed Coins.md | 3A — accepted and validated |
+| Campaigns/Sands of Desolation/Player Knowledge & Theories/The Five Creators - Retrospective Working Notes.md | 3B — accepted and validated |
+| Campaigns/Sands of Desolation/Player Knowledge & Theories/Trio Origin Theory.md | 3B — accepted and validated |
+| Campaigns/Sands of Desolation/Quest Board/Defeat the Hell Pit.md | 3C — accepted and validated |
+| Campaigns/Sands of Desolation/Quest Board/Defeat the Necropolis.md | 3C — accepted and validated |
+| Campaigns/Sands of Desolation/Quest Board/Find and Return Arthur.md | 3C — accepted and validated |
+| Campaigns/Sands of Desolation/Quest Board/Free the Souls in Phoebe’s Gems.md | 3C — accepted and validated |
+| Campaigns/Sands of Desolation/Quest Board/Oppose the Undead in the Material Plane.md | 3C — accepted and validated |
+| Campaigns/Sands of Desolation/Quest Board/Restore Gork.md | 3C — accepted and validated |
+| Campaigns/Sands of Desolation/Quest Board/Sever the Planar Connection.md | 3C — accepted and validated |
+| Campaigns/Sands of Desolation/Session Journal/Krack a Lackin.md | 3C — accepted and validated |
+| Campaigns/Sands of Desolation/Session Journal/Skull and Bones.md | 3C — accepted and validated |
+| Campaigns/Sands of Desolation/The Party/Diane.md | 3A — accepted and validated |
+| Campaigns/Sands of Desolation/The Party/Grayson.md | 3A — accepted and validated |
+| Campaigns/Sands of Desolation/The Party/Hisirdoux.md | 3A — accepted and validated |
+| Campaigns/Sands of Desolation/The Party/Krieg.md | 3A — accepted and validated |
+| Campaigns/Sands of Desolation/The Party/Phoebe.md | 3A — accepted and validated |
+| Campaigns/Sands of Desolation/The Party/Qhira.md | 3A — accepted and validated |
+| Campaigns/Sands of Desolation/The Party/Shared Body.md | 3A — accepted and validated |
+| Campaigns/Sands of Desolation/The Party/Veldrin.md | 3A — accepted and validated |
+| Campaigns/Sands of Desolation/The Party/Weary.md | 3A — accepted and validated |
+| Campaigns/Sands of Desolation/Weary - Character Reference.md | 3A — accepted and validated |
+| Worlds/Astodan/History/Equalizer War.md | 3B — accepted and validated |
+| Worlds/Astodan/Organizations/Arcana Unleashed.md | 3B — accepted and validated |
+| Worlds/Astodan/People/Alathrax.md | 3B — accepted and validated |
+| Worlds/Astodan/People/Anyone.md | 3B — accepted and validated |
+| Worlds/Astodan/People/Boofie.md | 3A — accepted and validated |
+| Worlds/Astodan/People/Drax.md | 3B — accepted and validated |
+| Worlds/Astodan/People/Dread.md | 3B — accepted and validated |
+| Worlds/Astodan/People/Everyone.md | 3B — accepted and validated |
+| Worlds/Astodan/People/God of the Deep.md | 3B — accepted and validated |
+| Worlds/Astodan/People/Gork.md | 3B — accepted and validated |
+| Worlds/Astodan/People/Graves Hellborne.md | 3B — accepted and validated |
+| Worlds/Astodan/People/Guile.md | 3B — accepted and validated |
+| Worlds/Astodan/People/Havoc.md | 3B — accepted and validated |
+| Worlds/Astodan/People/Hostility.md | 3B — accepted and validated |
+| Worlds/Astodan/People/Leshy.md | 3A — accepted and validated |
+| Worlds/Astodan/People/Narci.md | 3B — accepted and validated |
+| Worlds/Astodan/People/Purity.md | 3B — accepted and validated |
+| Worlds/Astodan/People/Skeletor.md | 3B — accepted and validated |
+| Worlds/Astodan/People/Thrax.md | 3B — accepted and validated |
+| Worlds/Astodan/People/Vigor.md | 3B — accepted and validated |
+| Worlds/Astodan/People/Warrick.md | 3B — accepted and validated |
+| Worlds/Astodan/People/Xerac.md | 3B — accepted and validated |
+| Worlds/Astodan/Places/Astofen.md | 3B — accepted and validated |
+| Worlds/Astodan/Places/City of Rust.md | 3B — accepted and validated |
+| Worlds/Astodan/Places/Dwarven Forge.md | 3B — accepted and validated |
+| Worlds/Astodan/Places/Hallowed Bastion.md | 3B — accepted and validated |
+| Worlds/Astodan/Places/Luciferian Caldera.md | 3B — accepted and validated |
+| Worlds/Astodan/Places/New Phyrexia.md | 3B — accepted and validated |
+| Worlds/Astodan/Places/Tangambalanga.md | 3B — accepted and validated |
+| Worlds/Astodan/Places/The Wastes.md | 3B — accepted and validated |
+| Worlds/Astodan/Places/Tower of Icarus.md | 3B — accepted and validated |
+| Worlds/Astodan/Places/Weary's Keep.md | 3B — accepted and validated |
 
 ### Independent Production change queue
 
 | Path | Allocation |
 | --- | --- |
-| Campaigns/Bullets and Broncos/Session Journal/Session 98.md | 3C — exact Production transfer |
-| Campaigns/Bullets and Broncos/Session Journal/Session 99.md | 3C — exact Production transfer |
+| Campaigns/Bullets and Broncos/Session Journal/Session 98.md | 3C — exact transfer validated |
+| Campaigns/Bullets and Broncos/Session Journal/Session 99.md | 3C — exact transfer validated |
 | Campaigns/Sands of Desolation/Other/Necropolis Elemental Crystal Fragment.md | 3A — exact addition |
 | Campaigns/Sands of Desolation/Player Knowledge & Theories/The Missing Army Theory.md | 3A — exact addition |
 | Campaigns/Sands of Desolation/Session Journal/Lich, Please.md | 3A — exact addition |
-| Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!.md | 3C — exact Production transfer |
-| Reconstruction/Bullets and Broncos/Transcripts/2026-11-27 22-34-38 (transcribed on 04-Dec-2026 11-20-16).txt | 3C — exact Production transfer |
-| Reconstruction/Bullets and Broncos/Transcripts/2026-11-27 22-35-03 (transcribed on 27-Nov-2026 23-19-11).srt | 3C — exact Production transfer |
-| Reconstruction/Bullets and Broncos/Transcripts/2026-11-27 22-35-03 (transcribed on 27-Nov-2026 23-19-11).txt | 3C — exact Production transfer |
-| Reconstruction/Bullets and Broncos/Transcripts/2026-11-27 23-05-18 (transcribed on 27-Nov-2026 23-39-48).srt | 3C — exact Production transfer |
-| Reconstruction/Bullets and Broncos/Transcripts/2026-11-27 23-05-18 (transcribed on 27-Nov-2026 23-39-48).txt | 3C — exact Production transfer |
-| Reconstruction/Bullets and Broncos/Transcripts/Session 99 2026-12-19 (transcribed on 20-Dec-2026 02-42-35).srt | 3C — exact Production transfer |
-| Reconstruction/Bullets and Broncos/Transcripts/Session 99 2026-12-19 (transcribed on 20-Dec-2026 02-42-35).txt | 3C — exact Production transfer |
+| Campaigns/Sands of Desolation/Session Journal/Thornwick Fingered Gideon... TO DEATH!!!.md | 3C — exact transfer validated |
+| Reconstruction/Bullets and Broncos/Transcripts/2026-11-27 22-34-38 (transcribed on 04-Dec-2026 11-20-16).txt | 3C — exact transfer validated |
+| Reconstruction/Bullets and Broncos/Transcripts/2026-11-27 22-35-03 (transcribed on 27-Nov-2026 23-19-11).srt | 3C — exact transfer validated |
+| Reconstruction/Bullets and Broncos/Transcripts/2026-11-27 22-35-03 (transcribed on 27-Nov-2026 23-19-11).txt | 3C — exact transfer validated |
+| Reconstruction/Bullets and Broncos/Transcripts/2026-11-27 23-05-18 (transcribed on 27-Nov-2026 23-39-48).srt | 3C — exact transfer validated |
+| Reconstruction/Bullets and Broncos/Transcripts/2026-11-27 23-05-18 (transcribed on 27-Nov-2026 23-39-48).txt | 3C — exact transfer validated |
+| Reconstruction/Bullets and Broncos/Transcripts/Session 99 2026-12-19 (transcribed on 20-Dec-2026 02-42-35).srt | 3C — exact transfer validated |
+| Reconstruction/Bullets and Broncos/Transcripts/Session 99 2026-12-19 (transcribed on 20-Dec-2026 02-42-35).txt | 3C — exact transfer validated |
 | Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record.md | 3A — exact addition |
-| Reconstruction/Sands of Desolation/Phase 3/check_sod_session_dashboard.py | 3C — exact Production transfer |
+| Reconstruction/Sands of Desolation/Phase 3/check_sod_session_dashboard.py | 3C — exact transfer validated |
 | Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-15 - Production Supplemental Update.md | 3A — exact addition |
 | Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update.md | 3A — exact addition |
 | Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/Emily and Mason Theorize 2026-12-16 (transcribed on 17-Dec-2026 00-30-54).srt | 3A — exact addition |
@@ -150,13 +150,13 @@ All counts exclude hidden configuration and normalize CRLF/LF only for text comp
 | Reconstruction/Sands of Desolation/Sources/Session Transcripts/Session 91 Onwards/Session 91 (transcribed on 19-Dec-2026 04-19-16).txt | 3A — exact addition |
 | Reconstruction/Sands of Desolation/Sources/Session Transcripts/Session 91 Onwards/Session 91 Supplemental (transcribed on 19-Dec-2026 01-03-21).srt | 3A — exact addition |
 | Reconstruction/Sands of Desolation/Sources/Session Transcripts/Session 91 Onwards/Session 91 Supplemental (transcribed on 19-Dec-2026 01-03-21).txt | 3A — exact addition |
-| Tharaxion Stormcrest Character Sheet.pdf | 3C — exact Production transfer |
-| Tharaxion Stormcrest Roll20 Reference.md | 3C — exact Production transfer |
-| The Wanderer's Guide to the Multiverse/Classes/Cleric/Cleric.md | 3C — exact Production transfer |
-| The Wanderer's Guide to the Multiverse/Spells/Feeblemind.md | 3C — exact Production transfer |
+| Tharaxion Stormcrest Character Sheet.pdf | 3C — exact transfer validated |
+| Tharaxion Stormcrest Roll20 Reference.md | 3C — exact transfer validated |
+| The Wanderer's Guide to the Multiverse/Classes/Cleric/Cleric.md | 3C — exact transfer validated |
+| The Wanderer's Guide to the Multiverse/Spells/Feeblemind.md | 3C — exact transfer validated |
 | Worlds/Astodan/Places/The Demon Royale.md | 3A — exact addition |
 | z_Assets/Session 91 Starting Battle Map.png | 3A — exact addition |
-| z_Templates/1. Story World Templates/Notes/Session Journal.md | 3C — exact Production transfer |
+| z_Templates/1. Story World Templates/Notes/Session Journal.md | 3C — exact transfer validated |
 
 Migration-only changes preserved by using Migration as the integration base. Duskhaven remains absent; no deletion needed for this overlay. No original archive, Git worktree, or live vault changed directly.
 
@@ -167,3 +167,7 @@ Pass 3A: Mason approved all spot checks and reported importing the overlay into 
 ## Pass 3C checkpoint
 
 Mason approved 3B and reports everything added to SOD-Migration. 3C reconciles the last 22 overlaps and preserves all 16 remaining independent Production changes exactly. Cumulative 70/70 overlaps reconciled in overlays; 36/36 independent Production changes carried forward (20 in 3A). All independent Migration changes retained, including intentional Duskhaven deletion; targeted later evidence updates documented in 3A. Pending 3C Live Review/import/commit and Pass 4 verification against actual worktrees. Not a Git merge or independent verification of commits. [[Live Session Integration - Pass 3C Review]].
+
+## Pass 4 final disposition
+
+Mason approved and committed 3C; local read-only verification passed on December 20, 2026. 70/70 overlaps, 36/36 independent Production changes, and 521/521 independent Migration changes accounted for. The verified visible trees are Production 2,737 files at intake 6f7de7f and integrated SOD-Migration 2,887 files at fe014db. All missing/extra/different/unexpected mode counts zero; original common ancestor and tracked configuration unchanged; both worktrees clean. Live Session Integration complete at this checkpoint, not promoted. See [[Live Session Integration - Pass 4 Validation Record]].
