@@ -5,10 +5,6 @@ date: 12-05-2025
 campaign: Sands of Desolation
 world: Astodan
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "The party takes the northern wall of Gaia's Cradle against Gideon and the Sovereign's combined army. Thornwick receives the Fairy Avenger and destroys a siege tower as the defenders resist the opening assault."
 tags: []

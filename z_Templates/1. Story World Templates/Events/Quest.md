@@ -13,7 +13,7 @@ let currentCalDateDisplay = "Not set";
 try {
     const calendarAPI = window.Calendarium?.getAPI?.(campaignCalendar);
     const date = calendarAPI?.getCurrentDate?.();
-    if (date && [date.year, date.month, date.day].every(Number.isFinite)) {
+    if (date && [date.year, date.month, date.day].every(Number.isInteger) && date.month >= 0 && date.day >= 1) {
         const display = calendarAPI.toDisplayDate(date);
         currentCalDate = date;
         currentCalDateDisplay = display;
@@ -33,9 +33,9 @@ subtype: Other
 priority: 5
 questNum: <% tp.user.getThisQuestNum(tp) %>
 date: <% tp.date.now("MM-DD-YYYY") %>
-campaign: <% tp.user.getThisCampaign(tp) %>
-world: <% tp.user.getThisWorld(tp) %>
-fc-calendar: <% campaignCalendar %>
+campaign: <% JSON.stringify(tp.user.getThisCampaign(tp)) %>
+world: <% JSON.stringify(tp.user.getThisWorld(tp)) %>
+fc-calendar: <% JSON.stringify(campaignCalendar) %>
 <% calendarDateYaml %>gameDate: <% JSON.stringify(currentCalDateDisplay) %>
 pixel-banner-flag-color: blue
 fc-category: Quests

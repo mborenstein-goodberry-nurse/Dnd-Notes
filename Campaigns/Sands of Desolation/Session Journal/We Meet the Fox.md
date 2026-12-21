@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 12
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: The party leaves Anvil's Flame for New Phyrexia after a dispute over stolen rings. Thornwick learns his ancient axe is cursed, then a dark visitor threatens his son's fate and reveals the incomplete nature of Isabelle's restoration.
 tags: []

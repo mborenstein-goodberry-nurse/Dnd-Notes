@@ -1,10 +1,15 @@
 ---
+<%*
+const usePartyField = tp.user.getThisCampaign(tp) === "Sands of Desolation";
+const partyYaml = usePartyField ? "party: null\n" : "";
+const partyOverview = usePartyField ? "> **Party:** `=this.party`\n>\n" : "";
+-%>
 type: Creature
 subtype: PC
 date: <% tp.date.now("MM-DD-YYYY") %>
 campaign: "{{VALUE:campaign}}"
 world: "{{VALUE:world}}"
-player: "{{VALUE:player}}"
+player: {{VALUE:playerYaml}}
 race:
 class:
 subclass:
@@ -15,7 +20,7 @@ home:
 location:
 affiliations: []
 relations: []
-aliases: []
+<% partyYaml %>aliases: []
 summary:
 image:
 tags: []
@@ -50,7 +55,7 @@ tags: []
 >
 > **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
 >
-> **Home:** `=this.home`
+<% partyOverview %>> **Home:** `=this.home`
 >
 > **Last Known Location:** `=this.location`
 >

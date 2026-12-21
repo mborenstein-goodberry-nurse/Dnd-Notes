@@ -121,3 +121,7 @@
 Post-patch rescan: zero SOD/Astodan link candidates, zero ambiguous rules links, no new candidates; SOD journal/quest inventories unchanged, Adamarte Session 0 unique. 2,891 visible files after package application (2,890 + 2 additions - 1 deletion).
 
 Static validation does not prove actual live Obsidian metadata or plugin behavior. No assets, source bytes, journal prose, game mechanics, statuses, shared schema/configuration or Production changes. See [[Technical Vault Audit Register]].
+
+## Owner Live Review and local checkpoint — December 21, 2026
+
+Mason supplied PowerShell screenshots confirming green preflight and application PASS: 80 modified notes and two additions hash-verified, approved empty Adamarte Session 0 removed and real setup journal unchanged. All live spot checks approved. Owner explicitly confirmed Pass 1 committed and requested Pass 2. Exact commit ID not supplied; Pass 2 preflight checks clean SOD-Migration and expected bytes.

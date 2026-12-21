@@ -22,6 +22,7 @@ tags: []
 **Transport Type:** `=this.transportType`  
 **Status:** `=this.status`  
 **Summary:** `=this.summary`
+**Aliases:** `INPUT[inlineList:aliases]`
 
 [[Diane]] and [[Weary]] share a large traveling cart called **Aceso Aid**, a cottage-like home on wheels. The old notes also use the spelling **Aceso Aide** for the sign on its roof. The player tentatively remembers that the couple received the cart **after their marriage**, during the year between campaigns, but the giver, exact date, and method of acquisition are **not established**.
 

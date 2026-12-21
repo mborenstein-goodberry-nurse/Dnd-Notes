@@ -1,8 +1,8 @@
 ---
 type: Quest Board
 date: <% tp.date.now("MM-DD-YYYY") %>
-campaign: <% tp.user.getThisCampaign(tp) %>
-world: <% tp.user.getThisWorld(tp) %>
+campaign: <% JSON.stringify(tp.user.getThisCampaign(tp)) %>
+world: <% JSON.stringify(tp.user.getThisWorld(tp)) %>
 banner: z_Assets/System/Quest Board.png
 banner-x: 49
 banner-y: 62

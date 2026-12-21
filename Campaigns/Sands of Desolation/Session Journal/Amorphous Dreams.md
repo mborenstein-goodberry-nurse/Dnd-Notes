@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 11
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: After leaving the Grey Mountains, the party returns to the Mechanical Wonders, learns the dangerous purpose of Gideon's hemisphere, welcomes Amorpha, and experiences troubling dreams.
 tags: []

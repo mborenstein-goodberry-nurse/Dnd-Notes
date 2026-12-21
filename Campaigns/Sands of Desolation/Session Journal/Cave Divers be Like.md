@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 7
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: The party takes Gideon's strange hemisphere to the Mechanical Wonders, where a duergar siege and the banner of Baba Eris Whitewood draw their attention.
 tags: []

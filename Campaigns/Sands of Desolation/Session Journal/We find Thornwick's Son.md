@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 13
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: Diane's successful scry reveals Thornwick's son alive in the company of a powerful winged undead. The party enters the Wastes, adapts its caravan for the sands, and is ambushed by augmented undead near a necrotic spire.
 tags: []

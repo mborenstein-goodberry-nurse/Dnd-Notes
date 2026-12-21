@@ -1,19 +1,34 @@
 ---
 type: Item
-subtype: null
+subtype:
 date: 12-19-2026
 campaign: Sands of Desolation
 world: Astodan
-rarity: null
-attunement: null
+rarity:
+attunement: false
+aliases: []
 summary: Fragment of an elemental-energy containment crystal broken by Grayson in the Necropolis throne room; exact properties unknown.
 tags: []
 ---
 # Necropolis Elemental Crystal Fragment
 
+> [!fas-infobox] ✧ Item Overview
+>
+> *`=this.summary`*
+>
+> **Type:** `INPUT[inlineSelect(option(null, Unknown), option(Armor), option(Equipment), option(Consumable), option(Material), option(Potion), option(Ring), option(Rod), option(Scroll), option(Staff), option(Wand), option(Weapon), option(Wondrous Item)):subtype]`
+>
+> **Rarity:** `INPUT[inlineSelect(option(null, Unknown), option(Common), option(Uncommon), option(Rare), option(Very Rare), option(Legendary), option(Artifact)):rarity]`
+>
+> **Attunement:** `INPUT[toggle:attunement]` `VIEW[{attunement} ? "Required" : "Not required"][math]`
+>
+> *Initial attunement setting is a working default until confirmed; update this note when established.*
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
+
 **Type:** Crystal fragment (campaign-specific descriptive name).
 
-**Rarity / attunement:** Unknown.
+**Rarity / attunement:** Unknown. The false attunement setting is the working default, not a confirmed absence of an attunement requirement.
 
 **Custody:** [[Grayson]] (last observed taking it; Mason believes he retained it).
 

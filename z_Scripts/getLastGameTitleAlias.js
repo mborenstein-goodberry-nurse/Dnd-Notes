@@ -1,4 +1,4 @@
-function lastGameTitle(tp) {
+function lastGameTitle(tp, generatedSessionNum) {
     const folderPath = tp.file.folder(true);
     const folders = folderPath.split("/");
 
@@ -6,7 +6,7 @@ function lastGameTitle(tp) {
     if (!campaignFolder) return "No games found";
 
     const sessionFolderPath = `Campaigns/${campaignFolder}/Session Journal`;
-    const currentNum = Number(tp.user.getThisGameNum(tp));
+    const currentNum = Number(generatedSessionNum ?? tp.user.getThisGameNum(tp));
 
     if (!Number.isFinite(currentNum) || currentNum <= 0) {
         return "No games found";
@@ -22,8 +22,10 @@ function lastGameTitle(tp) {
 
             if (String(fm?.type || "").toLowerCase() !== "session journal") return null;
 
-            const sessionNum = Number(fm?.sessionNum);
-            if (!Number.isFinite(sessionNum)) return null;
+            const value = fm?.sessionNum;
+            if (typeof value !== "number" && (typeof value !== "string" || !value.trim())) return null;
+            const sessionNum = Number(value);
+            if (!Number.isInteger(sessionNum) || sessionNum < 0) return null;
             if (sessionNum !== targetNum) return null;
 
             return {

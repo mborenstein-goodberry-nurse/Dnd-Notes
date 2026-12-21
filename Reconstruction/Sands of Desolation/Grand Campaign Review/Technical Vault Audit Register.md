@@ -105,3 +105,11 @@ Archived batch records and retired Deferred Evidence Ledger preserve historical 
 Pass 1 requires clean SOD-Migration, exact or LF-normalized expected source bytes, post-copy payload hashes and approved deletion verification; no automatic staging or commit. Owner spot-check links in Obsidian. Compare local staged paths and commit manually. No Production promotion, configuration changes, or branch retirement.
 
 See [[Stage 9 - Pass 1 Review]], [[Stage 9 - Pass 0 Transcript Renumbering]], [[Master Review Register]], [[Review Standards and Scope]].
+
+## Pass 1 owner checkpoint
+
+All Live Review checks approved and Git commit owner-confirmed on December 21. Actual local hash verification passed. No independent Windows worktree access.
+
+## Pass 2 — Metadata, Templates & Handbook Compliance
+
+All ten substantive decisions owner-approved December 21. Prepared: 79 exact legacy 0/0/0 mappings removed (55 SOD, 24 other campaigns); confirmed dates unchanged. One new S91 item standardized with boolean working default and editable aliases; Castle Ravenbrook redundant empty property removed. 48 missing alias controls added (30 Places, 16 PCs, one Organization, one vehicle); shared Vehicle template initialized. QuickAdd prompted text safely serialized; generated campaign/world/calendar text remains text. Integer calendar validation, next whole normal session number, blank/invalid number filtering, and SOD-only optional party initialization in new PC and normal journals. Two explicitly approved unused templates removed; historical inventory retained. Existing primary associations, identities, status, date confidence, party assignment and mechanics preserved. See [[Stage 9 - Pass 2 Review]]. Local application, controlled note-generation tests, Live Review and commit remain pending.

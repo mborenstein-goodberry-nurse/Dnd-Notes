@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 9
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: After a hard-fought victory over duergar, suspicion of Falatir's concealed coin leads to a confrontation, the revelation of his unusual wedding ring, and his apparent sacrifice amid demonic minotaurs.
 tags: []

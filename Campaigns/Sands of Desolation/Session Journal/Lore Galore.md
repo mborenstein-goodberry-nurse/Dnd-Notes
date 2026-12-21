@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 52
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "The party travels to Gaia's Cradle through the Woods of Wonder, where Narci reveals the orb's origins and the greater forces. Gideon and the Sovereign arrive with a combined army as the Bauble is breached."
 tags: []

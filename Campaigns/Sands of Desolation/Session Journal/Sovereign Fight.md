@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 25
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "The company fights worm-infested defenders inside a Caldera library, presses deeper into the stronghold, and enters the first part of its confrontation with the Sovereign. By the time the company faces the Sovereign, he has already killed Cinderfang, Jonks's former red-dragon master, and uses the dragon's skull in battle. Noisy Owlbear unexpectedly returns, though the circumstances are unexplained."
 tags: []

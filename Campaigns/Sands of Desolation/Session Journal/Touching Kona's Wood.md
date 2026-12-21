@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 44
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "Kona investigates strange pink resin and Waveland's political ties while the party travels toward Helm. Joseph Caldwell is invited to the meeting, Diane learns her biological mother's name, and the group reaches Gavin's manor in Sun Home."
 tags: []

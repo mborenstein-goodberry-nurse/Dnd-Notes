@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 10
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: Isabelle joins the company after Falatir's sacrifice; Thornwick confronts Baba Eris Whitewood amid an encounter with a monstrous giant, and both enemies are defeated.
 tags: []

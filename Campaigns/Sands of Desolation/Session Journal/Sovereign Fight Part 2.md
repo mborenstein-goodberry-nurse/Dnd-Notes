@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 26
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "The extended battle with the Sovereign drives several companions to the brink. Healing, wild magic, and a final assault bring him down. His chamber holds two large yellow spheres; one contains the sought-after engine hemisphere, and another holds a suspended woman."
 tags: []

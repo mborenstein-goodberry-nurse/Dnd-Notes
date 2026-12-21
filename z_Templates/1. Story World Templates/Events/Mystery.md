@@ -1,10 +1,10 @@
 ---
 type: Mystery
 date: <% tp.date.now("MM-DD-YYYY") %>
-campaign: <% tp.user.getThisCampaign(tp) %>
-world: <% tp.user.getThisWorld(tp) %>
+campaign: <% JSON.stringify(tp.user.getThisCampaign(tp)) %>
+world: <% JSON.stringify(tp.user.getThisWorld(tp)) %>
 status: Unresolved
-summary: {{VALUE: What is the question?}}
+summary: {{VALUE:mysteryQuestionYaml}}
 people: []
 organizations: []
 places: []

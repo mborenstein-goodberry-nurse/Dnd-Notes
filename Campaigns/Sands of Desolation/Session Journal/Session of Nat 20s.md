@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 17
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "The company enters Foo Fighter territory, investigates a devastated goblin-and-orc settlement, and hears troubling accounts of its slaughter. A clan chieftain, an unknown killer, the Iron Shadows, and a coin from the Fox raise new questions."
 tags: []

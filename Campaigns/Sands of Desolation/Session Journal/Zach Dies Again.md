@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 47
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "In Helm, Kona is killed after guards mistake him for the source of a demon summoning. Ozzy draws Void and returns at the cost of Gork's soul, Damien and Soren receive a prosthesis, and draws from the Deck of Many Things bring new dangers and magical consequences."
 tags: []

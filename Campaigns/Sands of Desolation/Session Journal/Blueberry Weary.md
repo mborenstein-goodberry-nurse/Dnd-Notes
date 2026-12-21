@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 14
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: The party survives its first Wastes ambush, enters the pirate kingdom of New Phyrexia, learns of the Pirate King's five guilds, and searches for the Phantom Blades while Weary remains inflated like a blueberry after a Wild Magic surge.
 tags: []

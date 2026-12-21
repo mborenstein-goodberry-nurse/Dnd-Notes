@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 28
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "After an unsettling experiment with the rejoined engine hemispheres, the company reaches a goblinoid settlement bearing signage read as Machaimia, encounters the soul-bound construct Mirage and frees a clown named Jingles, then approaches the Infinite Mausoleum and works through its entrance puzzle."
 tags: []

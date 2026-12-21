@@ -327,3 +327,7 @@ Use canonical session numbers for these twelve historical source paths; retain l
 ## Stage 9 Pass 1 — link and record integrity
 
 Owner approved all nine decisions, December 21. Prefer shortest unambiguous links; qualify ambiguous or alias-only names with exact vault-relative paths and retain display text (escaped alias pipe inside table cells). Preserve intentional same-name records and established aliases. Maintain current SOD chronology and private/noncanonical distinctions. Correct only objectively identifiable technical targets in other campaigns; no new story records unless approved. Preserve historical archive labels. Approved one duplicate empty generated Adamarte Session 0 removal; preserve actual setup journal and redirect its dependent link. [[Technical Vault Audit Register]].
+
+## Stage 9 Pass 2 — metadata and forward compatibility
+
+Preserve approved facts, unknowns, optional blanks and provenance. Remove exact invalid 0/0/0 calendar placeholders without fabricating dates. New templates generate safe YAML text, validate integer calendar year/month/day (respect custom calendars), choose next whole normal session number and ignore invalid numerical fields. Optional SOD-only empty party field on new PCs, normal journals and quests; no automatic assignment, no other-campaign expansion. Standard editable aliases across modern covered records and Vehicle template. Crystal attunement boolean default is not proof of absence of a requirement. Two empty scaffolds explicitly owner-approved for deletion. [[Technical Vault Audit Register]].

@@ -9,7 +9,7 @@ let currentCalDateDisplay = "Not set";
 try {
     const calendarAPI = window.Calendarium?.getAPI?.(campaignCalendar);
     const date = calendarAPI?.getCurrentDate?.();
-    if (date && [date.year, date.month, date.day].every(Number.isFinite)) {
+    if (date && [date.year, date.month, date.day].every(Number.isInteger) && date.month >= 0 && date.day >= 1) {
         const display = calendarAPI.toDisplayDate(date);
         currentCalDate = date;
         currentCalDateDisplay = display;
@@ -26,10 +26,10 @@ const calendarDateYaml = currentCalDate
 -%>
 type: Session Journal
 date: <% tp.date.now("MM-DD-YYYY") %>
-campaign: <% tp.user.getThisCampaign(tp) %>
-world: <% tp.user.getThisWorld(tp) %>
+campaign: <% JSON.stringify(tp.user.getThisCampaign(tp)) %>
+world: <% JSON.stringify(tp.user.getThisWorld(tp)) %>
 sessionNum: 0
-fc-calendar: <% campaignCalendar %>
+fc-calendar: <% JSON.stringify(campaignCalendar) %>
 <% calendarDateYaml %>gameDate: <% JSON.stringify(currentCalDateDisplay) %>
 fc-category: Sessions
 summary: The session that sets up initial rules, facts, and backstory

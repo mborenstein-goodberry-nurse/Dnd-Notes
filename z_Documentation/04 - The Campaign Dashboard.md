@@ -57,7 +57,7 @@ The buttons in individual dashboard sections may repeat the same action, so ther
 
 1. Confirm the campaign's Calendarium calendar exists and its **current in-game date** is correct. Its name must exactly match the campaign's name.
 2. Open the campaign dashboard and select **New Session**.
-3. The macro creates a Session Journal and the template numbers it using the highest existing `sessionNum` plus one.
+3. The macro creates a Session Journal and the template numbers it using the next whole number above the highest valid existing `sessionNum`.
 4. The new journal opens for editing. Use the full-width **Session Overview** (including Party, Locations, People & Encounters, Gains and Conditions), collapsed Detailed scene overview, **Log**, and **Questions & Mysteries** as play proceeds.
 
 **Expected result:** A note named `Session <number>.md` under that campaign's `Session Journal` folder. `Session 0` is the pre-campaign synopsis, created separately when the campaign is first made. New ordinary sessions begin at 1.

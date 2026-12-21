@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 45
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "Gavin restores Diane’s memories of the attack on Helm and confirms Auriel’s identity. Isabelle secures the assembled delegates’ support before a twin-headed dragon tears open the roof of the meeting venue."
 tags: []

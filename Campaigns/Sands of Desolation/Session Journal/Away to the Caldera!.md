@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 22
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "After recognizing Cinderfang's old lair, Jonks recalls his wife's death. Weary speaks directly with Havoc about the missing soul fragment and the Sovereign. The party breaches a fiendish gate with the recovered hemisphere, finds Cinderfang trapped in a living hill, and ultimately frees the dragon, who declares his opposition to the Sovereign."
 tags: []

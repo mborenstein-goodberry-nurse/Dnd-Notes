@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 46
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "The twin-headed dragon attacks the summit in Helm, killing the assembled vassal-state leaders. During the battle, Graves kills Arthur within the shared body and ultimately escapes with the dragon; the treaty had been signed before the attack; the document reportedly survives."
 tags: []

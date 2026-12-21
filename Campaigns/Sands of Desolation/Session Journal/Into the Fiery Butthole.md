@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 20
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "The party enters the mountain tunnel toward the Luciferian Caldera with newcomer Linus Lightfoot, survives a fiendish ambush, and reaches a volcanic chamber where Havoc's missing sword draws several companions into a dangerous confrontation."
 tags: []

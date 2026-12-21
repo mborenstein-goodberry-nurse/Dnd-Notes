@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 16
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "After a night of Wild Magic in New Phyrexia, the company encounters Pleasure, welcomes a kobold fugitive, and flees a supernatural storm across the Wastes toward Foo Fighter territory."
 tags: []

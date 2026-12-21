@@ -246,8 +246,8 @@ For creation-time calendar errors, use [[#4. Campaign setup and Calendarium|Camp
 
 | Symptom | Checks |
 | --- | --- |
-| Wrong or duplicate session number | Check the directly contained Session Journal notes, their numeric `sessionNum` and `type`. The helper computes maximum plus one, or 0 when no matching numbers are found; it does not fill gaps. |
-| Fractional session makes next number fractional | The numbering helper does not automatically round. Confirm the intended chronology and correct the new journal's number, name and navigation if necessary. |
+| Wrong or duplicate session number | Check the directly contained Session Journal notes, their numeric `sessionNum` and `type`. The helper computes floor(highest valid sessionNum) + 1, or 0 when none are found; it ignores blanks/invalid values and does not fill gaps. |
+| Fractional session should be followed by a whole number | Normal creation uses the next whole number above the maximum. If it does not, check the active template/helper versions, then review the generated number, filename and navigation. |
 | Previous Session missing or wrong | Check gaps, duplicate or fractional numbers and the actual intended predecessor. The footer was generated once; update the link when correcting historical numbering. |
 | New journal missing from dashboard | Check the ten-entry preview, exact campaign association, note type, folder and number. The full Journal Viewer has a different scope/filter. |
 | Dates differ across displays | Check `displayDate`. It overrides the Campaign Dashboard preview; the full Journal Viewer and standard overview use `date`. |

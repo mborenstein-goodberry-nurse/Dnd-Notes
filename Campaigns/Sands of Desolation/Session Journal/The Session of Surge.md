@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 15
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: In New Phyrexia, the party reunites with Joey, finds the Pirate King's court full of secrets, seeks sturdier caravan treads, and suffers a chain of Wild Magic surges that overwhelms any serious business.
 tags: []

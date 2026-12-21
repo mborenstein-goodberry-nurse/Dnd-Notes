@@ -5,10 +5,6 @@ date: 01-23-2026
 campaign: Sands of Desolation
 world: Astodan
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: The Material Plane party sets out to seek allies and reclaim Weary’s keep. At the Griffin Empire’s northern gate, Garth warns of Queen
   Isabel’s new religious following. The party reaches Bloomsburrow and exchanges stories over drinks, with unexpected magical consequences.

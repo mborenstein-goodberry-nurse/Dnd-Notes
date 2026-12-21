@@ -5,10 +5,6 @@ date: 01-30-2026
 campaign: Sands of Desolation
 world: Astodan
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: The Material Plane party reaches Crownsburrow, where Alathrax departs for Astofen. Diane purchases a protective revival diamond, Phoebe
   learns about imprisoned souls, and a visit to Zorth’s emporium reveals unusual magic, an extradimensional shop entrance and a mysterious patron.

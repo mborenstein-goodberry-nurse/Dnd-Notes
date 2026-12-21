@@ -133,7 +133,7 @@ If no matching calendar exists, follow the missing-calendar recovery in [[z_Docu
 
 From the campaign's main dashboard, look in its Journals section or full Journal Viewer for an existing journal intended for the upcoming game. If one already exists, open it rather than creating another. Otherwise, select **New Session** from the dashboard and allow the template to finish.
 
-Check the generated session number, filename, real-world date, in-game date, and Previous Session link. Normally the new journal uses the highest existing session number plus one. An interlude or historical numbering correction can make the generated number or previous link unexpected; see Chapter 7 before manually correcting either.
+Check the generated session number, filename, real-world date, in-game date, and Previous Session link. Normally the new journal uses the next whole number above the highest valid session number. An interlude or historical numbering correction can affect the intended previous link; see Chapter 7 before manually correcting either.
 
 At this point it is fine for the summary, scene overview, Gains, Conditions and other sections to remain blank. Populate the Party card once actual participation is established. A note that has been prepared for a game is not yet a completed chronicle. If a game is canceled, either retain the blank note for the rescheduled game and correct its date when appropriate, or remove it if it contains no unique information and is no longer needed. Check the numbering and links before deleting or creating another journal. Do not record the cancellation as an in-world session unless that is a deliberate, clearly labeled campaign record.
 

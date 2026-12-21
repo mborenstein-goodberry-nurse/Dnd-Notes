@@ -141,6 +141,7 @@ The Sessions count in the Index is the highest positive whole `sessionNum` among
 | `fc-category` | Text: `Sessions` | Feature. Calendarium event category. |
 | `summary` | Text: blank (Session 0 has starter summary) | Optional/feature. Dashboard preview, Journal Viewer and journal overview. |
 | `displayDate` | Optional text; not initialized | Feature. Overrides `date` in the Campaign Dashboard journal preview only. |
+| `party` | Optional: empty, Material Plane, Shadowfell, Joint | Sands of Desolation normal journals only; generated empty, never inferred. Historical party level remains body text. |
 | `tags` | Blank / list | Optional. |
 | Banner fields | Conditional | See [[#Presentation and plugin properties]]. |
 
@@ -155,11 +156,11 @@ gameDate: "January 3, Year 1"
 summary: "The party investigated the midnight ward."
 ```
 
-`fc-date.month` is one-based in the generated YAML; the calendar API's month is incremented by one during creation. It is not a month name. Use the campaign's actual calendar rather than imposing the Gregorian calendar on it. Session 0 can omit `fc-date` and use `gameDate: "Not set"` if no valid calendar is available. Standard Session Journal creation throws an error in that situation. Automatically created calendars provide an editable starting point.
+`fc-date.month` is one-based in the generated YAML; the calendar API's month is incremented by one during creation. It is not a month name. Use the campaign's actual calendar rather than imposing the Gregorian calendar on it. Session 0 and Quest can omit `fc-date` and use `gameDate: "Not set"` if no valid calendar is available. Normal Session Journal creation throws an error in that situation. Generated dates require integer year, zero-based nonnegative API month and day at least 1; year zero and negative years can be valid in a custom calendar. Legacy 0/0/0 mappings are invalid placeholders, not dates. Automatically created calendars provide an editable starting point.
 
 ### Numbering, counting and links
 
-- The next normal journal number is based on the highest existing session number plus one, not the total count or the first gap. Fractional entries can affect that calculation. Correct historical numbering deliberately and check the next creation result.
+- The next normal journal number is floor(highest valid existing session number) + 1, not the total count or first gap. Blank/invalid values are ignored. Fractional entries remain deliberate; correct historical numbering and check the next creation result.
 - Dashboard preview selects matching `type` and `campaign` under the journal folder, sorts by numeric `sessionNum` descending and shows up to ten.
 - The full Journal Viewer selects journal-type notes in that folder and sorts by number; unlike the preview, it does not separately filter on `campaign`. Its count is entries, including Session 0 and fractional sessions.
 - Campaign Index counts the highest whole session number. These displays need not agree numerically.
@@ -167,7 +168,7 @@ summary: "The party investigated the midnight ward."
 
 ### Dashboard content is not frontmatter
 
-The five detail cards (Party, Locations, People & Encounters, Gains, Conditions), the detailed scene overview, Log, and Questions & Mysteries are body Markdown/callouts. They are not automatically filled by creating `party`, `gains`, `conditions`, `people`, or `locations` properties. Keep the summary short; place detailed information in the appropriate body sections. NEW markers are formatting conventions, not fields. Older journal properties such as `location`, `long_rest`, `short_rest` and `art` occur in legacy records; the current dashboard does not rely on them.
+The five detail cards (Party, Locations, People & Encounters, Gains, Conditions), the detailed scene overview, Log, and Questions & Mysteries are body Markdown/callouts. They are not automatically filled by creating `party`, `gains`, `conditions`, `people`, or `locations` properties. Keep the summary short; place detailed information in the appropriate body sections. NEW markers are formatting conventions, not fields. The optional SOD party field is the operational grouping exception and does not fill the cards. Older journal properties such as `location`, `long_rest`, `short_rest` and `art` occur in legacy records; the current dashboard does not rely on them.
 
 ## Party Member
 
@@ -197,6 +198,7 @@ The five detail cards (Party, Locations, People & Encounters, Gains, Conditions)
 | `summary` | Text: blank | Optional record information. |
 | `image` | Asset link or path: blank | Optional/feature. Party table thumbnail. Individual overview does not automatically render this portrait in the reviewed template. |
 | `startingLevel` | Optional number; not initialized | Observed in existing notes; useful for progression history, no confirmed current overview/table consumer. |
+| `party` | Optional: empty, Material Plane, Shadowfell | Sands of Desolation PCs only; initialized empty and displayed in the PC overview. Do not infer assignment. |
 
 ### Status values and sorting
 
@@ -543,8 +545,8 @@ These are more loosely structured than the primary campaign records. Some templa
 | Mechanics Guide Creature (lookup) | `type: Creature`, `subtype: Creature`, `aliases: []`, `source` blank | Looks up a registered creature by the generated note title. Does not declare `statblock: inline`. |
 | Mechanics Guide Feat | `type: Feat`, `subtype: Normal` | Change `subtype` to `Racial` when appropriate; source and prerequisite belong in the body. |
 | Mechanics Guide Magic Item | `type: Magic Item`, `subtype` blank, `rarity: []`, `attunement: false` | Reusable Treasure record, distinct from a campaign Item. Source and variant-specific requirements belong in the body. |
-| Item | `type: Item`, `date`, `campaign`, `world`, `tags`; body controls for `subtype`, `rarity` | Controls can set fields absent initially. Item types: Armor, Potion, Ring, Rod, Scroll, Staff, Wand, Weapon, Wondrous Item. Rarities: Common, Uncommon, Rare, Very Rare, Legendary, Artifact. |
-| Vehicle | `type: Vehicle`, `date`, `campaign`, `world`, `summary`, `status`, `tags`; body controls `transport`, `transportType` | Transport: Land, Water, Air, Space, Time, Dimensional, Other. Type: Animal, Cart, Construct, Ship, Airship, Spaceship, Timeship, Other. Status/summary free text. |
+| Item | `type: Item`, `date`, `campaign`, `world`, `subtype`, `rarity`, `attunement: false`, `aliases: []`, `summary`, `tags: []` | Editable Type, Rarity, Attunement and Aliases. Item types: Armor, Equipment, Consumable, Material, Potion, Ring, Rod, Scroll, Staff, Wand, Wondrous Item; unknown is blank. Rarities: Common, Uncommon, Rare, Very Rare, Legendary, Artifact; unknown is blank. Boolean false is the working default until a requirement is confirmed, not evidence of its absence. |
+| Vehicle | `type: Vehicle`, `date`, `campaign`, `world`, `summary`, `status`, `transport: null`, `transportType: null`, `aliases: []`, `tags` | Transport: Land, Water, Air, Space, Time, Dimensional, Other. Type: Animal, Cart, Construct, Ship, Airship, Spaceship, Timeship, Other. Free-text status/summary and editable aliases. |
 | Old Place | `type: Group`, `date`, `campaign`, `world`, `attitude`, `tags`; controls for `status`, `size`, `summary` | Legacy classification, not current `Place`/`locationType`. Do not use this as a substitute for the current Place template. |
 
 ### Magic item reference properties

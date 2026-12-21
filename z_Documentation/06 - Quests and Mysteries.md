@@ -187,7 +187,7 @@ Some existing records may have `status: Undiscovered`, a convention used to reta
 5. Set `firstSeen` to the journal where the question first arose, `lastSeen` to the most recent meaningful discovery if known, and add the relevant people, places, and organizations.
 6. Fill in what the party actually knows. Return to the dashboard to confirm that it appears in the open mystery preview, or open the full Mystery Viewer.
 
-The creation script can identify the campaign from an active note inside its campaign folder, creates the Mysteries folder if needed, and rejects empty names, invalid filename characters, and duplicate mystery filenames. Prefer a short title without a question mark; write the full question in `summary`. If you already have a note for the same question, update it rather than creating a near-duplicate every time a new clue appears.
+The creation script can identify the campaign from an active note inside its campaign folder, creates the Mysteries folder if needed, and rejects empty names, invalid filename characters, and duplicate mystery filenames. Prefer a short title without a question mark; the creation script prompts for the full question and safely serializes it into `summary`. If you already have a note for the same question, update it rather than creating a near-duplicate every time a new clue appears.
 
 ### Understand Mystery properties
 

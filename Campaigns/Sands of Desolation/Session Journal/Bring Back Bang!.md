@@ -5,10 +5,6 @@ date: 12-19-2025
 campaign: Sands of Desolation
 world: Astodan
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "The defenders struggle to hold the gates of Gaia's Cradle. Diane is dominated by a Radiant Idol, Wynn receives Godric's Blessing, and the enemy breaches both gates as the defenders converge on the intruders."
 tags: []

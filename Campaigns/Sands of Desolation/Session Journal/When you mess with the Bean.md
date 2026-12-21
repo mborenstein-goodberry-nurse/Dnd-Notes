@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 48
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "In Helm, the party battles several Avatars of Death following the draws from the Deck of Many Things. Jonks summons an efreeti to aid the party, Ehud joins the group, and the adventurers defeat the Avatars before setting out toward the Heralds of Draconia."
 tags: []

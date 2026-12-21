@@ -508,3 +508,7 @@ Live Session Integration complete. Approved canonical crosswalk used for six his
 ## Stage 9 Pass 1 — links, aliases and record integrity (owner approved December 21, 2026)
 
 All nine proposals approved. Pass 0 local preflight, byte-preserving application and staged rename status owner-verified; exact committed HEAD not supplied. Pass 1 baseline reconstructed, ordinary links scanned, approved context-specific corrections prepared, Adamarte duplicate empty generated Session 0 explicitly approved for removal and dependent journal link redirected. Preserve all SOD numbering, quest/mystery statuses, intentional alias collisions and historical archives. [[Technical Vault Audit Register]], [[Stage 9 - Pass 1 Review]]. Local application and checkpoint pending; no Production promotion.
+
+## Stage 9 Pass 2 — metadata, templates and Handbook (owner approved December 21, 2026)
+
+Pass 1 owner confirmed green application, Live Review and local Git commit. All ten Pass 2 decisions approved. Prepared targeted metadata, template-generation, numbering and calendar safeguards and documentation synchronization; two unused generated notes approved for removal; no primary story content or status change. [[Technical Vault Audit Register]], [[Stage 9 - Pass 2 Review]]. Controlled local note creation and Git checkpoint still required; no promotion.

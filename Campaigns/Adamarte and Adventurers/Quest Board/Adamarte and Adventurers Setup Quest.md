@@ -7,10 +7,6 @@ date: 05-06-2026
 campaign: Adamarte and Adventurers
 world: Lily's World
 fc-calendar: Lily's World
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Active

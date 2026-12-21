@@ -16,32 +16,34 @@ if (!calendarAPI) {
 
 // Capture the in-game date ONCE when this session note is created.
 const sessionCalDate = calendarAPI.getCurrentDate();
-if (!sessionCalDate || ![sessionCalDate.year, sessionCalDate.month, sessionCalDate.day].every(Number.isFinite)) {
+if (!sessionCalDate || !([sessionCalDate.year, sessionCalDate.month, sessionCalDate.day].every(Number.isInteger) && sessionCalDate.month >= 0 && sessionCalDate.day >= 1)) {
     throw new Error(`Calendarium returned no valid current date for "${campaignCalendar}".`);
 }
 
 const sessionCalDateDisplay = calendarAPI.toDisplayDate(sessionCalDate);
+const sessionNumber = tp.user.getThisGameNum(tp);
+const partyYaml = campaignCalendar === "Sands of Desolation" ? "party: null\n" : "";
 -%>
 type: Session Journal
 date: <% tp.date.now("MM-DD-YYYY") %>
-campaign: <% tp.user.getThisCampaign(tp) %>
-world: <% tp.user.getThisWorld(tp) %>
-sessionNum: <% tp.user.getThisGameNum(tp) %>
-fc-calendar: <% campaignCalendar %>
+campaign: <% JSON.stringify(tp.user.getThisCampaign(tp)) %>
+world: <% JSON.stringify(tp.user.getThisWorld(tp)) %>
+sessionNum: <% sessionNumber %>
+fc-calendar: <% JSON.stringify(campaignCalendar) %>
 fc-date:
   year: <% sessionCalDate.year %>
   month: <% sessionCalDate.month + 1 %>
   day: <% sessionCalDate.day %>
 gameDate: <% JSON.stringify(sessionCalDateDisplay) %>
 fc-category: Sessions
-summary:
+<% partyYaml %>summary:
 <%* tR += await tp.user.getCampaignBanner(tp, 380) -%>
 tags:
 ---
 <div class="session-hero">
   <img class="session-hero-frame" src="z_Assets/System/Medieval-Banner.png" alt="">
 </div> 
-<% await tp.file.rename(`Session `+tp.user.getThisGameNum(tp)) %>
+<% await tp.file.rename(`Session `+sessionNumber) %>
 
 ## ✧ Session Notes
 > [!fas-infobox|full-width no-title session-dashboard] Session Overview
@@ -80,7 +82,7 @@ tags:
 > > -
 >
 <%*
-const previousSessionLink = tp.user.getLastGameTitleAlias(tp);
+const previousSessionLink = tp.user.getLastGameTitleAlias(tp, sessionNumber);
 if (previousSessionLink && previousSessionLink !== "No games found") {
     tR += `> > [!footer]\n> > **Previous Session:** [[${previousSessionLink}]]\n`;
 }

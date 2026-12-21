@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 49
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "The party crosses the Templars of Fate toward the Heralds of Draconia, meeting Wynn Vozen and discovering suspicious Dragonborn activity at a border tavern. In Renline, the adventurers learn about Draconian society, investigate magic and local contacts, and meet Pong Lenis."
 tags: []

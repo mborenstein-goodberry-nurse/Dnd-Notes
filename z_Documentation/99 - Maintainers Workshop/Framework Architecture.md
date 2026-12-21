@@ -180,13 +180,13 @@ All 25 JavaScript files under `z_Scripts` are listed here. Classification is bas
 | Script | Active configured caller | Responsibility / contract |
 | --- | --- | --- |
 | `prepareNewCampaign.js` | New Campaign | Prompts campaign and existing/new world; validates names; creates folders; attempts starter calendar; exposes `Campaign`, `World`, `campaign`, `world`, `campaignFolder`, `worldFolder`. |
-| `prepareNewPartyMember.js` | New Party Member | Requires exact campaign dashboard path and campaign/world metadata; prompts character, player and level; rejects duplicate; suggests highest existing positive integer level (or 1); exposes `character`, `player`, `campaign`, `world`, `level`. |
+| `prepareNewPartyMember.js` | New Party Member | Requires exact dashboard context; prompts character, player and level; rejects duplicate; suggests highest positive integer level (or 1); exposes `character`, `player`, YAML-safe `playerYaml`, `campaign`, `world`, `level`. |
 | `createCharacterReference.js` | New Campaign; New Character Reference | Creates generic or named reference using the existing Character Reference template; checks for an existing target; supports selection of a campaign if context is unavailable. |
 | `createPeopleFolder.js` | New NPC | Reads world from active note and campaign from its parent folder; prompts name, creates world People path, checks duplicate; exposes `world`, `campaign`, `peopleFolder`, `npcName`. |
 | `createPlaceFolder.js` | New Place | Accepts dashboard or Map context; assigns active map as `primaryMap` when appropriate; exposes `world`, `campaign`, `placesFolder`, `placeName`, `primaryMap`. |
 | `createOrganizationFolder.js` | New Organization | Accepts dashboard or Map context; prepares world Organizations path; exposes `world`, `campaign`, `organizationsFolder`, `organizationName`. |
 | `createMapFolder.js` | New Map | Reads world and campaign from dashboard context; prompts name and prepares world Maps path; exposes `world`, `campaign`, `mapsFolder`, `mapName`. |
-| `prepareMystery.js` | New Mystery | Locates campaign from active path; prompts and validates mystery name; prepares Mysteries folder; exposes `Campaign`, `Mystery`. |
+| `prepareMystery.js` | New Mystery | Locates campaign from active path; prompts name and central question, validates name, prepares folder; exposes `Campaign`, `Mystery`, YAML-safe `mysteryQuestionYaml`. |
 | `getThisGameFilename.js` | New Session Journal Entry; New Quest; New Note | Derives `folderName` from active file's parent and sets `thisGameFilename` using older session counting logic; current Session Journal choice instead uses literal `New Session` and renames in Templater. |
 | `applyMapSettings.js` | Apply Map Settings | Reads map properties, validates numeric limits, resolves selected image, updates managed first Leaflet block, handles marker modes, checks file has not changed before writing. |
 | `reloadView.js` | Reload Page; New Campaign; New Quest | Calls `app.workspace.activeLeaf.rebuildView()`; depends on active leaf/runtime API. |
@@ -200,8 +200,8 @@ All 25 JavaScript files under `z_Scripts` are listed here. Classification is bas
 | --- | --- | --- |
 | `getThisCampaign.js` | Campaign-scoped notes and viewers, older Creature/Item/Place/Vehicle templates | Determines campaign from folder structure; ordinarily uses second path component. |
 | `getThisWorld.js` | Same families of templates | Resolves campaign dashboard path and reads its `world` from metadata cache. |
-| `getThisGameNum.js` | Session Journal; indirectly `getLastGameTitleAlias.js` | Scans direct children of Session Journal for case-normalized Session Journal type and numeric values, returns maximum plus one (or 0 when none). |
-| `getThisQuestNum.js` | Quest | Scans direct Quest Board children with Quest type, returns maximum numeric questNum plus one (or 0). |
+| `getThisGameNum.js` | Session Journal; indirectly `getLastGameTitleAlias.js` | Scans direct Session Journal children of matching type; ignores invalid/blank numbers; returns floor(maximum valid nonnegative session number) + 1 (or 0 when none). |
+| `getThisQuestNum.js` | Quest | Scans direct Quest Board children with Quest type; ignores blanks and invalid/noninteger/negative numbers; returns maximum valid questNum + 1 (or 0). |
 | `getLastGameTitleAlias.js` | Session Journal | Uses next number minus one; finds exact numeric match and returns path plus display-name alias; sentinel when none. |
 | `getCampaignBanner.js` | Session Journal, Quest, Mystery | Reads campaign banner; emits YAML only for a nonempty non-default string; writes `banner`, `banner-height`, `content-start-position`. |
 
@@ -300,7 +300,7 @@ For the user-facing creation sequence see [[z_Documentation/02 - Creating Your F
 6. Markdown callouts provide the journal structure; inline Dataview expressions display properties. The archivist fills the detail cards, scene overview and Log manually.
 7. Dataview discovers the newly indexed record in campaign displays.
 
-The creation script's legacy count, current numeric helper, and display counters are independent. The number helper takes the maximum existing numeric value plus one and can consequently produce fractional values after a fractional interlude. The Campaign Index deliberately uses the highest positive whole number; the full Journal Viewer counts entries. Review historical chronology separately from automated numbering.
+The creation script’s legacy count, current numeric helper, and display counters are independent. Normal journal generation captures the next whole number above the maximum valid session number once for metadata, filename and Previous Session lookup. The Campaign Index deliberately uses the highest positive whole number; the full Journal Viewer counts entries. Review historical chronology separately from automated numbering.
 
 Session dates and inherited banners are captured, not synchronized continuously. Rewriting the template to read the current calendar on every render would change the meaning of a historical record.
 

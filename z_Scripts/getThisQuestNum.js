@@ -19,8 +19,10 @@ function getThisQuestNum(tp) {
 
             if (String(fm?.type || "").toLowerCase() !== "quest") return null;
 
-            const n = Number(fm?.questNum);
-            return Number.isFinite(n) ? n : null;
+            const value = fm?.questNum;
+            if (typeof value !== "number" && (typeof value !== "string" || !value.trim())) return null;
+            const n = Number(value);
+            return Number.isInteger(n) && n >= 0 ? n : null;
         })
         .filter(n => n !== null);
 

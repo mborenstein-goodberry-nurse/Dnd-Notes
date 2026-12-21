@@ -6,7 +6,6 @@ tags: []
 attitude: Indifferent
 status: Active
 summary: Castle of the Raven Queen, occupied by her curator Frail Grim and guardian Bernard.
-ali: null
 campaigns:
 - Sands of Desolation
 locationType: Manor/Castle

@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 35
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: The party travels into Sirvana’s outer cities, where Ozzy joins after being chased from a shop for stealing. At the Hellton, Owlbear works in the mines, the party learns about Sirvana’s ruling houses, and a Wild Magic surge gives Owlbear a vision involving Damien and Isabelle. Ozzy discovers hidden passages and a large metal door, and the party agrees to investigate the vision in Sirvana proper.
 tags: []

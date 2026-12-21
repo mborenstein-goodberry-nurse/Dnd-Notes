@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 29
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "Inside the Infinite Mausoleum, an orb interaction changes the dungeon, and the group battles a Dracohydra. Jingles summons ten berserk warriors, Mirage severs several heads, and a Wild Magic surge produces a hostile Owlbear counterpart. The fight remains unfinished."
 tags: []

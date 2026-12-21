@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 33
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: The party overcomes the corruption in the Infinite Mausoleum and passes its test, which was designed to prepare heroes to fight an unidentified enemy. The party learns the purpose of the test and receives items intended to defeat aberrations; specific items remain unrecorded.
 tags: []

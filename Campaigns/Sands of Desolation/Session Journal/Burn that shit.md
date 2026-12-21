@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 38
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "Kona incites the mob outside Mechanical Wonders, and Thrax disperses the riot with a roar Diane recognizes from the destruction of her home. The company is banned from the guild, lays Noisy Owlbear to rest, receives an invitation from Karnet and travels north to the upper town."
 tags: []

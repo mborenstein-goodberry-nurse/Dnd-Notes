@@ -162,7 +162,7 @@ The remaining eight Other Markdown files in the baseline are context or infrastr
 - [[Campaigns/Sands of Desolation/Other/Arch Demon Notes|Arch Demon Notes]]
 - [[Campaigns/Sands of Desolation/Other/Infernal Armor Markings|Infernal Armor Markings]]
 - [[Campaigns/Sands of Desolation/Other/Isabel’s Family Tree|Isabel’s Family Tree]]
-- [[Campaigns/Sands of Desolation/Other/New Generic Note|New Generic Note]]
+- `New Generic Note` — empty baseline scaffold, removed with owner approval in Stage 9 Pass 2; original inventory count preserved.
 - [[Campaigns/Sands of Desolation/Other/Painting - Arcana Unleashed|Painting - Arcana Unleashed]]
 - [[Campaigns/Sands of Desolation/Other/SOD Multi-Party Tracking|SOD Multi-Party Tracking]]
 - [[Campaigns/Sands of Desolation/Other/Supplemental Character Biographies - Standards|Supplemental Character Biographies - Standards]]
