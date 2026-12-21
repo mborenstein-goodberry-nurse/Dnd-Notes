@@ -32,7 +32,7 @@ module.exports = async (params) => {
 
     // Automatically assign the active map as the Place's primary map.
     const primaryMap = isMap
-        ? `[[${activeFile.basename}]]`
+        ? `[[${activeFile.path.replace(/\.md$/i, "")}]]`
         : "";
 
 

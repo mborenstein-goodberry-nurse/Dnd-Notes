@@ -110,11 +110,11 @@ Dante is a bard, who now works at the coffee shop
 Dante is a vampire spawn who still works here, and he is a warlock to them 
 He totally isn't upset about it 
 A new warlock walks in: Helen Motts 
-![[image-2.png|241]]
+![[z_Assets/Adamarte and Adventurers/image-2.png|241]]
 We introduce ourselves to her. She is a big fan of Mama's Marmalade. Seems.... nice? Friendly
 Moths are flying around her like Irene with the butterflies 
 Another warlock walks through the door, Cass 
-![[image-3.png|316]]
+![[z_Assets/Adamarte and Adventurers/image-3.png|316]]
 Various people arrive to the palace 
 We go to brunch, and Iris joins us 
 In the masquerade, an enchantment goes over the whole room that keeps people from being noticed or drawing connections based on their features 
@@ -127,13 +127,13 @@ It's a bug, no a symbiote
 ### Cocktail Reception Time! 
 Irene, Helga, Dulcinay, Amadeus, others are there 
 Iris runs up to a woman: Aurora! 
-![[image-4.png|309]] 
+![[z_Assets/Adamarte and Adventurers/image-4.png|309]] 
 Florian runs into a counseler he knew 
 Findy runs into Elder Pyrus, who seems interested in me 
 One of the elders of Firgrove, respected community leader 
 He smells the Feywild on me, warns that the Fey will not leave me alone 
 Es, short for C, and Ignus enter the room 
-![[image-5.png|248]]
+![[z_Assets/Adamarte and Adventurers/image-5.png|248]]
 Ignus is wearing big golden armor 
 Ignus is the aspect of summer, patron of summer [[Eladrin]] 
 Findy cannot change forms, stuck as a winter [[Eladrin]] 

@@ -183,12 +183,12 @@ All 25 JavaScript files under `z_Scripts` are listed here. Classification is bas
 | `prepareNewPartyMember.js` | New Party Member | Requires exact dashboard context; prompts character, player and level; rejects duplicate; suggests highest positive integer level (or 1); exposes `character`, `player`, YAML-safe `playerYaml`, `campaign`, `world`, `level`. |
 | `createCharacterReference.js` | New Campaign; New Character Reference | Creates generic or named reference using the existing Character Reference template; checks for an existing target; supports selection of a campaign if context is unavailable. |
 | `createPeopleFolder.js` | New NPC | Reads world from active note and campaign from its parent folder; prompts name, creates world People path, checks duplicate; exposes `world`, `campaign`, `peopleFolder`, `npcName`. |
-| `createPlaceFolder.js` | New Place | Accepts dashboard or Map context; assigns active map as `primaryMap` when appropriate; exposes `world`, `campaign`, `placesFolder`, `placeName`, `primaryMap`. |
+| `createPlaceFolder.js` | New Place | Accepts dashboard or Map context; assigns the active map's exact vault-relative path as `primaryMap` when appropriate; exposes `world`, `campaign`, `placesFolder`, `placeName`, `primaryMap`. |
 | `createOrganizationFolder.js` | New Organization | Accepts dashboard or Map context; prepares world Organizations path; exposes `world`, `campaign`, `organizationsFolder`, `organizationName`. |
 | `createMapFolder.js` | New Map | Reads world and campaign from dashboard context; prompts name and prepares world Maps path; exposes `world`, `campaign`, `mapsFolder`, `mapName`. |
 | `prepareMystery.js` | New Mystery | Locates campaign from active path; prompts name and central question, validates name, prepares folder; exposes `Campaign`, `Mystery`, YAML-safe `mysteryQuestionYaml`. |
 | `getThisGameFilename.js` | New Session Journal Entry; New Quest; New Note | Derives `folderName` from active file's parent and sets `thisGameFilename` using older session counting logic; current Session Journal choice instead uses literal `New Session` and renames in Templater. |
-| `applyMapSettings.js` | Apply Map Settings | Reads map properties, validates numeric limits, resolves selected image, updates managed first Leaflet block, handles marker modes, checks file has not changed before writing. |
+| `applyMapSettings.js` | Apply Map Settings | Requires complete explicit map properties (no fallback legacy geometry), validates numeric limits, resolves selected image, updates managed first Leaflet block, handles marker modes, checks file has not changed before writing. |
 | `reloadView.js` | Reload Page; New Campaign; New Quest | Calls `app.workspace.activeLeaf.rebuildView()`; depends on active leaf/runtime API. |
 | `collapseAndReveal.js` | New Campaign | Collapses explorer folders deepest first using internal `fileItems` and `setCollapsed`, then reveals active file. Version-sensitive presentation/navigation convenience. |
 
@@ -361,13 +361,13 @@ Dataview JavaScript uses the Obsidian environment and can perform operations bey
 
 The Map template combines three components: YAML properties for configuration, Meta Bind controls for editing those properties, and a Leaflet code block for actual rendering. The Apply Map Settings command bridges the first two components to the third.
 
-`applyMapSettings.js` checks the active note's `type: Map`, reads dimensions and scale settings, checks positive dimensions/increment and zoom ordering, and calculates `scale = scale_pixels_range / scale_pixels`. It converts width and height to bounds `[[0,0], [height,width]]`, sets center, display height, zoom, unit and scale, and optionally resolves the selected image to its vault path. It changes only managed keys in the first matching Leaflet block, rejects duplicate managed keys and preserves unrelated settings. It checks the content again before writing so a concurrent note edit is not silently overwritten.
+`applyMapSettings.js` checks the active note's `type: Map`, requires explicit dimensions, scale, zoom, display, unit and marker discovery settings, checks positive dimensions/increment and zoom ordering, and calculates `scale = scale_pixels_range / scale_pixels`. It converts width and height to bounds `[[0,0], [height,width]]`, sets center, display height, zoom, unit and scale, and optionally resolves the selected image to its vault path. It changes only managed keys in the first matching Leaflet block, rejects duplicate managed keys and preserves unrelated settings. It checks the content again before writing so a concurrent note edit is not silently overwritten.
 
 The marker mode controls which discovery lines are enabled:
 
 | Property value | Managed configuration |
 | --- | --- |
-| `assigned` | `linksTo: [[Map basename]]`; folder discovery commented out |
+| `assigned` | `linksTo` the exact vault-relative map path; folder discovery commented out |
 | `all` | `markerFolder: Worlds/<World>/Places`; incoming-link discovery commented out |
 | `manual` | Both discovery lines commented out |
 

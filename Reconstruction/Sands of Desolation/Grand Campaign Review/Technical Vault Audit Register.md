@@ -3,7 +3,7 @@
 > [!important] Restricted review workspace
 > Technical findings may reference private campaign records. Preserve historical evidence and knowledge boundaries; no player-facing export.
 
-**Checkpoint:** December 21, 2026. Stage 9 Pass 1 approved and package prepared; local application, Live Review and Git checkpoint pending. Stage count remains 8/10.
+**Checkpoint:** December 21, 2026. Passes 0–2 owner-verified and committed; Pass 3 owner-approved, package prepared; application, Live Review and Git checkpoint pending. Stage count remains 8/10.
 
 ## Coverage and boundaries
 
@@ -92,8 +92,8 @@ Archived batch records and retired Deferred Evidence Ledger preserve historical 
 
 | Pass | Finding | Status |
 | --- | --- | --- |
-| 2 | Seven raw-template frontmatter parse exceptions; metadata types, templates, schema and Handbook consistency | Queued |
-| 3 | 11 ambiguous other-campaign image occurrences; two missing legacy image occurrences; Khoros map vs Place heading; maps/portraits; S56 nested grid separator | Queued |
+| 2 | Metadata types, templates, schema and Handbook consistency | Owner-approved and committed; runtime generation tests in Pass 4 |
+| 3 | 10 verified image path repairs, one unresolved legacy image, two missing sample embeds, Khoros heading, maps and banners; S56 separators already correct | Owner-approved/prepared |
 | 4 | Dataview, Meta Bind, live dashboard and viewer behavior; excluded Reconstruction query scope; BNB zero-byte source retained as supplied | Queued |
 
 ## Simulated post-patch verification
@@ -113,3 +113,13 @@ All Live Review checks approved and Git commit owner-confirmed on December 21. A
 ## Pass 2 — Metadata, Templates & Handbook Compliance
 
 All ten substantive decisions owner-approved December 21. Prepared: 79 exact legacy 0/0/0 mappings removed (55 SOD, 24 other campaigns); confirmed dates unchanged. One new S91 item standardized with boolean working default and editable aliases; Castle Ravenbrook redundant empty property removed. 48 missing alias controls added (30 Places, 16 PCs, one Organization, one vehicle); shared Vehicle template initialized. QuickAdd prompted text safely serialized; generated campaign/world/calendar text remains text. Integer calendar validation, next whole normal session number, blank/invalid number filtering, and SOD-only optional party initialization in new PC and normal journals. Two explicitly approved unused templates removed; historical inventory retained. Existing primary associations, identities, status, date confidence, party assignment and mechanics preserved. See [[Stage 9 - Pass 2 Review]]. Local application, controlled note-generation tests, Live Review and commit remain pending.
+
+## Pass 2 owner checkpoint
+
+All Live Review spot checks approved and Git commit owner-confirmed December 21. Windows preflight and application verified 165 modifications, one addition, two approved deletions and both protected records. Controlled creation tests remain for Pass 4.
+
+## Pass 3 — Maps, images and visual integrity
+
+Owner approved all ten proposals December 21. 187 images in the intake (145 PNG/JPEG/WebP structurally readable with Pillow; 42 archived HEIC containers have valid HEIC signatures, not fully decoded); 214 static image/PDF/font assets protected byte-exact. Two byte-identical artwork pairs retained, no image moves, conversions, replacements or deletions. Ten journal image embeds qualified by visual and text evidence; one ambiguous BNB Session 89 schematic attachment remains deliberately unresolved (root image.png is food-foraging rules; BNB image.png is Glass Oil). Two absent demonstration image embeds in Hollow Mountain Session 1 removed, all other journal content retained. Seventeen legacy banner paths corrected to System. Khoros Place heading qualified without merging its Map note. Adamarte map image now points to the existing world artwork (2048×1536, matching the 256×192 coordinate extent); original ID, bounds, scale and zoom retained. All remaining map notes and genuine imagery unchanged.
+
+Nine modern map dimensions match their images; Astodan map geometry preserved, all populated SOD portraits/image paths resolve. Existing S56 and 97 standardized journal dashboards already have proper nested callout separators. Map template initializes mapImage, full self-path assigned discovery and pixels option; new Places refer to the actual Map path. Apply Map Settings requires explicit configuration and guards legacy maps against fallback geometry. No existing marker placement, map modes or plugin settings modified; actual Leaflet, QuickAdd, Templater, Dataview and Meta Bind runtime behavior requires local verification. [[Stage 9 - Pass 3 Review]].

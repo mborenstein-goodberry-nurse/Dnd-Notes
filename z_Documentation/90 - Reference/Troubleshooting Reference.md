@@ -447,3 +447,7 @@ Some apparently faulty behavior is a documented limitation of v2. The following 
 **Return:** [[z_Documentation/The Archivist's Handbook|The Archivist's Handbook]]
 
 [[#Troubleshooting Reference|Back to top]]
+
+### Legacy map and ambiguous artwork safeguards
+
+If Apply Map Settings reports missing configuration, leave the existing Leaflet geometry, ID and marker data alone until explicit settings have been verified. For same-name attachments, qualify the exact intended path rather than choosing an unrelated image. Do not infer missing artwork or recreate it from a filename.

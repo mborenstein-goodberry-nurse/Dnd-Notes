@@ -6,7 +6,7 @@ campaign: The Privy Privateers
 status: On Hold
 role: player
 system: D&D 5e
-banner: z_Assets/RPG Group.jpg
+banner: z_Assets/System/RPG Group.jpg
 ---
 # The Story of The Privy Privateers
 

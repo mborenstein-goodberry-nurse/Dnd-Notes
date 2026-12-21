@@ -8,7 +8,7 @@ tags: []
 ---
 # Grand Campaign Review — Progress Report
 
-**Checkpoint:** December 21, 2026 · Pass 1 committed; Stage 9 Pass 2 approved, application pending  
+**Checkpoint:** December 21, 2026 · Passes 0–2 committed; Stage 9 Pass 3 approved, application pending  
 **Historical review cutoff:** Session 90 (legacy Session 94), December 11, 2026  
 **Live campaign checkpoint:** Session 91 — *Lich, Please*, December 18, 2026
 
@@ -29,7 +29,7 @@ tags: []
 | 6 | Grand Quest Review | Complete |
 | 7 | Grand Mystery Review | Complete |
 | 8 | Supplemental & Deferred Evidence | Complete |
-| 9 | Technical Vault Audit | Passes 0–1 accepted; Pass 2 approved/prepared |
+| 9 | Technical Vault Audit | Passes 0–2 accepted; Pass 3 approved/prepared |
 | 10 | Final Consolidation & Graduation | Upcoming |
 
 Stage 4's final Live Review was approved, including the removal of the empty Duskhaven note. Its absence is confirmed in the Stage 5 baseline snapshot.
@@ -258,3 +258,7 @@ All nine substantive decisions approved. Pass 0 owner-side byte validation and s
 ## Stage 9 — Pass 2 checkpoint
 
 Pass 1 local Live Review and Git commit confirmed. Pass 2 all ten decisions owner-approved: 79 invalid calendar placeholders, one live item, Castle Ravenbrook typo, 48 alias controls, shared template/creation safety, numbering, optional SOD party fields, two unused scaffolds and Handbook synchronization. [[Technical Vault Audit Register]] · [[Stage 9 - Pass 2 Review]]. Application, Live Review, controlled creation tests and commit pending. Stage count 8/10; Pass 3 follows.
+
+## Stage 9 — Pass 3 checkpoint
+
+Pass 2 Live Review and Git commit owner-confirmed. Pass 3 all ten decisions approved: image integrity and asset preservation, ten context-verified image paths, one unresolved legacy image, two sample embeds removed, 17 banner path corrections, Khoros disambiguation, Adamarte world map image, map generation/settings safeguards, preserved SOD portraits and dashboard markup, Handbook and register updates. [[Technical Vault Audit Register]] · [[Stage 9 - Pass 3 Review]]. Local application, Live Review and commit pending. Pass 4 runtime verification and closeout follows. Stage count remains 8/10; no Production promotion.

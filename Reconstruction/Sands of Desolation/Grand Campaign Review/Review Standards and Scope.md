@@ -331,3 +331,7 @@ Owner approved all nine decisions, December 21. Prefer shortest unambiguous link
 ## Stage 9 Pass 2 — metadata and forward compatibility
 
 Preserve approved facts, unknowns, optional blanks and provenance. Remove exact invalid 0/0/0 calendar placeholders without fabricating dates. New templates generate safe YAML text, validate integer calendar year/month/day (respect custom calendars), choose next whole normal session number and ignore invalid numerical fields. Optional SOD-only empty party field on new PCs, normal journals and quests; no automatic assignment, no other-campaign expansion. Standard editable aliases across modern covered records and Vehicle template. Crystal attunement boolean default is not proof of absence of a requirement. Two empty scaffolds explicitly owner-approved for deletion. [[Technical Vault Audit Register]].
+
+## Stage 9 Pass 3 — visual and map integrity
+
+Resolve artwork by content and context, not basename guesses. Preserve duplicate bytes, historical labels, dimensions, IDs, manual pins and all original assets. An unverified image is deferred, not replaced by unrelated artwork. Only confirmed sample embeds may be removed from a journal without deleting the note. Qualify same-name map/place links. Future generated maps use a selected-image default, explicit self path and explicit complete map configuration before applying; never overwrite legacy geometry with fallbacks. Preserve standardized dashboard separators and verify rendering locally. [[Technical Vault Audit Register]].

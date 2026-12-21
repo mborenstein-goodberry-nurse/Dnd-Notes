@@ -502,8 +502,8 @@ The related quests table is derived from Quest `mysteries` links (excluding Undi
 | `scale_pixels` | Positive number: 48 | Length of calibration scale measured in pixels. |
 | `scale_pixels_range` | Positive number: 50 | Distance represented by calibration scale. |
 | `mapCalc1` | Number: 1.0416666666666667 | Meta Bind calculated units per pixel. Script independently recalculates from source inputs. |
-| `mapUnit` | Text: `miles` | Unit for Leaflet scale. Selector: feet, miles, km, meters. Script fallback for blank is feet. |
-| `mapImage` | Asset path/link; not initialized | Selected background image. Blank preserves existing Leaflet image. |
+| `mapUnit` | Text: `miles` | Unit for Leaflet scale. Selector: pixels, feet, miles, km, meters. Map Setup requires a nonblank explicit unit. |
+| `mapImage` | Asset path/link; new maps initialize `z_Assets/System/Template Map.jpg` | Selected background image. Blank preserves existing Leaflet image. |
 | `mapDisplayHeight` | Positive number: 500 | Map viewport height in px. |
 | `mapMinZoom` | Number: -0.5 | Minimum zoom. |
 | `mapMaxZoom` | Number: 1 | Maximum zoom. |
@@ -515,11 +515,11 @@ The Leaflet code block is separate from YAML. **Apply Map Settings** (`z_Scripts
 
 | Mode | Generated active discovery |
 | --- | --- |
-| `assigned` | `linksTo` the map's basename; incoming links can qualify notes, not only the `map` field. |
+| `assigned` | `linksTo` the map's full vault-relative path; incoming links can qualify notes, not only the `map` field. |
 | `all` | `markerFolder: Worlds/<World>/Places` |
 | `manual` | Both automatic discovery lines commented out. |
 
-The initial template contains a placeholder `linksTo: [[Map]]`; applying settings replaces it with the current map name for assigned mode. Existing manual pins reside in Leaflet's plugin data, not in Place frontmatter. Retain IDs, plugin data and image geometry when maintaining older maps.
+The initial template and Apply Map Settings use the current Map note's explicit vault-relative path for assigned mode. Places created from a Map receive that path as their primary map. Map Setup requires explicit numeric settings, unit and marker mode rather than silently falling back to template geometry on a legacy note. Existing manual pins reside in Leaflet's plugin data, not in Place frontmatter. Retain IDs, plugin data and image geometry when maintaining older maps.
 
 ## Character Reference and viewers
 
