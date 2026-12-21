@@ -3,7 +3,7 @@
 > [!important] Restricted review workspace
 > Technical findings may reference private campaign records. Preserve historical evidence and knowledge boundaries; no player-facing export.
 
-**Checkpoint:** December 21, 2026. Passes 0–3 owner-verified and committed; Pass 4 eight decisions approved; final export reconciled; query patch prepared. Local application, controlled runtime tests, Git checkpoint and Stage 9 closeout pending. Stage count remains 8/10.
+**Checkpoint:** December 21, 2026. Passes 0–4 owner-verified and committed; approved runtime follow-up owner-retested and committed. Stage 9 accepted (9/10); closeout documentation checkpoint precedes Stage 10.
 
 ## Coverage and boundaries
 
@@ -142,3 +142,21 @@ All eight decisions owner-approved December 21. Actual owner upload (Grand_Revie
 ## Pass 4 owner runtime finding — December 21, 2026
 
 Owner confirmed green application, Git commit and all reported local runtime checks except regular journal creation with no matching calendar. Screenshot confirmed raw Templater output and invalid properties, not a fabricated date. Owner approved a narrowly scoped correction to allow normal journals without calendar dates: warn, omit `fc-date`, display `Not set`, retain valid YAML and normal journal generation. Dated journal behavior and all existing records are preserved. Current Handbook guidance synchronized. Earlier strict behavior in Pass 2/4 remains historical and is superseded for future journal generation. Controlled retest and follow-up commit pending; do not close Stage 9 yet. [[Stage 9 - Pass 4 Review]].
+
+## Stage 9 final acceptance — December 21, 2026
+
+Owner approved all substantive proposals, confirmed earlier passes' local spot checks and commits, supplied green Windows preflight/application and confirmed Pass 4 static and runtime checkpoints. Archive Search excluded Reconstruction as intended; Quick Switcher only deprioritizes results. Owner reported all required controls, dashboards, viewers, templates and map workflows passed except the missing calendar issue, which was corrected and retested before acceptance.
+
+| Check | Evidence and disposition |
+| --- | --- |
+| Pass 0 | 12 source files / six TXT-SRT pairs renamed; exact bytes and live S91 sources protected; owner verified staged renames and confirmed Pass 0 checkpoint. |
+| Pass 1 | 80 modifications, two new documents, one empty duplicate Session 0 removed; actual setup journal protected; owner approved and committed. |
+| Pass 2 | 165 modifications, one new review note and two approved unused scaffold deletions; protected live records unchanged; spot checks and commit confirmed. |
+| Pass 3 | 34 modifications, one new note, no deletions; 15 protected records and 214 assets unchanged; spot checks and commit confirmed. |
+| Pass 4 | 2,891-path preflight, 12 modifications, 1 new document and 2,879 untouched files byte-exact; query corrections approved and committed. |
+| Runtime fix | 20 mock generated journals parsed as valid YAML; five dated outputs identical to prior template. Local preflight verified 2,892 baseline files; 16 modifications (one template, 15 documentation files), 2,876 untouched byte-exact; no additions/deletions. Owner confirmed commit. |
+| Actual runtime | Owner-reported required read-only and isolated creation/interaction checks passed after correction. Screenshots of the explicitly isolated test vault demonstrate valid undated Session 1 and properly dated Session 2 after restoring calendar, sequential numbering and correct previous links, no SOD-only party field on test-campaign notes. Dated SOD test passed per owner confirmation. |
+
+The full post-fix exported scope contains 2,892 expected paths (2,403 Markdown notes). No added test notes in the real Migration Git patch. Original sources, protected records and all 214 assets were preserved through the final technical packages; intentional empty original sources are retained. No local plugin settings were overwritten. Scope excludes local .obsidian/.git; no independent access to exact local Git commit IDs, plugin state or unseen files. The optional fractional interlude exercise and transient notification UI were not separately confirmed; no new claim of live verification for those. Historical residual exceptions (including incomplete HEIC decoding and the unrelated BNB schematic) remain explicit, not silently resolved.
+
+**Acceptance:** Stage 9 complete, no unresolved in-scope blocking technical finding. Closeout package only records acceptance in five existing documents and verifies the known post-fix baseline. Owner local closeout commit remains the handoff checkpoint. Stage 10 alone authorizes Production promotion, branch parity verification, tagging/retirement procedures; no promotion, deletion or branch changes performed here. [[Stage 9 - Pass 4 Review]] · [[Master Review Register]] · [[Review Standards and Scope]].

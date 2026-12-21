@@ -8,12 +8,12 @@ tags: []
 ---
 # Grand Campaign Review — Progress Report
 
-**Checkpoint:** December 21, 2026 · Passes 0–3 committed; Stage 9 Pass 4 approved, runtime verification pending  
+**Checkpoint:** December 21, 2026 · Stage 9 accepted; closeout documentation checkpoint; Stage 10 ready after closeout commit  
 **Historical review cutoff:** Session 90 (legacy Session 94), December 11, 2026  
 **Live campaign checkpoint:** Session 91 — *Lich, Please*, December 18, 2026
 
 > [!info] Progress
-> **8 of 10 stages completed (80% by stage count).** Stage 6 passed final Live Review and the owner confirmed local import and Git checkpoint. All 32 quest records reviewed; Stage 7 all six passes complete; 80/80 mysteries substantively reviewed, final static/simulated QA and owner Live Review complete, local import and Git checkpoint owner-confirmed. Stage 8 Passes 1–2 Live Review/import/Git owner-approved; all 37 inherited IDs dispositioned and retrospective registry 44; Pass 3 historic workflow retirement, final Live Review, local import and Git checkpoint owner-approved. Integration underway; historical cutoff remains S90. The 90-session, 27-batch historical reconstruction was completed before this separate Grand Review.
+> **9 of 10 stages completed (90% by stage count).** Stage 6 passed final Live Review and the owner confirmed local import and Git checkpoint. All 32 quest records reviewed; Stage 7 all six passes complete; 80/80 mysteries substantively reviewed, final static/simulated QA and owner Live Review complete, local import and Git checkpoint owner-confirmed. Stage 8 Passes 1–2 Live Review/import/Git owner-approved; all 37 inherited IDs dispositioned and retrospective registry 44; Pass 3 historic workflow retirement, final Live Review, local import and Git checkpoint owner-approved. Live Session Integration through canonical S91 completed; transcript renumbering and Stage 9 Passes 0–4 completed and owner-accepted, including the approved missing-calendar follow-up and committed runtime verification. Historical cutoff remains S90. The 90-session, 27-batch historical reconstruction was completed before this separate Grand Review.
 >
 > Production remains the active live vault. SOD-Migration is the historical review workspace until graduation.
 
@@ -29,15 +29,15 @@ tags: []
 | 6 | Grand Quest Review | Complete |
 | 7 | Grand Mystery Review | Complete |
 | 8 | Supplemental & Deferred Evidence | Complete |
-| 9 | Technical Vault Audit | Passes 0–3 accepted; Pass 4 static verification passed, local runtime pending |
-| 10 | Final Consolidation & Graduation | Upcoming |
+| 9 | Technical Vault Audit | Complete — owner-approved static and runtime verification, fix committed |
+| 10 | Final Consolidation & Graduation | Ready after Stage 9 closeout checkpoint |
 
 Stage 4's final Live Review was approved, including the removal of the empty Duskhaven note. Its absence is confirmed in the Stage 5 baseline snapshot.
 
 ## Estimated remaining effort
 
 > [!info] Workload outlook
-> **80% complete by stage count.** No revised measured workload percentage is available. Stages 3–5 were among the most intensive reviews; their approved findings reduce the research needed for later stages.
+> **90% complete by stage count.** No revised measured workload percentage is available. Stages 3–5 were among the most intensive reviews; their approved findings reduce the research needed for later stages.
 
 | Stage | Relative effort | Passes |
 | --- | --- | --- |
@@ -47,19 +47,19 @@ Stage 4's final Live Review was approved, including the removal of the empty Dus
 | 6 — Quests | Moderate | 4 completed; closeout Live Review approved |
 | 7 — Mysteries | High | 6 completed; final Live Review and Git checkpoint approved |
 | 8 — Supplemental Evidence | Moderate | 3 passes completed; owner Live Review and Git checkpoint confirmed |
-| 9 — Technical Audit | Moderate | 3–5 estimated |
+| 9 — Technical Audit | Moderate | 5 passes (0–4), targeted runtime fix and closeout |
 | 10 — Graduation | Low | 1–2 estimated |
 
-**Stage 8 and Live Session Integration are complete. Canonical transcript housekeeping is prepared; Stage 9 technical validation follows.**
+**Stage 8, Live Session Integration, canonical transcript housekeeping and Stage 9 are accepted. Stage 10 is the remaining graduation stage.**
 
 - **Stage 5:** Completed, 111/111 mechanical records reviewed. Earlier character and worldbuilding findings supported review.
 - **Stage 6:** 32/32 actual Quest records reviewed (31 at intake, one approved addition), excluding the Quest Board dashboard. Final query, link and metadata QA complete; closeout Live Review and local Git checkpoint approved.
 - **Stage 7:** 80 actual Mystery records (33 Unresolved, 30 Partially Answered, 17 Resolved), excluding the reference sheet; All six passes closed; 80/80 substantively reviewed (100%), one approved transition (The Necropolis Experiments); final content, static/simulated QA, owner Live Review and Git checkpoint complete. Stage 8 addresses residual questions rather than a renewed wholesale substantive review.
 - **Stage 8:** Complete; 37 inherited IDs dispositioned, 44 retrospective answers, historical Deferred Evidence retired with original archive retained.
-- **Stage 9:** Technical checks may be extensive, but many can be automated; Mason's effort should primarily involve significant decisions and live Obsidian verification.
+- **Stage 9:** Complete. Canonical source naming, link/metadata/template/asset/map/query audit, local runtime tests, targeted calendar fix and owner-confirmed Git checkpoint.
 - **Stage 10:** Procedural consolidation and graduation rather than a new substantive investigation.
 
-The additional Live Session Integration checkpoint is expected to require moderate effort if Session 91 remains the only post-cutoff live session. Transcript renumbering should be low to moderate effort and largely systematic. Both are excluded from the pass-count estimates above.
+The additional Live Session Integration checkpoint and transcript renumbering are complete through the accepted S91 integration baseline. Any later Production changes must be checked at the Stage 10 intake.
 
 These estimates may change as evidence, conflicts or technical findings emerge. Finishing during the holiday break is an achievable goal, not a deadline or guarantee.
 
@@ -172,10 +172,10 @@ Do not blindly overwrite either branch or assume overlays capture all local edit
 ### Graduation checklist
 
 - [x] Complete Stages 5–8 and settle or explicitly disposition substantive decisions.
-- [ ] Account for every post-cutoff live session up to the integration checkpoint.
-- [ ] Resolve or document overlapping Production/Migration changes.
-- [ ] Complete paired legacy transcript renumbering and reference validation.
-- [ ] Complete Stage 9 static QA and owner-side Obsidian Live Review.
+- [x] Account for every post-cutoff live session up to the integration checkpoint (through S91).
+- [x] Resolve or document overlapping Production/Migration changes at the completed integration checkpoint; recheck both tips in Stage 10.
+- [x] Complete paired legacy transcript renumbering and reference validation.
+- [x] Complete Stage 9 static QA and owner-side Obsidian Live Review.
 - [ ] Complete Stage 10 final acceptance and synchronize Production and SOD-Migration.
 - [ ] Recommended: create a permanent Git tag for the verified Grand Review completion commit.
 - [ ] Verify committed work and branch parity before removing the SOD-Migration worktree and retiring its branch.
@@ -197,7 +197,7 @@ SOD-Migration is a temporary historical reconstruction and review branch; once r
 
 The last session of the year, Session 91, has been completed in Production. The next session is tentatively expected on January 8 or January 15, 2027.
 
-If the remaining review, live integration, technical audit and graduation are completed during the break, Session 92 could be the first session using the fully graduated vault and the permanent live-only workflow. This is a goal, not a fixed deadline; evidence quality and owner approval take precedence over speed.
+If Stage 10 graduation is completed during the break, Session 92 could be the first session using the fully graduated vault and the permanent live-only workflow. This is a goal, not a fixed deadline; evidence quality and owner approval take precedence over speed.
 
 > [!success] Intended end state
 > One authoritative active campaign vault, a completed historical review, no separate migration reconciliation, and ordinary preparation, live capture, post-session updates and QA in Production.
@@ -222,6 +222,8 @@ If the remaining review, live integration, technical audit and graduation are co
 - [[Stage 7 - Pass 6 Review]]
 - [[Stage 7 - Final Approval Checkpoint Manifest]]
 - [[Live Session Integration - Roadmap Addendum]]
+- [[Technical Vault Audit Register]]
+- [[Stage 9 - Pass 4 Review]]
 
 Suggested Obsidian location: `Reconstruction/Sands of Desolation/Grand Campaign Review`. This note is a checkpoint report, not a replacement for the master register or approved integration addendum.
 
@@ -270,3 +272,11 @@ Pass 3 owner-approved Live Review and Git commit confirmed. Actual final Migrati
 ## Stage 9 — controlled runtime follow-up
 
 Pass 4 green verification and commit confirmed. Owner reports all runtime checks passed except missing-calendar regular Session Journal generation, which left raw template text. Approved follow-up: warn, generate a valid journal with in-game date Not set, omit the unavailable calendar event date; update affected Handbook guidance. Retest and follow-up commit pending. Stage count remains 8/10; no Production promotion or branch retirement.
+
+## Stage 9 — final acceptance and Stage 10 handoff
+
+December 21, 2026: Owner confirmed successful Pass 4 runtime-fix preflight/application (2,892 baseline paths checked; 16 modifications byte-verified; 2,876 untouched byte-exact; zero additions/deletions). Disposable-vault screenshots show non-SOD Session 1 correctly generated with Not set, no fc-date or party field, valid overview and Previous Session 0, and Session 2 after calendar restoration with January 1, 1, a populated fc-date, no party field and Previous Session 1. Owner also confirmed the dated SOD regression test passed and the fix was committed. All other required runtime checks passed per owner report. The optional fractional stress test and transient warning UI are not separately evidenced; static mock coverage includes fractional numbering and missing-calendar notice behavior. [[Stage 9 - Pass 4 Review]] contains the acceptance record.
+
+**Stage 9 accepted; nine of ten stages complete.** This closeout is documentation-only. Apply and manually commit the closeout package before starting Stage 10. No change to real journals or lore; S91 remains the latest canonical live session and the next actual session is 92. No additional audit blockers within the approved scope. Intentional historical gaps, unresolved mysteries, other-campaign evidence exceptions, original zero-byte sources and deferred v3 features remain as documented.
+
+Stage 10 must confirm current Production and Migration tips and worktree cleanliness, reconcile any changes since the verified integration baseline, verify promotion and Production runtime acceptance, create the recommended permanent checkpoint/tag if approved, and verify parity before any retirement. Production remains active; SOD-Migration is not yet retired. Do not merge, delete or overwrite either branch in this closeout.

@@ -1,6 +1,6 @@
 # Stage 9 — Pass 4: Final Technical Verification
 
-**December 21, 2026.** All eight owner decisions approved. Static verification passed on the actual final Migration export. Seven targeted query repairs prepared. Local application, runtime test results, manual checkpoint and closeout remain pending.
+**December 21, 2026. Accepted.** All eight owner decisions approved; final static verification, seven targeted query repairs, controlled runtime testing and the approved missing-calendar follow-up are owner-verified and committed. Formal documentation closeout records acceptance (9/10 stages); see final acceptance below.
 
 ## Verified export
 
@@ -43,9 +43,9 @@ Use a new empty destination outside the real vault, Git workspace or OneDrive. C
 5. New Map from SOD dashboard: Stage 9 Test Map, selected template image z_Assets/System/Template Map.jpg, actual self-path in linksTo, pixels option. Using the Map active, invoke QuickAdd New Place (Stage 9 Test Place); verify map property exact path. Return to test map and Apply Map Settings in assigned, manual, all modes; inspect source for one active discovery method or neither, ID and existing manual markers unchanged. Try incomplete legacy map (only in copy): run Apply Map Settings on Astrodan map and confirm failure without changes. Do not edit real maps.
 6. Confirm test notes only exist in disposable copy. Close it, keep or delete separately as desired; return to Migration. Git changes should contain only verification package edits. Report each result or error. Do not claim a check passed if not run.
 
-## Pending closeout
+## Closeout gate (original test plan)
 
-After actual runtime approval and local Git checkpoint, record Stage 9 completion (9/10 stages accepted) in review documentation. Stage 10 remains a separate verified Production promotion and Migration retirement workflow.
+After actual runtime approval and local Git checkpoint, record Stage 9 completion (9/10 stages accepted) in review documentation. The gate is now satisfied; see final acceptance below. Stage 10 remains a separate verified Production promotion and Migration retirement workflow.
 
 See [[Technical Vault Audit Register]], [[Master Review Register]], [[Review Standards and Scope]], [[Stage 9 - Pass 3 Review]].
 
@@ -56,3 +56,24 @@ Owner provided green Pass 4 preflight/application (12 modifications, 1 new note,
 The missing-calendar guard prevented a fabricated date but aborted Templater, leaving a raw New Session template and invalid properties. Owner approved the revised behavior: generate a valid numbered journal, warn and set `gameDate: "Not set"` with no `fc-date` when a valid in-game date cannot be obtained. This supersedes the prior strict missing-calendar test requirement; keep Session 0 and Quest behavior, SOD-only party property, numbering, previous-session link, layout and valid calendar date capture unchanged. Handbook guidance updated. No campaign records, sources, assets, plugin settings or calendar state changed.
 
 Retest the revised template in the isolated runtime copy with the renamed/missing test calendar, then restore the matching test calendar and create the next journal. Verify warning, valid YAML, no unresolved Templater commands, absent `fc-date` / Not set in the first journal, correct captured date in the second, sequential numbering, previous link and absence of non-SOD party property. Test a dated SOD journal in the copy as an adjacent regression check (party empty, numbering and prior link correct for the copy). Retest and follow-up Git commit remain pending; Stage 9 is not formally closed.
+
+## Final owner acceptance — December 21, 2026
+
+| Runtime verification | Result |
+| --- | --- |
+| Campaign Index, SOD dashboard and all required viewers, seven other-campaign legacy query repairs, representative journal/reference/item/map rendering | Pass — owner report of all checks except missing-calendar case, subsequently fixed |
+| Reconstruction exclusion | Pass — owner explicitly confirmed regular Search returns no Reconstruction matches; Quick Switcher deprioritization accepted |
+| SOD session generation, quest creation/aliases, quoted Mystery and Party Member text, Meta Bind | Pass — owner report; dated SOD session retest independently owner-confirmed |
+| Non-SOD missing calendar Quest, Session 0 and Party Member workflow, non-SOD field scope | Pass — owner report; Quest and Party Member explicitly confirmed |
+| Original ordinary Session Journal with missing calendar | Finding — raw template/invalid properties; approved correction implemented and committed |
+| Corrected ordinary journal without calendar | Pass — screenshot of isolated SOD-Runtime-Test Session 1, Not set, no fc-date, numeric sessionNum 1, no party metadata, valid dashboard and previous link to Session 0 |
+| Corrected ordinary journal after matching calendar restored | Pass — screenshot of isolated Session 2, January 1, 1 and populated fc-date, numeric sessionNum 2, no party metadata, previous link to Session 1 |
+| Corrected dated SOD journal | Pass — owner explicitly confirmed, including the required SOD field behavior |
+| Map/Place generation, discovery modes, manual marker/ID preservation and refusal of incomplete legacy settings | Pass — owner report |
+| Isolation and final Git checkpoint | Pass — screenshots distinguish disposable vault; Migration preflight clean and 16 intended modifications only; owner confirmed fix committed |
+
+The optional fractional test and transient popup are not independently confirmed from the screenshots; the original numerical guards and mock notification tests passed. Live findings are owner-reported, supported by provided screenshots where identified. No untested plugin configuration or direct access to local Git is claimed. The screenshots do not establish that every possible plugin edge case or archived asset can render.
+
+Owner's final runtime-fix green output: 2,892 baseline paths checked, 16 modified byte-verified, 2,876 unchanged byte-exact, no additions or deletions; Git screenshot matches 16 intended files. Owner confirmed commit after final SOD regression test. The previous missing-calendar failure-path criterion is explicitly superseded by the accepted fallback. Test notes remain disposable, not part of actual chronology. SOD keeps canonical S91 as latest session.
+
+**Stage 9 closed substantively; documentation-only closeout checkpoint prepared.** Nine of ten stages accepted. Manually commit the five updated closeout documents before Stage 10 intake. See [[Technical Vault Audit Register]] · [[Master Review Register]] · [[Review Standards and Scope]]. No Production promotion or branch retirement until the separate Stage 10 approvals and verification.
