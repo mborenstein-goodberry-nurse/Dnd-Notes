@@ -6,7 +6,7 @@
 
 ## Session 86 — Initial reconstruction (December 14, 2026)
 
-Canonical S86 / legacy S90, September 25, 2026. Material Plane; Level 16 carried forward. Source: original journal and Recording 50 TXT (paired SRT inventoried). Original filename retained pending approval. Grayson is not confirmed in active play; no status change inferred. Session 91 recordings inventoried separately for upcoming S87; no future story imported into journal. No wild magic reference consulted.
+Canonical S86 / legacy S90, September 25, 2026. Material Plane; Level 16 carried forward. Source: original journal and Recording 50 TXT (paired SRT inventoried). Original filename retained pending approval. Grayson is not confirmed in active play; no status change inferred. Legacy Session 91 (canonical S87) recordings inventoried separately for upcoming S87; no future story imported into journal. No wild magic reference consulted.
 
 | Scene | Recording 50 TXT physical lines | Evidence and limits |
 |---|---|---|
@@ -169,7 +169,7 @@ Journal updated; no permanent profile, item, quest, or Deferred Evidence changes
 
 ## Session 87 — Dying for Pie (original 91; approved)
 
-Sources: all three Session 91 TXT recordings from the supplied vault, Part 1 (00-02-59), Part 2 (00-04-08), Part 3 (00-53-34). Part 1 and Part 2 overlap at the bridge; Part 3 acknowledges lost water encounter. Journal initially empty except metadata/dashboard. Preserved original date, gameDate and title. Reused approved Session 86 dashboard nesting; live rendering not tested.
+Sources: all three canonical Session 87 TXT recordings (legacy Session 91) from the supplied vault, Part 1 (00-02-59), Part 2 (00-04-08), Part 3 (00-53-34). Part 1 and Part 2 overlap at the bridge; Part 3 acknowledges lost water encounter. Journal initially empty except metadata/dashboard. Preserved original date, gameDate and title. Reused approved Session 86 dashboard nesting; live rendering not tested.
 
 Evidence anchors (Part 3 TXT line numbers, counted including blank lines): 1–5 gap recap/forge; 19–71 third level, Grayson layout, Anyone insight, deserted stalls; 73–111 pie and note; 111–145 Leshy/arena; 167–185 forge and return; 213–273 beasts/initiative and opening attacks; 281–421 audience, Thunder Step, priest; 429–463 beast killed; 465–557 basilisk, Boofie, arrows and Divine Favor; 567–599 paralysis and three chains; 613–649 petrification and vital-hit rule; 665–709 Veldrin down, Boofie barely alive, Grayson 39 HP, Qhira next session. Session 88 original journal corroborates enemy name spellings (Blitzcore, Deathgazer Goon) and continuation. No unrevealed surge lookup.
 
@@ -255,7 +255,7 @@ tags:
 - Blitzcore and Deathgazer Goon: spellings plausible and corroborated by Session 88 notes; Mason was absent and cannot independently confirm. Keep provisional.
 - Qhira's missing water encounter: approved for supplemental clarification with Ben if subsequent evidence does not explain it. Do not reconstruct from speculation.
 - Veldrin's two arrows were likely Arrows of Undead Slaying, but Mason is not certain. Preserve uncertainty; do not treat exact ammunition type as definitively confirmed.
-- Hisirdoux's player is Vanessa; Mason advises checking references to Vanessa as evidence of attendance, since she is less verbally active. All three Session 91 TXT recordings checked for Vanessa and plausible Hisirdoux spellings; no clear matches. Attendance remains unconfirmed, not marked absent.
+- Hisirdoux's player is Vanessa; Mason advises checking references to Vanessa as evidence of attendance, since she is less verbally active. All three canonical Session 87 TXT recordings (legacy Session 91) checked for Vanessa and plausible Hisirdoux spellings; no clear matches. Attendance remains unconfirmed, not marked absent.
 - Owner approves placement of special callout directly after the requested opening joke. Dashboard nesting unchanged. Live Obsidian rendering remains unverified. No permanent worldbuilding, quest or Deferred Evidence updates made yet.
 
 ### Session 87 layout follow-up
@@ -267,7 +267,7 @@ tags:
 - Owner screenshot showed Locations card rendered without its container. The separate Session 87 Infobox Fix restores the brown todo callout; the remaining dashboard and special messages are unchanged. Session 88 copies the corrected structure, including both nested-grid separators. Rendering in Obsidian not independently verified.
 
 ## Session 88 (original 92) — Review, pending owner approval
-- Source: original Session 92.md and Session 92 (transcribed on 21-Nov-2026 01-45-20).txt (506 blank-line-separated paragraphs, zero-based reference below). Original journal preserved verbatim below. Session title pending; no rename yet.
+- Source: original Session 92.md and Session 88 (transcribed on 21-Nov-2026 01-45-20).txt (506 blank-line-separated paragraphs, zero-based reference below). Original journal preserved verbatim below. Session title pending; no rename yet.
 - Opening recap (3–6): Dalton and Zach absent; their characters remain in battle. Vanessa explicitly addressed at 105, 319 and 496; Hisirdoux active. Objective is to prevent Xerac unleashing the Necropolis army. Shadowfell group handling spires.
 - Pie (8–25): empty bottle, 29 Perception, 18 Medicine, 18 Investigation, 23 History. Suspected contamination, not confirmed; croissant grants one random-target Slow. Qhira's later 19 Perception (295) finds no visible transformation.
 - Chains and Leshy (39–69, 175–208): last three destroyed, 15 HP to Veldrin, 50 damage to Leshy, 28 Insight, 27 Medicine, internal moving threat; exhaustion, withering breath, treant characteristics. Private impression of caged force, speaker unclear; do not assign automatically.
@@ -714,3 +714,7 @@ Checkpoint: normalized S88, November 20, 2026, and private S86.5 (September 27 r
 - Closeout overlay repairs nine stale renamed-journal link occurrences in four tracking/index files (legacy source labels retained in the original crosswalk), standardizes one private journal footer, and records progress in the roadmap and reconstruction status. No template changes, new quests/mysteries or deletions. Broader pre-existing link issues outside this scoped audit remain for campaign-wide review. Live Obsidian rendering, overlay import, Git commit and synchronization remain unverified.
 
 **Closeout:** 88/90 main sessions (97.8%); 88/88 original archive milestone (100%); 26/27 batches (96.3%). Two main sessions and one planned batch remain. S86.5 excluded from main counts. Batch 27 covers S89–90 and the December 3 private source chronologically. Pending Ben/Wiley/Emily responses are nonblocking.
+
+## Canonical transcript location (Grand Review Pass 0)
+
+The historical source labels and evidence ranges in this record refer to the original recordings. Legacy S91 Parts 1–3 now resolve to canonical S87 Parts 1–3; legacy S92 resolves to canonical S88. Both TXT and SRT versions are in `Sources/Session Transcripts/Sessions 87-90`. Original journal filenames, evidence numbering and historical citations remain provenance, not current file paths. Exact filename crosswalk: [[Stage 9 - Pass 0 Transcript Renumbering]].

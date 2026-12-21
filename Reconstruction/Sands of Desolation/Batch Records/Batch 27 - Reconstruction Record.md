@@ -21,7 +21,7 @@ Maintain established standards, including underscore asset naming rather than pe
 
 ## Session 89 — Initial reconstruction (December 14, 2026)
 
-Canonical S89 / legacy S93, December 4, 2026. Material Plane, Level 17. Existing title and in-game date retained from original; title differs from transcript filename (`Crack a Lackin`), retain journal spelling pending owner preference. Sources: original journal and `SOD Session 93 Crack a Lackin (transcribed on 04-Dec-2026 23-47-12).txt` (paired SRT inventoried). Transcript contains extensive unrelated table chatter and ASR errors; distinguish in-world statements and confirmed mechanics. No surge lookup.
+Canonical S89 / legacy S93, December 4, 2026. Material Plane, Level 17. Existing title and in-game date retained from original; title differs from transcript filename (`Crack a Lackin`), retain journal spelling pending owner preference. Sources: original journal and `SOD Session 89 Crack a Lackin (transcribed on 04-Dec-2026 23-47-12).txt` (paired SRT inventoried). Transcript contains extensive unrelated table chatter and ASR errors; distinguish in-world statements and confirmed mechanics. No surge lookup.
 
 | Scene | TXT physical lines | Evidence and limitations |
 |---|---|---|
@@ -189,7 +189,7 @@ We will **long rest** here, then we will continue next session
 
 ## Session 90 — Reconstruction (December 14, 2026)
 
-Canonical S90 / legacy S94, December 11, 2026; Material Plane, level 17. Sources: original journal and `SOD Session 94 Experimental Gloryholes (transcribed on 12-Dec-2026 00-04-19).txt` (paired SRT present). Existing metadata and title retained. Skeletor removed from party card, Grayson and Veldrin restored. No unrevealed surge results consulted. Transcript evidence physical lines (Python splitlines):
+Canonical S90 / legacy S94, December 11, 2026; Material Plane, level 17. Sources: original journal and `SOD Session 90 Experimental Gloryholes (transcribed on 12-Dec-2026 00-04-19).txt` (paired SRT present). Existing metadata and title retained. Skeletor removed from party card, Grayson and Veldrin restored. No unrevealed surge results consulted. Transcript evidence physical lines (Python splitlines):
 
 | Scene | Lines | Evidence / uncertainties |
 |---|---|---|
@@ -502,3 +502,7 @@ Checkpoint: normalized S90 (December 11, 2026). Sources: incoming Batch 27 Initi
 - Closeout overlay modifies only the permanent Batch 27 record, Phase 3 reconstruction status and remaining migration roadmap. No new quests, mysteries, journal edits, source modifications or deletions. Earlier dated progress snapshots preserved; current status and the S89–90 inventory rows updated. Full campaign review and workflow transition explicitly deferred to a separate stage. Final overlay import, local Git commit and synchronization unverified.
 
 **Closeout:** 90/90 main sessions (100%); 88/88 original archive milestone (100%); 27/27 batches (100%). Zero main sessions or planned historical batches remain at the December 11 checkpoint. Historical evidence gaps remain documented, not filled by assumption.
+
+## Canonical transcript location (Grand Review Pass 0)
+
+Legacy S93 and S94 transcript citations refer to canonical S89 and S90, respectively. Both TXT/SRT pairs are in `Sources/Session Transcripts/Sessions 87-90`; the original source title spelling and transcription timestamps are retained. Original journal names and legacy evidence ranges remain historical provenance. Exact previous and current locations: [[Stage 9 - Pass 0 Transcript Renumbering]].

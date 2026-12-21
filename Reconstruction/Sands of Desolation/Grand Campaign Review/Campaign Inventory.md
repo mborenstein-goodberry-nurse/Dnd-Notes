@@ -1148,3 +1148,7 @@ Static unique target matches from campaign/world wikilinks outside fenced code. 
 | `The Wanderer's Guide to the Multiverse/Treasure/Sun Blade.md` | Verify only campaign-relevant use; no global rewrite |
 | `The Wanderer's Guide to the Multiverse/Treasure/Wand of Fireballs.md` | Verify only campaign-relevant use; no global rewrite |
 | `The Wanderer's Guide to the Multiverse/Treasure/Winged Boots.md` | Verify only campaign-relevant use; no global rewrite |
+
+## Later source path crosswalk (Grand Review Pass 0)
+
+The immutable Stage 1 inventory rows E254–E265 above retain the original baseline paths, sizes and CRCs. Their current locations in the integrated audit vault are documented individually in [[Stage 9 - Pass 0 Transcript Renumbering]]. A name/location change does not change the evidence IDs or original baseline inventory.

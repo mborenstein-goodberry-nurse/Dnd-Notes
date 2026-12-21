@@ -319,3 +319,7 @@ S90 cutoff, S49.5 exclusion, post-cutoff Production evidence boundaries, intenti
 ## Live Session Integration standards — December 20, 2026
 
 Stage 8 final Live Review/import/commit accepted; 8/10 stages complete. Preserve historical S90 register cutoff and reveal dates; primary notes receive approved December 15/16 and S91 evidence now, not after graduation. Work from the verified common ancestor and both tips; carry independent changes, preserve intentional deletion, reconcile all 70 overlapping files semantically. Advance discovery dates only on meaningful in-world evidence. Keep local .obsidian and .gitignore untouched. Use staged Migration overlays and owner Live Review. [[Live Session Integration - Pass 2 Review]], [[Live Session Integration - Pass 3A Review]].
+
+## Stage 9 Pass 0 — source naming and provenance
+
+Use canonical session numbers for these twelve historical source paths; retain legacy identifiers in the immutable inventory, archived evidence references and crosswalk rather than globally rewriting historical citations. Keep the prior A/B/C recording batches, original journal archives, live Session 91, sources’ contents and unrelated campaigns unchanged. Owner-side verification required before the formal technical audit. [[Stage 9 - Pass 0 Transcript Renumbering]].

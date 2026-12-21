@@ -8,7 +8,7 @@ tags: []
 ---
 # Grand Campaign Review — Progress Report
 
-**Checkpoint:** December 20, 2026 · Stage 8 closed; Live Session Integration Passes 1–4 complete; actual local trees validated  
+**Checkpoint:** December 21, 2026 · Live Session Integration complete; Stage 9 Pass 0 prepared for owner-side verification  
 **Historical review cutoff:** Session 90 (legacy Session 94), December 11, 2026  
 **Live campaign checkpoint:** Session 91 — *Lich, Please*, December 18, 2026
 
@@ -29,7 +29,7 @@ tags: []
 | 6 | Grand Quest Review | Complete |
 | 7 | Grand Mystery Review | Complete |
 | 8 | Supplemental & Deferred Evidence | Complete |
-| 9 | Technical Vault Audit | Upcoming |
+| 9 | Technical Vault Audit | Pass 0 prepared; local verification pending |
 | 10 | Final Consolidation & Graduation | Upcoming |
 
 Stage 4's final Live Review was approved, including the removal of the empty Duskhaven note. Its absence is confirmed in the Stage 5 baseline snapshot.
@@ -50,7 +50,7 @@ Stage 4's final Live Review was approved, including the removal of the empty Dus
 | 9 — Technical Audit | Moderate | 3–5 estimated |
 | 10 — Graduation | Low | 1–2 estimated |
 
-**Stage 8 is complete. Live Session Integration is underway.**
+**Stage 8 and Live Session Integration are complete. Canonical transcript housekeeping is prepared; Stage 9 technical validation follows.**
 
 - **Stage 5:** Completed, 111/111 mechanical records reviewed. Earlier character and worldbuilding findings supported review.
 - **Stage 6:** 32/32 actual Quest records reviewed (31 at intake, one approved addition), excluding the Quest Board dashboard. Final query, link and metadata QA complete; closeout Live Review and local Git checkpoint approved.
@@ -246,3 +246,7 @@ Three-way intake complete and Pass 2 all ten decisions owner-approved. Approved 
 - Mason approved, imported and committed 3C; local Pass 4 screenshot returned PASS. Production 2,737 visible files, integrated Migration 2,887; all comparison discrepancies zero, both worktrees clean, original ancestry and tracked config intact.
 - All 70 overlaps and 36 independent Production changes integrated; 521 independent Migration changes accounted for. 32 quests / 80 mysteries retained, S91 integrated; historical S90 register unchanged.
 - Complete integration checkpoint [[Live Session Integration - Pass 4 Validation Record]]. Stage count remains **8/10**. Next canonical transcript renumbering, Stage 9 technical audit, Stage 10 merge/promotion and branch retirement. The closeout overlay itself only changes documentation and is not part of the earlier verified 2,887-file tree.
+
+## Stage 9 — Pass 0 checkpoint
+
+Six later historical TXT/SRT recording pairs mapped against the canonical evidence crosswalk. The prepared local procedure relocates them to `Sessions 87-90`, checks old/new paths and source hashes, preserves actual live S91, and updates source-reference documentation. Owner local preflight, application, Live Review and Git checkpoint remain pending. [[Stage 9 - Pass 0 Transcript Renumbering]]. Stage count **8/10**; formal audit Passes 1–4 follow. No branch promotion or retirement yet.
