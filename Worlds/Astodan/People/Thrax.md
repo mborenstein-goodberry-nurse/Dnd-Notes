@@ -4,32 +4,45 @@ subtype: NPC
 date: 04-30-2026
 world: Astodan
 status: Alive
-attitude: Mixed
-alignment: Unaligned
+attitude: Hostile
+alignment: Unknown
 aliases: []
 tags: []
-summary: Dark-scaled dragonborn Founder of the Mechanical Wonders and brother of Drax; cooperated conditionally with the party against the duergar.
+summary: Thrax, Founder of Mechanical Wonders and brother of Drax; retrospectively identified as part of the twin-headed dragon that attacked the summit.
 campaigns:
 - Sands of Desolation
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn that shit]]'
-location: '[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]]'
+location: '[[Worlds/Astodan/Places/Helm|Helm]]'
 home: null
 origin: null
 affiliations:
-- organization: '[[Mechanical Wonders]]'
+- organization: '[[Worlds/Astodan/Organizations/Mechanical Wonders|Mechanical Wonders]]'
   role: Founder
-  status: Active
-  certainty: Confirmed
-- organization: '[[Worlds/Astodan/Organizations/Arcana Unleashed]]'
+  status: Unknown
+  certainty: Founder confirmed S7; current standing after S46 unknown
+- organization: '[[Worlds/Astodan/Organizations/Arcana Unleashed|Arcana Unleashed]]'
   role: Historical member
-  status: Unknown (present day)
-  certainty: Confirmed (retrospective OOC; Wiley)
+  status: Former
+  certainty: Confirmed retrospective roster; disbanded before Equalizer War
 relations:
+- person: '[[Worlds/Astodan/People/Drax|Drax]]'
+  type: Presented as brother; co-constituent of combined draconic form
+  certainty: Earlier presentation and retrospective combined-form identification
+- person: '[[Worlds/Astodan/People/Cerax|Cerax]]'
+  type: Combined form in which Thrax is a constituent
+  certainty: Corroborated retrospective; name provisional
+- person: '[[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]'
+  type: Associate observed departing Helm with combined form
+  certainty: S46; wider arrangement unknown
 - person: '[[Worlds/Astodan/People/Karnet|Karnet]]'
-  type: Reported patron is
-  certainty: Reported (Session 37; nature unknown)
+  type: Reported patron
+  certainty: S37; nature and class not established
+- person: '[[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]'
+  type: Adventurer whose axe and missing son he discussed
+  certainty: S38; claim of knowledge not independently verified
 portrait: '[[z_Assets/Sands of Desolation/Thrax (Arcana Unleashed).png]]'
 ---
+
 # Thrax
 
 > [!fas-infobox|right] ✧ NPC Overview
@@ -66,8 +79,9 @@ portrait: '[[z_Assets/Sands of Desolation/Thrax (Arcana Unleashed).png]]'
 
 ## Description
 
-- **Session 7:** Thrax met the companions at the Mechanical Wonders' forge alongside his brother [[Worlds/Astodan/People/Drax|Drax]]. He tested an enhanced [[The Wanderer's Guide to the Multiverse/Treasure/Sun Blade|Sun Blade]] belonging to the founders; the sword **was not given to the party**. The brothers offered assistance in exchange for recovering stolen guild tools and opposing duergar raiders ([[Campaigns/Sands of Desolation/Session Journal/Cave Divers be Like|Session 7]]).
-- The legacy `Hostile` attitude is not supported by this encounter. Thrax was **Friendly** toward the party, though the guild's assistance remained conditional on helping with the duergar raids.
+Thrax is a founder of the [[Worlds/Astodan/Organizations/Mechanical Wonders|Mechanical Wonders]] alongside his brother [[Worlds/Astodan/People/Drax|Drax]]. He is knowledgeable in magical smithing, enchantment and ancient dwarven runecraft. At the Sirvana workshop he presented as a black dragonborn with purple eyes; a recurring distinguishing feature is his purple right eye.
+
+Initially cooperative with the party, Thrax later became hostile and barred them from the guild. Retrospective player evidence identifies the brothers as the constituents of the two-headed dragon [[Worlds/Astodan/People/Cerax|Cerax]]; the mechanism and precise in-character discovery date remain unresolved.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -300,23 +314,46 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Cave Divers be Like|Cave Divers be Like]] (Session 7):** Meets the companions at the Mechanical Wonders' forge alongside his brother [[Worlds/Astodan/People/Drax|Drax]]. Tests an enhanced [[The Wanderer's Guide to the Multiverse/Treasure/Sun Blade|Sun Blade]] belonging to the founders; the sword **was not given to the party**. The brothers offer assistance in exchange for recovering stolen guild tools and opposing duergar raiders. Thrax is friendly toward the party at this encounter, although their assistance is conditional. This historical attitude does not supersede his later Hostile status.
+
 
 - **[[Amorphous Dreams|Session 11]]:** In a **private** exchange, he told [[Diane]] that the rose-masked woman was called [[Pleasure]] and attempted to help retrieve Diane's blocked childhood memory. Diane recalled a red-and-black two-headed dragon and [[Gavin Aceso]] rescuing her; this does not establish who sealed the memory or identify the dragon.
 - **[[We Meet the Fox|Session 12]]:** Joined Drax in investigating the theft of five rings, of which three were recovered. The other two remained missing; the culprit was not proved on the supplied recordings.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]] (Session 36):** Meets the party outside the library in Sirvana and takes them to the Mechanical Wonders guild hall; purpose of visit not established.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Duality of Mason|Duality of Mason]] (Session 37):** Requests a container from the industrial center, discusses old dwarven runecraft, receives necromancy-associated alloy and declines to explain its use.
+- **[[Campaigns/Sands of Desolation/Session Journal/Duality of Mason|Duality of Mason]] (Session 37):** Requests a container from the industrial center, discusses old dwarven runecraft, receives necromancy-associated alloy and declines to explain its use. Weary detects magic-dampening materials in the workshop.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn that shit]] (Session 38):** Disperses the crowd with a roar recognized by Diane, temporarily takes Thornwick’s axe, bans the company from the guild and claims knowledge of his missing son.
+- **[[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn that shit]] (Session 38):** Disperses the crowd with a roar recognized by Diane, temporarily takes Thornwick’s axe (which later returns by an unclear mechanism), bans the company from the guild, says he sides with the winning side and claims to know where Thornwick’s missing son is and who has him. This is Thrax’s claim, not confirmation of Johnwick’s captor.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Depicted in the historical Arcana Unleashed portrait (retrospective DM identification).
 
+- **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** **OOC player clarification:** [[Worlds/Astodan/People/Drax|Drax]] and Thrax together constitute the twin-headed dragon; exact in-character discovery date is unknown. The purple right eye is a recurring Thrax feature. The dragon is believed to be the one from Diane’s childhood; mechanical age category is unresolved.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Perserverance|Perserverance]] (Session 46):** The twin-headed dragon deliberately kills the summit leaders and departs with Graves. Identity attribution is retrospective, and the brothers’ precise transformation and corruption are unknown.
+
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci recognizes the two-headed dragon, identified in the original journal as Serrax (now provisionally standardized to [[Worlds/Astodan/People/Cerax|Cerax]] per Wiley); she does not know its intentions. No new sighting. Exact spelling and mechanism of the combined form remain unresolved. A12 01:56.
+
 ## Additional Details
+
+The combined form’s earlier attack on Diane’s childhood home is a supported identification theory rather than exact confirmed chronology; its apparent confusion, corruption or pain does not establish its motive. The deliberate Helm summit attack is a separate event. The guild’s collective involvement is not established.
 
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
 
 > [!warning]- ✧ Historical portrait
-> Wiley confirms that Thrax was the original Arcana Unleashed member. The historical artwork shown in the overview was previously misnamed Drax; it has been reassigned to Thrax. It is not a verified current portrait. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]]. The nature of the relationship with Drax is deferred.
+> Wiley confirms that Thrax was the original Arcana Unleashed member. The historical artwork shown in the overview was previously misnamed Drax; it has been reassigned to Thrax. It is not a verified current portrait. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]]. The historical roster and shared-identity evidence are treated separately below.
+
+> [!warning]- Batch 22 player theory (OOC)
+> Zach’s statement that Thrax and Drax were one person at the time depicted received Wiley’s verbal assent; exact period and mechanism remain uncertain. See [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Drax and Thrax Shared Identity Theory|Drax and Thrax Shared Identity Theory]].
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> December 3 Emily corroborates a similar soul split and says she helped develop that story; December 11 Zach states the two were one person and Wiley replies “Yep.” Strong restricted evidence of earlier shared identity, not an exact timeline, original identity, split mechanism or confirmation of identical processes. Compare the separate Intrix/Iferit and trio cases. Thrax is the confirmed historical member of Arcana Unleashed; no additional membership for Drax. The September Soren vision identifies the figure as Drax, which is retained as reported, not definitively corrected. See [[Drax and Thrax Shared Identity Theory]].
+
+> [!warning]- Restricted character knowledge / retrospective evidence
+> Dalton’s uncertain retrospective recollection concerning the City of Brass and possible death is testimony only; no established death, new status or location. Compare the earlier shared-identity evidence, not a confirmed split chronology.
+
+> [!warning]- December 16, 2026 — restricted player clarification (OOC)
+> Emily describes Thrax and [[Worlds/Astodan/People/Drax|Drax]] as having overrun or taken control of the [[Worlds/Astodan/Places/Dwarven Forge|Dwarven Forge]], characterizing it as effectively their kingdom. This is a player-reported territorial development without independent confirmation of its date, scope, political office, military or administrative mechanism, or the brothers’ present locations. Existing location, status, attitude and affiliations remain unchanged; this is not retroactive proof that their earlier Mechanical Wonders role amounted to rule over the kingdom. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].

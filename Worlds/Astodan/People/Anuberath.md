@@ -15,7 +15,7 @@ affiliations: []
 relations: []
 aliases:
 - Enuberath
-summary: Provisional identity from Session 42’s historical notes; possible connection to the Sorcerer Kingdom and Equalizer War.
+summary: Provisional historical figure named in Session 42; relationship to Sorcerer Kingdom and Equalizer War unconfirmed.
 portrait: null
 tags: []
 ---
@@ -289,9 +289,11 @@ if (mysteries.length) {
 
 ## Additional Details
 
+No direct appearance is established through S90. Session 42 provides a tenuous historical lead, not a title, location, current allegiance or status. The theory linking him to Diane’s warning remains unverified.
+
 > [!warning]- ✧ Out-of-Character Knowledge
 > Anuberath is the eldest brother of [[Worlds/Astodan/People/Skeletor|Skeletor]] and [[Worlds/Astodan/People/Asriel|Asriel]]. Earlier player-reported DM hints describe him as dragon-like and name the brothers among major antagonist figures. The later lore contributor describes him as “wise and can be reasoned with”. This does not establish his attitude toward the party.
 >
 > The player previously suspected that Anuberath may have delivered Diane’s territorial warning at the Foo Fighter boundary. This is an unverified theory, not an identification of the sender; see [[Campaigns/Sands of Desolation/Mysteries/Who Warned Diane at the Foo Fighter Border|boundary warning mystery]]. The suggested association with the Sorcerer Kingdom, its possible participation in the Equalizer War, and its connection to the Infinite Mausoleum remain provisional.
 >
-> Sources: [[SOD_Phase3_Batch12_Clarification_Ledger|Batch 12 clarification ledger]]; earlier OOC provenance in the boundary warning mystery.
+> Sources: [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 06|Batch 12 clarification ledger]]; earlier OOC provenance in the boundary warning mystery.

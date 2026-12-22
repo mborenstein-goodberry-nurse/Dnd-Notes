@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 34
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: After leaving the Infinite Mausoleum, Mirage and Jingles are apparently lost. The party divides recovered belongings, and Owlbear conducts a burial and receives guidance from Vigor. After resting, Owlbear draws Comet and finds Sprout in the cart. The party crosses into Sirvana proper and encounters hostile guards.
 tags: []
@@ -32,8 +28,8 @@ gameDate: Unknown (historical date not verified)
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]], [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Mirage|Mirage]], [[Campaigns/Sands of Desolation/The Party/Jingles|Jingles]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], [[Campaigns/Sands of Desolation/The Party/Jingles|Jingles]], [[Campaigns/Sands of Desolation/The Party/Mirage|Mirage]], [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]]
 > > > > - Remaining attendance unverified
 > > >
 > > > > [!todo|brown no-title no-icon]
@@ -97,7 +93,7 @@ The green-armored knight, [[Worlds/Astodan/People/Vigor|Vigor]], appeared. The n
 
 The party took a long rest. [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]] drew from the [[Campaigns/Sands of Desolation/Other/Deck of Many Things|Deck of Many Things]], receiving the **Comet** card. The table used a modified effect; its specifics and outcome remain unrecorded.
 
-Owlbear also found **[[Worlds/Astodan/People/Sprout|Sprout]]**, the carrot golem and warlock familiar of [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]], hidden in the cart. The rediscovery was largely humorous; how long Sprout had been there is unknown.
+Owlbear also found **[[Worlds/Astodan/People/Sprout|Sprout]]**, the carrot golem and warlock familiar of [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]], hidden in the cart. The rediscovery was largely humorous; how long Sprout had been there is unknown.
 
 ### Crossing into Sirvana
 
@@ -116,7 +112,7 @@ Owlbear marked a pillar for his tribe to see. The party continued into Sirvana p
 >
 > **Evidence:** Original journal was a blank template. Zach's IMG_8051.HEIC (June 27) provides the sequence after the losses: loot, burial (natural 20), Vigor/green knight spirit, bear god, follow his heart, long rest, Comet, Sprout, border incident, pillar, arrival/guards, posh/gilded description and session end. The November 27, 2026 22:35-03 interview (03:09–04:11, 04:16–04:26, 20:47–21:17) and Session 33 player review provide the opening incidents. The player recalls Mirage being “Pez Dispensered” and dragged off; belongings recovered. The player recalls Jingles being grabbed by the Fox and the nose being jarred and retained. The interview explicitly distinguishes what the party saw (apparent evaporation, nose and ooze) from the Fox's possible involvement; keep the latter OOC unless direct recognition is confirmed. Neither actual fate is established for this historical checkpoint.
 >
-> **Uncertainties:** Jonks’s attendance remains unconfirmed. Exact loot, bear-god exchange, Comet’s modified effect, precise Wild Magic mechanics, pillar mark and Isabelle’s arrival reaction remain open. Player review confirms Diane attended alongside Weary, the symbolic burial, Sprout’s identity and entry into Sirvana proper. Wiley’s Discord answers confirm stone credit cards, surge-related sinking, guard prejudice and returned stolen items; flagged regions on the map are city-states/vassals of the central named region. The handwritten place spelling varies (approximately Serveca/Servesa); Sirvana is the player’s preferred spelling; the existing filename remains Sirvanna.md. Sirvana proper is confirmed by player review; capital status remains unknown. The arrival line about Isabelle is ambiguous and omitted from the chronicle pending review. No actual level increase, lasting surge, or new named NPC assumed. See [[SOD_Phase3_Batch11_Session34_Initial_Review|initial review]].
+> **Uncertainties:** Jonks’s attendance remains unconfirmed. Exact loot, bear-god exchange, Comet’s modified effect, precise Wild Magic mechanics, pillar mark and Isabelle’s arrival reaction remain open. Player review confirms Diane attended alongside Weary, the symbolic burial, Sprout’s identity and entry into Sirvana proper. Wiley’s Discord answers confirm stone credit cards, surge-related sinking, guard prejudice and returned stolen items; flagged regions on the map are city-states/vassals of the central named region. The handwritten place spelling varies (approximately Serveca/Servesa); Sirvana is the player’s preferred spelling; the existing filename remains Sirvanna.md. Sirvana proper is confirmed by player review; capital status remains unknown. The arrival line about Isabelle is ambiguous and omitted from the chronicle pending review. No actual level increase, lasting surge, or new named NPC assumed. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 11 - Reconstruction Record#Source 02|initial review]].
 
 > [!warning]- ✧ Subsequent geographical clarification
 > Player recollection identifies the party’s exit from the Infinite Mausoleum as somewhere in the eastern outskirts of [[Worlds/Astodan/Places/Resurgence|the Resurgence]]. The precise exit point and its relationship to the recorded route and later border crossing remain unspecified.

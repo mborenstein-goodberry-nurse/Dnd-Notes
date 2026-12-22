@@ -30,7 +30,7 @@ The vault uses properties and links to generate many of its displays. Some forma
 
 | Kind | Examples |
 |---|---|
-| Functional requirement | Correct `type` and `subtype` where queried; matching campaign/world associations; supported status values; numeric session numbers; valid YAML and structured relationship fields; a matching Calendarium calendar for regular session creation. |
+| Functional requirement | Correct `type` and `subtype` where queried; matching campaign/world associations; supported status values; numeric session numbers; valid YAML and structured relationship fields; a valid matching Calendarium calendar when capturing an in-game date. |
 | Recommended convention | Chronological history entries; a neutral journal voice; meaningful links; short overview cards; title-only display for session references; consistent uncertainty wording. |
 | Flexible presentation | Length of a description, number of scenes, headings in a personal reference, use of additional illustrations, whether a minor encounter warrants a separate note. |
 
@@ -52,7 +52,7 @@ A session has several different dates and identifiers:
 | `fc-date` and `gameDate` | Structured calendar date and readable in-game date captured by the regular journal template at creation |
 | Note creation or modification time | When a file was made or edited, not necessarily when the party played or learned something |
 
-Keep these distinct. Never substitute a guessed game date just to fill an empty field. If the starting date is uncertain, make that uncertainty explicit in the journal and review the calendar properties; the ordinary template requires a valid calendar at creation. A historical entry added today may describe a much earlier event.
+Keep these distinct. Never substitute a guessed game date just to fill an empty field. If the starting date is uncertain, make that uncertainty explicit in the journal and review the calendar properties; the ordinary template warns and uses `Not set` without `fc-date` when no valid date is available. A historical entry added today may describe a much earlier event.
 
 The recommended order of Campaign History & Knowledge, quest developments, and Mystery discoveries is oldest established event first, newest last. Pre-campaign background belongs before numbered sessions if its timing is known. Fractional session numbers can be useful when an interlude belongs between two whole sessions, but they affect automatic next-session numbering; review the caveats in Chapter 7. Do not silently renumber historical journals merely to eliminate a gap.
 
@@ -142,6 +142,26 @@ Use aliases to preserve the language of the scene while targeting the establishe
 
 A broken or ambiguous link can be worse than an unlinked name. If the correct target is uncertain, preserve the text and resolve it when there is evidence. Do not create a duplicate rules note simply because the existing spell or creature was filed under a different name.
 
+### Emphasis and table links
+
+Use a verified wikilink for a meaningful gameplay or lore term when a corresponding note exists. Otherwise bold the meaningful term rather than inventing a target. In journals, bold the entire significant mechanical phrase, including any verified link, rather than just its number. Bold monetary amounts as well (costs, rewards, fees and debts). For example:
+
+```markdown
+The scout rolls an **[[Arcana]] check of 24**.
+The ward requires a **DC 18 [[Wisdom]] saving throw**.
+Her **[[Strength]] score decreases by 2**.
+He takes **35 fire damage**.
+The party advances to **Level 15**.
+The material originates from an **Outer Plane**.
+The commission costs **50 GP**, with **25 GP** paid in advance.
+```
+
+These are illustrative values and link names; verify actual targets in the current vault. If no corresponding note exists, use plain text within the bold phrase. Distinguish a roll total from a DC and an ability score from its modifier. Do not invent mechanical numbers, and avoid bolding incidental numbers that do not aid reading.
+
+Inside a Markdown table, escape the alias separator in a wikilink so it is not read as a column delimiter: `[[Worlds/Example World/People/Mira Vale\|Mira Vale]]`. Outside tables use the ordinary unescaped alias separator. Validate consistent table column counts using unescaped pipes, and inspect live rendering when possible. New note names can also make older short links ambiguous; check affected basenames across the vault and qualify the intended targets, rather than renaming unrelated notes automatically.
+
+When a full path is necessary in ordinary prose, add a concise display alias (for example, `[[Worlds/Example World/People/Mira Vale|Mira Vale]]`) rather than exposing the entire path to the reader. Check aliases in relationship entries as well as prose, using the existing schema and escaping rules. Retain explicit paths when they prevent ambiguity.
+
 ### The NEW marker
 
 The Session Journal uses a small inline marker for meaningful first introductions. The established format is:
@@ -167,7 +187,7 @@ The session dashboard, scene overview and Log have different jobs. The following
 | Section | Recommended content |
 |---|---|
 | Summary | Short account of the session's most important events and outcomes. |
-| Party | Participating characters; distinguish attendance from ongoing roster status. |
+| Party | Participating characters; distinguish attendance from ongoing roster status. Apply the [[z_Documentation/07 - Session Journals and Character References#Party card grouping and ordering|Party card grouping and ordering standard]]. |
 | Locations | Meaningful locations visited or encountered; names and links with NEW markers when appropriate. |
 | People & Encounters | Relevant people or encounters; concise names/links and first-introduction markers, not biographies. |
 | Gains | Meaningful acquired items, rewards or lasting changes that are worth carrying forward. |
@@ -222,6 +242,10 @@ For a normal session, review the journal and the records you created or edited. 
 
 ↑ [[#Chapter 13 — Recordkeeping Conventions|Back to top]]
 
+### Final review of changed records
+
+Review updated entity summaries, descriptions and metadata; keep event chronology in the history. Reconcile mystery summaries with their current questions and resolve answered central questions. Audit journal body emphasis (including monetary amounts and mechanical phrases), NEW tags, shortest unambiguous wikilinks, readable aliases where qualification is required, and escaped alias pipes in Markdown tables. Check nested callout separators as well as the rendered overview. Static checks do not establish live plugin rendering.
+
 ## 9. A portable review checklist
 
 Use this short version when reviewing a new journal and its affected world records. It is a recommendation, not a requirement to fill every field.
@@ -231,7 +255,9 @@ Use this short version when reviewing a new journal and its affected world recor
 - [ ] Chronology and current state agree with the established events.
 - [ ] Claims, observations, theories and unknowns remain distinct.
 - [ ] Character and party knowledge boundaries are respected.
-- [ ] Meaningful links resolve; session references show their titles.
+- [ ] Meaningful links resolve; session references show their titles; table aliases are escaped.
+- [ ] Significant mechanical phrases and monetary amounts are bolded without inventing values.
+- [ ] Affected mysteries and quests retain their separate purpose, supported status and current priority.
 - [ ] NEW markers appear at first meaningful introductions only.
 - [ ] Overview cards are concise and agree with the scene overview and Log.
 - [ ] Affected properties, relationship directions and relevant automatic views checked.

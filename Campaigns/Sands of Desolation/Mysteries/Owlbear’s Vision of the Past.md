@@ -8,12 +8,13 @@ summary: What was the significance of Damien, Isabelle and the crash in Owlbear�
 people:
 - '[[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]]'
 - '[[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]]'
-- '[[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]]'
+- '[[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]]'
 organizations: []
 places:
 - '[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]]'
 lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]]'
+aliases: []
 tags: []
 ---
 
@@ -26,6 +27,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
@@ -33,6 +36,9 @@ tags: []
 ## What We Know
 
 - [[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]]: A peyote-triggered Wild Magic surge shows Damien on a balcony with Isabelle below; a crash ends the vision. The party decides to investigate in Sirvana proper.
+
+> [!warning]- Restricted comparative evidence
+> Emily's retrospective clarification associated with [[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|Session 45]] states that Damien vouched for Isabelle out of guilt for killing her and destroying her empire. This is a potentially relevant historical lead, not confirmation that Owlbear witnessed this event or that the crash depicted the killing. The exact scene, date, location, cause of the crash and disclosure to other characters are unestablished. This vision concerns an unidentified past event and has no established endpoint. Retain Unresolved and S35 as the last dateable discovery; do not import private guilt as shared knowledge or consult unrevealed Wild Magic outcomes.
 
 ## Discoveries
 
@@ -172,5 +178,5 @@ if (!hasAssociations) {
 
 ## Related Notes
 
-- [[Worlds/Astodan/People/The Curator|The Curator]] — apparent corruption and network.
-- [[Campaigns/Sands of Desolation/Quest Board/Secure and Free the Core|Secure and Free the Core]] — current objective.
+- [[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Session 35]] — original vision and investigation decision.
+- [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]]; [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]]; [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] — participants or figures depicted; their physical presence at the vision is not established.

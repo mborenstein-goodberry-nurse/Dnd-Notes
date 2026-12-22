@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 29
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "Inside the Infinite Mausoleum, an orb interaction changes the dungeon, and the group battles a Dracohydra. Jingles summons ten berserk warriors, Mirage severs several heads, and a Wild Magic surge produces a hostile Owlbear counterpart. The fight remains unfinished."
 tags: []
@@ -33,8 +29,7 @@ gameDate: Unknown (historical date not verified)
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
 > > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]], [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Mirage|Mirage]], [[Campaigns/Sands of Desolation/The Party/Jingles|Jingles]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], [[Campaigns/Sands of Desolation/The Party/Jingles|Jingles]], [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]], [[Campaigns/Sands of Desolation/The Party/Mirage|Mirage]], [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]]
 > > >
 > > > > [!todo|brown no-title no-icon]
 > > > > ### Locations

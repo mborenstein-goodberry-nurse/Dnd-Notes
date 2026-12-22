@@ -23,7 +23,7 @@ Sanitized campaign-relevant extract, not a verbatim transcript. Source: [[Recons
 
 ## Separate player recollection
 
-See [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]] for the Wastes expedition and the lasting Wish effect.
+See [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 11|Wastes expedition]] for the Wastes expedition and the lasting Wish effect.
 
 ## Pending
 

@@ -3,12 +3,12 @@ type: Place
 date: 12-03-2026
 world: Astodan
 tags: []
-attitude: Unknown
+attitude: Mixed
 campaigns:
 - Sands of Desolation
 locationType: Sub-Kingdom
 status: Active
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]]'
 parentLocation: '[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]'
 map: null
 location: null
@@ -61,11 +61,15 @@ summary: Former constituent of Sirvana, named as a reunification objective.
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
-A successor sub-kingdom of [[Worlds/Astodan/Places/Sirvanna|Sirvanna]], named by the party as a potential target for recognition of Isabel in Session 42. Current leadership, boundaries and attitude remain unverified.
+A successor sub-kingdom of [[Worlds/Astodan/Places/Sirvanna|Sirvanna]], named by the party as a potential target for recognition of Isabel in Session 42. Current leadership and boundaries remain unverified.
+
+The parent association with [[Worlds/Astodan/Places/Sirvanna|Sirvana]] is geographic and historical, not proof of current political subordination. Its assembled delegation ultimately supported Isabelle and signed the treaty alongside the other assembled vassal-state leaders. The agreement survived the Helm attack, but the proposed reunification and Syndicalist Republic have not been confirmed as implemented. See [[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] and [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-10 Batch 21 Supplemental Clarifications|Ben’s December 10 clarification]].
 
 ## Notable Locations
 ```dataviewjs
@@ -671,5 +675,9 @@ if (results.length) {
 
 
 - **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Former constituent of Sirvana, named as a reunification objective.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** Delegation initially skeptical, then supports Isabelle.
+
+*Attitude note (Session 45):* Initially skeptical; its delegation later agrees to support Isabelle. The metadata reflects the recorded diplomatic reception, not the attitude of every inhabitant or the post-attack position of the kingdom.
 
 ## Additional Details

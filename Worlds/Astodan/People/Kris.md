@@ -58,7 +58,7 @@ tags: []
 
 ## Description
 
-A musician and brother of [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona Threeman]]. Kris is likely the missing brother whose disappearance prompted Kona to investigate [[Worlds/Astodan/Organizations/Mechanical Wonders|Mechanical Wonders]], although the connection to the guild has not been established. At the royal ball, he asks Kona to get him out. He later reports being compelled to perform for the king and having nine years taken from him. Wiley confirms that a Banshee’s Wail caused the loss of nine years. The person responsible and exact circumstances remain unknown.
+A musician and brother of [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona Threeman]]. Kris is likely the missing brother whose disappearance prompted Kona to investigate [[Worlds/Astodan/Organizations/Mechanical Wonders|Mechanical Wonders]], although the connection to the guild has not been established. At the royal ball, he asks Kona to get him out. He later reports being compelled to perform for the king and having nine years taken from him. Wiley confirms that a Banshee’s Wail caused the loss of nine years. The person responsible and exact circumstances remain unknown. The rescue of both brothers is established, but the exact identity of Kona’s originally missing brother and any Mechanical Wonders connection remain uncertain; Kris’s subsequent whereabouts are unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs

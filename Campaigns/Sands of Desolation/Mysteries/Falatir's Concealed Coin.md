@@ -13,6 +13,7 @@ places:
 - '[[Dwarven Forge]]'
 firstSeen: '[[Falatir''s Sacrifice|Session 9]]'
 lastSeen: '[[Falatir''s Sacrifice|Session 9]]'
+aliases: []
 tags: []
 ---
 
@@ -25,6 +26,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## The Question
 
@@ -37,6 +40,8 @@ tags: []
 - Falatir's wedding ring was separately identified as a *[[The Wanderer's Guide to the Multiverse/Treasure/Ring of Mind Shielding|Ring of Mind Shielding]]*. **The ring and coin are different reported objects**; the ring does not automatically explain the Zone of Truth report.
 - The Session 9 opening recap may refer back to coin awareness around Session 8, but the timing is not secure; the first confidently recorded public confrontation belongs to Session 9.
 - **No confirmed connection** links this coin with the Fox's token from Session 6 or the hag-related tooth/iron object discussed in Session 7. A later theory may explore a connection, but this historical tracker does not assume one.
+
+- **Comparative evidence — [[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci identifies the Fox as a maker of cursed coins. Five newly encountered coins produce possessiveness and injury when relinquished; see [[Campaigns/Sands of Desolation/Other/The Fox's Cursed Coins|The Fox's Cursed Coins]]. No identification of this mystery’s original object is established, so its original lastSeen and status are retained. See also [[Campaigns/Sands of Desolation/Mysteries/The Fox's Rise to Power|The Fox's Rise to Power]].
 
 ## Discoveries
 

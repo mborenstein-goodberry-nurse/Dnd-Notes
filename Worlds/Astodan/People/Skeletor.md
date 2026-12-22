@@ -5,17 +5,26 @@ date: 12-03-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Unknown
-statusAsOf: null
-attitude: Unknown
-location: null
+status: Undead
+statusAsOf: '[[The Gay Clicker]]'
+attitude: Hostile
+location: '[[Worlds/Astodan/Places/Tree of Life|Tree of Life]]'
 home: null
 origin: null
 affiliations: []
-relations: []
+relations:
+- person: '[[Worlds/Astodan/People/Narci|Narci]]'
+  type: Guardian grievously wounded during the theft of the orb
+  certainty: Confirmed S57
+- person: '[[Worlds/Astodan/People/Xerac|Xerac]]'
+  type: Reported subordinate in former master’s hierarchy
+  certainty: Grayson’s testimony S83
+- person: '[[Worlds/Astodan/People/Nameless Tricorn Skeleton|Nameless Tricorn Skeleton]]'
+  type: Self-professed devotee
+  certainty: Skeleton testimony S80
 aliases: []
-summary: Figure documented in retrospective lore; in-character identity and role not yet established.
-portrait: null
+summary: Four-armed undead skeletal orb thief, identified retrospectively after the Tree of Life encounter.
+portrait: '[[z_Assets/Sands of Desolation/Skeletor - Dalton Artwork.png]]'
 tags: []
 ---
 # Skeletor
@@ -52,7 +61,7 @@ tags: []
 
 ## Description
 
-The surviving reconstructed journals through Session 42 do not establish an encounter with this figure. His role is retained separately as retrospective information.
+A four-armed undead skeletal figure, retrospectively identified by the player as Skeletor. A metallic object is embedded in his ribcage. He grievously wounded [[Narci]] and escaped with the orb through an arcane gate. He is distinct from [[Vinear]]; whether the party recognized him by name at the time is unverified.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -284,11 +293,40 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-No verified in-character encounter or identification through Session 42.
+
+No verified encounter through Session 42; see the subsequent Session 57 encounter below.
+
+- **[[The Gay Clicker]] (Session 57):** A four-armed necrotic skeletal figure grievously wounds Narci, feeds part of her body to the orb, and escapes through an arcane gate with it. A metallic object is embedded in its ribcage. The player identifies the creature as Skeletor retrospectively; recognition by the party is not established.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Castlevania|Castlevania]] (Session 65 — possible association):** During an episode of amnesia Aldren fears an invasion involving Skeletor and the Icar Legion (name uncertain); this is not confirmation of an earlier invasion or of Skeletor’s role.
+- **[[Telephone with Emily (Missed Session)]] (Session 71):** Not seen in this session. Ben fairly confidently recalls that Isabelle discussed the encounter and theft of the orbs with Queen Isabel, who wanted them recovered. No new whereabouts or actions established. *Source: [[2026-12-10 Batch 21 Supplemental Clarifications]].*
+
+- **[[Skull and Bones|Skull and Bones]] (July 9, 2026):** A demilich speaks favorably of Skeletor, claims he has retreated and refers to a prophesied reclamation. Testimony only; no direct sighting or verified new location.
+
+- **[[All's Well That Ends Well]] (Session 80):** A [[Nameless Tricorn Skeleton]] outside the western gate professes devotion to Skeletor and names Xerac as master. This is the skeleton’s testimony, not evidence establishing a formal alliance or hierarchy between the two.
+
+- **[[Daniel's Last Session]] (Session 83):** Grayson identifies Skeletor as his former master’s master, supporting a possible hierarchy with Xerac. Testimony only, no new sighting.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Dying for Pie|Dying for Pie]] (Session 87):** Grayson recalls Skeletor employing ethereal skeletons in the Wastes; no present command or physical presence is established.
+- **[[Campaigns/Sands of Desolation/Session Journal/Experimental Gloryholes|Experimental Gloryholes]] (Session 90):** A likeness of Skeletor is found opposite Xerac’s shrine at the fourth-level entrance. This does not identify the deity announced by Vinear or establish that Skeletor personally designed the facilities.
 
 ## Additional Details
 
+The metallic object embedded in Skeletor’s ribcage is distinct from the spike associated with Bane and Bastion. The latest direct encounter remains S57 at the Tree of Life. Neither later testimony nor a shrine establishes his current whereabouts or that he commands every undead faction.
+
+**Artwork:** Dalton’s depiction of Skeletor shows a four-armed horned skeleton with dark wings, robes, a book and luminous magical effects. These are visual reference details, not proof of specific powers or equipment in play. *Source: [[2026-12-11 Batch 21 Dalton Supplemental Clarifications]].*
+
 > [!warning]- ✧ Out-of-Character Knowledge
-> Skeletor is a younger brother of [[Worlds/Astodan/People/Anuberath|Anuberath]] and brother of [[Worlds/Astodan/People/Asriel|Asriel]]. Earlier player-reported DM hints describe Skeletor as the principal antagonist and name the three brothers among major antagonist figures. The player’s earlier suspicion concerning Diane’s boundary warning specifically concerns Anuberath, not an established action by Skeletor.
+> Skeletor is a younger brother of [[Anuberath]] and brother of [[Asriel]]. Earlier player-reported DM hints describe Skeletor as the principal antagonist and name the three brothers among major antagonist figures. The player’s earlier suspicion concerning Diane’s boundary warning specifically concerns Anuberath, not an established action by Skeletor.
 >
-> The possible association of the brothers with the Sorcerer Kingdom, Equalizer War and Infinite Mausoleum is not established history. Sources: [[Campaigns/Sands of Desolation/Mysteries/Who Warned Diane at the Foo Fighter Border|boundary warning mystery]]; [[SOD_Phase3_Batch12_Clarification_Ledger|Batch 12 clarification ledger]].
+> The possible association of the brothers with the Sorcerer Kingdom, Equalizer War and Infinite Mausoleum is not established history. Sources: [[Who Warned Diane at the Foo Fighter Border|boundary warning mystery]]; [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 06|Batch 12 clarification ledger]].
+
+> [!warning]- Batch 22 player theory (OOC)
+> Mason strongly suspects Skeletor is Karnet following Emily’s attempted explanation and Wiley’s smile. This is not established identity. See [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Karnet Is Skeletor Theory|Karnet Is Skeletor Theory]].
+
+> [!warning]- December 16, 2026 — restricted player clarification (OOC)
+> Emily explains that the purpose of merging the planes is to **reset the world**. She describes Skeletor’s motive as revenge for the destruction of his world in the [[Worlds/Astodan/History/Equalizer War|Equalizer War]]: destroy the existing world and rebuild what he considers a better one on its ruins. This is Emily’s reported lore about his overall objective, not a new encounter, confirmed current location, precise method or exhaustive account of his motivations. The exact historical relationship to Scorpinox, his identity, and the details of the intended replacement world remain undisclosed.
+>
+> Emily separately speculates that Skeletor might be trying to restore people lost in the ancient catastrophe; she explicitly says she does not know. Do not establish a spouse, children, resurrection plan, historical life span, or identify him with Karnet on the basis of the conversation. Nor does this establish that the Fox or every ally shares his goal.
+>
+> See [[Campaigns/Sands of Desolation/Mysteries/The Necrotic Spires|The Necrotic Spires]], [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Missing Army Theory|The Missing Army Theory]], and [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].

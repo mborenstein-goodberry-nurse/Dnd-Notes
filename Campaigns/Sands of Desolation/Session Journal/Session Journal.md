@@ -93,8 +93,9 @@ if (!sessions.length) {
 
     [
         `Session (${sessions.length})`,
-        "Session #",
+        "#",
         "Date",
+        "Party",
         "Summary"
     ].forEach(title => {
         const th = document.createElement("th");
@@ -119,6 +120,7 @@ if (!sessions.length) {
 
         row.insertCell().textContent = text(s.sessionNum) || "-";
         row.insertCell().textContent = text(s.date) || "-";
+        row.insertCell().textContent = text(s.party) || "-";
 
         const summaryCell = row.insertCell();
 

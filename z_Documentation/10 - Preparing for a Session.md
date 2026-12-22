@@ -133,7 +133,7 @@ If no matching calendar exists, follow the missing-calendar recovery in [[z_Docu
 
 From the campaign's main dashboard, look in its Journals section or full Journal Viewer for an existing journal intended for the upcoming game. If one already exists, open it rather than creating another. Otherwise, select **New Session** from the dashboard and allow the template to finish.
 
-Check the generated session number, filename, real-world date, in-game date, and Previous Session link. Normally the new journal uses the highest existing session number plus one. An interlude or historical numbering correction can make the generated number or previous link unexpected; see Chapter 7 before manually correcting either.
+Check the generated session number, filename, real-world date, in-game date, and Previous Session link. Normally the new journal uses the next whole number above the highest valid session number. An interlude or historical numbering correction can affect the intended previous link; see Chapter 7 before manually correcting either.
 
 At this point it is fine for the summary, scene overview, Gains, Conditions and other sections to remain blank. Populate the Party card once actual participation is established. A note that has been prepared for a game is not yet a completed chronicle. If a game is canceled, either retain the blank note for the rescheduled game and correct its date when appropriate, or remove it if it contains no unique information and is no longer needed. Check the numbering and links before deleting or creating another journal. Do not record the cancellation as an in-world session unless that is a deliberate, clearly labeled campaign record.
 
@@ -148,6 +148,10 @@ A useful workspace can be as simple as three tabs:
 Open a map or character sheet separately when useful. Avoid keeping so many tabs that it takes longer to find the right one than it would to open the note again. Pin a frequently used tab if helpful. Chapter 7 describes the supplied hotkeys and how to check your own settings.
 
 ↑ [[#Chapter 10 — Preparing for a Session|Back to top]]
+
+### Keep reconstruction material out of ordinary searches (optional)
+
+If an optional historical reconstruction archive is cluttering campaign lookups, open **Settings → Files & Links → Excluded files**, select **Manage**, and add the `Reconstruction` folder (or the appropriate archival subfolder). This hides excluded files from native Search, Graph and unlinked mentions and deprioritizes them in Quick Switcher and link suggestions; other plugins may behave differently. Check the effects in your own vault. The files remain available by direct navigation and links. Do not exclude live campaign notes merely to reduce results. This is a local preference, not a required plugin or framework setting, and it is not a privacy control. See [[z_Documentation/16 - Historical Reconstruction|Chapter 16]] for lossless archival consolidation.
 
 ## 7. A worked example — returning to Briarford
 

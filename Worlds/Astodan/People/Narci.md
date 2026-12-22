@@ -6,18 +6,33 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Alive
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Travel & Lore for Weary|Travel & Lore for Weary]]'
+statusAsOf: '[[We Go Under Mourn]]'
 attitude: Helpful
-location: '[[Worlds/Astodan/Places/Foo Fighters|Foo Fighters]]'
+location: '[[Gaia''s Cradle]]'
 home: null
 origin: null
 affiliations: []
 relations:
+- person: '[[Bastion]]'
+  type: Ally; grants sight within the Bauble
+  certainty: Confirmed (Session 52)
+- person: '[[Worlds/Astodan/People/Bane|Bane]]'
+  type: Former apparent co-guardian; allegiance uncertain after S57
+  certainty: Confirmed (Session 52)
 - person: '[[Worlds/Astodan/People/Vigor|Vigor]]'
-  type: Servant of
-  certainty: Confirmed
+  type: Divine patron; Creator served as Chosen
+  certainty: Confirmed (S52; servant in S19)
+- person: '[[Worlds/Astodan/People/Warrick|Warrick]]'
+  type: Pupil; proposed successor
+  certainty: Mentorship confirmed; intended succession (Session 57)
+- person: '[[Worlds/Astodan/People/Skeletor|Skeletor]]'
+  type: Adversary who grievously wounded her and stole the orb
+  certainty: Observed S57; name retrospectively identified
+- person: '[[Campaigns/Sands of Desolation/The Party/Caspian|Caspian]]'
+  type: Guide she assigned to the Shadowfell expedition
+  certainty: S63 observed; no continuing employment or formal affiliation
 aliases: []
-summary: Blind monk and shaman who offered guidance in a secluded grove and described herself as a servant of Vigor.
+summary: Blind monk and shaman; Vigor's Chosen, protector of the continent and mentor to Warrick.
 portrait: null
 tags: []
 ---
@@ -55,9 +70,7 @@ tags: []
 
 ## Description
 
-Narci is a **blind female monk and shaman** whom the party met in a secluded, unusually verdant grove near [[Worlds/Astodan/Places/Foo Fighters|Foo Fighter]] territory. She identified herself as a faithful servant of [[Worlds/Astodan/People/Vigor|Vigor]], from whom she said she would seek further guidance. Her clothing, apparent age, and other physical features have not been established.
-
-Her manner in the recorded encounter was **calm, reflective, and advisory**, addressing the adventurers' personal uncertainties rather than offering simple guarantees. She showed that she could help [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] recover memories but said Isabelle's soul remained incomplete. She also urged [[Campaigns/Sands of Desolation/The Party/Amorpha|Amorpha]] to think about her dreams and choices, and challenged [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] to consider what it would mean to become the father his son needed.
+Narci is a **blind monk and shaman**, the Chosen of [[Vigor]]. Calm, reflective and advisory, she guides others through personal uncertainty and can restore memories, though not necessarily a missing soul. Trained by her predecessor, she is bound to the continent and ordinarily acts as protector and guide within the limits of her divine role. [[Bastion]] grants her sight within [[The Bauble]]. Warrick reports that her mentorship helped him change and that she is helping Wonder. She survived grievous injury during the theft of the orb from the [[Tree of Life]] and intends to pass her mantle to [[Warrick]]; the succession is not established as complete. She also directs the Shadowfell expedition against the Fox and communicates with the adventurers through an illusory firefly. The limits of that remote communication are unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -289,11 +302,23 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Travel & Lore for Weary|Travel & Lore for Weary]] (Session 19):** The party found Narci's retreat through magically unusual woodland, after encountering her attendant [[Worlds/Astodan/People/Warrick|Warrick]]. Narci placed a hand on Isabelle's forehead and restored **some of her missing memories**, while emphasizing that she was still not whole. She discussed Amorpha's troubling dreams, choices and stealing, and spoke with Thornwick about change and his son. She explained two routes toward the [[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]: a dangerous exposed approach frequented by fiends and corrupted travelers, and a tunnel that was presently passable but could collapse or injure the travelers. She said she would need to consult Vigor before helping further. The visitors experienced a brief meeting while **many hours passed outside the grove**; the cause of this difference was not confirmed.
+
+- **[[Travel & Lore for Weary]] (Session 19):** The party found Narci's retreat through magically unusual woodland, after encountering her attendant [[Warrick]]. Narci placed a hand on Isabelle's forehead and restored **some of her missing memories**, while emphasizing that she was still not whole. She discussed Amorpha's troubling dreams, choices and stealing, and spoke with Thornwick about change and his son. She explained two routes toward the [[Luciferian Caldera]]: a dangerous exposed approach frequented by fiends and corrupted travelers, and a tunnel that was presently passable but could collapse or injure the travelers. She said she would need to consult Vigor before helping further. The visitors experienced a brief meeting while **many hours passed outside the grove**; the cause of this difference was not confirmed.
+
+- **[[Lore Galore]] (Session 52):** Reunites with the party at the Bauble and escorts them to [[Gaia's Cradle]]. Explains the orb's ancient utility function and postwar recovery as inherited knowledge (A12, 01:26-01:29), identifies herself as a Chosen and explains the limits on intervention (01:31-01:37). She has been trained by her predecessor, is bound to the continent, and expresses concern over the lack of suitable replacements for some Chosen. She shares what she knows of the Fox and the crisis but explicitly lacks several answers. The siege interrupts the meeting.
+
+
+- **[[Lore Galore]] (Session 52):** Identifies [[Worlds/Astodan/People/Bane|Bane]] as a guardian alongside Bastion. A12 01:51–01:52.
+
+- **[[Let us Battle!]] (Session 53):** Uses Tree Stride to transport the party to the northern wall of [[Gaia's Cradle]], then returns to coordinate the east and west gate defenses.
+
+- **[[The Gay Clicker]] (Session 57):** Grievously wounded when the orb is stolen, but stabilized and healed. Explains her conclusion that the guardians were protecting the orb halves from the undead. Writes to Warrick intending to pass her mantle; no succession occurs.
+
+- **[[We Go Under Mourn]] (Session 63):** Has scars and traces of necrosis following her injuries; recovering. Tasks Shadowfell expedition with severing planar connection, provides emergency Beaconer Plant and guide. Original portal closes early; communicates through illusory firefly. Defers question about Arcana Unleashed.
 
 ## Additional Details
 
-**Known service:** Narci explicitly described herself as a servant of Vigor. This statement was available to the party in Session 19; the nature and extent of her divine authority were not explained to them.
+**Known service:** Narci explicitly described herself as a servant of Vigor. This statement was available to the party in Session 19; the nature and extent of her divine authority were not explained to them until Session 52.
 
 **Limits of aid:** She restored *memories*, not Isabelle's missing soul. Further assistance was offered as a possibility, not completed or guaranteed.
 
@@ -301,4 +326,9 @@ if (mysteries.length) {
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
-> **Retrospective revelation — Vigor's Chosen:** Following the Session 21 reconstruction, the player confirmed with other campaign recollections that **Narci is Vigor's Chosen**, the blind female monk described in the pantheon's hierarchy. This is **retrospective player knowledge**, not an identity established to the party in [[Campaigns/Sands of Desolation/Session Journal/Travel & Lore for Weary|Travel & Lore for Weary]]. Keep the full Chosen role out of Session 19's narrative and public-facing historical metadata until in-character confirmation. DM Wiley has not yet independently verified the wider pantheon details.
+> **Retrospective revelation — Vigor's Chosen:** Following the Session 21 reconstruction, the player confirmed with other campaign recollections that **Narci is Vigor's Chosen**, the blind female monk described in the pantheon's hierarchy. This is **retrospective player knowledge**, not an identity established to the party in [[Travel & Lore for Weary]]. Keep the full Chosen role out of Session 19's narrative; Session 52 now supplies in-character corroboration. The original retrospective testimony remains preserved.
+
+> [!warning]- Session 91 — succession context (OOC)
+> Emily explains Vigor’s mentor/mentee succession through a nonlethal duel. Her response to Mason’s inference regarding Narci training Warrick is suggestive, but the existing Session 57 letter already establishes intent to pass her mantle. No evidence a qualifying duel or transfer has occurred.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

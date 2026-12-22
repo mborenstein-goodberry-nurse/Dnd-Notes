@@ -28,11 +28,10 @@ gameDate: Unknown
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Diane]]
-> > > > - [[Weary]]
 > > > > - [[Arthur Morgan|Arthur]]
-> > > > - [[Thornwick]]
+> > > > - [[Diane]], [[Weary]]
 > > > > - [[Falatir]]
+> > > > - [[Thornwick]]
 > > >
 > > > > [!todo|brown no-title no-icon]
 > > > > ### Locations

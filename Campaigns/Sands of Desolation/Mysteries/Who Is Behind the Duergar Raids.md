@@ -18,6 +18,7 @@ places:
 - '[[Grey Mountains]]'
 firstSeen: '[[Cave Divers be Like|Session 7]]'
 lastSeen: '[[Falatir''s Sacrifice|Session 9]]'
+aliases: []
 tags: []
 ---
 
@@ -30,6 +31,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## The Question
 

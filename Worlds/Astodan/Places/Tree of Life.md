@@ -7,14 +7,15 @@ attitude: Friendly
 campaigns:
 - Sands of Desolation
 locationType: Site/Monument
-status: Unknown
-statusAsOf: null
-parentLocation: null
+status: Active
+statusAsOf: '[[The Gay Clicker]]'
+parentLocation: '[[The Bauble]]'
 map: null
 location: null
-mapmarker: null
+mapmarker: Landmark
 aliases: []
 image: null
+summary: "Primal great tree within the Bauble, connected to trees worldwide; site of the orb theft."
 ---
 # Tree of Life
 
@@ -60,10 +61,13 @@ image: null
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
+A great tree near [[Gaia's Cradle]] within [[The Bauble]]. [[Narci]] describes it as a primal connection to the world's crust and trees everywhere, seeding new life and remaining unaffected by ordinary disease or death. It has protective magical properties and was guarded by [[Bastion]] and [[Worlds/Astodan/People/Bane|Bane]]. The orb was intended to be kept here, but was stolen during Bane's attack on Bastion. The tree's full condition and extent of damage remain unknown; visions or speculation about corruption are not confirmation of damage to the tree.
 
 ## Notable Locations
 ```dataviewjs
@@ -668,9 +672,15 @@ if (results.length) {
 ## Campaign History & Knowledge
 
 
+
+- **[[Lore Galore]] (Session 52):** Narci explains the great tree’s nature and proposes storing the orb there.
+
+- **[[Let us Battle!]] (Session 53):** The orb is taken from the war room toward the tree, guarded by two gigantic stone elementals. Arrival and installation are not witnessed.
+
+- **[[The Battle Rages On]] (Session 54):** [[Weary]] experiences an uncertain Wild Magic vision of a necrotic rift in the tree. See [[Weary's Vision of the Tree of Life]]. The vision does not establish physical damage.
+
+- **[[The Gay Clicker]] (Session 57):** Bane attacks Bastion; the skeletal thief grievously wounds Narci and escapes with the orb. Dead elves/dryads and shattered elementals observed. Orb custody lost; full damage unknown.
+
 ## Additional Details
 
-
-> [!warning]- ✧ Out-of-Character Knowledge
-> Keep player-only information separate from what the party knows.
-> Link the original OOC source note here when applicable.
+Source: A12 01:51–01:53, original journal. The opening player recap in A13 (01:06–01:11) explicitly refers to the Great Tree as the Tree of Life, corroborating the existing note title; a separate formal naming confirmation is unnecessary. The DM scene reorientation (04:00–04:50) confirms the elemental was taking the orb toward the tree, not that it arrived. Parent is the Bauble rather than the city because the tree is nearby and its position within the city walls is not established.

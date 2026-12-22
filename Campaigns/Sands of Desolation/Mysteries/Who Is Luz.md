@@ -3,8 +3,8 @@ type: Mystery
 date: 11-19-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Partially Answered
-summary: "The luminous woman called Luz was Wonder; why was Wonder split from her body, imprisoned in the Caldera obelisk, and later reunited?"
+status: Resolved
+summary: Who was the luminous woman called Luz? Wonder’s manifested soul.
 people:
   - "[[Worlds/Astodan/People/Wonder|Wonder]]"
   - "[[Campaigns/Sands of Desolation/The Party/Diane|Diane]]"
@@ -14,6 +14,7 @@ places:
   - "[[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]"
 firstSeen: "[[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]]"
 lastSeen: "[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]]"
+aliases: []
 tags: []
 ---
 # [[Campaigns/Sands of Desolation/Mysteries/Who Is Luz|Who Is Luz]]
@@ -25,6 +26,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
@@ -36,7 +39,7 @@ tags: []
 - The name **Luz** is only a name offered by Jonks. A reported resemblance to [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]]'s voice is **not identity evidence**.
 - The source, original body and full purpose of the obelisk remain unknown.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27):** The luminous woman from the obelisk merges with the body released from the Sovereign's yellow sphere and identifies herself as [[Worlds/Astodan/People/Wonder|Wonder]]. **Identity answered: Luz was Wonder.** The original separation, binding, patron's role and recovery mechanics are still open, so the mystery is **Partially Answered**, not Resolved.
+- **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27):** The luminous woman from the obelisk merges with the body released from the Sovereign's yellow sphere and identifies herself as [[Worlds/Astodan/People/Wonder|Wonder]]. **Identity answered: Luz was Wonder.** The identity question is **Resolved**. Questions about the original separation, binding, patron’s role and recovery mechanics remain open in [[Campaigns/Sands of Desolation/Mysteries/What Did the Caldera Obelisk Do|What Did the Caldera Obelisk Do]].
 
 ## Discoveries
 

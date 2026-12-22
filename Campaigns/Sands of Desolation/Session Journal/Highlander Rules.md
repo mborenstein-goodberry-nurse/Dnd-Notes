@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 40
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "The party attends the ball, sees a curious portrait, and Kona rescues Kris and Kaleb, and Thornwick is captured during the ensuing conflict."
 tags: []
@@ -27,13 +23,13 @@ gameDate: Unknown (historical date not verified)
 >
 > *`=this.summary`*
 >
-> > [!note|session-cards no-icon]+ Session details — Party · Locations · People · Gains & Conditions
+> > [!note|session-cards no-icon]+ Session details — Party · Locations · People · Gains · Conditions
 > >
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona Threeman]], [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]], [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]], [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]], [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] (shared body with [[Campaigns/Sands of Desolation/Other/Soren|Soren]])
+> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]], [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]], [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona Threeman]], [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
+> > > > - [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] (shared body with [[Campaigns/Sands of Desolation/Other/Soren|Soren]])
 > > > > - Remaining attendance unverified
 > > >
 > > > > [!todo|brown no-title no-icon]
@@ -53,9 +49,13 @@ gameDate: Unknown (historical date not verified)
 > > > > - [[Worlds/Astodan/People/Godric Griffith|Godric Griffith]] <span class="new-tag">new</span> (portrait)
 > > >
 > > > > [!todo|purple no-title no-icon]
-> > > > ### Gains & Conditions
-> > > > - [[Worlds/Astodan/People/Kris|Kris]] and [[Worlds/Astodan/People/Kaleb|Kaleb]] rescued; Kris’s condition unresolved
-> > > > - Thornwick captured by the Greymonts
+> > > > ### Gains
+> > > > - [[Worlds/Astodan/People/Kris|Kris]] and [[Worlds/Astodan/People/Kaleb|Kaleb]] rescued
+> >
+> > > [!todo|red no-title no-icon]
+> > > ### Conditions
+> > > - Kris’s condition unresolved
+> > > - Thornwick captured by the Greymonts
 >
 > > [!tip|session-scenes]- Detailed scene overview (expand)
 > > **The royal ball**
@@ -96,7 +96,7 @@ Amid the commotion, which the handwritten notes also associate with [[Campaigns/
 
 ### Combat and capture
 
-The dispute escalates into combat. [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] casts [[The Wanderer's Guide to the Multiverse/Spells/Reverse Gravity|Reverse Gravity]]; [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] apparently attacks the Greymonts and goes down. [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] and [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] escape, using [[The Wanderer's Guide to the Multiverse/Spells/Dimension Door|Dimension Door]] to remove [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] and his shared-body companions [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] and [[Campaigns/Sands of Desolation/Other/Soren|Soren]] unwillingly after a failed save. Thornwick is left behind and captured by the Greymonts.
+The dispute escalates into combat. [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] casts [[The Wanderer's Guide to the Multiverse/Spells/Reverse Gravity|Reverse Gravity]]; [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] apparently attacks the Greymonts and goes down. [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] and [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] escape, using [[The Wanderer's Guide to the Multiverse/Spells/Dimension Door|Dimension Door]] to remove [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] and his shared-body companions [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] and [[Campaigns/Sands of Desolation/Other/Soren|Soren]] unwillingly after a failed save. Thornwick is left behind and captured by the Greymonts.
 
 ## ✧ Questions & Mysteries
 
@@ -112,4 +112,4 @@ The dispute escalates into combat. [[Campaigns/Sands of Desolation/The Party/Jon
 > **Evidence boundaries:** December 4 group discussion and December 5 Wiley answers correct the handwritten Charles I identification to Godric; Thrax was the original Arcana Unleashed member. The full later roster and soul-split mechanism are not assumed to have been known here. Both brothers were captive; Kaleb’s rescue and combat details come from retrospective player recollection. Wiley confirms capture at the ball. The next-session rescue is recalled but its precise date remains uncertain. Nocturne attendance remains unverified. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications|December 4–5 supplemental clarifications]].
 >
 
-> **Review:** [[SOD_Phase3_Batch12_Session40_Initial_Review|Session 40 initial review]].
+> **Review:** [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 03|Session 40 initial review]].

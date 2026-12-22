@@ -14,7 +14,7 @@ Ritual: false
 Concentration: true
 aliases:
 ---
-### [[Bane]]
+### [[The Wanderer's Guide to the Multiverse/Spells/Bane|Bane]]
 
 Source: Player's Handbook
 

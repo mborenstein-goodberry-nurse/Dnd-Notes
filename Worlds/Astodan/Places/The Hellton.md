@@ -61,6 +61,8 @@ summary: Western outer-city settlement of Sirvana, situated on a hill with mines
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
@@ -669,7 +671,7 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]]:** Owlbear works in the mines to pay for the night. Ozzy drinks rat poison with the tavern owner and appears unaffected.
+- **[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]] (Session 35):** Owlbear works in the mines to pay for the night. Ozzy drinks rat poison with the tavern owner and appears unaffected.
 
 ## Additional Details
 

@@ -4,8 +4,8 @@ date: 04-23-2026
 world: Astodan
 tags: []
 attitude: Unhelpful
-summary: A large city next to the [[Hallowed Bastion]]
-status: Active
+summary: Large market city near Hallowed Bastion in the Gilded Lands; present condition unverified.
+status: Unknown
 campaigns:
   - Sands of Desolation
 locationType: Large City
@@ -61,10 +61,13 @@ image:
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
+A large, wealthy urban market in the [[Gilded Lands]] near the [[Hallowed Bastion]]. In Session 2 the party found an openly slaveholding and human-supremacist society, with trade in supplies such as tea and coffee. The adventurers met [[Duke Ingrail]] here before accepting his invitation to [[Ingrail's Estate]]. The city was functioning during that visit; later reports of undead and devastation throughout the Gilded Lands do not establish the city’s present condition.
 
 ## Notable Locations
 ```dataviewjs
@@ -668,10 +671,10 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
-- **Session 2:** The party visited this vast market to obtain tea, coffee, and other supplies. They met [[Duke Ingrail]], who offered hospitality at his nearby estate and ultimately captured them.
-- **Session 3:** The party remained in the area as captives under Ingrail's authority, with forced labor and an elite gathering at the estate.
+- **[[On Death's Door|Session 2]]:** The party visited this vast market to obtain tea, coffee, and other supplies. They met [[Duke Ingrail]], who offered hospitality at his nearby estate and ultimately captured them.
+- **[[Happy Hunger Games!|Session 3]]:** The party remained in the area as captives under Ingrail's authority, with forced labor and an elite gathering at the estate.
 
-
+- **[[Old Friends, New Allies]] (Session 79):** Queen Isabel reports the Gilded Lands overwhelmed by undead emerging from the Necropolis; the Grand Exchange itself is not revisited or specifically surveyed.
 
 ## Additional Details
 

@@ -6,13 +6,16 @@ world: Astodan
 campaigns:
 - Sands of Desolation
 status: Alive
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]]'
 attitude: Helpful
-location: '[[Worlds/Astodan/Places/Loins Tavern|Loins Tavern]]'
+location: '[[Worlds/Astodan/Places/Helm|Helm]]'
 home: null
 origin: null
 affiliations: []
-relations: []
+relations:
+- person: '[[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]]'
+  type: Former queen he served
+  certainty: DM confirmed former royal guard
 aliases:
 - Gyles
 - Gyles McCreedy
@@ -54,7 +57,9 @@ tags: []
 
 ## Description
 
-A firbolg bartender at [[Worlds/Astodan/Places/Loins Tavern|Loins Tavern]] in [[Worlds/Astodan/Places/Goldsmare|Goldsmare]], recalled as having a cow-like appearance. He recognizes [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] as Queen Isabel and kneels before her. Wiley confirms Giles formerly served as Isabel’s royal guard; his exact rank and duties remain unverified. His recognition helps the party discover that Isabelle can seek the reunification of the former Kingdom of Sirvanna.
+A firbolg bartender at [[Worlds/Astodan/Places/Loins Tavern|Loins Tavern]] in [[Worlds/Astodan/Places/Goldsmare|Goldsmare]], recalled as having a cow-like appearance. He recognizes [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] as Queen Isabel and kneels before her. Wiley confirms Giles formerly served as Isabelle’s royal guard in her earlier reign (not established as guard to the present Queen Isabel); his exact rank and duties remain unverified. His recognition helps the party discover that Isabelle can seek the reunification of the former Kingdom of Sirvanna.
+
+His support is grounded in personal loyalty to Isabelle’s former reign. Goldsmare’s public support and the signed Helm agreement matter to her reunification effort; Giles’s custody of the agreement does not establish a new government office, royal recognition by absent states, delivery of the treaty or its implementation. The intended Syndicalist Republic is not a confirmed current government.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -288,7 +293,15 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** At Loins Tavern, Giles, her former royal guard, recognizes Isabelle and kneels. During this encounter, the party learns that her former royal title can be used to seek recognition from the successor kingdoms. The party takes up [[Campaigns/Sands of Desolation/Quest Board/Reunite the Kingdom of Sirvana|Reunite the Kingdom of Sirvana]]. The original account also notes that the central kingdom became richer after Isabelle’s death; the exact speaker is not established.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Helps plan Isabelle’s outreach; surprised by Sylas’s Oni form.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood|Touching Kona's Wood]] (Session 44):** Paired sending stones establish a means of contact with the party; the party holder is uncertain, possibly Isabelle. Plans to travel to the Arbiters of Reason do not establish his arrival.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Zach Dies Again|Zach Dies Again]] (Session 47):** Secures the signed Helm contract for the reunification effort; implementation remains unresolved.
+
 ## Additional Details
 
 > [!warning]- ✧ Reconstruction Notes
-> The spelling Giles McCreedy comes from the Session 42 handwritten account; the next original journal uses Gyles McCreedy. The alias Gyles is retained as a likely spelling variant. A later reference to Dallas McCreedy is not assumed to identify the same person. See [[Deferred Evidence Ledger|the deferred evidence ledger]].
+> The spelling Giles McCreedy comes from the Session 42 handwritten account; the next original journal uses Gyles McCreedy. The alias Gyles is retained as a likely spelling variant. Wiley corrects the historical name Dallas to Giles and confirms he took the contract. Earlier player recollections of separate people and a possible sibling relationship are superseded; Dallas is a source-name error, not an established alias. Helm is the contextual last known location of the handoff. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-07 Batch 14 Supplemental Clarifications|December 7 supplemental clarifications]].
+
+Ben confirms retrospectively that all signatories including Isabelle signed and the Helm contract remained safe. This complements Wiley’s correction identifying Giles as its custodian; implementation remains unknown. *Source: [[2026-12-10 Batch 21 Supplemental Clarifications]].*

@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 19
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "The party secures passage from the Foo Fighter grand chieftain, buys unusual magical goods, and travels to a secluded shaman. Weary reunites with Warrick, who speaks about the spires, their missing family, and the cursed sword, while the others receive guidance for reaching the Luciferian Caldera."
 tags: []
@@ -32,14 +28,10 @@ gameDate: Unknown (historical date not verified)
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Amorpha|Amorpha]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Amorpha|Amorpha]], [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]], [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
 > > >
 > > > > [!todo|brown no-title no-icon]
 > > > > ### Locations
@@ -51,7 +43,7 @@ gameDate: Unknown (historical date not verified)
 > > > > [!todo|green no-title no-icon]
 > > > > ### People & Encounters
 > > > > - [[Worlds/Astodan/People/Grimgor|Grimgor]]
-> > > > - [[Worlds/Astodan/People/Zoff|Zoff]]
+> > > > - [[Worlds/Astodan/People/Zorth|Zorth]]
 > > > > - [[Worlds/Astodan/People/Warrick|Warrick]]
 > > > > - [[Worlds/Astodan/People/Narci|Narci]]
 > > >
@@ -71,7 +63,7 @@ gameDate: Unknown (historical date not verified)
 > > - Grimgor acknowledges the party's previous fight with guards without reopening hostilities. He mentions smiths and a distant northern **mausoleum** containing dangerous or useful objects; the party chooses to remain in town briefly rather than detour north.
 > > ---
 > > **Shopping, a suspicious deck, and the western inn**
-> > - At a goblin-run shop, the legless merchant **Zoff** sells [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] a purported **[[The Wanderer's Guide to the Multiverse/Treasure/Deck of Many Things|Deck of Many Things]]** and a magical hand axe for **75 gold pieces** together. Grayson asks about a small metal ball or ammunition-like piece, but Zoff cannot identify or reproduce it.
+> > - At a goblin-run shop, the legless merchant **Zorth** sells [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] a purported **[[The Wanderer's Guide to the Multiverse/Treasure/Deck of Many Things|Deck of Many Things]]** and a magical hand axe for **75 gold pieces** together. Grayson asks about a small metal ball or ammunition-like piece, but Zorth cannot identify or reproduce it.
 > > - Other party members try to investigate the Caldera and tend to their caravan. They eventually travel west and find an inn. Weary takes part in a strong-drink challenge with an orc after a party member, disguised as an orc, uses **[[The Wanderer's Guide to the Multiverse/Spells/Friends|Friends]]** to provoke the contest. Its outcome is not preserved in the available audio.
 > > ---
 > > **An unexpected guardian**
@@ -101,11 +93,11 @@ The company introduced itself under the traveling name **Aceso Aide** and explai
 
 Grimgor knew that some of his guards had been killed in the group's earlier fighting. Rather than retaliating, he acknowledged their demonstrated strength and advised that they not wield it carelessly. He offered an escort toward the western gate and a chance to recover. He mentioned local smiths and a northern mausoleum where unusual equipment had been found, although remaining there too long could lead to getting lost. The travelers agreed to spend some time resupplying in town rather than immediately heading west.
 
-### Zoff's curious merchandise
+### Zorth's curious merchandise
 
-The party split its attention between local inquiries, cleaning and tending the caravan, and shopping. **[[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]]** visited a shop run by [[Worlds/Astodan/People/Zoff|Zoff]], an elderly-seeming goblin with no legs who moved using his arms and a wheeled stool. When Grayson asked about magical goods, Zoff showed him what he called a **[[The Wanderer's Guide to the Multiverse/Treasure/Deck of Many Things|Deck of Many Things]]**. The authenticity of the deck was not verified, and the possibility of using it alarmed the others.
+The party split its attention between local inquiries, cleaning and tending the caravan, and shopping. **[[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]]** visited a shop run by [[Worlds/Astodan/People/Zorth|Zorth]], an elderly-seeming goblin with no legs who moved using his arms and a wheeled stool. When Grayson asked about magical goods, Zorth showed him what he called a **[[The Wanderer's Guide to the Multiverse/Treasure/Deck of Many Things|Deck of Many Things]]**. The authenticity of the deck was not verified, and the possibility of using it alarmed the others.
 
-Grayson bargained with Zoff and ultimately paid **75 gp for both the deck and a magical hand axe**. Zoff said the axe came from the northern mausoleum. Neither item's magical properties were demonstrated before the sale. Grayson also produced a small metal ball, asking whether Zoff could make more of it. The merchant could not identify it with certainty and directed him again toward the mausoleum. With the purchase complete, the party regrouped.
+Grayson bargained with Zorth and ultimately paid **75 gp for both the deck and a magical hand axe**. Zorth said the axe came from the northern mausoleum. Neither item's magical properties were demonstrated before the sale. Grayson also produced a small metal ball, asking whether Zorth could make more of it. The merchant could not identify it with certainty and directed him again toward the mausoleum. With the purchase complete, the party regrouped.
 
 ### A night of strong drink
 

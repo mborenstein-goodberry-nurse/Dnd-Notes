@@ -9,7 +9,7 @@ summary: City within the Dwarven Forge, home to the Mechanical Wonders guild; it
 campaigns:
 - Sands of Desolation
 locationType: City
-statusAsOf: "[[Cave Divers be Like]]"
+statusAsOf: '[[We Meet the Fox]]'
 parentLocation: "[[Dwarven Forge]]"
 map: null
 location: null
@@ -61,11 +61,13 @@ image: null
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
-**Session 7:** The companions traveled to the Mechanical Wonders' guild compound in Anvil's Flame, seeing defended gates, prominent forges, workshops, and elaborate items on display ([[Campaigns/Sands of Desolation/Session Journal/Cave Divers be Like|Session 7]]). A roadside dwarf, **Gornwick**, had directed them there and supplied the address **3105 Acerwood Drive**. A bronze dragonborn contact named **Adrian** was identified at the guild. The written and recorded sources do **not** establish Anvil's Flame as the political capital, so no `Capital` map marker is assigned.
+An industrial city in the [[Dwarven Forge]] with prominent forges, workshops, a large library, and the defended compound of the [[Mechanical Wonders]]. The guild displays elaborate crafted items; Gornwick directed the party to its compound at **3105 Acerwood Drive**. A bronze dragonborn contact named Adrian was identified there. The city's designation as a political capital is unconfirmed.
 
 ## Notable Locations
 ```dataviewjs
@@ -670,6 +672,10 @@ if (results.length) {
 ## Campaign History & Knowledge
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Cave Divers be Like|Session 7]]:** The party arrived at the city after a roadside dwarf named Gornwick directed them to the [[Worlds/Astodan/Organizations/Mechanical Wonders|Mechanical Wonders]] at **3105 Acerwood Drive**. They passed its guarded compound, met the dragonborn founders [[Worlds/Astodan/People/Drax|Drax]] and [[Worlds/Astodan/People/Thrax|Thrax]], and learned about the duergar raids. The founders examined [[Campaigns/Sands of Desolation/Mysteries/The Hemisphere of Gideon|Gideon's hemisphere]] and agreed to help under conditions tied to recovering stolen guild equipment. This establishes the visit to Anvil's Flame; it does **not** establish a second visit or return of equipment in Sessions 8–9.
+
+- **[[Amorphous Dreams]] (Session 11):** [[Thornwick]] transports the party back to Anvil’s Flame after the mining expedition. The recovered equipment is reported freed, [[Drax]] and [[Thrax]] pay the reward, and enchant Thornwick’s axe to hover and respond to him. [[Isabelle]] and [[Diane]] visit the city’s library.
+
+- **[[We Meet the Fox]] (Session 12):** The party prepares to depart and is advised to travel toward [[New Phyrexia]] as a route onward to the [[Luciferian Caldera]]. The city was functioning at the time of departure.
 
 ## Additional Details
 

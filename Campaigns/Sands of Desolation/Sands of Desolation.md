@@ -74,6 +74,13 @@ action QuickAdd: Macro - New Note
 --- end-multi-column
 
 
+## Dual-party campaign
+
+The formal split occurs in [[The Gay Clicker|Session 57]]. Both groups begin at **level 16**. The Material Plane party catches up to the Shadowfell party at **level 17** in [[Mother's Wrath]] (Session 88). See [[The Party|active party rosters]] and [[Campaigns/Sands of Desolation/Quest Board/Quest Board|quest assignments]]. See [[SOD Multi-Party Tracking]] for the campaign-local standard.
+
+### Character Reference
+[[Diane - Character Reference|☀️ Diane]] · [[Weary - Character Reference|✨ Weary]] · [[Waffles - Character Reference|🐍 Waffles]]
+
 ## [[Campaigns/Sands of Desolation/Quest Board/Quest Board|Quest Board]]
 ### Main Quest 
 ```dataviewjs
@@ -107,11 +114,12 @@ if (quests.length) {
     const mainQuest = quests[0];
 
     dv.table(
-        ["Main Quest", "Quest #", "Priority", "Summary", "Status"],
+        ["Main Quest", "Quest #", "Priority", "Party", "Summary", "Status"],
         [[
             mainQuest.file.link,
             mainQuest.questNum ?? "-",
             priorityLabels[mainQuest.priority] ?? "Unknown",
+            mainQuest.party ?? "-",
             mainQuest.summary ?? "-",
             mainQuest.status ?? "Unknown"
         ]]
@@ -152,11 +160,12 @@ const otherQuests = quests.slice(1);
 
 if (otherQuests.length) {
     dv.table(
-        ["Quest", "Quest #", "Priority", "Summary"],
+        ["Quest", "Quest #", "Priority", "Party", "Summary"],
         otherQuests.map(q => [
             q.file.link,
             q.questNum ?? "-",
             priorityLabels[q.priority] ?? "Unknown",
+            q.party ?? "-",
             q.summary ?? "-"
         ])
     );
@@ -388,11 +397,12 @@ function renderTable(headers, rows, blankColumns = []) {
 
 if (sessions.length) {
     renderTable(
-        ["Session", "Session #", "Date", "Summary"],
+        ["Session", "Session #", "Date", "Party", "Summary"],
         sessions.map(s => [
             s.file.link,
             s.sessionNum ?? "-",
             s.displayDate ?? s.date ?? "-",
+            s.party ?? "-",
             s.summary ?? "-"
         ])
     );
@@ -402,12 +412,26 @@ if (sessions.length) {
 ```
 
 
+## Campaign house rules
+
+### Campaign-wide rulings
+
+- [[Campaigns/Sands of Desolation/Other/Blessed Healer - Active Spell Healing|Blessed Healer - Active Spell Healing]] — active spell healing versus previously created Goodberries.
+- [[Campaigns/Sands of Desolation/Other/Expanded Wizard Spell Acquisition|Expanded Wizard Spell Acquisition]] — Wizards can copy and cast off-list spells from scrolls.
+- [[Campaigns/Sands of Desolation/Other/Guidance - Two Uses|Guidance - Two Uses]] — another creature, caster rolls, two uses per casting.
+- [[Campaigns/Sands of Desolation/Other/Haste - Additional Cantrip Action|Haste - Additional Cantrip Action]] — additional action may cast a cantrip.
+- [[Campaigns/Sands of Desolation/Other/Vital Hit|Vital Hit]] — called attacks against vital points.
+- [[Campaigns/Sands of Desolation/Other/Invisibility - Nonoffensive Spellcasting|Invisibility - Nonoffensive Spellcasting]] — nonoffensive spells do not end Invisibility (reinstated S91).
+- **Flanking is not allowed** as a standing campaign rule.
+
+### Character-specific and homebrew mechanics
+
+- [[Campaigns/Sands of Desolation/Other/Thirsting Blade - Waffles|Thirsting Blade - Waffles]] — character-specific pact-weapon attack exception.
+- [[Campaigns/Sands of Desolation/Other/Wild Magic - Revised|Wild Magic - Revised]] — revised Sorcerer subclass used by Weary.
+
 ## People
 
-### Character Reference
-[[Campaigns/Sands of Desolation/Diane - Character Reference|☀️ Diane]] · [[Campaigns/Sands of Desolation/Weary - Character Reference|✨ Weary]]
-
-### The Party
+### [[The Party]]
 ```button
 name New Party Member
 type command
@@ -418,8 +442,8 @@ const current = dv.current();
 
 const party = dv.pages(`"Campaigns/${current.campaign}/The Party"`)
     .where(p =>
-        p.type === "Creature" &&
-        p.subtype === "PC" &&
+        ((p.type === "Creature" && p.subtype === "PC") ||
+         (p.type === "Other" && p.rosterAnchor === true)) &&
         p.campaign === current.campaign
     )
     .array()
@@ -476,7 +500,8 @@ function characterCell(character) {
 
     const link = document.createElement("a");
     link.className = "internal-link";
-    link.textContent = character.file.name;
+    link.textContent = character.rosterAnchor === true
+        ? "Arthur / Damien / Soren (Shared Body)" : character.file.name;
     link.href = character.file.path;
     link.setAttribute("data-href", character.file.path);
     container.appendChild(link);
@@ -568,7 +593,8 @@ function formatPartyClass(character) {
     return classText + " (Subclasses: " + subclassText + ")";
 }
 
-if (party.length) {
+function renderRoster(members) {
+    if (!members.length) { dv.paragraph("*No party members recorded in this group.*"); return; }
     const table = document.createElement("table");
     table.className = "dataview table-view-table";
 
@@ -581,13 +607,13 @@ if (party.length) {
         .forEach((name, index) => {
             const th = document.createElement("th");
             th.className = "table-view-th";
-            th.textContent = index === 0 ? `${name} (${party.length})` : name;
+            th.textContent = index === 0 ? `${name} (${members.length})` : name;
             header.appendChild(th);
         });
 
     const tbody = table.createTBody();
     tbody.className = "table-view-tbody";
-    for (const p of party) {
+    for (const p of members) {
         const row = tbody.insertRow();
         row.insertCell().appendChild(characterCell(p));
         appendValue(row.insertCell(), p.player, p.file.path);
@@ -621,10 +647,23 @@ if (party.length) {
         );
     });
     dv.container.appendChild(table);
-} else {
-    dv.paragraph("*No party members recorded yet.*");
 }
+const groups = ["Shadowfell", "Material Plane"];
+// Historical shared-body anchor retains its assigned roster slot without becoming Active.
+const rosterAssignment = p => groups.includes(p.party) &&
+    (String(p.status ?? "").trim().toLowerCase() === "active" ||
+     (p.type === "Other" && p.rosterAnchor === true));
+for (const group of groups) {
+    dv.header(4, group);
+    renderRoster(party.filter(p => rosterAssignment(p) && p.party === group));
+}
+dv.header(4, "Other and historical party members");
+renderRoster(party.filter(p => !rosterAssignment(p)));
 ```
+
+
+> [!note]- Former shared-body adventurers
+> [[Shared Body]] — historical physical/roster record, destroyed S78. Individual PC profiles: [[Arthur Morgan]], [[Damien Castellanos]], [[Soren]] (Presumed Dead at S79; **Missing** as of S89 after Damien’s Sending).
 
 ### [[Campaigns/Sands of Desolation/People|Other Characters]] 
 *Showing the 10 most recently seen NPCs. Select Other Characters for the full list.*
@@ -1425,4 +1464,6 @@ if (ordered.length) {
 
 ## Historical Campaign Pointers
 
-Confirmed player characters for the present reconstruction: [[Weary]] and [[Diane]]. Both now use the v2 **PC** schema. An older index also listed [[Waffles]] under **Me**; its player/ownership remains unverified, so no classification has been changed.
+Confirmed player characters for the present reconstruction: [[Weary]] and [[Diane]]. Both now use the v2 **PC** schema. Mason also confirms [[Waffles]] as his character, joining the Shadowfell party in Session 57. See [[The Party]] for the two rosters and [[SOD_Phase3_Party_Level_Progression|progression ledger]] for the historical level milestones.
+
+

@@ -4,17 +4,16 @@ date: 04-15-2026
 world: Astodan
 tags: []
 attitude: Indifferent
-status: Safe and Standing
-summary: Castle of the Raven Queen, with her servants working to save her
-ali: null
+status: Active
+summary: Castle of the Raven Queen, occupied by her curator Frail Grim and guardian Bernard.
 campaigns:
 - Sands of Desolation
 locationType: Manor/Castle
-statusAsOf: null
-parentLocation: null
+statusAsOf: '[[Waffles cries after a rock]]'
+parentLocation: '[[Shadowfell (Astodan)]]'
 map: null
 location: null
-mapmarker: null
+mapmarker: Landmark
 aliases: []
 image: null
 ---
@@ -62,10 +61,13 @@ image: null
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
+A fortified castle near [[Grobnak Peak]], occupied by [[Frail Grim]], [[Bernard]], and reported Kenku inhabitants. It contains magically sealed doors, an upstairs study, a roost-like bedroom, and the curator’s research room. Frail seeks to restore the [[Raven Queen]] and permits the adventurers to take items outside her study.
 
 ## Notable Locations
 ```dataviewjs
@@ -669,6 +671,11 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
+- **[[We Go Under Mourn]] (Session 63):** [[Narci]] proposes the castle as a source of assistance.
+
+- **[[Castlevania]] (Session 65):** The adventurers enter, meet Bernard and [[Frail Grim]], learn of the [[Raven Queen]]’s captivity and recover artifacts.
+
+- **[[Waffles cries after a rock]] (Session 66):** Party departs north toward the [[Shadar-Kai]] village, about one day away; sewer entrance estimated three days away.
 
 ## Additional Details
 

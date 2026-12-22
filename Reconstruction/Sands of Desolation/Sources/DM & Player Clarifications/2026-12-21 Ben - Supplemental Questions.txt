@@ -1,0 +1,72 @@
+Mason 
+Hey! Whenever you have a chance, could you send me the details of Qhira's homebrew Gunblade Artificer subclass? I'm filling in some of the remaining character details for the campaign vault
+
+Mason
+Hey Ben! A couple more questions from the Sands reconstruction:
+
+When Qhira fell through the bridge into the underground lake in the Necropolis, what happened in the water, and how did she escape? Emily's recording cut out during that encounter.
+What race is Qhira?
+Do you have a copy of the homebrew Gunblade Artificer subclass or a description of its features that I could add to my notes?
+
+When you have time of course. Thanks!
+
+Mason
+Few more and I'm done lol 
+Did Qhira successfully create the necrotic weapon module during our long rest?
+Do you have names or written mechanics for the infusion hammer, scroll or module?
+Did Grayson receive the two pieces of necrotic alloy?
+
+Ben 
+Artificer - Gunblade:
+3rd lvl Firearm Proficient and able to make a gunblade(a special melee and ranged weapon) which is a musket and any 2 handed staff like weapon/polearm.
+
+Spells:
+3rd
+Hunter’s Mark, Shield
+5th
+Magic Weapon, Shatter
+9th
+Lighting Arrow, Slow
+13th
+Fire Shield, Gravity Sinkhole
+17th
+Passwall, Steel Wind Strike
+
+
+3rd Modular Tinkering: When you long rest, you can augment your gunblade with a module. Your gunblade can at max hold 3 modules at any 1 given time.
+
+5th lvl Extra Attack: Starting at 5th level, you can attack twice, rather than once, whenever you take the Attack action on your turn.
+
+9th lvl Magical Armament: Your weapon is now considered magical for the purpose of overcoming resistances as well as you don’t gain disadvantage from shooting a target in close range.
+
+15th lvl Improved Rifling: Your damage from your gunblade’s ranged and melee are improved to 3d12 ranged and 3dX(depending on the polearm or staff you chose).
+Modules:
+Ironsights: Increases your base range from 40 to 120 with long range going from 120 to 180. Also if you have not moved from your prior turn and an enemy or target isn’t close to you, your shots gain a +2 to hit and +2 damage.
+
+Bolas Shot: You’re able to use this a number of times equal to your proficiency modifier. When shooting a single target, you can make it a bolas shot instead of your normal attack. On a hit the target must make a Dexterity saving throw equal to your spellcasting DC. On a failure the target becomes prone and restrained for one turn, on a pass they are fine, regardless the target will take 2d4 piercing damage.
+
+Additional Power Slot: To use this module you will have disadvantage on your next attack against the target, should you hit you will deal 3d12 more piercing damage and make the target roll a Wisdom saving throw equal to your spellcasting DC. On a failure the target is Frightened of you, repeating saves at the end of each of their turns.
+
+Custom: You and the DM will come up with the idea for this module, relying on the materials and items that you have found throughout your journey, any can happen
+
+Dragons Breath(11th lvl pre registration): You’re able to use this a number of times equal to half your proficiency modifier. When shooting you can choose to change the shot to a 15ft cone. Targets in this cone must make a Dexterity saving throw equal to your spellcasting DC. On a failure the targets take 5d6 fire damage plus your normal weapons damage, on a pass they take half instead.
+
+Bloodthrister (11th lvl pre registration): Once per turn, if you are able to critically hit the target via a melee or ranged attack. You are able to use your bonus action to make a corresponding ranged or melee attack depending on which attack you used.
+
+Mason 
+Ooooo 
+
+Ben 
+1. I rolled high enough to to fall in, then I used the Wizzened apparatus to cast the fly spell, it seemed like some kind of kraken thing tried to swallow me, Anyone flew by quickly, and wiley was disappointed
+2. Custom Lineage
+
+1 and 2. We do not know, me and wiley haven't discussed it yet, but we will, which is also part of the reason I didn't use it yet, and 3. yes he does
+
+do you want image or pdf?
+
+Mason 
+Mmmm... pdf please
+I can screenshot an image if I need to
+
+Ben 
+Falatir PDF

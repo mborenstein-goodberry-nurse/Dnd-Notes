@@ -1,28 +1,50 @@
 ---
 type: Creature
 subtype: PC
-date: 07-31-2026
+date: 05-08-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: null
-status: null
-aliases: []
+summary: Tabaxi former Way of Shadow monk; returned as a Barbarian after death, then became smoke and transformed into the axe. Player
+  Departed; not confirmed dead at departure.
+status: Player Departed
+attitude: Helpful
+aliases:
+- Wisabi Meowbi
 tags: []
-statusAsOf: null
-player: null
-race: null
-class: null
-subclass:
-level: null
+statusAsOf: '[[Anyone and Everyone]]'
+player: Daniel
+race: '[[Tabaxi]]'
+class: '[[Barbarian]]'
+subclass: null
+level: 16
 home: null
-location: null
+location: '[[Hallowed Bastion]]'
 affiliations: []
 relations: []
 image: null
+party: Material Plane
+startingLevel: 16
 ---
 # Wasabi Meowgi
 
 > [!fas-infobox] ✧ Party Member Overview
+> ```dataviewjs
+> const portrait = dv.current().image;
+> if (portrait) {
+>   const path = typeof portrait === "string"
+>     ? portrait.replace(/^\[\[|\]\]$/g, "")
+>     : portrait.path;
+>   const file = app.metadataCache.getFirstLinkpathDest(path, dv.current().file.path);
+>   if (file) {
+>     const img = dv.el("img", "", {
+>       attr: { src: app.vault.getResourcePath(file), alt: dv.current().file.name }
+>     });
+>     img.style.width = "100%";
+>     img.style.maxHeight = "260px";
+>     img.style.objectFit = "contain";
+>   }
+> }
+> ```
 > **Player:** `VIEW[{player}]`
 >
 > **Race:** `=this.race`
@@ -31,20 +53,27 @@ image: null
 >
 > **Level:** `VIEW[{level}]`
 >
-> **Status:** `VIEW[{status}]`
+> **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
 >
 > **Home:** `=this.home`
 >
 > **Last Known Location:** `=this.location`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## Description
 
+Introduced as a bald [[Tabaxi]] monk, played by Daniel. Mason confirms the race, class and existing profile spelling; [[Way of Shadow]] is explicitly confirmed during the Shadow Arts discussion in [[Old Friends, New Allies|Old Friends, New Allies]] (Session 79). Level 16 is carried from the Material Plane party checkpoint, not an independently inspected sheet.
+
+After his confirmed death in Session 83, he returns alive with red fur and visible veins of magic as a Barbarian, explicitly losing his Monk traits. This was a confirmed class change during his last observed living form; the class field now records **Barbarian** (owner-approved Stage 5 Pass 5), and the earlier Monk / Way of Shadow build is historical. Permanence, Barbarian subclass and exact post-rebirth sheet level unknown. The final transformation into the axe does not establish a continuing playable body.
 
 ## Background & History
 
+His full early backstory is unknown. In S80 he privately recalled rescuing people from a burning boat and being pursued by a warlord; the warlord’s identity and exact circumstances remain unknown. During his confrontation with Grayson, he relates his distrust of powerful figures to past experiences. He dies following severe injuries in battle with [[Charles VII]], is restored by an unidentified Dark Six goddess of wrath and madness, and continues his assault on the Necropolis. At the next recap he is gone, having become smoke and transformed into the axe. Whether he remains conscious or could return is unknown.
 
 ## Personality & Motivations
 
+Protects his companions and is deeply suspicious of those who abuse power. Refuses to flee the Butcher despite grievous wounds. Following divine rebirth, his anger is redirected toward Xerac by Grayson’s Modify Memory, not by a truthful discovery that Xerac caused their earlier confrontation.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -276,10 +305,36 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
+- **[[Telephone with Emily (Missed Session)]] (Session 71):** Introduced after Jimminey’s banishment. Attacks a [[Manticore]] outside the castle; several adventurers join him in smoking an unspecified substance. No backstory or subclass feature established.
+
+- **[[Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Befriends the cursed Hell Knight brothers and helps conceal them with [[Pass Without Trace]]. Communicates in Abyssal through monk ability; Way of Shadow subclass confirmed. Buys 12 arcane smokes and one tonic for **175 gp** with party assistance. Repeated use causes temporary exhaustion and wild effects; lasting mechanics unknown.
+
+- **[[All's Well That Ends Well]] (Session 80):** Temporarily leaves the group after the well incident. Boofie retrieves him. Privately experiences a vision of his companions’ skulls and interprets it as a duty to protect them. Reports **6 arcane smokes** remaining.
+
+- **[[Penny in the Air...]] (Session 81):** Disappears in a puff of smoke; Veldrin believes his goddess has taken him to a smoke deity. OOC: Daniel’s temporary absence.
+
+- **[[The Penny Drops]] (Session 82):** Returns during the falling emergency and survives using Shadow Step. Uses an arcane smoke, rolls **69**, and Wiley records an unrevealed effect. No outcome is inferred.
+
+- **[[Daniel's Last Session]] (Session 83):** Defeats Charles VII, confronts Grayson, dies of injuries and returns alive as a Barbarian. Grayson alters his recent memory; Weary lends him Thornwick’s axe.
+- **[[Anyone and Everyone]] (Session 84):** Wiley confirms he is gone, not dead; becomes smoke and transforms into the axe. Daniel’s departure is recorded as **Player Departed** (owner confirmed).
 
 ## Additional Details
 
 
 ### Unique Abilities
 
+**Historical build (OOC):** Joined Tabaxi Way of Shadow Monk at working level 16, confirmed Shadow Arts discussion S79. Pass Without Trace, Shadow Step (S82) and monk language communication evidenced. After S83 death, restored as a red-furred Barbarian, explicitly losing monk traits; Barbarian subclass and exact post-rebirth statistics unverified. Working level 16 remains the historical party checkpoint, not a verified level of the transformed form. S84 smoke/axe transformation and player departure do not prove a later death or conscious habitation.
+- Arcane smoke effects seen: temporary at-will Call Lightning until long rest, moving Fog Cloud dispersed by exhalation, exhaustion (two levels in S79) and other temporary abilities. Do not infer ongoing features; S82 unrevealed 69 remains unrevealed.
+
 ### Inventory
+
+- [[Campaigns/Sands of Desolation/Other/Arcane Smokes|Arcane Smokes]]: 12 purchased with tonic for **175 gp** in S79; six reported S80, additional use S82. Remaining quantity and tonic mechanics unknown.
+- [[Campaigns/Sands of Desolation/Other/Axe of the Dwarven Lords|Axe of the Dwarven Lords]] borrowed S83; transformed form recovered by Grayson S84. Not Wasabi's current equipment.
+
+> [!note]- Private experience and unresolved identity
+> The goddess of wrath and madness belongs to the Dark Six. The Fury is a plausible identification but Mason is unsure; no confirmed proper name. No additional mechanical effects inferred.
+
+**Former custody:** Borrowed [[Axe of the Dwarven Lords]] in Session 83; Grayson retrieves its transformed form in Session 84. *Source: A45–47; owner clarifications; [[Batch 25 - Reconstruction Record]].*
+
+> [!warning]- Private and final-state boundaries
+> S80 vision of the companions’ skulls motivated him to protect them; it is private and not a confirmed party-wide prophecy. S81 smoke-deity explanation is Veldrin’s belief, not proof of Wasabi’s whereabouts. His S83 experience of the Dark Six goddess is personal; no direct identification with the Fury or another deity. S83 Grayson’s Modify Memory directed his anger at Xerac, not a factual revelation. S84 transformation into the axe does not establish conscious habitation, reversibility or another death. Player Departed remains appropriate.

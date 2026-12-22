@@ -5,10 +5,6 @@ campaign: What Lies Beneath
 world: What Lies Beneath
 sessionNum: 1
 fc-calendar: What Lies Beneath
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: The party follows the artifact to a goblin cave, encounters a terrifying aberration, and is transported to a strange wasteland.
 tags:

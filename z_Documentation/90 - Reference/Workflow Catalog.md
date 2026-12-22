@@ -84,24 +84,29 @@ The original maintainers have used Discord recordings and **Buzz/Whisper**, expo
 1. Preserve originals and create **source-batch ledgers**; never confuse recording ordinal with session number.
 2. Create a **master session-to-evidence crosswalk** with candidate mappings, confidence and missing-evidence markers.
 3. Use batches of roughly **3–5 sessions**, drawing on source audio, written journals, original notes, photographs and the previous closeout.
-4. Separate historical timeline, DM recaps, original eyewitness records, later player memory and uncertain reconstruction.
-5. Review session notes first; then audit People, Places, Party, Quests, Mysteries and Theories **as-of the batch checkpoint**.
+4. Separate historical timeline, DM recaps, original eyewitness records, later player memory and uncertain reconstruction. Before supplemental questions, check the next recording's recap only; use Chapter 16's classifications and two meaningful Deferred Evidence opportunities, pausing unrelated-party counters. Retire that classification when caught up; ordinary session processing uses Session Questions, Campaign Mysteries and Low Priority.
+5. Review session notes first; then audit all affected worldbuilding types and their full descriptions, summaries, properties and histories **as-of the batch checkpoint**. Review affected mysteries for fulfilled investigative purpose and quests for actual adopted objectives, completion and priority; retain coherent follow-up questions without unnecessary new notes.
 6. Preserve the original evidence, intermediate decisions and OOC reconstruction provenance.
 7. Audit only the notes created or edited in the batch: parse YAML, resolve link targets, review reciprocal/inverse relationship entries and roles where appropriate, preserve existing manual edits, check journal layout and chronology, and flag unresolved evidence.
-8. Create a final **closeout** with evidence, changes, questions, QC, and explicit import/commit status. Verify branch merges separately.
+8. Create a final **closeout** with evidence, changes, questions, QC, and explicit import/commit status. Track the original archive milestone and current catch-up target separately; audit the canonical chronology after confirmed recovered sessions. Verify branch merges separately.
+9. Consolidate completed batch-specific records losslessly into one permanent record per batch; preserve recoverable originals, manifests, cross-batch resources and source transcripts. Verify contents and redirected links before approved cleanup; append final checks to the record. Optionally exclude Reconstruction from routine Obsidian searches (Chapter 10).
 
-**Reference files from Reconstruction archive:**
+**Reference examples (original project, optional):**
+
+The private Reconstruction archive contains source-batch ledgers, a master crosswalk, independent written-evidence indexes, batch closeouts, clarification ledgers, party-history link reviews, final-check audits and a cross-batch status tracker. In a consolidated archive, find the original review names in the batch record’s table of contents or the source-to-section manifest; use the original locators in the backup when needed. These are examples of evidence assignment, attributable clarifications, title-display journal links, scoped reciprocal review and chronology reconciliation, not prerequisites or files supplied in a campaign-neutral framework. Ask only for information appropriate to the historical checkpoint; accept spoiler boundaries and retain unresolved uncertainty.
+
+For maintainers using the original project archive, the historical example locators below are retained for provenance; they are not required live links.
 
 - `Reconstruction/Sands of Desolation/Phase 2/SOD_Phase_2_Master_Session_Evidence_Crosswalk.md` — overall evidence assignment and uncertainty.
 - `Reconstruction/Sands of Desolation/Phase 2/SOD_Phase_2_Batch_50_Ledger_Phone_Verified.md` — one source batch and source integrity.
 - `Reconstruction/Sands of Desolation/Phase 2/SOD_Phase_2_Batch_B_Recording_Evidence_Ledger.md` and `SOD_Phase_2_Batch_C_Recording_Evidence_Index.md` — independently sourced batches.
 - `Reconstruction/Sands of Desolation/Phase 2/SOD_Phase_2_Zach_Notes_Evidence_Index.md` — independent written evidence.
-- `Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch1_Final_Closeout.md` and `SOD_Phase3_Batch2_Final_Closeout.md` — reviewed change/quality-control examples.
+- `Reconstruction/Sands of Desolation/Batch Records/Batch 01 - Reconstruction Record#Source 02` (original review: `SOD_Phase3_Batch1_Final_Closeout.md`) and `Reconstruction/Sands of Desolation/Batch Records/Batch 02 - Reconstruction Record#Source 10` (original review: `SOD_Phase3_Batch2_Final_Closeout.md`) — reviewed change/quality-control examples.
 - `Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Reconstruction_Status.md` — historical checkpoint; **does not prove later commits or merges**.
 
-Later examples in the Migration snapshot include `SOD_Phase3_Batch10_Clarification_Ledger.md`, `SOD_Phase3_Batch11_Party_History_Link_Review.md`, `SOD_Phase3_Batch11_Final_Checks_Audit.md`, and `SOD_Phase3_Batch11_Final_Closeout.md`. These demonstrate attributed clarifications, title-display journal links, scoped reciprocal relationship review, and provisional date/number mappings without globally renumbering unreconstructed records. Ask for only information known at the historical checkpoint; accept spoiler boundaries and retain unresolved uncertainty.
+Later examples in the Migration snapshot include `Reconstruction/Sands of Desolation/Batch Records/Batch 10 - Reconstruction Record#Source 06` (original review: `SOD_Phase3_Batch10_Clarification_Ledger.md`), `Reconstruction/Sands of Desolation/Batch Records/Batch 11 - Reconstruction Record#Source 06` (original review: `SOD_Phase3_Batch11_Party_History_Link_Review.md`), `Reconstruction/Sands of Desolation/Batch Records/Batch 11 - Reconstruction Record#Source 08` (original review: `SOD_Phase3_Batch11_Final_Checks_Audit.md`), and `Reconstruction/Sands of Desolation/Batch Records/Batch 11 - Reconstruction Record#Source 09` (original review: `SOD_Phase3_Batch11_Final_Closeout.md`). These demonstrate attributed clarifications, title-display journal links, scoped reciprocal relationship review, and provisional date/number mappings without globally renumbering unreconstructed records. Ask for only information known at the historical checkpoint; accept spoiler boundaries and retain unresolved uncertainty.
 
-These files remain in the Reconstruction archive and should not be duplicated into campaign-neutral framework instructions. Point to them as examples when needed.
+Keep these examples local; do not distribute private campaign records with the framework.
 
 ## AI handoff and reproducibility checklist (optional)
 

@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 24
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "The party regroups at the Luciferian Caldera and learns that the mysterious woman of light is a manifested soul with no memory of her identity. Jonks unexpectedly summons his lost companion Jonks Jr. as a tanarukk, then sends him to divert approaching fiends. The party scouts a route deeper into the Caldera and attempts to conceal the glowing woman as they approach the crater rim."
 tags: []
@@ -32,12 +28,9 @@ gameDate: Unknown (historical date not verified)
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] / [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] (shared body; Damien active in conversations)
+> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
+> > > > - [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] / [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] (shared body; Damien active in conversations)
 > > >
 > > > > [!todo|brown no-title no-icon]
 > > > > ### Locations
@@ -91,7 +84,7 @@ gameDate: Unknown (historical date not verified)
 
 ### Rejoining the others
 
-The company was still within the [[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]], near the rim of a crater where the previous expedition had shattered a great obelisk. [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]], and [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] caught up with [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]], [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], and the shared body of [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] and [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]]. The party learned how the other group had destroyed the lightning-wreathed structure and rescued an unidentified feminine form composed of blinding white light. Witnesses thought the figure sounded like the deceased [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]], but no one could establish that she actually was Owlbear. Touching her had caused intensely **radiant** pain, and she had no visible facial features.
+The company was still within the [[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]], near the rim of a crater where the previous expedition had shattered a great obelisk. [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]], and [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] caught up with [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]], [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], and the shared body of [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] and [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]]. The party learned how the other group had destroyed the lightning-wreathed structure and rescued an unidentified feminine form composed of blinding white light. Witnesses thought the figure sounded like the deceased [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]], but no one could establish that she actually was Owlbear. Touching her had caused intensely **radiant** pain, and she had no visible facial features.
 
 The collapse of the obelisk had stirred the fiends around the crater. The investigating party reported an army of demons or other fiends searching for those who brought it down. [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]], [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], and [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] also knew that **[[Worlds/Astodan/People/Cinderfang|Cinderfang]] had entered the Caldera** after his release and had not reappeared. When the companions checked the immediate surroundings, they saw no army directly on top of them, but the danger remained nearby. The party was still attempting to reach the [[Worlds/Astodan/People/The Sovereign|Sovereign]] and recover the [[Campaigns/Sands of Desolation/Quest Board/Find the Hidden Relic in the Caldera (2 of 2)|Caldera relic]].
 

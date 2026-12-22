@@ -13,6 +13,7 @@ places:
   - "[[Worlds/Astodan/Places/New Phyrexia]]"
 firstSeen: "[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]]"
 lastSeen: "[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]]"
+aliases: []
 tags: []
 ---
 
@@ -25,6 +26,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
@@ -173,6 +176,8 @@ if (!hasAssociations) {
 
 
 ## Related Notes
+
+- [[Who Warned Diane at the Foo Fighter Border]] — separate direct mental warning, no common sender established.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]]:** Pleasure’s delivery; see [[Worlds/Astodan/People/Pleasure]], [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], and [[Worlds/Astodan/Places/New Phyrexia]].
 

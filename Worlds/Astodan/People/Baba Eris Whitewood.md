@@ -5,23 +5,26 @@ date: 04-30-2026
 world: Astodan
 status: Dead
 attitude: Hostile
-alignment: Lawful Evil
+alignment: Unknown
 aliases:
 - Baba
 tags: []
-summary: Hag blamed by Thornwick for his exile and skull curse; defeated in a Grey Mountains cavern in Session 10.
+summary: Hag accused by Thornwick of destroying his realm, exile and skull curse; alleged caretaker of his son; defeated S10.
 campaigns:
 - Sands of Desolation
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Isabelle 2, Electric Boogaloo|Isabelle 2, Electric Boogaloo]]"
-location:
-home:
-origin:
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Isabelle 2, Electric Boogaloo|Isabelle 2, Electric Boogaloo]]'
+location: '[[Worlds/Astodan/Places/Grey Mountains|Grey Mountains]]'
+home: null
+origin: null
 affiliations: []
 relations:
-- person: "[[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]"
-  type: "Enemy; Thornwick attributes exile and skull curse to Baba"
-  certainty: "Accusation confirmed; responsibility unverified"
-portrait:
+- person: '[[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]'
+  type: Enemy who attributes his exile and skull curse to Baba
+  certainty: Confirmed accusation; responsibility not independently verified
+- person: '[[Worlds/Astodan/People/Johnwick Nightshade|Johnwick Nightshade]]'
+  type: Child she allegedly raised against his father
+  certainty: Baba’s S10 claim; actual upbringing unverified
+portrait: null
 ---
 # Baba Eris Whitewood
 
@@ -294,11 +297,18 @@ if (mysteries.length) {
 
 - **[[Isabelle 2, Electric Boogaloo|Session 10]]:** Thornwick confronted Baba in a cavern in the [[Grey Mountains]] alongside a giant identified as a Mouth of Grolantor. The party defeated both. The opening of [[Amorphous Dreams|Session 11]] independently confirms her death as the company searched the ruined altar area; the surviving evidence does not establish who struck the final blow.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Isabelle 2, Electric Boogaloo|Isabelle 2, Electric Boogaloo]] (Session 10):** Baba is said to have Thornwick’s son in her care, raising him against his father. Her statements about the child are not independent confirmation of his whereabouts or circumstances.
+
 ## Additional Details
+
+The matching duergar banner and hag-associated token are leads, not proof of command or a partnership with the Fox. The death checkpoint is Session 10, confirmed in the opening of Session 11. Status Dead and attitude Hostile reflect this latest confirmed evidence.
 
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
 
 > [!warning]- ✧ Out-of-Character / Reconstruction Provenance (Batch 3)
-> The pre-migration note labeled Baba `Dead`, reflecting information not chronologically established by Session 9. This is deliberately withheld from current-facing frontmatter until an appropriate later session. Her hostility is specifically toward Thornwick; broader political responsibility for the raids is unconfirmed.
+> The pre-migration note labeled Baba `Dead`, reflecting information not chronologically established by Session 9. The earlier historical checkpoint appropriately withheld Dead; S10 and S11 now corroborate the current frontmatter. Her hostility is specifically toward Thornwick; broader political responsibility for the raids is unconfirmed.
+
+> [!note]- Legacy alignment (OOC)
+> Prior recorded alignment: **Lawful Evil**. Independent confirmation was not located in the in-scope evidence review; current alignment metadata is Unknown. The prior value is retained here for provenance, not established canon.

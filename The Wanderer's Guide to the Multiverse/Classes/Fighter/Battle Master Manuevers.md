@@ -89,7 +89,7 @@ When you hit a creature with a melee weapon attack, you can expend one superiori
 
 ## Tactical Assessment
 
-When you make an [[Investigation|Intelligence (Investigation)]], an [[History|Intelligence (History)]], or a [[Insight|Wisdom (Insight)]] check, you can expend one superiority die and add the superiority die to the ability check.
+When you make an [[Investigation|Intelligence (Investigation)]], an [[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|Intelligence (History)]], or a [[Insight|Wisdom (Insight)]] check, you can expend one superiority die and add the superiority die to the ability check.
 
 ## Trip Attack
 

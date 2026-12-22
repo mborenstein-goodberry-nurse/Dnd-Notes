@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 21
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "The party destroys the living mound in the Caldera and recovers the sentient sword tied to Weary's missing soul. Jonks's hand is corrupted as he pulls it free, Weary makes an uncertain bargain with the blade, and the group rests amid unanswered questions."
 tags: []
@@ -32,14 +28,9 @@ gameDate: Unknown (historical date not verified)
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Amorpha|Amorpha]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Linus Lightfoot|Linus Lightfoot]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Amorpha|Amorpha]], [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]], [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]], [[Campaigns/Sands of Desolation/The Party/Linus Lightfoot|Linus Lightfoot]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
 > > >
 > > > > [!todo|brown no-title no-icon]
 > > > > ### Locations
@@ -80,7 +71,7 @@ gameDate: Unknown (historical date not verified)
 
 ### The mound of flesh
 
-The conflict in the [[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]] resumed where the previous session ended: the company was still fighting the living heap of mangled bodies that held the sword [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] recognized. In the confusion, [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] tore up or damaged the **fake deck** purchased from the goblin Zoff. The mound attacked him while [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] charged into the mass and struck it with his fists. [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] joined the fight.
+The conflict in the [[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]] resumed where the previous session ended: the company was still fighting the living heap of mangled bodies that held the sword [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] recognized. In the confusion, [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] tore up or damaged the **fake deck** purchased from the goblin Zorth. The mound attacked him while [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] charged into the mass and struck it with his fists. [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] joined the fight.
 
 The party's attraction to the weapon had not entirely vanished. Zach's notes indicate that [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] was no longer held and still wanted the sword. [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] attempted to pull the blade from the mound, but it did not immediately come free. Meanwhile, [[Campaigns/Sands of Desolation/The Party/Linus Lightfoot|Linus Lightfoot]] pulled the person Zach called **"Haley"** out of a hole with an exceptionally successful effort. Moments later, she struck Linus hard enough to nearly kill him. In earlier sessions, "Haley" was an inconsistent table name for [[Campaigns/Sands of Desolation/The Party/Amorpha|Amorpha]], and the player agrees this sounds like Amorpha; the identification is **likely but not certain for this particular scene**.
 

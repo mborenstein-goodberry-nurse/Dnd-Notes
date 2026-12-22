@@ -48,7 +48,7 @@ tags: []
 > **Status**
 > `INPUT[inlineSelect(option(Unknown), option(Active), option(Disbanded), option(Destroyed), option(Inactive)):status]`
 >
-> **Status As Of:** `VIEW[{statusAsOf}]`
+> **Status As Of:** `=this.statusAsOf`
 >
 > **Attitude**
 > `INPUT[inlineSelect(option(Unknown), option(Friendly), option(Neutral), option(Hostile), option(Complicated)):attitude]`
@@ -82,19 +82,21 @@ tags: []
 >     dv.paragraph("");
 > }
 > ```
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 
 ## Description
 
-The **Phantom Blades** are one of five named guilds operating in [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]] under the authority of [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]], the Pirate King. They are identified in [[Campaigns/Sands of Desolation/Session Journal/Blueberry Weary|Session 14]]. Their reported leader is **Damascus**, whose name spelling remains provisional; no separate person note is created yet.
+The **Phantom Blades** are one of five named guilds operating in [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]] under the authority of [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]], the Pirate King. They are identified in [[Campaigns/Sands of Desolation/Session Journal/Blueberry Weary|Session 14]]. Their reported leader is **Damascus**, whose name spelling remains provisional; his name and reported office remain recorded here; the Session 15 recap does not establish a separate personal history or documented interaction. A standalone profile is deferred unless later evidence adds meaningful character information.
 
 
 
 ## Purpose & Activities
 
 - The adventurers begin searching for the Phantom Blades in [[Campaigns/Sands of Desolation/Session Journal/Blueberry Weary|Session 14]], led by new companion [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]].
-- [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] is observed wearing a necklace with a **red-stained Phantom Blade emblem**. This suggests a connection but **does not establish guild membership or allegiance**. The mark's meaning and the guild's specific activities remain unknown.
+- The [[Campaigns/Sands of Desolation/The Party/Shared Body|shared body]], described as Arthur in the original account, is observed wearing a necklace with a **red-stained Phantom Blade emblem**. This suggests a connection but **does not establish guild membership or allegiance**. The mark's meaning and the guild's specific activities remain unknown. [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien Castellanos]] has a possible association with the guild; his formal membership, role and control of the body in this encounter remain unconfirmed.
 
 
 
@@ -109,6 +111,7 @@ const folders = [
 
 for (const campaign of current.campaigns ?? []) {
     folders.push(`Campaigns/${campaign}/The Party`);
+    folders.push(`Campaigns/${campaign}/Other`);
 }
 
 // Search all relevant folders, avoiding duplicate notes.
@@ -116,7 +119,9 @@ const people = new Map();
 
 for (const folder of folders) {
     for (const person of dv.pages(`"${folder}"`)) {
-        people.set(person.file.path, person);
+        if (person.type === "Creature" && ["PC", "NPC"].includes(person.subtype)) {
+            people.set(person.file.path, person);
+        }
     }
 }
 
@@ -129,7 +134,10 @@ for (const person of people.values()) {
 
         if (!target) continue;
 
+        const raw = target.path ?? String(target).replace(/^\[\[|\]\]$/g, "").split("|")[0];
+        const resolved = app.metadataCache.getFirstLinkpathDest(raw, person.file.path);
         const matches =
+            resolved?.path === current.file.path ||
             target.path === current.file.path ||
             String(target) === current.file.name ||
             String(target) === `[[${current.file.name}]]`;
@@ -150,15 +158,17 @@ if (members.length) {
         a.person.path.localeCompare(b.person.path)
     );
 
-    dv.table(
+    const suspected = members.filter(m => String(m.certainty).toLowerCase() === "suspected");
+    const other = members.filter(m => !suspected.includes(m));
+    const render = rows => dv.table(
         ["Person", "Role", "Status", "Certainty"],
-        members.map(m => [
-            m.person,
-            m.role,
-            m.status,
-            m.certainty
-        ])
+        rows.map(m => [m.person, m.role, m.status, m.certainty])
     );
+    if (other.length) render(other);
+    if (suspected.length) {
+        dv.header(3, "Suspected Members");
+        render(suspected);
+    }
 }
 ```
 
@@ -303,6 +313,39 @@ if (quests.length) {
 ```
 
 
+```dataviewjs
+const current = dv.current();
+
+function matchesOrganization(value, sourcePath) {
+    if (!value) return false;
+    const raw = value.path ?? String(value)
+        .trim().replace(/^!?\[\[/, "").replace(/\]\]$/, "").split("|")[0];
+    const resolved = app.metadataCache.getFirstLinkpathDest(raw, sourcePath);
+    return resolved?.path === current.file.path;
+}
+
+const mysteries = dv.pages('"Campaigns"')
+    .where(m =>
+        String(m.type ?? "").toLowerCase() === "mystery" &&
+        m.world === current.world &&
+        Array.from(m.organizations ?? [])
+            .some(org => matchesOrganization(org, m.file.path))
+    )
+    .sort(m => m.file.name, "asc");
+
+if (mysteries.length) {
+    dv.header(2, "Related Mysteries");
+    dv.table(
+        ["Mystery", "Campaign", "Status"],
+        mysteries.map(m => [
+            m.file.link,
+            m.campaign ?? "-",
+            m.status ?? "Unknown"
+        ])
+    );
+}
+```
+
 ## Campaign History & Knowledge
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Blueberry Weary|Session 14]]:** The party learns that the Phantom Blades are among five guilds operating under the Pirate King. **Damascus** is named as their leader (spelling provisional). An emblem associated with the guild, bearing a red stain, is seen on Arthur's necklace; the significance is unknown. Noisy Owlbear helps the party search for the guild.
@@ -312,3 +355,6 @@ if (quests.length) {
 
 > [!warning]- ✧ Out-of-Character Knowledge
 >
+
+The existing Stage 3 decision retains Damascus as a provisional organization reference only. No independent personal history or verified current office is inferred. The member table includes Damien’s suspected association from the dedicated Other profile, not confirmed membership. Graves’s five guilds are listed in [[New Phyrexia]]; no sixth guild is established.
+

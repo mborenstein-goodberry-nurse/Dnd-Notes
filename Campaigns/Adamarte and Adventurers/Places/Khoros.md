@@ -9,7 +9,7 @@ size: Kingdom
 attitude: Friendly
 summary: Bard College Town with regular festivals and events
 ---
-# [[Khoros]]
+# [[Campaigns/Adamarte and Adventurers/Places/Khoros|Khoros]]
 *`=this.summary`*
 
 #### Overview 

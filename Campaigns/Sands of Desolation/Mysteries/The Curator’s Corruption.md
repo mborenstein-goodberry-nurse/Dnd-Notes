@@ -13,6 +13,7 @@ places:
 - '[[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]]'
 lastSeen: "[[Campaigns/Sands of Desolation/Session Journal/The Mausoleum’s Final Test|The Mausoleum’s Final Test]]"
+aliases: []
 tags: []
 ---
 
@@ -25,6 +26,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
@@ -172,6 +175,8 @@ if (!hasAssociations) {
 
 
 ## Related Notes
+
+- [[The Mausoleum’s Unidentified Enemy]] — separate unresolved question of what the test was designed to prepare heroes to fight.
 
 - [[Worlds/Astodan/People/The Curator|The Curator]] — apparent corruption and network.
 - [[Campaigns/Sands of Desolation/Quest Board/Secure and Free the Core|Secure and Free the Core]] — completed objective.

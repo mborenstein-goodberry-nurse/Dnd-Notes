@@ -47,7 +47,7 @@ As a warlock, you gain the following class features.
 **Weapons:** [[Simple Weapon|Simple Weapons]]  
 **Tools:** None  
 **Saving Throws:** [[Wisdom]], [[Charisma]]  
-**Skills:** Choose two from [[Arcana]], [[Deception]], [[History]], [[Intimidation]], [[Investigation]], [[Nature]], and [[Religion]]
+**Skills:** Choose two from [[Arcana]], [[Deception]], [[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]], [[Intimidation]], [[Investigation]], [[Nature]], and [[Religion]]
 
 ##### Equipment
 

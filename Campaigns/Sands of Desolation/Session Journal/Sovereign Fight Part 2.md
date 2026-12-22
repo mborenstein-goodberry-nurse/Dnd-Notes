@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 26
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "The extended battle with the Sovereign drives several companions to the brink. Healing, wild magic, and a final assault bring him down. His chamber holds two large yellow spheres; one contains the sought-after engine hemisphere, and another holds a suspended woman."
 tags: []
@@ -32,11 +28,8 @@ gameDate: Unknown (historical date not verified)
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] / [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] (shared body; Arthur named in battle notes)
-> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]], [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
+> > > > - [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] / [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] (shared body; Arthur named in battle notes)
 > > > > - [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]] — returned during the confrontation
 > > > > - [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] — named in the following session's recap of the aftermath
 > > >
@@ -67,7 +60,7 @@ gameDate: Unknown (historical date not verified)
 >
 > > [!tip|session-scenes]- Detailed scene overview (expand)
 > > **The fight continues**
-> > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] produces another copy of himself and attacks [[Worlds/Astodan/People/The Sovereign|the Sovereign]]. [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] throws his axe, while [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] heals [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] as the enemy presses the attack.
+> > - [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] produces another copy of himself and attacks [[Worlds/Astodan/People/The Sovereign|the Sovereign]]. [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] throws his axe, while [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] heals [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] as the enemy presses the attack.
 > > ---
 > > **At the brink**
 > > - The Sovereign's attacks bring several companions down. [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] moves spirits and casts [[The Wanderer's Guide to the Multiverse/Spells/Aid|Aid]]. [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]] fights and calls upon a spirit bear; Weary's wild magic surges. The party continues to fight through repeated healing and setbacks.
@@ -83,7 +76,7 @@ gameDate: Unknown (historical date not verified)
 
 ### Holding the line against the Sovereign
 
-The battle against **[[Worlds/Astodan/People/The Sovereign|the Sovereign]]** continued in his chamber in the [[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]. [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] summoned another copy of himself and went on the offensive. [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] threw his axe into the contest while [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] devoted much of her strength to keeping the wounded companions standing.
+The battle against **[[Worlds/Astodan/People/The Sovereign|the Sovereign]]** continued in his chamber in the [[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]. [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] summoned another copy of himself and went on the offensive. [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] threw his axe into the contest while [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] devoted much of her strength to keeping the wounded companions standing.
 
 [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] suffered repeated wounds. Diane used powerful healing spells, including a fifth-level [[The Wanderer's Guide to the Multiverse/Spells/Cure Wounds|Cure Wounds]] and [[The Wanderer's Guide to the Multiverse/Spells/Mass Healing Word|Mass Healing Word]], to help keep him fighting. Amid the combat, Weary's wild magic erupted more than once, producing strange temporary effects. Zach's notes mention water breathing and unusual possibilities for restoring the fallen, but do not establish those as lasting new abilities. His attempts to strike back included a [[The Wanderer's Guide to the Multiverse/Spells/Chaos Bolt|Chaos Bolt]] and poison damage to which the Sovereign was immune.
 
@@ -108,7 +101,7 @@ The following session opens immediately in the aftermath of the battle, before t
 - What exactly was the Sovereign, and what was the role of the hearts or other protections mentioned after his defeat?
 - What were the yellow spheres, and who were the suspended woman and the luminous figure attending her?
 - What caused **[[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]]** to lose Strength, and how long did that effect persist?
-- Why did **[[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]]** apparently attack Owlbear near the end of the fight? Was there a magical influence or another explanation?
+- Why did **[[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]]** apparently attack Owlbear near the end of the fight? Was there a magical influence or another explanation?
 - Who were Haley and Pogy in Zach's shorthand notes?
 - **Noisy Owlbear's return:** Wiley later recalled Owlbear **fighting through Hell** while the planes temporarily merged. Exact passage and any independent resurrection mechanics remain unverified.
 

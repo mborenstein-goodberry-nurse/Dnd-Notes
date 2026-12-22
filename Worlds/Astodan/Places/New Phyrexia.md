@@ -9,7 +9,7 @@ campaigns:
 locationType: Kingdom
 status: Active
 statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Session of Surge|The Session of Surge]]'
-parentLocation: '[[The Wastes]]'
+parentLocation: "[[Worlds/Astodan/Places/The Grand Eye|The Grand Eye]]"
 map: null
 location: null
 mapmarker: Region/Nature
@@ -62,17 +62,19 @@ summary: Pirate Kingdom ruled by Graves Hellborne, reached by the party in Sessi
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
-By [[Campaigns/Sands of Desolation/Session Journal/Blueberry Weary|Session 14]], the adventurers **arrived** in the Pirate Kingdom and encountered its functioning market, taverns, castle, and court. [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]] is its ruler. Five guilds are reported to operate under the Pirate King: **Sewer Rats, Flesh Takers, Extortionists, Brutalizers,** and [[Worlds/Astodan/Organizations/Phantom Blades|Phantom Blades]]. The market district is associated with the Extortionists. The Phantom Blades' reported leader is **Damascus** (spelling provisional). The connection of a separately mentioned **Unseen Hand** to these groups remains unknown; it should not be counted as a confirmed sixth guild.
+By [[Campaigns/Sands of Desolation/Session Journal/Blueberry Weary|Session 14]], the adventurers **arrived** in the Pirate Kingdom and encountered its functioning market, taverns, castle, and court. [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]] is its ruler. Five guilds are reported to operate under the Pirate King: **Sewer Rats, Flesh Takers, [[Extortionists]], [[Brutalizers]],** and [[Worlds/Astodan/Organizations/Phantom Blades|Phantom Blades]]. The market district is associated with the Extortionists. The Phantom Blades' reported leader is **Damascus** (spelling provisional). The connection of a separately mentioned **Unseen Hand** to these groups remains unknown; it should not be counted as a confirmed sixth guild.
 
-The party visited the **Voluptuous Breasts** tavern, the market, a fountain and smithy, and the Pirate King's castle over Sessions 14–15. These are descriptive landmarks rather than individually confirmed Place-note locations.
+The party visited [[Voluptuous Breasts]], the market, a fountain and smithy, and the [[Pirate King's Castle]] over Sessions 14–15. The market, fountain and smithy remain descriptive landmarks.
 
 **New Phyrexia** is the name the party associated with the **Pirate Kingdom**, according to the original [[We Meet the Fox|Session 12]] journal and the player's Batch 4 clarification. The adventurers considered reaching its ports on their journey toward the [[Luciferian Caldera]] to avoid treacherous mountain crossings.
 
-The same Session 12 note describes **an outpost in the Wastes**. It is not yet clear whether that description applies to the kingdom itself, one of its outposts, or a settlement connected to it. The association with the Wastes is retained as geographic evidence, not a verified exact location. The previous Wastes parent association is retained provisionally. New Phyrexia is geographically and politically distinct from [[Worlds/Astodan/Places/Sirvanna|Sirvanna]] and is classified as an independent kingdom despite its historical relationship to the former united realm; Wiley confirms it is excluded from the reunification effort.
+The same Session 12 note describes **an outpost in the Wastes**. It is not yet clear whether that description applies to the kingdom itself, one of its outposts, or a settlement connected to it. The association with the Wastes is retained as geographic evidence, not a verified exact location. The Wastes association is preserved in prose rather than treated as confirmed geographic containment of the entire kingdom. Its broad parent is The Grand Eye; its coastal setting is supported by the journeys and the possibility of maritime travel, but exact boundaries and map position remain unknown. New Phyrexia is geographically and politically distinct from [[Worlds/Astodan/Places/Sirvanna|Sirvanna]] and is classified as an independent kingdom despite its historical relationship to the former united realm; Wiley confirms it is excluded from the reunification effort.
 
 
 ## Notable Locations
@@ -686,9 +688,16 @@ if (results.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Named among former constituent kingdoms; the player recalls it as a potential reunification target but also recalls a possible Pirate Kingdom exception. Existing alias identifies New Phyrexia as the Pirate Kingdom; Wiley confirms recognition is not required.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Krack a Lackin|Krack a Lackin]] (Session 89):** Damien reports that he, Arthur and Soren are imprisoned in the Pirate Kingdom and requests help. Diane relays their predicament to the party. Their exact prison site, the identity of their captors, and the kingdom’s present administrative condition are not established by the message. This is reported information, not a subsequent party visit.
+
 ## Additional Details
 
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > Keep player-only information separate from what the party knows.
 > Link the original OOC source note here when applicable.
+
+> [!warning]- Session 91 — current kingdom conditions (OOC)
+> Wiley says the pirate kingdom is thriving, in contrast to the Dwarven Forge. Graves Hellborne is Hostility’s Chosen and was part of Arcana Unleashed, which affords him protection. This does not establish the trio’s captors, safety, exact prison or rescue route. The party has not returned in S91.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

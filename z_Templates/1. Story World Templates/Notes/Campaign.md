@@ -1,8 +1,8 @@
 ---
 type: Campaign
 date: <% tp.date.now("MM-DD-YYYY") %>
-world: {{VALUE:World}}
-campaign: <% tp.file.folder(false) %>
+world: "{{VALUE:World}}"
+campaign: <% JSON.stringify(tp.file.folder(false)) %>
 status: active
 role: player
 system: D&D 5e

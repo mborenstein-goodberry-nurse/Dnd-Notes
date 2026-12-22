@@ -3,22 +3,35 @@ type: Creature
 date: 04-17-2026
 world: Astodan
 status: Alive
-summary: Queen of the Griffin Empire
+summary: Restored monarch of the Griffin Empire, freed from Biara’s imprisonment; promises imperial support.
 attitude: Helpful
-alignment: Unaligned
+alignment: Unknown
 aliases:
-  - Isabel
+- Isabel
+- Isabel Griffin
 tags: []
 campaigns:
-  - Sands of Desolation
+- Sands of Desolation
 subtype: NPC
-statusAsOf: "[[It Begins...]]"
-location: "[[Isabel's Castle]]"
-home:
-origin:
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Session 79]]'
+location: '[[Worlds/Astodan/Places/Griffin Home|Griffin Home]]'
+home: null
+origin: null
 affiliations: []
-relations: []
-portrait:
+relations:
+- person: '[[Godric Griffith]]'
+  type: Great-great-grandfather
+  certainty: Confirmed by DM (December 2026)
+- person: '[[Worlds/Astodan/People/Sir Alabaster|Sir Alabaster]]'
+  type: Reported personal aide and priest
+  certainty: Zonk testimony (Session 59)
+- person: '[[Worlds/Astodan/People/Alaric|Alaric]]'
+  type: Imperial priest who assisted her rescue
+  certainty: Confirmed (Session 70)
+- person: '[[Worlds/Astodan/People/Biara|Biara]]'
+  type: Impostor who usurped her position
+  certainty: Confirmed (Sessions 68–70)
+portrait: null
 ---
 # Queen Isabel
 
@@ -54,9 +67,7 @@ portrait:
 
 ## Description
 
-- **Session 9 (report sent, not an appearance):** The party sent a 25-word message by an apparent *[[The Wanderer's Guide to the Multiverse/Spells/Sending|Sending]]* spell, reporting the consolidated Towers of Icarus, recovered hemisphere, and duergar investigation ([[Campaigns/Sands of Desolation/Session Journal/Falatir's Sacrifice|Session 9]]). **No reply is recorded**, and Queen Isabel's `statusAsOf` remains her last confirmed physical appearance in Session 1. Queen Isabel must not be confused with the separate [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]].
-
-> Mission Update: Towers of Icarus investigated. Reduced to one tower. Hemispherical artifact found, corrupting influence. Suppressing duergar for information therein from Mechanical Wonder Founders. Over.
+The reigning monarch of the [[Griffin Empire]] (restored in Session 70; [[Godric Griffith]] was its first king) and the adventurers’ patron, who commissioned their mission to reclaim [[The Wastes]]. The empire was known for inclusion and opposition to slavery. Reports from [[Garth]] and [[Zonk]] later described altered policies, the rise of the [[Red Church]], and the reported imprisonment of her aide [[Sir Alabaster]]. In [[Hit the Ground Running|Session 68]] the party exposes [[Biara]] impersonating the queen at [[Isabel's Castle]]. Diane’s Sending is unanswered at that time. In Session 70, the genuine queen is found alive in a concealed antimagic cage and released. She is the great-great-granddaughter of [[Godric Griffith]], as confirmed by the family-tree discovery and subsequent DM clarification. She is distinct from [[Isabelle]], the former queen of Sirvana.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -289,10 +300,24 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **Session 1:** Summoned the adventurers at [[Isabel's Castle]] to investigate the [[Tower of Icarus]] and [[Luciferian Caldera]] for powers that might help reclaim [[The Wastes|the Wastes]] from spreading corruption.
-- **[[Campaigns/Sands of Desolation/Session Journal/Falatir's Sacrifice|Session 9]] — Remote mission report:** The party sent a brief update concerning the altered [[Worlds/Astodan/Places/Tower of Icarus|Tower of Icarus]], the strange hemisphere, and their investigation of the duergar threat. The surviving wording suggests *[[The Wanderer's Guide to the Multiverse/Spells/Sending|Sending]]*. No reply is recorded. **Queen Isabel was not seen in person**, so her last-appearance `statusAsOf` is unchanged.
+- **[[Isabel's Castle]] — [[It Begins...|Session 1]]:** Summoned the adventurers at [[Isabel's Castle]] to investigate the [[Tower of Icarus]] and [[Luciferian Caldera]] for powers that might help reclaim [[The Wastes|the Wastes]] from spreading corruption.
+- **[[Falatir's Sacrifice|Session 9]] — Remote mission report:** The party sent a brief update concerning the altered [[Tower of Icarus]], the strange hemisphere, and their investigation of the duergar threat. The surviving wording suggests *[[Sending]]*. The original message reads: “Mission Update: Towers of Icarus investigated. Reduced to one tower. Hemispherical artifact found, corrupting influence. Suppressing duergar for information therein from Mechanical Wonder Founders. Over.” No reply or in-person appearance is recorded in Session 9.
 
 
+
+
+- **[[Lore Galore]] (Session 52):** [[Narci]] says she has been communicating with the queen and that a group of hers is traveling toward Gaia’s Cradle. Rumors of her replacement by a devil are described as lies to sow dissent; a name sounding like Alarak is mentioned, but the source of the rumors remains unidentified. A12 01:54–01:55.
+
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** [[Garth]] reports her changed behavior, increasing [[Red Church]] influence and less welcoming attitude toward nonhumans. Identity and reasons unresolved in-character.
+- **[[Diamonds are a Girl's Best Friend]] (Session 59):** [[Zonk]] reports that Alabaster, the queen's personal aide, has been imprisoned.
+
+- **[[Hit the Ground Running]] (Session 68):** Sending unanswered; [[Biara]] exposed as the impostor. The real Isabel is missing, not confirmed dead. Previous reports are not proof of her personal involvement.
+
+- **[[What Goes Up, Must Come Down]] (Session 70):** Freed from an antimagic cage behind a magically concealed wall. Reports Rose supplied manticores, unidentified sources kept her informed, and the Gilded Lands, Dwarven Forge and Astofen face urgent threats. Promises imperial support; says she can handle retaking the kingdom.
+
+- **[[Telephone with Emily (Missed Session)]] (Session 71):** Hosts a feast and briefs [[Isabelle]]. Ben fairly confidently recalls telling her about Skeletor and the stolen orbs; her response was that the situation was serious and they needed to be recovered. No delivery or explicit release from the original mission is recalled. *Source: [[2026-12-10 Batch 21 Supplemental Clarifications]].*
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Session 79]]:** Meets the adventurers in Griffin Home. With the capital rebuilding and residual resistance largely contained, she reports the Gilded Lands are overwhelmed by undead from the Necropolis, that the Griffin Empire and Dwarven Forge have aided containment, and that the northern undead are more organized than the western forces. She prioritizes the Necropolis and its lich, reiterating [[Defeat the Necropolis]]. No deadline is given. She gives Wasabi Meowgi a sparkling arcane smoke when he requests an advance. This is the latest direct audience, not confirmation that every imperial institution or territory has been restored.
 
 ## Additional Details
 
@@ -301,4 +326,9 @@ if (mysteries.length) {
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
 
 > [!note]- ✧ Name distinction
-> Session 42 recognition concerns the party member [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], former queen of the united Kingdom of Sirvana. This note tracks Queen Isabel of the Griffin Empire; do not merge identities or change this NPC’s status based on the tavern scene.
+> [[We Invent Consent|Session 42]] recognition concerns the party member [[Isabelle]], former queen of the united Kingdom of Sirvana. This note tracks Queen Isabel of the [[Griffin Empire]]; do not merge identities or change this NPC’s status based on the tavern scene.
+
+**Lineage:** [[Isabel’s Family Tree]] is found in the prison and given to Diane. Wiley subsequently confirms that Isabel is [[Godric Griffith]]’s great-great-granddaughter. The intermediate generations and the identity or membership of the grandmother mentioned in the garbled passage remain unresolved.
+
+> [!note]- Legacy alignment (OOC)
+> Prior recorded alignment: **Unaligned**. Independent confirmation was not located in the in-scope evidence review; current alignment metadata is Unknown. The prior value is retained here for provenance, not established canon.

@@ -50,6 +50,22 @@ def check(path: Path):
         if not lines[i].startswith('> > [!tip|session-scenes]-'):
             problems.append(f"Scene callout on line {i + 1}: must be depth 2, collapsed with '-'")
 
+    # Session 77 regression pattern: close each two-column grid at depth 3,
+    # then exit to the shared cards container at depth 2. Conditions is a
+    # standalone depth-3 card; both its title and contents must remain depth 3.
+    if len(grids) == 2 and len(cards) == 5:
+        for boundary, name in [(grids[1], "second grid"), (cards[4], "Conditions card")]:
+            if [line.strip() for line in lines[boundary - 2:boundary]] != ['> > >', '> >']:
+                problems.append(f"Before {name} on line {boundary + 1}: expected depth-3 then depth-2 separator")
+        if len(scenes) == 1 and cards[4] < scenes[0]:
+            scene = scenes[0]
+            if [line.strip() for line in lines[scene - 2:scene]] != ['> >', '>']:
+                problems.append("After Conditions: expected depth-2 then depth-1 separators before scene callout")
+            for i in range(cards[4] + 1, scene - 2):
+                line = lines[i]
+                if line.strip() and (not line.startswith('> > >') or line.startswith('> > > >')):
+                    problems.append(f"Conditions content on line {i + 1}: expected depth 3, not an extra nested blockquote")
+
     if len(footers) != 1:
         problems.append(f"Expected one footer callout, got {len(footers)}")
     else:

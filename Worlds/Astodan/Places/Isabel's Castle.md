@@ -3,19 +3,19 @@ type: Place
 date: 04-03-2026
 world: Astodan
 tags: []
-attitude: Friendly
+attitude: Helpful
 status: Active
-summary: Royal castle of the [[Griffin Empire]]; where the party received its original mission
+summary: Royal castle restored to Queen Isabel after Biara’s defeat; throne room damaged and hidden prison discovered.
 campaigns:
-  - Sands of Desolation
+- Sands of Desolation
 locationType: Manor/Castle
-statusAsOf: "[[It Begins...]]"
-parentLocation: "[[Griffin Home]]"
-map:
-location:
+statusAsOf: '[[Telephone with Emily (Missed Session)]]'
+parentLocation: '[[Griffin Home]]'
+map: null
+location: null
 mapmarker: Landmark
 aliases: []
-image:
+image: null
 ---
 # Isabel's Castle
 
@@ -61,12 +61,13 @@ image:
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
-The royal castle where [[Queen Isabel]] gave the adventurers their first assignment: investigate the [[Tower of Icarus]] and [[Luciferian Caldera]] for resources that might help resist the [[The Wastes|Wastes]]. The party only learned much later that [[Biara]] had impersonated Isabel. This later revelation does **not** mean the party knew about the deception during its initial audience.
-
+Royal castle in [[Griffin Home]], where [[Queen Isabel]] originally commissioned the adventurers. In [[Hit the Ground Running|Session 68]] [[Alaric]] receives them in a ballroom-like chamber before escorting them to the throne room. [[Biara]] is exposed there impersonating Isabel; eight [[Vindicators]] transform and two [[Erinyes]] descend. The throne room has supporting beams around 35 feet and a roof around 65 feet high. Weary damages the roof during the battle. The genuine queen is released from a concealed antimagic prison in Session 70.
 
 ## Notable Locations
 ```dataviewjs
@@ -670,9 +671,16 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
-- **Session 1:** The party met the person known as [[Queen Isabel]] here and received the mission. At that time there was no known impersonation to report.
-- **Later revelation (session to be verified):** The party discovered that [[Biara]] impersonated Queen Isabel. Player recollection places the impersonation after the first mission assignment; its exact start date and discovery session remain unconfirmed. Earlier wording that Biara simply "ruled" the castle was too broad to establish the timing or scope of her control.
+- **[[It Begins...|Session 1]]:** The party met the person known as [[Queen Isabel]] here and received the mission. At that time there was no known impersonation to report.
+- **Intervening period:** Player recollection places the impersonation after the first mission assignment; exact start date unknown.
 
+- **[[Hit the Ground Running]] (Session 68):** [[Jimminey]] signs the infernal contract; [[Biara]] is exposed and combat is imminent.
+
+- **[[Corrupted Castle Calamity]] (Session 69):** Reverse Gravity suspends the combatants; Weary blasts a hole through the roof.
+
+- **[[What Goes Up, Must Come Down]] (Session 70):** Biara defeated. Behind a damage-reflecting wall, two braziers lit simultaneously with radiant energy reveal a concealed chamber holding Queen Isabel in an antimagic cage. The queen is freed and promises support.
+
+- **[[Telephone with Emily (Missed Session)]] (Session 71):** Hosts the queen’s feast and briefing while the party clears hostiles outside. The throne room’s repair status remains unknown.
 
 ## Additional Details
 

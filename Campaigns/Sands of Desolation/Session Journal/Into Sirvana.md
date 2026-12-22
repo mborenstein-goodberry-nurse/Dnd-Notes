@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 35
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: The party travels into Sirvana’s outer cities, where Ozzy joins after being chased from a shop for stealing. At the Hellton, Owlbear works in the mines, the party learns about Sirvana’s ruling houses, and a Wild Magic surge gives Owlbear a vision involving Damien and Isabelle. Ozzy discovers hidden passages and a large metal door, and the party agrees to investigate the vision in Sirvana proper.
 tags: []
@@ -32,8 +28,8 @@ gameDate: Unknown (historical date not verified)
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]], [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] <span class="new-tag">new</span>
+> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]], [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] <span class="new-tag">new</span>
 > > > > - Remaining attendance unverified
 > > >
 > > > > [!todo|brown no-title no-icon]
@@ -65,7 +61,7 @@ gameDate: Unknown (historical date not verified)
 > > - The party learns that House Greymont currently rules Sirvana, that House Belladonna was its original ruling house, and that the Greymonts practice unusual rituals based on status.
 > > ---
 > > **A vision of the past**
-> > - A sandstorm is noted along the exterior of [[Worlds/Astodan/Places/The Wastes|the Wastes]]. Smoking peyote for the third time that day, [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]] experiences a Wild Magic surge that shows him a vision of the past: [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Damien]] stands on a balcony, with [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] below. A crash brings Owlbear out of the vision.
+> > - A sandstorm is noted along the exterior of [[Worlds/Astodan/Places/The Wastes|the Wastes]]. Smoking peyote for the third time that day, [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]] experiences a Wild Magic surge that shows him a vision of the past: [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] stands on a balcony, with [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] below. A crash brings Owlbear out of the vision.
 > > ---
 > > **Hidden passages and a decision**
 > > - [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] discovers secret passages, servants' quarters, tunnels and a large metal door, and searches servants' belongings.
@@ -91,7 +87,7 @@ The party learned that **[[Worlds/Astodan/Organizations/House Greymont|House Gre
 
 ### A vision of the past
 
-A sandstorm was noted blowing through the exterior of [[Worlds/Astodan/Places/The Wastes|the Wastes]]. [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]] smoked peyote for the third time that day. Each hit of peyote triggers random Wild Magic; this surge showed him a vision of the past. In it, [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Damien]] stood on a balcony, while [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] was below. A crash occurred and Owlbear snapped out of the vision. The time, place and meaning of what he saw remained unestablished.
+A sandstorm was noted blowing through the exterior of [[Worlds/Astodan/Places/The Wastes|the Wastes]]. [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]] smoked peyote for the third time that day. Each hit of peyote triggers random Wild Magic; this surge showed him a vision of the past. In it, [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] stood on a balcony, while [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] was below. A crash occurred and Owlbear snapped out of the vision. The time, place and meaning of what he saw remained unestablished.
 
 ### Hidden passages and a decision
 
@@ -118,4 +114,4 @@ The session ended after the party agreed to investigate the vision.
 >
 > **Player review (Nov 29, 2026):** Ozzy joined after being chased from a shop for theft. Owlbear smokes peyote to trigger Wild Magic surges; the vision of the past was one such effect. Player recalls that smoking three times in a day may begin risking exhaustion, and Wiley confirmed this recollection and that each hit triggers random Wild Magic; exact exhaustion mechanics remain unspecified. The history shown in the vision is important, but no later revelations are imported. Wiley believes the passages were beneath the keep. He recalled no additional details of the vision. House history and rituals remain pending. Treat the Scooby-Doo wagon symbol as a table bit; no physical marking or persistent wagon change is established.
 >
-> See [[SOD_Phase3_Batch11_Session35_Initial_Review|reconstruction review]].
+> See [[Reconstruction/Sands of Desolation/Batch Records/Batch 11 - Reconstruction Record#Source 03|reconstruction review]].

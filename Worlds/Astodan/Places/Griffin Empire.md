@@ -5,17 +5,17 @@ world: Astodan
 tags: []
 status: Active
 attitude: Helpful
-summary: Weary's Home Kingdom
+summary: "Ringed kingdom restored to Queen Isabel after Biara’s defeat; capital rebuilding, residual resistance largely contained, and imperial support pledged."
 campaigns:
-  - Sands of Desolation
+- Sands of Desolation
 locationType: Kingdom
-statusAsOf: "[[It Begins...]]"
-parentLocation: "[[The Grand Eye]]"
-map:
-location:
+statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]]"
+parentLocation: '[[The Grand Eye]]'
+map: null
+location: null
 mapmarker: Region/Nature
 aliases: []
-image:
+image: null
 ---
 # Griffin Empire
 
@@ -61,14 +61,15 @@ image:
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
-The [[Griffin Empire]] includes [[Tangambalanga]], the hometown of [[Weary]] and his metalworking family. The recovered pre-session world overview identifies **[[Queen Isabel]]** (spelled *Isabelle* in the original document) as its ruler, and portrays the empire as inclusive of different races and opposed to slavery. These are the period's original worldbuilding notes; later circumstances may differ.
+A kingdom on [[The Grand Eye]] ruled by [[Queen Isabel]], with capital [[Griffin Home]] and [[Weary]]’s hometown [[Tangambalanga]]. Its three divisions are the lower level, upper level and capital (called phonetically Capitolium). Ringed walls protect it from the Wastes; the middle wall divides the lower and upper levels. Its original inclusivity and opposition to slavery are threatened by the [[Red Church]]’s influence. The [[Old Guard]] protects outer settlements; younger red-insignia troops and traditional guards coexist uneasily. [[Red Templars]] and [[Vindicators]] patrol the inner areas. The capital’s Red Queen is exposed as [[Biara]] in Session 68. Biara is defeated and the genuine queen freed in Session 70. The party clears remaining hostiles near the castle in Session 71; Emily recalls the kingdom being saved. The exact extent of restored administration, fate of individual factions and previously reported second portal remain unresolved. The [[Grand Arbiters]] are an established religious office, not necessarily created by Biara.
 
-*Source: original Google Docs pre-session notes, pp. 32, 41, and 47.*
-
+By [[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]] (Session 79), ordinary activity and shops are returning to Griffin Home, griffins again fly over the capital, and the Empire and Old Guard have largely contained residual resistance. The kingdom is functioning and assisting against Necropolis undead, while its complete political recovery remains unverified.
 
 ## Notable Locations
 ```dataviewjs
@@ -672,10 +673,23 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
-**Before Sands of Desolation:** Weary fled his family home after a Wild Magic accident involving his younger brother [[Warrick]]. Roughly a year after the first campaign, he and [[Diane]] returned to Tangambalanga to investigate the sudden silence of his parents' letters, but the family was missing.
+**Before Sands of Desolation:** [[Weary]] fled his family home after a Wild Magic accident involving his younger brother [[Warrick]]. Roughly a year after the first campaign, he and [[Diane]] returned to [[Tangambalanga]] to investigate the sudden silence of his parents' letters, but the family was missing.
 
 *Source: player retrospective account, 2026-11-05; the empire's later politics should be reconstructed from session evidence.*
 
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Immense ringed stone walls hold against the expanding Wastes. [[Garth]] reports [[Old Guard]] displacement and the rise of the [[Red Church]] in the inner ring. A second portal has awakened somewhere within the empire; destination unknown.
+
+- **[[Hit the Ground Running]] (Session 68):** Party sees military tension, fear, altered capital guards and infernal armor runes, then exposes [[Biara]].
+
+- **[[Omnomicon Question Session]] (Session 68.5):** [[Omnomicon]] reports the pre-existing [[Grand Arbiters]], the leadership change’s effect on faith, and transformative armor runes.
+
+- **[[What Goes Up, Must Come Down]] (Session 70):** Queen Isabel promises full imperial support, says loyal followers remain and that she can retake her kingdom.
+
+- **[[Telephone with Emily (Missed Session)]] (Session 71):** Remaining hostile forces near the castle defeated; Emily’s May 12 account recalls that the kingdom had been saved. Full political implementation is not established.
+
+- **[[Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Capital restoration continues; Queen Isabel reports imperial and Dwarven Forge assistance against the Necropolis undead.
+
+- **[[All's Well That Ends Well]] (Session 80):** The adventurers reach the [[Western Border Gate]], held by battle-worn defenders against undead incursions. Qhira strengthens the gate.
 
 ## Additional Details
 

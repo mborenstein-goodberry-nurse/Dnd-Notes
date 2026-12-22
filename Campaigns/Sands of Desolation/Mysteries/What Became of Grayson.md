@@ -3,17 +3,22 @@ type: Mystery
 date: 11-19-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Unresolved
-summary: "Grayson disappeared into black smoke during the Hero's Bane exchange; what actually happened to him?"
+status: Resolved
+summary: Resolved by Grayson’s return in Session 82. Sessions 83–84 clarify his former service, self-reported loss of
+  patron sustenance and life-force orb; the original exchange and transformation remain unexplained.
 people:
-  - "[[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]]"
-  - "[[Campaigns/Sands of Desolation/The Party/Weary|Weary]]"
-  - "[[Worlds/Astodan/People/Havoc|Havoc]]"
+- '[[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]]'
+- '[[Campaigns/Sands of Desolation/The Party/Weary|Weary]]'
+- '[[Worlds/Astodan/People/Havoc|Havoc]]'
+- '[[Xerac]]'
+- '[[Skeletor]]'
 organizations: []
 places:
-  - "[[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]"
-firstSeen: "[[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]]"
-lastSeen: "[[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]]"
+- '[[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]'
+- '[[Hallowed Bastion]]'
+firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]]'
+lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]]'
+aliases: []
 tags: []
 ---
 # [[Campaigns/Sands of Desolation/Mysteries/What Became of Grayson|What Became of Grayson]]
@@ -25,6 +30,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
@@ -35,6 +42,15 @@ tags: []
 - Companions referred to Grayson as dead in the next session; **Presumed Dead** is the appropriate party status at this checkpoint.
 - No direct recording preserves Grayson's destination, the mechanics of the exchange, or confirmation of permanent death.
 
+
+- **[[Campaigns/Sands of Desolation/Session Journal/All's Well That Ends Well|All's Well That Ends Well]]–[[Campaigns/Sands of Desolation/Session Journal/Penny in the Air...|Penny in the Air...]] (Sessions 80–81):** A stranger calling himself Bartemous Barry Bardington (Triple B) joins the Material Plane party and gives conflicting Wizard and Bard claims. The identity is not yet revealed to the characters.
+- **[[Campaigns/Sands of Desolation/Session Journal/The Penny Drops|The Penny Drops]] (Session 82):** Triple B's illusory appearance falls away, revealing a metallic skeleton recognized as [[Grayson]]. The player confirms this identification; "Magic" in the transcript may be a table joke, not an established alias. Grayson is no longer Presumed Dead and is active with the Material Plane group.
+
+**Resolution (Session 82):** Grayson has returned and is active with the Material Plane party. His disappearance and fate are sufficiently answered to close this mystery. The events during and after the Hero’s Bane exchange, his return mechanism, metallic skeletal form and motives for the disguise remain unexplained historical details. Additional discoveries can be incorporated into this resolved note; reopen it if later evidence warrants further investigation. His current class is a separate reconstruction detail.
+
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Daniel's Last Session|Daniel's Last Session]] (Session 83):** Grayson reports that the being associated with his release wants chaos and war; he operated a casino, served Xerac and claims to have severed his patron connection. He now consumes magical beings to sustain himself and is pursued by the local lich. His personal life-force orb is distinct from the stolen assembled orb. The exact release and transformation mechanism remain unknown.
+- **[[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]] (Session 84):** Grayson says his soul supplies his personality while his orb handles much of his thinking. He sacrifices eight years of the orb’s integrity to seal a cleaner’s door. His disappearance remains resolved; these are additional details about his current form, not grounds to reopen the original fate question.
 
 ## Discoveries
 
@@ -177,5 +193,5 @@ if (!hasAssociations) {
 - [[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]]
 - [[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]
 
-> [!warning]- Do not prematurely resolve
-> Do not assert that Grayson is definitely dead, imprisoned, or otherwise located without confirming session evidence.
+> [!note]- Remaining historical questions
+> Grayson’s return resolves his disappearance; it does not establish what happened during the exchange or explain his changed form. Preserve new evidence here and reopen only if further investigation is warranted.

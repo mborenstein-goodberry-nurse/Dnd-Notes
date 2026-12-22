@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 8
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: A session missed by Diane. Wiley recalls giants and duergar fighting the party as it began clearing mines and reclaiming the Mechanical Wonders' equipment.
 tags: []
@@ -32,9 +28,8 @@ gameDate: Unknown (historical date not verified)
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Falatir|Falatir]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
+> > > > - [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Falatir|Falatir]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
 > > >
 > > > > [!todo|brown no-title no-icon]
 > > > > ### Locations

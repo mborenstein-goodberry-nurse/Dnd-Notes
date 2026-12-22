@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 38
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "Kona incites the mob outside Mechanical Wonders, and Thrax disperses the riot with a roar Diane recognizes from the destruction of her home. The company is banned from the guild, lays Noisy Owlbear to rest, receives an invitation from Karnet and travels north to the upper town."
 tags: []
@@ -32,7 +28,10 @@ gameDate: Unknown (historical date not verified)
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]], [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]], [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]] / [[Campaigns/Sands of Desolation/Other/Soren|Soren]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]], [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona Threeman]], Nocturne
+> > > > - [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]] / [[Campaigns/Sands of Desolation/Other/Soren|Soren]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona Threeman]], Nocturne
+> > > > - [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
 > > > > - Remaining attendance unverified
 > > >
 > > > > [!todo|brown no-title no-icon]
@@ -79,7 +78,7 @@ gameDate: Unknown (historical date not verified)
 
 ### The riot
 
-The group is near the tavern as [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]] steps away, [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] looks rough, and [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] sneaks behind the building. Nocturne is horsing around while [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] and [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] look around. Outside the [[Worlds/Astodan/Organizations/Mechanical Wonders|Mechanical Wonders]] guild hall, [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] uses an ability recorded as Order’s Demand to charm the mob and urges it to charge. The crowd becomes violent, hoists Kona up, and he attempts to get over the fence. He subsequently flies clear of the mob to watch. [[Campaigns/Sands of Desolation/Other/Soren|Soren]] and [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] approach the unrest.
+The group is near the tavern as [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]] steps away, [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] looks rough, and [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] sneaks behind the building. Nocturne is horsing around while [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] and [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] look around. Outside the [[Worlds/Astodan/Organizations/Mechanical Wonders|Mechanical Wonders]] guild hall, [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] uses an ability recorded as Order’s Demand to charm the mob and urges it to charge. The crowd becomes violent, hoists Kona up, and he attempts to get over the fence. He subsequently flies clear of the mob to watch. [[Campaigns/Sands of Desolation/Other/Soren|Soren]] and [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] approach the unrest.
 
 [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] throws an improvised incendiary flask, striking the gate and causing [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] to panic. [[Worlds/Astodan/People/Thrax|Thrax]] roars, frightening the crowd away. [[Campaigns/Sands of Desolation/Other/Soren|Soren]] picks Diane up as the party attempts to understand what is happening. Diane recognizes the roar as the same one she heard when her home burned. Ozzy remains frightened.
 
@@ -124,6 +123,6 @@ The company sets out toward Diane’s home in the [[Campaigns/Sands of Desolatio
 >
 > **Player review (December 3, 2026):** Player tentatively recalls Diane realizing Thrax was responsible for burning her home; whether she shared this is unknown. The axe and exact information about Thornwick’s son remain unresolved. Player confirms the peyote cremation and accompanying Wild Magic effects by recollection; prefers Greymont as the spelling (still provisional). Karnet and the royal unveiling require Wiley’s clarification. Under the 2014-era 5e rules, Order’s Demand is the Order Domain Cleric’s 2nd-level Channel Divinity feature (Tasha’s Cauldron of Everything, p. 32); if accurately recorded and not homebrew, it supports at least two Cleric levels. Bard/Eloquence recollection remains unverified; possible multiclass. No class or subclass assigned.
 >
-> **Later evidence:** [[SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|Arcana Unleashed supplemental evidence]]. Karnet is the confirmed spelling; other historical questions remain open.
+> **Later evidence:** [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 05|Arcana Unleashed supplemental evidence]]. Karnet is the confirmed spelling; other historical questions remain open.
 >
-> **Review:** [[SOD_Phase3_Batch12_Session38_Initial_Review|Session 38 initial review]].
+> **Review:** [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 02|Session 38 initial review]].

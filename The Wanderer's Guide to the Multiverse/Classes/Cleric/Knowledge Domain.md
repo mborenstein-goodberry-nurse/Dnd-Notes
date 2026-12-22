@@ -21,7 +21,7 @@ Source: Player's Handbook
 
 ### Blessings of Knowledge
 
-At 1st level, you learn two languages of your choice. You also become proficient in your choice of two of the following skills: [[Arcana]], [[History]], [[Nature]], or [[Religion]].
+At 1st level, you learn two languages of your choice. You also become proficient in your choice of two of the following skills: [[Arcana]], [[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]], [[Nature]], or [[Religion]].
 
 Your [[Proficiency Bonus]] is doubled for any ability check you make that uses either of those skills.
 

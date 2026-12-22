@@ -1,10 +1,13 @@
 ---
 type: Vehicle
 date: <% tp.date.now("MM-DD-YYYY") %>
-campaign: <% tp.user.getThisCampaign(tp) %>
-world: <% tp.user.getThisWorld(tp) %>
+campaign: <% JSON.stringify(tp.user.getThisCampaign(tp)) %>
+world: <% JSON.stringify(tp.user.getThisWorld(tp)) %>
 summary:
 status:
+transport: null
+transportType: null
+aliases: []
 tags:
 ---
 
@@ -17,6 +20,7 @@ tags:
 **Transport Type**: `INPUT[inlineSelect(option(Animal), option(Cart), option(Construct), option(Ship), option(Airship), option(Spaceship), option(Timeship), option(Other)):transportType]`
 **Status**: `INPUT[text:status]`
 **Summary**: `INPUT[text:summary]`
+**Aliases:** `INPUT[inlineList:aliases]`
 
 #### Features
 

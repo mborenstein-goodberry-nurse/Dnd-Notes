@@ -6,7 +6,7 @@ world: Lily's World
 ---
 ```leaflet
 id: Adamarte and Adventurers Map
-image: [[ImagePlaceholder.png]]
+image: [[z_Assets/Adamarte and Adventurers/Adamarte_Map.png]]
 bounds: 
  - [0,0]
  - [192,256]

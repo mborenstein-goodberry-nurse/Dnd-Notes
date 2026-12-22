@@ -3,8 +3,8 @@ type: Mystery
 date: 11-16-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Partially Answered
-summary: "Soren confessed to the Outskirts orc village massacre; why he acted and the exact sequence remain unknown."
+status: Resolved
+summary: Who devastated the Outskirts settlement?
 people:
   - "[[Worlds/Astodan/People/Kenneth Stormjaw]]"
   - "[[Campaigns/Sands of Desolation/The Party/Jonks]]"
@@ -14,6 +14,7 @@ places:
   - "[[Worlds/Astodan/Places/Foo Fighters]]"
 firstSeen: "[[Campaigns/Sands of Desolation/Session Journal/Session of Nat 20s|Session of Nat 20s]]"
 lastSeen: "[[Campaigns/Sands of Desolation/Session Journal/Session of Nat 20s|Session of Nat 20s]]"
+aliases: []
 tags: []
 ---
 
@@ -26,6 +27,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
@@ -36,7 +39,7 @@ tags: []
 - A vision or similar revelation depicted a **blood-covered, scarred, red-haired, red-eyed figure** who fought with his fists. The exact perception and the figure’s identification were **not confirmed in-character**.
 - Jonks suspected the attacker might be his former master. That was **Jonks’s unverified theory**, not a confirmed identification. The Iron Shadows acted in a secret-police-like manner in the region, but their involvement in the attack is unproven.
 
-- **Later DM/player clarification:** Wiley recalled **Soren confessing** about the orc settlement massacre to the original party, naming **Diane, Grayson, Thornwick and Weary** as witnesses. The player confirms Soren was the confessor. The timing and any additional witnesses remain unverified; the attacker's motives remain unresolved. This moves the identity question to **Partially Answered** without implying everyone knew at the time of the initial investigation.
+- **Later DM/player clarification:** Wiley recalled **Soren confessing** about the orc settlement massacre to the original party, naming **Diane, Grayson, Thornwick and Weary** as witnesses. The player confirms Soren was the confessor. The timing and any additional witnesses remain unverified; the attacker's motives remain unresolved. This resolves the identity question without implying everyone knew at the time of the initial investigation. Session 17 remains the latest dateable investigative anchor; the subsequent confession is not securely dated. Soren’s canonical association is retrospective indexing, not evidence that all party members knew the answer.
 
 ## Discoveries
 
@@ -180,4 +183,4 @@ if (!hasAssociations) {
 
 
 > [!warning]- ✧ Out-of-Character / Reconstruction Provenance
-> **Spoiler:** The player directly confirms the perpetrator was **[[Campaigns/Sands of Desolation/Other/Soren|Soren]]**, distinct from Arthur and Damien despite sharing a body. The party's initial investigation did not identify him, but Wiley later recalled Soren **confessing** to Diane, Grayson, Thornwick and Weary. The player confirms Soren was the confessor. The player tentatively recalls a bullying incident, but its role as motive remains unverified. Mark **Partially Answered**, not fully resolved, because timing and motive remain unknown.
+> **Spoiler:** The player directly confirms the perpetrator was **[[Campaigns/Sands of Desolation/Other/Soren|Soren]]**, distinct from Arthur and Damien despite sharing a body. The party's initial investigation did not identify him, but Wiley later recalled Soren **confessing** to Diane, Grayson, Thornwick and Weary. The player confirms Soren was the confessor. The player tentatively recalls a bullying incident, but its role as motive remains unverified. The identity question is **Resolved**; the confession timing and motive remain unknown.

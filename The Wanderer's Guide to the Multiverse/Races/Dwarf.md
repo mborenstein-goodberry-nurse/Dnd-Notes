@@ -26,7 +26,7 @@ Source: Player's Handbook
 
 - **Tool Proficiency.** You gain proficiency with the artisan's tools of your choice: [[Smith's Tools]], [[Brewer's Supplies]], or [[Mason's Tools]].
 
-- **Stonecunning.** Whenever you make an [[History|Intelligence (History)]] check related to the origin of stonework, you are considered proficient in the [[History]] skill and add double your proficiency bonus to the check, instead of your normal proficiency bonus.
+- **Stonecunning.** Whenever you make an [[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|Intelligence (History)]] check related to the origin of stonework, you are considered proficient in the [[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]] skill and add double your proficiency bonus to the check, instead of your normal proficiency bonus.
 
 - **Languages.** You can speak, read, and write [[Common]] and [[Dwarvish]]. [[Dwarvish]] is full of hard consonants and guttural sounds, and those characteristics spill over into whatever other language a dwarf might speak.
 

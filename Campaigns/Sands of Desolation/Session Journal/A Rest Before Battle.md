@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 32
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: The Curator explains the objective of freeing the core. During a rest, several party members pray and receive guidance; the next room is a ruined elven city where Diane confronts a buried memory. At golden doors, Mirage repairs part of the Curator’s corruption, causing him to reboot.
 tags: []
@@ -32,9 +28,9 @@ gameDate: Unknown (historical date not verified)
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]], [[Campaigns/Sands of Desolation/The Party/Mirage|Mirage]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], [[Campaigns/Sands of Desolation/The Party/Jingles|Jingles]] (probable)
+> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]], [[Campaigns/Sands of Desolation/The Party/Mirage|Mirage]], [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] (probable)
+> > > > - [[Campaigns/Sands of Desolation/The Party/Jingles|Jingles]] (probable)
 > > >
 > > > > [!todo|brown no-title no-icon]
 > > > > ### Locations
@@ -126,4 +122,4 @@ The party sneaked toward golden doors where [[Worlds/Astodan/People/The Curator|
 >
 > **Uncertainty:** Four PCs are explicitly named; Wiley tentatively remembers Dalton/Jingles and Ben/Isabelle attending. Jonks’s attendance remains unconfirmed. Apollo has no linked note in the baseline. Wiley identifies the knight as Vigor and tentatively associates the blessing with his appearance. The blessing is not identified as the Heroism spell. The notes use the name Lunatier, rendered here as the previously established Lunitari and linked to the existing Lunitari filename. Emily clarified OOC that Mirage was not a Modron, but worked for them; the party did not know the circumstances of her separation or pursuit. The spell Modify Memory is named in the notes, but caster and degree of recovery are unspecified; do not imply every party member understood the event. The handwritten "Greater Good" phrase is preserved without identifying a faction or motive. The broader test, corruption’s origin, outcome and benefits are not assigned to Session 32 because the date of revelation is unclear. No later outcome is backdated.
 >
-> **Consolidated clarification (November 27, 2026):** Wiley and Emily voice interviews (Nov 27, 2026, 22:35 and 23:05): Vigor confirmed; no additional Lunitari terms recalled; Diane saw a city, possibly home, and childhood flashes; exact recovered information and complete removal are not established. Wiley declined further memory clarification to avoid spoilers. Mirage’s former work for Modrons is player-only. See [[SOD_Phase3_Batch10_Clarification_Ledger|clarification ledger]].
+> **Consolidated clarification (November 27, 2026):** Wiley and Emily voice interviews (Nov 27, 2026, 22:35 and 23:05): Vigor confirmed; no additional Lunitari terms recalled; Diane saw a city, possibly home, and childhood flashes; exact recovered information and complete removal are not established. Wiley declined further memory clarification to avoid spoilers. Mirage’s former work for Modrons is player-only. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 10 - Reconstruction Record#Source 06|clarification ledger]].

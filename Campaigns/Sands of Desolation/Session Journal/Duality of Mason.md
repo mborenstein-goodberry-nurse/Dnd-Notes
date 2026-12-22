@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 37
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "The company awakens at the Mechanical Wonders guild hall, where Thrax requests a delivery from the industrial center. The party meets Kona, who is investigating disappearances and identifies the requested alloy as attuned to necromancy. Arthur and Thornwick reunite with the group, which ends the session amid renewed unrest near the guild."
 tags: []
@@ -32,8 +28,10 @@ gameDate: Unknown (historical date not verified)
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]], [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]], [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
+> > > > - [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
 > > > > - [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona Threeman]] <span class="new-tag">new</span>
+> > > > - [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
 > > > > - Remaining attendance unverified
 > > >
 > > > > [!todo|brown no-title no-icon]
@@ -70,7 +68,7 @@ gameDate: Unknown (historical date not verified)
 > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] repairs the [[Campaigns/Sands of Desolation/Other/Aceso Aid|cart]]; [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] and [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] fail to hitch it, but [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] succeeds. The group navigates crowds and riots to deliver the alloy. Kona questions its intended use, but [[Worlds/Astodan/People/Thrax|Thrax]] does not elaborate.
 > > ---
 > > **The party reunites**
-> > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]] and [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] emerge from the carts. [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] dispels an enlargement effect when Thornwick sits on Weary; Weary uses [[The Wanderer's Guide to the Multiverse/Spells/Vortex Warp|Vortex Warp]] and a surge knocks members of the group prone. [[Worlds/Astodan/People/Gork|Gork]] is identified as Thornwick’s personal assistant. At a tavern, Ozzy steals coins while Kona performs and Arthur and Thornwick drink. Kona later slips out into riots outside the guild hall, where guards hold back the crowd with pikes.
+> > - [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]] and [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] emerge from the carts. [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] dispels an enlargement effect when Thornwick sits on Weary; Weary uses [[The Wanderer's Guide to the Multiverse/Spells/Vortex Warp|Vortex Warp]] and a surge knocks members of the group prone. [[Worlds/Astodan/People/Gork|Gork]] is identified as Thornwick’s personal assistant. At a tavern, Ozzy steals coins while Kona performs and Arthur and Thornwick drink. Kona later slips out into riots outside the guild hall, where guards hold back the crowd with pikes.
 >
 > > [!footer]
 > > **Previous Session:** [[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]]
@@ -95,15 +93,15 @@ The party travels to the industrial center <span class="new-tag">new</span> in [
 
 ### The party reunited
 
-[[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]] and [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] emerge from the carts and reunite with the group. Thornwick sits on Weary, but [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] dispels an effect responsible for Thornwick’s large size. [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] uses [[The Wanderer's Guide to the Multiverse/Spells/Vortex Warp|Vortex Warp]] and experiences a Wild Magic surge that knocks members of the group prone. [[Worlds/Astodan/People/Gork|Gork]] <span class="new-tag">new</span> is identified as Thornwick’s personal assistant.
+[[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]] and [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] emerge from the carts and reunite with the group. Thornwick sits on Weary, but [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] dispels an effect responsible for Thornwick’s large size. [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] uses [[The Wanderer's Guide to the Multiverse/Spells/Vortex Warp|Vortex Warp]] and experiences a Wild Magic surge that knocks members of the group prone. [[Worlds/Astodan/People/Gork|Gork]] <span class="new-tag">new</span> is identified as Thornwick’s personal assistant.
 
 The notes also describe Weary showing something involving a body to Arthur and Thornwick and quelling rumors, but do not establish whose body is involved or what rumors are addressed.
 
-At a tavern run by Arnald <span class="new-tag">new</span>, a human, [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] sneaks around and steals coins. [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] performs in the tavern as [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]] and [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] drink.
+At a tavern run by Arnald <span class="new-tag">new</span>, a human, [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] sneaks around and steals coins. [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] performs in the tavern as [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]] and [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] drink.
 
 After discussing the town, the group remains near the tavern. [[Campaigns/Sands of Desolation/The Party/Kona Threeman|Kona]] slips out into the riots around the [[Worlds/Astodan/Organizations/Mechanical Wonders|Mechanical Wonders]] guild hall, where guards hold the crowd back with pikes. The session ends amid the unrest.
 
-The returning companions had been on a separately played expedition through the Wastes to seek Thornwick’s son. They acquired Gork as a sidekick and guide; see [[Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition|Wastes expedition]] for the undated account.
+The returning companions had been on a separately played expedition through the Wastes to seek Thornwick’s son. They acquired Gork as a sidekick and guide; see [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 11|Wastes expedition]] for the undated account.
 
 ## ✧ Questions & Mysteries
 
@@ -117,6 +115,6 @@ The returning companions had been on a separately played expedition through the 
 >
 > **Sources:** IMG_8056.HEIC, IMG_8057.HEIC and IMG_8058.HEIC, under Reconstruction/Sands of Desolation/Sources/Zach’s notes. The original journal is an unfilled template. Starred table remarks concerning the session title are omitted from the in-character account. Kona Threeman is player-confirmed; Karnet spelling is player-confirmed by later evidence; Gork and Arnald spellings remain provisional. The third page is dated July 25 and explicitly marks the session end; its starred Order’s Demand line is not treated as a completed action here, since the August 1 page records that action. The reference to Arthur remembering a name (possibly “Beledrama”) is unclear. The notes describe missing brothers in the public encounter and a brother’s disappearance as the motivation for the guild investigation; the exact number and relationship are unverified. The initial basin/container and delivered alloy are recorded in sequence without assuming their precise relationship. The spell name Vortex Warp is inferred from “vortex warps.” The body/rumors line is ambiguous. Player review: Zach’s replacement PC Kona is a French-accented, frequently smoking kobold; Initial recollection suggests Bard, possibly College of Eloquence; Session 38’s recorded Order’s Demand also supports possible Order Domain Cleric levels. Class/subclass remain unverified pending Zach. Arthur and Thornwick’s return supported; Isabelle, Jonks and Nocturne attendance unknown. Player recalls Kona likely inspired the riot over living conditions. Karnet is familiar and becomes relevant later (OOC only). Ozzy became attached to Gork; timing/context unknown. Other questions remain open. Class and exact individual sheet level remain unverified; worldbuilding review uses shared level 13.
 >
-> **Later evidence:** [[SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|Arcana Unleashed supplemental evidence]]. Karnet is the confirmed spelling; other historical questions remain open.
+> **Later evidence:** [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 05|Arcana Unleashed supplemental evidence]]. Karnet is the confirmed spelling; other historical questions remain open.
 >
-> **Review:** [[SOD_Phase3_Batch12_Session37_Initial_Review|Session 37 initial review]].
+> **Review:** [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 01|Session 37 initial review]].

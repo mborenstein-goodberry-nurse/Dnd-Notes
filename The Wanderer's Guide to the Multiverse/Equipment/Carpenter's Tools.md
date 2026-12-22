@@ -5,7 +5,7 @@ Skill at carpentry enables a character to construct wooden structures. A carpent
 
 **_Components._** Carpenter's tools include a saw, a hammer, nails, a hatchet, a square, a ruler, an adze, a plane, and a chisel.
 
-**_[[History]]._** This tool proficiency aids you in identifying the use and the origin of wooden buildings and other large wooden objects.
+**_[[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]]._** This tool proficiency aids you in identifying the use and the origin of wooden buildings and other large wooden objects.
 
 **_[[Investigation]]._** You gain additional insight when inspecting areas within wooden structures, because you know tricks of construction that can conceal areas from discovery.
 

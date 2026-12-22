@@ -39,3 +39,7 @@
 If Calendarium changes its internal settings API, automatic creation will stop working rather than silently modifying its data file. Follow the beginner troubleshooting guide to create a matching calendar manually until the integration is reviewed.
 
 [[#Development Note - Automatic Campaign Calendars|Back to top]]
+
+## Stage 9 runtime follow-up — December 21, 2026
+
+The original missing-calendar error above was superseded after the owner reproduced an unprocessed template in the controlled runtime test. Regular Session Journal creation now warns and continues with `gameDate: "Not set"` and no `fc-date` if the date is unavailable. A valid calendar still produces the same captured date. Recheck generation with a valid calendar, a renamed/missing calendar and an unavailable API in a disposable vault. See [[Stage 9 - Pass 4 Review]]. Live retest pending.

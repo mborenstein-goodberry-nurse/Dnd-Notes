@@ -1,7 +1,7 @@
 ---
 type: Quest
-subtype: Lore
-priority: 1
+subtype: Setup
+priority: 0
 date: 12-01-2025
 campaign: Sands of Desolation
 world: Astodan
@@ -17,6 +17,7 @@ people: []
 places: []
 organizations: []
 mysteries: []
+aliases: []
 ---
 ### [[Sands of Desolation Setup Quest]]
 
@@ -28,16 +29,18 @@ mysteries: []
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `=this.subtype`
 > >
-> > **Priority:** `INPUT[inlineSelect(option(1, Urgent and Important), option(2, Important), option(3, Urgent/Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
+> > **Priority:** `INPUT[inlineSelect(option(0, Initial Setup), option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
-> > **Quest Giver:** `=this.questGiver`
+> > **Quest Giver:** `=choice(none(this.questGiver), "—", this.questGiver)`
 > >
 > > **Assigned:** `=this.assigned`
 > >
 > > **Quest #:** `=this.questNum`
+> >
+> > **Aliases:** `INPUT[inlineList:aliases]`
 
 #### Overview
 
@@ -51,11 +54,11 @@ This is your first quest: to set up the campaign!
 
 - [x] Create a Calendar (Title it the Campaign's Title)
 - [x] Create your Character
-	- [x] Create Character in [[Campaigns/Sands of Desolation/The Party/Da Party|The Party]]
-	- [x] Link it in [[Campaigns/Sands of Desolation/Sands of Desolation|The Campaign]]
+	- [x] Create Character in [[The Party]]
+	- [x] Link it in [[Sands of Desolation|The Campaign]]
 - [x] If there are any custom rules or modules:
 	- [x] Put them in World Almanac/Other
-	- [x] Link them in [[Campaigns/Sands of Desolation/Sands of Desolation|The Campaign]]
+	- [x] Link them in [[Sands of Desolation|The Campaign]]
 - [x] If there is a map available, create it in Maps
 - [x] Enjoy!
 

@@ -1,28 +1,35 @@
 ---
 type: Quest
-subtype: Lore
+subtype: Investigation
 priority: 2
-questNum: 48
+questNum: 18
 date: 04-15-2026
 campaign: Sands of Desolation
 world: Astodan
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
+gameDate: Not set
 pixel-banner-flag-color: blue
 fc-category: Quests
-status: Undiscovered
+status: Completed
 reconstructionOriginalStatus: Completed
-summary: Find the [[Castle Ravenbrook]] to see if there's a way into the [[City of Brass]]
+summary: Reached Castle Ravenbrook and obtained Frail Grim’s suggested route into the Shadowfell City of Brass in Session 65.
 tags: []
-questGiver: []
-assigned: null
-people: []
-places: []
+questGiver: '[[Narci]]'
+assigned: '[[We Go Under Mourn]]'
+people:
+- '[[Narci]]'
+- '[[Caspian]]'
+- '[[Frail Grim]]'
+- '[[Bernard]]'
+places:
+- '[[Shadowfell (Astodan)]]'
+- '[[City of Brass (Shadowfell)]]'
+- '[[Castle Ravenbrook]]'
 organizations: []
-mysteries: []
+mysteries:
+- '[[The Raven Queen''s Imprisonment]]'
+party: Shadowfell
+aliases: []
 ---
 ### [[Find the Castle Ravenbrook]]
 
@@ -34,38 +41,43 @@ mysteries: []
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `INPUT[inlineSelect(option(Crafting), option(Delivery), option(Diplomacy), option(Errand/Shopping), option(Fetch), option(Infiltration), option(Investigation), option(Lore), option(Neutralization), option(Rescue), option(Restoration), option(Survival), option(Other)):subtype]`
 > >
-> > **Priority:** `INPUT[inlineSelect(option(1, Urgent and Important), option(2, Important), option(3, Urgent/Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
+> > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
-> > **Quest Giver:** `=this.questGiver`
+> > **Quest Giver:** `=choice(none(this.questGiver), "—", this.questGiver)`
 > >
 > > **Assigned:** `=this.assigned`
 > >
+> > **Party:** `=this.party`
+> >
 > > **Quest #:** `=this.questNum`
+> >
+> > **Aliases:** `INPUT[inlineList:aliases]`
 
 #### Overview
 
+Find Castle Ravenbrook, one of Narci’s suggested sources of help, and determine whether its occupant can provide a way into the City of Brass.
 
-
-Find [[Castle Ravenbrook]] to see if there's a way into the [[City of Brass]]
 
 #### Progression
 
-
-
 - [x] Find [[Castle Ravenbrook]]
-- [x] See if there's a way into the [[City of Brass]]
+- [x] Determine whether there is a way into the [[City of Brass (Shadowfell)|City of Brass]]
+
 
 #### Developments
+
+- **[[We Go Under Mourn]] (Session 63):** Narci suggests the castle; the party chooses it as their first destination.
+- **[[The Shadows Loom]] (Session 64):** Caspian guides the party toward the castle via Grobnak Peak.
+- **[[Castlevania]] (Session 65):** The party reaches the castle, meets Frail Grim and receives a suggested route via the sewers, undercity and upper city (as clarified by A28 in the [[Waffles cries after a rock|Session 66]] opening recap). The original objective is complete; actually entering the city is a separate step in [[Sever the Planar Connection]].
 
 
 #### Rewards
 
+A possible route into the Shadowfell City of Brass; no guaranteed safe passage or external reward established.
 
-
-A way into [[Castle Ravenbrook]]
 
 #### Related Entities
 ```dataviewjs

@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 25
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "The company fights worm-infested defenders inside a Caldera library, presses deeper into the stronghold, and enters the first part of its confrontation with the Sovereign. By the time the company faces the Sovereign, he has already killed Cinderfang, Jonks's former red-dragon master, and uses the dragon's skull in battle. Noisy Owlbear unexpectedly returns, though the circumstances are unexplained."
 tags: []
@@ -32,11 +28,8 @@ gameDate: Unknown (historical date not verified)
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] / [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] (shared body; Arthur named in the recording)
+> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]], [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
+> > > > - [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] / [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] (shared body; Arthur named in the recording)
 > > > > - [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]] — returned after fighting through Hell during the planar overlap (Wiley retrospective; mechanism unverified)
 > > >
 > > > > [!todo|brown no-title no-icon]

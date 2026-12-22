@@ -38,3 +38,12 @@ The shared Bestiary no longer records campaign appearances. The following origin
 > [!warning]- Reference boundary
 > Named bestiary lookup follows the vault’s existing convention. Local statblock-library availability is not verified; the encounter account is independent of the generic reference.
 
+
+
+## Batch 19 — Shadowfell encounters
+
+- [[We Go Under Mourn]]: [[Twig Blight]], [[Needle Blight]], [[Vine Blight]]; unusually dangerous variants, with necrotic damage observed. [[Nightwalker]] observed, not fought.
+- [[The Shadows Loom]]: [[The Wretched]], [[The Angry]], [[The Hungry]], [[The Lost]] correspond to the recorded Sorrowspawn types. Player believes these are Sorrowsworn or derivatives; exact stats not established. A25 01:25:15 DM explains they manifest from released emotions, explicitly OOC.
+- [[Castlevania]]: [[Nagpa]] (Frail Grim), [[Shield Guardian]] (Bernard); named NPCs retain campaign-specific abilities in world notes.
+
+Generic named lookups do not claim Wiley used unmodified statblocks; live Fantasy Statblocks availability untested.

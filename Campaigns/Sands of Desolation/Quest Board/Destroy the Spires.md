@@ -1,29 +1,40 @@
 ---
 type: Quest
-subtype: Delivery
+subtype: Neutralization
 priority: 2
-questNum: 49
+questNum: 19
 date: 04-09-2026
 campaign: Sands of Desolation
 world: Astodan
 location: null
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
+gameDate: Not set
 pixel-banner-flag-color: blue
 fc-category: Quests
-status: Undiscovered
+status: Completed
 reconstructionOriginalStatus: Active
-summary: Destroy 2-3 Beacon Spires to interfere with the Planes merging
+summary: 'Completed in Session 78: two of the three Shadowfell beacons destroyed, meeting Chalar-Nali’s requirement. One remains standing and two Light Bombs remain available; severance is unverified.'
 tags: []
-questGiver: []
-assigned: null
-people: []
-places: []
+questGiver: '[[Chalar-Nali]]'
+assigned: '[[Rest in Embers]]'
+people:
+- '[[Chalar-Nali]]'
+- '[[Thornwick]]'
+- '[[Damien Castellanos]]'
+- '[[Jonks]]'
+- '[[Waffles]]'
+- '[[Frell]]'
+- '[[Slick]]'
+places:
+- '[[Ember''s Rest]]'
+- '[[Shadowfell (Astodan)]]'
+- '[[City of Brass (Shadowfell)]]'
 organizations: []
-mysteries: []
+mysteries:
+- '[[The Necrotic Spires]]'
+- '[[The Fox''s Rise to Power]]'
+party: Shadowfell
+aliases: []
 ---
 ### [[Destroy the Spires]]
 
@@ -35,45 +46,49 @@ mysteries: []
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `INPUT[inlineSelect(option(Crafting), option(Delivery), option(Diplomacy), option(Errand/Shopping), option(Fetch), option(Infiltration), option(Investigation), option(Lore), option(Neutralization), option(Rescue), option(Restoration), option(Survival), option(Other)):subtype]`
 > >
-> > **Priority:** `INPUT[inlineSelect(option(1, Urgent and Important), option(2, Important), option(3, Urgent/Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
+> > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
-> > **Quest Giver:** `=this.questGiver`
+> > **Quest Giver:** `=choice(none(this.questGiver), "—", this.questGiver)`
 > >
 > > **Assigned:** `=this.assigned`
 > >
+> > **Party:** `=this.party`
+> >
 > > **Quest #:** `=this.questNum`
+> >
+> > **Aliases:** `INPUT[inlineList:aliases]`
 
 #### Overview
 
-
-
-There are 3 great beacons working to converge the planes together. If we can disable 2 of them, we stand a fighting chance to prevent the planes merging. We'll use their light bombs (2 per) at the base of the spires to disable them. We could gain their assistance if we did, and it would prevent the planes merging. She can also provide a way into the [[City of Brass]]
+[[Chalar-Nali]] reports that three great beacons are converging the planes around the [[City of Brass (Shadowfell)|City of Brass]]. Disabling at least two gives a fighting chance of keeping the planes separate. The group accepts her request and receives a map, weapons and six [[Light Bomb|Light Bombs]]. This is a concrete supporting mission for [[Sever the Planar Connection]], not proof that disabling the beacons alone ends the merger.
 
 #### Progression
 
-
-
-- [x] Procure means of Destruction (Light Bombs)
-- [x] Find our way to the First Beacon 
-- [x] Plant Bombs
-- [x] Detonate Bombs ([[#Additional Details|See below]])
-- [ ] Find our way to the Second Beacon 
-- [ ] Plant Bombs
-- [ ] Detonate Bombs ([[#Additional Details|See below]])
+- [x] Obtain the means to disable the beacons (six Light Bombs)
+- [x] Obtain a map and directions
+- [x] Reach the first beacon
+- [x] Disable the first beacon
+- [x] Reach and disable the second beacon
+- The effect on convergence and any optional third-spire assault belong to [[Sever the Planar Connection]], not the completed minimum requirement.
 
 #### Developments
 
+- **[[Rest in Embers]] (Session 67):** The party accepts the mission, receives the map and distributes three devices each to [[Thornwick]] and [[Damien Castellanos|Damien]]. The group sets out toward the nearest visible spire; no beacon has yet been disabled.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Here comes Trouble, and make it Double|Here comes Trouble, and make it Double]] (Session 72):** The party approaches the first spire and observes two Nightwalker guardians.
+- **[[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]] (Session 75):** Damien and Thornwick activate two Light Bombs together. The first spire is destroyed; four bombs remain, assuming no further losses. Waffles and Thornwick regain partial mobility.
+- **[[Campaigns/Sands of Desolation/Session Journal/Skull and Bones|Skull and Bones]] (Session 76):** The party selects the northern spire and ends approximately half a day away. The group reiterates that disabling two spires is required to obtain a secret castle route.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/A Change of Feathers|A Change of Feathers]] (Session 77):** Frell and Slick agree to assist with the northern spire and offer information about a secret city entrance after its destruction.
+- **[[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]] (Session 78):** Thornwick deploys two Light Bombs; the northern spire is destroyed. The required two beacons are disabled. The shared body is destroyed in the blast. Completed. The promised route is not yet disclosed in the journal.
+- **Supplemental confirmation (December 13, 2026):** Two spires destroyed in total; the third remains standing. Two Light Bombs remain available, with individual custody unknown. Their possible future use against the third spire or the Fox’s lair is not an adopted objective.
 
 #### Rewards
 
-
-
-1. Gain the assistance of the remaining armies of [[Ember's Rest]] and the [[Shadar-Kai]] 
-2. Prevent the planes merging 
-3. Find a way into the City of Brass, to save [[Thornwick]]'s Son
+Potential assistance from the surviving [[Shadar-Kai]], information about an entry route to the city, and a chance to interfere with convergence. No guarantee of success or of reaching Thornwick’s son.
 
 #### Related Entities
 ```dataviewjs
@@ -161,14 +176,5 @@ for (const [heading, values] of categories) {
 
 #### Additional Details
 
+See [[Light Bomb]] for recorded magical properties, simultaneous paired use, and the warning concerning active Fox taint. Each spire is reportedly guarded by one or two [[Nightwalker|Nightwalkers]]. Two of the three beacons have been destroyed; the assigned minimum is fulfilled. The original one-minute countdown recorded in Session 67 was explicitly revised at the table to **three rounds** in Session 75. The earlier instruction remains historical evidence.
 
-How to ignite the [[Light Bomb]]s:  ^13b20e
-1. Open the casing  ^441d5b
-2. Pull out the large cylindrical switch, rotate it, and push it back down 
-3. After 3 rounds, it will erupt, eradicating anything tainted by the [[Fox]] 
-	1. Those cursed by the fox will also be eradicated 
-	2. [[Nightwalker]]s will also be eradicated 
-4. Once the timer starts, they ***cannot*** be stopped 
-5. We ***MUST*** set both of them off on the **same turn** 
-
-Something to note: When the creatures take notice of us, they will destroy anything associated with it

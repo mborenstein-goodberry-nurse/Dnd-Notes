@@ -12,18 +12,18 @@ location: '[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]'
 home: null
 origin: null
 affiliations:
-- organization: '[[Worlds/Astodan/Organizations/Arcana Unleashed]]'
+- organization: '[[Worlds/Astodan/Organizations/Arcana Unleashed|Arcana Unleashed]]'
   role: Historical member
-  status: Unknown (present day)
-  certainty: Confirmed (retrospective OOC)
+  status: Former
+  certainty: Confirmed retrospective roster; group disbanded
 relations:
 - person: '[[Worlds/Astodan/People/Thrax|Thrax]]'
-  type: Reported patron of
-  certainty: Reported (Session 37; nature unknown)
+  type: Individual who reports Karnet as patron
+  certainty: S37 reported patronage; exact class and arrangement unknown
 aliases:
 - Kharnet
 summary: Historical Arcana Unleashed member, reported patron of Thrax, and inviter to the royal ball.
-portrait: null
+portrait: '[[z_Assets/Sands of Desolation/Karnet - Character Portrait.webp]]'
 tags: []
 ---
 # Karnet
@@ -61,6 +61,8 @@ tags: []
 ## Description
 
 A historical member of [[Worlds/Astodan/Organizations/Arcana Unleashed|Arcana Unleashed]] and a figure with access to the royal gathering in Sirvanna. The Session 37 account identifies Karnet as [[Worlds/Astodan/People/Thrax|Thrax]]’s patron, but the nature of that relationship, Karnet’s position and motives are not established. Karnet later personally invites the party to the royal ball.
+
+*Player-supplied December 2026 character reference depicts blue-gray skin, dark hair and horns, green eyes, and purple-and-gold regalia. The artwork does not establish ancestry, equipment mechanics, time period or identity with Skeletor.*
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -300,5 +302,16 @@ if (mysteries.length) {
 
 ## Additional Details
 
+An invitation demonstrates access to the royal gathering but not personal attendance, political office or military authority. No direct later sighting displaces the S38 public checkpoint; the S86.5 vision remains private. Neither his reported tiefling ancestry nor shared historical affiliations establish the Skeletor theory.
+
 > [!warning]- ✧ Out-of-Character Knowledge
-> The December 1 conversation confirms the historical roster and spelling Karnet. His individual portrait was still unfinished. The nature of his patronage and the royal unveiling remain questions for the DM. Source: [[SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|Arcana Unleashed supplemental evidence]].
+> The December 1 conversation confirms the historical roster and spelling Karnet. His individual portrait was still unfinished. The nature of his patronage and the royal unveiling remain questions for the DM. Source: [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 05|Arcana Unleashed supplemental evidence]].
+
+> [!warning]- Batch 22 player theory (OOC)
+> Mason strongly suspects Karnet is Skeletor following Emily’s attempted explanation and Wiley’s smile. This is not established identity. See [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Karnet Is Skeletor Theory|Karnet Is Skeletor Theory]].
+
+> [!warning]- Private evidence — [[The Unforgetting]]
+> Appears worn and unhappy during the procedure; no specific action or motive established. Reported vision from Soren’s perspective, not independently verified historical fact or party knowledge.
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Emily’s May 13, 2026 description identifies Karnet as a tiefling, widely traveled and highly knowledgeable, and characterizes him as somewhat suspicious. This is retrospective player testimony, not evidence of allegiance or confirmation that Karnet is Skeletor. Her old group roster named Drax; Wiley’s later correction confirms Thrax.

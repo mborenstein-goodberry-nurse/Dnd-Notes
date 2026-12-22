@@ -3,7 +3,7 @@ type: Quest Board
 date: 02-07-2026
 campaign: The Monster Under Hollow Mountain
 world: Daniel's Monster of the Week
-banner: z_Assets/Quest Board.png
+banner: z_Assets/System/Quest Board.png
 banner-x: 49
 banner-y: 62
 ---

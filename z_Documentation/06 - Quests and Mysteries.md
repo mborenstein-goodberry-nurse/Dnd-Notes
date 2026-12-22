@@ -30,7 +30,7 @@ The two types of records serve different purposes, even when they concern the sa
 | Session Journal | Record what actually happened during a particular session | The party inspected the shipment's abandoned wagon | `Campaigns/<Campaign>/Session Journal/` |
 | General campaign note | Keep related material that does not belong in a more specific note, such as a theory | A possible connection between the lanterns and an old ward | Use the campaign's New Note control |
 
-A quest can be completed without answering a related mystery. A mystery can be answered without completing a related quest. Linking them makes the connection visible; it does not synchronize their statuses.
+A quest can be completed without answering a related mystery. A mystery can be answered without completing a related quest. Linking them makes the connection visible; it does not synchronize their statuses. A Mystery exists to gain knowledge and answer its primary questions. An action beyond answering those questions belongs in a related Quest when the party or a character actually adopts that objective. Self-directed and personal objectives are valid quests; do not invent a quest merely because a possible course of action exists.
 
 You do not need to create a Quest for every minor errand or a Mystery for every passing curiosity. Create a dedicated record when an objective or question is worth revisiting across sessions, when it involves several clues or steps, or when losing track of it would make the story harder to follow. A short entry in the Session Journal is sufficient for smaller matters.
 
@@ -68,6 +68,8 @@ A property holds structured information that the vault can read. The prose below
 | `date` | Real-world creation date | Records when this note was made, not necessarily when the party accepted the objective. |
 | `questGiver` | A single link to the known giver, or empty | Shown in the overview and used to identify the giver in related-quest displays. |
 | `assigned` | Link to the Session Journal in which the quest was assigned, or empty | Shown in the overview. Set this when the assignment session is known. |
+| `party` | Optional: Shared, Material Plane, Shadowfell, or empty | Sands of Desolation: generated empty and shown in the overview; the party assignment controls the Quest Board groups. Use Shared only when both parties have an established responsibility. Do not assign retrospectively just because of participation. |
+| `aliases` | List of alternate names: `[]` | Editable Aliases control; preserve established alternate names and old spellings without creating duplicate records. |
 | `people` | List of links | People significantly involved in the quest, including PCs or NPCs. |
 | `places` | List of links | Locations relevant to the objective. Can populate reverse lists on those places and their parent regions. |
 | `organizations` | List of links | Groups involved in the quest. Populates related-quest lists on Organization notes. |
@@ -75,21 +77,43 @@ A property holds structured information that the vault can read. The prose below
 | `fc-calendar`, `fc-date`, `fc-category`, `gameDate` | Calendar information | Records the in-game date at creation where available; see below. |
 | `tags` | Optional tags | Additional categorization. Not a replacement for the `type`, `campaign`, or relationship fields. |
 
-The `questGiver` field is initialized as an empty list in the current template, but its relationship queries read it as a single link. When a giver is known, use a single linked value; put additional involved people in `people` and explain their roles in the prose. The underlying representation for a single giver is `questGiver: "[[Mira Vale]]"`. Do not put several links into this field and assume the current tables will recognize them all.
+The `questGiver` field is initialized as an empty list in the current template, but its relationship queries read it as a single link. When a giver is known, use a single linked value; put additional involved people in `people` and explain their roles in the prose. The underlying representation for a single giver is `questGiver: "[[Mira Vale]]"`. Do not put several links into this field and assume the current tables will recognize them all. The Quest Overview displays an em dash (—) for an empty or unset giver and a clickable link when a giver is known. This is a presentation fallback; leave the underlying metadata empty rather than entering a placeholder string.
 
-**Mission Type choices:** Lore, Errand/Shopping, Fetch, Delivery, Infiltration, Investigation, Survival, and Other. Choose the best fit; this is descriptive and does not affect the Main Quest algorithm. The special generated Setup Quest uses `Setup`.
+### Mission type standard
+
+The 13 regular choices are alphabetical, with Other last. The special campaign Setup Quest uses `Setup` exclusively and does not offer the regular mission type selector. New regular quests default to Other until classified.
+
+| Mission Type | Primary objective |
+| --- | --- |
+| Crafting | Create, modify, or improve an item, magical effect, or other tangible creation. |
+| Delivery | Transport something already in the party’s possession to a designated recipient or destination. |
+| Diplomacy | Establish alliances, negotiate agreements, or reconcile opposing individuals or factions. |
+| Errand/Shopping | Purchase goods, arrange services, or complete a routine task on someone’s behalf. |
+| Fetch | Locate, acquire, and secure a designated person, object, or resource, returning it if required. |
+| Infiltration | Gain access to or penetrate a restricted, guarded, or hostile location. |
+| Investigation | Discover facts, determine whereabouts, identify causes, or establish what happened. |
+| Lore | Acquire knowledge about history, mythology, magic, or the nature of the world. |
+| Neutralization | Defeat, destroy, disable, or contain an identified threat. |
+| Rescue | Free or save an individual or group from captivity, danger, or unwilling confinement. |
+| Restoration | Return a person, place, or thing to a desired condition, function, or state. |
+| Survival | Endure, escape, or overcome an immediate danger to oneself or one’s companions. |
+| Other | Complete an objective that does not meaningfully fit any established mission type. |
+
+**Classify by the primary intended outcome, not every action required to achieve it or a fallback plan.** Fetch acquires/retrieves; Delivery transports an already-acquired target; Rescue frees a target from danger; Restoration restores a condition rather than freedom. Investigation answers a specific question, while Lore gains broader knowledge. Infiltration seeks access, not merely entry as a step toward a different objective. Neutralization stops a threat, while Survival prioritizes enduring or escaping it. Crafting creates/improves, while Restoration returns to a desired condition; commissioned purchases or services are Errand/Shopping. Keep Other for genuinely unmatched or underspecified objectives. Do not force unused categories onto quests.
+
+Mission type is descriptive and does not affect priority, party assignment, completion status or the Main Quest algorithm.
 
 ### Dates and the assignment session
 
 The template reads the current date of the Calendarium calendar named for the campaign. When successful, it writes the date into `fc-date` (year, month, day) and its readable form into `gameDate`, with `fc-calendar` identifying the calendar and `fc-category` set to `Quests`. These record the date at creation, not an independently verified date of assignment or completion.
 
-Unlike a standard Session Journal, a Quest can be created without a configured calendar: the template omits `fc-date` and uses `gameDate: "Not set"` if it cannot obtain the date. If you create the note after the session in which the objective was assigned, check whether the recorded date represents what you intend. Set `assigned` to the actual journal, and only correct the in-game date if known. Do not invent a date to fill an empty field. Changing the current calendar later does not rewrite an existing quest's stored date.
+Like a Session Journal, a Quest can be created without a configured calendar: the template omits `fc-date` and uses `gameDate: "Not set"` if it cannot obtain the date. If you create the note after the session in which the objective was assigned, check whether the recorded date represents what you intend. Set `assigned` to the actual journal, and only correct the in-game date if known. Do not invent a date to fill an empty field. Changing the current calendar later does not rewrite an existing quest's stored date.
 
 ### Use the Quest Overview and body
 
 | Section | What to put there |
 |---|---|
-| Quest Overview | Short summary, completion toggle, mission type, priority, giver, assignment and number. Some values are read from properties, others are editable controls. |
+| Quest Overview | Short summary, completion toggle, mission type, priority, giver, assignment, number and editable aliases. Sands of Desolation also displays its optional Party field; set the assignment in Properties when supported by evidence. Other campaigns do not receive this field automatically. |
 | Overview | The objective, its background, and the known conditions for success. |
 | Progression | Actionable steps, optionally written as checkboxes. |
 | Developments | Significant changes, obstacles, and outcomes, preferably in chronological order with session links. |
@@ -108,6 +132,8 @@ Example progression:
 
 Checking a box in Progression records a step; it does **not** automatically complete the quest. Use the **Completed** toggle (or edit `status`) once the objective is actually complete. If an objective has changed substantially, consider completing the original objective only if its success criteria were met and creating a follow-up quest if needed. Record failure, abandonment, or cancellation honestly rather than marking it Completed solely to hide it. The normal interface does not provide distinct failure or cancellation categories; a custom non-active status removes the quest from both standard Quest Board lists, so retain the outcome in the note and find it via the file explorer or search. Do not use custom statuses unless you understand this limitation.
 
+If an objective is put on the backburner but still intended, keep it Active and adjust priority to reflect the present focus (for example, priority 5 — Neutral). Record the pause and outstanding progress in Developments. Do not mark it Completed or introduce an unsupported On Hold status. Priority describes present pursuit, not necessarily long-term narrative importance.
+
 ### How priority determines the Main Quest
 
 The vault does not require you to designate a separate Main Quest. It chooses the eligible active quest with the **lowest numeric priority**, then the **lowest numeric quest number**. The dashboard also uses the filename as a final tie-breaker if both numbers match; the Quest Board sorts by the two numbers only. Keep quest numbers unique to avoid ambiguous ordering.
@@ -115,9 +141,9 @@ The vault does not require you to designate a separate Main Quest. It chooses th
 | Priority | Overview selector | Quest Board / Dashboard label | Use |
 |---:|---|---|---|
 | 0 | Reserved for Setup | Initial Setup | Initial campaign preparations |
-| 1 | Urgent and Important | Time-Critical | A significant objective demanding immediate attention |
+| 1 | Time-Critical | Time-Critical | A significant objective demanding immediate attention |
 | 2 | Important | Important | A major objective that is not necessarily immediate |
-| 3 | Urgent/Scheduled | Scheduled | An objective with a deadline or appointed time |
+| 3 | Scheduled | Scheduled | An objective with a deadline or appointed time |
 | 4 | Side Quest | Side Quest | A secondary objective |
 | 5 | Neutral | Neutral | Default or unprioritized objective |
 
@@ -161,7 +187,7 @@ Some existing records may have `status: Undiscovered`, a convention used to reta
 5. Set `firstSeen` to the journal where the question first arose, `lastSeen` to the most recent meaningful discovery if known, and add the relevant people, places, and organizations.
 6. Fill in what the party actually knows. Return to the dashboard to confirm that it appears in the open mystery preview, or open the full Mystery Viewer.
 
-The creation script can identify the campaign from an active note inside its campaign folder, creates the Mysteries folder if needed, and rejects empty names, invalid filename characters, and duplicate mystery filenames. Prefer a short title without a question mark; write the full question in `summary`. If you already have a note for the same question, update it rather than creating a near-duplicate every time a new clue appears.
+The creation script can identify the campaign from an active note inside its campaign folder, creates the Mysteries folder if needed, and rejects empty names, invalid filename characters, and duplicate mystery filenames. Prefer a short title without a question mark; the creation script prompts for the full question and safely serializes it into `summary`. If you already have a note for the same question, update it rather than creating a near-duplicate every time a new clue appears.
 
 ### Understand Mystery properties
 
@@ -202,6 +228,8 @@ A journal reference table includes Session Journal notes in the same campaign's 
 | Resolved | The recorded question has been answered to the level justified by the evidence. | The party confirms how and why the ward extinguishes the lights. |
 
 The status does not follow automatically from the number of clues, a quest completion, or a theory. You decide when the evidence supports a change. The template's exact label is **Partially Answered**; older notes using `Partially Resolved` are still recognized by the campaign viewers, but use the current label for new edits. Reopen a resolved mystery if later evidence genuinely undermines its answer; keep the earlier conclusion and its correction in the discoveries rather than silently rewriting history. If the new question is distinct, create a new linked Mystery instead.
+
+**Define the investigative boundary.** Resolve a mystery when its investigative purpose has been fulfilled, not merely when the first question is answered and not only when every conceivable detail is known. Important follow-up questions may remain in the same note if they serve the same investigation. Create a linked successor only when a question is sufficiently distinct and worth tracking; do not close and reopen notes just to divide closely related questions. Preserve previous clues, testimony and knowledge boundaries. For example, identifying a missing person's captor may answer an identity mystery while a rescue quest remains Active; if finding the person's location is central to that investigation, the mystery can remain Partially Answered.
 
 ### Dashboard versus Mystery Viewer
 
@@ -338,7 +366,9 @@ The result is a record of what the adventurers did, what they learned, and what 
 
 ## 6. Maintain objectives and questions during an ongoing campaign
 
-A short review after each session is usually enough. Start with the Session Journal and ask:
+A short review after each session is usually enough. For historical reconstruction, perform the same review on the affected quests and mysteries before batch closeout; there is no need to reassess the entire campaign every time. Check whether each investigation has fulfilled its purpose, whether remaining questions belong within that boundary, and whether the party has actually adopted a related actionable objective.
+
+Start with the Session Journal and ask:
 
 - Did the party accept a new objective, change an existing one, or complete one?
 - Has a deadline or new complication changed an active quest's priority?
@@ -347,13 +377,17 @@ A short review after each session is usually enough. Start with the Session Jour
 - Did a meaningful new discovery change the Mystery's `lastSeen`? Is the relevant journal linked?
 - Are there people, places, organizations or mysteries that are now materially associated with a Quest or Mystery?
 
-Update the appropriate records rather than rewriting entire histories. A Quest's summary should still tell a reader what matters about the objective; a Mystery's summary should retain the question. Keep the more detailed account in the note's history and the Session Journal.
+Update the appropriate records rather than rewriting entire histories. A Quest's summary should still tell a reader what matters about the objective; a Mystery's summary should retain its current central question(s). When adding a substantive investigative question, update the summary to reflect it. Resolve the mystery when its central question is answered; retain secondary historical uncertainties in the evidence rather than indefinitely expanding the mystery. Keep knowledge-gathering questions distinct from actionable objectives, which belong in quests. Keep the more detailed account in the note's history and the Session Journal.
 
 **Recommended recordkeeping:** Separate confirmed information from suspicions, distinguish a witness's claim from a verified discovery, and do not present information the character could not know as if the party had learned it. Keep theories and out-of-character information separate from factual records. Link to supporting records when useful, using a full path with a short display alias if names are ambiguous. For example, `[[Campaigns/Example Campaign/Session Journal/Trouble in Briarford|Trouble in Briarford]]` reads as the journal title while identifying the intended note. Record the numerical session reference outside the link where it adds useful chronological context.
 
 Completing or resolving a record is not the same as deleting it. Retaining old quests and mysteries preserves the adventure's history and lets the relationship tables continue to provide context later.
 
 ↑ [[#Chapter 6 — Quests and Mysteries|Back to top]]
+
+### Preserve player theories without promoting them to canon
+
+Record an OOC theory in the appropriate player-knowledge or theory record, with the exact relevant statement, attribution, date or source locator, degree of certainty, and competing explanations where useful. Distinguish a participant’s inference, a GM reaction, explicit GM assent, and an established in-world discovery. A reaction is not confirmation; even explicit OOC confirmation is not automatically character knowledge. Keep OOC evidence in clearly labeled, appropriately restricted sections and cross-reference the theory from affected notes without merging identities or changing canonical relationship properties prematurely. Do not invent discovery dates for OOC-only mysteries. Review supporting and contradictory evidence through play, without a mandatory escalation deadline or spoiler-seeking questions. A collapsed callout is not access control.
 
 ## 7. Troubleshooting
 

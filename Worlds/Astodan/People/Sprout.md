@@ -4,21 +4,27 @@ subtype: NPC
 date: 11-30-2026
 world: Astodan
 campaigns:
-  - Sands of Desolation
+- Sands of Desolation
 status: Alive
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]]"
+statusAsOf: '[[All''s Well That Ends Well]]'
 attitude: Helpful
-location: "[[Worlds/Astodan/Places/Sirvanna|Sirvana]]"
-home:
-origin:
+location: '[[Arthur''s Family Farm]]'
+home: null
+origin: null
 affiliations: []
 relations:
-  - person: "[[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]]"
-    type: Warlock familiar of
-    certainty: Confirmed by player review (Session 34)
+- person: '[[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]]'
+  type: Former warlock familiar’s summoner
+  certainty: Confirmed by player review (Session 34)
+- person: '[[Campaigns/Sands of Desolation/Other/Soren|Soren]]'
+  type: Reported adoptive caretaker
+  certainty: Reported by Soren (Session 50)
+- person: '[[Worlds/Astodan/People/Stan Callahan-Morgan|Stan Callahan-Morgan]]'
+  type: Probable caretaker
+  certainty: Probable
 aliases: []
-summary: Carrot golem warlock familiar of Arthur Morgan; rediscovered in the party cart.
-portrait:
+summary: Carrot golem formerly familiar to Arthur; presented to his adoptive father Stan in Session 80.
+portrait: null
 tags: []
 ---
 # Sprout
@@ -55,7 +61,7 @@ tags: []
 
 ## Description
 
-Sprout is the carrot golem warlock familiar of [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]]. No individual statistics or additional powers are established.
+A carrot golem formerly the warlock familiar of [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]]. Soren later says he adopted Sprout after Arthur’s apparent death. Weary presents Sprout to Arthur’s adoptive father [[Stan Callahan-Morgan]] in Session 80; Stan is the probable caretaker. No individual statistics, transfer or severance of the familiar bond, or additional powers are established.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -287,9 +293,20 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
+- **[[We find Thornwick's Son]] (Session 13):** The party attempts unsuccessfully to teach Sprout a backflip.
+- **[[A Deal Broken]] (Session 16):** Introduced to Jonks as Arthur’s carrot-shaped companion.
 - **[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]]:** Owlbear finds Sprout hidden in the cart; primarily a humorous rediscovery, not a new introduction.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex|Code Names for Gay Sex]] (Session 50):** Suffers fire damage in the coach; later carried away by [[Campaigns/Sands of Desolation/Other/Soren|Soren]], who states he adopted Sprout following Arthur’s death. His intervening whereabouts before the Session 80 handover are unconfirmed.
+
+- **[[All's Well That Ends Well]] (Session 80):** Weary presents Sprout to Stan as a remembrance of Arthur. Owner believes Sprout remained with Stan; last known location is the family farm. Continued existence raises questions about Arthur but does not establish the mechanism.
+
 ## Additional Details
+
+### Mechanical continuity (OOC)
+
+- **Companion:** carrot golem, formerly Arthur's warlock familiar. Soren reports adopting him after Arthur's apparent death (S50); presented to Stan S80. Neither transfer of a magical familiar bond, its persistence, nor a new Warlock class component follows.
+- Fire damage in S50 and continued existence are historical evidence; no individual statblock, level, HP, powers or confirmed later whereabouts. Last known at Arthur's family farm, probable caretaker Stan.
 
 > [!warning]- Reconstruction provenance
 > Player review (November 29, 2026); exact earlier familiar history not reconstructed here.

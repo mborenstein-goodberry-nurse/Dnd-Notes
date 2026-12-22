@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 30
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "Noisy Owlbear defeats the Dracohydra, but his hostile double convinces Jonks and Nocturne that the original is dangerous. After a confrontation within the party, the group discovers a deck of magical cards and several companions draw from it, with Mirage’s alignment changes and several other consequences remain unclear."
 tags: []
@@ -32,8 +28,8 @@ gameDate: Unknown (historical date not verified)
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]], [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]], [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], [[Campaigns/Sands of Desolation/The Party/Mirage|Mirage]], [[Campaigns/Sands of Desolation/The Party/Jingles|Jingles]], Nocturne Stormclaw
+> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]], [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], [[Campaigns/Sands of Desolation/The Party/Jingles|Jingles]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]], [[Campaigns/Sands of Desolation/The Party/Mirage|Mirage]], Nocturne Stormclaw, [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]]
 > > >
 > > > > [!todo|brown no-title no-icon]
 > > > > ### Locations

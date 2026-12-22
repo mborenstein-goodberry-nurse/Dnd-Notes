@@ -4,7 +4,7 @@ subtype: PC
 date: 11-15-2026
 campaign: Sands of Desolation
 world: Astodan
-player: Zach Glass
+player: Zach
 race: '[[Satyr]]'
 class:
 - '[[The Wanderer''s Guide to the Multiverse/Classes/Druid/Druid|Druid]]'
@@ -15,6 +15,7 @@ subclass:
 level: 13
 startingLevel: 12
 status: Dead
+attitude: Helpful
 statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer|Death of a Wanderer]]'
 home: null
 location: '[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]'
@@ -23,15 +24,35 @@ relations:
 - person: '[[Worlds/Astodan/People/Evil Noisy Owlbear|Evil Noisy Owlbear]]'
   type: Original of hostile counterpart
   certainty: DM confirmed origin (Session 29)
+- person: '[[Worlds/Astodan/People/Vigor|Vigor]]'
+  type: Divine figure who granted blessing and guidance
+  certainty: S32 and S34; no Chosen designation
 aliases: []
-summary: Satyr adventurer; first incarnation Barbarian, second Druid/Barbarian; died in Session 36 and was cremated in Session 38.
+summary: Satyr adventurer; first incarnation Barbarian, second Druid/Barbarian; died in Session 36 and was cremated in
+  Session 38.
 image: '[[z_Assets/Sands of Desolation/Noisy Owlbear.png]]'
 tags: []
 ---
 # Noisy Owlbear
 
 > [!fas-infobox] ✧ Party Member Overview
-> ![[z_Assets/Sands of Desolation/Noisy Owlbear.png|240]]
+> ```dataviewjs
+> const portrait = dv.current().image;
+> if (portrait) {
+>   const path = typeof portrait === "string"
+>     ? portrait.replace(/^\[\[|\]\]$/g, "")
+>     : portrait.path;
+>   const file = app.metadataCache.getFirstLinkpathDest(path, dv.current().file.path);
+>   if (file) {
+>     const img = dv.el("img", "", {
+>       attr: { src: app.vault.getResourcePath(file), alt: dv.current().file.name }
+>     });
+>     img.style.width = "100%";
+>     img.style.maxHeight = "260px";
+>     img.style.objectFit = "contain";
+>   }
+> }
+> ```
 >
 > **Player:** `VIEW[{player}]`
 >
@@ -46,20 +67,22 @@ tags: []
 > **Home:** `=this.home`
 >
 > **Last Known Location:** `=this.location`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## Description
 
-**Level history (OOC):** Starting level 12 (Session 14); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. First incarnation joined at level 12 and died in Session 16; second returned at party level 13 in Session 25 and died in Session 36. Displayed level refers to the second incarnation.
+A **satyr** adventurer played by Zach. The first Owlbear joined at working level 12 in Session 14, believed to be a Barbarian (Path of the Totem Warrior); he died in Session 16. The second appeared during or before the Sovereign encounter in Session 25 at working party level 13, Druid/Barbarian (Totem Warrior; Druid subclass and level split unknown), and died in Session 36. Displayed build and level describe the second adventuring incarnation.
 
-A satyr druid who joined the adventuring company at the Voluptuous Breasts tavern in [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]]. He has repeatedly used magic, improvised solutions and a bow in the company’s adventures. His individual sheet level, subclass, appearance and earlier life are not established by the surviving sources.
-
-
+These are two documented adventuring incarnations, not proof of a single uninterrupted personal identity. Exact nature of the relationship remains unresolved; see restricted clarification below.
 
 ## Background & History
 
-Owlbear joined the company in New Phyrexia and helped guide its search for the Phantom Blades. He was killed during the journey through the Wastes, then returned by fighting through Hell while the planes were temporarily merged, according to Wiley’s retrospective clarification. He rejoined the company during the Sovereign confrontation and later entered the Infinite Mausoleum.
+**First incarnation (S14–16):** Joined the company at the Voluptuous Breasts tavern in New Phyrexia, helped seek the Phantom Blades, and was killed in the Wastes.
 
-Wiley tentatively remembers **Machaimia** as a religion started by Owlbear; the relationship to the settlement and its residents is not fully established.
+**Second incarnation (S25–36):** Appeared during or just before the Sovereign confrontation. Wiley recalls Owlbear fighting through Hell during the temporary planar merger; whether this was a return of the first person, a new incarnation, or a different individual is unknown. The second adventurer explored the Infinite Mausoleum, received Vigor’s blessing and died after touching the joined hemispheres in Session 36. Cremated S38.
+
+**Legacy:** Wiley tentatively recalls Machaimia as a religion Owlbear founded; its doctrine, membership, official settlement name and exact relationship to Meshites remain unconfirmed. [[Worlds/Astodan/People/Evil Noisy Owlbear|Evil Noisy Owlbear]] is a distinct hostile counterpart originating from the S29 surge, not simply the first incarnation.
 
 ## Personality & Motivations
 
@@ -294,13 +317,13 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Blueberry Weary|Blueberry Weary]]:** Introduced as a new adventuring character (player: **Zach Glass**, also [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]]'s player). Met the company at the Voluptuous Breasts tavern in [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]] and attempted to guide the search for the [[Worlds/Astodan/Organizations/Phantom Blades|Phantom Blades]]; whether he knew the route was unclear.
+- **[[Campaigns/Sands of Desolation/Session Journal/Blueberry Weary|Blueberry Weary]]:** Introduced as a new adventuring character (player: **Zach**, also [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]]'s player). Met the company at the Voluptuous Breasts tavern in [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]] and attempted to guide the search for the [[Worlds/Astodan/Organizations/Phantom Blades|Phantom Blades]]; whether he knew the route was unclear.
 - **[[Campaigns/Sands of Desolation/Session Journal/The Session of Surge|The Session of Surge]]:** Helped move [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] during his Wild Magic complications and attempted to help him breathe with a helmet and smith’s tools. His peyote pouch became a catalyst for further surges. A tread merchant accepted his **acorn** as payment for replacement caravan treads. Later surges created a duplicate, briefly transformed the duplicate into a turtle, and gave the original a fire aura and fire resistance. Some effects persisted toward the interlude; do not assign exact end times without evidence.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/A Deal Broken|A Deal Broken]] — Final journey:** Helped recruit [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] in a potion shop, lifted the caravan to fit its treads, and attempted to guide the party through [[Worlds/Astodan/Places/The Wastes|the Wastes]], where it lost its way. He picked up [[Campaigns/Sands of Desolation/The Party/Diane|Diane]]’s discarded note from [[Worlds/Astodan/People/Pleasure|Pleasure]] but saw only a blank page. During the pursuit by a towering skeletal creature near Foo Fighter territory, Owlbear charged into the storm, used [[The Wanderer's Guide to the Multiverse/Spells/Gust of Wind|Gust of Wind]] against the foe, and was killed. **The player confirms his death was actual, not merely an apparent defeat.** At the time of his death in Session 16, his last documented location was in the Wastes near the territorial boundary; the precise spot is unknown.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Sovereign Fight|Sovereign Fight]] (Session 25):** Returns during or just before [[Worlds/Astodan/People/The Sovereign|the Sovereign]] confrontation despite his confirmed earlier death. Wiley later clarified that Owlbear fought his way through Hell while the planes were temporarily merged. The exact mechanism of his return to life and what he told the party remain unknown. Status returns to **Active** at this checkpoint; this does not erase the earlier death.
-- **[[Campaigns/Sands of Desolation/Session Journal/Sovereign Fight Part 2|Sovereign Fight Part 2]] (Session 26):** Summoned a spirit bear to assist with healing, was struck by a dark blast and by [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] (motive unknown), and suffered a reported Strength reduction. Helped [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] remove the life-associated [[Campaigns/Sands of Desolation/Mysteries/The Hemisphere of Gideon|engine hemisphere]] and survived the fight.
+- **[[Campaigns/Sands of Desolation/Session Journal/Sovereign Fight|Sovereign Fight]] (Session 25):** Returns during or just before [[Worlds/Astodan/People/The Sovereign|the Sovereign]] confrontation despite his confirmed earlier death. Wiley later clarified that Owlbear fought his way through Hell while the planes were temporarily merged. The exact mechanism, continuity of identity and what he told the party remain unknown; do not label this a confirmed resurrection. The profile is Active at this checkpoint for the second adventuring incarnation. This does not erase the earlier actual death or establish personal identity or resurrection.
+- **[[Campaigns/Sands of Desolation/Session Journal/Sovereign Fight Part 2|Sovereign Fight Part 2]] (Session 26):** Summoned a spirit bear to assist with healing, was struck by a dark blast and by [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] (motive unknown), and suffered a reported Strength reduction. Helped [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] remove the life-associated [[Campaigns/Sands of Desolation/Mysteries/The Hemisphere of Gideon|engine hemisphere]] and survived the fight.
 - **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27):** Helps handle one dangerous [[Campaigns/Sands of Desolation/Mysteries/The Hemisphere of Gideon|engine hemisphere]] and continues with the company out of the [[Worlds/Astodan/Places/Luciferian Caldera|Caldera]].
 - **[[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]] (Session 28):** Accompanied the expedition through the goblinoid settlement, where signs referred to Machaimia; Wiley tentatively associates it with a religion Owlbear started. [[Campaigns/Sands of Desolation/The Party/Jingles|Jingles]] briefly transformed him into a baboon with [[The Wanderer's Guide to the Multiverse/Spells/Polymorph|Polymorph]]. Helped [[Campaigns/Sands of Desolation/The Party/Mirage|Mirage]] solve the entrance riddle according to Zach’s notes. The orb interaction near the Session 28–29 boundary is not precisely dated.
 
@@ -317,7 +340,23 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Burn that shit|Burn that shit]] (Session 38):** The party lays his body to rest by cremation with peyote, without his axe. Several companions experience Wild Magic.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/All the Homies love Garth the Guild Guard|All the Homies love Garth the Guild Guard]] (Session 58, posthumous):** [[Campaigns/Sands of Desolation/The Party/BearCrest|BearCrest]] receives an axe formerly belonging to Owlbear through Thornwick’s intervention; tracks the hostile counterpart by scent. Exact axe identity and which incarnation formerly held it remain uncertain. No proof they personally knew each other or that the axe is the sacred relic. The counterpart’s S71 killing of BearCrest is not a return of either earlier adventurer.
+
+**Spiritual distinction:** [[Worlds/Astodan/People/Vigor|Vigor]] granted a blessing and guidance (S32/S34), not a Chosen designation. The bear spirit reported at the second death is not identified as Vigor or BearCrest’s ancestors.
+
 ## Additional Details
+
+### Historical builds (OOC)
+
+- First incarnation: Satyr, working level 12, Path of the Totem Warrior Barbarian; apparently single-class, exact sheet unverified. Actual death S16.
+- Second incarnation: returned S25 at working level 13 (the displayed level), Druid / Path of the Totem Warrior Barbarian. Druid subclass and split unknown. Dies S36; cremated S38. Owner's recollection of Zach distinguishing the two is retained as qualified evidence. Neither a confirmed resurrection nor the S29 hostile counterpart is inferred.
+- Demonstrated spirit bear healing (S26), temporary fire aura/resistance and duplicate changes (S15), and Gust of Wind (S16); no permanent repertoire or additional class inferred. Vigor's Blessing of Heroism (S32) and guidance are evidenced but exact mechanics remain unknown; Comet card (S34) modified effect unknown. See specific historical events and the peyote mechanic below.
+
+### Historical inventory
+
+- Peyote pouch, bow; acorn used as payment for caravan treads (S15, contemporary written evidence). Quantity and remaining stock unknown.
+- [[Campaigns/Sands of Desolation/Other/Pot of Awakening|Pot of Awakening]] discovered S30; [[Campaigns/Sands of Desolation/Other/Bag of Beans|Bag of Beans]] shared discovery S31, one planted, Isabelle retained remaining beans.
+- Axe omitted at S38 cremation; an axe formerly belonging to Owlbear reached BearCrest S58 via Thornwick. Identity, incarnation and relation to sacred relic unknown.
 
 **Return explanation (Wiley retrospective, November 2026):** Owlbear **fought his way through Hell** during the temporary planar merger. This is the DM's recollection, not a confirmed portal spell, resurrection mechanic or proof that every companion learned the details in-character.
 
@@ -327,3 +366,9 @@ Each hit triggers random Wild Magic. Smoking three times in a day introduces a r
 
 > [!warning]- ✧ OOC Class Clarification
 > Player confirms both incarnations used Path of the Totem Warrior; first believed pure Barbarian, second Druid/Barbarian. Druid subclass and level split unknown.
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Globby Glore was the crossed-out signage; Machaimia is the replacement lettering and is tentatively recalled by Wiley as an Owlbear-founded religion. Meshites is what the residents called themselves. No confirmed official settlement name or equivalence of these terms.
+
+> [!warning]- ✧ Historical identity clarification (restricted OOC)
+> Owner recalls Zach saying the two Owlbears before the first death and after the return were different Owlbears; this is Mason’s recollection, not a direct recording/message from Zach. It might denote different builds, incarnations or distinct people. Preserve one profile with separated histories and second-incarnation metadata pending clarification; no confirmed reincarnation or resurrection, and no automatic three-way identity with the separate S29 counterpart. Owner intends to clarify with Zach later; not a blocker for Grand Review.

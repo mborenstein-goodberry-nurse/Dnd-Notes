@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 23
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: Grayson takes Hero's Bane and disappears during an exchange witnessed by the party. Havoc manifests, and Weary regains his missing soul fragment. As the company divides near the Luciferian Caldera, an obelisk is destroyed and a mysterious figure of white light emerges amid growing fiendish danger.
 tags: []
@@ -33,13 +29,9 @@ banner: z_Assets/Sands of Desolation/Sands of Desolation.png
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]], [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
 > > > > - [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] — presumed dead after disappearance
-> > > > - [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur / Damien]] — shared body; [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] present
+> > > > - [[Campaigns/Sands of Desolation/The Party/Shared Body|Arthur / Damien]] — shared body; [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] present
 > > >
 > > > > [!todo|brown no-title no-icon]
 > > > > ### Locations

@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 20
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "The party enters the mountain tunnel toward the Luciferian Caldera with newcomer Linus Lightfoot, survives a fiendish ambush, and reaches a volcanic chamber where Havoc's missing sword draws several companions into a dangerous confrontation."
 tags: []
@@ -32,15 +28,10 @@ gameDate: Unknown (historical date not verified)
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur Morgan]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Amorpha|Amorpha]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Linus Lightfoot|Linus Lightfoot]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Amorpha|Amorpha]], [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur Morgan]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]], [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Linus Lightfoot|Linus Lightfoot]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
 > > >
 > > > > [!todo|brown no-title no-icon]
 > > > > ### Locations
@@ -63,12 +54,12 @@ gameDate: Unknown (historical date not verified)
 > > > [!todo|red no-title no-icon]
 > > > ### Conditions
 > > > - Diane and others: drawn to sword
-> > > - Grayson: grappled; Potion Mix #5 (duration unknown) — the contemporaneous notes say he used it, but Wiley later remembered it had **not** yet been used; this conflict remains unresolved
+> > > - Grayson: grappled; Potion Mix #5 (duration unknown) — the contemporaneous notes say he used it, but Wiley later remembered it had **not** yet been used; the contemporaneous account is preferred; exact mechanics remain unverified
 >
 > > [!tip|session-scenes]- Detailed scene overview (expand)
 > > **A new traveling companion—and a fraudulent deck**
 > > - [[Worlds/Astodan/People/Warrick|Warrick]] brings **Linus Lightfoot**, a troublesome aasimar bard sent away from the Foo Fighter area, to accompany the company into the Caldera.
-> > - Grayson draws a card from Zoff's purported Deck of Many Things. It is a crude, nonmagical imitation; **no real deck effect** occurs.
+> > - Grayson draws a card from Zorth's purported Deck of Many Things. It is a crude, nonmagical imitation; **no real deck effect** occurs.
 > > ---
 > > **Into the mountain**
 > > - The cart cannot fit. Warrick stays with it, and Weary carries the hemisphere. The party advances through a narrow, lightless tunnel and avoids a hidden pit trap spotted before Jonks's undead scout steps onto it.
@@ -96,7 +87,7 @@ gameDate: Unknown (historical date not verified)
 
 The company gathered outside the mountain tunnel that [[Worlds/Astodan/People/Warrick|Warrick]] and [[Worlds/Astodan/People/Narci|Narci]] had identified as a possible approach to the [[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]. The party had heard that others had gone through the tunnel and never returned. It was described as the last stable passage of its kind. A new traveler joined them: [[Campaigns/Sands of Desolation/The Party/Linus Lightfoot|Linus Lightfoot]], an aasimar bard who had accompanied Warrick. Linus had been causing trouble among the orcs of [[Worlds/Astodan/Places/Foo Fighters|Foo Fighter territory]], and was sent along with the expedition instead of remaining there. The group made its introductions before entering the mountain.
 
-Before setting off, [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] investigated the deck purchased from the goblin merchant [[Worlds/Astodan/People/Zoff|Zoff]]. When he finally drew a card, the supposed [[The Wanderer's Guide to the Multiverse/Treasure/Deck of Many Things|Deck of Many Things]] proved to be an ordinary, crudely illustrated imitation. It carried **no detectable magic**, and the draw triggered none of the feared effects. Grayson was furious at the deception. The purchase of the deck and magical axe for **75 gp together** had occurred during the previous session; no second purchase took place here.
+Before setting off, [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] investigated the deck purchased from the goblin merchant [[Worlds/Astodan/People/Zorth|Zorth]]. When he finally drew a card, the supposed [[The Wanderer's Guide to the Multiverse/Treasure/Deck of Many Things|Deck of Many Things]] proved to be an ordinary, crudely illustrated imitation. It carried **no detectable magic**, and the draw triggered none of the feared effects. Grayson was furious at the deception. The purchase of the deck and magical axe for **75 gp together** had occurred during the previous session; no second purchase took place here.
 
 The cart was too large to enter the narrow tunnel. Warrick agreed to **stay behind with the caravan**, while [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] undertook the burden of the recovered **hemisphere** rather than leave it with the cart. The group arranged a marching order, keeping its less protected companions near the middle. [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] sent his undead scout, known as **JJ / Jonks Junior**, ahead.
 
@@ -120,7 +111,7 @@ Stonework and imagery along the route changed into increasingly infernal scenes.
 
 The descending passage opened into a great volcanic crucible. At its center lay an enormous **mound of mangled humanoid and fiendish bodies**, with an elegant-looking **longsword** embedded in the mass. When [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] studied it, he recognized the weapon connected to the scar and lost piece of his soul: **[[Campaigns/Sands of Desolation/Other/Havoc's Sword|Havoc's Sword]]**. He immediately urged everyone to stay back.
 
-The warning came too late to prevent an argument. A number of companions felt an extraordinary **need to possess the sword**, especially [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] and the body shared by [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] and [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]]. [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] was also drawn toward the weapon. Weary recognized the danger, saying that the pull echoed what he already knew of the sword, and pleaded with the others to resist. Some were less aware of any pull, and Jonks became disoriented about why the group was there at all. The sword was still some distance across the chamber.
+The warning came too late to prevent an argument. A number of companions felt an extraordinary **need to possess the sword**, especially [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] and the body shared by [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] and [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]]. [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] was also drawn toward the weapon. Weary recognized the danger, saying that the pull echoed what he already knew of the sword, and pleaded with the others to resist. Some were less aware of any pull, and Jonks became disoriented about why the group was there at all. The sword was still some distance across the chamber.
 
 ### Fear, restraint, and the dash toward the mound
 
@@ -140,7 +131,7 @@ As Grayson climbed the heap of bodies, **hands from within the mound seized him*
 - Why did the apparently stable tunnel contain a fiendish garrison, and what was the **infernal-looking gateway** encountered beyond it? What accounted for the infernal influence in the [[Worlds/Astodan/Places/Luciferian Caldera|Caldera]]?
 - Who was the **enthroned infernal figure** shown in the volcanic carvings, and why were the [[Campaigns/Sands of Desolation/Mysteries/The Necrotic Spires|necrotic spires]] depicted alongside the Blood War?
 - Why had [[Campaigns/Sands of Desolation/Other/Havoc's Sword|Havoc's Sword]] appeared in a mound of corpses, and **who or what** was drawing people toward it?
-- What is causing [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]]'s red-eyed behavior, and which of the consciousnesses sharing his body is acting at this moment?
+- What is causing [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]]'s red-eyed behavior, and which of the consciousnesses sharing his body is acting at this moment?
 - Can [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] escape the **animating corpse mound**, and can the party keep the sword from claiming another victim?
 - What precisely does **Potion Mix #5** do, and how long do its altered attributes last?
 
@@ -154,3 +145,6 @@ As Grayson climbed the heap of bodies, **hands from within the mound seized him*
 > Linus's arrival is an in-session party introduction. He lacks a Party Member note in the supplied snapshot; creation and metadata are deferred to the Batch 7 worldbuilding pass. The note labels his broad character concept as stated at the table but does not treat OOC jokes and speculative backstory as confirmed events.
 
 <!-- Phase 3 / Batch 7 / Session 20 — player-reviewed clarification pass: planar overlap confirmed retrospectively; sword unchanged; Potion Mix #5 duration unknown. Worldbuilding deferred until after Session 21. -->
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Stage 2 source reconciliation: favor Zach’s contemporaneous account that Grayson consumed Potion Mix #5. Retain Wiley's later tentative recollection it had not yet been used as conflicting testimony; exact effects, duration and modifiers remain unknown.

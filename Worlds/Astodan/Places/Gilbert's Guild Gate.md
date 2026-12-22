@@ -7,14 +7,16 @@ attitude: Indifferent
 campaigns:
 - Sands of Desolation
 locationType: Small Town
-status: Unknown
-statusAsOf: null
-parentLocation: null
+status: Active
+statusAsOf: '[[All the Homies love Garth the Guild Guard]]'
+parentLocation: '[[Heralds of Draconia]]'
 map: null
 location: null
-mapmarker: null
-aliases: []
+mapmarker: Settlement
+aliases:
+- Gilbert's Guildgate
 image: null
+summary: Artisan town on the route toward the Griffin Empire, beside the Woods of Wonder.
 ---
 # Gilbert's Guild Gate
 
@@ -60,9 +62,13 @@ image: null
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
+
+An artisan settlement within [[Heralds of Draconia]], on the route toward the [[Griffin Empire]]. A statue of Gilbert, described as a large Grung, stands in the town. Its artisans include metalworkers, stonemasons and woodworkers. Local carpenters take wood from the nearby [[Woods of Wonder]], a practice frowned upon by the forest's dryads. The party encounters [[Zorth]] here, visits Frank Hardwell's forge and commissions instrument work at [[Terry's Tabernacle]]. No Mechanical Wonders were observed during the party’s first visit.
 
 
 ## Notable Locations
@@ -668,9 +674,11 @@ if (results.length) {
 ## Campaign History & Knowledge
 
 
+
+- **[[Lore Galore]] (Session 52):** The party arrives after leaving Renline, visits the artisans and investigates the nearby magical forest before departing.
+
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** The group passes the previously visited mercantile settlement en route to the Griffin Empire. The group passes through the established artisan town en route to the Griffin Empire.
+
 ## Additional Details
 
-
-> [!warning]- ✧ Out-of-Character Knowledge
-> Keep player-only information separate from what the party knows.
-> Link the original OOC source note here when applicable.
+Sources: original legacy Session 58 journal (arrival and statue); A11 00:19–00:23 (blacksmith); A12 00:35–00:38 (forest and town). Existing Small Town classification retained. The Heralds of Draconia is the owner-confirmed geographical parent; precise coordinates and local jurisdiction remain unverified.

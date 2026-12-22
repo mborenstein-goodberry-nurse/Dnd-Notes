@@ -1,8 +1,8 @@
 ---
 type: Quest
 subtype: Setup
-campaign: <% tp.user.getThisCampaign(tp) %>
-world: <% tp.user.getThisWorld(tp) %>
+campaign: <% JSON.stringify(tp.user.getThisCampaign(tp)) %>
+world: <% JSON.stringify(tp.user.getThisWorld(tp)) %>
 questNum: 0
 priority: 0
 status: Active

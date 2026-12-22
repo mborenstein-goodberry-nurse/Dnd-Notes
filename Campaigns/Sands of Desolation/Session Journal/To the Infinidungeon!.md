@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 28
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "After an unsettling experiment with the rejoined engine hemispheres, the company reaches a goblinoid settlement bearing signage read as Machaimia, encounters the soul-bound construct Mirage and frees a clown named Jingles, then approaches the Infinite Mausoleum and works through its entrance puzzle."
 tags: []
@@ -32,9 +28,9 @@ gameDate: Unknown (historical date not verified)
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] and [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] / [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] / [[Campaigns/Sands of Desolation/Other/Soren|Soren]] — shared body; controller varies
-> > > > - [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]], [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], and [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]], [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]], [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
+> > > > - [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] / [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] / [[Campaigns/Sands of Desolation/Other/Soren|Soren]] — shared body; controller varies
 > > > > - **[[Campaigns/Sands of Desolation/The Party/Mirage|Mirage]]** <span class="new-tag">new</span> — small soul-bound construct joining the journey
 > > > > - **[[Campaigns/Sands of Desolation/The Party/Jingles|Jingles]]** — clown freed from a tavern owner's restraints
 > > >
@@ -50,7 +46,7 @@ gameDate: Unknown (historical date not verified)
 > > > > ### People & Encounters
 > > > > - **[[Campaigns/Sands of Desolation/The Party/Mirage|Mirage]]** <span class="new-tag">new</span> — one-eyed metallic construct with a bound soul; seeks treasure
 > > > > - **[[Campaigns/Sands of Desolation/The Party/Jingles|Jingles]]** — clown forced to perform to settle debts; joins the travelers
-> > > > - [[Worlds/Astodan/People/Zoff|Zoff]] — returning legless goblin merchant; directs the company toward a mausoleum-side enchanter
+> > > > - [[Worlds/Astodan/People/Zorth|Zorth]] — returning legless goblin merchant; directs the company toward a mausoleum-side enchanter
 > > >
 > > > > [!todo|purple no-title no-icon]
 > > > > ### Gains
@@ -68,10 +64,10 @@ gameDate: Unknown (historical date not verified)
 > > [!tip|session-scenes]- Detailed scene overview (expand)
 > > **The engine and the road north**
 > > - Zach notes the hemispheres being put together. Someone tests the orb by briefly creating a sandwich that collapses into dirt; the artifact seems to object to this trivial use.
-> > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] and [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] step away for time to themselves. The other companions head toward the [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]].
+> > - [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] and [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] step away for time to themselves. The other companions head toward the [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]].
 > > ---
 > > **A city of strange bargains**
-> > - The travelers reach a friendly **goblinoid settlement** <span class="new-tag">new</span> calling its residents Meshites; signage appears to say **Machaimia**, but the official place name remains unverified. [[Worlds/Astodan/People/Zoff|Zoff]], the legless goblin merchant previously encountered by Grayson, sells suspicious items and mentions an enchanter with a caravan near the mausoleum.
+> > - The travelers reach a friendly **goblinoid settlement** <span class="new-tag">new</span> calling its residents Meshites; signage appears to say **Machaimia**, but the official place name remains unverified. [[Worlds/Astodan/People/Zorth|Zorth]], the legless goblin merchant previously encountered by Grayson, sells suspicious items and mentions an enchanter with a caravan near the mausoleum.
 > > - A small, one-eyed construct named **[[Campaigns/Sands of Desolation/The Party/Mirage|Mirage]]** <span class="new-tag">new</span> emerges from the shop; the company learns it is soul-bound, and it asks to join the treasure hunt.
 > > ---
 > > **The tavern and Jingles**
@@ -93,13 +89,13 @@ After the company returned to [[Worlds/Astodan/Places/Foo Fighters|Foo Fighters]
 
 A voice associated with the object appears to reject this petty use of its power, implying that it has shaped the world and should be called upon for something more consequential. The assembled object and its capabilities provoke unease rather than a clear breakthrough. **The identity of the speaker and the full consequences of joining the hemispheres remain uncertain.** The group also reflects on the previous night's conflict: [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] had been badly triggered by the shared body's dragon-like fire, and the relationship between the companions remains strained.
 
-Both **[[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]]** and **[[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]** step aside for what the table calls much-needed mental-health days. The remaining company continues toward the [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]], which the travelers believe may hold objects or knowledge connected to their aims. One companion invokes the ancestors as a reason to seek the site. The cart is back in the party's possession, allowing the journey to proceed more easily.
+Both **[[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]]** and **[[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]** step aside for what the table calls much-needed mental-health days. The remaining company continues toward the [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]], which the travelers believe may hold objects or knowledge connected to their aims. One companion invokes the ancestors as a reason to seek the site. The cart is back in the party's possession, allowing the journey to proceed more easily.
 
 ### A goblinoid settlement of the Meshites
 
 Travel northeast from [[Worlds/Astodan/Places/Foo Fighters|Foo Fighters]] territory brings the group to a lively goblinoid settlement. Old signs for **Globby Glore** have been crossed out and replaced with the name heard as **Machaimia** <span class="new-tag">new</span> (the DM spells letters resembling M-A-C-H-A-I-M-I-A); residents call themselves the **Meshites**. **Later retrospective clarification:** Wiley *believes* Machaimia refers to a **religion Noisy Owlbear started**, not conclusively to the settlement's proper name. The audio and signage remain evidence of the words encountered, but not of an official city renaming. The streets are busy with orcs, goblins and hobgoblins, welcoming visitors rather than threatening them.
 
-At a magic-item shop, the company encounters **[[Worlds/Astodan/People/Zoff|Zoff]]**, the legless goblin merchant previously encountered by [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]]. He advertises enchantments and shows off a supposed [[The Wanderer's Guide to the Multiverse/Treasure/Deck of Many Things|Deck of Many Things]], though this particular deck's authenticity and pricing are far from clear. The party does **not** acquire it. Zoff had previously sold Grayson a [[Campaigns/Sands of Desolation/Other/Counterfeit Deck of Many Things|counterfeit deck]]; that earlier deception does not conclusively establish the nature of this new display. He recommends an enchanter associated with his extended kin, whose roaming caravan operates near the [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]; the merchant himself claims to have lost his legs during an expedition inside the mausoleum. The companions leave with reason to be wary of his bargains, but also with a possible contact ahead.
+At a magic-item shop, the company encounters **[[Worlds/Astodan/People/Zorth|Zorth]]**, the legless goblin merchant previously encountered by [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]]. He advertises enchantments and shows off a supposed [[The Wanderer's Guide to the Multiverse/Treasure/Deck of Many Things|Deck of Many Things]], though this particular deck's authenticity and pricing are far from clear. The party does **not** acquire it. Zorth had previously sold Grayson a [[Campaigns/Sands of Desolation/Other/Counterfeit Deck of Many Things|counterfeit deck]]; that earlier deception does not conclusively establish the nature of this new display. He recommends an enchanter associated with his extended kin, whose roaming caravan operates near the [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]; the merchant himself claims to have lost his legs during an expedition inside the mausoleum. The companions leave with reason to be wary of his bargains, but also with a possible contact ahead.
 
 In search of a way to see in darkness, the party is offered something advertised as [[The Wanderer's Guide to the Multiverse/Treasure/Goggles of Night|Goggles of Night]]. On inspection, the eyewear seems to be little more than magical or magically presented tinted sunglasses, **not reliably the standard item**. Another companion uses [[The Wanderer's Guide to the Multiverse/Spells/Prestidigitation|Prestidigitation]] to darken the shop and test the claim. The group repeatedly employs [[The Wanderer's Guide to the Multiverse/Spells/Identify|Identify]] to examine the merchant's wares, undermining some of his salesmanship. Among the items under consideration are an unusual **[[Campaigns/Sands of Desolation/Other/Ring of Spelling|Ring of Spelling]]** (distinct from a Ring of Spell Storing) and a **glass cube of force**. A deal is struck involving the ring and cube, apparently with the group splitting the cost; someone also buys the dubious goggles. The ring's letter-changing function becomes clear later, but the other purchases' precise properties and all final owners are **not securely established by this recording**. They should not automatically be equated with similarly named standard items.
 
@@ -147,8 +143,11 @@ At the entrance the enormous doors present a word puzzle. The DM gives the group
 >
 > **Spells versus items:** [[The Wanderer's Guide to the Multiverse/Spells/Identify|Identify]], [[The Wanderer's Guide to the Multiverse/Spells/Prestidigitation|Prestidigitation]], [[The Wanderer's Guide to the Multiverse/Spells/Guidance|Guidance]], [[The Wanderer's Guide to the Multiverse/Spells/Detect Magic|Detect Magic]], [[The Wanderer's Guide to the Multiverse/Spells/Polymorph|Polymorph]], and [[The Wanderer's Guide to the Multiverse/Spells/Shield|Shield]] are explicitly used in play. The ring's **Danishment** is a humorous, apparently custom mutation of [[The Wanderer's Guide to the Multiverse/Spells/Banishment|Banishment]], not an independent standard spell. The supposed **Goggles of Night** seem to be misleading sunglasses. The **Ring of Spelling** is player-confirmed homebrew magic that adds or changes one letter in a spell name to modify its effect; it is explicitly **not** the standard *Ring of Spell Storing*. The glass cube is not automatically the standard *Cube of Force*. Mentioned but not cast spells, such as [[The Wanderer's Guide to the Multiverse/Spells/Chaos Bolt|Chaos Bolt]], are not recorded as combat actions.
 >
-> **Player identities (OOC):** Mirage was played by Emily while she stepped away from Arthur/Damien/Soren; Jingles was played by Dalton while he stepped away from Thornwick. Both are confirmed player characters, with their Party notes now established in the Batch 9 worldbuilding review. The player also identifies the legless merchant as **[[Worlds/Astodan/People/Zoff|Zoff]]**, encountered earlier in Session 19; do not confuse the displayed deck with his earlier proven [[Campaigns/Sands of Desolation/Other/Counterfeit Deck of Many Things|counterfeit]].
+> **Player identities (OOC):** Mirage was played by Emily while she stepped away from Arthur/Damien/Soren; Jingles was played by Dalton while he stepped away from Thornwick. Both are confirmed player characters, with their Party notes now established in the Batch 9 worldbuilding review. The player also identifies the legless merchant as **[[Worlds/Astodan/People/Zorth|Zorth]]**, encountered earlier in Session 19; do not confuse the displayed deck with his earlier proven [[Campaigns/Sands of Desolation/Other/Counterfeit Deck of Many Things|counterfeit]].
 >
 > **Scope and chronology:** This is a journal-only reconstruction and does not change worldbuilding notes, party status, inventories, place metadata, or mystery status. The shared body's identities are kept distinct. In-character effects and OOC table joking are not interchangeable. Session 29's historical exploration is not imported into Session 28.
 
 <!-- Phase 3 / Batch 9 / Session 28 - player review integrated; final link QA after Party and item note creation. -->
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Globby Glore was the crossed-out signage; Machaimia is the replacement lettering and is tentatively recalled by Wiley as an Owlbear-founded religion. Meshites is what the residents called themselves. No confirmed official settlement name or equivalence of these terms.

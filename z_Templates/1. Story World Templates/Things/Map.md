@@ -15,12 +15,13 @@ mapMaxZoom: 1
 mapDefaultZoom: -0.5
 mapZoomDelta: 0.25
 mapMarkerMode: assigned
+mapImage: z_Assets/System/Template Map.jpg
 ---
 
 # <% tp.file.title %>
 
 ```leaflet
-id: <% (`{{VALUE:world}}-${tp.file.title}`).toLowerCase().replace(/[^a-z0-9]+/g, "-") %>
+id: <% (tp.file.folder(true).split("/").slice(1, -1).join("/") + "-" + tp.file.title).toLowerCase().replace(/[^a-z0-9]+/g, "-") %>
 image: [[z_Assets/System/Template Map.jpg]]
 bounds: [[0,0], [748,1080]]
 height: 500px
@@ -35,8 +36,8 @@ unit: miles
 scale: 1.0416666666666667
 recenter: false
 darkMode: false
-linksTo: [[Map]]
-# markerFolder: Worlds/{{VALUE:world}}/Places
+linksTo: [[<% tp.file.folder(true) %>/<% tp.file.title %>]]
+# markerFolder: <% tp.file.folder(true).replace(/\/Maps$/, "/Places") %>
 ```
 
 > [!note]- ✧ Map Setup
@@ -54,7 +55,7 @@ linksTo: [[Map]]
 >
 > Pixels in Scale: `INPUT[number:scale_pixels]`
 >
-> Map Units: `INPUT[inlineSelect(option(feet), option(miles), option(km), option(meters)):mapUnit]`
+> Map Units: `INPUT[inlineSelect(option(pixels), option(feet), option(miles), option(km), option(meters)):mapUnit]`
 >
 > Units in Scale: `INPUT[number:scale_pixels_range]`
 >

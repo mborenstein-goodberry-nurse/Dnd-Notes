@@ -61,7 +61,7 @@ aliases:
 | [[Animal Friendship]]                                                     | _Enchantment_      | 1 Action       | 30 feet               | 24 hours                        | V, S, M    |
 | [[Armor of Agathys]]                                                      | _Abjuration_       | 1 Action       | Self                  | 1 hour                          | V, S, M    |
 | [[Arms of Hadar]]                                                         | _Conjuration_      | 1 Action       | Self (10-foot radius) | Instantaneous                   | V, S       |
-| [[Bane]]                                                                  | _Enchantment_      | 1 Action       | 30 feet               | Concentration, up to 1 minute   | V, S, M    |
+| [[The Wanderer's Guide to the Multiverse/Spells/Bane\|Bane]]                                                                  | _Enchantment_      | 1 Action       | 30 feet               | Concentration, up to 1 minute   | V, S, M    |
 | [[Beast Bond]]                                                            | _Divination_       | 1 Action       | Touch                 | Concentration, up to 1 minute   | V, S, M    |
 | [[Bless]]                                                                 | _Enchantment_      | 1 Action       | 30 feet               | Concentration, up to 1 minute   | V, S, M    |
 | [[Burning Hands]]                                                         | _Evocation_        | 1 Action       | Self (15-foot cone)   | Instantaneous                   | V, S       |
@@ -384,7 +384,7 @@ aliases:
 | [[Create Spelljamming Helm]]                                                             | _Transmutation_    | 1 Action       | Touch                 | Instantaneous                   | V,S,M      |
 | [[Creation]]                                                                             | _Illusion_         | 1 Minute       | 30 feet               | Special                         | V, S, M    |
 | [[Danse Macabre]]                                                                        | _Necromancy_       | 1 Action       | 60 Feet               | Concentration, up to 1 hour     | V, S       |
-| [[Dawn]]                                                                                 | _Evocation_        | 1 Action       | 60 Feet               | Concentration, up to 1 minute   | V, S, M    |
+| [[The Wanderer's Guide to the Multiverse/Spells/Dawn\|Dawn]]                                                                                 | _Evocation_        | 1 Action       | 60 Feet               | Concentration, up to 1 minute   | V, S, M    |
 | [[Destructive Wave]]                                                                     | _Evocation_        | 1 Action       | Self (30-foot radius) | Instantaneous                   | V          |
 | [[Dispel Evil and Good]]                                                                 | _Abjuration_       | 1 Action       | Self                  | Concentration, up to 1 minute   | V, S, M    |
 | [[Dominate Person]]                                                                      | _Enchantment_      | 1 Action       | 60 feet               | Concentration, up to 1 minute   | V, S       |

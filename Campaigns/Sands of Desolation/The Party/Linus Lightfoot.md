@@ -5,25 +5,43 @@ date: 11-18-2026
 campaign: Sands of Desolation
 world: Astodan
 player: Ryan
-race: "[[The Wanderer's Guide to the Multiverse/Races/Aasimar|Aasimar]]"
-class: "[[The Wanderer's Guide to the Multiverse/Classes/Bard/Bard|Bard]]"
-subclass:
+race: '[[The Wanderer''s Guide to the Multiverse/Races/Aasimar|Aasimar]]'
+class: '[[The Wanderer''s Guide to the Multiverse/Classes/Bard/Bard|Bard]]'
+subclass: null
 level: 13
 startingLevel: 12
-status: Active
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]]"
-home:
-location: "[[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]"
+status: Player Departed
+attitude: Friendly
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]]'
+home: null
+location: '[[Worlds/Astodan/Places/Luciferian Caldera|Luciferian Caldera]]'
 affiliations: []
 relations: []
 aliases: []
 summary: Aasimar bard introduced by Warrick and traveling with the company into the Luciferian Caldera.
-image:
+image: null
 tags: []
 ---
 # Linus Lightfoot
 
 > [!fas-infobox] ✧ Party Member Overview
+> ```dataviewjs
+> const portrait = dv.current().image;
+> if (portrait) {
+>   const path = typeof portrait === "string"
+>     ? portrait.replace(/^\[\[|\]\]$/g, "")
+>     : portrait.path;
+>   const file = app.metadataCache.getFirstLinkpathDest(path, dv.current().file.path);
+>   if (file) {
+>     const img = dv.el("img", "", {
+>       attr: { src: app.vault.getResourcePath(file), alt: dv.current().file.name }
+>     });
+>     img.style.width = "100%";
+>     img.style.maxHeight = "260px";
+>     img.style.objectFit = "contain";
+>   }
+> }
+> ```
 > **Player:** `VIEW[{player}]`
 >
 > **Race:** `=this.race`
@@ -37,10 +55,12 @@ tags: []
 > **Home:** `=this.home`
 >
 > **Last Known Location:** `=this.location`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## Description
 
-**Level history (OOC):** Starting level 12 (Session 20); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Level 12 is the last supported level at introduction; level 13 may have been awarded around Sessions 20–21. Continued participation at Session 37 is not independently verified; existing Active status retained.
+**Level history (OOC):** Starting level 12 (Session 20); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Level 12 is the last supported level at introduction; level 13 may have been awarded around Sessions 20–21. Continued participation at Session 37 is not independently verified. Player departure was reported by Mason on December 12, 2026; the exact departure session and in-world fate are unknown. Last confirmed individual participation Session 22; possible continuity thereafter does not establish attendance. Previous status reference: [[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]].
 
 Linus Lightfoot is an **aasimar bard** who joined the company shortly before its entry into the Luciferian Caldera. In his recorded character introduction, he described himself as **strikingly attractive and attentive to his appearance**, with a theatrical manner of presenting himself. His precise age, clothing, and identifying physical traits are not securely documented.
 
@@ -284,6 +304,16 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Into the Fiery Butthole|Into the Fiery Butthole]] (Session 20):** Brought to the company by [[Worlds/Astodan/People/Warrick|Warrick]] before the tunnel expedition. Linus described himself as an exiled courtier and joined as an aasimar bard. In the Caldera he offered **Healing Hands** to an injured ally and **Bardic Inspiration** during an effort to identify the sword; some details of the actions in the noisy audio are imperfectly transcribed.
 - **[[Campaigns/Sands of Desolation/Session Journal/A Mound of Flesh|A Mound of Flesh]] (Session 21):** Present through the confrontation's aftermath. The handwritten notes probably refer to him when recounting a strike by the person called "Haley" (likely Amorpha), but the cause and exact sequence remain uncertain.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]]:** Successfully cast *[[The Wanderer's Guide to the Multiverse/Spells/Charm Monster|Charm Monster]]* on [[Worlds/Astodan/People/Cinderfang|Cinderfang]], permitting the party to question the corrupted dragon. The spell did not establish permanent loyalty or an enduring pact.
+- **[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]] (Session 22):** Successfully cast *[[The Wanderer's Guide to the Multiverse/Spells/Charm Monster|Charm Monster]]* on [[Worlds/Astodan/People/Cinderfang|Cinderfang]], permitting the party to question the corrupted dragon. The spell did not establish permanent loyalty or an enduring pact.
+
+**Departure (OOC):** Last confirmed in the Luciferian Caldera in Session 22; possible presence later is unverified. Player Departed was confirmed December 12, 2026, not a known in-world departure date or fate. The status checkpoint points to last supported campaign presence.
 
 ## Additional Details
+
+### Unique Abilities
+
+**Historical build (OOC):** Aasimar Bard, working level 12 at S20 introduction and final working level 13 under the party progression; subclass and exact sheet level unverified. Demonstrated Healing Hands and Bardic Inspiration (S20); Charm Monster on Cinderfang (S22) permitted questioning, not lasting allegiance. No later advancement inferred.
+
+### Inventory
+
+No supported unusual equipment or final individual inventory identified.

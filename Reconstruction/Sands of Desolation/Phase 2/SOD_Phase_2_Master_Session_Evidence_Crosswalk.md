@@ -140,17 +140,17 @@ Legend: **A** = existing numbered phone recording, **B** = early unidentified-ba
 | 77 | [[Campaigns/Sands of Desolation/Session Journal/Telephone with Emily (Missed Session)]] | 05-08-2026 | — | — | — | — | Journal |
 | 78 | [[Campaigns/Sands of Desolation/Session Journal/Here comes Trouble, and make it Double]] | 05-22-2026 | A35 | — | — | — | Audio candidate |
 | 79 | [[Campaigns/Sands of Desolation/Session Journal/Back from the Break!]] | 07-03-2026 | A36 | — | — | — | Audio candidate |
-| 80 | [[Campaigns/Sands of Desolation/Session Journal/Session 80]] | 07-09-2026 | A37, A38 | — | — | — | Audio candidate |
-| 81 | [[Campaigns/Sands of Desolation/Session Journal/Session 81]] | 07-17-2026 | — | — | — | — | Journal (blank log) |
+| 80 | [[Campaigns/Sands of Desolation/Session Journal/Skull and Bones|Skull and Bones]] | 07-09-2026 | A37, A38 | — | — | — | Audio candidate |
+| 81 | [[Campaigns/Sands of Desolation/Session Journal/A Change of Feathers|A Change of Feathers]] | 07-17-2026 | — | — | — | — | Journal (blank log) |
 | 82 | [[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky]] | 07-24-2026 | A39, A40 | — | — | — | Audio candidate |
-| 83 | [[Campaigns/Sands of Desolation/Session Journal/Session 83]] | 07-31-2026 | A41 | — | — | — | Audio candidate |
-| 84 | [[Campaigns/Sands of Desolation/Session Journal/Session 84]] | 08-14-2026 | A42 | — | — | — | Audio candidate |
+| 83 | [[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]] | 07-31-2026 | A41; approved in B23 | — | — | — | Audio candidate |
+| 84 | [[All's Well That Ends Well]] | 08-14-2026 | A42 | — | — | — | Audio candidate |
 | 85 | [[Campaigns/Sands of Desolation/Session Journal/Penny in the Air...]] | 08-21-2026 | A43 | — | — | — | Audio candidate |
-| 86 | [[Campaigns/Sands of Desolation/Session Journal/Session 86]] | 08-28-2026 | A44 | — | — | — | Audio candidate |
+| 86 | [[The Penny Drops]] | 08-28-2026 | A44 | — | — | — | Audio candidate |
 | 87 | [[Campaigns/Sands of Desolation/Session Journal/Daniel's Last Session]] | 09-04-2026 | A45, A46 | — | — | — | Audio candidate |
-| 88 | [[Campaigns/Sands of Desolation/Session Journal/Session 88]] | 09-11-2026 | A47 | — | — | — | Audio candidate |
-| 89 | [[Campaigns/Sands of Desolation/Session Journal/Session 89]] | 09-18-2026 | A48, A49 | — | — | — | Audio candidate |
-| 90 | [[Campaigns/Sands of Desolation/Session Journal/Session 90]] | 09-25-2026 | A50 | — | — | — | Audio candidate |
+| 88 | [[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]] | 09-11-2026 | A47 | — | — | — | Audio candidate |
+| 89 | [[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]] | 09-18-2026 | A48, A49 | — | — | — | Audio candidate |
+| 90 | [[Campaigns/Sands of Desolation/Session Journal/Part of the Ship, Part of the Crew|Session 90]] | 09-25-2026 | A50 | — | — | — | Audio candidate |
 
 ## Investigation priorities
 
@@ -169,3 +169,48 @@ Legend: **A** = existing numbered phone recording, **B** = early unidentified-ba
 - Distinguish contemporaneous journals, original audio (and automatic transcripts), Zach's perspective, and retrospective player recollections. Do not merge contradictions silently.
 - Use the historical 2024-09-21 calendar anchor for Session 1, but do not assume weekly attendance, one recording per session, or dates taken from iCloud bulk uploads.
 - **All assignments in this document are evidence claims**, not updates to your Obsidian session files. Reconfirm and migrate journals in 3–5-session batches.
+
+## Batch 22 chronology reconciliation — December 12, 2026
+
+The June 12 and June 25, 2026 sessions were recovered from contemporaneous player messages; Mason accepts the June 12 session's existence after reviewing Discord. No original legacy numbers assigned to these two sessions. The following dated mapping supersedes provisional normalized labels for this range, not original source labels. Original transcripts, original journal snapshots, and historical review filenames/content remain as recorded. Prior Batch 22 reviews use their then-current normalized numbers (72, 73, 74, 75); resolve by date/title or this mapping. Existing live journal filenames are deliberately unchanged, including numeric legacy filenames, to preserve evidence links. Future unnamed sessions may be titled when reconstructed. No future narrative has been reviewed in this pass.
+
+| Canonical | Legacy/source label | Date | Journal | Evidence / state |
+|---:|---:|---|---|---|
+| 72 | 78 | 05-22-2026 | [[Campaigns/Sands of Desolation/Session Journal/Here comes Trouble, and make it Double|Here comes Trouble, and make it Double]] | A35; approved |
+| 73 | — | 06-12-2026 | [[Campaigns/Sands of Desolation/Session Journal/Shadows of Discord|Shadows of Discord]] | Emily Q2 June 12; recovered |
+| 74 | — | 06-25-2026 | [[Campaigns/Sands of Desolation/Session Journal/Two Against the Night|Two Against the Night]] | Emily Q2 June 25 + A36 recap; approved |
+| 75 | 79 | 07-03-2026 | [[Campaigns/Sands of Desolation/Session Journal/Back from the Break!|Back from the Break!]] | A36; approved |
+| 76 | 80 | 07-09-2026 | [[Campaigns/Sands of Desolation/Session Journal/Skull and Bones|Skull and Bones]] | A37–38; approved partial |
+| 77 | 81 | 07-17-2026 | [[Campaigns/Sands of Desolation/Session Journal/A Change of Feathers|A Change of Feathers]] | Emily Q3 July 17 + A39 recap; partial, approved in B23 |
+| 78 | 82 | 07-24-2026 | [[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]] | A39–40; approved in B23 |
+| 79 | 83 | 07-31-2026 | [[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]] | A41; approved in B23 |
+| 80 | 84 | 08-14-2026 | [[Campaigns/Sands of Desolation/Session Journal/All's Well That Ends Well|All's Well That Ends Well]] | A42 |
+| 80.5 | — | 08-15-2026 | [[Campaigns/Sands of Desolation/Session Journal/A Voice in the Void|A Voice in the Void]] | Emily Q3 private written account |
+| 81 | 85 | 08-21-2026 | [[Campaigns/Sands of Desolation/Session Journal/Penny in the Air...|Penny in the Air...]] | A43 |
+| 82 | 86 | 08-28-2026 | [[Campaigns/Sands of Desolation/Session Journal/The Penny Drops|The Penny Drops]] | A44 |
+| 83 | 87 | 09-04-2026 | [[Campaigns/Sands of Desolation/Session Journal/Daniel's Last Session|Daniel's Last Session]] | A45–46 |
+| 84 | 88 | 09-11-2026 | [[Campaigns/Sands of Desolation/Session Journal/Anyone and Everyone|Anyone and Everyone]] | A47 |
+| 85 | 89 | 09-18-2026 | [[Campaigns/Sands of Desolation/Session Journal/The Scales Tip|The Scales Tip]] | A48–49 |
+| 86 | 90 | 09-25-2026 | [[Campaigns/Sands of Desolation/Session Journal/Part of the Ship, Part of the Crew|Part of the Ship, Part of the Crew]] | A50 |
+| 87 | 91 | 11-14-2026 | [[Campaigns/Sands of Desolation/Session Journal/Dying for Pie|Dying for Pie]] | Later backlog |
+| 88 | 92 | 11-20-2026 | [[Campaigns/Sands of Desolation/Session Journal/Mother's Wrath|Mother's Wrath]] | Original archive endpoint (legacy 92) |
+| 89 | 93 | 12-04-2026 | [[Campaigns/Sands of Desolation/Session Journal/Krack a Lackin|Krack a Lackin]] | Later backlog |
+| 90 | 94 | 12-11-2026 | [[Campaigns/Sands of Desolation/Session Journal/Experimental Gloryholes|Experimental Gloryholes]] | December 11 live journal and transcript; pending reconstruction |
+
+Original archive target: 88 main sessions (legacy 92). Current inventory: 90 main sessions (legacy 94), plus four fractional journals and Session 0. Batch 22 covers 72–76, including the two recovered sessions; 76/90 (84.4%) through the drafted/previously reviewed historical checkpoint, 14 main sessions remaining. Original archive milestone: 76/88 (86.4%), 12 remaining. Batch 22 is not closed; import, recovered journal approval and final QA remain pending.
+
+
+## Batch 23 title and evidence reconciliation — December 13, 2026
+
+| Canonical | Legacy | Date | Approved journal | Evidence |
+|---:|---:|---|---|---|
+| 76 | 80 | 07-09-2026 | [[Skull and Bones]] | A37–38; title approved in B23 |
+| 77 | 81 | 07-17-2026 | [[A Change of Feathers]] | Emily Q3 July 17 + A39 recap; partial, no direct recording |
+| 78 | 82 | 07-24-2026 | [[Quicky Licky Thornwicky]] | A39–40; approved |
+| 79 | 83 | 07-31-2026 | [[Old Friends, New Allies]] | A41; approved |
+
+Original recording/source labels and archive snapshots unchanged. Next S80–82, A42–44. August 15 Arthur mini-session to assess chronologically, not counted as a new main session.
+
+## Grand Review Pass 0 — canonical transcript housekeeping (December 21, 2026)
+
+The confirmed legacy 91→87, 92→88, 93→89, 94→90 mappings above govern the source renames. The paired files move into `Sources/Session Transcripts/Sessions 87-90`; original transcription timestamp and part labels, title spelling, source bytes and archived evidence labels remain intact. The later canonical Session 91 and supplemental files remain in `Session 91 Onwards`. See [[Stage 9 - Pass 0 Transcript Renumbering]] for the exact path mapping and verification.

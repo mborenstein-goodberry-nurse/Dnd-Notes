@@ -1,29 +1,37 @@
 ---
 type: Quest
-subtype: Lore
+subtype: Investigation
 priority: 2
-questNum: 47
+questNum: 17
 date: 04-15-2026
 campaign: Sands of Desolation
 world: Astodan
 location: null
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
+gameDate: Not set
 pixel-banner-flag-color: blue
 fc-category: Quests
-status: Undiscovered
+status: Completed
 reconstructionOriginalStatus: Completed
-summary: Find Wynn's home to see if there is a way inside the city of brass
+summary: "Completed in Session 67: reached Ember’s Rest, reunited Wynn with Tessa and received a spire map and conditional aid toward a possible city route."
 tags: []
-questGiver: []
-assigned: null
-people: []
-places: []
+questGiver: '[[Narci]]'
+assigned: '[[We Go Under Mourn]]'
+people:
+- '[[Narci]]'
+- '[[Wynn]]'
+- '[[Caspian]]'
+- '[[Tessa]]'
+- '[[Chalar-Nali]]'
+places:
+- '[[Shadowfell (Astodan)]]'
+- '[[City of Brass (Shadowfell)]]'
+- '[[Ember''s Rest]]'
 organizations: []
-mysteries: []
+mysteries:
+- '[[Wynn''s Curse and Exile]]'
+party: Shadowfell
+aliases: []
 ---
 ### [[Find Wynn's Home]]
 
@@ -35,38 +43,43 @@ mysteries: []
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `INPUT[inlineSelect(option(Crafting), option(Delivery), option(Diplomacy), option(Errand/Shopping), option(Fetch), option(Infiltration), option(Investigation), option(Lore), option(Neutralization), option(Rescue), option(Restoration), option(Survival), option(Other)):subtype]`
 > >
-> > **Priority:** `INPUT[inlineSelect(option(1, Urgent and Important), option(2, Important), option(3, Urgent/Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
+> > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
-> > **Quest Giver:** `=this.questGiver`
+> > **Quest Giver:** `=choice(none(this.questGiver), "—", this.questGiver)`
 > >
 > > **Assigned:** `=this.assigned`
 > >
+> > **Party:** `=this.party`
+> >
 > > **Quest #:** `=this.questNum`
+> >
+> > **Aliases:** `INPUT[inlineList:aliases]`
 
 #### Overview
 
-
-
-Find [[Wynn]]'s home to see if there is a way inside the city of brass
+[[Narci]] identified [[Wynn]]’s former Shadar-Kai village as a possible source of assistance. The party initially chose Castle Ravenbrook, then followed the northern route proposed by [[Caspian]] to [[Ember's Rest]]. The village was devastated, but survivors supplied a new mission, a map of the spires and conditional assistance toward a route into the city. Actual access was not yet secured.
 
 #### Progression
 
-
-
-- [x] Find [[Wynn]]'s Home 
-- [x] See if there's a way into the City of Brass
+- [x] Locate and reach Wynn’s former village
+- [x] Determine whether the community can assist the party in entering the city
 
 #### Developments
 
+- **[[We Go Under Mourn]] (Session 63):** Wynn describes the village and suggests visiting; Caspian wins the contest deciding the castle route.
+- **[[The Shadows Loom]] (Session 64):** Village remains an alternative if the castle cannot help.
+- **[[Castlevania]] (Session 65):** The party discusses traveling north to the village or entering the city. Frail provides a possible city route; the village remains unvisited.
+
+
+- **[[Waffles cries after a rock]] (Session 66):** The party chooses the village route and reaches sight of the encampment.
+- **[[Rest in Embers]] (Session 67):** Reaches the ruined village; Wynn finds Tessa and Chalar-Nali offers assistance. The objective is fulfilled.
 
 #### Rewards
 
-
-
-A way into the city of brass
+Reunion with [[Tessa]]; [[Chalar-Nali]] provides a spire map and six [[Light Bomb|Light Bombs]], and the party selects salvaged weapons in connection with [[Destroy the Spires]]. Future assistance and information about a city entry route remain conditional. The party has not thereby entered the city.
 
 #### Related Entities
 ```dataviewjs

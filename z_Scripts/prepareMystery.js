@@ -41,6 +41,12 @@ module.exports = async (params) => {
         throw new Error(`A mystery named "${mystery}" already exists.`);
     }
 
+    // Prompt for the question before creating the folder/template. Keep the same two prompts.
+    const question = await quickAddApi.inputPrompt("What is the question?", "Enter the mystery's central question");
+    if (question === undefined || question === null) {
+        throw new Error("Mystery creation cancelled.");
+    }
+
     // Create the folder if necessary.
     if (!app.vault.getAbstractFileByPath(folderPath)) {
         await app.vault.createFolder(folderPath);
@@ -49,4 +55,5 @@ module.exports = async (params) => {
     // Pass variables to the QuickAdd template step.
     variables.Campaign = campaign;
     variables.Mystery = mystery;
+    variables.mysteryQuestionYaml = JSON.stringify(String(question).trim()).replace(/</g, "\\u003c").replace(/\{/g, "\\u007b");
 };

@@ -14,8 +14,8 @@ origin: null
 affiliations: []
 relations:
 - person: '[[Campaigns/Sands of Desolation/The Party/Weary|Weary]]'
-  type: Companion of
-  certainty: Confirmed by player review (Session 31)
+  type: Companion’s summoner
+  certainty: Confirmed
 aliases: []
 summary: Imp companion acquired by Weary through a Wild Magic surge.
 portrait: null
@@ -291,5 +291,13 @@ if (mysteries.length) {
 
 ## Additional Details
 
+### Mechanical continuity (OOC)
+
+- **Companion:** standard [[The Wanderer's Guide to the Multiverse/Bestiary/Imp|Imp]] (player/DM confirmation), gained via S31 Wild Magic. Shared Bestiary entry is the species rules reference, not proof of additional custom abilities, current resources, alignment or pact.
+- No established leveled companion progression, independent sheet or subsequent whereabouts; distinct from Krieg and Grayson's prior imp.
+
 > [!warning]- Reconstruction provenance
 > Zach’s contemporaneous notes and November 27, 2026 player/DM clarification. Later outcomes and unobserved mechanics are not established here.
+
+Last recorded at the Infinite Mausoleum checkpoint; no documented departure, death or abandonment. Distinct from Krieg’s transformation and Grayson’s earlier imp.
+

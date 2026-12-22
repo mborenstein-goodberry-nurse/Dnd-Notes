@@ -248,7 +248,7 @@ Meta Bind's JavaScript option is independent of DataviewJS. The supplied inputs 
 
 ## 7. Calendarium
 
-Calendarium (`calendarium`, 2.1.0) maintains in-game calendars and current dates. It is a functional dependency of normal Session Journal creation, not a requirement that every campaign use a particular fictional calendar system. Session 0 and the initial campaign setup are distinct from normal journal date capture.
+Calendarium (`calendarium`, 2.1.0) maintains in-game calendars and current dates. It is a dependency of automatic in-game date capture, not of creating a Session Journal or a requirement for every campaign. When dates are unavailable, a normal journal warns and is created with `Not set` and no `fc-date`.
 
 | Setting/state | Development baseline |
 |---|---|
@@ -261,7 +261,7 @@ Calendarium (`calendarium`, 2.1.0) maintains in-game calendars and current dates
 | Event frontmatter | Off |
 | Event preview | On |
 
-The empty calendar list is appropriate for a framework snapshot without live campaigns. It is not appropriate to overwrite a live campaign's list with it. Each campaign's name must match the calendar name used by the framework, and its current year, month and day must be valid. The calendar does not dynamically rewrite older journal dates when the current date advances.
+The empty calendar list is appropriate for a framework snapshot without live campaigns. It is not appropriate to overwrite a live campaign's list with it. For automatic in-game dating, the campaign's name must match its calendar name, and its current year, month and day must be valid. The calendar does not dynamically rewrite older journal dates when the current date advances.
 
 `prepareNewCampaign.js` attempts to create an editable starter calendar (January 1, Year 1), preserves a matching existing calendar, and warns if it cannot create one. The implementation uses Calendarium 2.1.0's internal settings store (`settings$.addCalendar`), not a guaranteed stable public creation API. `getThisDate.js` reads calendar data using the plugin ID and converts the zero-based month to the journal's one-based month. These are version-sensitive integration points. The starter calendar is not a declaration of the world's actual date or cosmology.
 
@@ -436,7 +436,7 @@ Use this table when a particular feature stops behaving as expected. Dependencie
 |---|---|---|
 | Vault opens at Campaign Index | Homepage | Target path exists; open manually if needed |
 | Add New Campaign button | Buttons → QuickAdd → Templater/scripts | Calendarium for starter calendar; inspect partial records after failure |
-| New Session Journal | Buttons → QuickAdd → Templater/scripts → Calendarium | Correct campaign context and valid matching calendar |
+| New Session Journal | Buttons → QuickAdd → Templater/scripts | Correct campaign context; optional Calendarium with valid matching date |
 | New NPC / Place / Organization / Quest / Mystery / Party Member | Buttons → QuickAdd → Templater/scripts | Correct campaign/world context and existing record check |
 | Main Quest and Quest Board | Dataview | Priority, status and quest number |
 | Campaign Index and dashboard tables | Dataview | Metadata and relevant search scope |

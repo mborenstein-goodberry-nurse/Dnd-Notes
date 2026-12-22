@@ -4,23 +4,23 @@ subtype: NPC
 date: 11-19-2026
 world: Astodan
 campaigns:
-  - Sands of Desolation
+- Sands of Desolation
 status: Dead
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]]"
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]]'
 attitude: Unknown
 location: null
 home: null
 origin: null
 affiliations: []
 relations:
-- person: "[[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]]"
-  type: "Husband"
-  certainty: "Confirmed (Jonks testimony)"
-- person: "[[Worlds/Astodan/People/Cinderfang|Cinderfang]]"
-  type: "Killed by Cinderfang; whether intentional is disputed"
-  certainty: "Confirmed death; disputed intent"
+- person: '[[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]]'
+  type: Husband
+  certainty: Confirmed (Jonks testimony)
+- person: '[[Worlds/Astodan/People/Cinderfang|Cinderfang]]'
+  type: Dragon who caused her death
+  certainty: Confirmed death; intent disputed
 aliases: []
-summary: "Jonks's deceased wife, killed when Cinderfang crushed her; recalled in Session 22."
+summary: Jonks's deceased wife, killed when Cinderfang crushed her; recalled in Session 22.
 portrait: null
 tags: []
 ---
@@ -294,6 +294,7 @@ if (mysteries.length) {
 - **Before the campaign:** Ursula dies in Cinderfang's lair. The date and precise circumstances remain unverified beyond Jonks's account.
 - **[[Campaigns/Sands of Desolation/Session Journal/Away to the Caldera!|Away to the Caldera!]]:** Jonks recognizes the site of her death and revisits his grief.
 
+- **[[Rest in Embers]] (Session 67):** Jonks relives his past and grief for Ursula during the rescue at Ember’s Rest. Her death was part of the history that led him to escape servitude; Cinderfang’s intent remains disputed.
 
 ## Additional Details
 

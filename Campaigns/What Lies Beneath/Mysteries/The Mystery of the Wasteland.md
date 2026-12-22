@@ -11,6 +11,7 @@ places:
   - "[[The Wasteland]]"
 firstSeen: "[[Leaky Tights to Freaky Fights]]"
 lastSeen: "[[Through the Eyes of Creation]]"
+aliases: []
 tags:
 ---
 
@@ -23,6 +24,8 @@ tags:
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question 
 
 *`=this.summary`*

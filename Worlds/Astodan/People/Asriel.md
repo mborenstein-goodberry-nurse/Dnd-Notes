@@ -52,7 +52,7 @@ tags: []
 
 ## Description
 
-The surviving reconstructed journals through Session 42 do not establish an encounter with this figure. His role is retained separately as retrospective information.
+The surviving reconstructed journals through Session 90 do not establish an encounter with this figure. His role is retained separately as retrospective information.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -284,11 +284,13 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-No verified in-character encounter or identification through Session 42.
+No verified in-character encounter or identification through the S90 historical cutoff.
 
 ## Additional Details
+
+Status and attitude remain Unknown. No public relationship metadata for the brothers; the family information below remains restricted.
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > Asriel is a younger brother of [[Worlds/Astodan/People/Anuberath|Anuberath]] and brother of [[Worlds/Astodan/People/Skeletor|Skeletor]]. Earlier player-reported DM hints identify Asriel as the younger brother and include him among the major antagonist figures. The later player clarification confirms that Anuberath is the eldest.
 >
-> Asriel’s specific role, abilities, and relationship to the Sorcerer Kingdom remain unestablished. Sources: [[Campaigns/Sands of Desolation/Mysteries/Who Warned Diane at the Foo Fighter Border|boundary warning mystery]]; [[SOD_Phase3_Batch12_Clarification_Ledger|Batch 12 clarification ledger]].
+> Asriel’s specific role, abilities, and relationship to the Sorcerer Kingdom remain unestablished. Sources: [[Campaigns/Sands of Desolation/Mysteries/Who Warned Diane at the Foo Fighter Border|boundary warning mystery]]; [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 06|Batch 12 clarification ledger]].

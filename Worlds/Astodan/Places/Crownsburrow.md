@@ -3,14 +3,14 @@ type: Place
 date: 04-17-2026
 world: Astodan
 tags: []
-status: Under Pseudo-Military Rule
-attitude: Friendly
-summary: Town at the Northern crossroads of the Griffen Empir
+status: Active
+attitude: Indifferent
+summary: Northern crossroads settlement in the Griffin Empire.
 campaigns:
 - Sands of Desolation
 locationType: Large Village
-statusAsOf: null
-parentLocation: null
+statusAsOf: '[[Hit the Ground Running]]'
+parentLocation: '[[Griffin Empire]]'
 map: null
 location: null
 mapmarker: null
@@ -61,10 +61,13 @@ image: null
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
+A settlement at a four-way crossroads in the northern [[Griffin Empire]], with merchants including [[Zonk]], a Loxodon jeweler. One of the relocating entrances to [[Zorth's Emporium]] was encountered here. In Session 68 the crossroads was unusually empty under red banners and the armed presence of the Red Church; the party’s encounter with its forces does not establish every resident’s allegiance.
 
 ## Notable Locations
 ```dataviewjs
@@ -668,6 +671,9 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
+- **[[Diamonds are a Girl's Best Friend]] (Session 59):** Town at a four-way intersection; Alathrax departs here. [[Diane]] and companions shop with [[Zonk]] and enter Zorth’s Emporium.
+
+- **[[Hit the Ground Running]] (Session 68):** Crossroads unusually empty beneath red banners; [[Red Templars]] and [[Vindicators]] present alongside militia. [[Vandur Hillcrest]] interrogates the party, then permits passage under Suggestion.
 
 ## Additional Details
 

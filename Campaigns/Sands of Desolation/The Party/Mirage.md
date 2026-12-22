@@ -5,26 +5,44 @@ date: 11-20-2026
 campaign: Sands of Desolation
 world: Astodan
 player: Emily
-race: "[[The Wanderer's Guide to the Multiverse/Races/Autognome|Autognome]]"
-class:
-subclass:
+race: '[[The Wanderer''s Guide to the Multiverse/Races/Autognome|Autognome]]'
+class: '[[The Wanderer''s Guide to the Multiverse/Classes/Rogue/Rogue|Rogue]]'
+subclass: '[[The Wanderer''s Guide to the Multiverse/Classes/Rogue/Thief|Thief]]'
 level: 13
 startingLevel: 13
 status: Presumed Dead
-statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]]"
-home:
-location: "[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]"
+attitude: Helpful
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]]'
+home: null
+location: Route from Infinite Mausoleum toward Sirvana (exact site unknown)
 affiliations: []
 relations: []
 aliases: []
-summary: "Small, one-eyed soul-bound metallic PC played by Emily; presumed dead after being seized and dragged away."
-image:
+summary: Small, one-eyed soul-bound metallic PC played by Emily; presumed dead after being seized and dragged away.
+image: null
 tags: []
 alignment: Chaotic Neutral
 ---
 # Mirage
 
 > [!fas-infobox] ✧ Party Member Overview
+> ```dataviewjs
+> const portrait = dv.current().image;
+> if (portrait) {
+>   const path = typeof portrait === "string"
+>     ? portrait.replace(/^\[\[|\]\]$/g, "")
+>     : portrait.path;
+>   const file = app.metadataCache.getFirstLinkpathDest(path, dv.current().file.path);
+>   if (file) {
+>     const img = dv.el("img", "", {
+>       attr: { src: app.vault.getResourcePath(file), alt: dv.current().file.name }
+>     });
+>     img.style.width = "100%";
+>     img.style.maxHeight = "260px";
+>     img.style.objectFit = "contain";
+>   }
+> }
+> ```
 > **Player:** `VIEW[{player}]`
 >
 > **Race:** `=this.race`
@@ -38,12 +56,14 @@ alignment: Chaotic Neutral
 > **Home:** `=this.home`
 >
 > **Last Known Location:** `=this.location`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## Description
 
 **Level history (OOC):** Starting level 13 (Session 28); current/final level 13 at the Session 37 reconstruction checkpoint, based on shared party progression. Presumed dead in Session 34; no later advancement assigned.
 
-An unusually small, one-eyed metallic being encountered at [[Worlds/Astodan/People/Zoff|Zoff]]'s shop in a settlement near [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]. It can alter its size and says a soul is bound within its body. Its race is **Autognome**, confirmed out of character by Emily. Its actual class, subclass, individual sheet level, origin and soul-binding mechanics remain unconfirmed.
+An unusually small, one-eyed metallic being encountered at [[Worlds/Astodan/People/Zorth|Zorth]]'s shop in a settlement near [[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]. It can alter its size and says a soul is bound within its body. Its race is **Autognome**, confirmed out of character by Emily. Emily also confirms that Mirage is a **[[The Wanderer's Guide to the Multiverse/Classes/Rogue/Rogue|Rogue]] ([[The Wanderer's Guide to the Multiverse/Classes/Rogue/Thief|Thief]])**. Individual sheet level, origin and soul-binding mechanics remain unconfirmed.
 
 ## Background & History
 
@@ -51,7 +71,7 @@ Mirage's personal history before the first appearance is unknown. It claims to h
 
 ## Personality & Motivations
 
-Mirage seeks magical treasure and is curious about ordinary living experiences. Further goals are unknown.
+Mirage sought magical treasure and ordinary living experiences, including eating pie. She collaborated with Owlbear on the entrance puzzle and intervened to protect him during Jonks’s confrontation. Her further personal goals and the circumstances behind her departure from her former work remain unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -288,13 +308,26 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/Infinidungeon Explorers|Infinidungeon Explorers]] (Session 29):** Severed heads of the [[The Wanderer's Guide to the Multiverse/Bestiary/Dracohydra|Dracohydra]].
 - **[[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...|A Fucking Hydra of all Things...]] (Session 30):** Intervened in the conflict with [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]], swallowed him (possibly an ability), and drew Balance, changing from Lawful Neutral to Chaotic Neutral.
 - **[[Campaigns/Sands of Desolation/Session Journal/We Be Fishing|We Be Fishing]] (Session 31):** Fought the [[The Wanderer's Guide to the Multiverse/Bestiary/Aboleth|Aboleth]] and killed the [[The Wanderer's Guide to the Multiverse/Bestiary/Mummy Lord|Mummy Lord]] with Sneak Attack.
-- **[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]] (Session 32):** Questions arose about her connection to Modrons and a collective mind. Used [[The Wanderer's Guide to the Multiverse/Spells/Mending|Mending]] on [[Worlds/Astodan/People/The Curator|the Curator]], reducing apparent corruption and prompting a reboot.
+- **[[Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle|A Rest Before Battle]] (Session 32):** Questions arose about her connection to Modrons and a collective mind. Used [[The Wanderer's Guide to the Multiverse/Spells/Mending|Mending]] on [[Worlds/Astodan/People/The Curator|the Curator]], reducing apparent corruption and prompting a reboot. Later evidence (S33) established that the Curator staged the corruption as a test, not proof of shared Modron affiliation; Mirage’s understanding at S32 remains distinct.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/A Whole Thang|A Whole Thang]] (Session 34):** Seized from outside the cart, struck and dragged away by an unidentified attacker; belongings recovered. Presumed dead, not confirmed dead.
 
+**Last known whereabouts:** Traveling from the Infinite Mausoleum toward Sirvana before the party crossed into Sirvana proper. Owlbear’s symbolic burial in S34 had no body to bury. S51 examination of the separate resin/nose evidence did not resolve either disappearance. [[The Disappearance of Mirage and Jingles]] remains open; neither destruction of her body nor fate of the bound soul is confirmed.
+
 ## Additional Details
+
+### Unique Abilities
+
+**Historical build (OOC):** Level 13 working checkpoint; Autognome Thief Rogue, player-confirmed. Demonstrated size alteration, Sneak Attack (S31), Mending (S32) and apparent swallowing of Jonks (S30; mechanism unknown). Soul-binding is described but not mechanically explained. S28 nickname alteration via Ring of Spelling was temporary, not a racial trait or new identity. Balance card changed alignment Lawful Neutral to Chaotic Neutral S30 (DM-confirmed, already recorded). No presumed Modron traits or permanent spell repertoire.
+
+### Inventory
+
+Belongings recovered after S34 disappearance; details and subsequent custody not established.
 
 > [!warning]- OOC / source boundaries
 > Confirmed PC played by Emily while temporarily stepping away from Arthur/Damien/Soren; **not** a replacement due to Arthur's death or retirement. Soul-binding is described in the recording but the underlying magical mechanics are unknown. First observed in [[Campaigns/Sands of Desolation/Session Journal/To the Infinidungeon!|To the Infinidungeon!]].
 > Emily’s November 27, 2026 clarification: Mirage was not a Modron, but worked for them. The circumstances of separation and possible pursuit remain mysteries to the party; do not backdate this player-only fact.
-> Emily confirmed Mirage is an Autognome (November 30, 2026). Wiley described her class as “you think a rogue”; Rogue is a tentative impression, not a confirmed class or subclass. The observed Sneak Attack is consistent with that impression but does not establish her actual build. These retrospective clarifications do not establish when the party learned her race or class.
+> Emily confirmed Mirage is an Autognome (November 30, 2026). Wiley previously described her class as “you think a rogue”; Emily subsequently confirmed Rogue (Thief) on December 7, 2026. The earlier tentative identification is superseded by her player’s confirmation. These retrospective clarifications do not establish when the party learned her race or class.
+
+> [!note]- Alignment clarification (OOC)
+> Wiley explicitly confirmed the S30 Balance card changed Mirage from Lawful Neutral to Chaotic Neutral. See [[Campaigns/Sands of Desolation/Session Journal/A Fucking Hydra of all Things...|A Fucking Hydra of all Things...]] and the Batch 10 reconstruction record. Retain Chaotic Neutral; no later change established.

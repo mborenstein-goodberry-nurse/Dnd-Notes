@@ -3,19 +3,19 @@ type: Place
 date: 04-03-2026
 world: Astodan
 tags: []
-status: Restored
+status: Active
 attitude: Helpful
-summary: "[[Weary]]'s Hometown"
+summary: Weary’s hometown; recovering after the corruption around the keep recedes.
 campaigns:
-  - Sands of Desolation
+- Sands of Desolation
 locationType: Large Town
-statusAsOf:
-parentLocation: "[[Griffin Empire]]"
-map:
-location:
-mapmarker:
+statusAsOf: '[[Hit the Ground Running]]'
+parentLocation: '[[Griffin Empire]]'
+map: null
+location: null
+mapmarker: null
 aliases: []
-image:
+image: null
 ---
 # Tangambalanga
 
@@ -61,12 +61,13 @@ image:
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
-Tangambalanga is a town in the [[Griffin Empire]] and the hometown of [[Weary]]. His family held a quasi-noble position through skilled metalworking and smelting. His parents are **[[Ernon Quest]]** and **[[Divari Quest]]**. The family home was the site of a catastrophic Wild Magic surge that injured Weary's younger brother [[Warrick]] and drove Weary to flee.
-
+A town in the [[Griffin Empire]], hometown of [[Weary]] and his metalworking family. [[Weary's Keep]] overlooks the settlement; residents recognize Weary as Lord Quest. The town has suffered starvation, decay and disappearances. The immediate corruption around the keep recedes in [[Collin Fucks Me In-Game|Session 62]]; complete recovery of the town and missing residents is not established.
 
 ## Notable Locations
 ```dataviewjs
@@ -89,7 +90,6 @@ if (children.length) {
     dv.list(children.map(p => p.file.link));
 }
 ```
-
 
 ## People & Organizations
 ```dataviewjs
@@ -667,17 +667,34 @@ if (results.length) {
 }
 ```
 
+- [[John Athen]] — local guard.
+- [[Weary]] — recognized lord.
+- [[Ernon Quest]] and [[Divari Quest]] — found and freed in the keep.
 
 ## Campaign History & Knowledge
 
-**Before Session 1:** [[Weary]] maintained written correspondence with his parents after leaving home. When their letters abruptly stopped, Weary and [[Diane]] returned to Tangambalanga and found his family missing. Their search failed, and they were later summoned to [[Isabel's Castle]]. At the start of Sands of Desolation, the family's fate remained a mystery; later developments belong to their recorded sessions, not to the opening account.
+**Before [[It Begins...|Session 1]]:** [[Weary]] maintained written correspondence with his parents after leaving home. When their letters abruptly stopped, Weary and [[Diane]] returned to Tangambalanga and found his family missing. Their search failed, and they were later summoned to [[Isabel's Castle]]. At the start of Sands of Desolation, the family's fate remained a mystery; later developments belong to their recorded sessions, not to the opening account.
 
 *Source: player retrospective account, 2026-11-05.*
 
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** [[Garth]] and the tavern barkeep report disappearance of the Quest estate and darkness around the newly appeared keep.
+- **[[Diamonds are a Girl's Best Friend]] (Session 59):** Zorth reports decay, death, plague and a new feudal lord. These are reports, not direct observation.
+
+- **[[What the hell happened at Tangambalanga]] (Session 60):** Residents form a militia; [[John Athen]] recognizes [[Weary]] as Lord Quest and reports starvation, disappearances and monsters emerging from the keep.
+
+- **[[Collin Fucks Me In-Game]] (Session 62):** Vegetation begins returning around the keep after Collin retreats; the blue campfire signals victory to residents. Wider recovery remains unverified.
+
+- **[[Hit the Ground Running]] (Session 68):** Four days after the fighting, trees and plains recover, residents return to the citadel and [[Weary]] reunites with his parents. Complete recovery and all missing residents are not confirmed.
 
 ## Additional Details
 
 
+
+The legacy status was “Restored”. The settlement remains active; recovery has begun but full restoration is not established.
+
 > [!warning]- ✧ Out-of-Character Knowledge
 > Keep player-only information separate from what the party knows.
 > Link the original OOC source note here when applicable.
+
+> [!warning]- February 5, 2026 — contemporaneous player corroboration (OOC)
+> Mason recollects Wiley’s prior hint about a feudal lord or someone running Tangambalanga since Weary left; Emily recalls a lord coming into the area and taking over. This conversation occurred after Session 59 and before Session 60, corroborating the existing reports of a new lord. It does not independently establish that a different lord existed or identify who caused the corruption. In Session 60 the town recognized Weary as Lord Quest; see [[Weary's Keep]]. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/Emily's Hints 2026 Q1.txt|Emily’s Q1 2026 Discord hints]]; [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-15 - Production Supplemental Update|December 15 Production supplemental update]].

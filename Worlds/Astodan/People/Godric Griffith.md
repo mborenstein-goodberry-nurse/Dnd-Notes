@@ -5,20 +5,27 @@ date: 12-03-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Unknown
+status: Missing
 statusAsOf: null
 attitude: Unknown
 location: null
 home: null
 origin: null
 affiliations:
-- organization: '[[Worlds/Astodan/Organizations/Arcana Unleashed]]'
-  role: Historical member
-  status: Unknown (present day)
+- organization: '[[Arcana Unleashed]]'
+  role: Historical core member
+  status: Former
   certainty: Confirmed (retrospective OOC)
-relations: []
+relations:
+- person: '[[Campaigns/Sands of Desolation/The Party/Wynn|Wynn]]'
+  type: Devotee; receives divine magic through Godric
+  certainty: Wynn’s testimony S57
+- person: '[[Queen Isabel]]'
+  type: Great-great-granddaughter
+  certainty: Confirmed by DM (December 2026)
 aliases: []
-summary: Identified in the existing portrait record as King of the Griffin Empire and a historical Arcana Unleashed member.
+summary: First king of the Griffin Empire, historical Arcana Unleashed member and Wynn’s patron; disappeared after the
+  Equalizer War (retrospective lore).
 portrait: '[[z_Assets/Sands of Desolation/Godric Griffith (Arcana Unleashed).png]]'
 tags: []
 ---
@@ -58,7 +65,7 @@ tags: []
 
 ## Description
 
-Identified in the existing [[Campaigns/Sands of Desolation/Other/Painting - Arcana Unleashed|Painting - Arcana Unleashed]] note as King of the [[Worlds/Astodan/Places/Griffin Empire|Griffin Empire]] and a member of [[Worlds/Astodan/Organizations/Arcana Unleashed|Arcana Unleashed]]. The retrospective portrait record confirms his identity in the historical group. His reign, current whereabouts, and relationship to the separately documented [[Worlds/Astodan/People/Queen Isabel|Queen Isabel]] are not established by the available sources.
+The first king of the [[Griffin Empire]] and historical member of [[Arcana Unleashed]], identified in the [[Painting - Arcana Unleashed|group portrait]]. [[Wynn]] names Godric as his patron in [[The Gay Clicker|Session 57]]. He is [[Queen Isabel]]’s great-great-grandfather, as confirmed by the DM following the family-tree discovery. His apparent ascension, current form, whereabouts and the means by which he acquired patron-level power are unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -290,11 +297,24 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** Identified by Isabelle in the historical portrait; December 4–5 clarification corrects the erroneous Charles I entry.
+
+- **[[Highlander Rules]] (Session 40):** Identified by Isabelle in the historical portrait; December 4–5 clarification corrects the erroneous Charles I entry.
+
+- **[[The Gay Clicker]] (Session 57):** Wynn names Godric as the source of his divine magic. Identified as the Griffin Empire’s first king and historical Arcana Unleashed member. Wynn’s research including inquiries through the Templars of Fate and Arbiters of Reason yielded little success. Ascension mechanism and current form unknown.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/What Goes Up, Must Come Down|What Goes Up, Must Come Down]] (Session 70):** The family tree found by BearCrest and given to Diane establishes Queen Isabel’s lineage; Wiley later confirms that she is Godric’s great-great-granddaughter. Intermediate generations remain unidentified.
 
 ## Additional Details
 
 > [!warning]- ✧ Arcana Unleashed — retrospective artwork and lore
-> The historical portrait is assigned to Godric by elimination from the supplied set; the contributor confirms the roster, not the individual artwork assignment in words. The image shows a historical appearance, not necessarily his current form. Source: [[SOD_Phase3_Batch12_Arcana_Unleashed_Supplement|Arcana Unleashed supplemental evidence]].
+> The historical portrait is assigned to Godric by elimination from the supplied set; the contributor confirms the roster, not the individual artwork assignment in words. The image shows a historical appearance, not necessarily his current form. Source: [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 05|Arcana Unleashed supplemental evidence]].
 
 > The historical artwork is displayed in the overview.
+
+> [!warning]- ✧ Batch 19 retrospective lore
+> Mason reports Godric disappeared after the Equalizer War. Exact timing, fate and whereabouts are unknown. This does not imply death, contradict Wynn’s patron testimony, or establish when the adventurers learned the disappearance. The Session 63 journal’s ambiguous Griffin Empire reference likely concerns Godric but is not independently attributable in A24.
+
+> [!warning]- Private evidence — [[The Unforgetting]]
+> Kneels in prayer during the procedure; object and purpose of prayer unknown. Reported vision from Soren’s perspective, not independently verified historical fact or party knowledge.
+
+Missing is an evidence-based exception to the continued-survival presumption: his disappearance after the Equalizer War is explicitly reported. No direct modern sighting, date of disappearance, physical location, ascension, lesser-deity status or Chosen designation is independently established. [[Godric Griffith's Ascension]] remains unresolved; Wynn’s patron testimony is not a physical sighting.

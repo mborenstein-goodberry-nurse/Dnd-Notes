@@ -180,15 +180,15 @@ All 25 JavaScript files under `z_Scripts` are listed here. Classification is bas
 | Script | Active configured caller | Responsibility / contract |
 | --- | --- | --- |
 | `prepareNewCampaign.js` | New Campaign | Prompts campaign and existing/new world; validates names; creates folders; attempts starter calendar; exposes `Campaign`, `World`, `campaign`, `world`, `campaignFolder`, `worldFolder`. |
-| `prepareNewPartyMember.js` | New Party Member | Requires exact campaign dashboard path and campaign/world metadata; prompts character, player and level; rejects duplicate; suggests highest existing positive integer level (or 1); exposes `character`, `player`, `campaign`, `world`, `level`. |
+| `prepareNewPartyMember.js` | New Party Member | Requires exact dashboard context; prompts character, player and level; rejects duplicate; suggests highest positive integer level (or 1); exposes `character`, `player`, YAML-safe `playerYaml`, `campaign`, `world`, `level`. |
 | `createCharacterReference.js` | New Campaign; New Character Reference | Creates generic or named reference using the existing Character Reference template; checks for an existing target; supports selection of a campaign if context is unavailable. |
 | `createPeopleFolder.js` | New NPC | Reads world from active note and campaign from its parent folder; prompts name, creates world People path, checks duplicate; exposes `world`, `campaign`, `peopleFolder`, `npcName`. |
-| `createPlaceFolder.js` | New Place | Accepts dashboard or Map context; assigns active map as `primaryMap` when appropriate; exposes `world`, `campaign`, `placesFolder`, `placeName`, `primaryMap`. |
+| `createPlaceFolder.js` | New Place | Accepts dashboard or Map context; assigns the active map's exact vault-relative path as `primaryMap` when appropriate; exposes `world`, `campaign`, `placesFolder`, `placeName`, `primaryMap`. |
 | `createOrganizationFolder.js` | New Organization | Accepts dashboard or Map context; prepares world Organizations path; exposes `world`, `campaign`, `organizationsFolder`, `organizationName`. |
 | `createMapFolder.js` | New Map | Reads world and campaign from dashboard context; prompts name and prepares world Maps path; exposes `world`, `campaign`, `mapsFolder`, `mapName`. |
-| `prepareMystery.js` | New Mystery | Locates campaign from active path; prompts and validates mystery name; prepares Mysteries folder; exposes `Campaign`, `Mystery`. |
+| `prepareMystery.js` | New Mystery | Locates campaign from active path; prompts name and central question, validates name, prepares folder; exposes `Campaign`, `Mystery`, YAML-safe `mysteryQuestionYaml`. |
 | `getThisGameFilename.js` | New Session Journal Entry; New Quest; New Note | Derives `folderName` from active file's parent and sets `thisGameFilename` using older session counting logic; current Session Journal choice instead uses literal `New Session` and renames in Templater. |
-| `applyMapSettings.js` | Apply Map Settings | Reads map properties, validates numeric limits, resolves selected image, updates managed first Leaflet block, handles marker modes, checks file has not changed before writing. |
+| `applyMapSettings.js` | Apply Map Settings | Requires complete explicit map properties (no fallback legacy geometry), validates numeric limits, resolves selected image, updates managed first Leaflet block, handles marker modes, checks file has not changed before writing. |
 | `reloadView.js` | Reload Page; New Campaign; New Quest | Calls `app.workspace.activeLeaf.rebuildView()`; depends on active leaf/runtime API. |
 | `collapseAndReveal.js` | New Campaign | Collapses explorer folders deepest first using internal `fileItems` and `setCollapsed`, then reveals active file. Version-sensitive presentation/navigation convenience. |
 
@@ -200,8 +200,8 @@ All 25 JavaScript files under `z_Scripts` are listed here. Classification is bas
 | --- | --- | --- |
 | `getThisCampaign.js` | Campaign-scoped notes and viewers, older Creature/Item/Place/Vehicle templates | Determines campaign from folder structure; ordinarily uses second path component. |
 | `getThisWorld.js` | Same families of templates | Resolves campaign dashboard path and reads its `world` from metadata cache. |
-| `getThisGameNum.js` | Session Journal; indirectly `getLastGameTitleAlias.js` | Scans direct children of Session Journal for case-normalized Session Journal type and numeric values, returns maximum plus one (or 0 when none). |
-| `getThisQuestNum.js` | Quest | Scans direct Quest Board children with Quest type, returns maximum numeric questNum plus one (or 0). |
+| `getThisGameNum.js` | Session Journal; indirectly `getLastGameTitleAlias.js` | Scans direct Session Journal children of matching type; ignores invalid/blank numbers; returns floor(maximum valid nonnegative session number) + 1 (or 0 when none). |
+| `getThisQuestNum.js` | Quest | Scans direct Quest Board children with Quest type; ignores blanks and invalid/noninteger/negative numbers; returns maximum valid questNum + 1 (or 0). |
 | `getLastGameTitleAlias.js` | Session Journal | Uses next number minus one; finds exact numeric match and returns path plus display-name alias; sentinel when none. |
 | `getCampaignBanner.js` | Session Journal, Quest, Mystery | Reads campaign banner; emits YAML only for a nonempty non-default string; writes `banner`, `banner-height`, `content-start-position`. |
 
@@ -277,7 +277,7 @@ See [[z_Documentation/99 - Maintainers Workshop/Automatic Campaign Calendars - D
 
 The QuickAdd sequence creates the dashboard, generic Character Reference, Setup Quest, three folder viewers and People Viewer, then Session 0. The folder viewers are Quest Board, Session Journal and Mystery Viewer. The final steps open the dashboard and adjust explorer navigation. The macro creates records through distinct steps, not by copying a complete campaign folder.
 
-Session 0 is deliberately tolerant of a missing calendar: it records `gameDate: "Not set"` and omits `fc-date` if no valid date is available. A regular journal is stricter. The Setup Quest prompts the archivist to review the calendar and other initial information.
+Session 0, a regular journal and a Quest tolerate a missing calendar: they record `gameDate: "Not set"` and omit `fc-date` if no valid date is available. A regular journal also warns without aborting generation. The Setup Quest prompts the archivist to review the calendar and other initial information.
 
 ### Change implications
 
@@ -293,14 +293,14 @@ For the user-facing creation sequence see [[z_Documentation/02 - Creating Your F
 ### Regular Session Journal
 
 1. New Session calls `getThisGameFilename.js` to supply the destination campaign folder; the configured template choice creates a placeholder named `New Session`.
-2. Templater's regular journal template resolves the campaign from its path and uses `window.Calendarium.getAPI(campaignName)` to get the date and display text. Missing or invalid dates cause an explicit error.
-3. The template generates `type: Session Journal`, real-world date, campaign/world, numeric session number, `fc-calendar`, `fc-date`, `gameDate`, `fc-category` and summary. It converts the API month from zero-based to one-based for `fc-date`.
+2. Templater's regular journal template resolves the campaign from its path and uses `window.Calendarium.getAPI(campaignName)` to get the date and display text. Missing or invalid dates produce a warning and allow the rest of the journal to generate.
+3. The template generates `type: Session Journal`, real-world date, campaign/world, numeric session number, `fc-calendar`, `fc-date`, `gameDate`, `fc-category` and summary. When a valid date is available it converts the API month from zero-based to one-based for `fc-date`; otherwise it omits `fc-date` and uses `Not set`.
 4. The template obtains a custom inherited banner if appropriate and renames the file to `Session <number>`.
 5. `getLastGameTitleAlias` resolves an existing previous journal using the next number minus one, if found. The footer is generated once.
 6. Markdown callouts provide the journal structure; inline Dataview expressions display properties. The archivist fills the detail cards, scene overview and Log manually.
 7. Dataview discovers the newly indexed record in campaign displays.
 
-The creation script's legacy count, current numeric helper, and display counters are independent. The number helper takes the maximum existing numeric value plus one and can consequently produce fractional values after a fractional interlude. The Campaign Index deliberately uses the highest positive whole number; the full Journal Viewer counts entries. Review historical chronology separately from automated numbering.
+The creation script’s legacy count, current numeric helper, and display counters are independent. Normal journal generation captures the next whole number above the maximum valid session number once for metadata, filename and Previous Session lookup. The Campaign Index deliberately uses the highest positive whole number; the full Journal Viewer counts entries. Review historical chronology separately from automated numbering.
 
 Session dates and inherited banners are captured, not synchronized continuously. Rewriting the template to read the current calendar on every render would change the meaning of a historical record.
 
@@ -361,13 +361,13 @@ Dataview JavaScript uses the Obsidian environment and can perform operations bey
 
 The Map template combines three components: YAML properties for configuration, Meta Bind controls for editing those properties, and a Leaflet code block for actual rendering. The Apply Map Settings command bridges the first two components to the third.
 
-`applyMapSettings.js` checks the active note's `type: Map`, reads dimensions and scale settings, checks positive dimensions/increment and zoom ordering, and calculates `scale = scale_pixels_range / scale_pixels`. It converts width and height to bounds `[[0,0], [height,width]]`, sets center, display height, zoom, unit and scale, and optionally resolves the selected image to its vault path. It changes only managed keys in the first matching Leaflet block, rejects duplicate managed keys and preserves unrelated settings. It checks the content again before writing so a concurrent note edit is not silently overwritten.
+`applyMapSettings.js` checks the active note's `type: Map`, requires explicit dimensions, scale, zoom, display, unit and marker discovery settings, checks positive dimensions/increment and zoom ordering, and calculates `scale = scale_pixels_range / scale_pixels`. It converts width and height to bounds `[[0,0], [height,width]]`, sets center, display height, zoom, unit and scale, and optionally resolves the selected image to its vault path. It changes only managed keys in the first matching Leaflet block, rejects duplicate managed keys and preserves unrelated settings. It checks the content again before writing so a concurrent note edit is not silently overwritten.
 
 The marker mode controls which discovery lines are enabled:
 
 | Property value | Managed configuration |
 | --- | --- |
-| `assigned` | `linksTo: [[Map basename]]`; folder discovery commented out |
+| `assigned` | `linksTo` the exact vault-relative map path; folder discovery commented out |
 | `all` | `markerFolder: Worlds/<World>/Places`; incoming-link discovery commented out |
 | `manual` | Both discovery lines commented out |
 

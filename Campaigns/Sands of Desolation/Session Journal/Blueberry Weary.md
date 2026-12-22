@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 14
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: The party survives its first Wastes ambush, enters the pirate kingdom of New Phyrexia, learns of the Pirate King's five guilds, and searches for the Phantom Blades while Weary remains inflated like a blueberry after a Wild Magic surge.
 tags: []
@@ -32,19 +28,20 @@ gameDate: Unknown (historical date not verified)
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] — credited with ending the Wastes battle; later appears dark-haired and has a notable rapport with the Pirate King (possibly [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]], unconfirmed)
+> > > > - [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] — credited with ending the Wastes battle; later appears dark-haired and has a notable rapport with the Pirate King (possibly [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]], unconfirmed)
 > > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] — accompanies the group into the pirate kingdom
-> > > > - [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] — separates from the company, taking **Creed** with him
 > > > > - [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] — inflated into a ball by a Wild Magic surge; nicknamed a blueberry because of his usual purple coloring
+> > > > - [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]] — separates from the company, taking **Creed** with him
 > > > > - [[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]] <span class="new-tag">new</span> — joins as a new party character and leads the search for the Phantom Blades
 > > > > - [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] — continues with the company; no distinct action preserved
-> > > > - [[Campaigns/Sands of Desolation/The Party/Amorpha|Amorpha]] and [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] — carried forward from the prior party roster; no distinct action securely documented for this session
+> > > > - [[Campaigns/Sands of Desolation/The Party/Amorpha|Amorpha]] — carried forward from the prior party roster; no distinct action securely documented for this session
+> > > > - [[Campaigns/Sands of Desolation/The Party/Isabelle|Isabelle]] — carried forward from the prior party roster; no distinct action securely documented for this session
 > > >
 > > > > [!todo|brown no-title no-icon]
 > > > > ### Locations
 > > > > - [[Worlds/Astodan/Places/The Wastes|The Wastes]] — the ambush concludes; the party hears more about spires and their guardians
 > > > > - [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]] <span class="new-tag">new</span> — pirate kingdom reached, governed by the Pirate King
-> > > > - **Voluptuous Breasts** <span class="new-tag">new</span> — tavern where new acquaintances appear
+> > > > - **[[Voluptuous Breasts]]** <span class="new-tag">new</span> — tavern where new acquaintances appear
 > > > > - **The Pirate King's castle/court** <span class="new-tag">new</span> — audience with the ruler and his captains
 > > > > - [[Worlds/Astodan/Places/Resurgence|Resurgence]] — referenced in the account of rituals and the spires; not visited
 > >
@@ -92,7 +89,7 @@ gameDate: Unknown (historical date not verified)
 
 The journey through [[Worlds/Astodan/Places/The Wastes|the Wastes]] had ended in an ambush near a necrotic spire. Electrified undead, black-boned spellcasters, heavily armored skeletons, and a bone golem had emerged from the sand. The surviving recording of [[Campaigns/Sands of Desolation/Session Journal/We find Thornwick's Son|Session 13]] ended with the encounter **still underway**.
 
-The company prevailed. Both the original account and Zach's separate notes credit [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] with finishing off the opposition, though the actual actions and order of the final blows are **not available on a Session 14 recording**. In the aftermath, the companions **collected two necrotic bones**.
+The company prevailed. Both the original account and Zach's separate notes credit [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] with finishing off the opposition, though the actual actions and order of the final blows are **not available on a Session 14 recording**. In the aftermath, the companions **collected two necrotic bones**.
 
 Their information about the spires also grew. The contemporary notes state that **Nightwalkers guard the spires**, with **three guardians assigned to each**, and that the spires **exude necrotic energy**. Long rumored, the **Nightwalkers were seen by the party for the first time** during this encounter. The written accounts do not show a count at every spire, so the three-guardian figure remains reported information. The origin and purpose of the structures remained a concern, as did the strange mechanical modifications seen on the undead who attacked the caravan.
 
@@ -106,9 +103,9 @@ At a tavern called the **Voluptuous Breasts**, the company encountered **Calum**
 
 ### ✧ Five Guilds and a Pirate King
 
-The party learned that **five guilds operated in New Phyrexia under the Pirate King's control**: the **Sewer Rats**, **Flesh Takers**, **Extortionists**, **Brutalizers**, and **[[Worlds/Astodan/Organizations/Phantom Blades|Phantom Blades]]**. This structure suggested that power in the kingdom was divided among factions whose allegiance ultimately lay with the ruler, although the group's precise responsibilities and rivalries were not recorded.
+The party learned that **five guilds operated in New Phyrexia under the Pirate King's control**: the **Sewer Rats**, **Flesh Takers**, **[[Extortionists]]**, **[[Brutalizers]]**, and **[[Worlds/Astodan/Organizations/Phantom Blades|Phantom Blades]]**. This structure suggested that power in the kingdom was divided among factions whose allegiance ultimately lay with the ruler, although the group's precise responsibilities and rivalries were not recorded.
 
-The companions entered the **castle and court**, where they encountered the Pirate King's captains and attendants. The Session 15 recap identifies the ruler as **[[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]** (heard as *Graves Hellborn*); the existing NPC note uses **Hellborne**. A figure called **Damascus** was identified in the recap as the **leader of the [[Worlds/Astodan/Organizations/Phantom Blades|Phantom Blades]]**, although the name's spelling differs across the written and spoken notes. The Pirate King also had a **schnauzer**, an unexpectedly ordinary detail amid the court's intrigues.
+The companions entered the **[[Pirate King's Castle|castle and court]]**, where they encountered the Pirate King's captains and attendants. The Session 15 recap identifies the ruler as **[[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]]** (heard as *Graves Hellborn*); the existing NPC note uses **Hellborne**. A figure called **Damascus** was identified in the recap as the **leader of the [[Worlds/Astodan/Organizations/Phantom Blades|Phantom Blades]]**, although the name's spelling differs across the written and spoken notes. The Pirate King also had a **schnauzer**, an unexpectedly ordinary detail amid the court's intrigues.
 
 Arthur was described as **dark-haired** and on notably **friendly terms with the Pirate King**. His appearance suggested **[[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]]**, whom Diane and Weary had met in Session 12 as another consciousness sharing Arthur's changeling body, though whether Damien was present here remained unclear. A further clue emerged when the party noticed that **Arthur's necklace bore the Phantom Blade symbol, marked with a red stain**. The relationship between the insignia, Arthur, and the guild was not explained.
 

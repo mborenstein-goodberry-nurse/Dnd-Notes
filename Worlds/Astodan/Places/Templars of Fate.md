@@ -3,12 +3,12 @@ type: Place
 date: 12-03-2026
 world: Astodan
 tags: []
-attitude: Unknown
+attitude: Friendly
 campaigns:
 - Sands of Desolation
 locationType: Sub-Kingdom
 status: Active
-statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]]'
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]]'
 parentLocation: '[[Worlds/Astodan/Places/Sirvanna|Sirvanna]]'
 map: null
 location: null
@@ -61,11 +61,17 @@ summary: Former constituent of Sirvana, named as a reunification objective.
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
-A successor sub-kingdom of [[Worlds/Astodan/Places/Sirvanna|Sirvanna]], named by the party as a potential target for recognition of Isabel in Session 42. Current leadership, boundaries and attitude remain unverified.
+A successor sub-kingdom of [[Worlds/Astodan/Places/Sirvanna|Sirvanna]], named by the party as a potential target for recognition of Isabel in Session 42. Current leadership and boundaries remain unverified.
+
+The original pre-session world overview (pp. 41, 46) names [[Worlds/Astodan/People/Alberic de Bordeleaux|Alberic de Bordeleaux]] as its monarch (King Albert in the raw notes, possible spelling variant), describes efforts toward peaceful separation with Heralds of Draconia and Griffin Empire support, and names alliances with Sun Home and the Arbiters of Reason. These historical claims are not confirmation of present leadership, successful separation or attendance at the Helm summit.
+
+The parent association with [[Worlds/Astodan/Places/Sirvanna|Sirvana]] is geographic and historical, not proof of current political subordination. Ben recalls its support before the summit; its assembled delegation was receptive and signed the treaty. The agreement survived the Helm attack, but the proposed reunification and Syndicalist Republic have not been confirmed as implemented. See [[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] and [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-10 Batch 21 Supplemental Clarifications|Ben’s December 10 clarification]].
 
 ## Notable Locations
 ```dataviewjs
@@ -669,7 +675,12 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
-
 - **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Former constituent of Sirvana, named as a reunification objective.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** Gavin recounts their attack on Heralds of Draconia after the childhood dragon attack; they frequently cooperate with Sun Home against Resurgence. Delegation agrees to support Isabelle.
+
+*Attitude note (Session 45):* Delegates are receptive and agree to support Isabelle; Templars provide protection to Helm. The metadata reflects the recorded diplomatic reception, not the attitude of every inhabitant or the post-attack position of the kingdom.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Whole Burrito|The Whole Burrito]] (Session 49):** The party travels through the territory and stops at [[Worlds/Astodan/Places/Yomen's Rest|Yomen's Rest]] outside the Heralds of Draconia. [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]] overhears two Dragonborn collecting information on Templar positions. Their employer and objectives are unknown; no official Draconian involvement is established.
 
 ## Additional Details

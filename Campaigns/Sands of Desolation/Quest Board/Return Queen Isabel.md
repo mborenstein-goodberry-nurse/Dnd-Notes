@@ -1,28 +1,35 @@
 ---
 type: Quest
-subtype: Fetch
+subtype: Rescue
 priority: 2
-questNum: 0
+questNum: 25
 date: 05-01-2026
 campaign: Sands of Desolation
 world: Astodan
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 2025
-  month: 12
-  day: 8
+gameDate: Not set
 pixel-banner-flag-color: blue
 fc-category: Quests
-status: Undiscovered
+status: Completed
 reconstructionOriginalStatus: Completed
-summary: '[[Queen Isabel]] needs to be rethroned! After you [[Survive and Defeat Biara]], return Isabel to the throne!'
+summary: The genuine Queen Isabel was located and freed from her concealed antimagic prison in Session 70.
 tags: []
 questGiver: []
-assigned: null
-people: []
-places: []
+assigned: '[[What Goes Up, Must Come Down]]'
+people:
+- '[[Queen Isabel]]'
+- '[[Alaric]]'
+- '[[Diane]]'
+- '[[Phoebe]]'
+- '[[BearCrest]]'
+places:
+- '[[Isabel''s Castle]]'
+- '[[Griffin Empire]]'
 organizations: []
-mysteries: []
+mysteries:
+- '[[Queen Isabel''s Transformation]]'
+party: Material Plane
+aliases: []
 ---
 ### [[Return Queen Isabel]]
 
@@ -34,39 +41,40 @@ mysteries: []
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `INPUT[inlineSelect(option(Crafting), option(Delivery), option(Diplomacy), option(Errand/Shopping), option(Fetch), option(Infiltration), option(Investigation), option(Lore), option(Neutralization), option(Rescue), option(Restoration), option(Survival), option(Other)):subtype]`
 > >
-> > **Priority:** `INPUT[inlineSelect(option(1, Urgent and Important), option(2, Important), option(3, Urgent/Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
+> > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
-> > **Quest Giver:** `=this.questGiver`
+> > **Quest Giver:** `=choice(none(this.questGiver), "—", this.questGiver)`
 > >
 > > **Assigned:** `=this.assigned`
 > >
+> > **Party:** `=this.party`
+> >
 > > **Quest #:** `=this.questNum`
+> >
+> > **Aliases:** `INPUT[inlineList:aliases]`
 
 #### Overview
 
-
-
-Placeholder
+After [[Survive and Defeat Biara]], the adventurers search for the genuine [[Queen Isabel]], locate her hidden prison, and release her from the antimagic cage.
 
 #### Progression
 
-
-
-- [x] Complete [[Survive and Defeat Biara]]
-- [x] Locate [[Queen Isabel]] 
-- [x] Return her to the throne
+- [x] Defeat Biara
+- [x] Locate the genuine queen
+- [x] Open the concealed prison and release Isabel
+- [x] Restore Isabel to her royal role
 
 #### Developments
 
+- **[[What Goes Up, Must Come Down]] (Session 70):** Alaric lends a necklace; Diane locates Isabel, Phoebe lights the braziers, and the cage key is recovered. Isabel is freed and promises imperial support. Completed.
+- **[[Telephone with Emily (Missed Session)]] (Session 71):** Isabel hosts a feast and briefs Isabelle; this corroborates her resumed royal role. The imperial pledge and S71 near-castle clearance are documented in [[Unite the Griffin Empire]].
 
 #### Rewards
 
-
-
-[[Griffin Empire]] alliance
+[[Griffin Empire]] support promised by Queen Isabel; see [[Unite the Griffin Empire]].
 
 #### Related Entities
 ```dataviewjs
@@ -153,3 +161,5 @@ for (const [heading, values] of categories) {
 
 
 #### Additional Details
+
+See [[Worlds/Astodan/History/Restoration of Queen Isabel|Restoration of Queen Isabel]] for the wider political chronology and recovery checkpoint in S79. Releasing the genuine queen in S70 fulfilled this rescue objective; full restoration of every institution is not a condition for the quest's completion.

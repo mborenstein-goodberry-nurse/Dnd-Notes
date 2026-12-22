@@ -3,17 +3,17 @@ type: Place
 date: 04-09-2026
 world: Astodan
 tags: []
-status: Razed
+status: Ruined
 attitude: Indifferent
-summary: '[[Wynn]]''s hometown, a refuge in the Shadowfell'
+summary: Wynn’s ancestral Shadar-Kai village, devastated by the Fox’s reported reprisal.
 campaigns:
 - Sands of Desolation
 locationType: Large Village
-statusAsOf: null
-parentLocation: null
+statusAsOf: '[[Rest in Embers]]'
+parentLocation: '[[Shadowfell (Astodan)]]'
 map: null
 location: null
-mapmarker: null
+mapmarker: Settlement
 aliases: []
 image: null
 ---
@@ -61,10 +61,13 @@ image: null
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
+A [[Shadar-Kai]] refuge in the [[Shadowfell (Astodan)|Shadowfell]], approximately one day north of [[Castle Ravenbrook]] by the route discussed in Session 66. It is [[Wynn]]’s ancestral home and led by [[Chalar-Nali]]. The settlement is found ruined with lingering black necrotic flames; the family house has apparent protective runes and remains free of fire. Its survivors endure through meditation, and Char estimates about ten remain. She attributes the destruction to [[The Fox]] and [[Nightwalker|Nightwalkers]] in reprisal for a hunting-ground fire. The surviving armory contains shadow-wreathed weapons and [[Light Bomb|Light Bombs]]. [[Tessa]] remains with Char and the survivors.
 
 ## Notable Locations
 ```dataviewjs
@@ -668,6 +671,9 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
+- **[[Waffles cries after a rock]] (Session 66):** Chosen as the next destination instead of the sewer route to the city.
+
+- **[[Rest in Embers]] (Session 67):** Ruins explored; Char and approximately ten surviving villagers are located, including Tessa. Weapons and a map are supplied for the spire mission; Tessa, Char and the survivors remain in the ruined settlement.
 
 ## Additional Details
 

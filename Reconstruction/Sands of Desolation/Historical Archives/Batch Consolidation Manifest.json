@@ -1,0 +1,2752 @@
+{
+  "format": 1,
+  "archive": "Reconstruction/Sands of Desolation/Historical Archives/Original Batch Documentation.zip",
+  "archive_sha256": "c5ff55fee6230f56d79f3301876059a256df5b86b0377afdc76afde75d91de48",
+  "originals": [
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch 2 - Ingrail Review.md",
+      "sha256": "66fd997308d196413c5a568decf7c38ddf946fa340f6339565db363c2113dc5e",
+      "normalized_sha256": "66fd997308d196413c5a568decf7c38ddf946fa340f6339565db363c2113dc5e",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 02 - Reconstruction Record.md",
+      "heading": "Source 01"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch17_PreIntegration_Quest_Sources/Unite the Griffin Empire - original source.txt",
+      "sha256": "5e6107b6e33c4c331cdb6745ce982dd534232f8415c8f673f6ecd30ad29012d6",
+      "normalized_sha256": "e03bed2be1af613abcc9cc6ef073370f45e620e3140c015dea3ffbdfdaf1f0f4",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 17 - Reconstruction Record.md",
+      "heading": "Source 10"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreDeferredEvidence_Sources/Campaigns__Sands of Desolation__Mysteries__Gork’s Soul.md.txt",
+      "sha256": "0dbb559259af4429eb02053cf77529f3e8a76aba1564ef3115a5ba42e16b289f",
+      "normalized_sha256": "15025e8d81897fc3ca859aa1c93e1ae0c3924e6b62fe48eca04b580284fa8c59",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 15"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreDeferredEvidence_Sources/Campaigns__Sands of Desolation__Other__Pink Resin.md.txt",
+      "sha256": "f3427a744c732429d5d90da988d941297a831e8ce4d4dd6c4de5ecb0c39ee37f",
+      "normalized_sha256": "464ffd89036c39f7f9b211df48296c5cf1943a989946e29a8c7fb452792199d0",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 16"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreDeferredEvidence_Sources/Campaigns__Sands of Desolation__Quest Board__Restore Gork.md.txt",
+      "sha256": "c26b181afa501ad80c5cbfc4eca367544f74454e8e5f926041868b8b1b3f95fc",
+      "normalized_sha256": "56b3efaefea33e028350ca55c131fcab4a4e5ef70fed5d3fbd2e6485352c4545",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 17"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreDeferredEvidence_Sources/Campaigns__Sands of Desolation__Session Journal__Hit the Ground Running.md.txt",
+      "sha256": "ca4948a720cf9871d8eeadaf19b31864e869b6c32604feee4a63d86a81df2df4",
+      "normalized_sha256": "7628f154d0aff87f02dd8e171044ac7aa782413acedcedb96b8b8385edd7c22f",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 18"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreDeferredEvidence_Sources/Worlds__Astodan__People__Gork.md.txt",
+      "sha256": "d73acb0ae15a3b4fb1b2380e0d584df8d8b0dead4766bb9aa461a71686b6665f",
+      "normalized_sha256": "f982f109cfea17c9de68b3c6c073c65bccffc2b2bc52e3d6d4df02cb1abc03bd",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 19"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreQuestMystery_Sources/Campaigns__Sands of Desolation__Mysteries__Queen Isabel's Transformation.md.txt",
+      "sha256": "06113492bc39fe45d262f798af37fffdda4c42f497320ecb853f18f302b3fcf2",
+      "normalized_sha256": "a1614c6469d3bf5de216470ade8dd623b50a422f750e69f06794c6bd392e98d7",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 20"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreQuestMystery_Sources/Campaigns__Sands of Desolation__Mysteries__The Corruption of Weary's Keep.md.txt",
+      "sha256": "9bb5f9d6acb42f2c4e19b2742f0acb730b7e4f121517b97a00eda006d1b5f950",
+      "normalized_sha256": "2ace0db02800c48b4c1bb402aeefd25c9642f3615bf6a0a1bb6a8d1641e4941c",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 21"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreQuestMystery_Sources/Campaigns__Sands of Desolation__Mysteries__The Fox's Rise to Power.md.txt",
+      "sha256": "6e2f693f0a8ce01cf1f4eef7e83bcdc99158d52ca85f1e411fd989b663d8afba",
+      "normalized_sha256": "a01adb0f559b73cbf65c3443762e984a98ff7fc66813a5f1406a69ab753447e3",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 22"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreQuestMystery_Sources/Campaigns__Sands of Desolation__Mysteries__The Necrotic Spires.md.txt",
+      "sha256": "6856cac1c9888ebfd3b93aec8dab34c4725c4d468e5eedd1eefe58e66f291eb3",
+      "normalized_sha256": "bf7108620d2ef59b83bb44cb5f9636d2b2c1a193ac4b7e089982b61fff53ee6b",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 23"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreQuestMystery_Sources/Campaigns__Sands of Desolation__Mysteries__The Raven Queen's Imprisonment.md.txt",
+      "sha256": "35edfa3eb391f791826b894fc6f6d0d645f750291eb34f29b213adc0e962b8b0",
+      "normalized_sha256": "fccc3329da39963a372cb3030e39878bda663cf5f3c7d89c6e25f69fce8575c6",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 24"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreQuestMystery_Sources/Campaigns__Sands of Desolation__Mysteries__Waffles' Affliction.md.txt",
+      "sha256": "7ae7a3edc157ca147246b9e450b2cc3ad032198f201222cb0c34394c5610e585",
+      "normalized_sha256": "0b64de5b4833bae706c96a2667bc9ee243117e83a51ae5979b129a5cdd0555f6",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 25"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreQuestMystery_Sources/Campaigns__Sands of Desolation__Mysteries__Where Is Thornwick's Son.md.txt",
+      "sha256": "749d60cb80c867939d00420d17caacb9e64f70574b4fd24f329f9a3206d7b000",
+      "normalized_sha256": "47b40a928cc8cada5774ced3607a9add26304b9e16af2005544ec18af66f7713",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 26"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreQuestMystery_Sources/Campaigns__Sands of Desolation__Mysteries__Wynn's Curse and Exile.md.txt",
+      "sha256": "1d0d561940ab5cd434c8c10ab2e083146aed4bf92000b04f745827c3db51f8d7",
+      "normalized_sha256": "3e7c886a797293b1c63086b035b37711618aba5b8940b1fac72a62dfed3c2baf",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 27"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreQuestMystery_Sources/Campaigns__Sands of Desolation__Quest Board__Deliver the Hemispheres to Queen Isabel.md.txt",
+      "sha256": "eaf4593229fcb0091f6db40ada9cab867c6365ffb0aa6c213e31b93a857dbfdc",
+      "normalized_sha256": "f9a13232afefd05290a6c235217b52f18139237798664b82c12a728363c4e3ed",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 28"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreQuestMystery_Sources/Campaigns__Sands of Desolation__Quest Board__Destroy the Spires.md.txt",
+      "sha256": "436b49933eadb5fa1a8a6c56131b196c318ad943b33621573ffb3d14f65a0f2a",
+      "normalized_sha256": "ccab8dad3fec7c47c6e43135622334e0b209648574ce5065d5ccca9f0dbcfb7c",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 29"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreQuestMystery_Sources/Campaigns__Sands of Desolation__Quest Board__Find Weary's Family.md.txt",
+      "sha256": "c505539f47b5716586012d63bc0c7b6b46d7017339bfbd5754b3dee89622afca",
+      "normalized_sha256": "2bc8922af04c58e81d8bef1aad5b1e01e57b2a932e31d0db99f74a99abfe0da4",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 30"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreQuestMystery_Sources/Campaigns__Sands of Desolation__Quest Board__Find Wynn's Home.md.txt",
+      "sha256": "688ee777e1f7117d00b1ae5756c056e41185e10fb52704b15dd09b9d7fed4134",
+      "normalized_sha256": "7448533a502ff1d6a64fb96ddcfdca9dd95341abeb3f9fca6e0bc5a75687a283",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 31"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreQuestMystery_Sources/Campaigns__Sands of Desolation__Quest Board__Free the Raven Queen.md.txt",
+      "sha256": "4a9248da15bc525b487dbc2fd0a9f25936073ab5921689708a16c1eb7c2a7733",
+      "normalized_sha256": "da97053665efe3317dc1ebbbe2712a7b1270dd45426c33500e96f4c0c1c539b5",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 32"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreQuestMystery_Sources/Campaigns__Sands of Desolation__Quest Board__Reunite Thornwick with His Son.md.txt",
+      "sha256": "af3072d46690efd6e1ef64cbd22f41c791db288b6ad4fd5b0cc15f5a06e12a7c",
+      "normalized_sha256": "efe38827cf2eb08792a06f1d168057d7311c8ca0c7a3759d570a83f680c88f8c",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 33"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreQuestMystery_Sources/Campaigns__Sands of Desolation__Quest Board__Sever the Planar Connection.md.txt",
+      "sha256": "6f90dc14514e95c26c10be32279a911d672928113dcf0f4a86f07f874153077d",
+      "normalized_sha256": "1ce725ed81adbbc8284f55479bcb20a77d9bcd6c71429adb3cd613fb8c2dcd11",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 34"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreQuestMystery_Sources/Campaigns__Sands of Desolation__Quest Board__Survive and Defeat Biara.md.txt",
+      "sha256": "8e59ae173f181f9c693f770fe0663c676ff4069e51d628d90a12847d05993935",
+      "normalized_sha256": "687aba841bd08cc9c690a841c8a69fcb550c4f9937e638ef55ed565138f3fb71",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 35"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreQuestMystery_Sources/Campaigns__Sands of Desolation__Quest Board__Unite the Griffin Empire.md.txt",
+      "sha256": "41d45210e7b73680883111bad9f8d74761b7964e3d2d872a33a41d4c90553043",
+      "normalized_sha256": "7c7b5c7d1c951105e3be4fe6ceb14d810fd1859d41e00a886669612332ef4eda",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 36"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreQuestMystery_Sources/Campaigns__Sands of Desolation__Session Journal__Hit the Ground Running.md.txt",
+      "sha256": "3d771053fa75ab39d194a1e64973f7b0461e80e5e99f112b63e550f0e0725953",
+      "normalized_sha256": "aed35153bd89fac7f75dd665a73177520dd70b61dcd0a3c29b959f30a6312a15",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 37"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreQuestMystery_Sources/Campaigns__Sands of Desolation__Session Journal__Omnomicon Question Session.md.txt",
+      "sha256": "e4f24ccd3faf7bb6d86b39f28c89aec13be76a928214353b3d4f7b0a0f755d24",
+      "normalized_sha256": "55f311ffd52b3b666c6dd8460287fde138c6e29044e41131d064fd3670e12238",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 38"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreQuestMystery_Sources/Campaigns__Sands of Desolation__Session Journal__Rest in Embers.md.txt",
+      "sha256": "281d8a1cea29363fe2a70a7c832e4f6a41678d8943b387cdf2f96045a49f1d65",
+      "normalized_sha256": "e528213c7a6bb07e2dff8d199eec64802bc808033c7e78e3e58bc8339d086919",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 39"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreQuestMystery_Sources/Campaigns__Sands of Desolation__Session Journal__Waffles cries after a rock.md.txt",
+      "sha256": "909a3385860d76036235583a17a38c79c0afaf2bc93036f4bcd22481b0a1e373",
+      "normalized_sha256": "630bf51d1203f494b46c1f0946cec46a92630d4e857960fefee0cc8c3f3ae305",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 40"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreWorldbuilding_Sources/Campaigns__Sands of Desolation__Other__Omnomicon.md.txt",
+      "sha256": "094d0870883891791be88f3fc24d8297823be75760cafda74cb21cfaa25a64fa",
+      "normalized_sha256": "544f0ecabb4187a5e16a10c69bbb921895dd54da7601cae0e8534e4cd9200532",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 41"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreWorldbuilding_Sources/Campaigns__Sands of Desolation__Other__Shadow Dagger.md.txt",
+      "sha256": "26dd8bee6255e4ffd9a966d626a43259285d7ce14daa2e155f979f70a7a57a92",
+      "normalized_sha256": "581b0c8e456352dc910561ca152e34f22fe65c92a95b21b876d69f45b4966f51",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 42"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreWorldbuilding_Sources/Campaigns__Sands of Desolation__Other__Shadow Spear.md.txt",
+      "sha256": "53504f088f873bfd488ba244499a8d257e346325f5e93ebdf367ffd605ec0451",
+      "normalized_sha256": "ff78397f55f0a5c0299da66ef9882281b72af80bd0edcc321c9d789d47040eb6",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 43"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreWorldbuilding_Sources/Campaigns__Sands of Desolation__Other__Shadow Sword.md.txt",
+      "sha256": "88a75e8d7de50412244c5488d212164066e4f5f320fb3d94365b3c12e671f742",
+      "normalized_sha256": "be5c6d7b160c3c585ccd76767d919a896a63b54d1c676eb1f2b270371b3165a7",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 44"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreWorldbuilding_Sources/Campaigns__Sands of Desolation__Other__Spiked Chain.md.txt",
+      "sha256": "09420a782dbddfb460322f824092c9db47c1edfa5287ae67e3a00f07f455175f",
+      "normalized_sha256": "b84169d0a4298c31abf586f7a2a930e8f79797fd680e4a7d3b90285ece3db548",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 45"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreWorldbuilding_Sources/Worlds__Astodan__Organizations__Old Guard.md.txt",
+      "sha256": "4d9080c07257b14f4ac5f9b5928f529513be811c2bb40eb4a14cb74dca3f0aa4",
+      "normalized_sha256": "a23c296240bd0da075689e79a3119ad4e8d4702d908cc3d68eedf1aeba3a1594",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 46"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreWorldbuilding_Sources/Worlds__Astodan__Organizations__Red Church.md.txt",
+      "sha256": "06c927b3d3c74a624a8419256d92e8a49f9a71a98d6f20e2b43e840f589e6dbd",
+      "normalized_sha256": "7b6229035cd9d8c4943a48a416073d98eb337d23d2937e18524da8d9a1224844",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 47"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreWorldbuilding_Sources/Worlds__Astodan__People__Alaric.md.txt",
+      "sha256": "3f444c7e6faac26404d0d1af22228b3d2fcb8925b2f3ae7e7d135a4b5108c53d",
+      "normalized_sha256": "0d010e5c63e8eadf501608c7816b0c0bdff3a27722beed787424461bb6020850",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 48"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreWorldbuilding_Sources/Worlds__Astodan__People__Biara.md.txt",
+      "sha256": "c600a70464470be015d6d73018e57e99d2f2aa9d93416bd7e69151b4e94450d9",
+      "normalized_sha256": "b989ea08061d9e2544a5df6b2d630c4bfc99f4fe16820c3b1ecb8e0e57ffec13",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 49"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreWorldbuilding_Sources/Worlds__Astodan__People__Chalar-Nali.md.txt",
+      "sha256": "56bba15305e54b145d9552d91ffbf32124a8101370d8148d4bb4703f64b98904",
+      "normalized_sha256": "b979ae0472afb2ef420a1f1d3c2e8954861bc17b70b120e6bafb046fa8cdca18",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 50"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreWorldbuilding_Sources/Worlds__Astodan__People__Divari Quest.md.txt",
+      "sha256": "6ccbaa6cc257e3511899505babfd4a868dc4b48fbe78fb21d5480ca1190a7f82",
+      "normalized_sha256": "421455fb2e828419dae916f286114e76baa7c1ab15e31943eb4f071505dffc87",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 51"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreWorldbuilding_Sources/Worlds__Astodan__People__Ernon Quest.md.txt",
+      "sha256": "316da4677a9a836e06d6ace25263fc0a3d245ba31bfdb4e16bb12032da6292c8",
+      "normalized_sha256": "d04fb247b0f3f3db1148c3c116fa1065428ffcdc6cc7b07758f0b6152ced1a3f",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 52"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreWorldbuilding_Sources/Worlds__Astodan__People__Frail Grim.md.txt",
+      "sha256": "b0dd71a17f4ea5d1ce40fbb7b26acfc172f91fec1c58aa429d216ab4b357fb85",
+      "normalized_sha256": "9610b58ebd5a26c61f931f277056fd1fdf1dcd0c5c17da6bbc01054b1d0b4d5d",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 53"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreWorldbuilding_Sources/Worlds__Astodan__People__Queen Isabel.md.txt",
+      "sha256": "d72360d241e8333185bcb027cab7fc77427a9cafd57d55501da8fdb6d916c651",
+      "normalized_sha256": "941101cf26f8f3be35acf465e99e833717fe920829f799d50431a56cc8cc59e8",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 54"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreWorldbuilding_Sources/Worlds__Astodan__People__Raven Queen.md.txt",
+      "sha256": "681d3a81cb4df82722e5879d2e04590ccc6ae80849fda8baafc53ccf4b114f53",
+      "normalized_sha256": "7257b9a394838c37f9de5055a12136a3f5c126b92c41ece7a20f74b4d487793b",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 55"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreWorldbuilding_Sources/Worlds__Astodan__People__Tessa.md.txt",
+      "sha256": "59f79554ba7f7661c9e5077d86ea3d0c2f35ce3fc2a94ec127c18f52c2e16051",
+      "normalized_sha256": "54614d8b66772d39d22e493afd73d221b8bbc4a69f25ec51f6e9c7ccd987fd27",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 56"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreWorldbuilding_Sources/Worlds__Astodan__People__The Fox.md.txt",
+      "sha256": "1e03f48946c225d792731fab478ab14d675c3df996c93ef05935a7c02f0854d5",
+      "normalized_sha256": "36c08a5d653290105b36eb9205a2c8aa89a138693e011176c300b9021c6d5481",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 57"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreWorldbuilding_Sources/Worlds__Astodan__Places__Astofen.md.txt",
+      "sha256": "064aa7943a342c87234535e26f4382b1fb9fd2df8f6c9223e72a6f72ee8525af",
+      "normalized_sha256": "9d3e234d606d6ba5b8af9ce0e4a2d636b95e3c2d6c06c4f9c07544357a93cc6d",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 58"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreWorldbuilding_Sources/Worlds__Astodan__Places__Castle Ravenbrook.md.txt",
+      "sha256": "4e387625629025967f1588e3a8c0e313661ffc069e2376850403b0d57c50dd8d",
+      "normalized_sha256": "d000d62e9536ef4763fe39d916d3bf7cdcf326c16bbae9751920ca0f53050598",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 59"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreWorldbuilding_Sources/Worlds__Astodan__Places__City of Brass (Shadowfell).md.txt",
+      "sha256": "31b348d4939a1805206a15338a29f1f845315678b0b7a05b2cfc7b695243e2de",
+      "normalized_sha256": "d0211546fc06d967caa839516285f96867517d9c95e30495e0676bb4145ccc9d",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 60"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreWorldbuilding_Sources/Worlds__Astodan__Places__Crownsburrow.md.txt",
+      "sha256": "d990a65c1c926dafe800589dc423a8906b8c19bf66fddd4245d98098459dad67",
+      "normalized_sha256": "c5a0500aa928730e9810cdaf45d3d5b7f6f30064440fbc153158e9dfe5c6a694",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 61"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreWorldbuilding_Sources/Worlds__Astodan__Places__Ember's Rest.md.txt",
+      "sha256": "ecadb8c29bcf046cef36b7ac73f020c7800ff13342ba51eae6f99eccef11ca14",
+      "normalized_sha256": "4c3c1053de9ee9a185eb5ac335d95c9f55cd890672e39c6fb87b30bc01d1778e",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 62"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreWorldbuilding_Sources/Worlds__Astodan__Places__Gilded Lands.md.txt",
+      "sha256": "cb720a9203dbe76528e86cee113b7f352eb9be263e0a1b268bccefea9372a4ca",
+      "normalized_sha256": "9b9063b49f707a454c2f1a9fa7222d251fd30aa5bd193f7db4ddd8a2d092036e",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 63"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreWorldbuilding_Sources/Worlds__Astodan__Places__Griffin Empire.md.txt",
+      "sha256": "588e4a381cce5fc3ef087b5236c5868afdc530e2770a24f4dc425640ff42b9cb",
+      "normalized_sha256": "3550f1327621f81ab6a33355dbed2a882d56eb9c6665673bac3850b5ee68f264",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 64"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreWorldbuilding_Sources/Worlds__Astodan__Places__Griffin Home.md.txt",
+      "sha256": "60aa8e70af0db1978084b3389be699022dfc53386549a0f0317967a299302cc9",
+      "normalized_sha256": "729232b52eafaa906611f09779ca1aee50aff02a9be9882220f10c59129fc5f1",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 65"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreWorldbuilding_Sources/Worlds__Astodan__Places__Isabel's Castle.md.txt",
+      "sha256": "60ef9c959be82e7daab1b91e54e4ae523396fecec8ab35912e9da0356e21280a",
+      "normalized_sha256": "2703ca45b627278dc3b55e9a8354a966bcba49068dd6597c767849a19a5f9832",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 66"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreWorldbuilding_Sources/Worlds__Astodan__Places__Shadowfell (Astodan).md.txt",
+      "sha256": "cba6afd2d2d84e97802fbafb852fbf1dd93780c64ee566176f072aa9e88f38d0",
+      "normalized_sha256": "d6ed3f8df4ca388d7d24ed903eb99a805ed90e2dde330d97ffa89bec9225d139",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 67"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch20_PreWorldbuilding_Sources/Worlds__Astodan__Places__Tangambalanga.md.txt",
+      "sha256": "a34fc93d763301c812c93dd2168559aa8c349e8fecedb631d131397641069156",
+      "normalized_sha256": "2f017620c3a8492c761cd7890c9f1727972cb7587847567c842fa93b867bad8d",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 68"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_Final_PreCleanup_Sources/Save Astrofen.md.txt",
+      "sha256": "1274567fa6a476fb78befb7a65335f83b1cb8c6b006684d598c8aa8071e1f189",
+      "normalized_sha256": "d76453b4a8f2ab85fb6a22780053d391743614c988690d290f01c40275f3591c",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 09"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreDalton_Sources/Campaigns__Sands of Desolation__Mysteries__Where Is Thornwick's Son.md.txt",
+      "sha256": "130436c19a51349a51825400e33e6c91e308aea4e02144ee9e4da0a740acbcd0",
+      "normalized_sha256": "723ead40a60a9ffe52c3c97ae8ed01eae24c3dee2ce38b37280ccdd75e8f2375",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 10"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreDalton_Sources/Campaigns__Sands of Desolation__Other__Fairy Avenger.md.txt",
+      "sha256": "720e9541baf5be09147b4a54f3750aee91a3f740b7c91c2245ddbcb2fcc488be",
+      "normalized_sha256": "e1b92d2e04eab66aa6f0c70d08f05d0da58e51888c3bb3ec5bbf37a551d7e823",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 11"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreDalton_Sources/Campaigns__Sands of Desolation__Session Journal__Let us Battle!.md.txt",
+      "sha256": "c5391c521db40aa84aa7732ff6124435c4f324b7ff1d486b75af744f030443ae",
+      "normalized_sha256": "8a460db4cd63586cacf4761d3dff12fa94ebfd61e21f48383e023e5676adc411",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 12"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreDalton_Sources/Campaigns__Sands of Desolation__Session Journal__Zach Dies Again.md.txt",
+      "sha256": "2bf50fbe6160fa62910caa10662493b1dadc92faa724288a35e7bacd40f2d22d",
+      "normalized_sha256": "a8c10648bf203168698b292aa12e2b45a0571eb998de7215dedb7602ec5232db",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 13"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreDalton_Sources/Campaigns__Sands of Desolation__The Party__Thornwick.md.txt",
+      "sha256": "1059dcf2e761471511995150c3072d442e63c4a5a321ce79898358d41248c2a3",
+      "normalized_sha256": "02ccb2be701118c1d3511a4a89f813a028807936c155b21ff8e45201670b4060",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 14"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreDalton_Sources/Campaigns__Sands of Desolation__The Party__Veldrin.md.txt",
+      "sha256": "090a7618973a85f2f068c5034952c0a2e945e8607b6f021fb013b1813ca297e7",
+      "normalized_sha256": "6b648f38c399475493b37dd23cca7a03d717f20b7d46c4af41176dd7078e84fa",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 15"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreDalton_Sources/Reconstruction__Sands of Desolation__Deferred Evidence Ledger.md.txt",
+      "sha256": "92f598329514f7f539e50d32db6bc52ecbaec43409d464d6ec733c9a8cc53d7e",
+      "normalized_sha256": "8ff8b44af15351aaf06679f3bc9ae89fe787ab78f9d4204c056ac8b64bed107d",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 16"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreDalton_Sources/Reconstruction__Sands of Desolation__Phase 3__SOD_Phase3_Batch21_Deferred_Evidence_Review.md.txt",
+      "sha256": "c16689d2da5fbc78eabc14709bb7ac7d14c63ccfb940a4295fa9083c0682e917",
+      "normalized_sha256": "deace11596b38ab8c7af1b5c2dbeeba057704fde5c2b73200e1436e097a3d1b9",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 17"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreDalton_Sources/Worlds__Astodan__People__Skeletor.md.txt",
+      "sha256": "9a032b1188aa83cae3d1311b950ce0051409c9c944fdff7f74d9aa9a193fdd08",
+      "normalized_sha256": "488e8f3417215bee3568d14310b1f7b3284f34fdc48f9da7cab00ce0741e56fe",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 18"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreQuestMystery_Sources/Campaigns/Sands of Desolation/Mysteries/Jimminey's Infernal Contract.md",
+      "sha256": "e29bfb9678de2667220b58a3e8bf7a759f793bd6e39f5e5c981ec81a4d25ef67",
+      "normalized_sha256": "542a8b912df900165ed9ea99c0fbc01e5edd5879a6510723d727378c505f8b8c",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 19"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreQuestMystery_Sources/Campaigns/Sands of Desolation/Mysteries/Queen Isabel's Transformation.md",
+      "sha256": "2580f0e6e5b201aa449ee2151ba398af1bcf2c1b168e4454ed36a6d422336c9e",
+      "normalized_sha256": "70fb121346a63e78bd5050bd2ce8f9498c04aeabc75a912fd963d6aa45b7d03a",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 20"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreQuestMystery_Sources/Campaigns/Sands of Desolation/Mysteries/The Emptying Necropolis.md",
+      "sha256": "d75fb1cb2061a0f7b0d7737d0d28be07ef76f12e5de85fdc71a5c1badbe34f40",
+      "normalized_sha256": "a2d51cc9d520c8fb9e6ea087ca12b89bd8e7ca46518ace020ea40f02773ad0c1",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 21"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreQuestMystery_Sources/Campaigns/Sands of Desolation/Mysteries/The Receding Seas of Astofen.md",
+      "sha256": "7e170810ebb110a82329403c43797ae449dfe4b9677cbb2e34c302686c9e567c",
+      "normalized_sha256": "52f190989304a0e836b2bbcd8d401e04039b71cc341ea9fdcd0ae676595a358c",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 22"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreQuestMystery_Sources/Campaigns/Sands of Desolation/Mysteries/The Rejuvenation Engine's Potential.md",
+      "sha256": "7d94c4c772039a12bcf300876fa5bba3144edcf86b1ff3db679946c16b642eaf",
+      "normalized_sha256": "bcd5f151db5d826cad8d361d34d38a7819bec76d348db6697ecac24c3b1956c8",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 23"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreQuestMystery_Sources/Campaigns/Sands of Desolation/Quest Board/Defeat the Hell Pit.md",
+      "sha256": "da06beb31e62effc6b598756c3d870f44eac735d8fea0d47e22f544673313bd0",
+      "normalized_sha256": "059c6d4293951690d3182b68f6cc5aa3ca272d6354c687cc7c98c236d8db6428",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 24"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreQuestMystery_Sources/Campaigns/Sands of Desolation/Quest Board/Defeat the Necropolis.md",
+      "sha256": "9199172e6a8ca73ddee313b3ae17f99ea9fbc9eb2eb32ec343eb05eba1fead8d",
+      "normalized_sha256": "12da8f99c0aa8346e5f65d64b0428b6353c7b3733b02c5dfa158504ecc7cc8a3",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 25"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreQuestMystery_Sources/Campaigns/Sands of Desolation/Quest Board/Deliver the Hemispheres to Queen Isabel.md",
+      "sha256": "9a9556ceb2250d565ef349305e1261bf60a9a60446c5bac17d8e57db67bce772",
+      "normalized_sha256": "0b10214e5610193eae4c73ba0a490890de74b9b2d244517c46c61d463dd3f3b4",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 26"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreQuestMystery_Sources/Campaigns/Sands of Desolation/Quest Board/Oppose the Undead in the Material Plane.md",
+      "sha256": "e957e2212c6ce9b136d1f9c1f9fc18529ef605db82941823695a3d50a66d018f",
+      "normalized_sha256": "cd11c59461b7a32a3ce739caf857632803e8f22fe9ddabbd7575b5030130affc",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 27"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreQuestMystery_Sources/Campaigns/Sands of Desolation/Quest Board/Recover or Destroy the Orb.md",
+      "sha256": "1aa3b202bf6dd8a90559d4ecace50fb80ae6c542bf70d62e1c69cb5ab7795ea4",
+      "normalized_sha256": "4c07a64bc6fb94a46d186631e8e119deaf50b122f591af1c97d48f5c41bbd3c0",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 28"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreQuestMystery_Sources/Campaigns/Sands of Desolation/Quest Board/Return Queen Isabel.md",
+      "sha256": "2d7c4a2cd39ec5010628ad11d99f87d3820e1ee9d30363328f222bbfd7332c6a",
+      "normalized_sha256": "d9d901f30a753c2992b5578a29eba73f71203a3d10756089ba8ca54c98b56543",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 29"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreQuestMystery_Sources/Campaigns/Sands of Desolation/Quest Board/Reunite the Kingdom of Sirvana.md",
+      "sha256": "9a60c20f5e022ac887cf9ca62cf6d58b53dbff53ca916efb178a6b34129ba637",
+      "normalized_sha256": "856224480a8f21e247d068dd6c6693b6cdd2fd8dd6c18b5d065f11bfdcc7eeda",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 30"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreQuestMystery_Sources/Campaigns/Sands of Desolation/Quest Board/Save Astrofen.md",
+      "sha256": "1274567fa6a476fb78befb7a65335f83b1cb8c6b006684d598c8aa8071e1f189",
+      "normalized_sha256": "d76453b4a8f2ab85fb6a22780053d391743614c988690d290f01c40275f3591c",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 31"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreQuestMystery_Sources/Campaigns/Sands of Desolation/Quest Board/Survive and Defeat Biara.md",
+      "sha256": "76765f88445943d5ab769ccd4759cf5ec8737a6158939e9e3465b9fe8eccbed9",
+      "normalized_sha256": "7d918de6245fadd9fee5451ee8c37fa1ffd6af83a29eac2152462edde9cadae6",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 32"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreQuestMystery_Sources/Campaigns/Sands of Desolation/Quest Board/Unite the Griffin Empire.md",
+      "sha256": "265967b02b3ab4a887f9c1d87a834b90c9f753907b4becb97346216855a501c8",
+      "normalized_sha256": "9dd8d8ef813904bd7b97d16ed15a5a167493196594fe2095684c15e9e2d59af1",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 33"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreQuestMystery_Sources/Campaigns/Sands of Desolation/Session Journal/Corrupted Castle Calamity.md",
+      "sha256": "ec4252667a9005e02eaa79553fdd50daaf90c0cd1117b5bd3d138b451182fd52",
+      "normalized_sha256": "502249583c9cc8841fe839d58717a4c9ed18a6bc6f35a3c7013e6bcb0cec4600",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 34"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreQuestMystery_Sources/Campaigns/Sands of Desolation/Session Journal/Telephone with Emily (Missed Session).md",
+      "sha256": "f322db3222d34a6d5c953375377ea960a55c7ecb2c42dd3826defb8c1d6382ef",
+      "normalized_sha256": "429f313433b0a69387f78eab8c15ee08cdcc69ef256dc5a77646b0e3a0fb7b13",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 35"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreQuestMystery_Sources/Campaigns/Sands of Desolation/Session Journal/What Goes Up, Must Come Down.md",
+      "sha256": "0bfab9a93bbbbe380d30466c30d46b29ca615002b9fa3d59d54a3167289d9fda",
+      "normalized_sha256": "274a4deb5c8d8d9182270b2a2b9d99d432cdeb78d13bf08c3d15b30f3677923e",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 36"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Campaigns__Sands of Desolation__Other__Painting - Arcana Unleashed.md.txt",
+      "sha256": "4c02321c362e4df4a69cd859d59a4d87d6470d11f95f2aed905c51d023a19640",
+      "normalized_sha256": "365e5128b6e5c063b20974f04957cf00b748366f700121cd0074122fe8ce121e",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 37"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Campaigns__Sands of Desolation__Other__Wild Magic - Revised.md.txt",
+      "sha256": "7573ffda5c5ca7867b2ec8c12a5c4ccb8fd3af08b929001008387cba577a8c70",
+      "normalized_sha256": "27be261dea5526c2e57ecc992938ed1a8e0db5d24b47ace276e32d7f97b668d5",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 38"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Campaigns__Sands of Desolation__The Party__Aldren.md.txt",
+      "sha256": "ef775681dc0b74af8adf5086e8ac878d84fec806137dabab12799ada14ed116d",
+      "normalized_sha256": "eacb2fe7f6eabcdd9eaca898545e5127691af91b05315374ffab8524b6c4f577",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 39"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Campaigns__Sands of Desolation__The Party__BearCrest.md.txt",
+      "sha256": "0180776a2a0c2b9106faef951a3709f6d0eebbf3c553599a778cdf5d61f758c4",
+      "normalized_sha256": "4cf1668cc3ccf896ac040bbfbe4aa8b1f870abf5afe88f0e6cfa9db324fa3c46",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 40"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Campaigns__Sands of Desolation__The Party__Caspian.md.txt",
+      "sha256": "4984df07bba43b714c59e3280b63eccf3575e927393081efcf3e1a4341476b14",
+      "normalized_sha256": "0f4fff9ee7994af0790685281da24c33a7503e632325bf50eca112f7d5dd7f9d",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 41"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Campaigns__Sands of Desolation__The Party__Diane.md.txt",
+      "sha256": "1ead5429fd940f1eeb11836427b1cf5ace2855161ad2f670385dd2235c8bea53",
+      "normalized_sha256": "cc10fdb62857987c861f8059bd18103bd21d85ce7f7a7d1b9023c66cdc4704a6",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 42"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Campaigns__Sands of Desolation__The Party__Falatir.md.txt",
+      "sha256": "641a7b65ae2f0d04b43bb688ac7a8bcf0fee719a8d3e12873ce20050e69d841e",
+      "normalized_sha256": "134f54399425b78b26c9473d9d293f911350851c848da58f0050e33b1c85ac42",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 43"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Campaigns__Sands of Desolation__The Party__Goose.md.txt",
+      "sha256": "bd3af935383a01cc8ad0ce8287aec8ae5cc52e62638032558d5de1096eedb526",
+      "normalized_sha256": "9a82668c9320c16918ce5546dd46e5bd0e8b8f545349208594f65a8823bb528a",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 44"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Campaigns__Sands of Desolation__The Party__Hisirdoux.md.txt",
+      "sha256": "ea0183e472fb88a5bf15a7b7dd3d9aa0caf91fd218984c099346b546054021b2",
+      "normalized_sha256": "09e77f7c5ebec5a9596f626d999cabab4eadf927202c6179a8793579392c5053",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 45"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Campaigns__Sands of Desolation__The Party__Isabelle.md.txt",
+      "sha256": "2ccdfce647b4f61f6cb0f4f3ddcf3ccc33450bae807d3d589ec15e423d9315d7",
+      "normalized_sha256": "c3a16a9956c1501af62f9b8acf74e624a02b7705b7fa38cba805e11e730c44bc",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 46"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Campaigns__Sands of Desolation__The Party__Jimminey.md.txt",
+      "sha256": "00d37368b5339aff757dc3f6b40902200e3c186d5be0bafb5bcde03f52c4d335",
+      "normalized_sha256": "84706977ef1a3603a7eca7442f9f15fd3f4ebaff946328a6bb73ada0088fc781",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 47"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Campaigns__Sands of Desolation__The Party__Phoebe.md.txt",
+      "sha256": "41c918bfdc49e71c1f2f7ed0b2de08dae8d36beb652621a1110eb58ac10c351c",
+      "normalized_sha256": "15cd6f760e2eee715238dec10a0ac012620b52c0ed02ce2b80b29bee7f6170a2",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 48"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Campaigns__Sands of Desolation__The Party__Qhira.md.txt",
+      "sha256": "c003cb97a00ab447e60ef287af1840eb01a258aec255931f929020cd3c1de416",
+      "normalized_sha256": "0562db07ec6a3cb79d2e3b2faab9002028914d1be9583a22c5f90579665062a8",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 49"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Campaigns__Sands of Desolation__The Party__Veldrin.md.txt",
+      "sha256": "e683f986b08d1de2c078a732073f1e95c4b256395a998362e859d617da8d0676",
+      "normalized_sha256": "39c4b918205381a579bd97e382c26675f612222badd48f7c1fbca458fe51e2cb",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 50"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Campaigns__Sands of Desolation__The Party__Waffles.md.txt",
+      "sha256": "a06e48b8e95adefefcb0ae2d5344044c78f711c215f7d72dd865f104ab3c32b4",
+      "normalized_sha256": "bde0c2af5717d32bbfe38a3eb4b2926048cbd9d86923f470b0b03d60b6881a11",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 51"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Campaigns__Sands of Desolation__The Party__Wasabi Meowgi.md.txt",
+      "sha256": "cf7436f53bc9dc7668ddfe8630e83f0344b80da01a313e4d98bb3c5308d4aa90",
+      "normalized_sha256": "2b32f164e01b1b0a834af1ad1cc5b0059cb8d81da424a4c0bafb0c0109303c3f",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 52"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Campaigns__Sands of Desolation__The Party__Weary.md.txt",
+      "sha256": "3a738114baf769edbd583f2b27d0818bb6eb265d25da9e551476904c4b077254",
+      "normalized_sha256": "054016e4b022d1056522114f68c9da0416a2ec3afb5bf4ecf0f54bdea783fc64",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 53"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Worlds__Astodan__Organizations__Grand Arbiters.md.txt",
+      "sha256": "d844b863bbed5d63262903193217a01780344feb73dd4c1b8f7fd2d432c37658",
+      "normalized_sha256": "9bace3b0ff282a1c89ab07be4153db7f786045138b141023547011fcb373e87f",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 54"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Worlds__Astodan__Organizations__House Veldrama.md.txt",
+      "sha256": "62d84ca2f30d82d2d9d820a45e17ebc6f6986a3116c62f6ea990e709c2275b67",
+      "normalized_sha256": "76eb4559592524962c09da66607b1cc04b86273b6b6ae89a55554ed25770a42a",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 55"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Worlds__Astodan__Organizations__Old Guard.md.txt",
+      "sha256": "eff0fc2ef17b940fbb2a89268ce5f24479d980c2f82b932e26e60f26b79373e8",
+      "normalized_sha256": "a142027d9a4bd1fb0405998897107fd269f5ff8b8ed4c2470e17ca3cdebd3095",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 56"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Worlds__Astodan__Organizations__Red Church.md.txt",
+      "sha256": "00d222dde1d6b77b06effa7b1544f321c94f238e5eff2e33c948ab3469db8358",
+      "normalized_sha256": "d9178a7072417c62457f619d4c36667b52decd5fdba7a2ed155bee30e7ebccc1",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 57"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Worlds__Astodan__Organizations__Red Templars.md.txt",
+      "sha256": "8b41f15a2a8aab4d09255505f106b300a2be3e6196c412456f4a4e91e65112f9",
+      "normalized_sha256": "9a62fc5712c9eedd19d1934aea9a4e201492ef012eadd9c9584e27c1f1304a28",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 58"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Worlds__Astodan__Organizations__Vindicators.md.txt",
+      "sha256": "98c43b721639eb55237ea2a9e05af275d7f29351ecbcad6bc215c1139ba58e9f",
+      "normalized_sha256": "8596d5ac6390e07f07d8bcb649c35a653dc24abdf889a197d7155444cf7ded38",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 59"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Worlds__Astodan__People__Alaric.md.txt",
+      "sha256": "81f897b41ae8ec4895dba94e9bb1c93357885c11242aa77b1ba0c31e9eecd9ea",
+      "normalized_sha256": "8bb5c7122115f645eece7f5d026f931d949780c02f5c084bce0a48963b1c7279",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 60"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Worlds__Astodan__People__Biara.md.txt",
+      "sha256": "b0106809bb54e7526904569d55ea5d7df7e5eaf649b690cbc4e71c4130a0da06",
+      "normalized_sha256": "19a3860d9e89d57d8ef4df5aa2d76451d99bfbaac050bb0d76f1e53666510c1e",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 61"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Worlds__Astodan__People__Boofy.md.txt",
+      "sha256": "c995b87ecf9c80f0d0edd9f737aa90cbec451906c22d770b010aebe4e60f03bb",
+      "normalized_sha256": "7ebf35b8979400ee21e45567de58e902f12e5bb00d7fcf6a3d93fac2cdb859b1",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 62"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Worlds__Astodan__People__Evil Noisy Owlbear.md.txt",
+      "sha256": "77ae01c61b6fd9016cafa735ad24564d64e60a9ed0735f61c6cd61887bf8db01",
+      "normalized_sha256": "2ad1b90c887369eaf8e5ba95f7a0d9310108e5cd05f29012abfde2cd7afaaffc",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 63"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Worlds__Astodan__People__Garth.md.txt",
+      "sha256": "9c7c66ba97bf5df613a08d99396a7c29f9230e79b5ddf12cd68d02f43a9433c0",
+      "normalized_sha256": "45178f63471e96aa71edf2c1a2402ec927b9a418fbcd29cd2971d068fe26a29e",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 64"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Worlds__Astodan__People__Giles McCreedy.md.txt",
+      "sha256": "35a0db55849cc9892b56624faf0e910e6339a2d046cae61c9072c1615538a466",
+      "normalized_sha256": "0a7b33c7bd28c6b17e5f97dd334ea0b0d4b1b7d85eeb40f1cfaeb88464f29dd7",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 65"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Worlds__Astodan__People__Queen Isabel.md.txt",
+      "sha256": "4a4b2602b433a57b8b167d252ad4f5d67c5db1b247e499b9f38748530df267e5",
+      "normalized_sha256": "6e2c7ca69f4640dc3f6a75d58a2ce2f0502030a0d556a6b2c044b9b675ba1d97",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 66"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Worlds__Astodan__People__Skeletor.md.txt",
+      "sha256": "32e7c091480377a40b0e98dd0ae60518ee2cad564af0a95475725686fd3434ca",
+      "normalized_sha256": "471c869c82f018b27110938daa6893fdb70f340d7f47b885b32ac955900ec071",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 67"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Worlds__Astodan__People__Xerac.md.txt",
+      "sha256": "ee363e98bf65e3df1b628ce6814713037178aedb4817e717aa59be125c91d291",
+      "normalized_sha256": "7d168e30f449ffb1a180c5c0a40722b4efeed73a8b1df9d07c53afe2362ba8f9",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 68"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Worlds__Astodan__Places__Astofen.md.txt",
+      "sha256": "403d040b68000396f13871d4401af9dd37c150f01b3b15e46aadadf97584c647",
+      "normalized_sha256": "d869a35c585a26479279beafcbf201ccd05e0d10f3f0f1e05ae28ae19c21857f",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 69"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Worlds__Astodan__Places__Dwarven Forge.md.txt",
+      "sha256": "ffc28f217da5540e8ad17a25b062599c24cbbc9e430b0d9da2b3da51c0adef8d",
+      "normalized_sha256": "44b6daeb1253c30a41d809c75a726e85026f34e7044675b9eb75594496c89b2a",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 70"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Worlds__Astodan__Places__Gilded Lands.md.txt",
+      "sha256": "12c9feaf39564194ded04127a0ee95d173ba4bfff8da6587727bac6dbd7e775f",
+      "normalized_sha256": "7701d6847b1ae27bc74636ecc00ec073f86e55e45ba9f5220bde6146f68b6042",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 71"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Worlds__Astodan__Places__Griffin Empire.md.txt",
+      "sha256": "75601e8147d2ff32d24dbe12ee909592c1694861b1e6a4bb9c097c2148268d2f",
+      "normalized_sha256": "4b51addf085e95eb8cf1feb11e6a7a017e1a7028c02d0b9c5cc95a21cc29566b",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 72"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Worlds__Astodan__Places__Griffin Home.md.txt",
+      "sha256": "6f3b75edec2244291356001bc90d62d136ccc6abaabcdc338aa3747c1e95fc06",
+      "normalized_sha256": "0237dd0403c041445b193e31f9aa7f883d003b0c05b4fcece3ccae93427683c8",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 73"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Worlds__Astodan__Places__Hallowed Bastion.md.txt",
+      "sha256": "b0f867925b25d16aedfd55784750f160dd422343a3495dd9d21d9318164e573b",
+      "normalized_sha256": "43f2c76ca10b9e73a433486c640b7f3d644aaeea3052ffff24ce639f05807f0d",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 74"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Worlds__Astodan__Places__Isabel's Castle.md.txt",
+      "sha256": "bc520d6de01e73c3a79710df31c3945c57e6a4d54e6a819472a4274fad87370a",
+      "normalized_sha256": "23777bcab1fec498fc2c49239491ef6b89dde4549c8b7359097c03a20cbdaee2",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 75"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/Batch21_PreWorldbuilding_Sources/Worlds__Astodan__Places__Sirvanna.md.txt",
+      "sha256": "7ce3219199bf2705a7ac9d401b9bf1014424eb95413704fc3bc84b30bb32c274",
+      "normalized_sha256": "36e3c51f2ed4f902b8f011d5bfaaf1881b6fba174addb75fee940f68643a5687",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 76"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Batch2_Quest_Worldbuilding_Review.md",
+      "sha256": "1999f0751091563d49d243793d6210d271b21f7836f009deae0630e9e2457b48",
+      "normalized_sha256": "1999f0751091563d49d243793d6210d271b21f7836f009deae0630e9e2457b48",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 02 - Reconstruction Record.md",
+      "heading": "Source 09"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Batch4_Worldbuilding_Pass1_Review.md",
+      "sha256": "3c5c46c590f9d11ff36ccc5bf9bc6685610ce361ebcd3b689d9c4349d5c75010",
+      "normalized_sha256": "3c5c46c590f9d11ff36ccc5bf9bc6685610ce361ebcd3b689d9c4349d5c75010",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 04 - Reconstruction Record.md",
+      "heading": "Source 04"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Batch4_Worldbuilding_Pass2_Review.md",
+      "sha256": "03403e3a6af5fbd5310721688522a83cd73e07e32c32c9111b2b20ed951ca74b",
+      "normalized_sha256": "03403e3a6af5fbd5310721688522a83cd73e07e32c32c9111b2b20ed951ca74b",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 04 - Reconstruction Record.md",
+      "heading": "Source 05"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Batch9_Havoc_Zoff_Correction_Notes.md",
+      "sha256": "1c010fde21fe4a1a811296e6c8365768c11a692c351c4b7c90453810f10e52cb",
+      "normalized_sha256": "dbd746098733297d1d587e60db5129b5c788bfed7d73d337f3a17711854194f7",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 09 - Reconstruction Record.md",
+      "heading": "Source 07"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch0_Change_Review.md",
+      "sha256": "47437a63760113da3819565709e7fc4b4964638872f21a02a70bcd2432cae049",
+      "normalized_sha256": "47437a63760113da3819565709e7fc4b4964638872f21a02a70bcd2432cae049",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 00 - Reconstruction Record.md",
+      "heading": "Source 01"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch10_Clarification_Ledger.md",
+      "sha256": "11181c86756c173c60245f2f791e60d28b22a98e1ff7a47d0ef0207611340784",
+      "normalized_sha256": "11181c86756c173c60245f2f791e60d28b22a98e1ff7a47d0ef0207611340784",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 10 - Reconstruction Record.md",
+      "heading": "Source 06"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch10_Final_Checks_Audit.md",
+      "sha256": "2819c48f7ecd4fad3e178d10c76d9740077c9de9484f41cd50e33c5feeb201dd",
+      "normalized_sha256": "2819c48f7ecd4fad3e178d10c76d9740077c9de9484f41cd50e33c5feeb201dd",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 10 - Reconstruction Record.md",
+      "heading": "Source 08"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch10_Final_Closeout.md",
+      "sha256": "d9ae9111bcf9754895a63c8727d324be19fd0ea666e23ee8fb508581f1f9e00a",
+      "normalized_sha256": "d9ae9111bcf9754895a63c8727d324be19fd0ea666e23ee8fb508581f1f9e00a",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 10 - Reconstruction Record.md",
+      "heading": "Source 09"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch10_Session29_Footer_Fix_QA.md",
+      "sha256": "f9dfdc457d5be0ec6ed2736996bfca58a11c3c35c9db9eebd029645aeb3b88e3",
+      "normalized_sha256": "f9dfdc457d5be0ec6ed2736996bfca58a11c3c35c9db9eebd029645aeb3b88e3",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 10 - Reconstruction Record.md",
+      "heading": "Source 01"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch10_Session29_Initial_Review.md",
+      "sha256": "92c6bde98322f5587f83eecb933b140698fca002ee32766ef1b374dd5f362260",
+      "normalized_sha256": "92c6bde98322f5587f83eecb933b140698fca002ee32766ef1b374dd5f362260",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 10 - Reconstruction Record.md",
+      "heading": "Source 02"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch10_Session30_Initial_Review.md",
+      "sha256": "ff75e215d3537bc60950fe06b5842d02077b7e328f76979fa74bad3b59ee7367",
+      "normalized_sha256": "ff75e215d3537bc60950fe06b5842d02077b7e328f76979fa74bad3b59ee7367",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 10 - Reconstruction Record.md",
+      "heading": "Source 03"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch10_Session31_Initial_Review.md",
+      "sha256": "af50d571dedd6dd938c7cc9f2a18d3228fc7393028c2b3429c049c63cc6bcac5",
+      "normalized_sha256": "af50d571dedd6dd938c7cc9f2a18d3228fc7393028c2b3429c049c63cc6bcac5",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 10 - Reconstruction Record.md",
+      "heading": "Source 04"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch10_Session32_Initial_Review.md",
+      "sha256": "02cde521e85f0ae044a18cc64bce91516c09ad83b56a7869ec4af7c35f10318f",
+      "normalized_sha256": "9cd35a1419ae5cf0be2f40d65f9ab9df37cede61ffdc4bcc02b72a3f53e9f4c5",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 10 - Reconstruction Record.md",
+      "heading": "Source 05"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch10_Worldbuilding_Review.md",
+      "sha256": "d80001244d7bb0baca07c841f08e79c4fa792188e166f0eca83b5785fe90dc72",
+      "normalized_sha256": "d80001244d7bb0baca07c841f08e79c4fa792188e166f0eca83b5785fe90dc72",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 10 - Reconstruction Record.md",
+      "heading": "Source 07"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch11_Clarification_Ledger.md",
+      "sha256": "102304fd13c25609454e3460496da2052d03419aef6f32598cf93fd5d70c30a1",
+      "normalized_sha256": "7e9b73cdb2af8b6aa6e7fdb4e320861ad1c7d0a218a1ff7d2896397c8ab0a814",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 11 - Reconstruction Record.md",
+      "heading": "Source 05"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch11_Final_Checks_Audit.md",
+      "sha256": "378f53e1b5b6c6b040478471a6bcd7ddca9cfad0c52969e3bf67efbfa4584d48",
+      "normalized_sha256": "04a3d2e2013c1a460451ed8e80520dad6ecf715636351dabee82c6c0404dc77f",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 11 - Reconstruction Record.md",
+      "heading": "Source 08"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch11_Final_Closeout.md",
+      "sha256": "893994fede9cbaad3293e9559d1609efb026befe532247d38aa6762a902b746e",
+      "normalized_sha256": "f3615d4724bb92f8bafd5315b56cfb474af24037b4b075f77c026190cdd351f9",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 11 - Reconstruction Record.md",
+      "heading": "Source 09"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch11_Party_History_Link_Review.md",
+      "sha256": "21de8f58f8c1fc43a48f9e75ee1203846d381eeb1e8cf3d15f41a311e76e21aa",
+      "normalized_sha256": "c5118df615bf189c341bded7d13da19dcdc24675aa3cca8cef992fa8eab6ba8a",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 11 - Reconstruction Record.md",
+      "heading": "Source 06"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch11_Session33_Initial_Review.md",
+      "sha256": "fb587af4f7448251940f68303c76db6d51930af1d219962f051789fd5387bfa2",
+      "normalized_sha256": "3e8c768e5f6ae2ca8814dc102100205e7de4d4c7da8f68649f4ec92583577a35",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 11 - Reconstruction Record.md",
+      "heading": "Source 01"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch11_Session34_Initial_Review.md",
+      "sha256": "da54b54ee8418c496e732ba2d7a45a903e5a70ef0c791de268f8209a169b0130",
+      "normalized_sha256": "b9daecdbb4f19d82be417efdf4197a0bc6a365889028374d5ce6d420cc01b6b5",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 11 - Reconstruction Record.md",
+      "heading": "Source 02"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch11_Session35_Initial_Review.md",
+      "sha256": "c7a9294908b9a9b9038a8d47a8138fb723e90a0d7cb3f12d4e25cad3a6349647",
+      "normalized_sha256": "c7a9294908b9a9b9038a8d47a8138fb723e90a0d7cb3f12d4e25cad3a6349647",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 11 - Reconstruction Record.md",
+      "heading": "Source 03"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch11_Session36_Initial_Review.md",
+      "sha256": "80c7fb024021c6d7bdbc0e294fbd9e71063fa2ef8bcc70134c9e24efff4eff2d",
+      "normalized_sha256": "80c7fb024021c6d7bdbc0e294fbd9e71063fa2ef8bcc70134c9e24efff4eff2d",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 11 - Reconstruction Record.md",
+      "heading": "Source 04"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch11_Worldbuilding_Pass1_Review.md",
+      "sha256": "69c17e11f124332076ab793d930a7ce2517ee49f403919c963891a74562edafa",
+      "normalized_sha256": "2b123458a8853acaf783ace1cef9d6fd17f207adfde318a3a5afbc4ddf42cda0",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 11 - Reconstruction Record.md",
+      "heading": "Source 07"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Arcana_Unleashed_Supplement.md",
+      "sha256": "9095061d05f2fe50ec471caa3ab113dbec09f699bde114597e8b3e9b05715d80",
+      "normalized_sha256": "9095061d05f2fe50ec471caa3ab113dbec09f699bde114597e8b3e9b05715d80",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record.md",
+      "heading": "Source 05"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Clarification_Ledger.md",
+      "sha256": "68c4993a1bfcb5a796a36f22141cf05b13d5ef138d1c5124ea79f136d3e23eb8",
+      "normalized_sha256": "68c4993a1bfcb5a796a36f22141cf05b13d5ef138d1c5124ea79f136d3e23eb8",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record.md",
+      "heading": "Source 06"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Final_Checks_Audit.md",
+      "sha256": "906f1a5be5ad9572eb3d604cbf806b8b9691ca1b5a2e81db45cee4566ff0b3b4",
+      "normalized_sha256": "906f1a5be5ad9572eb3d604cbf806b8b9691ca1b5a2e81db45cee4566ff0b3b4",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record.md",
+      "heading": "Source 15"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Final_Closeout.md",
+      "sha256": "3b215c9576883404c5ec4844062c281b3dce0a13343cc709ccf923a67a817f1b",
+      "normalized_sha256": "3b215c9576883404c5ec4844062c281b3dce0a13343cc709ccf923a67a817f1b",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record.md",
+      "heading": "Source 17"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Geography_Followup.md",
+      "sha256": "5827181a3e2f6ae139b2e6933567676918ee66408ce6b6eca920efe4dea6f850",
+      "normalized_sha256": "5827181a3e2f6ae139b2e6933567676918ee66408ce6b6eca920efe4dea6f850",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record.md",
+      "heading": "Source 07"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_People_Followup.md",
+      "sha256": "125ce106b03f890690c37bf7ad0028a16eab22f05c05a9d8cda2969aed6c3dd0",
+      "normalized_sha256": "125ce106b03f890690c37bf7ad0028a16eab22f05c05a9d8cda2969aed6c3dd0",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record.md",
+      "heading": "Source 08"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Session37_Initial_Review.md",
+      "sha256": "1db7704fadf2c4e247a191db4079ef1aaeef770bf3d13ec972676e5bae52c2d5",
+      "normalized_sha256": "f92c637a2d619f5d88332f0343ca42b25c76035b1ff8631eaedc1e6bce8140b7",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record.md",
+      "heading": "Source 01"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Session38_Initial_Review.md",
+      "sha256": "6c8b6542a8d0d0fe3e8b0e4772b310fee6a078e6168e20fdc450153245f73384",
+      "normalized_sha256": "f4b2d8005ac9820b4417577f42eed528db1b20e2b9051aba55c6fd2477c1e1d1",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record.md",
+      "heading": "Source 02"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Session40_Initial_Review.md",
+      "sha256": "03a1f4fe3132d67b37a9092f624914e0a7392343fccda94f886c8be4d0b2b68e",
+      "normalized_sha256": "6e489442c9227775a0ec6349189b5c0d3bf2c99fb3bfb272d73979f7888e66cb",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record.md",
+      "heading": "Source 03"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Session42_Initial_Review.md",
+      "sha256": "ff31384f31f212cafb659cc8667b0a7ed89a61f252906f1c74e4322ce3d29d60",
+      "normalized_sha256": "bae326075de7b6909260a874b4df683f98ce4cf9c14e2d7bbbdd1c8bae290465",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record.md",
+      "heading": "Source 04"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Supplemental_Closeout.md",
+      "sha256": "5b2bbaa46abe4e32faaa38da6eedf9058c2ff3bf4f3980443c025bacf5e68383",
+      "normalized_sha256": "5b2bbaa46abe4e32faaa38da6eedf9058c2ff3bf4f3980443c025bacf5e68383",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record.md",
+      "heading": "Source 09"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Supplemental_Evidence.md",
+      "sha256": "35d4035a4b8288a4de54f43b62ef58b44a53786f013b6a4f06eb19027115cd5b",
+      "normalized_sha256": "35d4035a4b8288a4de54f43b62ef58b44a53786f013b6a4f06eb19027115cd5b",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record.md",
+      "heading": "Source 10"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Supplemental_Final_Audit.md",
+      "sha256": "978a358710ba928798f88be1bd41fd0d6062538eddc897bb7f3e4e93936295c2",
+      "normalized_sha256": "978a358710ba928798f88be1bd41fd0d6062538eddc897bb7f3e4e93936295c2",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record.md",
+      "heading": "Source 16"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Thornwick_and_Damien_Wastes_Expedition.md",
+      "sha256": "ab36a3658d616f3214cafefd4dba77118f8c6e68a2c61be470e37f41896304e4",
+      "normalized_sha256": "ab36a3658d616f3214cafefd4dba77118f8c6e68a2c61be470e37f41896304e4",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record.md",
+      "heading": "Source 11"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Worldbuilding_Followup.md",
+      "sha256": "7a0b0748eaf83730cc301f8aeef8010923a862a5eb4ff73ece49911d70d8d6aa",
+      "normalized_sha256": "7a0b0748eaf83730cc301f8aeef8010923a862a5eb4ff73ece49911d70d8d6aa",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record.md",
+      "heading": "Source 12"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Worldbuilding_Manifest.txt",
+      "sha256": "e8cf4bba4b492e4ce57995702696ce86343ea3912dbf65e2e370638c10a0f7b8",
+      "normalized_sha256": "e8cf4bba4b492e4ce57995702696ce86343ea3912dbf65e2e370638c10a0f7b8",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record.md",
+      "heading": "Source 13"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch12_Worldbuilding_Review.md",
+      "sha256": "e0b9e2bfe0e018e58455918d838c2ec1fb86ce1a47a43d9769c3e8869c27f04d",
+      "normalized_sha256": "e0b9e2bfe0e018e58455918d838c2ec1fb86ce1a47a43d9769c3e8869c27f04d",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record.md",
+      "heading": "Source 14"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch13_Final_Checks_Audit.md",
+      "sha256": "88376291ab23dbce89b0def6f7c44906158d5392ba57f97248a155670191a222",
+      "normalized_sha256": "88376291ab23dbce89b0def6f7c44906158d5392ba57f97248a155670191a222",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 13 - Reconstruction Record.md",
+      "heading": "Source 10"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch13_Final_Closeout.md",
+      "sha256": "9c1ab822bdac54c51491012568bc8ee18b5d997f179f2f92270c1421479aa7d4",
+      "normalized_sha256": "9c1ab822bdac54c51491012568bc8ee18b5d997f179f2f92270c1421479aa7d4",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 13 - Reconstruction Record.md",
+      "heading": "Source 11"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch13_Session43_Initial_Review.md",
+      "sha256": "a00dfbb5152b11b2dd35bcbce917febf1ad40c29893d14845630d9560da267e4",
+      "normalized_sha256": "a00dfbb5152b11b2dd35bcbce917febf1ad40c29893d14845630d9560da267e4",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 13 - Reconstruction Record.md",
+      "heading": "Source 01"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch13_Session44_Initial_Review.md",
+      "sha256": "7ef3e8d4154c93ff3ffeb9e856631896d52cb703ee5fd34ca81987be0c78c53b",
+      "normalized_sha256": "7ef3e8d4154c93ff3ffeb9e856631896d52cb703ee5fd34ca81987be0c78c53b",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 13 - Reconstruction Record.md",
+      "heading": "Source 02"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch13_Session45_Initial_Review.md",
+      "sha256": "e7edd60a9ed06bfb28774e21c8814d71165b20332123a61270741c76164c9849",
+      "normalized_sha256": "e7edd60a9ed06bfb28774e21c8814d71165b20332123a61270741c76164c9849",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 13 - Reconstruction Record.md",
+      "heading": "Source 03"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch13_Session45_Player_Review.md",
+      "sha256": "19af414853a547294339d00afb158301edd32c378320931c7a81bd34d83b73a7",
+      "normalized_sha256": "19af414853a547294339d00afb158301edd32c378320931c7a81bd34d83b73a7",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 13 - Reconstruction Record.md",
+      "heading": "Source 04"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch13_Session46_Legacy_Duplicate.txt",
+      "sha256": "0958f9b40dc41a4413bff9c84bc50cfe2ed425b9881113a6334b4f0ebd798e9d",
+      "normalized_sha256": "a1dfc9c4c36310c06698040a931e7d551e22f78f923367eb8b30566c29cbd99a",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 13 - Reconstruction Record.md",
+      "heading": "Source 05"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch13_Session46_Player_Reconstruction.md",
+      "sha256": "6bb5ec1c444b3698e4951d24033c7a45afeb84f7d1e7ce60da488aebf015ad36",
+      "normalized_sha256": "6bb5ec1c444b3698e4951d24033c7a45afeb84f7d1e7ce60da488aebf015ad36",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 13 - Reconstruction Record.md",
+      "heading": "Source 06"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch13_Supplemental_Evidence.md",
+      "sha256": "b2b2b0463fe8363f40643d319f1f20fe1910f18205a8663eeb391a2be1d2b32d",
+      "normalized_sha256": "b2b2b0463fe8363f40643d319f1f20fe1910f18205a8663eeb391a2be1d2b32d",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 13 - Reconstruction Record.md",
+      "heading": "Source 07"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch13_Worldbuilding_Pass1_Review.md",
+      "sha256": "d24996d13f92a9b1c7d75826fd325908ccb9662be41393a9c8b5bcfa1ec22e92",
+      "normalized_sha256": "d24996d13f92a9b1c7d75826fd325908ccb9662be41393a9c8b5bcfa1ec22e92",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 13 - Reconstruction Record.md",
+      "heading": "Source 08"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch13_Worldbuilding_Refinements.md",
+      "sha256": "7ea9eef6cce16747a583e293c9613c6e0ef65023b828322083b87a4bd49048db",
+      "normalized_sha256": "7ea9eef6cce16747a583e293c9613c6e0ef65023b828322083b87a4bd49048db",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 13 - Reconstruction Record.md",
+      "heading": "Source 09"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch14_Consolidated_Worldbuilding_Review.md",
+      "sha256": "f1546e2acb40ecbf3b0e05c257a3b375dfcbe4248d05e9b0bb97e5fe4c125849",
+      "normalized_sha256": "a108132380f8a5879875692bb4d5056d4513429364ac935890cf0f0e4a5939c2",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 14 - Reconstruction Record.md",
+      "heading": "Source 06"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch14_Final_Checks_Audit.md",
+      "sha256": "08edd1a77adea1cb6bd0c614716056023717b959b0f01e35fe55e48bfced3db6",
+      "normalized_sha256": "dd6dd90f373b7c9bf01c0a7aa9a15c9a609fda14b5d7ff5d4ae33d6a86ab1ca3",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 14 - Reconstruction Record.md",
+      "heading": "Source 07"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch14_Final_Closeout.md",
+      "sha256": "d69b3d5804c52b10698ae2614e16725e45cf176175287998b86de4c74fc1126e",
+      "normalized_sha256": "94275a30510807928c63534b03f0ffd9a28b8151feba862a5cf7433f5469fd30",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 14 - Reconstruction Record.md",
+      "heading": "Source 08"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch14_People_and_Places_Review.md",
+      "sha256": "42b673d910c25c033434213aa85a2f62409a206213a6c50fd53299e3b597a8bc",
+      "normalized_sha256": "59d4c2b9cdc89be2d85e55f1eb636cc62086a78c45a3a889155ea1a0268c92bf",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 14 - Reconstruction Record.md",
+      "heading": "Source 04"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch14_Session47_Initial_Review.md",
+      "sha256": "fb06c6526904afceb4870c19199b680bc584b95eded3b6179615378e089b4dae",
+      "normalized_sha256": "ee39454a89a7d012b28ce02b96e54e6ab8b0e64cc56c08e611bb48545d1fde6d",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 14 - Reconstruction Record.md",
+      "heading": "Source 01"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch14_Session48_Initial_Review.md",
+      "sha256": "bbe93de56ffbcdc8ed9b518db6cee039cacbd89099c7472d80b11b16c725964b",
+      "normalized_sha256": "a2be82e717a287d83ba0a47115d1b327859f15b4a69b501967d964134f7bd339",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 14 - Reconstruction Record.md",
+      "heading": "Source 02"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch14_Session49_Initial_Review.md",
+      "sha256": "4aedda4f36f7c3897253d7ed78db8c0c3650451b88fcb71042c86be2203c865a",
+      "normalized_sha256": "37ded60fb6c2fb4715395ec29048438233373f915dce9edcda7ce69ee80b09a3",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 14 - Reconstruction Record.md",
+      "heading": "Source 03"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch14_Zorth_Consolidation_Review.md",
+      "sha256": "14f6a3d62b750fa62656f54597ea418bc859da26bac7e8a4c15aa5fcc63c861a",
+      "normalized_sha256": "f8c06e2426c4641611ef543580af33dec417e8e4cbd5aecb3643b7d16d1eb119",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 14 - Reconstruction Record.md",
+      "heading": "Source 05"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch15_Final_Checks_Audit.md",
+      "sha256": "dd5e40f89973562b0f3cb34da79c23dfab5638cceb6fbfc4fad993712d1e6785",
+      "normalized_sha256": "27ac6e11539d9185aa2155999aaeac6c92a916a540b911baa4cf550382092119",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 15 - Reconstruction Record.md",
+      "heading": "Source 10"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch15_Session50_Initial_Review.md",
+      "sha256": "3d689e5b9e082fe6ca06736de4a0f1733efefe9ce66703f0d469c800194925fb",
+      "normalized_sha256": "a641368d14b10c20e7e2494aea5a8660301299f43941ce202240b71920394f81",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 15 - Reconstruction Record.md",
+      "heading": "Source 01"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch15_Session51_Initial_Review.md",
+      "sha256": "524c868295b60180fd7b58a0377ed7e5ee16a60ebfe4823c6bdebccc6e874409",
+      "normalized_sha256": "42e7e4cc9e3a7fc1c2dd9385d1616a16b7eb43c51e3b2bfb6f360f581d002ce7",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 15 - Reconstruction Record.md",
+      "heading": "Source 02"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch15_Session52_Initial_Review.md",
+      "sha256": "5e058941b4704e47e9cc43a079aaf74b1cab6092bc2249cede7b74dcfe95a087",
+      "normalized_sha256": "7f8098f5fc211769f157f6038c4f82d499396db6cb3ede70520bebceb769b89c",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 15 - Reconstruction Record.md",
+      "heading": "Source 03"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch15_Worldbuilding_Pass1_Cosmology.md",
+      "sha256": "bb5af69eaeed56d9f77136ef34c43f4903d32040858138a7c7eaf6faafbd56e6",
+      "normalized_sha256": "bea1f0b6c26d63dfcce13d7e9317b84fbf189d6842a5b1ed33b06b0499ef082a",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 15 - Reconstruction Record.md",
+      "heading": "Source 04"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch15_Worldbuilding_Pass2_Geography.md",
+      "sha256": "eef2e3e8b8a84bcff700ca28c3ffb6f07f292a5d2332cf28ebadc1704bd751dd",
+      "normalized_sha256": "745c4c5b254f1b95a61ddc85ec233b7a3e0c029167bea9b1f357c4f4e86d92d3",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 15 - Reconstruction Record.md",
+      "heading": "Source 05"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch15_Worldbuilding_Pass3_People.md",
+      "sha256": "5253456fd3a6d2a1981fb978df2481d50eca7223498f6f3f479e9f88eafee8b1",
+      "normalized_sha256": "5d2425c40088ff4fbaf42ee1ce260a609f6962d91441999663386366e8470ddc",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 15 - Reconstruction Record.md",
+      "heading": "Source 06"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch15_Worldbuilding_Pass4_Artifacts.md",
+      "sha256": "19782d16bd9c7c7f63f210ade940eab73c9c2d4f165c068c9782b68e5f0c808a",
+      "normalized_sha256": "f88b30afb47f6571d6374795c7a0fdff465ffbd9dd79a3e526486be10845a474",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 15 - Reconstruction Record.md",
+      "heading": "Source 07"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch15_Worldbuilding_Pass5_History_and_Mysteries.md",
+      "sha256": "1dacb529c8761740a169f610e0949cf0aac6befd7e1b675f12d39ecbe85aa89a",
+      "normalized_sha256": "8d0b3856cf4bc18040b50a2c57054f6e8ebaec5b0157148ad02806cd4c635334",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 15 - Reconstruction Record.md",
+      "heading": "Source 08"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch15_Worldbuilding_Pass6_Party_and_Progression.md",
+      "sha256": "8289093d94b8b164a3c875663ee177579c5cc1e7a97f3f978fd5621de4a8e5ff",
+      "normalized_sha256": "39389de149f4d94e7f28324698b933c83b76801823c7f13533d9209589706942",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 15 - Reconstruction Record.md",
+      "heading": "Source 09"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch16_Final_Checks_Audit.md",
+      "sha256": "fecd689d178b4a41867b0a7e965efa4cc08c6f382f7a62cb1e6c031ddfffb0ff",
+      "normalized_sha256": "fecd689d178b4a41867b0a7e965efa4cc08c6f382f7a62cb1e6c031ddfffb0ff",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 16 - Reconstruction Record.md",
+      "heading": "Source 09"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch16_Final_Closeout.md",
+      "sha256": "84d20e709b37b06dfe42a16c7edadf4ad8f6030163517c76f0f9c73ac9249557",
+      "normalized_sha256": "84d20e709b37b06dfe42a16c7edadf4ad8f6030163517c76f0f9c73ac9249557",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 16 - Reconstruction Record.md",
+      "heading": "Source 10"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch16_Session53_Initial_Review.md",
+      "sha256": "491c995b96de7e55b1e47a79ab8d9c785f92c1711eb5c1793c243ed2e21b739f",
+      "normalized_sha256": "845a013098b3b56faa4c8e3929509ee593f80378064a075b50ac336cb23c3d82",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 16 - Reconstruction Record.md",
+      "heading": "Source 01"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch16_Session54_Initial_Review.md",
+      "sha256": "fb4d03386a9539084f01ef92cc4122d9ca8b74bf9c5943b7cde0c929a807cc78",
+      "normalized_sha256": "0aad313efced90026767fc5e87cbe5aa59d9f3ad8fde1e4560f8832523e9e21d",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 16 - Reconstruction Record.md",
+      "heading": "Source 02"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch16_Session55_Initial_Review.md",
+      "sha256": "f14001753f9d29e00b7f7b7d8ceb9051df738cdae374db051031fa998b391488",
+      "normalized_sha256": "2e9425f90ab663d3a69e4a18af6c178da5cb904cec6a8f8b9eded7f059e88c02",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 16 - Reconstruction Record.md",
+      "heading": "Source 03"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch16_Session55_Revised_Review.md",
+      "sha256": "d16ecfbbccf7ed65cdb95cc300538041329360be56a67a3b5cd5dfb15e6a29d3",
+      "normalized_sha256": "2d60ff0af59c6648dccb6826d5957989b16a42a9b5714432914cbf13264a93c6",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 16 - Reconstruction Record.md",
+      "heading": "Source 04"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch16_Session56_Initial_Review.md",
+      "sha256": "e4d4e2abacc61de2b1dc0ae888e450dcb569fdcb70b46bd610f86a285014718b",
+      "normalized_sha256": "165fc015c5958cb1bea35956709268105916c0fa9d9d056cb18b10a993a4f411",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 16 - Reconstruction Record.md",
+      "heading": "Source 05"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch16_Session56_Revised_Review.md",
+      "sha256": "e81f3ca79151653bec266dfa6bff5e642db9a2ad243a51f81900a16d7fd9e59d",
+      "normalized_sha256": "ae53bd86fdec01f23da5f2b910b8f44c6dd3804905bafd37f6a8764119f0a0f1",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 16 - Reconstruction Record.md",
+      "heading": "Source 06"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch16_Wiley_Supplemental_Evidence.md",
+      "sha256": "c3b9bd9de4525d3c8d57680ea01cb3f18960e38f7532d7f22830cbd4559c94ee",
+      "normalized_sha256": "b31a070b8f533a4102b565f99e0b435e25dd475cb6f33a62a0ff756ad75cf017",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 16 - Reconstruction Record.md",
+      "heading": "Source 07"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch16_Worldbuilding_Consolidated.md",
+      "sha256": "769f656f3780ce518cd356eaf94e5e7ca27b6e71e86f1713d7b0d7127a04086c",
+      "normalized_sha256": "769f656f3780ce518cd356eaf94e5e7ca27b6e71e86f1713d7b0d7127a04086c",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 16 - Reconstruction Record.md",
+      "heading": "Source 08"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch17_Final_Checks_Audit.md",
+      "sha256": "054d50d0426585836ab953ad5a3de76a84f9791c98d2149dbb65c04f7a6f37b3",
+      "normalized_sha256": "363c414eb5cce43d7809c668f28af0ea46e4291730eb878db5afffec79115168",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 17 - Reconstruction Record.md",
+      "heading": "Source 08"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch17_Final_Closeout.md",
+      "sha256": "428a3d7e223f367ab65ca125d3d7427356663876c18c665cc6934c2281b68bea",
+      "normalized_sha256": "be73aeea871efe5e7d58cd67fe2a984e532d070ca3bd1c22722ea9db2db02521",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 17 - Reconstruction Record.md",
+      "heading": "Source 09"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch17_Restricted_Supplemental_Evidence.md",
+      "sha256": "baf24c2bb9f77c7c1a05d0a530ddea179eb31bbfd7316d1f3b954e96663dfdba",
+      "normalized_sha256": "eda0d0039a554686a92681b91425497961db8c8e2a64d1fa0a96e213fd2f7837",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 17 - Reconstruction Record.md",
+      "heading": "Source 06"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch17_Session57_Initial_Review.md",
+      "sha256": "119a001bc56139fcf153e0ea0385db8165a587c947bce6f2a67a252153d4b867",
+      "normalized_sha256": "f01452e47ced664d3a8ccbb0542890f6fd7c5a094c36126e1e1c9aee998d6548",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 17 - Reconstruction Record.md",
+      "heading": "Source 01"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch17_Session58_Initial_Review.md",
+      "sha256": "a81a13aa1cc9466b754746f537ac3e30325d065539ec0dd2e4a8c554fd5ce5f7",
+      "normalized_sha256": "81119d19a696b8145bda64c48fc7bc5fe8df2a13c47cc652b3594f955006f9f9",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 17 - Reconstruction Record.md",
+      "heading": "Source 02"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch17_Session58_Revised_Review.md",
+      "sha256": "44b79b207576b211bb3e6623363d9bc94ca89d0f18b3879ba4c950dfe5c2a9a6",
+      "normalized_sha256": "8780ebc6d935516816aa31475500479b8e7689cacd7e1d60f1faab7fdcf1da26",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 17 - Reconstruction Record.md",
+      "heading": "Source 03"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch17_Session59_Initial_Review.md",
+      "sha256": "0d237e71603e3dcfb9884d56a0a97f2601364ce8bf87b8d86a99441f718dcbbd",
+      "normalized_sha256": "c728a063f3ceec6ec3bdafdc3eca884cb63f6877baeb533f178a310c39a744a8",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 17 - Reconstruction Record.md",
+      "heading": "Source 04"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch17_Session59_Revised_Review.md",
+      "sha256": "3a53498626ae3f4e332485c50ceb47631140474132eb9445630b9155953e0db4",
+      "normalized_sha256": "9406d43690c1798563b531d568c7983a41b48a2a645e6df476fd7800f93b1aed",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 17 - Reconstruction Record.md",
+      "heading": "Source 05"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch17_Worldbuilding_Consolidated.md",
+      "sha256": "82525c547cb2feaae247f707a1a897544ad6fb2a5e19c5807622595ffedcbdf2",
+      "normalized_sha256": "90c2480eb5651f78b675afd184e6c5b8201b525ccd3cad2f8b38ebae82ccf875",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 17 - Reconstruction Record.md",
+      "heading": "Source 07"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch18_Deferred_Evidence_Review.md",
+      "sha256": "d031c56322e672aa96efb694b7444cba667287347873e3acd27f196fb3c1881c",
+      "normalized_sha256": "d031c56322e672aa96efb694b7444cba667287347873e3acd27f196fb3c1881c",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 18 - Reconstruction Record.md",
+      "heading": "Source 09"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch18_Final_Checks_Audit.md",
+      "sha256": "d2ebb15b616f82d0dea600277349f43cc28085792a93b2eb859f4b48fc5393bc",
+      "normalized_sha256": "d2ebb15b616f82d0dea600277349f43cc28085792a93b2eb859f4b48fc5393bc",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 18 - Reconstruction Record.md",
+      "heading": "Source 10"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch18_Quest_and_Mystery_Review.md",
+      "sha256": "37602f951a6f085602728bd6fc233041ac40d4777d67670c74bc114e79905b58",
+      "normalized_sha256": "37602f951a6f085602728bd6fc233041ac40d4777d67670c74bc114e79905b58",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 18 - Reconstruction Record.md",
+      "heading": "Source 08"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch18_Session60_Initial_Review.md",
+      "sha256": "2d845f0617982302f05261d4d93a5ead53eb251e14f89294ec5caa6b2a8f776f",
+      "normalized_sha256": "b43304980f170951ffb93890248454b3a3f5d2bcd9dda44da56c50bf8dc13ae2",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 18 - Reconstruction Record.md",
+      "heading": "Source 01"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch18_Session60_Legacy_Source.txt",
+      "sha256": "769639c2aadad59a9d08fab0d67cc80b58712cb16be49d8dafd508bce790705d",
+      "normalized_sha256": "4c58c24d4f65b386d46a8cf434b39e5d5d3c4325b471fc02f1a91b534a7770c8",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 18 - Reconstruction Record.md",
+      "heading": "Source 02"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch18_Session61_Initial_Review.md",
+      "sha256": "5e8edfac0b0cfe4baee06927d62e4af3495a210adf056c25cbe9464ff3be375d",
+      "normalized_sha256": "4a83c22c59025dd4fc338e679d767e300b3ce1662c274acb5b7f65fbfd79dff7",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 18 - Reconstruction Record.md",
+      "heading": "Source 03"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch18_Session61_Legacy_Source.txt",
+      "sha256": "4b557a9ad0b7062b7b007a41d2c6621acd5262b67a3d83a1264e12a1ef1caa5e",
+      "normalized_sha256": "67ae247908658d82e834da85fbc40928be84d78604b447908ebccc07475d2639",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 18 - Reconstruction Record.md",
+      "heading": "Source 04"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch18_Session62_Initial_Review.md",
+      "sha256": "57a5be2996f76041611edd5abc57f6ed3369899a149347544c9137f56ae3c5ec",
+      "normalized_sha256": "fab358e1b768c49db1a52452a5820957cbdc721168be1d846f9138213d67b493",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 18 - Reconstruction Record.md",
+      "heading": "Source 05"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch18_Session62_Legacy_Source.txt",
+      "sha256": "7af0bf8e950109104ee5e9c5c95f311a4d2b950587a9f07dbc0de34be9ad21dd",
+      "normalized_sha256": "22fce692493dd1bfedf8e9a51018a6d063bf28b93f83a88152e8f0d64796208d",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 18 - Reconstruction Record.md",
+      "heading": "Source 06"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch18_Worldbuilding_Consolidated.md",
+      "sha256": "d7392af445e59c4a389066f4f00f4e23da90341a4fca47a0f2eedfbb2c06b5c7",
+      "normalized_sha256": "789af9a11b3c4931309f36540ae94b1dc01e3fd9f8d04cedd201937608850ef7",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 18 - Reconstruction Record.md",
+      "heading": "Source 07"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch19_Deferred_Evidence_Review.md",
+      "sha256": "3217673436129a099c9871b0b11411fecc1be8ef0ca84dfdd5fd7139cff361a3",
+      "normalized_sha256": "f0d249cca9b9878ca80d21e6261a510b7b8fa8859e86c0de541df0c716fe52ab",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 19 - Reconstruction Record.md",
+      "heading": "Source 09"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch19_Final_Checks_Audit.md",
+      "sha256": "a5e3c4e799bc3870e7b804296466c1706d344d12903e05c0a5b3c0bf764c03a4",
+      "normalized_sha256": "d87176a07b2588a35810cff66999ce8b88917cc0939cc4a09ba9cb7ea03652ef",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 19 - Reconstruction Record.md",
+      "heading": "Source 10"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch19_Final_Closeout.md",
+      "sha256": "d5b36d531574718fc619e6a8326e939859e5904409ae05c197ca27c37d1c4659",
+      "normalized_sha256": "b32fbc00a2fb4976c9293d98fbb9c0676bf7e2a68468b76e914e3ad29db5f95d",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 19 - Reconstruction Record.md",
+      "heading": "Source 11"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch19_Quest_and_Mystery_Review.md",
+      "sha256": "c530ca2fb1cdaf4ead4d2c68c6936cd12f418dae6b786343667d8ab16c720234",
+      "normalized_sha256": "07a9aa216aa34195eb0753e10da232de23e6916d1d1223103a0c7d20da1d8023",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 19 - Reconstruction Record.md",
+      "heading": "Source 08"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch19_Session63_Initial_Review.md",
+      "sha256": "99777c2061e6b3f67202b4a344e0ae686c7d6ea7c8fc1847df39f6396023a9d8",
+      "normalized_sha256": "25a7db5fd91350d9cdc33266b4e32ade6f0fa35607eef4885a8293d00841b245",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 19 - Reconstruction Record.md",
+      "heading": "Source 01"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch19_Session63_Legacy_Source.txt",
+      "sha256": "e314668b266c886e15b79b1f2f783df022efccdb3d9d43bbe94d7074b2c94edb",
+      "normalized_sha256": "7bd0fe26fe3b7bef976d3fa2eca297ef3391e918451c630ecfe192860d588fa9",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 19 - Reconstruction Record.md",
+      "heading": "Source 02"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch19_Session64_Initial_Review.md",
+      "sha256": "003802359143e31fe69e7e38220ad1fa3f1e1c56f7d7afdb49355ac3b3ac4bde",
+      "normalized_sha256": "b6579b470ea13c85f6913626949f72866664ee491247c84475e8991ac217d944",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 19 - Reconstruction Record.md",
+      "heading": "Source 03"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch19_Session64_Legacy_Source.txt",
+      "sha256": "987567765c9f42e4c6a497541d8e8015404a7a90abfbe4f4e442d6119ea261aa",
+      "normalized_sha256": "4351f17adefb19fe6e4db2f933e1b70a2e55c9e040680fc06f3609918d71e23a",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 19 - Reconstruction Record.md",
+      "heading": "Source 04"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch19_Session65_Initial_Review.md",
+      "sha256": "1617373288b0a19725d46095353a4bf9c47d3264ac039f23a88709fe29d1a5dd",
+      "normalized_sha256": "1622d77b224fb9e9abdf6491fbd1c86276f95901eba60058616ed3b1523da0d2",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 19 - Reconstruction Record.md",
+      "heading": "Source 05"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch19_Session65_Legacy_Source.txt",
+      "sha256": "34908764feeef04556766f07e759e4a3041309a9daa3ada46a6c574569c0a6c8",
+      "normalized_sha256": "0cd0e0fea9f799a125c6d6e529fed5694040e8b8c457d8cbe1286c0bf5373701",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 19 - Reconstruction Record.md",
+      "heading": "Source 06"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch19_Worldbuilding_Consolidated.md",
+      "sha256": "dff7a7ebdcde751857e8435939c9ac9c7b8f3be223075668afe7e4a7b7175ef4",
+      "normalized_sha256": "69ee060591b744eb1c38fc044514adb465c1d78a502c754ea007168fac942f83",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 19 - Reconstruction Record.md",
+      "heading": "Source 07"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch1_Change_Review.md",
+      "sha256": "7ceb7afc85ba236b8716b4a8f4f30f2aa818a28af1536216d49b636392b37615",
+      "normalized_sha256": "7ceb7afc85ba236b8716b4a8f4f30f2aa818a28af1536216d49b636392b37615",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 01 - Reconstruction Record.md",
+      "heading": "Source 01"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch1_Final_Closeout.md",
+      "sha256": "b675dd7ce7a9a7b34d2e5c4e864f1cae355e017540551f66c32ae9895bdec6cd",
+      "normalized_sha256": "b675dd7ce7a9a7b34d2e5c4e864f1cae355e017540551f66c32ae9895bdec6cd",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 01 - Reconstruction Record.md",
+      "heading": "Source 02"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch20_Deferred_Evidence_Review.md",
+      "sha256": "1833d3a380b4080e59fd033a7a70f6e784362d61355015fedb8d599bde99f123",
+      "normalized_sha256": "27b2d3dbbe538d20f8d145e559c4125764f2189f4656c186d1a89bfd5022226d",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 12"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch20_Final_Checks_Audit.md",
+      "sha256": "b7276a0bbfc355d092aae52bb1779c150d239a4b84bbc2540830193742d1523b",
+      "normalized_sha256": "cbba8c3499854d4d6b075805e59eb8a8c7801ca492463cc8e9c18eb0e4a6f0a4",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 13"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch20_Final_Closeout.md",
+      "sha256": "04f0c8b7781a7a3542c91dc3ac10f06ce6cca17f52273288ca372fd92ab42180",
+      "normalized_sha256": "b32e984bb07206dfd301dda3d315576fcf892274a53f98741b7ccd868d81279f",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 14"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch20_Party_Profile_Review.md",
+      "sha256": "4c19140c36e886aa2041161c8e391bc7550577938ec4b9543753dc62dcff3578",
+      "normalized_sha256": "d17e698e189cd9cfa4bc14c9b48db5de0736287ca65607ac9b1b693c0ad2b195",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 09"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch20_Quest_and_Mystery_Review.md",
+      "sha256": "336da042ed5a5b6a0821a60920c5511cd32425d6bed980c9c48bb5a3e090f067",
+      "normalized_sha256": "9e2d52240dbcc2f639090b316475c37af764832382972f23a97390a380f1f2fd",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 11"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch20_Session66_Initial_Review.md",
+      "sha256": "83d1547946a1ef33dca8d16744caf2d7552e152bba70d698f6bb978f2301229e",
+      "normalized_sha256": "b3f5e29ad54e86974c8dfc72e5c0fbb30447e203887574e51705c5ecfdd6db29",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 01"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch20_Session66_Legacy_Source.txt",
+      "sha256": "35edfc8d1f5b1d2f55228196f1ddfb7f39d3dc94827df8948dfb0ee53886a6b8",
+      "normalized_sha256": "7131c21e3d7519ab5ff2fd3405254362aaf5f183dde335e8d6dcd4a1999bf36d",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 02"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch20_Session67_Initial_Review.md",
+      "sha256": "492c2d864701734990b2a495ed1df8f8175b5589de57ca743b2cd5ba8a30e1fc",
+      "normalized_sha256": "9f916885ace70a9ee2dc17cfe7df59ebb546e761d82d9a466e6347162ef18523",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 03"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch20_Session67_Legacy_Source.txt",
+      "sha256": "45888dd66a9af5ba825102e926fbf7b370a7b0f3285c75187f52fc7348081257",
+      "normalized_sha256": "1896821a77a071478bb0cce8f1a9ba669f70c8e832c918ea44cc8414af5eee56",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 04"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch20_Session68.5_Initial_Review.md",
+      "sha256": "0ae481effea1f64ebe3d5616ed0b326d521beda462a7c8e914cca04019ba6a16",
+      "normalized_sha256": "fbc3b5646c715b205b8a3bc6189b55d5e9a393eec9f1aefb889fb80b352a60dd",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 05"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch20_Session68.5_Legacy_Source.txt",
+      "sha256": "512d43113ea8b6ee1370d5844b0791ccceff0e4e93fb91cf20102f8dbdbdac94",
+      "normalized_sha256": "83327fd86dc2485e88aa1855ce156a9ebef4e2e58623c4af1269f347cb5815dd",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 06"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch20_Session68_Initial_Review.md",
+      "sha256": "dafab9ead9b075f80dbab0426e49a537d2d5502ce52660bee8371ff8da55fb40",
+      "normalized_sha256": "73f4cee16494b38e017aaa9484109ef9fec9b61ef6bab6b0d211fabc0e1da115",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 07"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch20_Session68_Legacy_Source.txt",
+      "sha256": "8cca957cfe42cd46112b75e683f37cc64e5d1a24cdbd10c76024d5778b495e66",
+      "normalized_sha256": "38e2875de41c4d6df42baadafa34e42543c1671999ca33d02e342454b5c78f2e",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 08"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch20_Worldbuilding_Consolidated.md",
+      "sha256": "4ea6a874956ded69de261f77144e60af07d3ebb0546adbf4367ccf57e2df05b4",
+      "normalized_sha256": "9ae21b2ae6cbf67bb22128341668f91dfad9f4b2e19571b2f4a6b411175d71a2",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "heading": "Source 10"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch21_Deferred_Evidence_Review.md",
+      "sha256": "8c6ec928406a732d4ce614831005b14263d49debe9c0a91411389678df64fa4e",
+      "normalized_sha256": "d55f6d4ea47e91c4850821a4a7be0c5de3dcdfc3bf4bcae6216456a834e1d258",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 06"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch21_Final_Checks_Audit.md",
+      "sha256": "917f8da19fd90c56afb51751da92479dc56b4b97fc0b7c754c29e7e45687d189",
+      "normalized_sha256": "65e34bc5e9ad6299e3072cf94c7f26b29a8224fe3640f1c64e3847c8f16c28aa",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 07"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch21_Final_Closeout.md",
+      "sha256": "8d6ea387ad3067e26e788f39ed0ed38f181039cf572c26af783feab735e4157b",
+      "normalized_sha256": "9a337f0cf70d569fa046f162501a0e686b40ed027b8cb8213856b510ecb673d2",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 08"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch21_Quest_and_Mystery_Review.md",
+      "sha256": "1e20284220fdc75cdbef299bf2cb5597a53eca474e760428415271a06438976a",
+      "normalized_sha256": "1c0443f9344d6e000bd550eb38860844b4b574cd2ed1a9c9311dae59ce88c7ec",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 05"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch21_Session69_Initial_Review.md",
+      "sha256": "c4e5ddae51d9eb494d87f4b9a6de16119620cfbe41b046bb5ee31c1caceab258",
+      "normalized_sha256": "a4149f1c938c8cd6718702938363b4986c433b69f88e770d43dca2b846efce2a",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 01"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch21_Session70_Initial_Review.md",
+      "sha256": "d646b24275ba3005f69a4b60fdba5dd11d976845b8b193895b3a6e01519673d9",
+      "normalized_sha256": "b0385cdf0f2dcf9485ca0d7d36defbffa56a1aa75c3867117c923815101b0988",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 02"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch21_Session71_Initial_Review.md",
+      "sha256": "29b5b809012e66344e7f41c8a5a8ddf2ca7bc282ad25a58381ca547dfaf34351",
+      "normalized_sha256": "31f18f6ad9ed9f95ed81149e7e8e88faa2ed9f45179a35d0aa2c08f0d4b61d3a",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 03"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch21_Worldbuilding_Consolidated.md",
+      "sha256": "0a4eaf1a466470eecae93cdbc0a2f9c6b1207290e55c0e5aac6ad0c460e0dcd9",
+      "normalized_sha256": "b7a745a9e582c945df817cbf1d95b955ad580734d1878d89acd89eaad0d214ac",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "heading": "Source 04"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch22_Session72_Initial_Review.md",
+      "sha256": "a9f71290aafe189f85d303dd987d52711ca021405aa0d6085576cf1132f3995e",
+      "normalized_sha256": "8eaff5bdbffd3d12d123d753d8acbb79b83d720a6b228dff393958a7b23be25d",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 22 - Reconstruction Record.md",
+      "heading": "Source 01"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch22_Session73_Initial_Review.md",
+      "sha256": "fb6c3a630e092dd7e7c118327a56c04a11109a715271372394f42b86ae565164",
+      "normalized_sha256": "7f9017087b27aa61fa2bff696f79308aa7d18fc74690e60999532e723d11d330",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 22 - Reconstruction Record.md",
+      "heading": "Source 02"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch22_Session73_Recovered_Review.md",
+      "sha256": "0e99d6c38451ff77e297f51a313c54976868a1464b74687f79c59aab27aee92f",
+      "normalized_sha256": "9337d6c9459466b90b5cebaa925c7416ebe1239a628de8674e5fc1f0b421814b",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 22 - Reconstruction Record.md",
+      "heading": "Source 03"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch22_Session74_Revised_Review.md",
+      "sha256": "f0007f64fcd637000fa6b36ef36fcfb5e9b21eb35e57d71615cea359a83a3cd5",
+      "normalized_sha256": "44653de4867aaf1f9411ee90b62750948fe1db1a8620d2682cc04cc62ed1500b",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 22 - Reconstruction Record.md",
+      "heading": "Source 04"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch22_Session75_Initial_Review.md",
+      "sha256": "e68e40f834897be0d7b7933ec1b1e46ab3ae24b03b04d231736ed6f6cece734b",
+      "normalized_sha256": "93f579ab9ca87eba226769120eb39101beff8d333f7d58b819fccacac29449dd",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 22 - Reconstruction Record.md",
+      "heading": "Source 05"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch22_Worldbuilding_Pass1_Review.md",
+      "sha256": "3996567613629b07f62d4e4b59b130cec185478e79030a3732c276e6e95247a5",
+      "normalized_sha256": "3996567613629b07f62d4e4b59b130cec185478e79030a3732c276e6e95247a5",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 22 - Reconstruction Record.md",
+      "heading": "Source 06"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch2_Dwarven_Forge_Place_Review.md",
+      "sha256": "d7f00e56823097096af62f8ade6d028a9fe7347febcc89e72669c23f138f6540",
+      "normalized_sha256": "d7f00e56823097096af62f8ade6d028a9fe7347febcc89e72669c23f138f6540",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 02 - Reconstruction Record.md",
+      "heading": "Source 02"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch2_Final_Closeout.md",
+      "sha256": "05d9c6bdf50a0afda3deed7bff4d007a677987331c6694457ec63d354fc3c18b",
+      "normalized_sha256": "3370570d74a6ffe81236592dd0504ddfa5d2fb772f2ae4fbe876e48f8d22144d",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 02 - Reconstruction Record.md",
+      "heading": "Source 10"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch2_Hallowed_Bastion_Gilded_Lands_Review.md",
+      "sha256": "91a679c83ff5365e616a889602fcd6077c98b577b8bf5dd73f3b961e3a5c7c1d",
+      "normalized_sha256": "91a679c83ff5365e616a889602fcd6077c98b577b8bf5dd73f3b961e3a5c7c1d",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 02 - Reconstruction Record.md",
+      "heading": "Source 03"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch2_Initial_Change_Review.md",
+      "sha256": "22c14b7747d2d79283d6c56acf8e75f695a240b02e4974a8602b41da3c93f385",
+      "normalized_sha256": "23cacb0417e90332dd1b271641d9ac0874ae95f2a6a53aa7a5f519d0014f1891",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 02 - Reconstruction Record.md",
+      "heading": "Source 04"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch2_Mysteries_Theories_Review.md",
+      "sha256": "3729f134065d14ca533ab787aaf4f7d0ac37844f03d8bd6d81588f9223c09e62",
+      "normalized_sha256": "3729f134065d14ca533ab787aaf4f7d0ac37844f03d8bd6d81588f9223c09e62",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 02 - Reconstruction Record.md",
+      "heading": "Source 05"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch2_Party_Member_Review.md",
+      "sha256": "bb0e3b54f56d1526242e72ee47697b374e9bde5b7236dda634934aba1f8ba5e6",
+      "normalized_sha256": "bb0e3b54f56d1526242e72ee47697b374e9bde5b7236dda634934aba1f8ba5e6",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 02 - Reconstruction Record.md",
+      "heading": "Source 06"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch2_Party_Metadata_Audit.md",
+      "sha256": "bddfa735dd0996840fe8c0c621e41e961a06ede2e3d1568e52693e2b79240638",
+      "normalized_sha256": "bddfa735dd0996840fe8c0c621e41e961a06ede2e3d1568e52693e2b79240638",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 02 - Reconstruction Record.md",
+      "heading": "Source 07"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch2_Towers_Place_Review.md",
+      "sha256": "a916ea5a66eee9998000b98379a9f217e9a2055e99186d9b7de53a996a5e78c5",
+      "normalized_sha256": "a916ea5a66eee9998000b98379a9f217e9a2055e99186d9b7de53a996a5e78c5",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 02 - Reconstruction Record.md",
+      "heading": "Source 08"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch4_Session10_Initial_Review.md",
+      "sha256": "4b8350274ee000aca7aa7f0a2f2a11e0784316bc9a88a44808ff140417d6d19b",
+      "normalized_sha256": "4b8350274ee000aca7aa7f0a2f2a11e0784316bc9a88a44808ff140417d6d19b",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 04 - Reconstruction Record.md",
+      "heading": "Source 01"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch4_Session11_Initial_Review.md",
+      "sha256": "042ef07d23a81b5e059a98062ddddc4bb67aba8ab9802d6b9906987af9769e3e",
+      "normalized_sha256": "042ef07d23a81b5e059a98062ddddc4bb67aba8ab9802d6b9906987af9769e3e",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 04 - Reconstruction Record.md",
+      "heading": "Source 02"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch5_Session13_Initial_Review.md",
+      "sha256": "899caad891db4ad863391a1f413090983eb8a060710acbe6634cb532d0454420",
+      "normalized_sha256": "899caad891db4ad863391a1f413090983eb8a060710acbe6634cb532d0454420",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 05 - Reconstruction Record.md",
+      "heading": "Source 01"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch5_Session13_Review.md",
+      "sha256": "0b587e7d87f9f3a6d5a742cbc555e9328097339022f382abc7d5bfd64606af1b",
+      "normalized_sha256": "0b587e7d87f9f3a6d5a742cbc555e9328097339022f382abc7d5bfd64606af1b",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 05 - Reconstruction Record.md",
+      "heading": "Source 02"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch5_Session14_Initial_Review.md",
+      "sha256": "052fbaf93f83d9b7afdf6b365013688fb0711568b5972e9ef848089615ac06b6",
+      "normalized_sha256": "052fbaf93f83d9b7afdf6b365013688fb0711568b5972e9ef848089615ac06b6",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 05 - Reconstruction Record.md",
+      "heading": "Source 03"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch5_Session15_Initial_Review.md",
+      "sha256": "18f688553985fc1d4047b43bfd8fa16c40f75002cdd6e65be39a702a5984de96",
+      "normalized_sha256": "18f688553985fc1d4047b43bfd8fa16c40f75002cdd6e65be39a702a5984de96",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 05 - Reconstruction Record.md",
+      "heading": "Source 04"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch5_Worldbuilding_Review.md",
+      "sha256": "1995c6cc6fe1b560c9290205561463f14dded5b0c2fd5f4f0670ec4cb22df309",
+      "normalized_sha256": "1995c6cc6fe1b560c9290205561463f14dded5b0c2fd5f4f0670ec4cb22df309",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 05 - Reconstruction Record.md",
+      "heading": "Source 06"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch6_Session15-5_Initial_Review.md",
+      "sha256": "a0831d807f4b5d5a72366e0efac45239b4301cb2f1fa496878c207db3cbfece6",
+      "normalized_sha256": "a0831d807f4b5d5a72366e0efac45239b4301cb2f1fa496878c207db3cbfece6",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 06 - Reconstruction Record.md",
+      "heading": "Source 01"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch6_Session16_Initial_Review.md",
+      "sha256": "6b66043d393c755ea431364079e474ed162081a78e6cd41b32b3b671371aa272",
+      "normalized_sha256": "6b66043d393c755ea431364079e474ed162081a78e6cd41b32b3b671371aa272",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 06 - Reconstruction Record.md",
+      "heading": "Source 02"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch6_Session16_Reviewed.md",
+      "sha256": "a0f00016c28fa0e26c63c6495bf52588663f41c2a23c48c437cedd82e73f2457",
+      "normalized_sha256": "a0f00016c28fa0e26c63c6495bf52588663f41c2a23c48c437cedd82e73f2457",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 06 - Reconstruction Record.md",
+      "heading": "Source 03"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch6_Session17_Initial_Review.md",
+      "sha256": "5a2da0b21a8b7b99cfa116951cb53d710301a1ef9328eb8465a23e48efff377c",
+      "normalized_sha256": "5a2da0b21a8b7b99cfa116951cb53d710301a1ef9328eb8465a23e48efff377c",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 06 - Reconstruction Record.md",
+      "heading": "Source 04"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch6_Session17_Reviewed_Review.md",
+      "sha256": "e79191109bdae06ea0b7378b07bdc2f3abbfa6730b93b2652632c5189921534b",
+      "normalized_sha256": "e79191109bdae06ea0b7378b07bdc2f3abbfa6730b93b2652632c5189921534b",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 06 - Reconstruction Record.md",
+      "heading": "Source 05"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch6_Session18_Gap_Review.md",
+      "sha256": "b779bb0d81d04b03734a6bc0c8cd1caffb4bb54cbfa3ea5a83b0a69909d0b5fe",
+      "normalized_sha256": "b779bb0d81d04b03734a6bc0c8cd1caffb4bb54cbfa3ea5a83b0a69909d0b5fe",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 06 - Reconstruction Record.md",
+      "heading": "Source 06"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch6_Worldbuilding_Review_and_Manifest.md",
+      "sha256": "6d251ebef1205787cb27d833660d788249057dabc211084d28ccd43ab63be7e3",
+      "normalized_sha256": "6d251ebef1205787cb27d833660d788249057dabc211084d28ccd43ab63be7e3",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 06 - Reconstruction Record.md",
+      "heading": "Source 07"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch7_Party_Profile_Enrichment_Review.md",
+      "sha256": "7e5228e85360d9bd10c210bf0ebf28df95fa7438a6a5feb5aa4389441afa89b6",
+      "normalized_sha256": "2d83f7810a21875b51ad92a05de644b1f62bc027cd0eaf785118fb9206bb5b3a",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 07 - Reconstruction Record.md",
+      "heading": "Source 06"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch7_Session19_Initial_Review.md",
+      "sha256": "d076347097663af0a7d8a3aa25dbf7e8400adc3f75b8dc419fea50041645f5e2",
+      "normalized_sha256": "5bfd24e34ee63aee9c17a23a89ebd6fd2c44c2fe4baf843b80a81759c9257d4f",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 07 - Reconstruction Record.md",
+      "heading": "Source 01"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch7_Session19_Player_Review.md",
+      "sha256": "1c2059333af98c188f8d98dd371a4828dccd6b6d6f4e7cb00c3439661415feb3",
+      "normalized_sha256": "bfef627af0547cfb74c527e95d869ad3704d1f1138f35ebd60c19aaabd659354",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 07 - Reconstruction Record.md",
+      "heading": "Source 02"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch7_Session20_Initial_Review.md",
+      "sha256": "f1b897d7c2d7e6a19600c4f9506e6a6bcacc0edb1195a0796882bf2d80af7df9",
+      "normalized_sha256": "37d7be5d574f49ef5aa85062913d595ab59262bb184164a0769e617539a2092b",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 07 - Reconstruction Record.md",
+      "heading": "Source 03"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch7_Session21_Initial_Review.md",
+      "sha256": "5a05d4be03ff4a309888f1e3fa868f2ef41d746e9446a90dd4b2a62b310f3cc0",
+      "normalized_sha256": "de37e5988c4292328ba3aad3206cf197e472ded16b7d1368c4630124d3570e77",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 07 - Reconstruction Record.md",
+      "heading": "Source 04"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch7_Session21_Player_Review.md",
+      "sha256": "6d3e24cd79eeee98ab14b96f9c93cbd9cdd8d78f08b40002048f60aa053aa3c6",
+      "normalized_sha256": "dda5de8cd617667441117c913abc4f9395018e6d89ebc8bc5a25fd17f3b43ca8",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 07 - Reconstruction Record.md",
+      "heading": "Source 05"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch7_World_People_Enrichment_Review.md",
+      "sha256": "6bc98193abdd0bb718a8c83fe32eabe31c0fe5655b06c4c331d1be73a9547f5a",
+      "normalized_sha256": "9dbb438633830c2eb10679bd679ff9df8c87b33d90a94bd7a1ddead4bf94bd5c",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 07 - Reconstruction Record.md",
+      "heading": "Source 07"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch7_Worldbuilding_Review_and_Manifest.md",
+      "sha256": "d64d8b81229c5c5a82029f0338fa1b739388a6c089f927fac0a6715e76728609",
+      "normalized_sha256": "efa7352eab9149202fe12cf6e1d86e5d3a84848dbf4486df75fdeee65cf88114",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 07 - Reconstruction Record.md",
+      "heading": "Source 08"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch8_Final_Checks_Audit.md",
+      "sha256": "acf69224d1199789547637596f3d4820593f8d16451c898250f0b92b2f91a9d2",
+      "normalized_sha256": "acf69224d1199789547637596f3d4820593f8d16451c898250f0b92b2f91a9d2",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 08 - Reconstruction Record.md",
+      "heading": "Source 12"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch8_Final_Closeout.md",
+      "sha256": "f2112c393574166a74b1169bb2004bd351bcbfa68507785c27f01ae205464f05",
+      "normalized_sha256": "f2112c393574166a74b1169bb2004bd351bcbfa68507785c27f01ae205464f05",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 08 - Reconstruction Record.md",
+      "heading": "Source 13"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch8_Player_Departed_Pilot_Review.md",
+      "sha256": "2d12d8a2a2f02d84ebfbbbd2a1e0d326da75a0fa8e7702e04fdaea6dd5b90688",
+      "normalized_sha256": "7e1e75a3a21bdcec52bfe94784af0cfe7cb2410ac5da8b7584f814a02647986b",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 08 - Reconstruction Record.md",
+      "heading": "Source 07"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch8_Scoped_Relationship_Audit.md",
+      "sha256": "44521164dd1c60f1ab15d9466add33b893c11bcd1b54d0351d0f7a50ec6cc106",
+      "normalized_sha256": "0632ce44eaf4d8735039a1d4a695026e4853712fdb3d890c9ea5e6c8902978ac",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 08 - Reconstruction Record.md",
+      "heading": "Source 08"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch8_Session22_Player_Review.md",
+      "sha256": "19dbeec7e89c7adcbddc339f1820b32d3cf9d9995b5517c12728bf8314941f4c",
+      "normalized_sha256": "39887e38f099e35e55b60e6e55f10e9394a30676444dc607592ae7c9237d8b4c",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 08 - Reconstruction Record.md",
+      "heading": "Source 01"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch8_Session23_Player_Review.md",
+      "sha256": "582580f26010f93113ab3cfb6d031d830ef5cd9f44da01b1f04c71c318e0825e",
+      "normalized_sha256": "bd79aed3608de48ea2a9031708eb224a214fb10451bd46ca6b9b8be7a4571d64",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 08 - Reconstruction Record.md",
+      "heading": "Source 02"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch8_Session24_Initial_Review.md",
+      "sha256": "44a0f6e77f89e2b452fbe7726fa869d79ea440998460a21b1956625db25446e9",
+      "normalized_sha256": "7d09fd7c969879c04fee94471adb223f1fff38dcc9a2d4c6e7fadff096c39244",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 08 - Reconstruction Record.md",
+      "heading": "Source 03"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch8_Worldbuilding_Clarifications_Review.md",
+      "sha256": "8dc213d0001e1ed0444503dce7d3bdae4fa79d7ead94fe07d224753f957cd6fa",
+      "normalized_sha256": "8dc213d0001e1ed0444503dce7d3bdae4fa79d7ead94fe07d224753f957cd6fa",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 08 - Reconstruction Record.md",
+      "heading": "Source 09"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch8_Worldbuilding_Manifest.txt",
+      "sha256": "e63e0f4c4a771ef1293661d39000add29954a5e0a4f139c202bcb8b853ff5a32",
+      "normalized_sha256": "43f50aee9e08e0ec58a29e737560e3da527b5bb604ea37ddc37a00901e22bb13",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 08 - Reconstruction Record.md",
+      "heading": "Source 10"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch8_Worldbuilding_Review.md",
+      "sha256": "637d5ed3db6271056f613c4ac9cb8bc842b500b100fe2e8eeb52f92ffe2d9c9b",
+      "normalized_sha256": "f37ed72ff33af33a4e7833577c8fa9e77d01012e166fdac77ca12c73dd1556ca",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 08 - Reconstruction Record.md",
+      "heading": "Source 11"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch9_Final_Checks_Audit.md",
+      "sha256": "780b3d0cdad6c05d869d3c001b67839e92c367539ebb524998da320a29a26628",
+      "normalized_sha256": "5b07b8e44e14fbe4c0156db7cd2bda6215eebe765d473cd79a80375971f58e34",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 09 - Reconstruction Record.md",
+      "heading": "Source 12"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch9_Final_Closeout.md",
+      "sha256": "82cfe25921aeaea64280358b4cf4ad27deb6077ff9a86374b26b975e10a2f234",
+      "normalized_sha256": "8cef782a86ffe8bf9c81d4bc1d6c9c707214665218deae8d92792b1a4063efa3",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 09 - Reconstruction Record.md",
+      "heading": "Source 13"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch9_Luz_Wonder_Alias_Review.md",
+      "sha256": "4703af46e0f695621481257ac408fa90a0dac6a3065b3b8087cfa66149d7f427",
+      "normalized_sha256": "c0e3e13352b1e0b42913ffcbc7c02b387dedd5451fadfd5558444a1e189ca9ef",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 09 - Reconstruction Record.md",
+      "heading": "Source 08"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch9_Session25_Initial_Review.md",
+      "sha256": "00eb375ed935c35ed6b405af6982cf946e42fa77e4cb60c828e480bd003f17fd",
+      "normalized_sha256": "00eb375ed935c35ed6b405af6982cf946e42fa77e4cb60c828e480bd003f17fd",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 09 - Reconstruction Record.md",
+      "heading": "Source 01"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch9_Session26_Initial_Review.md",
+      "sha256": "14f2e0722259cddba692a1ff91de7d9d142037e574b0007e0608d416b72dcf6c",
+      "normalized_sha256": "14f2e0722259cddba692a1ff91de7d9d142037e574b0007e0608d416b72dcf6c",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 09 - Reconstruction Record.md",
+      "heading": "Source 02"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch9_Session26_Player_Review_Addendum.md",
+      "sha256": "eb91869c2d93c2f543d1df3e788c0a884592153d13f29a676c3ee0368b479c85",
+      "normalized_sha256": "70b74855ba0d55306de5c355142959c517cad4c8a630044711ed76c6a7206af2",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 09 - Reconstruction Record.md",
+      "heading": "Source 03"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch9_Session27_Initial_Review.md",
+      "sha256": "059f155d7be4cc60066248943520769a2b8e494ef1a6cccdb9a3aff6649039c4",
+      "normalized_sha256": "486c40b14f6501a15a2968554cdc4baea1052f41d96a96c050b53d2ef2010088",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 09 - Reconstruction Record.md",
+      "heading": "Source 04"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch9_Session28_Initial_Review.md",
+      "sha256": "8021f894979f82e38cd5aa9ae345839407d0133fb30631ae079eaaa46ff3ee0b",
+      "normalized_sha256": "08c5264474d7f85f63ea84c416314443f350df15a0543149f27053fdec04f101",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 09 - Reconstruction Record.md",
+      "heading": "Source 05"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch9_Session28_Player_Review_and_NEW_Tag_QA.md",
+      "sha256": "c9e58b01c8b55655f006a63f0507eba04cf26bfc8df31800b0afe932c4db00a5",
+      "normalized_sha256": "36ac9df3fc1c3e0b5118a23040417896dbb1c5ccccd4b029c9c60658e28f100c",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 09 - Reconstruction Record.md",
+      "heading": "Source 06"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch9_Spell_and_Mechanics_Link_Audit.md",
+      "sha256": "745ebe76120058b4c48453feb5aa8d5e2d2644e65b030425e284860ef06bb29b",
+      "normalized_sha256": "b178a09e687ec92190a950421155ea3ec1a0bbb9a4de4987f2060cb747c875db",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 09 - Reconstruction Record.md",
+      "heading": "Source 09"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch9_Worldbuilding_Manifest.txt",
+      "sha256": "d5c3eb59e6a4fe35f34a59a711e7027956cd03eb533cac88230d9cf9b9602b19",
+      "normalized_sha256": "3055764ba31bae3118e436683495409da5faa2006975a43c3ca7b2a80c4cfe3d",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 09 - Reconstruction Record.md",
+      "heading": "Source 10"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Batch9_Worldbuilding_Review.md",
+      "sha256": "0d603cb294ea239952fa75cfc084a11f6a16c603477dd0496c3af30a28efdd1d",
+      "normalized_sha256": "9580cee5514609f66857e974e85dd5badb809f417dd6dd03d4b4679c61ef3944",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 09 - Reconstruction Record.md",
+      "heading": "Source 11"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Reviews/SOD_Batch4_Session12_Initial_Review.md",
+      "sha256": "807efb071a4560cfa3bf536ff46c9d6879baa2b94383e7b822df63e5c4e0494b",
+      "normalized_sha256": "807efb071a4560cfa3bf536ff46c9d6879baa2b94383e7b822df63e5c4e0494b",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 04 - Reconstruction Record.md",
+      "heading": "Source 03"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Reviews/SOD_Batch5_Arthur_Damien_Supplemental_Review.md",
+      "sha256": "a4c9102ee3c4e5a795aa87894294e093f0270bafc750a2953e4bb3dea70509b0",
+      "normalized_sha256": "a4c9102ee3c4e5a795aa87894294e093f0270bafc750a2953e4bb3dea70509b0",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 05 - Reconstruction Record.md",
+      "heading": "Source 05"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Reviews/SOD_Batch8_Session24_Import_Manifest.txt",
+      "sha256": "99d4862cee7f0055e04d030780b7109ed49f498d6ccbc00c974ed34bc62d57d7",
+      "normalized_sha256": "4c9ea7e9dd10c3febe739b9814f426ffcb66366a2accf68cf5211b3b37ff0fb7",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 08 - Reconstruction Record.md",
+      "heading": "Source 04"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Reviews/SOD_Batch8_Session24_Party_Link_Manifest.txt",
+      "sha256": "8efda9fff4bbc91b1a9bdab550e34ea552dc3e8425298daf9b04c3c45aadbf05",
+      "normalized_sha256": "88f4ddddb57dbcab2f45ff864a214aaf13dd3d9ab9b011707df0e989e1c6bb2e",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 08 - Reconstruction Record.md",
+      "heading": "Source 05"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Reviews/SOD_Batch8_Sessions22-23_Link_Audit_README.txt",
+      "sha256": "3b2cd4c57ee4409ad21278ac8efc8260a6e5d6e1519d9ebf0d5244c3e821a846",
+      "normalized_sha256": "6dc94c59ef284751851d7748730431fec54e9190b774d073a0c4a34ccf3e6a3c",
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 08 - Reconstruction Record.md",
+      "heading": "Source 06"
+    }
+  ],
+  "required": [
+    {
+      "path": "Campaigns/Sands of Desolation/Mysteries/Where Is Thornwick's Son.md",
+      "sha256": "91767297f8cab9c302a085bd9fa094ff74c3d145b034a0e9bb6a7c70615d7b39",
+      "normalized_sha256": "91767297f8cab9c302a085bd9fa094ff74c3d145b034a0e9bb6a7c70615d7b39"
+    },
+    {
+      "path": "Campaigns/Sands of Desolation/Other/Damien Castellanos.md",
+      "sha256": "01648dec9aa1ecc247f8a42c0b5572e1f4891add72479535935fea7214304346",
+      "normalized_sha256": "01648dec9aa1ecc247f8a42c0b5572e1f4891add72479535935fea7214304346"
+    },
+    {
+      "path": "Campaigns/Sands of Desolation/Other/Painting - Arcana Unleashed.md",
+      "sha256": "c22e3cf50694799b205f56632d496d77a5c689d40e4e9c2f0265761aedcca138",
+      "normalized_sha256": "c22e3cf50694799b205f56632d496d77a5c689d40e4e9c2f0265761aedcca138"
+    },
+    {
+      "path": "Campaigns/Sands of Desolation/Session Journal/A Rest Before Battle.md",
+      "sha256": "744a1b5946e7b0a2deef33e1dacbbcfdc4454fd2c93f2a9467b4bf1f21418ea5",
+      "normalized_sha256": "744a1b5946e7b0a2deef33e1dacbbcfdc4454fd2c93f2a9467b4bf1f21418ea5"
+    },
+    {
+      "path": "Campaigns/Sands of Desolation/Session Journal/A Whole Thang.md",
+      "sha256": "363d5de9aedd2898dae67c3e6c5d3e745bead6e7e29c949fb8ab2c81368fc0b7",
+      "normalized_sha256": "363d5de9aedd2898dae67c3e6c5d3e745bead6e7e29c949fb8ab2c81368fc0b7"
+    },
+    {
+      "path": "Campaigns/Sands of Desolation/Session Journal/Burn that shit.md",
+      "sha256": "da0d83e0ec2e6a8492ec2e20c0195b13f84714d33b21b7fb5a3fac8962ba1dea",
+      "normalized_sha256": "da0d83e0ec2e6a8492ec2e20c0195b13f84714d33b21b7fb5a3fac8962ba1dea"
+    },
+    {
+      "path": "Campaigns/Sands of Desolation/Session Journal/Code Names for Gay Sex.md",
+      "sha256": "3b08ba4b3102ebe0fd2b924555644d0623944a6099e6073287e0da73d7229cc4",
+      "normalized_sha256": "3b08ba4b3102ebe0fd2b924555644d0623944a6099e6073287e0da73d7229cc4"
+    },
+    {
+      "path": "Campaigns/Sands of Desolation/Session Journal/Death of a Wanderer.md",
+      "sha256": "57b8c0af90b60c464c0d216d68fac349ed1ed0eccfa35486a665ad2fa3e36924",
+      "normalized_sha256": "57b8c0af90b60c464c0d216d68fac349ed1ed0eccfa35486a665ad2fa3e36924"
+    },
+    {
+      "path": "Campaigns/Sands of Desolation/Session Journal/Duality of Mason.md",
+      "sha256": "70c943f71131676e36ac21073ba9a1347ae0150270505fb3d6c6ad5ae0c51b6c",
+      "normalized_sha256": "70c943f71131676e36ac21073ba9a1347ae0150270505fb3d6c6ad5ae0c51b6c"
+    },
+    {
+      "path": "Campaigns/Sands of Desolation/Session Journal/Highlander Rules.md",
+      "sha256": "4bddf183da1d4ec897b82d812263d197c8db0a7ec9b75d519ec0877052f1cb0c",
+      "normalized_sha256": "4bddf183da1d4ec897b82d812263d197c8db0a7ec9b75d519ec0877052f1cb0c"
+    },
+    {
+      "path": "Campaigns/Sands of Desolation/Session Journal/Into Sirvana.md",
+      "sha256": "ef428deaa59fdca6bc0ffb3c93cca8aeebe2228c04110020000d44f294f0301b",
+      "normalized_sha256": "ef428deaa59fdca6bc0ffb3c93cca8aeebe2228c04110020000d44f294f0301b"
+    },
+    {
+      "path": "Campaigns/Sands of Desolation/Session Journal/Perserverance.md",
+      "sha256": "566880df1eba1a2dba4a997e6ccf9a38376f85ff57a976d14622ce51a721ca99",
+      "normalized_sha256": "566880df1eba1a2dba4a997e6ccf9a38376f85ff57a976d14622ce51a721ca99"
+    },
+    {
+      "path": "Campaigns/Sands of Desolation/Session Journal/Pong Lenis.md",
+      "sha256": "92332cd8dba19fcbe0e2e72333a94847aec16eeedc49d171a97c9ae0ea0ee530",
+      "normalized_sha256": "92332cd8dba19fcbe0e2e72333a94847aec16eeedc49d171a97c9ae0ea0ee530"
+    },
+    {
+      "path": "Campaigns/Sands of Desolation/Session Journal/The Mausoleum’s Final Test.md",
+      "sha256": "fa77ff932d7d7d50764dc2ece66aefa1f34d6103820bddde95b3e8f0a32d6c0b",
+      "normalized_sha256": "fa77ff932d7d7d50764dc2ece66aefa1f34d6103820bddde95b3e8f0a32d6c0b"
+    },
+    {
+      "path": "Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On.md",
+      "sha256": "d47a694231731199e94ba074ebc28627632d287bd8ab3fdd16187eccdcf14396",
+      "normalized_sha256": "d47a694231731199e94ba074ebc28627632d287bd8ab3fdd16187eccdcf14396"
+    },
+    {
+      "path": "Campaigns/Sands of Desolation/Session Journal/The Whole Burrito.md",
+      "sha256": "4b60ad61800bf65c6866ce25c287a9ff6da56fd6eaf2272fa0367ecde47458b1",
+      "normalized_sha256": "4b60ad61800bf65c6866ce25c287a9ff6da56fd6eaf2272fa0367ecde47458b1"
+    },
+    {
+      "path": "Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood.md",
+      "sha256": "81236d78165387d4c2dd354397a06098c2d4427659c559e01b26732707598f56",
+      "normalized_sha256": "81236d78165387d4c2dd354397a06098c2d4427659c559e01b26732707598f56"
+    },
+    {
+      "path": "Campaigns/Sands of Desolation/Session Journal/We Forget Consent.md",
+      "sha256": "970930a5ca7af17bb35cb0315785b083f9889b4727e0b0583a74de43ecf9786b",
+      "normalized_sha256": "970930a5ca7af17bb35cb0315785b083f9889b4727e0b0583a74de43ecf9786b"
+    },
+    {
+      "path": "Campaigns/Sands of Desolation/Session Journal/We Invent Consent.md",
+      "sha256": "eb655b302466b0e88ea961614fdd119db6cf8c7e4c923ef187ba4c6c7efa0769",
+      "normalized_sha256": "eb655b302466b0e88ea961614fdd119db6cf8c7e4c923ef187ba4c6c7efa0769"
+    },
+    {
+      "path": "Campaigns/Sands of Desolation/Session Journal/When you mess with the Bean.md",
+      "sha256": "e04f6ad807390aee7837203a9b67b505a04144d12860d3fe31f4a9d22b2f6f40",
+      "normalized_sha256": "e04f6ad807390aee7837203a9b67b505a04144d12860d3fe31f4a9d22b2f6f40"
+    },
+    {
+      "path": "Campaigns/Sands of Desolation/Session Journal/Zach Dies Again.md",
+      "sha256": "e9f42eb2acdb92f5ffe467dd6f21734f7b65b3a9e0f0cca631f18c23e18d4eb7",
+      "normalized_sha256": "e9f42eb2acdb92f5ffe467dd6f21734f7b65b3a9e0f0cca631f18c23e18d4eb7"
+    },
+    {
+      "path": "Campaigns/Sands of Desolation/The Party/Arthur Morgan.md",
+      "sha256": "8f3e3d613873d1bc313312a32ed67f6f5d25e55f20a2eca3a7c78c5a2e52679d",
+      "normalized_sha256": "8f3e3d613873d1bc313312a32ed67f6f5d25e55f20a2eca3a7c78c5a2e52679d"
+    },
+    {
+      "path": "Campaigns/Sands of Desolation/The Party/Thornwick.md",
+      "sha256": "0092e69cc3332154b5d06dc8f604bf25fd0632fa9b922e7be451b688c194dca9",
+      "normalized_sha256": "0092e69cc3332154b5d06dc8f604bf25fd0632fa9b922e7be451b688c194dca9"
+    },
+    {
+      "path": "Campaigns/Sands of Desolation/The Party/Weary.md",
+      "sha256": "3bceb4f27f80d6f81322df138d84e983dbc6522a683cb1a53ebe201b70994614",
+      "normalized_sha256": "3bceb4f27f80d6f81322df138d84e983dbc6522a683cb1a53ebe201b70994614"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Batch Records/Batch 00 - Reconstruction Record.md",
+      "sha256": "ad1f3aff50dd043611f8cccfae8655955c40ca43777e9f3b9e3557765b32b7fc",
+      "normalized_sha256": "ad1f3aff50dd043611f8cccfae8655955c40ca43777e9f3b9e3557765b32b7fc"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Batch Records/Batch 01 - Reconstruction Record.md",
+      "sha256": "d38271d60da8f3250c566117dcff60851ee3b1fd0c6952808e7a6ac5a977b74a",
+      "normalized_sha256": "d38271d60da8f3250c566117dcff60851ee3b1fd0c6952808e7a6ac5a977b74a"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Batch Records/Batch 02 - Reconstruction Record.md",
+      "sha256": "0eafdab82bcb12cf6007ebb4af4a47e4d0008ce3ae777283e09188aec0af148c",
+      "normalized_sha256": "0eafdab82bcb12cf6007ebb4af4a47e4d0008ce3ae777283e09188aec0af148c"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Batch Records/Batch 04 - Reconstruction Record.md",
+      "sha256": "e40a71b087c26dbbe8a48fb452c7b2f0ab5c8226671156fd09755854c1baa6ec",
+      "normalized_sha256": "e40a71b087c26dbbe8a48fb452c7b2f0ab5c8226671156fd09755854c1baa6ec"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Batch Records/Batch 05 - Reconstruction Record.md",
+      "sha256": "ca1b822f4e9cbb8210f81bd252efb3e3123b91a65ac55c0818abcaf8a4b0da02",
+      "normalized_sha256": "ca1b822f4e9cbb8210f81bd252efb3e3123b91a65ac55c0818abcaf8a4b0da02"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Batch Records/Batch 06 - Reconstruction Record.md",
+      "sha256": "6060ffef8d34dd2cf1acae95f889371362c5c52946f3d40830591f6f345f9ee0",
+      "normalized_sha256": "6060ffef8d34dd2cf1acae95f889371362c5c52946f3d40830591f6f345f9ee0"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Batch Records/Batch 07 - Reconstruction Record.md",
+      "sha256": "7d1f01545fb76a5b5b18701c34d43b0517a5d48a737f18b7250a17d705c0d3d9",
+      "normalized_sha256": "7d1f01545fb76a5b5b18701c34d43b0517a5d48a737f18b7250a17d705c0d3d9"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Batch Records/Batch 08 - Reconstruction Record.md",
+      "sha256": "db8d591192e7aac4443f2b78ebc103cc327b1cf7ffc98849c7f3dd55d49226ab",
+      "normalized_sha256": "db8d591192e7aac4443f2b78ebc103cc327b1cf7ffc98849c7f3dd55d49226ab"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Batch Records/Batch 09 - Reconstruction Record.md",
+      "sha256": "7dcd7dc58ef658a46a8e448d9b5b76a94e2e32ab1b170d39c6bce6d3bd02d3ef",
+      "normalized_sha256": "7dcd7dc58ef658a46a8e448d9b5b76a94e2e32ab1b170d39c6bce6d3bd02d3ef"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Batch Records/Batch 10 - Reconstruction Record.md",
+      "sha256": "1176c41d6eb39a730f6f5b8357bc20c1cbf15cda02877a2c0b178cc164f2d9cc",
+      "normalized_sha256": "1176c41d6eb39a730f6f5b8357bc20c1cbf15cda02877a2c0b178cc164f2d9cc"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Batch Records/Batch 11 - Reconstruction Record.md",
+      "sha256": "95d42972dd72e4f0968dfad320d522d811d6bb47c46b6b8270a502a8ffa97841",
+      "normalized_sha256": "95d42972dd72e4f0968dfad320d522d811d6bb47c46b6b8270a502a8ffa97841"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record.md",
+      "sha256": "c1e2d61cde07a6aac11a4d27cf2ad1aace85ca9f082ba51bab03c9223fc5d030",
+      "normalized_sha256": "c1e2d61cde07a6aac11a4d27cf2ad1aace85ca9f082ba51bab03c9223fc5d030"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Batch Records/Batch 13 - Reconstruction Record.md",
+      "sha256": "6cfd6e203c5f27932b76b47a2d1b5217d89a3f632a9959207456746c7aa9fed4",
+      "normalized_sha256": "6cfd6e203c5f27932b76b47a2d1b5217d89a3f632a9959207456746c7aa9fed4"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Batch Records/Batch 14 - Reconstruction Record.md",
+      "sha256": "6b95a18adba25ac427df491a5f13caf5ccda9df5e0314f496c5b5fb7716efd8b",
+      "normalized_sha256": "6b95a18adba25ac427df491a5f13caf5ccda9df5e0314f496c5b5fb7716efd8b"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Batch Records/Batch 15 - Reconstruction Record.md",
+      "sha256": "2f13cd709bab8e000b3262ba38e4f50af459e81bab068805fe3d00663878c02e",
+      "normalized_sha256": "2f13cd709bab8e000b3262ba38e4f50af459e81bab068805fe3d00663878c02e"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Batch Records/Batch 16 - Reconstruction Record.md",
+      "sha256": "da5537091c75ad1b899eb6aa1a89b2ddc2998bc641e8e5f9e244f0fe33ba6a24",
+      "normalized_sha256": "da5537091c75ad1b899eb6aa1a89b2ddc2998bc641e8e5f9e244f0fe33ba6a24"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Batch Records/Batch 17 - Reconstruction Record.md",
+      "sha256": "6aef28520878c00001fbcc27814c00f6af41ed5af7c97cd1c7b9c3ec8e01692c",
+      "normalized_sha256": "6aef28520878c00001fbcc27814c00f6af41ed5af7c97cd1c7b9c3ec8e01692c"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Batch Records/Batch 18 - Reconstruction Record.md",
+      "sha256": "38662c11792cc9a6176e818d7c144fb095ae2fed5de7ffd76902a468e769c268",
+      "normalized_sha256": "38662c11792cc9a6176e818d7c144fb095ae2fed5de7ffd76902a468e769c268"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Batch Records/Batch 19 - Reconstruction Record.md",
+      "sha256": "64072bc2cb439a6f2fcb73dad0b84b21a2ce7a2231b3c5b650c1bc8d75fafaff",
+      "normalized_sha256": "64072bc2cb439a6f2fcb73dad0b84b21a2ce7a2231b3c5b650c1bc8d75fafaff"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "sha256": "1d3921388ceae4d76b470064be86b25ba4b5be131d98fb888be309ee407c6f34",
+      "normalized_sha256": "1d3921388ceae4d76b470064be86b25ba4b5be131d98fb888be309ee407c6f34"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "sha256": "d9c066ef6f03947afd6a264df4269d1402249e65f2ddaf4385d870876fc48672",
+      "normalized_sha256": "d9c066ef6f03947afd6a264df4269d1402249e65f2ddaf4385d870876fc48672"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Batch Records/Batch 22 - Reconstruction Record.md",
+      "sha256": "8353e3418af4b35638846f72dee832f7e8d95b90a41f2044b55f144f89cdcbc2",
+      "normalized_sha256": "8353e3418af4b35638846f72dee832f7e8d95b90a41f2044b55f144f89cdcbc2"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Deferred Evidence Ledger.md",
+      "sha256": "01e96af2075a85d653ac617e0a85aa5e761d0eb159d4cea538fe53ac4406fa53",
+      "normalized_sha256": "01e96af2075a85d653ac617e0a85aa5e761d0eb159d4cea538fe53ac4406fa53"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Party_Level_Progression.md",
+      "sha256": "83f885e579deba30a6b4e8620d465860cce40fdb109945b682f92ab60fcd385c",
+      "normalized_sha256": "83f885e579deba30a6b4e8620d465860cce40fdb109945b682f92ab60fcd385c"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Phase 3/SOD_Phase3_Reconstruction_Status.md",
+      "sha256": "e2411fd50e9dfd6455238b58f77f257e7a6d0657cc1a39aaf911c1c738c8b53d",
+      "normalized_sha256": "e2411fd50e9dfd6455238b58f77f257e7a6d0657cc1a39aaf911c1c738c8b53d"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/SOD_Phase3_Remaining_Migration_Roadmap.md",
+      "sha256": "02736123a33c416482b840f74fb4d9156f68300ac57fecaff6b43dd254748457",
+      "normalized_sha256": "02736123a33c416482b840f74fb4d9156f68300ac57fecaff6b43dd254748457"
+    },
+    {
+      "path": "Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-04 and 05 Batch 12 Supplemental Clarifications.md",
+      "sha256": "88b929d24a789629fd892e07b5436cabc83797d5e9eacdcaca645199efb1274a",
+      "normalized_sha256": "88b929d24a789629fd892e07b5436cabc83797d5e9eacdcaca645199efb1274a"
+    },
+    {
+      "path": "Worlds/Astodan/Organizations/Arcana Unleashed.md",
+      "sha256": "488d30b1eede74c682569f5c0a54fbdcc5a2b25300a8511c4a994c1437810c9c",
+      "normalized_sha256": "488d30b1eede74c682569f5c0a54fbdcc5a2b25300a8511c4a994c1437810c9c"
+    },
+    {
+      "path": "Worlds/Astodan/People/Anuberath.md",
+      "sha256": "e87d28a7dba17d763406e6de7293292b3b8a21568cce05f0746c0d0cf11fc596",
+      "normalized_sha256": "e87d28a7dba17d763406e6de7293292b3b8a21568cce05f0746c0d0cf11fc596"
+    },
+    {
+      "path": "Worlds/Astodan/People/Asriel.md",
+      "sha256": "18e00f07078c0346e6b1c610520e213bf8d96de3ce02a526bc45878427fc1c79",
+      "normalized_sha256": "18e00f07078c0346e6b1c610520e213bf8d96de3ce02a526bc45878427fc1c79"
+    },
+    {
+      "path": "Worlds/Astodan/People/Evil Noisy Owlbear.md",
+      "sha256": "abe4a919f80341f33bf40b6a12409aa6d4115f872e7a4c7938c7babfb7b969ab",
+      "normalized_sha256": "abe4a919f80341f33bf40b6a12409aa6d4115f872e7a4c7938c7babfb7b969ab"
+    },
+    {
+      "path": "Worlds/Astodan/People/Godric Griffith.md",
+      "sha256": "b47cfb98557af7446c7b0e091594a0a2c06df9e261e2c7bf58c2f514a9541e3a",
+      "normalized_sha256": "b47cfb98557af7446c7b0e091594a0a2c06df9e261e2c7bf58c2f514a9541e3a"
+    },
+    {
+      "path": "Worlds/Astodan/People/Gork.md",
+      "sha256": "84d7d6368cfbaa4cc93a5f24eb5fb65c2e73d0d9d37ac57a98c14d6db9f67819",
+      "normalized_sha256": "84d7d6368cfbaa4cc93a5f24eb5fb65c2e73d0d9d37ac57a98c14d6db9f67819"
+    },
+    {
+      "path": "Worlds/Astodan/People/Graves Hellborne.md",
+      "sha256": "2f616dead932dcb5d41f79e84073ad499e29467a706412b64c8a3b8ad8aac27b",
+      "normalized_sha256": "2f616dead932dcb5d41f79e84073ad499e29467a706412b64c8a3b8ad8aac27b"
+    },
+    {
+      "path": "Worlds/Astodan/People/Karnet.md",
+      "sha256": "90adb71374c32afd338439f525ceb018000925e8bb46ea12f72cc7e4cfbb1e5f",
+      "normalized_sha256": "90adb71374c32afd338439f525ceb018000925e8bb46ea12f72cc7e4cfbb1e5f"
+    },
+    {
+      "path": "Worlds/Astodan/People/Lunitari.md",
+      "sha256": "378a78bff93bc0cdbead46f60898ec2f753500c9c10e4462037cec1cc6137b1f",
+      "normalized_sha256": "378a78bff93bc0cdbead46f60898ec2f753500c9c10e4462037cec1cc6137b1f"
+    },
+    {
+      "path": "Worlds/Astodan/People/Skeletor.md",
+      "sha256": "78471cf6e2f23800dbe57932ccc8e770d46cd1fcb070e28e9679713b2aee51af",
+      "normalized_sha256": "78471cf6e2f23800dbe57932ccc8e770d46cd1fcb070e28e9679713b2aee51af"
+    },
+    {
+      "path": "Worlds/Astodan/People/Zayn Elrash.md",
+      "sha256": "1a17d69bb8efc66c355586096ef129eae52cb0b5d9c7eaa3ae3982d9d8ec11cb",
+      "normalized_sha256": "1a17d69bb8efc66c355586096ef129eae52cb0b5d9c7eaa3ae3982d9d8ec11cb"
+    },
+    {
+      "path": "Worlds/Astodan/Places/Infinite Mausoleum.md",
+      "sha256": "dc66954444d97bf36178d82706d2405e40d06eff7211a8435d8900e83e684ade",
+      "normalized_sha256": "dc66954444d97bf36178d82706d2405e40d06eff7211a8435d8900e83e684ade"
+    },
+    {
+      "path": "Worlds/Astodan/Places/The Wastes.md",
+      "sha256": "7a4a1d6be87b428fa485bda66e399db6a8ee331e3a39c8ba327708ebda9bc9df",
+      "normalized_sha256": "7a4a1d6be87b428fa485bda66e399db6a8ee331e3a39c8ba327708ebda9bc9df"
+    },
+    {
+      "path": "z_Documentation/90 - Reference/Workflow Catalog.md",
+      "sha256": "fa22351a1544743220892af85f68cdf4908e4b2c7ce6c8f70482fba33f811712",
+      "normalized_sha256": "fa22351a1544743220892af85f68cdf4908e4b2c7ce6c8f70482fba33f811712"
+    }
+  ],
+  "batches": [
+    {
+      "batch": 0,
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 00 - Reconstruction Record.md",
+      "files": 1,
+      "markdown": 1,
+      "snapshots": 0,
+      "record_bytes": 7998
+    },
+    {
+      "batch": 1,
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 01 - Reconstruction Record.md",
+      "files": 2,
+      "markdown": 2,
+      "snapshots": 0,
+      "record_bytes": 19749
+    },
+    {
+      "batch": 2,
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 02 - Reconstruction Record.md",
+      "files": 10,
+      "markdown": 10,
+      "snapshots": 0,
+      "record_bytes": 45032
+    },
+    {
+      "batch": 4,
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 04 - Reconstruction Record.md",
+      "files": 5,
+      "markdown": 5,
+      "snapshots": 0,
+      "record_bytes": 28439
+    },
+    {
+      "batch": 5,
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 05 - Reconstruction Record.md",
+      "files": 6,
+      "markdown": 6,
+      "snapshots": 0,
+      "record_bytes": 37335
+    },
+    {
+      "batch": 6,
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 06 - Reconstruction Record.md",
+      "files": 7,
+      "markdown": 7,
+      "snapshots": 0,
+      "record_bytes": 49638
+    },
+    {
+      "batch": 7,
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 07 - Reconstruction Record.md",
+      "files": 8,
+      "markdown": 8,
+      "snapshots": 0,
+      "record_bytes": 63907
+    },
+    {
+      "batch": 8,
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 08 - Reconstruction Record.md",
+      "files": 13,
+      "markdown": 9,
+      "snapshots": 0,
+      "record_bytes": 53452
+    },
+    {
+      "batch": 9,
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 09 - Reconstruction Record.md",
+      "files": 13,
+      "markdown": 12,
+      "snapshots": 0,
+      "record_bytes": 53701
+    },
+    {
+      "batch": 10,
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 10 - Reconstruction Record.md",
+      "files": 9,
+      "markdown": 9,
+      "snapshots": 0,
+      "record_bytes": 35134
+    },
+    {
+      "batch": 11,
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 11 - Reconstruction Record.md",
+      "files": 9,
+      "markdown": 9,
+      "snapshots": 0,
+      "record_bytes": 34629
+    },
+    {
+      "batch": 12,
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record.md",
+      "files": 17,
+      "markdown": 16,
+      "snapshots": 0,
+      "record_bytes": 63698
+    },
+    {
+      "batch": 13,
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 13 - Reconstruction Record.md",
+      "files": 11,
+      "markdown": 10,
+      "snapshots": 0,
+      "record_bytes": 58953
+    },
+    {
+      "batch": 14,
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 14 - Reconstruction Record.md",
+      "files": 8,
+      "markdown": 8,
+      "snapshots": 0,
+      "record_bytes": 52266
+    },
+    {
+      "batch": 15,
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 15 - Reconstruction Record.md",
+      "files": 10,
+      "markdown": 10,
+      "snapshots": 0,
+      "record_bytes": 50620
+    },
+    {
+      "batch": 16,
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 16 - Reconstruction Record.md",
+      "files": 10,
+      "markdown": 10,
+      "snapshots": 0,
+      "record_bytes": 52566
+    },
+    {
+      "batch": 17,
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 17 - Reconstruction Record.md",
+      "files": 10,
+      "markdown": 9,
+      "snapshots": 1,
+      "record_bytes": 88961
+    },
+    {
+      "batch": 18,
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 18 - Reconstruction Record.md",
+      "files": 10,
+      "markdown": 7,
+      "snapshots": 0,
+      "record_bytes": 46453
+    },
+    {
+      "batch": 19,
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 19 - Reconstruction Record.md",
+      "files": 11,
+      "markdown": 8,
+      "snapshots": 0,
+      "record_bytes": 48603
+    },
+    {
+      "batch": 20,
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 20 - Reconstruction Record.md",
+      "files": 68,
+      "markdown": 10,
+      "snapshots": 54,
+      "record_bytes": 573526
+    },
+    {
+      "batch": 21,
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 21 - Reconstruction Record.md",
+      "files": 76,
+      "markdown": 26,
+      "snapshots": 68,
+      "record_bytes": 778789
+    },
+    {
+      "batch": 22,
+      "record": "Reconstruction/Sands of Desolation/Batch Records/Batch 22 - Reconstruction Record.md",
+      "files": 6,
+      "markdown": 6,
+      "snapshots": 0,
+      "record_bytes": 63365
+    }
+  ]
+}

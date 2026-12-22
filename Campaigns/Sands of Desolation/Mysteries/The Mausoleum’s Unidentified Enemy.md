@@ -12,6 +12,7 @@ places:
 - '[[Worlds/Astodan/Places/Infinite Mausoleum|Infinite Mausoleum]]'
 firstSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Mausoleum’s Final Test|The Mausoleum’s Final Test]]'
 lastSeen: '[[Campaigns/Sands of Desolation/Session Journal/The Mausoleum’s Final Test|The Mausoleum’s Final Test]]'
+aliases: []
 tags: []
 ---
 
@@ -24,13 +25,15 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 ## The Question
 
 *`=this.summary`*
 
 ## What We Know
 
-- [[Campaigns/Sands of Desolation/Session Journal/The Mausoleum’s Final Test|The Mausoleum’s Final Test]]: The Curator’s test prepared heroes to fight an unidentified enemy. The party receives items intended to defeat aberrations; that does not establish the enemy’s identity.
+- [[Campaigns/Sands of Desolation/Session Journal/The Mausoleum’s Final Test|The Mausoleum’s Final Test]]: The Curator’s test prepared heroes to fight an unidentified enemy. The party receives items intended to defeat aberrations; that does not establish the enemy’s identity. The later Session 42 revelation concerning a Scorpinox colony in the Mausoleum’s Wastes-option chamber supplies historical context, not identification of the intended enemy. See [[We Invent Consent]] and [[Infinite Mausoleum]].
 
 ## Discoveries
 
@@ -170,5 +173,5 @@ if (!hasAssociations) {
 
 ## Related Notes
 
-- [[Worlds/Astodan/People/The Curator|The Curator]] — apparent corruption and network.
-- [[Campaigns/Sands of Desolation/Quest Board/Secure and Free the Core|Secure and Free the Core]] — current objective.
+- [[Worlds/Astodan/People/The Curator|The Curator]] — the apparent corruption was an established staged test; wider network remains unknown.
+- [[Campaigns/Sands of Desolation/Quest Board/Secure and Free the Core|Secure and Free the Core]] — completed in Session 33; the enemy’s identity remains a distinct question.

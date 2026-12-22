@@ -3,19 +3,19 @@ type: Place
 date: 04-23-2026
 world: Astodan
 attitude: Unknown
-summary: Dwarven realm of mines, craftsmanship, and trade, where the Mechanical Wonders guild faces duergar raids.
+summary: "Dwarven kingdom of mines, craftsmanship and trade; assists against Necropolis undead despite reports of a newly opened Hell Pit."
 tags: []
 campaigns:
-  - Sands of Desolation
+- Sands of Desolation
 locationType: Kingdom
 status: Active
-statusAsOf: "[[Cave Divers be Like]]"
-parentLocation: "[[The Grand Eye]]"
-map:
-location:
+statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]]"
+parentLocation: '[[The Grand Eye]]'
+map: null
+location: null
 mapmarker: Region/Nature
 aliases: []
-image:
+image: null
 ---
 # Dwarven Forge
 
@@ -61,15 +61,15 @@ image:
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
-A dwarven domain beyond the [[Gilded Lands]], associated with craftspeople, trade, and dwarven communities. The party approached the region after leaving the [[Tower of Icarus]] in Session 6. The settled surroundings contrasted with the corrupted woodland near the towers, but the surviving recordings do not establish a particular city, ruling authority, or named workshop.
+A dwarven domain beyond the [[Gilded Lands]], with inhabited caverns, trading roads, craftspeople and mining communities. [[Anvil's Flame]] and the [[Mechanical Wonders]] are located here; duergar raids have disrupted mines and shipments, with an apparent base in the [[Grey Mountains]]. Later reports place a casino accepting souls and other valuables in the region, and a nearby whirlpool offers a possible route to [[Astofen]]. Bearcrest's scent trail suggests Evil Noisy Owlbear may be here.
 
-The party's primary lead here was [[Drax]], who had previously said he could be found in the Dwarven Forge. The party had **not yet reached or spoken with him** by the end of Session 6.
-
-**Session 7 update:** The party passed inhabited caverns, trading roads, artisans, and merchants before reaching [[Worlds/Astodan/Places/Anvil's Flame|Anvil's Flame]] and the [[Worlds/Astodan/Organizations/Mechanical Wonders|Mechanical Wonders]]. The guild reported that duergar raids were striking mines and shipments, with an apparent base in the [[Worlds/Astodan/Places/Grey Mountains|Grey Mountains]]. This establishes disruption, **not** the destruction of the region. The party met [[Worlds/Astodan/People/Drax|Drax]] and [[Worlds/Astodan/People/Thrax|Thrax]] in person ([[Campaigns/Sands of Desolation/Session Journal/Cave Divers be Like|Session 7]]).
+Queen Isabel reports a hellish pit opening after the party’s previous visit. Its exact location, origin and extent remain unknown.
 
 ## Notable Locations
 ```dataviewjs
@@ -673,12 +673,19 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
+
 - **[[Happy Hunger Games!|Session 3]]:** [[Drax]] told the party he could be found at the Dwarven Forge. This established a potential contact, **not** his birthplace, permanent residence, or exact whereabouts.
 - **[[We Give a Celestial a Piss Kink|Session 4]]:** The party encountered the concealed celestial towers in blighted woodland near the Dwarven Forge border; they had not yet entered a documented settlement in the domain.
 - **[[A Second Session has Hit the Towers|Session 6]]:** After the three towers became one [[Tower of Icarus|Tower of Icarus]], the group chose to travel toward the Dwarven Forge before attempting the [[Luciferian Caldera]]. They crossed away from the Gilded Lands, sheltered overnight in an unnamed cave, and continued into populated, craft-oriented territory associated with the Dwarven Forge. Their first arrival was the session's endpoint; no contact with Drax or a named local authority was established.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Cave Divers be Like|Session 7]]:** The companions reached [[Worlds/Astodan/Places/Anvil's Flame|Anvil's Flame]] and met [[Worlds/Astodan/People/Drax|Drax]] and [[Worlds/Astodan/People/Thrax|Thrax]] at the [[Worlds/Astodan/Organizations/Mechanical Wonders|Mechanical Wonders]]. The founders described duergar raids against mines and shipments, reported the raiders' base in the [[Worlds/Astodan/Places/Grey Mountains|Grey Mountains]], and displayed a banner bearing the same symbol as [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]'s mark. The party arranged help in exchange for investigating the raids; the guild's stolen equipment was not yet documented as recovered.
-- **[[Campaigns/Sands of Desolation/Session Journal/Falatir's Sacrifice|Session 9]]:** Following the expedition to recover the guild's mining equipment, the party fought and defeated a large force of duergar near a cave in the Dwarven Forge region. The exact cave location was not recorded, and the party had **not** returned the equipment to the guild by this session's end.
+- **[[Cave Divers be Like|Session 7]]:** The companions reached [[Anvil's Flame]] and met [[Drax]] and [[Thrax]] at the [[Mechanical Wonders]]. The founders described duergar raids against mines and shipments, reported the raiders' base in the [[Grey Mountains]], and displayed a banner bearing the same symbol as [[Thornwick]]'s mark. The party arranged help in exchange for investigating the raids; the guild's stolen equipment was not yet documented as recovered.
+- **[[Falatir's Sacrifice|Session 9]]:** Following the expedition to recover the guild's mining equipment, the party fought and defeated a large force of duergar near a cave in the Dwarven Forge region. The exact cave location was not recorded, and the party had **not** returned the equipment to the guild by this session's end.
+
+- **[[Diamonds are a Girl's Best Friend]] (Session 59):** Bearcrest’s scent trail points toward this region; Zonk reports a casino accepting soul coins and other valuables. Alathrax intends to reach Astofen via a nearby whirlpool.
+
+- **[[What Goes Up, Must Come Down]] (Session 70):** Isabel reports the [[Hell Pit]]; party agrees to investigate after the Necropolis.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Queen Isabel reports that the Griffin Empire and the Dwarven Forge have helped contain the undead emerging from the Necropolis despite their own difficulties. The Forge remains Active; the cause, exact location and condition of the Hell Pit remain unknown.
 
 ## Additional Details
 
@@ -686,3 +693,11 @@ if (results.length) {
 > [!warning]- ✧ Out-of-Character Knowledge
 > Keep player-only information separate from what the party knows.
 > Link the original OOC source note here when applicable.
+
+> [!warning]- December 16, 2026 — restricted player clarification (OOC)
+> Emily describes the Dwarven Forge as overrun or taken over by [[Worlds/Astodan/People/Drax|Drax]] and [[Worlds/Astodan/People/Thrax|Thrax]], effectively their kingdom. The earlier campaign reports concerning fighting and the kingdom’s assistance containing undead are not replaced by this new player-level report. No in-character discovery, date of seizure, exact territory, occupation status, formal title, rulers’ current locations or undead force assignment is established. Preserve the existing status and other place metadata pending corroboration. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].
+
+> [!warning]- Session 91 — regional siege (OOC)
+> Wiley describes the region as fighting an expanding demon infestation on one side and undead on the other, with its back to the sea. The kingdom is trapped; no confirmed universal destruction. [[Worlds/Astodan/Places/The Demon Royale|The Demon Royale]] is now a demon portal/focal point. This can coexist with Emily’s earlier report that Drax and Thrax effectively took over the Forge; dates, current control and occupation extent remain uncertain. No new in-character visit or route established. Retain the existing place status.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

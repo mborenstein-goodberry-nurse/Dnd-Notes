@@ -26,7 +26,7 @@ As a cleric, you gain the following class features.
 
 **Saving Throws:** [[Wisdom]], [[Charisma]]
 
-**Skills:** Choose two from [[History]], [[Insight]], [[Medicine]], [[Persuasion]], and [[Religion]]
+**Skills:** Choose two from [[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]], [[Insight]], [[Medicine]], [[Persuasion]], and [[Religion]]
 
 #### Equipment
 
@@ -149,7 +149,13 @@ When you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can 
 Whenever you reach a level in this class that grants the Ability Score Improvement feature, you can replace one cantrip you learned from this class's Spellcasting feature with another cantrip from the [[Cleric Spells|cleric spell list]]. 
 
 ### Destroy Undead
-
+|Cleric Level|Destroys Undead of CR|
+|---|---|
+|5th|1/2 or lower|
+|8th|1 or lower|
+|11th|2 or lower|
+|14th|3 or lower|
+|17th|4 or lower|
 Starting at 5th level, when an undead fails its saving throw against your [[#Channel Divinity: Turn Undead|Turn Undead]] feature, the creature is instantly destroyed if its challenge rating is at or below a certain threshold, as shown in the Cleric table above.
 
 ### Blessed Strikes (Optional)

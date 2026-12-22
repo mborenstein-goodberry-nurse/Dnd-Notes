@@ -8,12 +8,12 @@ status: Unknown
 statusAsOf:
 attitude: Unknown
 locationType: Continent
-parentLocation: Astodan
+parentLocation: null
 map:
 location:
 mapmarker:
 aliases: []
-summary: The Grand Eye is a continent in the world of Astodan.
+summary: "Continent of Astodan whose central Wastes are surrounded by neighboring kingdoms and offshore Astofen; exact political boundaries remain uncertain."
 image:
 tags: []
 ---
@@ -61,11 +61,15 @@ tags: []
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
-**The Grand Eye** is a continent of Astodan. Its internal geography and its relationship to individual kingdoms have not yet been confirmed.
+**The Grand Eye** is a continent of Astodan. The available world map shows [[Worlds/Astodan/Places/The Wastes|the Wastes]] occupying the center, with [[Worlds/Astodan/Places/Sirvanna|Sirvana]] to the north, [[Worlds/Astodan/Places/Foo Fighters|Foo Fighters]] to the northwest, [[Worlds/Astodan/Places/Heralds of Draconia|Heralds of Draconia]] to the northeast, the [[Worlds/Astodan/Places/Griffin Empire|Griffin Empire]] to the southeast, the [[Worlds/Astodan/Places/Gilded Lands|Gilded Lands]] to the south/southeast and the [[Worlds/Astodan/Places/Dwarven Forge|Dwarven Forge]] to the southwest. [[Worlds/Astodan/Places/Astofen|Astofen]] lies offshore to the west/southwest, with islands and a historically reported mainland settlement bordering the Wastes. [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]] is a separate coastal kingdom associated with the Wastes; its exact territorial extent remains unconfirmed.
+
+These are broad geographic relationships supported by the existing [[Worlds/Astodan/Maps/Astrodan|Astodan World Map]], original worldbuilding (pp. 40–42), and the reconstructed journeys. The map is not evidence for exact boundaries, coordinates or present political sovereignty. The [[Worlds/Astodan/Places/Iron Peninsula|Iron Peninsula]] is a separate continent; its relationship to The Grand Eye is not mapped.
 
 
 ## Notable Locations

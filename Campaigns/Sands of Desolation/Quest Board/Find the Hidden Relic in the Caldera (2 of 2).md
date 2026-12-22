@@ -1,27 +1,30 @@
 ---
 type: Quest
-subtype: Lore
+subtype: Investigation
 priority: 2
 questNum: 2
 date: 04-24-2026
 campaign: Sands of Desolation
 world: Astodan
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
+gameDate: Not set
 pixel-banner-flag-color: blue
 fc-category: Quests
 status: Completed
-summary: "The complementary life-associated engine hemisphere was recovered in the Sovereign's chamber after the Session 26 victory; delivery to Queen Isabel remains a separate active quest."
+summary: "Recovered the complementary life-associated hemisphere in the Sovereign’s chamber in Session 26. The halves were joined by S28 and stolen in S57; delivery and recovery remain separate objectives."
 tags: []
 questGiver: '[[Queen Isabel]]'
 assigned: '[[It Begins...]]'
-people: []
+people:
+- '[[The Sovereign]]'
+- '[[Weary]]'
+- '[[Noisy Owlbear]]'
 places: ['[[Luciferian Caldera]]']
 organizations: []
-mysteries: []
+mysteries:
+- "[[The Hemisphere of Gideon]]"
+- "[[The Rejuvenation Engine's Potential]]"
+aliases: []
 ---
 ### [[Find the Hidden Relic in the Caldera (2 of 2)]]
 
@@ -33,22 +36,24 @@ mysteries: []
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `INPUT[inlineSelect(option(Crafting), option(Delivery), option(Diplomacy), option(Errand/Shopping), option(Fetch), option(Infiltration), option(Investigation), option(Lore), option(Neutralization), option(Rescue), option(Restoration), option(Survival), option(Other)):subtype]`
 > >
-> > **Priority:** `INPUT[inlineSelect(option(1, Urgent and Important), option(2, Important), option(3, Urgent/Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
+> > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
-> > **Quest Giver:** `=this.questGiver`
+> > **Quest Giver:** `=choice(none(this.questGiver), "—", this.questGiver)`
 > >
 > > **Assigned:** `=this.assigned`
 > >
 > > **Quest #:** `=this.questNum`
+> >
+> > **Aliases:** `INPUT[inlineList:aliases]`
 
 #### Overview
 
 In [[Campaigns/Sands of Desolation/Session Journal/It Begins...|Session 1]], [[Queen Isabel]] commissioned the party to investigate the [[Luciferian Caldera]] as the **second** possible source of magic or an artifact to oppose the [[The Wastes|Wastes]]. It was described as a dangerous pit in [[Foo Fighters|Foo Fighter territory]] reaching toward a layer of Hell. The assignment initially concerned a **possible** artifact, not a guaranteed discovery. The reconstructed Session 26 battle and Session 27 aftermath establish that the complementary life-associated hemisphere was recovered from the Sovereign's chamber following the victory.
 
-The party had **not entered or investigated the caldera** by the end of [[Campaigns/Sands of Desolation/Session Journal/Falatir's Sacrifice|Session 9]]. Its planned investigation remains separate from the completed Towers retrieval mission and from the guild's duergar-related work.
+At the end of [[Campaigns/Sands of Desolation/Session Journal/Falatir's Sacrifice|Session 9]], the party had not entered the caldera; that was the historical in-progress checkpoint. The Caldera investigation was distinct from the Towers retrieval and guild work, and is now complete. Both halves were joined by Session 28 and the assembled [[Campaigns/Sands of Desolation/Other/Rejuvenation Engine|Rejuvenation Engine]] was stolen in S57. Delivery and recovery remain separate quests.
 
 #### Progression
 
@@ -75,8 +80,10 @@ The party had **not entered or investigated the caldera** by the end of [[Campai
 - **[[Campaigns/Sands of Desolation/Session Journal/Free of the Sword|Free of the Sword]]:** The party became entangled with the obelisk and the exchange involving Hero's Bane; the quest artifact was not retrieved.
 - **[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]]:** The group sought a descent into the Caldera, found a possible staircase and continued toward the stronghold. The second hemisphere had **not yet been recovered by the end of Session 24**. This session remains a historical in-progress entry, not the completion date.
 
-- **[[Campaigns/Sands of Desolation/Session Journal/Sovereign Fight Part 2|Sovereign Fight Part 2]] (Session 26):** The Sovereign is defeated and the complementary engine hemisphere is recovered from one of the yellow spheres. The party later has both pieces in hand, completing this retrieval objective.
+- **[[Campaigns/Sands of Desolation/Session Journal/Sovereign Fight Part 2|Sovereign Fight Part 2]] (Session 26):** The Sovereign is defeated; [[Weary]] and [[Noisy Owlbear]] recover the complementary engine hemisphere from one of the yellow spheres. The party later has both pieces in hand, completing this retrieval objective.
 - **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27):** The party leaves the Caldera carrying the halves separately. The next outstanding goal remains [[Campaigns/Sands of Desolation/Quest Board/Deliver the Hemispheres to Queen Isabel|Deliver the Hemispheres to Queen Isabel]]; it is not part of this completed retrieval.
+- **[[To the Infinidungeon!]] (Session 28):** Both halves are joined by this checkpoint; the exact assembly scene and whether they can be separated remain unknown.
+- **[[The Gay Clicker]] (Session 57):** The assembled orb is stolen. [[Recover or Destroy the Orb]] tracks the new recovery objective; this retrieval remains Completed.
 
 #### Rewards
 

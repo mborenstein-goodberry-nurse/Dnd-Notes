@@ -16,7 +16,7 @@ At 1st level, the Undead lets you choose from an expanded list of spells when yo
 | Undead Expanded Spells |                                                                  |
 | ---------------------- | ---------------------------------------------------------------- |
 | Spell Level            | Spells                                                           |
-| 1st                    | [[Bane]], [[False Life]]                                         |
+| 1st                    | [[The Wanderer's Guide to the Multiverse/Spells/Bane\|Bane]], [[False Life]]                                         |
 | 2nd                    | [[Blindness-Deafness\|Blindness/Deafness]], [[Phantasmal Force]] |
 | 3rd                    | [[Phantom Steed]], [[Speak with Dead]]                           |
 | 4th                    | [[Death Ward]], [[Greater Invisibility]]                         |

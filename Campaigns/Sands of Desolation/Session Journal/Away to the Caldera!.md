@@ -5,10 +5,6 @@ campaign: Sands of Desolation
 world: Astodan
 sessionNum: 22
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: "After recognizing Cinderfang's old lair, Jonks recalls his wife's death. Weary speaks directly with Havoc about the missing soul fragment and the Sovereign. The party breaches a fiendish gate with the recovered hemisphere, finds Cinderfang trapped in a living hill, and ultimately frees the dragon, who declares his opposition to the Sovereign."
 tags: []
@@ -32,14 +28,8 @@ gameDate: Unknown (historical date not verified)
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Diane|Diane]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Amorpha|Amorpha]]
-> > > > - [[Campaigns/Sands of Desolation/The Party/Linus Lightfoot|Linus Lightfoot]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Amorpha|Amorpha]], [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]], [[Campaigns/Sands of Desolation/The Party/Diane|Diane]], [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]
+> > > > - [[Campaigns/Sands of Desolation/The Party/Grayson|Grayson]], [[Campaigns/Sands of Desolation/The Party/Jonks|Jonks]], [[Campaigns/Sands of Desolation/The Party/Linus Lightfoot|Linus Lightfoot]], [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]]
 > > >
 > > > > [!todo|brown no-title no-icon]
 > > > > ### Locations
@@ -57,7 +47,7 @@ gameDate: Unknown (historical date not verified)
 > > > > - **Knowledge:** Havoc displays Weary's soul fragment and proposes terms for release
 > > > > - **Access:** recovered hemisphere destroys the fiendish barrier at the cost of one protective metal sheet
 > > > > - **Knowledge:** Cinderfang's imprisonment and stated opposition to the Sovereign
-> > > > - **Outcome:** Cinderfang freed after questioning; method and any pact unknown
+> > > > - **Outcome:** Cinderfang freed after questioning; bindings cut (later DM clarification); pact terms unknown
 > >
 > > > [!todo|red no-title no-icon]
 > > > ### Conditions
@@ -106,7 +96,7 @@ The party descended enormous volcanic steps into a barren, smoke-choked wastelan
 
 As they traveled, [[Campaigns/Sands of Desolation/The Party/Weary|Weary]] explained the undertaking to companions less familiar with its purpose. The company was pursuing [[Campaigns/Sands of Desolation/Quest Board/Find the Hidden Relic in the Caldera (2 of 2)|the hidden Caldera relic]], the second half of an ancient device: they already carried a **life-draining hemisphere**, and now needed its **life-associated counterpart**. They believed a powerful fiend—the **[[Worlds/Astodan/People/The Sovereign|Sovereign]]**—had long possessed that other half and used it for his own benefit. Discussion turned to how dangerous it might be to confront someone empowered by such an object, and whether theft or clever use of the hemisphere might succeed where a direct battle would not.
 
-[[Campaigns/Sands of Desolation/The Party/Weary|Weary]] also publicly named the recovered sword **Hero's Bane**. Tensions over the weapon lingered. Comments about [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] and [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] suggested that an additional presence might have surfaced in their shared body. No in-character introduction or recognition of this third individual is reliably captured. (The player's retrospective identification is preserved in the collapsed provenance, not presented here as party knowledge.)
+[[Campaigns/Sands of Desolation/The Party/Weary|Weary]] also publicly named the recovered sword **Hero's Bane**. Tensions over the weapon lingered. Comments about [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] and [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] suggested that an additional presence might have surfaced in their shared body. No in-character introduction or recognition of this third individual is reliably captured. (The player's retrospective identification is preserved in the collapsed provenance, not presented here as party knowledge.)
 
 ### The warded gate
 
@@ -137,13 +127,13 @@ Asked what he would do if released, [[Worlds/Astodan/People/Cinderfang|Cinderfan
 - What did Havoc mean when he said **Iferit and Withengar** had escaped while he remained imprisoned?
 - What caused **[[Worlds/Astodan/People/Cinderfang|Cinderfang]]** to become fused into the corrupted hill, and what relationship does he have to the [[Worlds/Astodan/People/The Sovereign|Sovereign]]?
 - Can [[Worlds/Astodan/People/Cinderfang|Cinderfang]]'s stated willingness to attack the [[Worlds/Astodan/People/The Sovereign|Sovereign]] be trusted? What consequences follow from releasing him?
-- Did an unidentified third individual sharing [[Campaigns/Sands of Desolation/The Party/Arthur Morgan|Arthur]] and [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]]'s body become active here, and did anyone in the party recognize or speak with them?
+- Did an unidentified third individual sharing [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] and [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]]'s body become active here, and did anyone in the party recognize or speak with them?
 - What is the true cost of activating or fully reuniting the hemispheres, particularly with only **two protective metal sheets** remaining?
 
 > [!warning]- ✧ OOC Reconstruction Provenance — Source Limits
 > **Primary evidence:** the two March 7, 2025 recordings, `McCarthur Dr 2 3.7.2025` (about 76m43s) and `McCarthur Dr 3 3.7.2025` (about 57m27s), plus Zach's dated handwritten eyewitness notes `IMG_8035.HEIC` and `IMG_8036.HEIC`. The original Session 22 journal contained an empty Log and placeholder cards. Session 21's reviewed journal supplies immediate continuity.
 >
-> **Critical limit:** The first recording ends as the hemisphere is activated against the dark gate, and the second begins with the gate being consumed. The second recording stops during [[Worlds/Astodan/People/Cinderfang|Cinderfang]]'s interrogation. **The release and subsequent rest are attested in Zach's notes**, with the release independently affirmed by the player and recalled in the March 28 opening recap. The player believes the rest was completed but does not firmly recall it. No surviving March 7 audio describes the release method, terms, or precise rest conditions. Wiley recalled an agreement that leveraged Jonks's history and physical cutting of the binds; **specific terms remain unknown**.
+> **Critical limit:** The first recording ends as the hemisphere is activated against the dark gate, and the second begins with the gate being consumed. The second recording stops during [[Worlds/Astodan/People/Cinderfang|Cinderfang]]'s interrogation. **The release and subsequent rest are attested in Zach's notes**, with the release independently affirmed by the player and recalled in the March 28 opening recap. The player believes the rest was completed but does not firmly recall it. No surviving March 7 audio describes the detailed release sequence, terms, or precise rest conditions. Wiley recalled an agreement that leveraged Jonks's history and physical cutting of the binds; **specific terms remain unknown**.
 >
 > The March 7 recording confirms **Havoc's identity as the speaker in Weary's private vision**, his possession of a soul fragment and his offer; it does **not** show an accepted exchange, a restored soul, or Havoc's liberation during this session. The original Session 23 journal notes an exchange and that Weary was free with his soul restored; the March 28 Session 24 opening recap places a **public Havoc manifestation** after [[Worlds/Astodan/People/Cinderfang|Cinderfang]]'s release and in the preceding session. This strongly favors **Session 23** for the recovery, but its exact terms and moment await Session 23 reconstruction. Do not backdate that event into Session 22. Havoc mentioning Iferit and Withengar did **not** give the party the retrospective Five Creators cosmology. [[Worlds/Astodan/People/Cinderfang|Cinderfang]]'s claim regarding Ursula was not independently verified.
 >
@@ -152,3 +142,6 @@ Asked what he would do if released, [[Worlds/Astodan/People/Cinderfang|Cinderfan
 > **Knowledge boundaries:** The exact historical meaning of the carved [[Worlds/Astodan/People/The Sovereign|Sovereign]] titles, Equalizer War, and two Engines remains unclear. The caldera's overlap with an infernal plane is retrospectively known, not automatically knowledge every party member possessed here. No new NPC note, relationship metadata, quest resolution or out-of-character cosmology was propagated from this initial draft.
 
 <!-- Phase 3 / Batch 8 / Session 22 — PLAYER REVIEW RECONCILED (2026-11-19). No vault changes; defer worldbuilding and unresolved soul timing until Session 23. -->
+
+> [!warning]- Stage 2 — restricted supplemental evidence
+> Later DM clarification reviewed in Stage 2: the party physically cut Cinderfang’s bindings and reached an agreement based on Jonks’s prior relationship with the dragon; exact order is not known. No exact bargain terms, promise or loyalty change established. This is retrospective corroboration, not fresh transcript dialogue.

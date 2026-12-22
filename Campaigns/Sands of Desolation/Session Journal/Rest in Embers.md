@@ -1,150 +1,179 @@
 ---
+sessionNum: 67
 type: Session Journal
 date: 03-27-2026
 campaign: Sands of Desolation
 world: Astodan
-sessionNum: 73
-location: null
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
-summary: We go to Ember's Rest, and learn how to weaken the Fox and the plane merging
+summary: The party discovers the devastated Shadar-Kai settlement of Ember's Rest, rescues survivors, and learns from its leader how to disrupt the spires that are converging the planes. Wynn reunites with his injured sister and confronts questions about his exile.
 tags: []
 gameDate: Unknown (historical date not verified)
+party: Shadowfell
 ---
 <div class="session-hero">
   <img class="session-hero-frame" src="z_Assets/System/Medieval-Banner.png" alt="">
-</div> 
+</div>
 
-
-*`=this.summary`*
 ## ✧ Session Notes
-> [!fas-infobox|right no-title] Session Overview
-> 
-> ## Session Overview
-> > [!blank]
-> > |   |   | 
-> > | --- | --- |
-> > | ✦ Session | *Session `=this.sessionNum`* |
-> > | ✦ Date| *03-27-2026* |
-> > | ✦ Game | *`=this.gameDate`* |
-> > ---
-> > ### Party 
-> > - [[Aldren]] 
-> > - [[Arthur Morgan|Damien/Soren]] 
-> > - [[Jonks]] 
-> > - [[Ozzy]]
-> > - [[Thornwick|Thornwick]]
-> > - [[Waffles]] 
-> > - [[Wynn]] 
+> [!fas-infobox|full-width no-title session-dashboard] Session Overview
+> ## ✧ Session Overview ✧
+> | ✦ Session | ✦ Date | ✦ In-game date |
+> |:---|:---|:---|
+> | *Session `=this.sessionNum`* | *`=this.date`* | *`=this.gameDate`* |
 >
-> > [!blank]
-> > - We enter [[Ember's Rest]]
-> > ---
-> > - We encounter [[Wynn]]'s sister [[Tessa]]
-> > - We encounter the leader of [[Ember's Rest]]: [[Chalar-Nali]]
-> > ---
-> > - We gain multiple items in the armory: 
-> > 	- [[Shadow Sword]] 
-> > 	- [[Shadow Spear]] 
-> > 	- [[Shadow Dagger]] 
-> > 	- [[Spiked Chain]]
+> *`=this.summary`*
 >
-> > [!todo|brown no-title no-icon] 
-> > ## Locations
-> > - [[Ember's Rest]] <span class="new-tag">new</span>
-> 
-> > [!todo|green no-title no-icon] 
-> > ## People 
-> > - [[Chalar-Nali]]
-> > - [[Tessa]]
-> 
-> > [!footer] 
-> > ## Previous Session 
-> > [[Waffles Cries After a Rock]]
+> **Party:** Shadowfell (Level 16)
+>
+> > [!note|session-cards no-icon]+ Session details — Party · Locations · People · Gains · Conditions
+> >
+> > > [!grid|col-2]
+> > > > [!todo|cyan no-title no-icon]
+> > > > ### Party
+> > > > - [[Aldren]], [[Jonks]], [[Ozzy]]
+> > > > - [[Thornwick]], [[Waffles]], [[Wynn]]
+> > > > - [[Damien Castellanos|Damien]], [[Soren]] (shared body)
+> > >
+> > > > [!todo|brown no-title no-icon]
+> > > > ### Locations
+> > > > - [[Shadowfell (Astodan)|Shadowfell]]
+> > > > - [[Ember's Rest]] <span class="new-tag">new</span>
+> >
+> > > [!grid|col-2]
+> > > > [!todo|green no-title no-icon]
+> > > > ### People & Encounters
+> > > > - [[Chalar-Nali]] <span class="new-tag">new</span>
+> > > > - [[Tessa]] <span class="new-tag">new</span>
+> > > > - [[Sherlock Bones]] <span class="new-tag">new</span>
+> > >
+> > > > [!todo|purple no-title no-icon]
+> > > > ### Gains
+> > > > - **6 [[Light Bomb|Light Bombs]]**
+> > > > - [[Waffles]]: [[Shadow Sword]], at least **1 [[Shadow Dagger]]**
+> > > > - [[Thornwick]]: [[Spiked Chain]]
+> > > > - Map of the spires
+> > >
+> >
+> > > [!todo|red no-title no-icon]
+> > > ### Conditions
+> > > - [[Thornwick]] cannot speak for **3 long rests**.
+> > > - The party is marked in the Shadowfell; effect unknown.
+> >
+>
+> > [!tip|session-scenes]- Detailed scene overview (expand)
+> > **The ruined settlement**
+> > - The party enters [[Ember's Rest]] and finds persistent black fire, ruined buildings and few survivors.
+> > ---
+> > **Two rescues**
+> > - [[Wynn]] uncovers his injured sister [[Tessa]]. [[Jonks]] relives his past and rescues [[Chalar-Nali]] with the help of skeletons.
+> > ---
+> > **Misunderstandings and reunion**
+> > - [[Thornwick]] loses his speech; [[Waffles]] and [[Aldren]] mistake [[Jonks]]'s summoned companions for enemies. The group reconvenes.
+> > ---
+> > **The leader's account**
+> > - [[Chalar-Nali]] attributes the destruction to [[The Fox]] and [[Nightwalker|Nightwalkers]], and challenges [[Wynn]]'s understanding of his banishment.
+> > ---
+> > **A way to disrupt the convergence**
+> > - The party agrees to [[Destroy the Spires]], receives weapons, six [[Light Bomb|Light Bombs]] and a map, and learns the dangers of the devices.
+> > ---
+> > **Departure**
+> > - [[Wynn]] spends time with his sister before rejoining the party. A distant reflection signals that the group has been marked.
+> >
+>
+> > [!footer]
+> > **Previous Session:** [[Waffles cries after a rock]]
 
-**Summary**: `INPUT[text:summary]`
-## Ember's Rest 
-We are making our way to [[Wynn]]'s people, at [[Ember's Rest]]
-[[Jonks]]  feels a presence against his soul (Review, 10:00)
-People are dead, slaughtered around the streets. Fires burning the buildings
-[[Wynn]] is running towards his family home 
-No divine sense presence at the entrance 
-[[Jonks]]  gets serious PTSD from the fires 
-Feels the need to leave 
-Everyone is stealthing except for us 
-[[Wynn]] is witnessing his family's house (16-18 at least)
-[[Wynn]] finds a single limb, and unearthing it. But it detaches 
-[[Ozzy]] stealths her way into [[Wynn|Wynn's]] home. It isn't on fire like the other houses, likely due to the rune work 
-[[Thornwick|Thornwick]]  is watching from inside his ring, which [[Ozzy]] has 
-[[Ozzy]] deconstructs a family portrait. [[Wynn]] is not a part of the portrait 
-Most of the fire is a darkened necrotic fire, like a pitch black fire. 
-It does not look like a shadow dragon's breath, but something mimicking one. It would have to be a very powerful being to be able to mimic a shadow dragon's breath... 
-[[Wynn]] recovers a very broken [[Tessa]] (his sister) 31:00
-[[Wynn|Wynn's]] parents are dead. 
-[[Jonks]]  thinks he sees his wife in the middle of a large razed building 
-[[Jonks]]  takes **56 [[necrotic]]** damage in the building from the flames 
-[[Jonks]] manages to find a hurt but alive [[Shadar-Kai]] trapped under a large beam, which breaks him from his PTSD episode 
-[[Jonks]] tries to extract a reward, but the elf can see [[Jonks|Jonx's]] Raven Queen mark/allegiance 
-Using some nearby skeletons, [[Jonks]] can finally life the beam. 
-The guy rolls out, revealing his very elegant armor. he thanks [[Jonks]] and the building begins to collapse. Does a very acrobatic move out of the window 
-[[Ozzy]] is sort of wandering, not interested in rejoining the group 
-Most people have died in this extreme attack. [[Arthur Morgan|Damien]] finds a handful of survivors 
-This probably happened a long while back. The only reason most of them are alive is due to their ability to [[Shadar-Kai#^d72d30|Trance]]. The fire is constantly burning 
-[[Thornwick|Thornwick]] stares into the necrotic flame and loses the ability to speak (wild magic) for **3 long rests** 
+## Log
 
-> Emily lost another D100.... ***AGAIN...*** 
+### The ashes of Ember's Rest
 
-[[Wynn]] is able to heal his sister 
-[[Arthur Morgan|Damien's]] illusion catches up with [[Wynn]] 
-[[Waffles]] and [[Aldren]] sense an undead presence and go after it 
-[[Ozzy]] trips [[Wynn]] as he runs out of the building. [[Thornwick|Thornwick]] is crushed by [[Wynn]] and shits himself, [[Wynn]] saves his sister but skids, and [[Ozzy]]  acts innocent. [[Arthur Morgan|Damian]] heals her with a **3rd level [[cure wounds]]** 
-[[Wynn]]'s sister says that they were attacked by the [[Fox]] (1:12:00) 
-[[Jonks]] learns the Shadar-Kai in the Elegant Armor's name is [[Chalar-Nali]]. Char is an ok nickname
-[[Jonks]] begins spreading rumors about [[Wynn]] (1:13:00)
-- Thinks the village is all snooty 
-- Hates the Raven Queen 
+Following the route identified by [[Wynn]] and [[Caspian]], the adventurers crest a hill overlooking [[Ember's Rest]], the [[Shadar-Kai]] encampment. Those who score **16 or higher on their [[Perception]] checks** see that the fires are within the settlement itself. The buildings are ruined and the remains of an earlier attack are still burning. Wynn immediately runs toward the settlement.
 
-[[Waffles]] senses a fiend and an undead approaching, He and the Sand Soldier ambush them 
-Oops it's [[Jonks]] and his undead 
-[[Jonks]] tells me and [[Aldren]] his story 
-[[Nali]] gives me daggers :) 
-[[Thornwick]] cuts a piece of my [[displacer cloak]], and uses it to wipe his ass 
-[[Chalar-Nali]] decides she's done with me (1:44:00)
-[[Chalar-Nali]] reveals that they were attacked by the Fox and Nightwalkers, blamed for the nearby forest fire 
-She recognizes [[Wynn]]. [[Wynn]] recognizes her as the leader of the encampment 
-"Until you realize the banishment came not from punishment but pain, we will not get along" (1:53:00) - [[Chalar-Nali]] 
-Tasked by [[Chalar-Nali]] to [[Destroy the Spires]]:
-There are 3 great beacons working to converge the planes together. If we can disable 2 of them, we stand a fighting chance to prevent the planes merging. We'll use their light bombs (2 per) at the base of the spires to disable them. We could gain their assistance if we did, and it would prevent the planes merging. She can also provide a way into the City of Brass 
-The bombs are about a sack big, and have a large blast radius
-Each Spire is guarded by 1 or 2 [[Nightwalkers]] 
-[[Wynn]] will have to look into himself to negotiate his banishment 
-[[Chalar-Nali]] guides us to the armory to help equip us (2:00:00)
-- 3 shadow swords 
-- 6 light bombs
-- 2 shadow spears 
-- 1 spiked chain 
-- Indeterminate number of Shadow Daggers 
-To ignite it: 
-1. Open the casing 
-2. Pull out the large cylindrical switch, rotate it, and push it back down 
-3. After 1 minute, it will erupt, eradicating anything tainted by the Fox 
-	- Those cursed by the fox will also be eradicated 
-	- Nightwalkers will also be eradicated 
-4. Once the timer starts, they cannot be stopped 
-5. We ***MUST*** set them off on the same turn 
+The gate has been destroyed and bodies lie throughout the streets. [[Waffles]] uses Divine Sense at the entrance, detecting no qualifying creature within its range. He proceeds with [[Aldren]] and the latter's Sand Soldier. Several companions spread out or move stealthily through the ruins. [[Jonks]] feels an unwelcome presence against his soul.
 
-When the creatures take notice of us, they will destroy anything associated with it 
-[[Chalar-Nali]]'s army hasn't been able to do this themselves due to them being under constant attack, and decimated in the most recent attack 
-The Raven Queen is locked away in the Shadowfell somewhere
-The forest was one of the Fox's many hunting grounds, which attracted the nightwalkers on patrol. Not likely to attract one of the assigned spire nightwalkers 
-**[[Shadow Sword]] info**: melee or ranged weapon attack, Dex to hit, reach of 5 ft or throw range 30/60 ft. 7d6+5 necrotic damage 
-[[Chalar-Nali]] shows us the route to the Spires for terrorism 
-As we leave [[Ember's Rest]], we see a reflection in the mountains. We have been marked for the first time in the [[Shadowfell]], presumably by [[the Fox]]
+With an **[[Investigation]] check of 18** assisted by [[Aldren]], [[Waffles]] observes that most of the fire is pitch-black, [[Necrotic|necrotic]] flame. Further examination indicates that it resembles the breath of a shadow dragon but was produced by something capable of imitating that power. The flames persist without visibly consuming all their fuel or spreading beyond their immediate areas.
+
+### Wynn's family
+
+[[Wynn]] reaches his ancestral home and finds it damaged, but not burning like the surrounding buildings. [[Ozzy]] follows him unseen, noticing protective runework that may account for the absence of fire. [[Thornwick]] watches from inside his ring, carried by Ozzy; the interior is described as a circular lounge with seating and books. Ozzy removes a surviving family portrait from its frame. Wynn is absent from the portrait.
+
+Wynn finds an arm protruding from a pile of debris. It detaches when he attempts to pull the buried person free. After several unsuccessful attempts, he hears a faint call for help and finally moves the rubble with a **natural 20**. Beneath it lies [[Tessa]], his sister, alive but grievously injured and missing her left arm. [[Wynn]] cannot simply reattach the severed limb. Her response indicates their parents are gone; their bodies are not recovered during the session, and they are presumed dead. [[Wynn]] casts **4th-level [[Cure Wounds]]**, restoring **23 hit points** without triggering a wild magic surge. The wound closes, but her arm remains missing. He prepares to carry her to safety.
+
+### Jonks and the survivor
+
+At the entrance to the village, the sight of the fires brings back [[Jonks]]'s memories of [[Cinderfang]], including atrocities committed in the dragon's name and his earlier flight from [[Dwarven Forge]] with his wife before falling into Cinderfang's service. A **[[Wisdom]] saving throw of 15** after the paladin's bonus does not prevent the episode. He runs into the settlement searching for his wife and believes he sees her inside a damaged building.
+
+The black flames deal **56 [[Necrotic|necrotic]] damage**, reduced to **28 damage** by his resistance. A cry for help breaks [[Jonks]] out of the episode. He finds a wounded but conscious [[Shadar-Kai]] trapped beneath a beam. The survivor identifies herself as a member of the [[Raven Queen]]'s personal guard, recognizes Jonks's mark, and tells him he has an obligation to help. She is using meditation to endure the pain.
+
+[[Jonks]]'s first attempt to lift the beam fails. He animates three skeletons from nearby bodies using a **5th-level spell slot**, and their combined efforts free the survivor. Her elegant dark armor is revealed as she stands. When the building begins to collapse, she escapes through a window. Jonks retains the skeleton that helped most effectively; it later receives the name [[Sherlock Bones]]. The other two are left behind, their ultimate fate unconfirmed.
+
+Elsewhere, [[Damien Castellanos|Damien]] finds a handful of surviving villagers with a **natural 20**. The party concludes that the attack happened some time ago despite the persistent flames. The survivors' meditative abilities helped them endure the destruction.
+
+### The black fire and the party's reunion
+
+[[Thornwick]] studies the fire and rolls a **natural 1 on a [[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]] check**. A subsequent **d100 roll of 41** causes him to lose his ability to speak. The duration is initially given as **50 hours**, then expressed in the Shadowfell as **3 long rests**. He uses gestures, writing and Thieves' Cant to communicate where possible.
+
+[[Wynn]] carries [[Tessa]] away from the house. [[Ozzy]] secretly trips him; Wynn uses a quickened [[Vortex Warp]] to move Tessa out of his path, but falls onto Thornwick and slides across the rubble. Both [[Wynn]] and [[Thornwick]] take **20 [[Bludgeoning|bludgeoning]] damage**. [[Damien Castellanos|Damien]]'s duplicate accompanies the group, and Tessa receives a **3rd-level [[Cure Wounds]]** according to the original journal. Ozzy approaches Tessa afterward and asks about Wynn's banishment, but does not obtain its explanation.
+
+The rescued guard tells [[Jonks]] the settlement was attacked by [[The Fox]]. She introduces herself as [[Chalar-Nali]], accepting Char as a nickname. Jonks summons [[Jonks Jr]] and offers to introduce her to the others, describing [[Wynn]] in unflattering terms. He asserts that he leads the party, though the others have not established him as its leader.
+
+[[Waffles]] detects an undead presence and later a fiend approaching through the ruins. He and [[Aldren]] prepare an ambush with Aldren's Sand Soldier. When an unfamiliar skeleton appears, Waffles signals it to attack, but the soldier misses [[Sherlock Bones]]. [[Jonks Jr]] retaliates and also misses. Waffles recognizes [[Jonks]] and calls off the misunderstanding. Jonks explains his necromancy and his relationship with Jonks Jr, recounting his history to the companions; the recording does not preserve the full retelling.
+
+[[Jonks]] behaves inappropriately toward [[Chalar-Nali]], who strikes him unconscious. She hands Waffles daggers of unspecified properties before moving toward the other adventurers. [[Waffles]] spends **5 points of Lay on Hands** to awaken Jonks, a situational ruling permitted by the DM. Later, [[Thornwick]] cuts a strip from Waffles's [[Cloak of Displacement]] and keeps it after using it to clean himself. No loss of the cloak's magical function is established.
+
+### Chalar-Nali and the reason for the attack
+
+The party reconvenes around [[Chalar-Nali]]. [[Thornwick]] uses [[Waffles]]'s journal to ask whether she has seen his son, but she has not. Char explains that [[The Fox]] and his [[Nightwalker|Nightwalkers]] destroyed the settlement because its people were blamed for a great fire in one of the Fox's hunting grounds near the [[City of Brass (Shadowfell)|City of Brass]]. The party recognizes the possible connection to the forest fire they started earlier in the Shadowfell.
+
+[[Wynn]] recognizes [[Chalar-Nali]] as the leader of the encampment and the person who oversaw his banishment. She tells him that he must stop understanding his banishment as punishment and instead recognize the pain behind it. She is glad that he and [[Tessa]] are alive, but believes their parents are most likely dead. She does not identify their resting place. She declines to explain the full reason for Wynn's exile, insisting that he must discover it himself.
+
+### The three great beacons
+
+[[Chalar-Nali]] explains that three great beacons within the Wastes are bringing the two planes together around the [[City of Brass (Shadowfell)|City of Brass]]. Disabling **two of the three spires** would give the planes a fighting chance of remaining separate. She asks the adventurers to [[Destroy the Spires]], offering [[Light Bomb|Light Bombs]], salvaged weapons, possible assistance in future wars and information about a way into the city. The group accepts the task. She explains that each spire is defended by **one or two [[Nightwalker|Nightwalkers]]**.
+
+The [[Shadar-Kai]] have been unable to approach the beacons themselves while resisting repeated undead attacks. Their numbers are now severely depleted, with approximately ten survivors remaining according to [[Chalar-Nali|Char]]'s estimate. Their connection to the [[Raven Queen]] also impedes their efforts. Char says that the Queen is imprisoned in the Shadowfell, rather than having been sent to another plane.
+
+The forest fire drew [[Nightwalker|Nightwalkers]] from surrounding patrols because it occurred on one of the Fox's hunting grounds. [[Chalar-Nali|Char]] does not expect the same distraction to reliably draw a spire's assigned guard away. She suggests that [[Thornwick]]'s mark might affect his ability to approach the Fox, depending on whether its curse remains active.
+
+### Equipment and the [[Light Bomb|Light Bombs]]
+
+[[Chalar-Nali]] guides the group to the surviving armory. Its stock includes **3 [[Shadow Sword|Shadow Swords]]**, **2 [[Shadow Spear|Shadow Spears]]**, **1 [[Spiked Chain]]**, **6 [[Light Bomb|Light Bombs]]** and several [[Shadow Dagger|Shadow Daggers]]. These are available supplies, not all confirmed acquisitions. The blades are wreathed in shadow rather than made of shadow. The Elvish runes on the weapons express service to the [[Raven Queen]] until death; no curse is confirmed.
+
+[[Chalar-Nali|Char]] explains the fictional magical devices' operation and the constraints relevant to [[Destroy the Spires]]:
+
+- **Two [[Light Bomb|Light Bombs]] per spire**, placed at its base and activated together; separate activation will not work.
+- The devices have a **1-minute timer** and cannot be stopped after activation. The blast radius is large but not yet quantified.
+- The effect eradicates things tainted by [[The Fox]], including [[Nightwalker|Nightwalkers]] within its reach and people whose Fox-related curses remain active. A person carrying [[Thornwick]]'s cursed mask within the area would likewise be in danger.
+- The spire guardians will attempt to destroy anyone or anything carrying a device they notice.
+
+The party discusses using [[Jonks]]'s undead to carry the devices while other adventurers protect them. The exact strategy remains undecided. The group divides **6 [[Light Bomb|Light Bombs]]** between [[Thornwick]] and [[Damien Castellanos|Damien]], with **3 each** in their [[Bag of Holding|Bags of Holding]]. Thornwick enlarges himself using Giant's Might to accommodate the devices in his smaller bag. The group notes that he may need to enlarge himself again to retrieve them.
+
+The armory discussion establishes the following weapon properties, subject to confirmation against the DM's written versions:
+
+| Weapon | Recorded properties |
+| --- | --- |
+| [[Shadow Sword]] | **5 ft. reach or 30/60 ft. range**; **[[Dexterity]] to hit**; **7d6 + 5 [[Necrotic\|necrotic]] damage**. Ranged attack projects a bolt. |
+| [[Shadow Spear]] | [[Piercing\|Piercing]] damage (base dice unclear), plus **4d12 [[Necrotic\|necrotic]] damage**; returns after a ranged attack, hit or miss. |
+| [[Shadow Dagger]] | **5 ft. reach or 20/60 ft. range**; **[[Dexterity]] and proficiency to hit**; **4d4 + [[Dexterity]] modifier [[Piercing\|piercing]] damage** plus **3d12 [[Necrotic\|necrotic]] damage**; target has disadvantage on saving throws until the end of the wielder's next turn; returns after a ranged attack, hit or miss. |
+| [[Spiked Chain]] | **10 ft. reach**; **[[Dexterity]] and proficiency to hit**; **2d6 + [[Dexterity]] modifier [[Piercing\|piercing]] damage**; **DC 16 [[Dexterity]] saving throw** for one chosen or randomly determined effect: **4d10 [[Necrotic\|necrotic]] damage**, grapple (**escape DC 16**, Medium or smaller restrained until released), or prone. |
+
+The closing equipment discussion confirms a chain, daggers and swords were selected. [[Thornwick]] chooses the chain; a spear selection is changed to a dagger. [[Waffles]] acquires a [[Shadow Sword]] and at least **one [[Shadow Dagger]]**. Other recipients and exact quantities remain uncertain. [[Chalar-Nali|Char]] provides a map of the spires around the city; none is within the city itself.
+
+### Leaving Ember's Rest
+
+The adventurers consider resting in the ruined settlement. [[Waffles]] heals [[Thornwick]] for **20 hit points** using Lay on Hands, and they decide to proceed after recuperating rather than wait for a confirmed long rest. [[Wynn]] spends time with [[Tessa]] before catching up to the departing group; she remains with [[Chalar-Nali|Char]] and the surviving villagers. [[Jonks]] raises three additional skeletons from bodies along the way.
+
+The group heads toward the nearest visible spire, surrounded by lightning. They make [[Survival]] checks to navigate the battlefield and assist [[Aldren]], who struggles without darkvision. The journey toward the city is estimated at **four days**. As they leave the settlement, several adventurers see a distant reflection in the mountain range. The DM tells them that they have been marked within the Shadowfell. Who marked them and the precise effects of the mark are not explicitly established.
+
+> [!note]- Character knowledge and evidence boundary (OOC)
+> The session establishes what [[Chalar-Nali|Char]] reports, not independent proof of every claim about the Fox, the convergence, or [[Wynn]]'s exile. The party recognizes that its earlier forest fire may have contributed to the reprisal; this does not establish that anyone intended the attack. [[Tessa]]'s account and Char's assessment indicate the parents are presumed dead; their remains were not identified. Tessa still lacks her left arm at departure; permanent loss is not established. [[Waffles]]'s player confirms his sword and at least one [[Shadow Dagger]], but the identity of the earlier gifted daggers and the full distribution remain uncertain. [[Caspian]]'s player was probably absent; his prior guidance does not confirm attendance. The light bombs' warning does not establish whether Waffles's specific pact or transformation qualifies as active taint. Post-session table discussion about [[Weary]]'s resurrection and retained soul marks is not a Shadowfell revelation and is reserved for [[Material Plane]] continuity.
 
 ## ✧ Questions & Mysteries
 
-<!-- Add confirmed unanswered questions after reviewing session evidence; keep theories in separate notes. -->
+- [[Wynn's Curse and Exile]] — What pain led to [[Wynn]]'s banishment, and what does he need to recognize about it?
+- [[The Necrotic Spires]] — How do the three beacons bring the planes together, and what powers them?
+- [[The Fox's Rise to Power]] — How does the Fox command the [[Nightwalker|Nightwalkers]], and what does being marked within the Shadowfell mean?
+- [[The Raven Queen's Imprisonment]] — Where is she being held within the Shadowfell?
+- [[Waffles' Affliction]] — Does the [[Light Bomb]] warning apply to [[Waffles]]'s actual condition? His companions do not yet know its precise nature.
+- [[Where Is Thornwick's Son]] — Char has not seen him; the precise location and condition remain unknown.

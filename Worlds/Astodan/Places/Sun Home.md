@@ -4,14 +4,14 @@ date: 11-05-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Unknown
-statusAsOf: null
-attitude: Unknown
+status: Active
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]]'
+attitude: Helpful
 locationType: Sub-Kingdom
 parentLocation: '[[Sirvanna]]'
 map: null
 location: null
-mapmarker: null
+mapmarker: Region/Nature
 aliases:
 - Sunhome
 summary: Apollo-worshipping sub-kingdom of Sirvanna and Diane’s childhood home.
@@ -63,16 +63,19 @@ tags: []
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
-The original pre-session world overview describes the **Sun Home Theocracy** as a sub-kingdom of [[Sirvanna]] devoted to Apollo. It is led by **Aurelia the Divine**, described as an angel of Apollo. Its military and religious institutions favor clerics, paladins, and monks; the source describes an alliance with the Templars of Fate.
+The original pre-session world overview describes the **Sun Home Theocracy** as a sub-kingdom of [[Sirvanna]] devoted to Apollo. It was described in that source as led by [[Worlds/Astodan/People/Aurelia the Divine|Aurelia the Divine]], said to be one of Apollo’s highest angels. No later confirmation of her office or summit attendance is established. Its military and religious institutions favor clerics, paladins, and monks; the source describes an alliance with the Templars of Fate.
 
 *Source: original Google Docs worldbuilding, pp. 40 and 46.*
 
 A sub-kingdom or domain of [[Sirvanna]] where the Sun Religion and devotion to Apollo are especially prominent. [[Diane]] was raised here by her adoptive father [[Gavin Aceso]].
 
+The parent association with [[Worlds/Astodan/Places/Sirvanna|Sirvana]] is geographic and historical, not proof of current political subordination. Ben recalls its support before the summit; its assembled delegation was receptive and signed the treaty. The agreement survived the Helm attack, but the proposed reunification and Syndicalist Republic have not been confirmed as implemented. See [[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] and [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-10 Batch 21 Supplemental Clarifications|Ben’s December 10 clarification]].
 
 ## Notable Locations
 ```dataviewjs
@@ -678,9 +681,13 @@ if (results.length) {
 
 Diane grew up relatively sheltered in Sun Home, preparing to serve as a cleric. A dragon attack devastated parts of her village and severely burned her, leaving lasting trauma. During the year after the first campaign, Diane and [[Weary]] stayed in Sun Home and married. They departed for [[Tangambalanga]] after letters from Weary's family stopped arriving.
 
-These points are drawn from the player's retrospective account (2026-11-05); the attacked village is not yet identified beyond being part of her home area.
+These points are drawn from the player's retrospective account (2026-11-05); the attacked settlement is now identified as Helm by Sessions 44–45.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** Named by player recollection among former constituents of Sirvana and potential reunification objectives.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Touching Kona's Wood|Touching Kona's Wood]] (Session 44):** Party enters Sun Home and reaches Helm; previously perceived observer seems to vanish.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** Hosts the summit at Helm; its delegation is receptive to Isabelle and agrees to support the restoration effort. Gavin describes cooperation with the Templars against the Resurgence.
 
 ## Additional Details
 

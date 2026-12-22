@@ -9,7 +9,7 @@ banner-y: 62
 banner-height: 500
 banner-fade: -25
 ---
-### Main Quest 
+### Main Quest (campaign-wide priority order) 
 ```dataviewjs
 const current = dv.current();
 
@@ -39,6 +39,7 @@ type command
 action QuickAdd: Macro - New Quest
 ```
 ### Active
+*Shared and unassigned active quests; party-specific objectives are listed below.*
 ```dataviewjs
 const current = dv.current();
 
@@ -64,19 +65,19 @@ const quests = dv.pages('"Campaigns"')
     );
 
 const otherQuests = quests.slice(1);
-
-if (otherQuests.length) {
+const groups = ["Shadowfell", "Material Plane"];
+function renderQuests(rows, emptyMessage) {
+    if (!rows.length) { dv.paragraph(emptyMessage); return; }
     dv.table(
-        ["Quest", "Quest #", "Priority", "Summary"],
-        otherQuests.map(q => [
-            q.file.link,
-            q.questNum ?? "-",
-            priorityLabels[q.priority] ?? "Unknown",
-            q.summary ?? "-"
-        ])
+        ["Quest", "Quest #", "Priority", "Party", "Summary"],
+        rows.map(q => [q.file.link, q.questNum ?? "-", priorityLabels[q.priority] ?? "Unknown", q.party ?? "-", q.summary ?? "-"])
     );
-} else {
-    dv.paragraph("*No additional active quests.*");
+}
+renderQuests(otherQuests.filter(q => !groups.includes(q.party)), "*No additional shared or unassigned active quests.*");
+for (const group of groups) {
+    dv.header(3, `${group} Quests`);
+    if (quests[0]?.party === group) dv.paragraph("*The campaign main quest above is also assigned to this party.*");
+    renderQuests(otherQuests.filter(q => q.party === group), "*No additional active quests for this party.*");
 }
 ```
 
@@ -103,11 +104,12 @@ const quests = dv.pages('"Campaigns"')
 
 if (quests.length) {
     dv.table(
-        ["Quest", "Quest #", "Priority", "Summary"],
+        ["Quest", "Quest #", "Priority", "Party", "Summary"],
         quests.map(q => [
             q.file.link,
             q.questNum ?? "-",
             priorityLabels[q.priority] ?? "Unknown",
+            q.party ?? "—",
             q.summary ?? "-"
         ])
     );

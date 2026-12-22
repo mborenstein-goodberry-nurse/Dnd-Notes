@@ -5,7 +5,7 @@ Proficiency with painter's supplies represents your ability to paint and draw. Y
 
 **_Components._** Painter's supplies include an easel, canvas, paints, brushes, charcoal sticks, and a palette.
 
-**_[[Arcana]], [[History]], [[Religion]]._** Your expertise aids you in uncovering lore of any sort that is attached to a work of art, such as the magical properties of a painting or the origins of a strange mural found in a dungeon.
+**_[[Arcana]], [[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]], [[Religion]]._** Your expertise aids you in uncovering lore of any sort that is attached to a work of art, such as the magical properties of a painting or the origins of a strange mural found in a dungeon.
 
 **_[[Investigation]], [[Perception]]._** When you inspect a painting or a similar work of visual art, your knowledge of the practices behind creating it can grant you additional insight.
 

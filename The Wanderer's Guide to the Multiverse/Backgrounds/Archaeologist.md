@@ -5,7 +5,7 @@ type: Background
 
 Source: Tomb of Annihilation
 
-**Skill Proficiencies:** [[History]], [[Survival]]  
+**Skill Proficiencies:** [[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]], [[Survival]]  
 **Tool Proficiencies:** [[Cartographer's Tools]] or [[Navigator's Tools]]  
 **Languages:** [[Languages|One of your choice]]  
 **Equipment:** A wooden case containing a map to a ruin or dungeon, a bullseye lantern, a miner's pick, a set of traveler's clothes, a shovel, a two-person tent, a trinket recovered from a dig site, and a pouch containing 25gp

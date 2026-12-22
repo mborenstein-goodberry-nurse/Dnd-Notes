@@ -9,7 +9,7 @@ A forgery kit is designed to duplicate documents and to make it easier to copy a
 
 **_[[Deception]]._** A well-crafted forgery, such as papers proclaiming you to be a noble or a writ that grants you safe passage, can lend credence to a lie.
 
-**_[[History]]._** A forgery kit combined with your knowledge of history improves your ability to create fake historical documents or to tell if an old document is authentic.
+**_[[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]]._** A forgery kit combined with your knowledge of history improves your ability to create fake historical documents or to tell if an old document is authentic.
 
 **_[[Investigation]]._** When you examine objects, proficiency with a forgery kit is useful for determining how an object was made and whether it is genuine.
 

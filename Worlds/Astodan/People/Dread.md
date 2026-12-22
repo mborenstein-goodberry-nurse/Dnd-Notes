@@ -5,8 +5,8 @@ date: 11-18-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Unknown
-statusAsOf: null
+status: Alive
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
 attitude: Unknown
 location: null
 home: null
@@ -29,8 +29,7 @@ relations:
   type: Associated arch-being
   certainty: Player account (retrospective)
 aliases: []
-summary: Primordial Astodan divinity known from earlier-campaign accounts; no direct Sands party encounter documented
-  through Session 21.
+summary: One of the Five Creators; described by Narci as one of the older greater forces.
 portrait: null
 tags: []
 ---
@@ -68,7 +67,7 @@ tags: []
 
 ## Description
 
-Dread belongs to the five primordial divinities described in Astodan's retrospective world lore. No direct appearance to the Sands of Desolation party has been established through Session 21. Descriptions of Dread's nature and past interactions below reflect player recollections and later setting explanations.
+One of the Five Creators; described by Narci as one of the older greater forces. No direct encounter is established by this account.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -302,14 +301,18 @@ if (mysteries.length) {
 
 The Sands of Desolation journals through Session 21 do not document an audience with Dread. The player recalls meeting Dread in an earlier campaign in the same setting; specifics of that encounter have not been reconstructed.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci names Dread as one of the older greater forces (A12, 01:34:45-01:35:00). No exact age ranking or direct encounter is established.
+
 ## Additional Details
 
 **Knowledge boundary:** The names of Dread's Chosen and arch-being derive from previous-campaign testimony, not from evidence the current party acquired by Session 21.
 
 **Unverified:** Physical appearance, exact personality and location.
 
+**Session 52 knowledge:** Narci describes each of the greater forces as having an associated greater entity and Chosen. The forces cannot ordinarily intervene unless the fabric of existence is severely threatened (A12, 01:32-01:35). The specific earlier-campaign associations and creation chronology below retain their original retrospective provenance.
+
 > [!warning]- ✧ Out-of-Character Knowledge
-> *Retrospective world lore and earlier-campaign testimony. Not established as knowledge of the Sands party through Session 21.*
+> *Retrospective world lore and earlier-campaign testimony. Earlier retrospective evidence; only the specific facts documented in the Session 52 history are now shared in-character knowledge.*
 >
 > **Divine nature:** One of the Five Creators. Fellow-player recollections describe Dread as embodying dread and fear, which may be experienced by people of different moral alignments; this should not be flattened to an intrinsically evil alignment. Dread is male by corrected player testimony. Wiley confirmed the Five embody the concepts of their names (04:01-04:45), without individually detailing Dread.
 >
@@ -320,3 +323,13 @@ The Sands of Desolation journals through Session 21 do not document an audience 
 > **DM-confirmed background:** DM Wiley confirmed during the November 18, 2026 PEAK conversation (05:51-06:45) that the Five made the arch-beings roughly 20-50 years after their own origins; this was an approximate estimate, not an exact date. Each arch-being is the eldest of its type. Chosen arose later from sentient beings. At 34:11-35:44, Wiley explained that the Five created other gods as buffers for mortal devotion, avoiding the additional power and competition that directly receiving worship might create. Nothing before the Five is established by recorded history (03:00-03:40).
 >
 > **Reference:** [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Five Creators - Retrospective Working Notes|The Five Creators - Retrospective Working Notes]].
+
+**Status and scope (Stage 3):** Alive reflects the owner-approved continued-survival standard for an established Creator, not a new direct sighting. No unexplained location or alignment is assigned. Narci’s Session 52 testimony describes the greater forces and their Chosen; it does not establish that all gods, Chosen, vessels or patrons function identically.
+
+> [!warning]- Retrospective continuity — Jodie
+> The earlier-campaign account reports [[Jodie]] became Dread’s Chosen. Aldren sees Jodie at the northern spire in [[Quicky Licky Thornwicky]] (S78); no conversation, present mantle confirmation, or explanation of the appearance is established. Do not expose this connection as shared in-character knowledge.
+
+> [!warning]- Session 91 — Chosen succession (OOC)
+> Emily explains the aspirant must cause sufficient fear and chaos and exceed the incumbent Chosen’s fear; the confrontation often involves defeating or killing the incumbent. The full selection process is not exhaustively specified. This does not revise the earlier retrospective Jodie evidence. Emily’s written input and Wiley’s supplemental conversation are player-level evidence, not general party knowledge.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*

@@ -6,7 +6,7 @@ campaigns:
 - Sands of Desolation
 status: Active
 statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Into Sirvana|Into Sirvana]]'
-attitude: Unknown
+attitude: Indifferent
 locationType: Kingdom
 parentLocation: '[[The Grand Eye]]'
 map: null
@@ -63,16 +63,19 @@ tags: []
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
-A northern kingdom composed of multiple sub-kingdoms or domains, including [[Sun Home]] and [[Resurgence|the Resurgence]]. Its central sub-kingdom is [[Worlds/Astodan/Places/Sirvanna Proper|Sirvanna Proper]]. This note records the broader historical realm; the sub-kingdom note records encounters specifically in Sirvanna Proper. [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]] is historically associated with the realm but is geographically and politically independent. The recovered pre-session world overview describes civil conflict leading to divisions among its domains, wealthy political leadership, and an oligarchic or plutocratic arrangement under **Archduke Franswa** and **Queen Hagatha Aza**. These are original campaign-world notes, not confirmation of later political conditions.
+A northern kingdom composed of multiple sub-kingdoms or domains, including [[Sun Home]] and [[Resurgence|the Resurgence]]. Its central sub-kingdom is [[Worlds/Astodan/Places/Sirvanna Proper|Sirvanna Proper]]. This note represents the broader geographic and historical realm, including constituent territories whose precise boundaries and present political sovereignty are not all established; the sub-kingdom note records encounters specifically in Sirvana Proper. Geographic nesting of successor territories does not imply that Isabelle’s restoration or any central authority has already been implemented. [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]] is historically associated with the realm but is geographically and politically independent. The recovered pre-session world overview describes civil conflict leading to divisions among its domains, wealthy political leadership, and an oligarchic or plutocratic arrangement under [[Worlds/Astodan/People/Archduke Franswa|Archduke Franswa]] and [[Worlds/Astodan/People/Queen Hagatha Aza|Queen Hagatha Aza]]. These are original campaign-world notes, not confirmation of later political conditions or proof of succession between these rulers, Isabelle and Sylas.
 
-The Sun Religion of Apollo is particularly important in Sun Home; [[Meridian]] is listed as a settlement within Sirvanna (its exact sub-kingdom is not specified).
+The Sun Religion of Apollo is particularly important in Sun Home; [[Worlds/Astodan/Places/Helm|Helm]] (called Meridian in the original character background) is a settlement in Sun Home.
 
 *Source: original Google Docs notes, pp. 40 and 46.*
 
+Isabelle’s intended political structure for a reunified realm is a **Syndicalist Republic**. At [[The Helm Summit|the Helm summit]], all assembled vassal-state leaders signed the treaty before the attack (DM-confirmed in Session 45). Ben confirms all signed including Isabelle, that the contract survived, and that support from Sun Home and the Templars preceded the summit. This does not establish signatures from absent kingdoms (including Sirvana Proper’s ruling house), implementation of the intended republic, or successful displacement of Sylas. *Source: [[2026-12-10 Batch 21 Supplemental Clarifications]].*
 
 ## Notable Locations
 ```dataviewjs
@@ -692,6 +695,12 @@ Before Sands of Desolation, the surrounding sub-kingdoms repeatedly intervened a
 - **[[Campaigns/Sands of Desolation/Session Journal/Highlander Rules|Highlander Rules]] (Session 40):** The company attends the royal ball in Sirvana proper.
 
 - **[[Campaigns/Sands of Desolation/Session Journal/We Invent Consent|We Invent Consent]] (Session 42):** The party learns that the former united kingdom fractured into successor entities after Isabel’s death and that Isabelle’s old royal title may enable reunification. See [[Worlds/Astodan/History/Fragmentation of Sirvana|Fragmentation of Sirvana]].
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci recounts her mentor’s explanation of the former kingdom’s breakup following Isabelle’s death during peace negotiations. See [[Worlds/Astodan/History/Fragmentation of Sirvana|Fragmentation of Sirvana]]. No new boundaries or successor-state status inferred.
+
+- **[[Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** [[Isabelle]] retires from adventuring and returns with her autodog to help address regional turmoil; outcome unestablished.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|The Meetings Keep Dragon On]] (Session 45):** Assembled leaders from Resurgence, Arbiters of Reason, the Dominion, Templars of Fate and Sun Home agree to the treaty. The signed agreement survives (Ben’s December 10 clarification; Wiley previously identifies Giles McCreedy as custodian). No immediate implementation of the new government or support from an absent delegation is established.
 
 ## Additional Details
 

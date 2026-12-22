@@ -46,7 +46,7 @@ As a wizard, you gain the following class features.
 **Weapons:** Daggers, darts, slings, quarterstaffs, light crossbows  
 **Tools:** None  
 **Saving Throws:** [[Intelligence]], [[Wisdom]]  
-**Skills:** Choose two from [[Arcana]], [[History]], [[Insight]], [[Investigation]], [[Medicine]], and [[Religion]]
+**Skills:** Choose two from [[Arcana]], [[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]], [[Insight]], [[Investigation]], [[Medicine]], and [[Religion]]
 
 ##### Equipment
 

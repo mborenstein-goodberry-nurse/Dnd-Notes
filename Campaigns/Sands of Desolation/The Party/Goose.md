@@ -1,28 +1,35 @@
 ---
 type: Creature
-subtype: NPC
 date: 05-01-2026
 campaign: Sands of Desolation
 world: Astodan
-status: Alive
 attitude: Friendly
-alignment: Unaligned
-aliases: []
+alignment: null
 tags: []
-summary: Cute Racoon boi
-statusAsOf: null
-location: null
 home: null
-origin: null
 affiliations: []
 relations: []
-portrait: null
+subtype: PC
+summary: Raccoonfolk druid and potion seller once associated with the Material Plane group; player has departed.
+status: Player Departed
+aliases:
+- Goose Wilder
+statusAsOf: '[[What Goes Up, Must Come Down]]'
+player: River
+race: Raccoonfolk
+class: '[[Druid]]'
+subclass: null
+level: null
+startingLevel: null
+location: '[[Isabel''s Castle]]'
+image: null
+party: null
 ---
 # Goose
 
-> [!fas-infobox|right] ✧ NPC Overview
+> [!fas-infobox] ✧ Party Member Overview
 > ```dataviewjs
-> const portrait = dv.current().portrait;
+> const portrait = dv.current().image;
 > if (portrait) {
 >   const path = typeof portrait === "string"
 >     ? portrait.replace(/^\[\[|\]\]$/g, "")
@@ -38,13 +45,19 @@ portrait: null
 >   }
 > }
 > ```
-> *`=this.summary`*
+> **Player:** `VIEW[{player}]`
 >
-> **Status:** `INPUT[inlineSelect(option(Unknown), option(Alive), option(Undead), option(Dead), option(Missing), option(Presumed Dead)):status]`
+> **Race:** `=this.race`
 >
-> **Status As Of:** `=this.statusAsOf`
+> **Class:** `$= (() => { function formatPartyClass(character) { const list = value => value == null ? [] : (Array.isArray(value) || dv.isArray(value)) ? Array.from(value) : [value]; const text = value => value == null ? "" : typeof value.markdown === "function" ? value.markdown() : String(value).trim(); const present = value => { const s = text(value); return s !== "" && s.toLowerCase() !== "null"; }; const knownSubclass = value => present(value) && text(value).toLowerCase() !== "unknown"; const classes = list(character.class); const subclasses = list(character.subclass); const classText = classes.filter(present).map(text).join("; "); const subclassText = subclasses.filter(knownSubclass).map(text).join("; "); if (!classText) return subclassText ? "Subclass: " + subclassText : "-"; if (!subclassText) return classText; if (classes.length === subclasses.length && classes.every(present)) { return classes.map((value, i) => text(value) + (knownSubclass(subclasses[i]) ? " (" + text(subclasses[i]) + ")" : "")).join("; "); } return classText + " (Subclasses: " + subclassText + ")"; } return formatPartyClass(dv.current()); })()`
 >
-> **Attitude**: `INPUT[inlineSelect(option(Unknown), option(Helpful), option(Friendly), option(Indifferent), option(Mixed), option(Unhelpful), option(Hostile)):attitude]`
+> **Level:** `VIEW[{level}]`
+>
+> **Party:** `=this.party`
+>
+> **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
+>
+> **Home:** `=this.home`
 >
 > **Last Known Location:** `=this.location`
 >
@@ -52,6 +65,24 @@ portrait: null
 
 ## Description
 
+
+
+
+Small raccoonfolk individual found in a trash can. Raccoonfolk confirmed by the owner; Druid established by Session 70 journal. Subclass and level unknown.
+
+## Background & History
+
+
+
+
+Says he was hungry and followed the smell of trash.
+
+## Personality & Motivations
+
+
+
+
+Collects trash and offers potions for sale.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -145,9 +176,6 @@ if (incoming.length) {
     );
 }
 ```
-
-
-## Related Quests
 ```dataviewjs
 const current = dv.current();
 
@@ -188,7 +216,7 @@ const results = [];
 for (const quest of quests) {
     const roles = [];
 
-    // Check whether this NPC is the quest giver.
+    // Check whether this Character is the quest giver.
     const giver = resolveFile(
         quest.questGiver,
         quest.file.path
@@ -219,6 +247,8 @@ for (const quest of quests) {
 }
 
 if (results.length) {
+    dv.header(2, "Related Quests");
+
     results.sort((a, b) =>
         String(a.campaign).localeCompare(String(b.campaign)) ||
         a.quest.path.localeCompare(b.quest.path)
@@ -285,8 +315,23 @@ if (mysteries.length) {
 ## Campaign History & Knowledge
 
 
+
+
+- **[[Collin Fucks Me In-Game]] (Session 62):** Introduces himself as Goose Wilder during Weary’s resurrection. The group invites him to travel with them; his definitive acceptance is not recorded.
+
+- **[[What Goes Up, Must Come Down]] (Session 70):** Joins the castle battle, casts [[Charm Monster]] on a Black Guard and throws a potion at transformed Jimminey, whose fire immunity negates the damage. [[Veldrin]] offers a place in the group; explicit acceptance not recorded. Session 71 attendance unknown.
+
 ## Additional Details
 
+### Unique Abilities
 
-> [!warning]- ✧ Out-of-Character Knowledge
-> *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
+**Historical build (OOC):** Raccoonfolk Druid; individual level and subclass unknown. S70 used Charm Monster on a Black Guard and threw a potion at transformed Jimminey whose fire immunity negated the damage. Specific potion, charges, manufacturing method and spell preparation unknown. No additional ancestry traits or class assigned.
+
+### Inventory
+
+Collected trash and offered potions for sale; no dependable stock, prices or retained quantities established.
+
+> [!note]- Historical character metadata (OOC)
+> Earlier alignment field: **Unaligned**. Unverified legacy classification, not a current confirmed alignment.
+
+**Party history and status (OOC):** Formerly associated with the Material Plane expedition. Invitations in S62 and S70 were recorded but enduring membership not established; last confirmed appearance S70 at Isabel's Castle. Mason confirms in the Pass 8 final review that River has left the game: **Player Departed**, not Unknown, Missing, Dead or a confirmed in-world departure. Current party assignment cleared; historical location and session references retained. No fictional departure scene invented. Caspian is a separate character, also Player Departed.

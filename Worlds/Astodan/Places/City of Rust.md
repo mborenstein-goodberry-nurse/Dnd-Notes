@@ -6,10 +6,10 @@ tags: []
 attitude: Hostile
 campaigns:
 - Sands of Desolation
-locationType: Kingdom
+locationType: "City"
 status: Unknown
 statusAsOf:
-parentLocation:
+parentLocation: "[[Worlds/Astodan/Places/The Wastes|The Wastes]]"
 map:
 location:
 mapmarker:
@@ -62,6 +62,8 @@ summary: Ruined successor to the ancient City of Brass, once the center of the S
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
@@ -69,6 +71,7 @@ The **City of Rust** was already known under this name during the preceding Asto
 
 See [[Worlds/Astodan/History/Equalizer War|Equalizer War]]. Do not imply the city was first renamed during Sands of Desolation.
 
+The city is geographically associated with the former Scorpinox heartland, now [[Worlds/Astodan/Places/The Wastes|the Wastes]]. Its ancient political importance does not establish a surviving kingdom or the present condition of the city; status remains Unknown. This is the Material Plane city, distinct from its [[Worlds/Astodan/Places/City of Brass (Shadowfell)|Shadowfell counterpart]].
 
 ## Notable Locations
 ```dataviewjs
@@ -672,6 +675,13 @@ if (results.length) {
 
 ## Campaign History & Knowledge
 
+- **Pre-campaign historical context (undated):** Wiley’s original setting briefing identifies the City of Brass as the wealthy center of the ancient Scorpinox Empire, devastated by the catastrophic end of the [[Worlds/Astodan/History/Equalizer War|Equalizer War]]. The player confirms that the city was already known as the City of Rust in earlier Astodan campaigns; rediscovering the historical name was a lore revelation, not a new renaming. The exact session of that discovery is unknown. This is historical context, not proof that the full party knew it at the start of Sands of Desolation.
+- **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27):** [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] names the City of Brass as a desired destination while discussing what to do with the recovered hemispheres; he believes his son is there. The recorded discussion does not establish which planar version he meant, a confirmed location for his son, or a visit to the city.
+- **Separate Wastes expedition (after the Infinite Mausoleum split; before Session 37):** Thornwick and [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] search the [[Worlds/Astodan/Places/The Wastes|Wastes]] for Thornwick’s son. Retrospective player recollection places floating islands and apparent Nightwalker patrols in the region, possibly near the City of Rust. They recruit [[Worlds/Astodan/People/Gork|Gork]] as a guide and return to the main party in [[Campaigns/Sands of Desolation/Session Journal/Duality of Mason|Duality of Mason]] (Session 37). The exact location of the expedition and any entry into the city itself are unconfirmed. See [[Reconstruction/Sands of Desolation/Batch Records/Batch 12 - Reconstruction Record#Source 11|Wastes expedition record]].
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** [[Worlds/Astodan/People/Narci|Narci]] explains that the ancient kingdom now represented by the Wastes created the [[Campaigns/Sands of Desolation/Other/Rejuvenation Engine|Rejuvenation Engine]] to fuel its utilities; her mentor’s account places its recovery after the Equalizer War. This is the kingdom whose historical center was the City of Brass, but her recorded explanation does not establish that the engine was manufactured in the city.
+- **[[Campaigns/Sands of Desolation/Session Journal/We Go Under Mourn|We Go Under Mourn]] (Session 63):** Narci identifies the twisted [[Worlds/Astodan/Places/City of Brass (Shadowfell)|City of Brass (Shadowfell)]] as the Fox’s refuge and explains that the Shadowfell reflects the Material Plane. The later Shadowfell expedition concerns that counterpart, not a confirmed return to the Material Plane City of Rust.
+
+As of Session 90, the scoped evidence does not confirm a visit inside the Material Plane city during Sands of Desolation or establish its present condition. The city’s status remains Unknown; no new status checkpoint is assigned.
 
 ## Additional Details
 
@@ -679,3 +689,6 @@ if (results.length) {
 > [!warning]- ✧ Out-of-Character Knowledge
 > Keep player-only information separate from what the party knows.
 > Link the original OOC source note here when applicable.
+
+> [!warning]- December 16, 2026 — restricted player clarification (OOC)
+> Emily describes the ancient Scorpinox Empire as wealthy, technologically advanced, rich in resources and generous in sharing its knowledge and technology; other kingdoms feared the power it might one day wield. Tension and skirmishes reportedly culminated in catastrophic destruction. The duration of the war is disputed between the older briefing and Emily’s account; see [[Worlds/Astodan/History/Equalizer War|Equalizer War]]. This supplies historical context for the former City of Brass, not a new archaeological discovery, a confirmed present enemy deployment to the City of Rust, or proof that the modern city contains any particular surviving structure. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].

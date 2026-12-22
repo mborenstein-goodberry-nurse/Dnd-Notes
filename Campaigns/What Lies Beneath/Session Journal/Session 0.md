@@ -5,10 +5,6 @@ campaign: What Lies Beneath
 world: What Lies Beneath
 sessionNum: 0
 fc-calendar: What Lies Beneath
-fc-date:
-  year: 0
-  month: 0
-  day: 0
 fc-category: Sessions
 summary: An introduction to the world, Kiara's past, and the divine mission that brings Kiara and Revelar to Stal'hgite.
 tags:

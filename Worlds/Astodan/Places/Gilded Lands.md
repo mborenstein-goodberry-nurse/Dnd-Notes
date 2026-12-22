@@ -4,18 +4,19 @@ date: 04-23-2026
 world: Astodan
 tags: []
 attitude: Unhelpful
-summary: A slaveholding kingdom marked by stark inequality and hostility toward tieflings
-status: Active
+summary: "Slaveholding kingdom overwhelmed by undead spilling from the Necropolis; devastated settlements observed, survival of government and overall regional condition uncertain."
+status: "Unknown"
 campaigns:
-  - Sands of Desolation
+- Sands of Desolation
 locationType: Kingdom
-statusAsOf: "[[A Second Session has Hit the Towers]]"
-parentLocation: "[[The Grand Eye]]"
-map:
-location:
+statusAsOf: "[[Campaigns/Sands of Desolation/Session Journal/Old Friends, New Allies|Old Friends, New Allies]]"
+parentLocation: '[[The Grand Eye]]'
+map: null
+location: null
 mapmarker: Region/Nature
-aliases: []
-image:
+aliases:
+- "Gleaming Lands"
+image: null
 ---
 # Gilded Lands
 
@@ -61,13 +62,15 @@ image:
 > **Parent Location:** `=this.parentLocation`
 >
 > **Map:** `=this.map`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 ## Description
 
-A kingdom on [[The Grand Eye]] whose settlements display pronounced inequalities in wealth and social standing. During the party's early travels, slavery was openly practiced and human-supremacist prejudice made life especially dangerous for nonhuman travelers, including tieflings. The wealthy [[Grand Exchange]] and [[Duke Ingrail]]'s estate stood in sharp contrast with the condition of the people held in bondage.
+A kingdom on [[The Grand Eye]] marked by stark inequalities, slavery and human-supremacist prejudice. The wealthy [[Grand Exchange]] and [[Duke Ingrail]]'s estate contrast with the conditions of enslaved people. The [[Tower of Icarus]] lies in the borderlands toward the [[Dwarven Forge]]. Following the awakening of the Necropolis, the lands are reportedly overrun by undead; the condition of individual settlements and the government remains uncertain.
 
-Beyond the populated areas, the party traversed countryside and woodland near the frontier with the [[Dwarven Forge]]. The once-hidden celestial complex known during the early sessions as the [[Tower of Icarus|Towers of Icarus]] lay in the borderlands. The available evidence does not establish an exact boundary line through the tower site.
+The original worldbuilding (Google Docs, p. 42) says the kingdom was formerly called **Gleaming Lands**, before losing the [[Gleaming Lands–Griffin Empire War|war against the Griffin Empire]]. This is attributed historical information; the war’s date, circumstances and relationship (if any) to other wars remain unknown. The current condition is Unknown at the regional level: Queen Isabel reports the kingdom overwhelmed by undead (Session 79), and later travel confirms devastation in multiple settlements, but neither the survival of its government nor complete occupation or destruction of the whole kingdom is established.
 
 ## Notable Locations
 ```dataviewjs
@@ -673,9 +676,26 @@ if (results.length) {
 
 - **[[It Begins...|Session 1]]:** The adventurers crossed into the Gilded Lands on their mission from [[Queen Isabel]]. They were attacked by the Brutus Squad and fought a basilisk while approaching the road toward the towers.
 - **[[On Death's Door|Session 2]]:** The company passed through [[Hallowed Bastion]] and visited the [[Grand Exchange]], where they encountered an openly slaveholding, human-supremacist society. [[Duke Ingrail]] invited them to his estate; the encounter ended in an ambush and the party's capture.
-- **[[Happy Hunger Games!|Session 3]]:** While enslaved, the party saw forced labor and preparation for the Blood Games. An influential rose-masked woman conditionally offered Diane and her companions unhindered passage toward the towers **if they survived the tournament**. Her identity and authority beyond what she demonstrated remained uncertain. The captives were taken to the Hallowed Bastion's arena.
-- **[[We Give a Celestial a Piss Kink|Session 4]]:** Released from the Hallowed Bastion after the tournament, the party recovered its belongings and [[Aceso Aid]] caravan. Rather than returning to the kingdom's cities, they crossed its outer countryside toward the Dwarven Forge frontier and found the magically concealed [[Tower of Icarus|Towers of Icarus]] in corrupted woodland near the border.
+- **[[Happy Hunger Games!|Session 3]]:** While enslaved, the party saw forced labor and preparation for the Blood Games. An influential rose-masked woman conditionally offered [[Diane]] and her companions unhindered passage toward the towers **if they survived the tournament**. Her identity and authority beyond what she demonstrated remained uncertain. The captives were taken to the Hallowed Bastion's arena.
+- **[[We Give a Celestial a Piss Kink|Session 4]]:** Released from the Hallowed Bastion after the tournament, the party recovered its belongings and [[Aceso Aid]] caravan. Rather than returning to the kingdom's cities, they crossed its outer countryside toward the [[Dwarven Forge]] frontier and found the magically concealed [[Tower of Icarus|Towers of Icarus]] in corrupted woodland near the border.
 - **[[A Second Session has Hit the Towers|Session 6]]:** After the confrontation at the towers and their consolidation into one [[Tower of Icarus|Tower of Icarus]], the party chose to seek the [[Dwarven Forge]] before continuing toward the [[Luciferian Caldera]]. They traveled beyond the Gilded Lands' border, sheltered in an unnamed cave, and continued into the Dwarven Forge region. This departure does not establish any change in the kingdom's government or social conditions.
+
+- **[[All the Homies love Garth the Guild Guard]] (Session 58):** Reportedly overrun by undead after the Necropolis awakens. No complete destruction or occupation of every settlement inferred.
+
+- **[[Omnomicon Question Session]] (Session 68.5):** [[Omnomicon]] reports the necropolis is being emptied. Cause, destination and whether occupants are leaving voluntarily are unknown.
+
+- **[[What Goes Up, Must Come Down]] (Session 70):** Queen Isabel reports dead spilling forth from the [[Hallowed Bastion|Necropolis]], reinforcing earlier reports of undead incursion. No current settlement survey or government status established.
+
+- **[[Old Friends, New Allies|Old Friends, New Allies]] (Session 79):** Queen Isabel reports the region is overwhelmed by undead from the Necropolis, with imperial and Dwarven Forge assistance. Northern attacks appear more organized than western attacks.
+
+- **[[All's Well That Ends Well]] (Session 80):** Party crosses the fortified western border and observes desert, dead trees and remains.
+
+- **[[Penny in the Air...]] (Session 81):** Phoebe and Leshy pass multiple ruined settlements en route to the sunken Necropolis. A funnel of sand and dust forms above the city.
+
+- **[[The Penny Drops]] (Session 82):** The party survives the aerial emergency and reunites on a dune overlooking the city. Cause of the storm unknown.
+
+- **[[Daniel's Last Session]] (Session 83):** Magical sandstorm surrounds the Necropolis; group reaches the walls.
+- **[[Anyone and Everyone]] (Session 84):** Party recalls historical body-grafting practices: people traveled to the Necropolis arena and took parts from fallen enslaved combatants. No broader present-day survey.
 
 ## Additional Details
 
@@ -683,3 +703,5 @@ if (results.length) {
 > [!warning]- ✧ Out-of-Character Knowledge
 > Keep player-only information separate from what the party knows.
 > Link the original OOC source note here when applicable.
+
+**Historical leadership reference:** The original world overview (p. 42) lists [[Pleasure]] among the five Gilded Lands governing figures collectively known as [[Hydra's Heart]]. This is an attributed historical office, not confirmed current leadership or evidence linking Hydra’s Heart to the Pirate King’s five guilds. Session 16 separately names her as leader of the [[Guild of Legends]].

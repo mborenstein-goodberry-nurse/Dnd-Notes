@@ -28,14 +28,13 @@ tags: []
 > > > [!grid|col-2]
 > > > > [!todo|cyan no-title no-icon]
 > > > > ### Party
-> > > > - [[Diane]] <span class="new-tag">new</span>
-> > > > - [[Weary]] <span class="new-tag">new</span>
+> > > > - [[Diane]] <span class="new-tag">new</span>, [[Weary]] <span class="new-tag">new</span>
 > > >
 > > > > [!todo|brown no-title no-icon]
 > > > > ### Locations
 > > > > - [[Sun Home]] <span class="new-tag">new</span>
 > > > > - [[Sirvanna]] <span class="new-tag">new</span>
-> > > > - [[Meridian]] <span class="new-tag">new</span>
+> > > > - [[Worlds/Astodan/Places/Helm|Meridian]] <span class="new-tag">new</span>
 > > > > - [[Tangambalanga]] <span class="new-tag">new</span>
 > > > > - [[Griffin Empire]] <span class="new-tag">new</span>
 > > > > - [[Resurgence]] <span class="new-tag">new</span>
@@ -61,7 +60,7 @@ tags: []
 
 #### Diane Aceso Quest
 
-[[Diane]] was raised in [[Sun Home]], a sub-kingdom of [[Sirvanna]], by her adoptive father [[Gavin Aceso]]. Her old character notes name [[Meridian]], in Sirvanna, as her hometown (the location of the dragon attack is not established). She grew up with the Sun Religion's devotion to Apollo and pursued a calling as a Life Domain cleric, later taking two levels in Circle of Stars druid. A dragon attacked her village and badly burned her, leaving serious trauma.
+[[Diane]] was raised in [[Sun Home]], a sub-kingdom of [[Sirvanna]], by her adoptive father [[Gavin Aceso]]. Her old character notes name [[Worlds/Astodan/Places/Helm|Meridian]], in Sirvanna, as her hometown (the location of the dragon attack is not established). She grew up with the Sun Religion's devotion to Apollo and pursued a calling as a Life Domain cleric, later taking two levels in Circle of Stars druid. A dragon attacked her village and badly burned her, leaving serious trauma.
 
 #### Weary Quest
 

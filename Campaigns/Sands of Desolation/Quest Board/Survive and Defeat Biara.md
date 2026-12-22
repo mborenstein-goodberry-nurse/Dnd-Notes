@@ -2,27 +2,37 @@
 type: Quest
 subtype: Survival
 priority: 1
-questNum: 0
+questNum: 23
 date: 05-01-2026
 campaign: Sands of Desolation
 world: Astodan
 fc-calendar: Sands of Desolation
-fc-date:
-  year: 2025
-  month: 12
-  day: 8
+gameDate: Not set
 pixel-banner-flag-color: blue
 fc-category: Quests
-status: Undiscovered
+status: Completed
 reconstructionOriginalStatus: Completed
-summary: '[[Biara]] is impersonating [[Queen Isabel]]! Defeat her and live'
+summary: Biara was defeated in Isabel’s Castle and her remaining corrupted paladins burned away in Session 70.
 tags: []
 questGiver: []
-assigned: null
-people: []
-places: []
-organizations: []
-mysteries: []
+assigned: '[[Hit the Ground Running]]'
+people:
+- '[[Biara]]'
+- '[[Queen Isabel]]'
+- '[[Alaric]]'
+- '[[Jimminey]]'
+- '[[Veldrin]]'
+places:
+- '[[Isabel''s Castle]]'
+- '[[Griffin Home]]'
+organizations:
+- '[[Vindicators]]'
+- '[[Red Church]]'
+mysteries:
+- '[[Queen Isabel''s Transformation]]'
+- '[[Jimminey''s Infernal Contract]]'
+party: Material Plane
+aliases: []
 ---
 ### [[Survive and Defeat Biara]]
 
@@ -34,39 +44,41 @@ mysteries: []
 > > [!blank]
 > > **Completed:** `INPUT[toggle(offValue(Active), onValue(Completed)):status]`
 > >
-> > **Mission Type:** `INPUT[inlineSelect(option(Lore), option(Errand/Shopping), option(Fetch), option(Delivery), option(Infiltration), option(Investigation), option(Survival), option(Other)):subtype]`
+> > **Mission Type:** `INPUT[inlineSelect(option(Crafting), option(Delivery), option(Diplomacy), option(Errand/Shopping), option(Fetch), option(Infiltration), option(Investigation), option(Lore), option(Neutralization), option(Rescue), option(Restoration), option(Survival), option(Other)):subtype]`
 > >
-> > **Priority:** `INPUT[inlineSelect(option(1, Urgent and Important), option(2, Important), option(3, Urgent/Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
+> > **Priority:** `INPUT[inlineSelect(option(1, Time-Critical), option(2, Important), option(3, Scheduled), option(4, Side Quest), option(5, Neutral)):priority]`
 >
 > > [!blank|brown]
-> > **Quest Giver:** `=this.questGiver`
+> > **Quest Giver:** `=choice(none(this.questGiver), "—", this.questGiver)`
 > >
 > > **Assigned:** `=this.assigned`
 > >
+> > **Party:** `=this.party`
+> >
 > > **Quest #:** `=this.questNum`
+> >
+> > **Aliases:** `INPUT[inlineList:aliases]`
 
 #### Overview
 
-
-
-Placeholder
+The party exposed [[Biara]], a greater succubus impersonating [[Queen Isabel]], and survived the ensuing confrontation at [[Isabel's Castle]]. Veldrin defeated Biara; permanent destruction across all planes is not established.
 
 #### Progression
 
-
-
-- [x] Survive 
-- [x] Kill [[Biara]]
+- [x] Expose the impostor
+- [x] Survive the confrontation
+- [x] Defeat Biara
 
 #### Developments
 
+- **[[Hit the Ground Running]] (Session 68):** Biara’s disguise collapses after Jimminey casts Heat Metal. The party faces Biara and her transformed guards. No outcome or casualties established.
+
+- **[[Corrupted Castle Calamity]] (Session 69):** The battle continues; no resolution yet.
+- **[[What Goes Up, Must Come Down]] (Session 70):** Veldrin defeats Biara, her charm ends, the remaining corrupted paladins burn away, and initiative ends. Jimminey is banished following his infernal transformation. Quest Completed.
 
 #### Rewards
 
-
-
-[[Biara]] is dead
-Necessary step before we [[Return Queen Isabel]] to the throne
+The immediate threat is defeated, permitting [[Return Queen Isabel]] and progress toward [[Unite the Griffin Empire]]. No separate external reward established. Veldrin recovers the [[Campaigns/Sands of Desolation/Other/Broken-Heart Locket|Broken-Heart Locket]] from Biara's remains and gives it to Diane for later identification; this is a recorded recovered possession, not a promised quest reward.
 
 #### Related Entities
 ```dataviewjs
@@ -153,3 +165,5 @@ for (const [heading, values] of categories) {
 
 
 #### Additional Details
+
+Part of [[Worlds/Astodan/History/Restoration of Queen Isabel|Restoration of Queen Isabel]]. The genuine queen's rescue and imperial pledge are separate achievements. Biara's immediate defeat is established; permanent destruction across all planes is not.

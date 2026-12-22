@@ -3,14 +3,14 @@ type: Organization
 date: 04-15-2026
 world: Astodan
 status: Unknown
-summary: '[[Thornwick]]''s kingdom before he was banished from the Feywild'
-attitude: Friendly
+summary: Thornwick’s former Feywild kingdom, reportedly destroyed by a hag; present government and surviving population unknown.
+attitude: Unknown
 alignment: Unaligned
 tags: []
 campaigns:
 - Sands of Desolation
 organizationType: Government
-statusAsOf: null
+statusAsOf: '[[Cave Divers be Like]]'
 parentOrganization: null
 relations: []
 headquarters: null
@@ -50,7 +50,7 @@ legacyTags:
 > **Status**
 > `INPUT[inlineSelect(option(Unknown), option(Active), option(Disbanded), option(Destroyed), option(Inactive)):status]`
 >
-> **Status As Of:** `VIEW[{statusAsOf}]`
+> **Status As Of:** `=this.statusAsOf`
 >
 > **Attitude**
 > `INPUT[inlineSelect(option(Unknown), option(Friendly), option(Neutral), option(Hostile), option(Complicated)):attitude]`
@@ -84,18 +84,22 @@ legacyTags:
 >     dv.paragraph("");
 > }
 > ```
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 
 
 ## Description
 
+The existing record identifies this as the former kingdom of [[Thornwick]] in the Feywild. Thornwick describes himself as an exiled fairy king. He attributes the destruction of his kingdom, his banishment to the Material Plane and the skull fused to his face to [[Baba Eris Whitewood]]. The extent of the destruction, fate of its people, formal institutions and current ruler remain unknown.
 
 ## Purpose & Activities
 
+Historically a fairy kingdom associated with Thornwick’s kingship. Its government’s structure, membership, purposes and wider alliances are not established.
 
 ## Members & Leadership
 
-[[Thornwick]]
+[[Thornwick]] — former king; present office unestablished.
 
 ```dataviewjs
 const current = dv.current();
@@ -299,11 +303,52 @@ if (quests.length) {
 ```
 
 
+```dataviewjs
+const current = dv.current();
+
+function matchesOrganization(value, sourcePath) {
+    if (!value) return false;
+    const raw = value.path ?? String(value)
+        .trim().replace(/^!?\[\[/, "").replace(/\]\]$/, "").split("|")[0];
+    const resolved = app.metadataCache.getFirstLinkpathDest(raw, sourcePath);
+    return resolved?.path === current.file.path;
+}
+
+const mysteries = dv.pages('"Campaigns"')
+    .where(m =>
+        String(m.type ?? "").toLowerCase() === "mystery" &&
+        m.world === current.world &&
+        Array.from(m.organizations ?? [])
+            .some(org => matchesOrganization(org, m.file.path))
+    )
+    .sort(m => m.file.name, "asc");
+
+if (mysteries.length) {
+    dv.header(2, "Related Mysteries");
+    dv.table(
+        ["Mystery", "Campaign", "Status"],
+        mysteries.map(m => [
+            m.file.link,
+            m.campaign ?? "-",
+            m.status ?? "Unknown"
+        ])
+    );
+}
+```
+
 ## Campaign History & Knowledge
 
+- **[[Cave Divers be Like]] (Session 7):** Thornwick tells Diane that a hag destroyed his kingdom, banished him to the Material Plane and fused a skull to his face. This is his account.
+
+- **[[Amorphous Dreams]] (Session 11):** Recovery of his family signet ring restores memories of his kingdom and son.
+
+- **[[We Meet the Fox]] (Session 12):** A dark visitor taunts Thornwick about his kingdom and his son. No new information establishes the kingdom’s present government or population.
 
 ## Additional Details
 
 
 > [!warning]- ✧ Out-of-Character Knowledge
 >
+
+The existing title is retained from the earlier Organization record; the journals establish Thornwick’s reported kingdom but do not independently establish its official name or current condition. No new capital, headquarters, or membership is inferred.
+

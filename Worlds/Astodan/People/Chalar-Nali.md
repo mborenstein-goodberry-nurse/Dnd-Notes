@@ -3,20 +3,30 @@ type: Creature
 date: 04-09-2026
 world: Astodan
 status: Alive
-summary: Leader of [[Ember's Rest]], who banished [[Wynn]]
-attitude: Indifferent
-alignment: Lawful Good
-aliases: []
+summary: Shadar-Kai leader of Ember’s Rest and member of the Raven Queen’s personal guard.
+attitude: Helpful
+alignment: Unknown
+aliases:
+- Char
 tags: []
 campaigns:
 - Sands of Desolation
 subtype: NPC
-statusAsOf: null
-location: null
-home: null
+statusAsOf: '[[Rest in Embers]]'
+location: '[[Ember''s Rest]]'
+home: '[[Ember''s Rest]]'
 origin: null
 affiliations: []
-relations: []
+relations:
+- person: '[[Worlds/Astodan/People/Raven Queen|Raven Queen]]'
+  type: Sovereign served as personal guard
+  certainty: Confirmed
+- person: '[[Campaigns/Sands of Desolation/The Party/Wynn|Wynn]]'
+  type: Former resident whose banishment she oversaw
+  certainty: Confirmed
+- person: '[[Worlds/Astodan/People/The Fox|The Fox]]'
+  type: Adversary whom Char blames for the destruction of Ember’s Rest
+  certainty: Char’s testimony S67
 portrait: null
 ---
 # Chalar-Nali
@@ -53,6 +63,7 @@ portrait: null
 
 ## Description
 
+Chalar-Nali, called **Char**, leads the [[Shadar-Kai]] encampment of [[Ember's Rest]] and serves in the [[Raven Queen]]’s personal guard. She wears elegant dark armor and uses meditation to endure severe pain. Rescued from the ruins by [[Jonks]] and his skeletons, she recognizes his mark and asks for assistance. She is glad that Wynn and Tessa survived and believes their parents are most likely dead, without confirming their remains. She oversaw [[Wynn]]’s exile, which she describes as arising from pain rather than punishment, but leaves its explanation for Wynn to discover. She reports that the Fox and [[Nightwalker|Nightwalkers]] attacked her people in reprisal for a hunting-ground fire. With approximately ten survivors, she offers salvaged weapons, [[Light Bomb]], a map of the spires and possible future assistance in return for disrupting the beacons. Her account is testimony, not independent proof of every cause.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -285,9 +296,13 @@ if (mysteries.length) {
 
 ## Campaign History & Knowledge
 
+- **[[Rest in Embers]] (Session 67):** Rescued from a collapsed building; briefs the adventurers on the attack, the three spires, and the [[Raven Queen]]’s imprisonment. Remains with [[Tessa]] and the survivors.
 
 ## Additional Details
 
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
+
+> [!note]- Legacy alignment (OOC)
+> Prior recorded alignment: **Lawful Good**. Independent confirmation was not located in the in-scope evidence review; current alignment metadata is Unknown. The prior value is retained here for provenance, not established canon.

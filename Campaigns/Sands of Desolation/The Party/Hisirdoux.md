@@ -4,27 +4,46 @@ subtype: PC
 date: 04-14-2026
 campaign: Sands of Desolation
 world: Astodan
-summary: Magic Obsessed [[Ozzy]], probably
-status: Alive
+summary: Cloud Goliath Evocation Wizard; returned at the Necropolis and granted the Lucky feat.
+status: Active
 aliases: []
 tags: []
 attitude: Indifferent
-alignment: Chaotic Neutral
-statusAsOf: null
-player: null
-race: null
-class: null
-subclass:
-level: null
+alignment: null
+statusAsOf: '[[Lich, Please]]'
+player: Vanessa
+race: Cloud Goliath
+class: '[[Wizard]]'
+subclass: '[[School of Evocation]]'
+level: 17
 home: null
-location: null
+location: '[[Hallowed Bastion]]'
 affiliations: []
 relations: []
 image: null
+party: Material Plane
+startingLevel: 16
 ---
 # Hisirdoux
 
 > [!fas-infobox] ✧ Party Member Overview
+> ```dataviewjs
+> const portrait = dv.current().image;
+> if (portrait) {
+>   const path = typeof portrait === "string"
+>     ? portrait.replace(/^\[\[|\]\]$/g, "")
+>     : portrait.path;
+>   const file = app.metadataCache.getFirstLinkpathDest(path, dv.current().file.path);
+>   if (file) {
+>     const img = dv.el("img", "", {
+>       attr: { src: app.vault.getResourcePath(file), alt: dv.current().file.name }
+>     });
+>     img.style.width = "100%";
+>     img.style.maxHeight = "260px";
+>     img.style.objectFit = "contain";
+>   }
+> }
+> ```
 > **Player:** `VIEW[{player}]`
 >
 > **Race:** `=this.race`
@@ -33,20 +52,37 @@ image: null
 >
 > **Level:** `VIEW[{level}]`
 >
-> **Status:** `VIEW[{status}]`
+> **Party:** `=this.party`
+>
+> **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
 >
 > **Home:** `=this.home`
 >
 > **Last Known Location:** `=this.location`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## Description
 
 
+
+Cloud Goliath Evocation Wizard, seven feet eight inches tall. Later evidence establishes she/her; earlier pronoun variation is historical transcription, not a new identity.
+
+Cloud Goliath ancestry confirmed in Session 88; **Lucky** granted in Session 86. No additional ancestry traits or spell choices inferred.
+
 ## Background & History
 
 
+
+Her family was murdered; she learned to value magic through her father. The killer and circumstances are not established.
+
 ## Personality & Motivations
 
+
+
+Pursues magic.
+
+Investigates arcane objects and experiments with the magically unusual food.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -279,9 +315,45 @@ if (mysteries.length) {
 ## Campaign History & Knowledge
 
 
+
+- **[[The Gay Clicker]] (Session 57):** Assigned to the Material Plane party at the formal split; all characters advance to **level 16**.
+
+- **[[What the hell happened at Tangambalanga]] (Session 60):** Identifies herself as an Evocation Wizard. Finds the [[Ring of Screech]], a 3rd-level [[Spell Scroll]] of [[Fireball]], and a [[Trembling Tome]]; retains all three.
+
+- **[[Battle for Weary's Keep]] (Session 61):** Retrieves the [[Green-Glowing Longsword]] and [[Cursed Skull]]. Suffers temporary ability-score reductions. The skull is cursed; its associated entity is in the manor, but damaging the skull will not harm it.
+
+- **[[Hit the Ground Running]] (Session 68):** Attempts to prevent a Vindicator from searching the cart; fails the red-moon Wisdom save and experiences hallucinations and disadvantage on ability checks. Recovery not established by session end.
+
+- **[[What Goes Up, Must Come Down]] (Session 70):** Enters the throne room during the fall as the battle with Biara continues.
+
+- **[[Telephone with Emily (Missed Session)]] (Session 71):** Heads to the wizard’s tower during the queen’s feast; outcome of the visit not recorded.
+
+- **[[Mother's Wrath]]** — Returns in S86, receives the [[Lucky]] feat, studies the shrine and identifies Anyone as a greater undead. S87 attendance unconfirmed. In S88 eats a croissant granting one free Slow with random targets, fights the beasts, and destroys the flaming skull with Shatter. Advances to **level 17** with the Material Plane party.
+
+- **[[Experimental Gloryholes]] (Session 90):** Learns the Undercommon security incantation with Grayson’s assistance and crosses the disinfection chamber. Instruction applied to the passage only, not permanent Undercommon proficiency.
+
+- **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** Reads the advanced Undercommon door runes without Grayson’s assistance and bypasses locks with **[[Arcana]] 31 and 25**. Casts Shatter at ninth level in the throne-room fight. Exact breadth of permanent Undercommon proficiency beyond the demonstrated reading remains unverified.
+
+### Discovery and return
+- S60 Ring of Screech amplifies voice; not proof of additional effects. Speaks with the dead orc during the Keep investigation. S61 green-glowing longsword and cursed skull associated with an entity in the manor; its identity and final custody unclear. Ability score reductions observed, precise source/duration/restoration unconfirmed. This skull is not Grayson’s removable skull.
+- S68 guard encounter and temporary red-moon hallucination; S70 returns to the throne-room encounter and S71 goes to wizard’s tower. No definite absence or individual action for every intervening session.
+- S86 return, Lucky feat and shrine scales; S88 destroys flaming skull with Shatter. Pastry benefit grants one free Slow with random targets, no permanent spell change. S90 Undercommon inscription learned for the chamber, not permanent language proficiency.
+
 ## Additional Details
 
 
 ### Unique Abilities
 
+**Build (OOC):** Level 17 Cloud Goliath Evocation Wizard (S88); level 16 at S57. [[Lucky]] feat granted on return in S86. Cloud Goliath is the established ancestry, not a Giant class.
+- S88 pastry: one free Slow with random targets; no permanent addition to spell repertoire established.
+- S90 Undercommon incantation learned for the specific passage. S91 demonstrates independent reading and rewriting of advanced Undercommon runes; exact breadth of language proficiency remains unverified.
+- Prior ability score reductions remain historical; exact values, duration and recovery unverified.
+
 ### Inventory
+
+- [[Campaigns/Sands of Desolation/Other/Ring of Screech|Ring of Screech]]; **3rd-level [[Spell Scroll]] of [[Fireball]]**; [[Campaigns/Sands of Desolation/Other/Trembling Tome|Trembling Tome]] (Session 60).
+
+- [[Campaigns/Sands of Desolation/Other/Green-Glowing Longsword|Green-Glowing Longsword]] (Session 61); [[Campaigns/Sands of Desolation/Other/Cursed Skull|Cursed Skull]] retrieved, final custody unconfirmed in Session 62.
+
+> [!note]- Historical character metadata (OOC)
+> Earlier alignment field: **Chaotic Neutral**. Unverified legacy classification, not a current confirmed alignment.

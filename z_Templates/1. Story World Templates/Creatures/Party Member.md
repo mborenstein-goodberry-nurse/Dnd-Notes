@@ -1,10 +1,15 @@
 ---
+<%*
+const usePartyField = tp.user.getThisCampaign(tp) === "Sands of Desolation";
+const partyYaml = usePartyField ? "party: null\n" : "";
+const partyOverview = usePartyField ? "> **Party:** `=this.party`\n>\n" : "";
+-%>
 type: Creature
 subtype: PC
 date: <% tp.date.now("MM-DD-YYYY") %>
 campaign: "{{VALUE:campaign}}"
 world: "{{VALUE:world}}"
-player: "{{VALUE:player}}"
+player: {{VALUE:playerYaml}}
 race:
 class:
 subclass:
@@ -15,7 +20,7 @@ home:
 location:
 affiliations: []
 relations: []
-aliases: []
+<% partyYaml %>aliases: []
 summary:
 image:
 tags: []
@@ -23,6 +28,23 @@ tags: []
 # <% tp.file.title %>
 
 > [!fas-infobox] ✧ Party Member Overview
+> ```dataviewjs
+> const portrait = dv.current().image;
+> if (portrait) {
+>   const path = typeof portrait === "string"
+>     ? portrait.replace(/^\[\[|\]\]$/g, "")
+>     : portrait.path;
+>   const file = app.metadataCache.getFirstLinkpathDest(path, dv.current().file.path);
+>   if (file) {
+>     const img = dv.el("img", "", {
+>       attr: { src: app.vault.getResourcePath(file), alt: dv.current().file.name }
+>     });
+>     img.style.width = "100%";
+>     img.style.maxHeight = "260px";
+>     img.style.objectFit = "contain";
+>   }
+> }
+> ```
 > **Player:** `VIEW[{player}]`
 >
 > **Race:** `=this.race`
@@ -33,9 +55,11 @@ tags: []
 >
 > **Status:** `INPUT[inlineSelect(option(Active), option(Away), option(Departed), option(Retired), option(Missing), option(Presumed Dead), option(Dead), option(Player Departed), option(Unknown)):status]`
 >
-> **Home:** `=this.home`
+<% partyOverview %>> **Home:** `=this.home`
 >
 > **Last Known Location:** `=this.location`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## Description
 

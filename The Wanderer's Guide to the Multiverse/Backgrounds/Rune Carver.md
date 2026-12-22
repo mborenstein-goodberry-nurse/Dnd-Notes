@@ -7,7 +7,7 @@ type: Background
 
 Source: Bigby Presents - Glory of the Giants
 
-**Skill Proficiencies:** [[History]], [[Perception]]  
+**Skill Proficiencies:** [[The Wanderer's Guide to the Multiverse/Gameplay/Skills/History|History]], [[Perception]]  
 **Tool Proficiencies:** One set of [[Artisan's Tools]]  
 **Languages:** [[Giant]]
 **Equipment:** A set of [[Artisan's Tools]] (one of your choice), a small knife, a whetstone, a set of common clothes, and a pouch containing 10 gp.

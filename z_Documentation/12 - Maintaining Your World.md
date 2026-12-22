@@ -78,9 +78,27 @@ Most world records are designed to give a useful overview of their current state
 
 For example, suppose a guild was active in Session 4 and disbanded in Session 6. Set its current status to `Disbanded` when that is established, and preserve the Session 4 activity in the history. Do not rewrite Session 4 to describe a disbanded guild. If Session 6 only established that its headquarters was deserted, disbandment may still be uncertain.
 
+### Review the whole affected worldbuilding note
+
+This is a general standard for all worldbuilding records, not just NPCs. Whenever significant new information is established, review all applicable sections and properties of the affected note, including its summary, description, current state, history, relationships, affiliations, mechanics and links. Check the connected records where a change has reciprocal or downstream implications. Review broadly within each affected note, but edit only what the evidence warrants; do not rewrite unrelated content or apply knowledge beyond the approved checkpoint. In a live vault, preserve established later developments when correcting earlier history.
+
+| Record | Additional checks where applicable |
+|---|---|
+| People and Party Members | Identity, personality, abilities, status, location and relationships |
+| Places | Geography, current condition, inhabitants, governance and relevant connections |
+| Organizations | Purpose, leadership, membership, activity and status |
+| Items, treasures and other things | Properties, charges, custody, condition and usage |
+| Deities, patrons and other lore records | Domains, affiliations, followers, known powers and knowledge boundaries |
+| Quests and Mysteries | Summary, objectives or primary questions, progression, evidence, priority and resolution |
+| Any other worldbuilding record | All applicable sections and metadata |
+
+Use separate journal-linked history bullets for meaningful developments in different sessions, including item acquisition, transfers and expenditure. Keep earlier and newer artwork when both provide meaningful context; identify reference artwork and its provenance without inferring unestablished mechanics, identities or events from an image. Do not discard or replace an older representation merely because a new one is available.
+
 ### People: a focused update
 
 Check identity, status, location, affiliations and the relevant history. Distinguish a temporary absence from a departure, and a confirmed death from a presumed death or disappearance. The exact NPC and Party Member status selectors are different; use the values offered by the appropriate note (see Chapter 5).
+
+Where a player’s departure is established, use the Party Member status `Player Departed` rather than leaving the character Active. Keep historical participation and established character fate distinct from player availability. Do not invent a departure date or session; leave the status-date property unset if unsupported and explain the limitation in prose.
 
 `location` represents the last known location in the character overview. It does not mean that the character can never move elsewhere, and `home` is a separate property. Do not update a character's location to the party's destination simply because the party traveled there. If the person was not present, their last known location may remain unchanged.
 
@@ -98,11 +116,15 @@ As explained in [[z_Documentation/08 - Maps, Images, and Assets|Chapter 8]], map
 
 Review `status`, `attitude`, `headquarters`, `leader`, `parentOrganization` and any directly relevant relations. A leader's death does not establish the successor; the loss of one member does not establish that an organization disbanded. A Person's affiliation records membership and role; the Organization's leader property records leadership. Update both where both facts are established, rather than assuming one automatically writes the other.
 
+**Organization status presumption.** Treat an established organization as `Active` unless meaningful evidence calls its continued existence or operations into question. Mere lack of recent encounters, uncertain leadership, lost political authority, or the death of an individual member or leader does not establish organizational dissolution. Use `Unknown` if existence is inadequately supported or substantial contrary evidence creates genuine uncertainty; explain why in prose. Use `Inactive` only for confirmed cessation of operations without established dissolution, `Disbanded` for confirmed dissolution, and `Destroyed` for confirmed elimination as a functioning organization.
+
+Keep `statusAsOf` tied to the latest relevant actual observation or attributed report, not the file-edit date. An Active status may be a reasonable continued-existence presumption with a historical checkpoint; it does not assert recently verified operations, leadership, membership, headquarters, attitude, or political authority. Preserve the distinction between observation and presumption in the history and description.
+
 ### Quests and Mysteries: close only what the evidence supports
 
 Maintain the objective in the Quest and the question in the Mystery. Add useful progression or discovery entries with journal links. Use the actual quest status selector and preserve the objective's original meaning. A change in priority can legitimately alter the Main Quest without changing any other Quest's status.
 
-For Mysteries, maintain `firstSeen` as the original established discovery and advance `lastSeen` when new relevant information is established. Use `Partially Answered` when some important part of the question remains open, and `Resolved` when its defined question has been answered. A new question can be recorded separately; it does not automatically reopen the old one. Keep earlier discoveries, including incomplete explanations, in chronological order.
+For Mysteries, maintain `firstSeen` as the original established discovery and advance `lastSeen` when new relevant information is established. Use `Partially Answered` when some important part of the question remains open, and `Resolved` when its defined question has been answered. Resolve when the investigative purpose is fulfilled. Related important follow-up questions may remain in the same investigation; a sufficiently distinct question can be recorded separately without automatically reopening the old one. Create or update a linked Quest for an actual actionable objective beyond gaining the knowledge. For a paused but still intended objective, keep the Quest Active, adjust its priority if appropriate and record the pause in Developments. See [[z_Documentation/06 - Quests and Mysteries|Chapter 6]]. Keep earlier discoveries, including incomplete explanations, in chronological order.
 
 ↑ [[#Chapter 12 — Maintaining Your World|Back to top]]
 

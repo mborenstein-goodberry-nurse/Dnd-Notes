@@ -102,12 +102,12 @@ The following are selected changes from the v2 documentation effort. They are a 
 | Dec 2, 2026 | Correct exact quote depths in broken Session Overview troubleshooting example | Troubleshooting Reference; Architecture and Development and Customization examples | Documentation corrected against the template. Standalone Conditions card uses three quote markers; the separator before Detailed scene overview uses one. Live repair walkthrough pending. |
 | Dec 2, 2026 | Stage 5 reference writing completed | Metadata, Plugin, Troubleshooting, Architecture, Development and Customization, Our Git Workflow, this log | Written; static checks performed during individual releases. Final combined audit and release pending. |
 | Dec 2, 2026 | Stage 6 editorial synchronization and section indexes | Chapters 1–17, reference and maintainer indexes, Handbook and roadmap | Static document review; current-framework verification, live walkthrough and independent AI handoff pending. |
-
 | Dec 2, 2026 | Post-editorial framework comparison; prominent Back to top footers | Chapters 1–17, Metadata Reference, Plugin Reference, Troubleshooting Reference, Framework Architecture, roadmap and Handbook | Static source and link checks; current plugin configuration not supplied; live walkthrough and AI handoff pending. |
-
 | Dec 2, 2026 | Section-level Back to top navigation | Chapters 1–17 | 133 additional links across major sections; owner accepted the revised navigation. |
 | Dec 2, 2026 | Independent AI handoff (Stage 6.6) | Chapters 13, 17; Metadata Reference; representative templates | Passed for the file-based recorded single-session workflow; see validation record below. |
 | Dec 2, 2026 | v2 documentation release preparation (Stage 6.7) | Handbook, roadmap, change log and Chapter 14 verification status | Prepared for scoped branch integration; new-user walkthrough and current runtime/configuration checks deferred or pending. |
+| Dec 6, 2026 | Party card grouping and ordering standard; reaffirm separate Gains and Conditions cards | Chapters 7, 11, 13, 14, 16 and 17 | Documentation updated; owner approved live screenshots of trial journals in Sands of Desolation Sessions 40, 42–44. Sessions 39 and 41 required no grouping changes. Earlier journals not migrated in this update; no template or CSS change. |
+| Dec 8, 2026 | Refined journal grouping, mechanical and currency emphasis, table alias escaping; mystery/quest investigative boundaries; recap lookahead and supplemental dispositions with historical-only two-batch review | Chapters 6, 7, 11–17 (as applicable), Workflow Catalog | Agreed during historical reconstruction; owner accepted representative journal/table rendering and reviewed the conventions. Documentation-only patch prepared from synchronized export; target branch integration and broader live validation pending. No schema or template change. |
 
 ### Independent AI handoff — Stage 6.6 validation record
 
@@ -130,6 +130,7 @@ These are planning items, not supported new framework features. Once accepted fo
 | Consideration | Scope and reason | Next decision |
 | --- | --- | --- |
 | Native Mermaid diagrams in v3 | Consider theme-compatible diagrams for selected note types: relationships, organizational hierarchies, historical cause-and-effect and other genuinely helpful connections. The existing Workshop flowcharts demonstrate native rendering in the owner's vault. Explore clickable note links where useful. | During the v3 visual and architecture review, evaluate placement, readability, maintainability, navigation and whether a diagram adds value beyond existing tables. Do not require diagrams in all notes or replace structured metadata with a diagram. |
+| Quest status expansion in v3 | Consider Active, On Hold, Completed, Failed and Abandoned as distinct pursuit/outcome states, separate from priority. Current v2 only supports normal Active/Completed workflow; use priority and Developments for paused objectives. | Evaluate metadata, selectors, board/dashboard queries, compatibility, migration and testing in v3 before implementation. |
 
 For later theory notes, diagrams may also help distinguish competing explanations and supporting or conflicting clues. Label inferred connections explicitly; a connecting arrow does not establish a fact. The broader theory workflow and long-term follow-up procedures are deliberately deferred until there is practical experience to document. This is not a new v2 requirement or a prescription for that future workflow.
 
@@ -152,3 +153,11 @@ The December 2 v2 release preparation is recorded above. The assembled documenta
 **Return:** [[z_Documentation/99 - Maintainers Workshop|Maintainers Workshop]] · [[z_Documentation/The Archivist's Handbook|The Archivist's Handbook]]
 
 [[#Documentation Change Log|Back to top]]
+
+### December 9, 2026 — Batch 17 review
+
+Updated Chapters 5, 6, 7, 13 and 16 for selective minor NPC/establishment notes, settlement documentation, living entity descriptions, mystery summary and resolution scope, Party card balance, and link/body formatting checks. SOD multi-party tracking is a campaign-local trial, not a shared schema or template change. Quest presentation redesign deferred to v3. Live validation remains local.
+
+### December 12, 2026 — Historical reconstruction and worldbuilding maintenance
+
+Documentation-only v2 amendment to Chapters 6, 7, 10, 12, 13, 15–17 and the Workflow Catalog. Formalizes whole-note review across worldbuilding types, evidence-limited recovered sessions and canonical numbering, relevance-based Deferred Evidence, attributed OOC theory handling, journal footer checks, optional reconstruction search exclusion and lossless per-batch archival consolidation. Preserves the historical-only nature of advanced reconstruction and manual alternatives. The original project verified its archive cleanup locally; independent walkthrough and target branch integration of these documentation amendments remain pending. No schema, template, plugin dependency or v3 design change.

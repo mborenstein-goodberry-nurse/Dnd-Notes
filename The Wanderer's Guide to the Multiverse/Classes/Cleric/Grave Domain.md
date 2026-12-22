@@ -11,7 +11,7 @@ Source: Xanathar's Guide to Everything
 | Grave Domain Spells |                                            |
 | ------------------- | ------------------------------------------ |
 | Cleric Level        | Spells                                     |
-| 1st                 | [[Bane]], [[False Life]]                   |
+| 1st                 | [[The Wanderer's Guide to the Multiverse/Spells/Bane\|Bane]], [[False Life]]                   |
 | 3rd                 | [[Gentle Repose]], [[Ray of Enfeeblement]] |
 | 5th                 | [[Revivify]], [[Vampiric Touch]]           |
 | 7th                 | [[Blight]], [[Death Ward]]                 |

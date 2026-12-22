@@ -4,12 +4,13 @@ date: 11-05-2026
 campaign: Sands of Desolation
 world: Astodan
 status: Unresolved
-summary: Who or what was the golden eye that followed Diane through the middle tower?
+summary: "Who created or controlled the golden eye that followed Diane through the middle tower, and why was it watching the party?"
 people: ["[[Diane]]"]
 organizations: []
 places: ["[[Tower of Icarus]]"]
 firstSeen: "[[Battle for the Bulge]]"
 lastSeen: "[[Battle for the Bulge]]"
+aliases: []
 tags: []
 ---
 
@@ -22,6 +23,8 @@ tags: []
 > **First Discovered:** `=this.firstSeen`
 >
 > **Last Discovery:** `=this.lastSeen`
+>
+> **Aliases:** `INPUT[inlineList:aliases]`
 
 ## The Question
 
@@ -32,7 +35,10 @@ tags: []
 
 - **Session 5 / B08 (high-confidence assignment):** [[Diane]] saw a small golden eye moving overhead in the middle tower and tracking the company. Other companions could not see it even when she pointed it out.
 - It traveled toward a concealed hatch by the central chamber and disappeared. A return search found no trace of the eye.
-- No creator, controlling entity, or purpose was identified at this checkpoint. A separate player theory proposes it was scouting for Gideon, but this is not confirmed.
+- No creator, controlling entity, or purpose was identified at this checkpoint.
+
+> [!note]- Supplemental player recollection (December 13, 2026)
+> Mason estimates 90% certainty that the golden eye belonged to [[Gideon]]. This supports [[Gideons Golden Eye Theory|the existing player theory]], not confirmed in-world identification. No evidence establishes that Gideon controlled the later incidents tracked in [[Who Is Scrying on the Party]]. The mystery remains Unresolved.
 
 ## Discoveries
 
@@ -171,7 +177,7 @@ if (!hasAssociations) {
 
 ## Related Notes
 
-- [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Gideons Golden Eye Theory|Theory: The golden eye was Gideon's watcher]]
+- [[Who Is Scrying on the Party]] — broader recurring surveillance; connection to the golden eye remains unconfirmed.
 
 - [[Campaigns/Sands of Desolation/Session Journal/Battle for the Bulge|First documented session]]
 - [[Campaigns/Sands of Desolation/Session Journal/Battle for the Bulge|Most recent documented session]]

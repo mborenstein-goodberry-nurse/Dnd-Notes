@@ -5,8 +5,8 @@ date: 11-18-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Unknown
-statusAsOf: null
+status: Alive
+statusAsOf: '[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]]'
 attitude: Unknown
 location: null
 home: null
@@ -26,8 +26,7 @@ relations:
   type: Fellow Creator
   certainty: Confirmed (retrospective cosmology)
 aliases: []
-summary: A primordial Astodan divinity from retrospective cosmology; current party knowledge and direct contact
-  are unestablished.
+summary: One of the Five Creators; Narci reports that Purity is working to address the current crisis.
 portrait: null
 tags: []
 ---
@@ -65,7 +64,7 @@ tags: []
 
 ## Description
 
-Purity is one of Astodan's five primordial divine figures. Through Session 21, the Sands party has no verified direct encounter with Purity. Specifics about the god's appearance, conceptual domain, and servants belong to retrospective accounts and are separated below.
+One of the Five Creators; Narci reports that Purity is working to address the current crisis. No direct encounter is established by this account.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -299,14 +298,18 @@ if (mysteries.length) {
 
 The player tentatively recalls a brief meeting with Purity during a previous Astodan campaign. No reconstructed Sands of Desolation Session 0-21 directly features Purity.
 
+- **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci names Purity among the greater forces and reports that she is working to address the crisis (A12, 01:33:50-01:34:05). This is a report, not a direct encounter.
+
 ## Additional Details
 
 **Knowledge boundary:** No verified introduction to Purity in the current campaign through Session 21. Do not equate the concept of purity with moral goodness or invent a divine philosophy.
 
 **Unresolved:** Details of the earlier encounter, the arch-being's identity and type, and the specific meaning of Purity's domain.
 
+**Session 52 knowledge:** Narci describes each of the greater forces as having an associated greater entity and Chosen. The forces cannot ordinarily intervene unless the fabric of existence is severely threatened (A12, 01:32-01:35). The specific earlier-campaign associations and creation chronology below retain their original retrospective provenance.
+
 > [!warning]- ✧ Out-of-Character Knowledge
-> *Retrospective world lore and earlier-campaign testimony. Not established as knowledge of the Sands party through Session 21.*
+> *Retrospective world lore and earlier-campaign testimony. Earlier retrospective evidence; only the specific facts documented in the Session 52 history are now shared in-character knowledge.*
 >
 > **Identity:** Purity is one of the Five; **the only female among the Five**, according to corrected fellow-player testimony (not spoken by Wiley in the recording). The Five embody the concepts of their names, but Wiley did not define the full extent of Purity's domain. No fixed good alignment is supported.
 >
@@ -317,3 +320,12 @@ The player tentatively recalls a brief meeting with Purity during a previous Ast
 > **DM-confirmed background:** DM Wiley confirmed during the November 18, 2026 PEAK conversation (05:51-06:45) that the Five made the arch-beings roughly 20-50 years after their own origins; this was an approximate estimate, not an exact date. Each arch-being is the eldest of its type. Chosen arose later from sentient beings. At 34:11-35:44, Wiley explained that the Five created other gods as buffers for mortal devotion, avoiding the additional power and competition that directly receiving worship might create. Nothing before the Five is established by recorded history (03:00-03:40).
 >
 > **Reference:** [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Five Creators - Retrospective Working Notes|The Five Creators - Retrospective Working Notes]].
+
+**Status and scope (Stage 3):** Alive reflects the owner-approved continued-survival standard for an established Creator, not a new direct sighting. No unexplained location or alignment is assigned. Narci’s Session 52 testimony describes the greater forces and their Chosen; it does not establish that all gods, Chosen, vessels or patrons function identically.
+
+Aureal, Auriel Tabbris and Aurelia the Divine are distinct names/evidence records. The old Aureal/Arch Angel labels do not establish either angel as Purity’s arch-being.
+
+> [!warning]- Session 91 — Chosen succession (OOC)
+> Emily says Purity has always had the same Chosen, consistent with earlier retrospective knowledge. She is unsure how a successor would be selected if the incumbent died; purity of heart is her speculation, not a formal rule. Emily’s written input and Wiley’s supplemental conversation are player-level evidence, not general party knowledge.
+>
+> *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*
