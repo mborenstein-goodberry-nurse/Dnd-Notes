@@ -342,7 +342,7 @@ Potential upgrades must be approved by Wiley and **must not require Hunter to at
 | Attacker | Who attacked him and took his eye? How much does he actually know about what happened? |
 | Pride | Can he accept his accomplishments without constantly needing to prove himself? |
 | Kyros | How will their friendship develop as Hunter confronts things he cannot easily explain? |
-
+![[Hunter's Leg Anatomy.png]]
 *[[#✧ Quick Access|↑ Back to Quick Access]]*
 
 ---
