@@ -2472,6 +2472,222 @@
           "name": "Sessions"
         }
       ]
+    },
+    {
+      "name": "Beyond the Veil",
+      "description": "Starter calendar. Customize its months, weekdays, year, and current date in Calendarium.",
+      "id": "ID_my43deb7_6jj9y1nt",
+      "showIntercalarySeparately": true,
+      "static": {
+        "incrementDay": true,
+        "firstWeekDay": 1,
+        "overflow": true,
+        "weekdays": [
+          {
+            "type": "day",
+            "name": "Sunday",
+            "id": "ID_my43deb7_90ukqlcz"
+          },
+          {
+            "type": "day",
+            "name": "Monday",
+            "id": "ID_my43deb7_a5equejf"
+          },
+          {
+            "type": "day",
+            "name": "Tuesday",
+            "id": "ID_my43deb7_hhxpndeu"
+          },
+          {
+            "type": "day",
+            "name": "Wednesday",
+            "id": "ID_my43deb7_ns3j43o8"
+          },
+          {
+            "type": "day",
+            "name": "Thursday",
+            "id": "ID_my43deb7_wo2m6ihq"
+          },
+          {
+            "type": "day",
+            "name": "Friday",
+            "id": "ID_my43deb7_wh2k40u9"
+          },
+          {
+            "type": "day",
+            "name": "Saturday",
+            "id": "ID_my43deb7_g9elmns4"
+          }
+        ],
+        "months": [
+          {
+            "name": "January",
+            "type": "month",
+            "length": 31,
+            "interval": 1,
+            "offset": 0,
+            "id": "ID_my43deb7_svkosv0t"
+          },
+          {
+            "name": "February",
+            "type": "month",
+            "length": 28,
+            "interval": 1,
+            "offset": 0,
+            "id": "ID_my43deb7_89q5u66c"
+          },
+          {
+            "name": "March",
+            "type": "month",
+            "length": 31,
+            "interval": 1,
+            "offset": 0,
+            "id": "ID_my43deb7_tlk3ip53"
+          },
+          {
+            "name": "April",
+            "type": "month",
+            "length": 30,
+            "interval": 1,
+            "offset": 0,
+            "id": "ID_my43deb7_vop0m801"
+          },
+          {
+            "name": "May",
+            "type": "month",
+            "length": 31,
+            "interval": 1,
+            "offset": 0,
+            "id": "ID_my43deb7_qv6k3rlo"
+          },
+          {
+            "name": "June",
+            "type": "month",
+            "length": 30,
+            "interval": 1,
+            "offset": 0,
+            "id": "ID_my43deb7_7kh054ac"
+          },
+          {
+            "name": "July",
+            "type": "month",
+            "length": 31,
+            "interval": 1,
+            "offset": 0,
+            "id": "ID_my43deb7_75qkbcs1"
+          },
+          {
+            "name": "August",
+            "type": "month",
+            "length": 31,
+            "interval": 1,
+            "offset": 0,
+            "id": "ID_my43deb7_67yp0suw"
+          },
+          {
+            "name": "September",
+            "type": "month",
+            "length": 30,
+            "interval": 1,
+            "offset": 0,
+            "id": "ID_my43deb7_35dnvkl6"
+          },
+          {
+            "name": "October",
+            "type": "month",
+            "length": 31,
+            "interval": 1,
+            "offset": 0,
+            "id": "ID_my43deb7_nki0vw3v"
+          },
+          {
+            "name": "November",
+            "type": "month",
+            "length": 30,
+            "interval": 1,
+            "offset": 0,
+            "id": "ID_my43deb7_58geiagq"
+          },
+          {
+            "name": "December",
+            "type": "month",
+            "length": 31,
+            "interval": 1,
+            "offset": 0,
+            "id": "ID_my43deb7_j74cs9nb"
+          }
+        ],
+        "moons": [],
+        "displayMoons": false,
+        "displayDayNumber": false,
+        "leapDays": [
+          {
+            "name": "Leap Day",
+            "type": "leapday",
+            "interval": [
+              {
+                "ignore": false,
+                "exclusive": false,
+                "interval": 4
+              },
+              {
+                "ignore": false,
+                "exclusive": true,
+                "interval": 100
+              },
+              {
+                "ignore": false,
+                "exclusive": false,
+                "interval": 400
+              }
+            ],
+            "offset": 0,
+            "timespan": 1,
+            "intercalary": false,
+            "id": "ID_my43deb7_756pp42t"
+          }
+        ],
+        "eras": [],
+        "offset": 0,
+        "padDays": 2,
+        "padMonths": 2
+      },
+      "seasonal": {
+        "seasons": [],
+        "offset": 0,
+        "type": "Periodic",
+        "displayColors": true,
+        "interpolateColors": true,
+        "weather": {
+          "enabled": false,
+          "seed": 1,
+          "tempUnits": "Imperial",
+          "windUnits": "Metric",
+          "primaryWindDirection": "E",
+          "freezingPoint": 0
+        }
+      },
+      "locations": {
+        "locations": [],
+        "defaultLocation": ""
+      },
+      "current": {
+        "year": 1,
+        "month": 0,
+        "day": 1
+      },
+      "events": [],
+      "categories": [
+        {
+          "id": "ID_f8fb29ba7ae9",
+          "color": "#cb9df9",
+          "name": "Sessions"
+        }
+      ],
+      "path": [],
+      "supportInlineEvents": false,
+      "inlineEventTag": "#inline-events",
+      "dateFormat": "MMMM D, YYYY"
     }
   ],
   "configDirectory": null,

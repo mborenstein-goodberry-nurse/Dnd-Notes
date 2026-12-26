@@ -17,7 +17,7 @@ action QuickAdd: Macro - New Campaign
 ```dataviewjs
 const statusOrder = {
     "active": 0,
-    "planning": 1,
+    "coming soon": 1,
     "on hold": 2,
     "completed": 3,
     "cancelled": 3
