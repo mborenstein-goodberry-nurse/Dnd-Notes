@@ -29,13 +29,16 @@ relations:
   type: Associated arch-being
   certainty: DM confirmed (retrospective)
 - person: '[[Worlds/Astodan/People/Narci|Narci]]'
-  type: Patron of; Narci is his Chosen
-  certainty: Confirmed (Session 52; servant in Session 19)
+  type: Patron of former Chosen Narci
+  certainty: S52 historical role; death and succession DM-confirmed Dec 24 (OOC)
+- person: '[[Worlds/Astodan/People/Warrick|Warrick]]'
+  type: Current Chosen (OOC)
+  certainty: Wiley confirmed Dec 24; exact date and method unknown
 - person: '[[Campaigns/Sands of Desolation/The Party/Noisy Owlbear|Noisy Owlbear]]'
   type: Recipient of reported blessing and guidance
   certainty: Sessions 32 and 34; not a Chosen appointment
 aliases: []
-summary: One of the Five Creators, patron of Narci and associated with Bastion; appeared to Owlbear in the Infinite Mausoleum.
+summary: 'One of the Five Creators; associated with Bastion. Narci was his Chosen; Warrick now holds the title (DM confirmation OOC December 24).'
 portrait: null
 tags: []
 ---
@@ -344,3 +347,6 @@ Narci’s proposed succession by [[Warrick]] in Session 57 is not a completed tr
 > Emily explains mentor-to-mentee succession: the mentor trains a successor, and a nonlethal duel in which the mentee defeats their mentor establishes readiness. [[Narci]]’s prior intent to pass her mantle to [[Warrick]] is corroborated as a plausible application; no completed succession established. Emily’s written input and Wiley’s supplemental conversation are player-level evidence, not general party knowledge.
 >
 > *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*
+
+> [!warning]- December 24 — succession confirmed (OOC)
+> Wiley confirms [[Narci]] has died and [[Warrick]] now holds Chosen of Vigor. Historical S52/S57 records and S91 general succession explanation remain correct at their checkpoints. No evidence establishes a mentor/mentee duel occurred in Warrick’s case, the exact timing or what powers changed hands. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-27 - Post-Review Owner Relay|December 27 owner-relayed clarifications]].

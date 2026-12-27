@@ -29,13 +29,19 @@ relations:
   type: Sister-in-law
   certainty: Confirmed
 - person: '[[Worlds/Astodan/People/Narci|Narci]]'
-  type: Mentor; prospective predecessor
-  certainty: Mentorship confirmed; intended succession (Session 57), not established as completed
+  type: Mentor; predecessor as Chosen of Vigor (OOC)
+  certainty: Mentorship and S57 intention established; succession DM-confirmed Dec 24 (OOC)
 - person: '[[Worlds/Astodan/People/Havoc|Havoc]]'
   type: Entity that reportedly spoke through his sword
   certainty: Warrick’s S19 testimony; reported loss
+- person: '[[Worlds/Astodan/People/The Sovereign|The Sovereign]]'
+  type: Historical patron; deception reported by Narci
+  certainty: Owner confirms patron; S28 connection and S57 letter corroborate; exact ritual source unknown
+- person: '[[Worlds/Astodan/People/Vigor|Vigor]]'
+  type: Current Chosen (OOC)
+  certainty: DM confirmed December 24; date and method of succession unknown
 aliases: []
-summary: Weary's younger brother, repentant warlock and Narci's prospective successor.
+summary: 'Weary’s younger brother, repentant warlock and current Chosen of Vigor (DM-confirmed OOC December 24).'
 portrait: null
 tags: []
 ---
@@ -73,7 +79,7 @@ tags: []
 
 ## Description
 
-A blue tiefling warlock and the younger brother of [[Weary]], raised in a metalworking family in [[Tangambalanga]]. Their troubled relationship culminated in a Wild Magic accident that scarred Warrick and broke a horn; an older description records no visible injuries, but their healing or disappearance is not established. He claims a deceptive fiendish bargain led him to raise the [[The Necrotic Spires|Necrotic Spires]] unintentionally. Now repentant, he has found some reconciliation with his brother, reunited with his wife [[Wonder]], and regards [[Narci]] as his master. She intends him to inherit her mantle; the transfer and the fate of his fiendish pact remain unknown.
+A blue tiefling warlock and the younger brother of [[Weary]], raised in a metalworking family in [[Tangambalanga]]. Their troubled relationship culminated in a Wild Magic accident that scarred Warrick and broke a horn; an older description records no visible injuries, but their healing or disappearance is not established. He claims a deceptive fiendish bargain led him to raise the [[The Necrotic Spires|Necrotic Spires]] unintentionally. Now repentant, he has found some reconciliation with his brother, reunited with his wife [[Wonder]], and regards [[Narci]] as his master. She intended him to inherit her mantle; Wiley confirms that he now holds the title of Chosen of Vigor (OOC). The transfer circumstances and fate of his fiendish pact remain unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -330,6 +336,9 @@ These events precede Sands of Desolation and are known from the player's retrosp
 > **[[A Nice Chat with the Pirate King]] — Later testimony about the earlier ritual:** During Weary’s private conversation with [[Graves Hellborne]], Graves described a warlock using an **uncorrupted living soul** to raise the Necrotic Spires and asserted that the spell could no longer be reversed. **Weary had personally witnessed Warrick perform the earlier ritual**; he deliberately concealed that knowledge from Graves. The soul’s identity is unknown, and Graves’s claimed mechanism and irreversibility remain testimony rather than verified facts.
 
 > [!warning]- Session 91 — ritual and succession clarification (OOC)
-> Wiley confirms Warrick’s spell going wrong enabled the necrotic spires to be raised; the spell needed a portal and a mortal caster capable of performing the required ritual, unlike the undead actor referred to in the discussion. This does not establish the sacrificial soul, exact caster requirements, original design or reversibility. Emily’s Vigor succession explanation adds context to Narci’s intent to train Warrick, not confirmation of his appointment.
+> Wiley confirms Warrick’s spell going wrong enabled the necrotic spires to be raised; the raising required a portal and a mortal component the unnamed undead actor could not provide; the exact mortal casting/sacrifice requirement remains ambiguous. This does not establish the sacrificial soul, exact caster requirements, original design or reversibility. Emily’s Vigor succession explanation adds context to Narci’s intent to train Warrick, not confirmation of his appointment.
 >
 > *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*
+
+> [!warning]- December 24–27 supplemental (OOC and recovered dialogue)
+> Wiley directly confirms Warrick now holds the Chosen of Vigor title and Narci is dead. No duel, precise timeline, powers, appointment procedure or in-character discovery established. Mason confirms Warrick’s former patron was the Sovereign and Wonder’s was Gideon. In S28, asked whether he still feels his former connection to the Sovereign, Warrick replies, “No, I don’t know. It feels different.” In S57 Ozzy finds Narci’s letter explicitly referring to her helping him through “the deception of the Sovereign”. This supports deception, **not identification of the ritual’s supplier or intent**. Compare [[Raising of the Necrotic Spires]] and [[Warrick’s Ritual and the Sovereign Theory]]. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-27 - Post-Review Owner Relay|December 27 owner-relayed clarifications]].

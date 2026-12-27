@@ -82,3 +82,17 @@ Recover the actual mural/calendar through play, learn the alignment’s date and
 - [[Planar Boundary Manipulation Theory]]
 - [[The Missing Army Theory]]
 - [[Beyond the Veil - Foreshadowing Working Notes]]
+
+## December 27 — recurring celestial phenomena
+
+| Event | Evidence | Interpretation boundary |
+| --- | --- | --- |
+| S6 [[A Second Session has Hit the Towers]] | In Weary’s private Lunitari encounter, Wiley narrates the moon changing from bright to “red blood”; the world gives way and he sees an older Diane. | A vision, not a proven external blood moon visible to other characters. |
+| S44 [[Touching Kona's Wood]] | Floating metallic platforms near a spire. | Not necessarily a celestial event or plane. |
+| S52 and S57 | Sky shattering around the Bauble/Tree; S57 land upheaves into dark continents above the Wastes. | Planar instability is plausible; direct cause unresolved. |
+| S58 | Wastes darkness rises as a sandstorm and spreads. | Not an eclipse or confirmed astronomical alignment. |
+| S63 [[We Go Under Mourn]] | Shadowfell has no normal sun/stars; green haze resembling land above. | Unknown land identity; potentially convergence, not established. |
+| S68 [[Hit the Ground Running]] | Blood-red moon, DC 15 Wisdom saves and hallucinations/disadvantage; True Seeing ends Veldrin’s effects. | The moon’s causal role, duration, source and relation to S6 unestablished. |
+| S59 [[Diamonds are a Girl's Best Friend]] | Zorth anticipates alignment, restricted mural/calendrical lead. | Alignment contents/date unknown. |
+
+The S6/S68 red-moon repetition is particularly striking in contexts of altered perception. Lunitari’s private encounter and the later regional phenomenon are distinct events; a common source or actual celestial configuration has not been confirmed. The shared moon, green haze and stellar alignment warrant cross-reference as **separate** clues for [[Planar Boundary Manipulation Theory]].

@@ -136,6 +136,9 @@ Back together, the travelers discussed Narci's routes. They favored the mountain
 > [!info]- Retrospective Warrick scene clarification (OOC, November 2026)
 > Wiley recalled the party **expected a fight** when meeting Warrick, but was surprised by his “inner peace.” He recalled a **brief fight to verify the group were flesh and blood**. The existing Session 19 journal documents the reunion; his recollection is therefore tentatively attributed here, **not assigned to the undocumented Session 18**. The exact timing of the test within the encounter remains uncorroborated.
 
+> [!note]- Recovered wording (A08; Session 19)
+> Warrick: “I conspired with a fiend that gave me power. And in return, I was supposed to open a gateway to hell. There in the resurgence. But the spell that I was given, who I thought was my patron, was not. And in fact, I raised the spires by accident. I didn’t mean to raise the spires.” He adds, “But it needed a living person in order to do it.” The interrupted sentence is ambiguous: it could mean the spell was deceptive or the supposed patron was not who Warrick believed. It does not establish a separate fiend, an impersonation, or the identity of the person required. Source: Session 19 - Recording 8 (transcribed on 30-Oct-2026 16-30-45).txt.
+
 ## ✧ Questions & Mysteries
 
 - **Drinking contest outcome (DM recollection):** Wiley *thinks* Thornwick won, but was not certain. Do not record a definite winner without stronger evidence.

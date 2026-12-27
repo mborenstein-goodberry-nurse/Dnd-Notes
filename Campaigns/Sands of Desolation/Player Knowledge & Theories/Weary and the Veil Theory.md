@@ -89,3 +89,7 @@ The “veil” Wiley mentioned when [[Weary]] absorbed his temporary duplicate m
 - A34: `Session 76 Recording 34 (transcribed on 03-Nov-2026 23-05-14).txt` — canonical S70, residual duplicate essence.
 - `Session 91 Supplemental (transcribed on 19-Dec-2026 01-03-21).txt` — crystal composition and Weary comparison.
 - Mason’s December 21 discussion — recalled Discord context; original messages not yet collected.
+
+## December 27 — broader sweep
+
+The S6 private Lunitari encounter opens with a red moon and the apparent world giving way; S68 blood moon causes regional hallucinations. Compare with the veil/illusion terminology and the S70 absorption, but do not conflate altered perception with literal planar access. See [[Stellar Alignment and Planar Access Theory]]. The S91 distinction between primordial elemental contents and interplanar resonant shell remains critical. The title Beyond the Veil alone remains an OOC clue; no new Discord messages were collected.

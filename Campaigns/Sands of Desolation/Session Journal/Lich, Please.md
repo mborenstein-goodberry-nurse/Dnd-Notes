@@ -53,13 +53,13 @@ party: Material Plane
 > > >
 > > > > [!todo|purple no-title no-icon]
 > > > > ### Gains
-> > > > - [[Weary]]: **+2 Wisdom score** (permanent).
+> > > > - [[Weary]]: **+2 Wisdom score** (permanent; resulting WIS 16).
 > > > > - [[Grayson]]: nine-volume necromancy collection, nonmagical honor guard armor, crystal fragment (post-session).
 > > >
 > >
 > > > [!todo|red no-title no-icon]
 > > > ### Conditions
-> > > - [[Weary]]: gills (duration unknown); one stored neutral surge (Neutral 13, unrevealed).
+> > > - [[Weary]]: gills (temporary underwater breathing; expiry unknown); one stored neutral surge (Neutral 13, unrevealed).
 > > > - [[Grayson]]: bound to the direct service of [[Hostility]]; lost [[The Fox's Cursed Coins]]; altered skeletal form.
 > >
 >
@@ -166,6 +166,11 @@ The party survives the encounter without losing a member. The true lich and the 
 With [[Diane]]'s assistance, a further **25** check reveals that the casing consists of necrotic material and interplanar chaos, crafted to contain the elemental energy. Its construction exceeds the party's understanding and suggests ancient craftsmanship. Grayson takes the broken fragment and connects the possible means of studying or using it to [[Drax]] and [[Thrax]], with whom he has previously burned bridges.
 
 Grayson proposes returning toward the [[Dwarven Forge]]. Diane emphasizes the need to rescue [[Arthur Morgan|Arthur]], [[Damien Castellanos|Damien]], and [[Soren]] from the pirate kingdom. No route is agreed upon before the discussion ends.
+
+> [!note]- Post-session factual clarifications (December 27)
+> Mason confirms Weary’s resulting Wisdom is **16** and already incorporates the +2, and relays that the gills temporarily grant underwater breathing. Their precise expiry and that of the reptilian appearance remain unknown. Grayson still holds the transformed [[Axe of the Dwarven Lords]]; no attunement or new properties confirmed. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-27 - Post-Review Owner Relay|December 27 owner-relayed clarifications]].
+>
+> Emily separately reports that Grayson’s target is now the real Xerac instead of Graves. This is a player-relayed update; do not backfill dialogue, pact terms or a new Chosen appointment into this session.
 
 ## ✧ Questions & Mysteries
 

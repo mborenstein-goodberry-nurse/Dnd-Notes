@@ -109,3 +109,13 @@ Establish the creator(s), age, intended uses and distinguishing materials of the
 - [[Drax and Thrax Shared Identity Theory]]
 - [[Karnet Is Skeletor Theory]]
 - [[Beyond the Veil - Foreshadowing Working Notes]]
+
+## December 27 — augmentation precedes the spires
+
+- S13 [[We find Thornwick's Son]]: B25 records the DM describing lightning damage as unusual elemental augmentation in blue zombies with metallic cybernetic components. Mason identifies himself as the speaker asking whether familiar; Wiley says these foes had been faced about a year or two previously. Mason recalls similar enemies, possibly skeletons, on the way to stop Warrick’s first-campaign ritual. If that chronology is accurate, the practice **predates the spires**, weakening the assumption it was invented after convergence.
+- S3 [[Happy Hunger Games!]]: slavers harvest parts from deceased captives, called skin grafters and flesh takers. S84 [[Anyone and Everyone]] recalls people of the [[Gilded Lands]] taking parts from defeated combatants for grafting. Regional practices need not be the Necropolis’s own production program.
+- S37 [[Duality of Mason]]: Thrax requests necromantically infused alloy; Kona investigates the guild following his brother’s disappearance. The alloy’s purpose and any link to Xerac’s experiments remain unestablished.
+- S84 describes experiments improving undead durability/usefulness; S89 recovered necrotic alloy and infusion equipment; S91 flesh/metal early test shows proof of possibility, and crystal housings suggest exceptionally advanced containment. Grayson’s lead about comparable craftsmanship/Dwarven Forge is worth following. Compare these stages, but do not infer a common inventor or ancient source.
+- Early body harvesting, S15.5 desert golems gathering bodies, and the missing army/industrial production suggest long-running demand for bodies. The bodies may be material, soldiers, experimental subjects or resources — none is a confirmed destination or count. See [[The Missing Army Theory]].
+
+Related: [[Warrick’s Ritual and the Sovereign Theory]].

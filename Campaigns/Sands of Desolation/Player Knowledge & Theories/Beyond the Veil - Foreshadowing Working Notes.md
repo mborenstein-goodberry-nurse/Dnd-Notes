@@ -126,3 +126,32 @@ When Mason chooses to revisit the old conversations, record actual messages, dat
 - [[Drax and Thrax Shared Identity Theory]]
 - [[Trio Origin Theory]]
 - [[Karnet Is Skeletor Theory]]
+
+## December 27 — expansion of the theory index
+
+| Additional note | Focus |
+| --- | --- |
+| [[Warrick’s Ritual and the Sovereign Theory]] | Original portal, mortal eligibility, S19 ambiguous testimony, recovered S57 letter and competing explanations of the deception. |
+| [[Shadowfell Investigation and Planar Convergence Theory]] | Green haze, visible convergence, Queen’s imprisonment, Wynn’s exile, Fox afflictions and next-session investigation branches. |
+| [[Faith, Life and Magic as Power Theory]] | Divine devotion, harvested faith, soul/energy and life-span costs; distinctions between confirmed resources and unified-system guesses. |
+
+## Campaign-wide patterns — second sweep
+
+| Pattern | Evidence anchors | Why it may matter; limits |
+| --- | --- | --- |
+| Earlier augmentation and body harvesting | S2 warforged worker/basilisk encounter; S3 skin grafters; S13 B25 prior familiar enemies; S15.5 golems gathering corpses; S37 alloy; S84–91 laboratory | Could indicate long preparation, or several independent practices using bodies. Augmentation plausibly predates spire-raising; no common creator established. |
+| Faith and divine influence | November 18 creator interview; S57 proclamation; S58 Red Church; S68.5 Alaric; S86 Lunitari; S90 shrine | Worship and corrupted faith have observed/reported utility. Does not establish the Queen's release mechanism. |
+| Corruption overwriting other things | S22 Cinderfang fused to living hill; S25 worm zombies; S44–51 unidentified pink resin spreading through wood (Jingles’ jar intact); S58 expanding Wastes; S68–70 infernal marks; S85 exploding infectious undead; S86 Ol’ Betsy merges with Weary and uses magic; S89 Leshy’s parasite attempts to replace his core | Various processes spread, fuse or overwrite life/matter. Do not identify one infection, substance or origin. |
+| Anti-aberration preparation | S33 Curator’s staged test and items for combating aberrations; S89 scroll references greater undead aberrations | Could foreshadow an anticipated threat, not an identified enemy or confirmed alignment of motives. |
+| Costs of magic and altered time | S42 Kris missing nine years; S51 Engine threatens life/soul; S61 ghost ages Weary; S72 Caspian lifespan extracted; S84 orb integrity cost | Life/time can be affected in different ways; not demonstrably the same magical currency. |
+| Duplicates, identities, constructs | S29 evil Owlbear counterpart, S36 original’s death, S71 counterpart kills Bearcrest; S69–70 Weary shares and remerges; S76 and S91 distinct Xerac iterations; private trio histories and preliminary redeemer lead | Recurrence of separated identities and physical vessels; independent replicas, soul transfers and spell copies are not interchangeable. |
+| Planar/celestial symptoms | S6 red moon vision; S44 moving platforms; S52/57 shattering sky; S57 dark floating landmasses; S58 Wastes and receding seas; S59 stellar mural; S63 overhead haze; S68 blood moon | Possible repeated signals of boundaries, altered perception or catastrophic change. Compare source, observer, location and chronology. |
+| Boundaries and geographic constraints | S16 storm stops Foo Fighter border / Diane’s warning; S44 sensed observer disappears at Sun Home; S52 Narci tethered to continent; S59 ley lines and wellsprings | Magic and influence can be geographically constrained; no single protective boundary or watcher established. |
+| History echoes | Isabelle’s earlier pursuit of peace with Scorpinox ended in murder/division of Sirvana; S45–46 signed treaty, summit attacked by Graves/Cerax, leaders killed, treaty survives | Repeated attacks on unity may be meaningful political foreshadowing; motives are not established as identical. Isabelle the PC is distinct from Queen Isabel of Griffin Empire. |
+| Earlier hints gain later context | S2 Falatir’s familiar beckoning before S4 soul shard; S43 Lunitari conditional future warning; S54 vision and S57 different outcome; S80 Sprout survives Arthur’s apparent death, S80.5 and S89–90 reported survival/captivity | Examples of seemingly incidental details becoming leads or apparent prophecy not playing out literally. No new identity or fixed timeline inferred. |
+
+## Reassessment priorities
+
+- Test high-value links rather than seek every visual resemblance: the criterion for the spire ritual, Narci’s exact intended meaning in the letter, the third beacon/actual separation, Queen’s prison, the Engine’s use and location.
+- Keep material-party private lore separate from Shadowfell objectives. Preserve the new Chosen title as OOC until discovered in play.
+- The upcoming one-shot account and older Discord search remain pending, not assumed complete. New evidence can be incorporated via the next Production supplement; no Grand Review reopening.

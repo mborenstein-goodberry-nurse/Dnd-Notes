@@ -193,3 +193,6 @@ if (!hasAssociations) {
 - [[The Fox's Rise to Power]]
 - [[Waffles' Affliction]]
 - [[Find Wynn's Home]]
+
+> [!note]- December 27 player theory cross-reference
+> See [[Shadowfell Investigation and Planar Convergence Theory]] for the alternative interpretations and investigation priorities. No new in-character discovery, prison location, cause of exile or resolution established.

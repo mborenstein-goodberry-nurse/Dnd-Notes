@@ -125,6 +125,9 @@ At the entrance the enormous doors present a word puzzle. The DM gives the group
 
 **Zach's separate handwritten notes, however, report that Owlbear and [[Campaigns/Sands of Desolation/The Party/Mirage|Mirage]] solved the riddle and the party entered the mausoleum.** Zach also records that Owlbear then touched an orb and it became something resembling a **map**, with a question mark in the notes. This final interaction is not captured in the surviving audio, and the exact object and outcome should remain open for clarification. The party's first exploration **inside** the mausoleum belongs to the next historical session.
 
+> [!note]- Recovered recorded exchange (Session 28, C09)
+> As the group prepares to leave for the Mausoleum, Weary asks Warrick whether he still feels the connection to the Sovereign he felt before. Warrick replies, “No, I don’t know. It feels different.” The connection’s exact state and whether a pact ended are not established. Source: McCarthur Dr 6 4.25.2025 (transcribed on 05-Nov-2026 01-24-33).txt.
+
 ## ✧ Questions & Mysteries
 
 - Wiley tentatively recalled **Jonks** joining the engine hemispheres; the joined object **floated around**. The voice during the sandwich experiment, lasting consequences and whether the halves can separate remain unknown.

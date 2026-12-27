@@ -89,9 +89,12 @@ Historical event: [[Raising of the Necrotic Spires]].
 > Emily reports that the purpose of the planar merger is to reset the world and that [[Worlds/Astodan/People/Skeletor|Skeletor]] seeks revenge for the destruction associated with the [[Worlds/Astodan/History/Equalizer War|Equalizer War]]: destroy the current world and rebuild it. This is an out-of-character account of the antagonistic objective, not an answer to the identity of the ritual soul, the precise spire mechanism, the Fox’s personal motive or the consequences of destroying two beacons. Mason’s hope that the planes will separate does not establish severance, either here or on the Material Plane; the in-character mystery remains Partially Answered and relevant quests unchanged. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].
 
 > [!warning]- Session 91 supplemental evidence (OOC)
-> Wiley confirms Warrick’s spell gone wrong enabled the spires to be raised; a portal and mortal caster were required, unavailable to the undead actor referred to. Exact nature of ritual, sacrificed soul, deliberate intent, and reversibility unknown. No implications for a resolved planar connection established.
+> Wiley confirms Warrick’s spell gone wrong enabled the spires to be raised; a portal and a mortal component were required, unavailable to the unnamed undead actor; the wording about casting/sacrifice is incomplete. Exact nature of ritual, sacrificed soul, deliberate intent, and reversibility unknown. No implications for a resolved planar connection established.
 >
 > *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*
+
+> [!warning]- December 27 retrospective and evidence reassessment (OOC)
+> Mason recalls the apparent army approaching through a portal which shut before the army reached it, Warrick and Wonder escaping, and the party finding the spires. No sacrifice was observed; the party assumed the army was a trick, not a proven illusion. S19 living-person requirement, Graves’s S15.5 uncorrupted living soul account and Wiley’s S91 incomplete mortal/sacrifice wording remain distinct evidence. S28’s changed connection to the Sovereign and S57’s letter (“the deception of the Sovereign”) strengthen suspicion of his involvement, but neither names the supplier or establishes his intended outcome. See [[Raising of the Necrotic Spires]] and [[Warrick’s Ritual and the Sovereign Theory]]. Status remains Partially Answered. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-27 - Post-Review Owner Relay|December 27 owner-relayed clarifications]].
 
 ## Discoveries
 

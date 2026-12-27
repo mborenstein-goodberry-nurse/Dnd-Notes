@@ -113,7 +113,7 @@ Narci is stabilized with **[[Spare the Dying]]** and regains consciousness. The 
 
 A dark sandstorm rises from the Wastes. Flaming skulls converge and speak in unison. Their messenger identifies himself as [[Vinear]], delivering the proclamation of the God of Undeath. The speaker condemns the powers that opposed him, announces his intended revival and remaking of the world, threatens those who oppose him and offers mercy to those who pray to him. The skulls return toward the Wastes; the necrotic spires glow as the planes begin to merge. Wynn says the sensation feels like home.
 
-Back at the grove, Narci receives further healing and is able to explain the situation. She concludes that Gideon and the Sovereign had been protecting the orb halves from this enemy, rather than attempting to use them to destroy the land. She acknowledges that she failed to protect the orb after taking responsibility for it. The two urgent problems are the merging planes and the stolen orb, which must be retrieved or destroyed. One group must enter the [[Shadowfell]] to sever the connection; the other must oppose the undead in the Material Plane, including the Gilded Lands and the floating landmasses of the Wastes.
+Back at the grove, Narci receives further healing and is able to explain the situation. She concludes that Gideon and the Sovereign had been protecting the orb halves from this enemy, rather than attempting to use them to destroy the land. She acknowledges that she failed to protect the orb after taking responsibility for it. The two urgent problems are the merging planes and the stolen orb, which must be retrieved or destroyed. One group must enter the [[Shadowfell]] to sever the connection; the other must oppose the undead in the Material Plane, including the Gilded Lands and the floating landmasses of the Wastes. Narci describes land having upheaved into many dark continents in the sky.
 
 ### Wynn's revelations
 
@@ -145,7 +145,7 @@ Wynn creates a temporary portal to the Shadowfell, but the party intends to rest
 
 ### Narci's letter and Warrick
 
-[[Ozzy]] explores the grove, finding a sacrificial chamber and the quarters of Narci and [[Warrick]]. She unlocks Narci's quarters and takes a letter addressed to Warrick. Narci writes that her life has been prolonged too far and expresses her wish to pass her mantle to him, asking him to meet her in the chamber. The transfer does not occur in this session.
+[[Ozzy]] explores the grove, finding a sacrificial chamber and the quarters of Narci and [[Warrick]]. She unlocks Narci's quarters and takes a letter addressed to Warrick. Narci writes, “My dear student. It’s been a pleasure teaching you ways of peace and helping you through the deception of the Sovereign.” She says her time is short, her life has been prolonged too far, and she wishes to pass her mantle to him, asking him to meet her in the chamber. The transfer does not occur in this session.
 
 Ozzy finds Warrick meditating after the battle. A small locked chest lies beneath his bed. Warrick says Narci is his master and that he believes she and her allies have his best interests in mind because they are healing his wife, [[Wonder]]. He believes he can accept new responsibilities while remaining with his wife. The group prepares to rest at the grove.
 

@@ -54,6 +54,25 @@ The spires appeared around the world and are associated with necrotic danger and
 
 - **[[Quicky Licky Thornwicky]] (Session 78):** The northern beacon is destroyed, fulfilling the minimum objective. The shared body is destroyed; the broader effect on planar convergence remains unverified.
 
+## December 27 — original ritual, retrospective eyewitness account
+
+> [!note]- Mason’s recollection (years after the prior campaign; not a verbatim transcript)
+> - Party enters the ritual room and finds Warrick. Wonder reveals herself as his wife and tears the sword away from Weary, causing pain and soul damage.
+> - Warrick begins casting as combat ensues. A portal appears very early, apparently showing a hellish army advancing toward it. There was a countdown before arrival (Mason tentatively recalls ten turns initially, not a confirmed mechanic; the DM adjusted the scene).
+> - Before the army reaches the portal, it abruptly shuts and a spell appears to be cast. Warrick teleports himself and Wonder away. The party emerges to discover the spires.
+> - Mason did **not witness a sacrifice**. The group left believing the apparent army might have been a trick; the reality of the army or portal was not demonstrated either way.
+>
+> Source: [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-27 - Post-Review Owner Relay|December 27 owner-relayed clarifications]]. This is earlier-campaign recollection, with the order approximate. No exact countdown, unseen caster, soul, sacrifice or mechanism is established.
+
+## Subsequent testimony
+
+- S15.5 [[A Nice Chat with the Pirate King]] (private to Weary): Graves claims an uncorrupted living soul was required, calls the spell irreversible and reports worsening seas and body-harvesting golems.
+- S19 [[Travel & Lore for Weary]]: Warrick says a fiend gave him a spell, that opening a gateway to Hell was the expected bargain, that he accidentally raised the spires, and that it needed a living person. The sentence about his supposed patron is interrupted and ambiguous.
+- S28 [[To the Infinidungeon!]]: Warrick’s connection to the Sovereign feels different. S57 [[The Gay Clicker]]: Narci explicitly describes helping Warrick through the Sovereign’s deception. Mason confirms Warrick’s patron was the Sovereign and Wonder’s was Gideon.
+- S91 supplemental (restricted, Dec 19): Wiley says the spell gone wrong **allowed** the spires to be raised because a portal was needed; an unnamed undead actor could not raise them, and the writing required a mortal to “basically sacrifice” (unfinished wording). Exact caster/subject/cost and identity of the undead actor remain unknown.
+
+The revised working hypothesis separates opening the portal from raising the spires, without assuming two distinct spells or agents. See [[Warrick’s Ritual and the Sovereign Theory]] and [[Planar Boundary Manipulation Theory]].
+
 ## Open historical questions and evidence boundaries
 
-See [[The Necrotic Spires]] for the unresolved nature and effects of the spires, [[Destroy the Spires]] for the completed minimum objective, and [[Sever the Planar Connection]] for the broader operational objective. Do not establish the ritual’s hidden mechanism, the responsible power or a confirmed end to planar convergence from this historical record. Later evidence after the S90 freeze is reserved for integration.
+See [[The Necrotic Spires]] for the unresolved nature and effects of the spires, [[Destroy the Spires]] for the completed minimum objective, and [[Sever the Planar Connection]] for the broader operational objective. Do not establish the ritual’s hidden mechanism, the responsible power or a confirmed end to planar convergence from this historical record. The December 27 supplement above is post-review Production evidence; it does not establish a definitive hidden mechanism.

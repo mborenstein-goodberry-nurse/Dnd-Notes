@@ -29,8 +29,8 @@ relations:
   type: Mother-in-law
   certainty: Confirmed
 - person: '[[Worlds/Astodan/People/Gideon|Gideon]]'
-  type: Reported patron; attempted to restore her body
-  certainty: Wonder testimony (Session 27); not independently confirmed
+  type: Historical patron; attempted to restore her body
+  certainty: Wonder testimony (Session 27); Mason confirms patron December 27
 - person: '[[Worlds/Astodan/People/Havoc|Havoc]]'
   type: Entity whose sword she removed from Weary
   certainty: Retrospective history
@@ -75,7 +75,7 @@ tags: []
 
 ## Description
 
-A blue female tiefling; the original person-of-interest entry identifies her as a **Celestial Warlock** (patron **not known at that earlier checkpoint**). In Session 27 she names [[Worlds/Astodan/People/Gideon|Gideon]] as her patron, a claim not independently confirmed. She is married to [[Warrick]], as she identifies herself in Session 27, consistent with the player’s retrospective account. Earlier notes called them companions; that historical wording is superseded. She traveled with the adventuring party during the original Astodan-series campaign, concealing her role as an accomplice.
+A blue female tiefling; the original person-of-interest entry identifies her as a **Celestial Warlock** (patron **not known at that earlier checkpoint**). In Session 27 she names [[Worlds/Astodan/People/Gideon|Gideon]] as her patron (also confirmed by Mason in the December 27 retrospective). She is married to [[Warrick]], as she identifies herself in Session 27, consistent with the player’s retrospective account. Earlier notes called them companions; that historical wording is superseded. She traveled with the adventuring party during the original Astodan-series campaign, concealing her role as an accomplice.
 
 
 ## Relationships & Affiliations
@@ -327,3 +327,6 @@ Her subsequent fate and the sword's whereabouts are not established at the openi
 
 > [!note]- Identity and chronology
 > **Luz and Wonder are one person**, not two independent NPCs. This note is the established identity; the pre-revelation [[Worlds/Astodan/People/Luz|Luz]] note is preserved as a non-roster historical reference, while Wonder remains the single canonical NPC. Do not reveal Wonder's identity inside Session 23–24 narratives.
+
+> [!warning]- December 27 ritual recollection (OOC)
+> Mason recalls that Wonder revealed her marriage to Warrick, took Havoc’s sword from Weary, and escaped with Warrick when he teleported them away after the portal closed. No specific sacrifice or her subsequent disappearance is established by this sequence. See [[Raising of the Necrotic Spires]]. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-27 - Post-Review Owner Relay|December 27 owner-relayed clarifications]].

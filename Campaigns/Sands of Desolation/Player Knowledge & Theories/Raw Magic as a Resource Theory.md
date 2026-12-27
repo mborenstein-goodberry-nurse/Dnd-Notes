@@ -119,3 +119,7 @@ Identify whether other beings channel raw energy directly; compare power sources
 - `SOD Session 90 Experimental Gloryholes (transcribed on 12-Dec-2026 00-04-19).txt`.
 - `Session 91 Supplemental (transcribed on 19-Dec-2026 01-03-21).txt`.
 - December 15 Production supplemental update (kraken’s arcane contribution); the exact process remains unknown.
+
+## December 27 — further comparisons
+
+The broader review adds costs, biological augmentation and control of corrupted faith as potential examples of applied resource manipulation; see [[Faith, Life and Magic as Power Theory]] and [[Scorpinox Magical Infrastructure Theory]]. **Weary and Grayson remain the strongest explicit personal raw-magic examples**. Do not count a generic magical discharge, elemental spell or unfamiliar signature as a confirmed instance of the same energy. No additional named individual has been confirmed to channel the same primordial raw energy as Weary.

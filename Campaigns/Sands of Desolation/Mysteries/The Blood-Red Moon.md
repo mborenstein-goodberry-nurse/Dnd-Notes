@@ -38,6 +38,9 @@ tags: []
 
 - **[[Hit the Ground Running]] (Session 68):** Near the capital, failed **DC 15 Wisdom saving throws** cause hallucinations and disadvantage on all ability checks. Affected characters perceive armored manticores as griffins. True Seeing ends Veldrin’s hallucinations and disadvantage. The cause, source, reach and duration remain unestablished; no confirmed link to Biara or the armor markings.
 
+> [!note]- December 27 cross-session comparison (player-level)
+> In S6 [[A Second Session has Hit the Towers]], B10 describes Weary’s private Lunitari vision beginning as the moon becomes “red blood,” after which the world gives way. Compare the S68 shared hallucinations (True Seeing countered their effect for Veldrin). This is a recovered parallel, not proof of a single phenomenon, source, or a connection to Lunitari/planar merging. See [[Stellar Alignment and Planar Access Theory]].
+
 ## Discoveries
 
 ### Sessions Referencing This Mystery

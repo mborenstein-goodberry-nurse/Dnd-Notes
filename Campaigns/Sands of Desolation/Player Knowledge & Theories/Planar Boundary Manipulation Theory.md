@@ -86,7 +86,7 @@ Planar boundaries may be manipulable parts of Astodan’s cosmology, not merely 
 | [[Hallowed Bastion]] (S83) | Wasabi experiences what seems to be a change of plane or dimension on crossing its wall. | Possible local boundary or concealed space; structure unconfirmed. |
 | [[Necropolis Elemental Crystal Fragment]] (S91) | Parent crystal’s necrotic casing resonates with interplanar voids and houses primordial elemental energy. | Possible containment using interplanar properties; fragment itself not confirmed functional. |
 
-The S91 supplemental states that Warrick’s spell going wrong enabled the spires, and the ritual required a portal and a mortal caster that the undead actor could not supply. The original plan, soul used and exact mechanism remain unresolved. This is not evidence that Warrick consciously controlled the final convergence.
+The S91 supplemental states that Warrick’s spell going wrong enabled the spires, and the spire-raising required a portal and a mortal component unavailable to an unnamed undead actor; the exact nature of the incomplete casting/sacrifice requirement is unresolved. The original plan, soul used and exact mechanism remain unresolved. This is not evidence that Warrick consciously controlled the final convergence.
 
 ## Environmental Foreshadowing
 
@@ -120,3 +120,12 @@ A connection could be a prerequisite for some larger ritual, an effect of it, or
 - [[Scorpinox Magical Infrastructure Theory]]
 - [[The Missing Army Theory]]
 - [[Beyond the Veil - Foreshadowing Working Notes]]
+
+## December 27 — extended boundary clues
+
+- S15.5 Graves reports worsening seas after the spires appeared. This predates S58/S68.5 receding-seas observations and may indicate environmental change extending beyond later merger activation; rough seas and receding seas are not the same event.
+- S44 [[Touching Kona's Wood]] reports floating metallic platforms near a spire; S52 sky fractures around the Bauble; S57 the sky shatters amid the attack and Narci describes land upheaving into dark continents in the sky. These are candidate structural disturbances, not a chain of confirmed causation.
+- S63 green haze above the Shadowfell may denote another plane becoming visible or another landmass suspended overhead. This would make it a diagnostic symptom, not proof of its identity. Check changes after beacon destruction.
+- S6 blood-red moon accompanies Weary’s private Lunitari vision; S68 actual shared hallucinations coincide with blood moon. Could be manifestations of magically altered perception, thin boundaries, related divine phenomena, or simply a repeated visual motif. See [[Stellar Alignment and Planar Access Theory]].
+- The original ritual portal, apparent army, sudden closure and later spires suggest portal formation and spire activation can be distinct phases. See [[Warrick’s Ritual and the Sovereign Theory]].
+- The Fox’s S75 claim that a lich seeks easy access to both planes is compatible with, not independent proof of, the restricted world-reset motive. For expedition priorities see [[Shadowfell Investigation and Planar Convergence Theory]].

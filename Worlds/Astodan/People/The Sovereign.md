@@ -327,3 +327,6 @@ Dead as of S56; two remaining discovered beating hearts are destroyed in S57, wi
 
 > [!warning]- ✧ Out-of-Character Knowledge
 > *Player-only information. Record the source of each revelation and do not treat it as party knowledge.*
+
+> [!warning]- Recovered prior connection and deception (December 27 review)
+> Mason identifies the Sovereign as Warrick’s historical patron. S28 [[To the Infinidungeon!]] records Warrick’s changed sense of connection after the Sovereign’s earlier defeat. The S57 [[The Gay Clicker]] letter from Narci to Warrick explicitly mentions “the deception of the Sovereign.” Its nature, timing and link to the ritual remain unknown. Narci’s conclusion that the Sovereign and Gideon protected the orb halves from undead is a material counterpoint to intentional spire-raising. See [[Warrick’s Ritual and the Sovereign Theory]]; no change to Sovereign’s death status. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-27 - Post-Review Owner Relay|December 27 owner-relayed clarifications]].

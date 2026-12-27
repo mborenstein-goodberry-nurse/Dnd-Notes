@@ -116,3 +116,12 @@ The Necropolis experiments’ stated goal of altering life might extend beyond c
 - [[Raw Magic as a Resource Theory]]
 - [[Scorpinox Magical Infrastructure Theory]]
 - [[Beyond the Veil - Foreshadowing Working Notes]]
+
+## December 27 — other identity and body comparisons
+
+- S29 Evil Noisy Owlbear’s counterpart, S36 original Owlbear’s death, and S71 the other Owlbear reportedly killing Bearcrest: an independent duplicate pattern worth distinguishing from Weary’s temporary shared-resource copy, which remerged.
+- S2 Falatir reportedly felt a barely familiar beckoning near the graveyard crossroads, before receiving the soul shard in S4. A connection to the shard is a possible retrospective interpretation, not an identification.
+- Emily’s preliminary one-shot report describes Arthur’s “redeemer” as a protective soul-shell, powered by beholders and potentially disruptable with bottled beholder dream essence. This would add a case of a soul being housed and ejected from a construct; details not yet corroborated. [[Find and Return Arthur]] and [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12 - Emily Preliminary One-Shot Texts.txt|Emily’s preliminary one-shot texts]].
+- The tentatively recovered name Wuflric/Wulfric may pertain to Soren’s past identity; preserve this as a lead only, not an alias. The earlier trio-origin boundaries remain in force.
+
+Compare [[Faith, Life and Magic as Power Theory]] for distinctions between identity and energy.

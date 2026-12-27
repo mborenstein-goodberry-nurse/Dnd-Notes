@@ -695,7 +695,7 @@ if (results.length) {
 - **[[The Penny Drops]] (Session 82):** The party survives the aerial emergency and reunites on a dune overlooking the city. Cause of the storm unknown.
 
 - **[[Daniel's Last Session]] (Session 83):** Magical sandstorm surrounds the Necropolis; group reaches the walls.
-- **[[Anyone and Everyone]] (Session 84):** Party recalls historical body-grafting practices: people traveled to the Necropolis arena and took parts from fallen enslaved combatants. No broader present-day survey.
+- **[[Anyone and Everyone]] (Session 84):** Party recalls historical body-grafting practices: people of the Gilded Lands took parts from defeated combatants to graft onto themselves, with the arena discussed in S84. Mason clarifies the practice as associated with the people of the Gilded Lands, not necessarily a practice unique to the Necropolis institution; exact attribution and prevalence are uncertain. Compare the skin grafters/flesh takers described in [[Happy Hunger Games!]] (S3). No broader present-day survey.
 
 ## Additional Details
 

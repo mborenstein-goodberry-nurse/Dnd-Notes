@@ -157,7 +157,7 @@ Higher-level multiclass slots do not establish access to spells of that level fr
 
 HP, AC, class-feature uses, item charges and free-cast availability are not shown in the screenshots; verify those separately.
 
-**Session 91 closing condition checkpoint:** Permanent Dexterity **19** (S90); permanent **+2 Wisdom score** (S91, December 19 sheet displays WIS 16; whether it already includes the surge is unverified; do not add +2 again); gills from a resolved neutral surge, duration and mechanical effect unknown. Reptilian appearance from S90 had no observed mechanical change; resolution not established. Pendant: **1/3**, Neutral 13 stored and its effect unrevealed. Verify current Surge Die, Sorcery Points, HP and remaining spell slots directly on Roll20; the starting-slot snapshot above is historical.
+**Session 91 closing condition checkpoint:** Permanent Dexterity **19** (S90); permanent **+2 Wisdom score** (S91; Mason confirms the December 19 sheet’s **WIS 16** already includes the surge); gills from a resolved neutral surge temporarily grant underwater breathing, exact expiry unknown. Reptilian appearance from S90 had no observed mechanical change; resolution not established. Pendant: **1/3**, Neutral 13 stored and its effect unrevealed. Verify current Surge Die, Sorcery Points, HP and remaining spell slots directly on Roll20; the starting-slot snapshot above is historical.
 
 ### Equipment & Combat Reference
 
@@ -207,3 +207,5 @@ HP, AC, class-feature uses, item charges and free-cast availability are not show
 
 > [!note]- Reference evidence
 > [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-19 Weary - Character Sheet.pdf|December 19 character sheet]] (pp. 1–3 and 6–8); owner-supplied Production reference December 19, including December 18 preparation screenshot transcription. Build evidence established by owner confirmation and S88 advancement. The later sheet is not a historical S90 snapshot; S91 pendant storage, Wisdom and physical condition changes are separately dated above.
+
+**Post-session clarification (December 27):** Gills expected to expire by next session but no actual expiration observed; reptilian duration remains undetermined. Do not change the Tiefling ancestry or add another +2 Wisdom. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-27 - Post-Review Owner Relay|December 27 owner-relayed clarifications]].

@@ -66,6 +66,9 @@ At the Session 80.5 checkpoint, the traveling parties' Presumed Dead roster stat
 
 - **[[Krack a Lackin]] (Session 89):** Damien sends Diane a plea for help, reporting that Arthur, Soren and he are locked in the Pirate Kingdom and warning her not to reveal that she knows they are there. Diane replies asking for their whereabouts and promising help. No response follows. Diane subsequently tells the Material Plane companions that the trio are reportedly alive, imprisoned and in danger; the party discusses the need to resolve the Necropolis threat before departing. Damien’s warning concerns alerting the captors to their knowledge, not necessarily withholding the plea from companions. This is shared Material Plane evidence of reported survival, not independent confirmation of the trio’s physical state, location or captors. The Shadowfell party is not established to know the message. Their status is now Missing; the original body remains destroyed. See [[Find and Return Arthur]].
 
+> [!warning]- December preliminary private one-shot report (OOC)
+> Emily reports Arthur inside a soul-protecting “redeemer” and proposes a potential ejection method using [[Beholder Piss]]. She also tentatively identifies a possible earlier name for Soren (Wuflric/Wulfric) after a conversation with Zayn. These leads do not establish a completed extraction, chronology, identity or mechanism of the original separation. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12 - Emily Preliminary One-Shot Texts.txt|Emily’s preliminary one-shot texts]].
+
 ## Discoveries
 
 ### Sessions Referencing This Mystery

@@ -5,8 +5,8 @@ date: 11-18-2026
 world: Astodan
 campaigns:
 - Sands of Desolation
-status: Alive
-statusAsOf: '[[We Go Under Mourn]]'
+status: Dead
+statusAsOf: '[[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-27 - Post-Review Owner Relay|DM confirmation — 12-24-2026]]'
 attitude: Helpful
 location: '[[Gaia''s Cradle]]'
 home: null
@@ -23,8 +23,8 @@ relations:
   type: Divine patron; Creator served as Chosen
   certainty: Confirmed (S52; servant in S19)
 - person: '[[Worlds/Astodan/People/Warrick|Warrick]]'
-  type: Pupil; proposed successor
-  certainty: Mentorship confirmed; intended succession (Session 57)
+  type: Pupil; successor as Chosen of Vigor (OOC)
+  certainty: Mentorship and S57 intent established; title confirmed by Wiley Dec 24, OOC
 - person: '[[Worlds/Astodan/People/Skeletor|Skeletor]]'
   type: Adversary who grievously wounded her and stole the orb
   certainty: Observed S57; name retrospectively identified
@@ -32,7 +32,7 @@ relations:
   type: Guide she assigned to the Shadowfell expedition
   certainty: S63 observed; no continuing employment or formal affiliation
 aliases: []
-summary: Blind monk and shaman; Vigor's Chosen, protector of the continent and mentor to Warrick.
+summary: 'Blind monk and shaman; former Chosen of Vigor and mentor to Warrick. Death confirmed by Wiley on December 24 (OOC).'
 portrait: null
 tags: []
 ---
@@ -70,7 +70,7 @@ tags: []
 
 ## Description
 
-Narci is a **blind monk and shaman**, the Chosen of [[Vigor]]. Calm, reflective and advisory, she guides others through personal uncertainty and can restore memories, though not necessarily a missing soul. Trained by her predecessor, she is bound to the continent and ordinarily acts as protector and guide within the limits of her divine role. [[Bastion]] grants her sight within [[The Bauble]]. Warrick reports that her mentorship helped him change and that she is helping Wonder. She survived grievous injury during the theft of the orb from the [[Tree of Life]] and intends to pass her mantle to [[Warrick]]; the succession is not established as complete. She also directs the Shadowfell expedition against the Fox and communicates with the adventurers through an illusory firefly. The limits of that remote communication are unknown.
+Narci was a **blind monk and shaman**, the former Chosen of [[Vigor]]. Calm, reflective and advisory, she guides others through personal uncertainty and can restore memories, though not necessarily a missing soul. Trained by her predecessor, she is bound to the continent and ordinarily acts as protector and guide within the limits of her divine role. [[Bastion]] grants her sight within [[The Bauble]]. Warrick reports that her mentorship helped him change and that she is helping Wonder. She was stabilized and regained consciousness after grievous injury during the theft of the orb from the [[Tree of Life]] and intended to pass her mantle to [[Warrick]]. Wiley later confirmed her death and Warrick’s succession out of character; the exact in-world death and transfer dates are unknown. She also directs the Shadowfell expedition against the Fox and communicates with the adventurers through an illusory firefly. The limits of that remote communication are unknown.
 
 ## Relationships & Affiliations
 ```dataviewjs
@@ -332,3 +332,6 @@ if (mysteries.length) {
 > Emily explains Vigor’s mentor/mentee succession through a nonlethal duel. Her response to Mason’s inference regarding Narci training Warrick is suggestive, but the existing Session 57 letter already establishes intent to pass her mantle. No evidence a qualifying duel or transfer has occurred.
 >
 > *Source: [[Reconstruction/Sands of Desolation/Live Session Records/Session 91 - Reconstruction Record|Session 91 reconstruction record]].*
+
+> [!warning]- December 24 DM confirmation — death and succession (OOC)
+> Wiley: “Merry Christmas Eve, did you know narsay is dead and Warrick holds the chosen of vigor title now?” In follow-up he states her death had been alluded to and that the wound was fatal. This supersedes the prior current Alive status, not the S57 witnessed stabilization, regained consciousness or later recorded guidance. The actual death date, place and transfer circumstances remain unestablished; no duel or posthumous manifestation inferred. Mason interprets the unrelated remark about losing another as a celebrity joke, not another NPC death. The party’s knowledge of the death and succession is not established. Last known location retained as historical whereabouts. [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-27 - Post-Review Owner Relay|December 27 owner-relayed clarifications]].

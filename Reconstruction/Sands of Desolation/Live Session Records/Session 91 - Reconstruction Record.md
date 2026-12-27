@@ -369,3 +369,7 @@ The mysterious coins are not fox coins confirmed, could be similar to what [[Pho
 
 <!-- Record unanswered questions raised during play. Link recurring mysteries to dedicated notes; keep theories elsewhere. -->
 ~~~~
+
+## December 27 Production supplemental reconciliation
+
+Owner confirms WIS 16 includes the +2, gills temporarily grant underwater breathing (expiry unknown), and Grayson retains the transformed axe. Emily reports his intended target now Xerac instead of Graves (OOC only); not a Chosen appointment. Wiley confirms Narci's death and Warrick as Chosen December 24 (OOC, actual death and succession timing unknown). Refine the earlier mortal-caster paraphrase: S91 transcript records a portal needed, unnamed undead actor unable to raise the spires, and incomplete wording about a mortal to “basically sacrifice”; exact caster/subject/cost unresolved. No subsequent gameplay added to S91. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-27 - Production Supplemental Update|December 27 Production supplemental update]].

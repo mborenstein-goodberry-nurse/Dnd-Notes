@@ -114,3 +114,7 @@ Unconfirmed player/archivist theory. Link to [[The Emptying Necropolis]]; do not
 - **2026-12-15–16:** Initial hypothesis and alternatives recorded after the DM call and Production supplemental review; no outcome established.
 
 - **2026-12-16:** Mason and Emily expand the possible destinations and discuss Astofen’s private ritual as a potential strategic motive. All destination hypotheses remain unconfirmed. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].
+
+## December 27 — precursor evidence
+
+Early corpse and body-part collection (S2, S3, S15.5) plus the S13 augmented-undead recognition strengthen the idea that military or experimental preparations were ongoing before the recent merger. The recurrence of augmentation is not evidence that every corpse was delivered to Hallowed Bastion, that the entire missing army was consumed, or that regional grafting and the Necropolis are one organization. Consider mobilization, repurposing/ritual use, reserves and independent activity as competing explanations. See [[Scorpinox Magical Infrastructure Theory]] and [[Faith, Life and Magic as Power Theory]].

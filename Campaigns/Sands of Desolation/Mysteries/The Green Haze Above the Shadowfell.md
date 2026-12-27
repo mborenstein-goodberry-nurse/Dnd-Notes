@@ -33,6 +33,9 @@ tags: []
 
 - **[[We Go Under Mourn]] (Session 63):** The expedition observes a greenish haze resembling distant land far above the Shadowfell and beyond their immediate reach. Its nature and relationship to other planes are not identified. A connection to the merger is a question, not an established fact.
 
+> [!note]- December 27 theory comparison (player-level)
+> The S57 recorded account of the Wastes describes land upheaving into dark continents in the sky; S63’s unusual overhead green haze looks like distant land. A24 describes it as “land in the far distance that you’re slowly getting closer to”; it is said to be miles above and unreachable. Whether this comparison described actual movement is unknown. If the planes visibly overlap, the haze could be the Material Plane or displaced land, but there is no verified identification or evidence that it changed after destruction of the beacons. Compare [[Planar Boundary Manipulation Theory]] and [[Shadowfell Investigation and Planar Convergence Theory]].
+
 ## Discoveries
 
 ### Sessions Referencing This Mystery

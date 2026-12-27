@@ -79,6 +79,9 @@ At Arthur's family farm, [[Diane]] and [[Weary]] tell [[Stan Callahan-Morgan]] a
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** In the post-session scene Diane reiterates that Arthur, Damien and Soren are in danger and need rescue, especially given their role in opposing planar convergence. Grayson proposes the Dwarven Forge; no agreed rescue route or further Sending reply.
 
+> [!warning]- Preliminary private one-shot lead (OOC; December 2026)
+> Emily describes Arthur inside a “redeemer” protective soul-shell and says beholder dream essence can disrupt the device via its open eye hole long enough for him to operate an eject lever. Mason confirms Diane and Weary retain [[Beholder Piss]]. A promising lead, **not yet verified or disclosed to the Material Plane party**; exact location, dose/form, access route, outcome and current captivity remain unknown. Do not check off the rescue step or change priority. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12 - Emily Preliminary One-Shot Texts.txt|Emily’s preliminary one-shot texts]] and [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-27 - Production Supplemental Update|December 27 Production supplemental update]].
+
 #### Rewards
 
 No external reward established.
