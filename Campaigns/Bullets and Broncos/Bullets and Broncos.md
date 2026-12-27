@@ -4,7 +4,7 @@ date: 04-28-2026
 world: Ithredell
 campaign: Bullets and Broncos
 status: Active
-role: player
+role: Player
 system: D&D 5e
 banner: z_Assets/Bullets and Broncos/Bullets and Broncos.png
 banner-height: 650

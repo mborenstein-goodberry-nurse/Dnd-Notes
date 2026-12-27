@@ -4,7 +4,7 @@ date: 05-06-2026
 world: Lily's World
 campaign: Adamarte and Adventurers
 status: Active
-role: player
+role: Player
 system: D&D 5e
 banner: z_Assets/System/RPG Group.jpg
 ---

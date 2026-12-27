@@ -4,7 +4,7 @@ date: 12-01-2025
 world: Astodan
 campaign: Sands of Desolation
 status: Active
-role: player
+role: Player
 system: D&D 5e
 banner: z_Assets/Sands of Desolation/Sands of Desolation.png
 banner-height: 625

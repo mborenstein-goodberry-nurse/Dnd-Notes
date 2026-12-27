@@ -4,7 +4,7 @@ date: 02-07-2026
 world: Daniel's Monster of the Week
 campaign: The Monster Under Hollow Mountain
 status: Completed
-role: player
+role: Player
 system: Monster of the Week
 banner: "[[Campfire Night.jpg]]"
 banner-height: 625

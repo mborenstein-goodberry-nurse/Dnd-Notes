@@ -3,8 +3,8 @@ type: Campaign
 date: 12-02-2025
 world: Andrew's Pirate World
 campaign: The Privy Privateers
-status: On Hold
-role: player
+status: Completed
+role: Player
 system: D&D 5e
 banner: z_Assets/System/RPG Group.jpg
 ---
