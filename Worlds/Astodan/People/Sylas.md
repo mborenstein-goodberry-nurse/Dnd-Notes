@@ -321,3 +321,8 @@ if (mysteries.length) {
 
 > [!note]- Private character knowledge / reconstruction context
 > [[A Voice in the Void]] (80.5): Zayn tells Arthur that Sylas intervened to save Damien after an accident that nearly killed him and killed a woman. The mechanism, woman’s identity and chronology are not established.
+
+> [!warning]- Session 91.5 — reported trigger-word conditioning (restricted)
+> [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] describes to [[Worlds/Astodan/People/Zayn Elrash|Zayn Elrash]] a trigger-word condition associated with [[Worlds/Astodan/People/Graves Hellborne|Graves]] and Sylas that deprives him of bodily control. Zayn reacts with surprise, saying Sylas proposed such a method and Graves had previously refused it. This is their testimony, not proof of who performed the conditioning. Emily describes the boys as conditioned by Sylas and suspects Graves is also subject to a separate spell; her proposed Sylas → Graves → boys chain remains a theory. The clear cube’s reported intended effect is clarity of mind for Graves by shutting out other voices; no caster, official spell, permanence or effect on the Chosen mantle established. Preserve prior accounts of Sylas making/saving Damien as distinct unresolved evidence.
+>
+> *Sources: [[Campaigns/Sands of Desolation/Session Journal/The Weight of a Mantle|The Weight of a Mantle (Session 91.5)]]; [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-29 - Emily Session 91.5 Follow-Up.txt|Emily’s December 29 follow-up]].*

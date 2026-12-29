@@ -71,6 +71,11 @@ At the Session 80.5 checkpoint, the traveling parties' Presumed Dead roster stat
 
 ## Discoveries
 
+> [!warning]- Session 91.5 — construct protection, conditioning and rescue lead (restricted)
+> [[Worlds/Astodan/People/Zayn Elrash|Zayn]] says he adapted [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]]’s wartime construct to protect Arthur’s soul in gratitude for his earlier rescue. The preliminary name **Redeemer** and ejection mechanism are consistent with the fuller recap: [[Campaigns/Sands of Desolation/Other/Beholder Piss|beholder fluid]] disrupts the eye/dome long enough for Arthur alone to activate its internal ejection mechanism. [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] also reports trigger-word bodily compulsion, and Zayn supplies a clear cube meant to restore [[Worlds/Astodan/People/Graves Hellborne|Graves]]’s mental clarity. Emily suspects an additional spell, and the proposed [[Worlds/Astodan/People/Sylas|Sylas]]/Graves/boys chain remains unproven. These are separate possible mechanisms, not a unified explanation of the original separation, recall, soul fusion or personal identities. No successful extraction, restored independent bodies or reunion has occurred, and the traveling parties do not know these new details. [[Campaigns/Sands of Desolation/Quest Board/Find and Return Arthur|Find and Return Arthur]] remains active; do not mark off a rescue step or alter the Partially Answered status.
+>
+> *Sources: [[Campaigns/Sands of Desolation/Session Journal/The Weight of a Mantle|The Weight of a Mantle (Session 91.5)]]; [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-29 - Emily Session 91.5 Follow-Up.txt|Emily’s December 29 follow-up]]; [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12 - Emily Preliminary One-Shot Texts.txt|Emily’s preliminary one-shot texts]].*
+
 ### Sessions Referencing This Mystery
 ```dataviewjs
 const current = dv.current();

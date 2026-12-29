@@ -315,3 +315,8 @@ An invitation demonstrates access to the royal gathering but not personal attend
 
 > [!warning]- Stage 2 — restricted supplemental evidence
 > Emily’s May 13, 2026 description identifies Karnet as a tiefling, widely traveled and highly knowledgeable, and characterizes him as somewhat suspicious. This is retrospective player testimony, not evidence of allegiance or confirmation that Karnet is Skeletor. Her old group roster named Drax; Wiley’s later correction confirms Thrax.
+
+> [!warning]- Session 91.5 — historical Chosen evidence (restricted)
+> [[Campaigns/Sands of Desolation/Session Journal/The Weight of a Mantle|The Weight of a Mantle (Session 91.5)]]: [[Worlds/Astodan/People/Zayn Elrash|Zayn]]’s five historical Chosen overlap [[Worlds/Astodan/Organizations/Arcana Unleashed|Arcana Unleashed]]’s roster in four names, with [[Worlds/Astodan/People/Skeletor|Skeletor]] instead of Karnet. The discrepancy is additional circumstantial evidence for [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Karnet Is Skeletor Theory|Karnet Is Skeletor Theory]], not a statement by Zayn that the two are the same or that Karnet held [[Worlds/Astodan/People/Guile|Guile]]. No merged identity, alias, present allegiance or new location.
+>
+> *Sources: [[Campaigns/Sands of Desolation/Session Journal/The Weight of a Mantle|The Weight of a Mantle (Session 91.5)]].*

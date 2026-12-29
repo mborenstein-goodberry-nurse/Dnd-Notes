@@ -357,3 +357,8 @@ The combined form’s earlier attack on Diane’s childhood home is a supported 
 
 > [!warning]- December 16, 2026 — restricted player clarification (OOC)
 > Emily describes Thrax and [[Worlds/Astodan/People/Drax|Drax]] as having overrun or taken control of the [[Worlds/Astodan/Places/Dwarven Forge|Dwarven Forge]], characterizing it as effectively their kingdom. This is a player-reported territorial development without independent confirmation of its date, scope, political office, military or administrative mechanism, or the brothers’ present locations. Existing location, status, attitude and affiliations remain unchanged; this is not retroactive proof that their earlier Mechanical Wonders role amounted to rule over the kingdom. [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].
+
+> [!warning]- Session 91.5 — historical Chosen evidence (restricted)
+> [[Worlds/Astodan/People/Zayn Elrash|Zayn]] privately names Thrax as a historical Chosen of Vigor in [[Campaigns/Sands of Desolation/Session Journal/The Weight of a Mantle|The Weight of a Mantle (Session 91.5)]]. This is a reported designation prior to the separately evidenced later [[Worlds/Astodan/People/Narci|Narci]]/[[Worlds/Astodan/People/Warrick|Warrick]] history, with no transfer dates or mechanism established. It does not assign [[Worlds/Astodan/People/Drax|Drax]] the same title or membership, alter the combined form or prove the shared-person chronology. See [[Worlds/Astodan/People/Vigor|Vigor]].
+>
+> *Sources: [[Campaigns/Sands of Desolation/Session Journal/The Weight of a Mantle|The Weight of a Mantle (Session 91.5)]].*

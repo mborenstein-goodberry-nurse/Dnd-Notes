@@ -54,6 +54,11 @@ tags: []
 
 ## Discoveries
 
+> [!warning]- Session 91.5 — further maternal and paternal testimony (restricted)
+> Xander’s mother tells [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] that she still regards him as her son; [[Worlds/Astodan/People/Zayn Elrash|Zayn]] refers to [[Worlds/Astodan/People/Graves Hellborne|Graves]] as Damien’s father. The earlier preliminary text reports a private meal where Graves had cried because he thought his son and daughter had left the kingdom. These are additional family-relationship clues, not confirmation of biological parentage, the named wives’ identities, the identity of the child in the S46 demand, or which soul Graves sought. Keep the three individuals distinct and preserve private boundaries.
+>
+> *Sources: [[Campaigns/Sands of Desolation/Session Journal/The Weight of a Mantle|The Weight of a Mantle (Session 91.5)]]; [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12 - Emily Preliminary One-Shot Texts.txt|Emily’s preliminary one-shot texts]].*
+
 ### Sessions Referencing This Mystery
 ```dataviewjs
 const current = dv.current();

@@ -46,6 +46,11 @@ tags: []
 
 ## Discoveries
 
+> [!warning]- Session 91.5 — prior Chosen designation (restricted)
+> [[Worlds/Astodan/People/Zayn Elrash|Zayn]] names [[Worlds/Astodan/People/Godric Griffith|Godric Griffith]] as a historical Chosen of [[Worlds/Astodan/People/Purity|Purity]]. This is a lead about an earlier role, not proof of Godric’s present divinity, current mantle, fate after the war or relationship between Chosen status and [[Campaigns/Sands of Desolation/The Party/Wynn|Wynn]]’s patronage. Earlier claims that Purity always had the same Chosen require reconciliation, not a new current appointment. No direct sighting or change to mystery status.
+>
+> *Sources: [[Campaigns/Sands of Desolation/Session Journal/The Weight of a Mantle|The Weight of a Mantle (Session 91.5)]]; [[Worlds/Astodan/People/Purity|Purity]].*
+
 ### Sessions Referencing This Mystery
 ```dataviewjs
 const current = dv.current();

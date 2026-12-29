@@ -330,3 +330,8 @@ The metallic object embedded in Skeletor’s ribcage is distinct from the spike 
 > Emily separately speculates that Skeletor might be trying to restore people lost in the ancient catastrophe; she explicitly says she does not know. Do not establish a spouse, children, resurrection plan, historical life span, or identify him with Karnet on the basis of the conversation. Nor does this establish that the Fox or every ally shares his goal.
 >
 > See [[Campaigns/Sands of Desolation/Mysteries/The Necrotic Spires|The Necrotic Spires]], [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Missing Army Theory|The Missing Army Theory]], and [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-16 - Production Supplemental Update|December 16 Production supplemental update]].
+
+> [!warning]- Session 91.5 — historical Chosen evidence (restricted)
+> [[Worlds/Astodan/People/Zayn Elrash|Zayn]] names Skeletor as a historical Chosen of [[Worlds/Astodan/People/Guile|Guile]] in [[Campaigns/Sands of Desolation/Session Journal/The Weight of a Mantle|The Weight of a Mantle (Session 91.5)]]; his present title, exact tenure, selection route and motives then remain unknown. Four of the five historical bearer names overlap the established [[Worlds/Astodan/Organizations/Arcana Unleashed|Arcana Unleashed]] roster; Skeletor appears instead of [[Worlds/Astodan/People/Karnet|Karnet]]. This strengthens [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Karnet Is Skeletor Theory|Karnet Is Skeletor Theory]] circumstantially, not an identity or historical membership confirmation. Keep both records separate.
+>
+> *Sources: [[Campaigns/Sands of Desolation/Session Journal/The Weight of a Mantle|The Weight of a Mantle (Session 91.5)]].*

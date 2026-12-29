@@ -40,6 +40,11 @@ No in-world discovery date is assigned. Maintain separate identities until suppo
 
 ## Discoveries
 
+> [!warning]- Session 91.5 — five-name discrepancy (restricted)
+> [[Worlds/Astodan/People/Zayn Elrash|Zayn]] names four people in common with the historical [[Worlds/Astodan/Organizations/Arcana Unleashed|Arcana Unleashed]] roster; the unmatched names are [[Worlds/Astodan/People/Skeletor|Skeletor]] and [[Worlds/Astodan/People/Karnet|Karnet]] respectively. The mismatch increases circumstantial support for [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Karnet Is Skeletor Theory|Karnet Is Skeletor Theory]]; it is not explicit identity confirmation or proof the two rosters describe the same group. No in-character identity discovery, alias or status change.
+>
+> *Sources: [[Campaigns/Sands of Desolation/Session Journal/The Weight of a Mantle|The Weight of a Mantle (Session 91.5)]].*
+
 ### Sessions Referencing This Mystery
 ```dataviewjs
 const current = dv.current();

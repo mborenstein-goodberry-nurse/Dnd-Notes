@@ -52,6 +52,11 @@ tags: []
 
 ## Discoveries
 
+> [!warning]- Session 91.5 — restricted evidence of a common historical undertaking
+> [[Worlds/Astodan/People/Zayn Elrash|Zayn]] names five historical Chosen who took up their mantles together to stop a major named event. Four are corroborated members of [[Worlds/Astodan/Organizations/Arcana Unleashed|Arcana Unleashed]]; [[Worlds/Astodan/People/Skeletor|Skeletor]] is the different fifth name and [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Karnet Is Skeletor Theory|Karnet Is Skeletor Theory]] remains unconfirmed. Emily knows what happened OOC but clarifies that [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] and [[Campaigns/Sands of Desolation/Other/Soren|Soren]] do not; she cannot recall the event name. This is an important lead about a later or earlier collective undertaking, not proof why Arcana Unleashed originally formed, why it disbanded, whether it succeeded or whether the event was the [[Worlds/Astodan/History/Equalizer War|Equalizer War]]. No spoiler outreach, public discovery date or status change.
+>
+> *Sources: [[Campaigns/Sands of Desolation/Session Journal/The Weight of a Mantle|The Weight of a Mantle (Session 91.5)]]; [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-29 - Emily Session 91.5 Follow-Up.txt|Emily’s December 29 follow-up]].*
+
 ### Sessions Referencing This Mystery
 ```dataviewjs
 const current = dv.current();

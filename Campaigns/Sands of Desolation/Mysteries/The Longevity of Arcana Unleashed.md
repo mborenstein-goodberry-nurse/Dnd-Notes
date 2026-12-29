@@ -50,6 +50,11 @@ tags: []
 
 ## Discoveries
 
+> [!warning]- Session 91.5 — historical tenure and Zayn’s private presence
+> [[Worlds/Astodan/People/Zayn Elrash|Zayn]] privately appears alive and works in [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]]’s presence, identifying himself as a former Chosen of [[Worlds/Astodan/People/Dread|Dread]]; [[Worlds/Astodan/People/Graves Hellborne|Graves]] is described as the current Chosen of [[Worlds/Astodan/People/Hostility|Hostility]]. Emily provisionally estimates about **80 years** of service for Zayn and **100+ years** for Graves, to be verified. These are approximate tenure estimates, not ages, calendar dates, or a shared longevity mechanism. The historical Chosen roster overlaps four members of [[Worlds/Astodan/Organizations/Arcana Unleashed|Arcana Unleashed]], without confirming [[Worlds/Astodan/People/Karnet|Karnet]]/[[Worlds/Astodan/People/Skeletor|Skeletor]] identity or the present condition of other members. Zayn's private presence does not supersede either traveling party’s public knowledge or establish how he persisted.
+>
+> *Sources: [[Campaigns/Sands of Desolation/Session Journal/The Weight of a Mantle|The Weight of a Mantle (Session 91.5)]]; [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12-29 - Emily Session 91.5 Follow-Up.txt|Emily’s December 29 follow-up]].*
+
 ### Sessions Referencing This Mystery
 ```dataviewjs
 const current = dv.current();

@@ -318,3 +318,8 @@ if (mysteries.length) {
 > Kneels in prayer during the procedure; object and purpose of prayer unknown. Reported vision from Soren’s perspective, not independently verified historical fact or party knowledge.
 
 Missing is an evidence-based exception to the continued-survival presumption: his disappearance after the Equalizer War is explicitly reported. No direct modern sighting, date of disappearance, physical location, ascension, lesser-deity status or Chosen designation is independently established. [[Godric Griffith's Ascension]] remains unresolved; Wynn’s patron testimony is not a physical sighting.
+
+> [!warning]- Session 91.5 — historical Chosen evidence (restricted)
+> [[Worlds/Astodan/People/Zayn Elrash|Zayn]] privately names Godric as a historical Chosen of Purity in [[Campaigns/Sands of Desolation/Session Journal/The Weight of a Mantle|The Weight of a Mantle (Session 91.5)]]. This is a meaningful prior designation, not independently verified contemporary mantle status, a physical sighting, confirmation of ascension or an explanation of [[Campaigns/Sands of Desolation/The Party/Wynn|Wynn]]’s patronage. Reconcile with the earlier Purity same-Chosen statement rather than assuming continued current service. See [[Worlds/Astodan/People/Purity|Purity]] and [[Campaigns/Sands of Desolation/Mysteries/Godric Griffith's Ascension|Godric Griffith’s Ascension]].
+>
+> *Sources: [[Campaigns/Sands of Desolation/Session Journal/The Weight of a Mantle|The Weight of a Mantle (Session 91.5)]].*

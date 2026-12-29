@@ -82,6 +82,11 @@ At Arthur's family farm, [[Diane]] and [[Weary]] tell [[Stan Callahan-Morgan]] a
 > [!warning]- Preliminary private one-shot lead (OOC; December 2026)
 > Emily describes Arthur inside a “redeemer” protective soul-shell and says beholder dream essence can disrupt the device via its open eye hole long enough for him to operate an eject lever. Mason confirms Diane and Weary retain [[Beholder Piss]]. A promising lead, **not yet verified or disclosed to the Material Plane party**; exact location, dose/form, access route, outcome and current captivity remain unknown. Do not check off the rescue step or change priority. See [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12 - Emily Preliminary One-Shot Texts.txt|Emily’s preliminary one-shot texts]] and [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-27 - Production Supplemental Update|December 27 Production supplemental update]].
 
+> [!warning]- Session 91.5 — fuller rescue account (restricted)
+> [[Worlds/Astodan/People/Zayn Elrash|Zayn]] reports that he personally modified [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]]’s wartime construct to protect his soul, and explains the beholder eye/dome and internal ejection mechanism. Only Arthur can operate that mechanism during disruption by [[Campaigns/Sands of Desolation/Other/Beholder Piss|Beholder Piss]]. The earlier written name Redeemer and lever remain reported, with the specific required quantity/form, access route, time window and resulting body unconfirmed. [[Campaigns/Sands of Desolation/The Party/Diane|Diane]] and [[Campaigns/Sands of Desolation/The Party/Weary|Weary]]’s reported fluid possession is a possible resource, not a confirmed transfer or dose. The plan has not been attempted; the Material Plane party has not been told the new details. Preserve the original public rescue request, quest metadata, priority, objectives and reward.
+>
+> *Sources: [[Campaigns/Sands of Desolation/Session Journal/The Weight of a Mantle|The Weight of a Mantle (Session 91.5)]]; [[Reconstruction/Sands of Desolation/Sources/DM & Player Clarifications/2026-12 - Emily Preliminary One-Shot Texts.txt|Emily’s preliminary one-shot texts]].*
+
 #### Rewards
 
 No external reward established.

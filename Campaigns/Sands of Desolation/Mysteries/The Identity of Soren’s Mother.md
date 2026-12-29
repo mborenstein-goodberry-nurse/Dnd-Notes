@@ -38,6 +38,11 @@ tags: []
 
 ## Discoveries
 
+> [!warning]- Session 91.5 — contact through the coin (restricted)
+> [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]] activates the remembered [[The Wanderer's Guide to the Multiverse/Languages/Druidic|Druidic]]-inscribed coin and converses with Xander’s mother, who still recognizes him as her son, regrets leaving him and says she intends to come and help. The earlier [[Campaigns/Sands of Desolation/Session Journal/The Unforgetting|The Unforgetting (Session 86.5)]] coin bore Xander in Druidic; the new report does not repeat its inscription or design. No arrival is established. This sheds light on their relationship, but does not identify the woman as [[Campaigns/Sands of Desolation/Other/Soren|Soren]]’s mother in an independent biological sense, either named wife, her precise condition, or why she left. No public knowledge or mystery status change.
+>
+> *Sources: [[Campaigns/Sands of Desolation/Session Journal/The Weight of a Mantle|The Weight of a Mantle (Session 91.5)]].*
+
 ### Sessions Referencing This Mystery
 ```dataviewjs
 const current = dv.current();
