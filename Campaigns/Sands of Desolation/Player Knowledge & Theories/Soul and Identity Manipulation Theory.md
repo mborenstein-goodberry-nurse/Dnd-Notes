@@ -125,3 +125,8 @@ The Necropolis experiments’ stated goal of altering life might extend beyond c
 - The tentatively recovered name Wuflric/Wulfric may pertain to Soren’s past identity; preserve this as a lead only, not an alias. The earlier trio-origin boundaries remain in force.
 
 Compare [[Faith, Life and Magic as Power Theory]] for distinctions between identity and energy.
+
+> [!warning]- December 29 — body, soul and mind (restricted)
+> Emily’s recollection of [[Worlds/Astodan/Places/The Pit|The Pit]] and experiments for compliance supports comparing body alteration, soul manipulation and mental conditioning as distinct research strands. Graves’s proposed separate spell and clarity cube must be distinguished from mantle influence and the trio’s conditioning; cube untested. Neither common mechanism nor shared project with Necropolis, Drax/Thrax, Intrix, or Fox is established. See [[Campaigns/Sands of Desolation/Session Journal/The Weight of a Mantle|Session 91.5]], [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Scorpinox Magical Infrastructure Theory|Scorpinox Magical Infrastructure Theory]], [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Fox and Black Ichor Theory|The Fox and Black Ichor Theory]], [[Worlds/Astodan/People/Sylas|Sylas]], [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]], [[Worlds/Astodan/People/Zayn Elrash|Zayn Elrash]].
+>
+> Source: [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-29 - Lore and Theory Evidence Supplement|December 29 evidence supplement]].

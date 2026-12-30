@@ -119,3 +119,8 @@ Establish the creator(s), age, intended uses and distinguishing materials of the
 - Early body harvesting, S15.5 desert golems gathering bodies, and the missing army/industrial production suggest long-running demand for bodies. The bodies may be material, soldiers, experimental subjects or resources — none is a confirmed destination or count. See [[The Missing Army Theory]].
 
 Related: [[Warrick’s Ritual and the Sovereign Theory]].
+
+> [!warning]- December 29 — augmented enemies and Sylas’s laboratory (restricted)
+> [[Campaigns/Sands of Desolation/Session Journal/We find Thornwick's Son|Session 13]] B25 confirms similar elemental augmentation from a year or two earlier; Mason retrospectively locates earlier foes approaching [[Worlds/Astodan/Places/Resurgence|Resurgence]]. Sylas’s ambiguous association with that kingdom and technical supply role, plus jars, restraints and surveillance in [[Worlds/Astodan/Places/The Pit|The Pit]], support comparing research. Not proof that Sylas created augmented undead or shares a project with the Necropolis/Scorpinox. Compare [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Warrick’s Ritual and the Sovereign Theory|Warrick’s Ritual and the Sovereign Theory]], [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Soul and Identity Manipulation Theory|Soul and Identity Manipulation Theory]], [[Campaigns/Sands of Desolation/Mysteries/The Necropolis Experiments|The Necropolis Experiments]].
+>
+> Source: [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-29 - Lore and Theory Evidence Supplement|December 29 evidence supplement]].

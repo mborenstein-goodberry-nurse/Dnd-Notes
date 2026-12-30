@@ -319,6 +319,11 @@ Her subsequent fate and the sword's whereabouts are not established at the openi
 - **[[Campaigns/Sands of Desolation/Session Journal/A Soul of Light|A Soul of Light]] (Session 24):** The disembodied woman is temporarily named [[Worlds/Astodan/People/Luz|Luz]] by Jonks; she has incomplete memories and is perceived as a manifest soul. Her real identity is still unknown to the party.
 - **[[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Leaving the Battlefield]] (Session 27 — identity established):** When Isabelle uses the chamber's **release** control, the luminous figure merges into the suspended woman's body, which revives. She identifies herself as **Wonder**, [[Worlds/Astodan/People/Warrick|Warrick]]'s wife, and names [[Worlds/Astodan/People/Gideon|Gideon]] as her patron who helped try to restore her body. The group later escapes the Caldera with her, and she reunites with [[Worlds/Astodan/People/Warrick|Warrick]]. The precise separation/imprisonment mechanism remains unexplained.
 
+> [!note]- December 29 — earlier Resurgence activity
+> [[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Session 27]] C08 ~00:28:00: “We were releasing demons. [...] The resurgence was kicking. We had slaughtered a lot of people.” She identifies Gideon as patron. Earlier involvement supported, exact chronology and relationship to [[Worlds/Astodan/People/Great Prophet Saladin|Great Prophet Saladin]], [[Worlds/Astodan/People/Sylas|Sylas]], or [[Worlds/Astodan/People/Warrick|Warrick]]’s ritual supplier unknown. See [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Warrick’s Ritual and the Sovereign Theory|Warrick’s Ritual and the Sovereign Theory]].
+>
+> Source: [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-29 - Lore and Theory Evidence Supplement|December 29 evidence supplement]].
+
 ## Additional Details
 
 

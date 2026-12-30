@@ -122,3 +122,8 @@ Possible next stages: follow Frail’s research, obtain prisoner-location intell
 5. The impending fight might concern the remaining infrastructure, Queen's liberation or the Fox personally. Keep these as branches rather than session predictions; do not assign map positions or automatic victory.
 
 Related: [[Planar Boundary Manipulation Theory]], [[Stellar Alignment and Planar Access Theory]], [[Warrick’s Ritual and the Sovereign Theory]], [[Beyond the Veil - Foreshadowing Working Notes]].
+
+> [!warning]- December 29 — floating islands and Nightwalkers (restricted)
+> Emily’s earlier split-party account describes a small floating island chapel at [[Worlds/Astodan/Places/City of Rust|City of Rust]], an ichor pool/Fox encounter and Nightwalker pursuit. Narci was surprised by Material Plane Nightwalkers in [[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Session 52]]. This strengthens the comparison to S44 moving platforms, S57 land upheaval and S63 green haze; not proof the landmasses are identical or the planes already merged. Emily could not recall the haze’s visual distinction; ask Wiley. See [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Fox and Black Ichor Theory|The Fox and Black Ichor Theory]], [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Planar Boundary Manipulation Theory|Planar Boundary Manipulation Theory]].
+>
+> Source: [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-29 - Lore and Theory Evidence Supplement|December 29 evidence supplement]].

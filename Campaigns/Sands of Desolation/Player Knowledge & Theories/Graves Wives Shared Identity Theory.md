@@ -62,3 +62,8 @@ The reported Omnomicon findings describe Sanica as coming from the Isles of Drea
 Unconfirmed player theory, not a party discovery. Preserve the separate profiles. See [[The Unforgetting]].
 
 See [[The Identity of Soren’s Mother]], [[Graves’s Son]], [[Trio Origin Theory]], and [[Lore and Knowledge Continuity Register]]. No NPC status, aliases, public family relations, portrait or mystery disposition changes.
+
+> [!warning]- December 29 — ichor comparison, distinct hypotheses (restricted)
+> [[Campaigns/Sands of Desolation/Session Journal/The Unforgetting|Session 86.5]] private flashback-like vision contains black ichor through mother’s mask. The strengthened Fox/ichor association ([[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Fox and Black Ichor Theory|The Fox and Black Ichor Theory]]) adds a potential curse/exposure/shared source comparator to the mechanical-body hypothesis. Neither identifies the mother, dates vision, proves contact with Fox or equates her Xander coin to Fox coins. Sanica and Evangeline remain distinct records; no new identity confirmation. See [[Campaigns/Sands of Desolation/Mysteries/The Identity of Soren’s Mother|The Identity of Soren’s Mother]], [[Worlds/Astodan/People/Graves Hellborne|Graves Hellborne]].
+>
+> Source: [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-29 - Lore and Theory Evidence Supplement|December 29 evidence supplement]].

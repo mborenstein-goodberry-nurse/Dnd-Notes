@@ -287,6 +287,11 @@ if (mysteries.length) {
 
 The notes associate the Resurgence with demonic summoning and recurrent conflict with Sun Home and the Templars of Fate; they do not establish that Saladin personally conducted every such activity. The notes also refer to Sylas Graymont in ambiguous terms, not a confirmed account of Saladin’s succession.
 
+> [!note]- December 29 — historical role and summit boundary
+> Original pp. 40, 46 name him leader of [[Worlds/Astodan/Places/Resurgence|Resurgence]]; p. 40 also says “Found by Sylas Graymont” without specifying relationship to [[Worlds/Astodan/People/Sylas|Sylas]]. [[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Session 27]] Wonder recalls earlier demon releases, but not a named Saladin link. [[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|Session 45]] delegates supported Isabelle; Saladin not individually identified. No in-world mention found in available transcript text sweep; lone literal Saladin hit is OOC film discussion. Role in ritual, allegiance, attendance and fate remain unknown.
+>
+> Source: [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-29 - Lore and Theory Evidence Supplement|December 29 evidence supplement]].
+
 ## Additional Details
 
 No in-session sighting, current office, location, attitude or survival checkpoint is established. Do not assume attendance at or death during the Helm summit.

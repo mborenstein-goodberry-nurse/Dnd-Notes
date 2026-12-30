@@ -690,6 +690,11 @@ if (results.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Krack a Lackin|Krack a Lackin]] (Session 89):** Damien reports that he, Arthur and Soren are imprisoned in the Pirate Kingdom and requests help. Diane relays their predicament to the party. Their exact prison site, the identity of their captors, and the kingdom’s present administrative condition are not established by the message. This is reported information, not a subsequent party visit.
 
+> [!warning]- December 29 — hidden catacombs encounter (restricted)
+> Emily corroborates Mason's earlier [[Campaigns/Sands of Desolation/Session Journal/A Voice in the Void|Session 80.5]] background recollection: drunken Soren and Thornwick accidentally entered hidden subterranean chambers in [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]]; birdlike/bipedal [[Worlds/Astodan/People/Quoth|Quoth]] led them to [[Worlds/Astodan/People/Zayn Elrash|Zayn Elrash]], catatonic on life support. He presented the attack on his master sympathetically; [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] rolled a natural 1 Insight and poured healing into Zayn. Monitors appeared more stable but he did not appear fully recovered. Exact date, amount, control transition and apparatus remain unknown; Quoth's bipedal form is historical recollection, not a current status determination. Reciprocity is Emily's interpretation of Zayn's later aid, not an established motive. Emily suspects Sylas nearby in S91.5 context, not a sighting or confirmed location.
+>
+> Source: [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-29 - Lore and Theory Evidence Supplement|December 29 evidence supplement]].
+
 ## Additional Details
 
 

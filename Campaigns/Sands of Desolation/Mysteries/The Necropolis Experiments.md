@@ -48,6 +48,11 @@ tags: []
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lich, Please|Lich, Please]] (Session 91):** A chained screaming flesh-and-metal creation is described by the watchers as a failed early test which established possibility. The party disables its door mechanism without unchaining it. The Genitorium wails with souls. Throne-room crystals store concentrated elemental magic in ancient necrotic/interplanar-chaos shells; possible applications do not establish their creator or role in every experiment.
 
+> [!warning]- December 29 — other experimental research comparator (restricted)
+> Emily’s [[Worlds/Astodan/Places/The Pit|The Pit]] recollection adds body-part jars, surveillance and restraint. Sylas’s compliance research may be independent; no shared people, material or mechanism established. See [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Scorpinox Magical Infrastructure Theory|Scorpinox Magical Infrastructure Theory]], [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Soul and Identity Manipulation Theory|Soul and Identity Manipulation Theory]].
+>
+> Source: [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-29 - Lore and Theory Evidence Supplement|December 29 evidence supplement]].
+
 ## Discoveries
 
 ### Sessions Referencing This Mystery

@@ -148,6 +148,11 @@ The company rested at the guild, where several members experienced striking drea
 >
 > **Preserved boundaries:** A later explanation of Falatir's bargain and Isabelle's fragmented soul from Session 12 is **not imported** here. B17's recovered memory is marked private. Thrax's naming of Pleasure is established in-character in Session 11; her motives are not. Amorpha's player was confirmed as **Alondra** during Batch 4 review; her Party metadata and the related NPC and mystery notes were addressed in the separate worldbuilding pass.
 
+> [!warning]- December 29 — Fox-related comparison (restricted)
+> Mason confirms the discussed coins were the Fox’s. S11 physical coin and dream are distinct observations; do not equate every token or identify the dream apparition solely from resemblance. See [[Campaigns/Sands of Desolation/Other/The Fox's Cursed Coins|The Fox's Cursed Coins]], [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Fox and Black Ichor Theory|The Fox and Black Ichor Theory]].
+>
+> Source: [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-29 - Lore and Theory Evidence Supplement|December 29 evidence supplement]].
+
 ## ✧ Questions & Mysteries
 
 - Where is Thornwick's son, and who was the dark figure threatening him in his dream?

@@ -111,6 +111,11 @@ At the end of the conversation, [[Arthur Morgan|Arthur]] loses his sight again b
 >
 > Emily speculates that Arthur may have a robotic form, that the separate personalities could reflect a mind rewriting code, and that the recall mechanism may have acted as a failsafe triggered by the spire explosion. These are player theories, not established explanations. The account does not resolve how Arthur's radiant octopus manifestation in [[All's Well That Ends Well]] relates to his condition here or to the private awakening in [[Quicky Licky Thornwicky]].
 
+> [!warning]- December 29 — earlier catacombs context (undated) (restricted)
+> Emily corroborates Mason's earlier [[Campaigns/Sands of Desolation/Session Journal/A Voice in the Void|Session 80.5]] background recollection: drunken Soren and Thornwick accidentally entered hidden subterranean chambers in [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]]; birdlike/bipedal [[Worlds/Astodan/People/Quoth|Quoth]] led them to [[Worlds/Astodan/People/Zayn Elrash|Zayn Elrash]], catatonic on life support. He presented the attack on his master sympathetically; [[Campaigns/Sands of Desolation/Other/Arthur Morgan|Arthur]] rolled a natural 1 Insight and poured healing into Zayn. Monitors appeared more stable but he did not appear fully recovered. Exact date, amount, control transition and apparatus remain unknown; Quoth's bipedal form is historical recollection, not a current status determination. Reciprocity is Emily's interpretation of Zayn's later aid, not an established motive.
+>
+> Source: [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-29 - Lore and Theory Evidence Supplement|December 29 evidence supplement]].
+
 ## ✧ Questions & Mysteries
 
 > [!note]- Private character questions

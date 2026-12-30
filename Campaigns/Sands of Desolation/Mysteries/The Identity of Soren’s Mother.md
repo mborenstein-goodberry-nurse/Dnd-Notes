@@ -36,6 +36,11 @@ tags: []
 > - **[[The Unforgetting]] (Session 86.5):** Soren recognizes a woman with dark hair, blue eyes, a rose tattoo, a glowing facial crack and tears turning to steam as his mother. In a later vision she wears a mask, with black ichor emerging near the tattoo, gives him a coin bearing Xander, and leaves.
 > - Emily’s separate private Omnomicon research reports two deceased wives of Graves: [[Sanica Priest]], reportedly a masked head priestess who died without children, and [[Evangeline Tempest]], reportedly mother of a son and daughter who died of an unknown disease. Emily theorizes the wives may have been one person; Mason withdrew his attribution of the slug-removing shaman to Sanica and suspects Evangeline instead, but this is uncertain. The candidate links belong in this restricted comparison, not speculative visible associated-person metadata. No wife is established as Soren’s mother, no link to the separate Rose-masked woman mystery is proven, and the mechanical-being hypothesis remains speculative.
 
+> [!warning]- December 29 — historical vision comparator (restricted)
+> [[Campaigns/Sands of Desolation/Session Journal/The Unforgetting|Session 86.5]] flashback-like vision in Hell shows ichor. Strong Fox association elsewhere ([[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Fox and Black Ichor Theory|The Fox and Black Ichor Theory]]) suggests potential shared phenomenon, not evidence of an actual bargain, curse, contact, biological identity or Xander coin ownership. Date and fidelity unknown; see [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Graves Wives Shared Identity Theory|Graves Wives Shared Identity Theory]].
+>
+> Source: [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-29 - Lore and Theory Evidence Supplement|December 29 evidence supplement]].
+
 ## Discoveries
 
 > [!warning]- Session 91.5 — contact through the coin (restricted)

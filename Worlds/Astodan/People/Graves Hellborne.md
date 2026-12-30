@@ -344,6 +344,11 @@ if (mysteries.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/Lore Galore|Lore Galore]] (Session 52):** Narci recognizes the Pirate King’s name as Graves Hellborne when asked about him and the two-headed dragon (A12 01:56–01:57). She offers no confirmed motive or whereabouts.
 
+> [!warning]- December 29 — family and separate influence (restricted)
+> Emily relays Zayn’s account of Graves as a loving father who gave up piracy for his children; she attributes his daughter’s paralysis to him but does not know the circumstances. Zayn regards Graves’s present behavior as abnormal even accounting for Hostility. Prior [[Campaigns/Sands of Desolation/Session Journal/The Weight of a Mantle|Session 91.5]] clarification distinguishes a separate spell and proposed clarity cube from the mantle effects; the cube has not been used. Emily theorizes that Sylas conditioned Graves using a similar trigger-word method to the trio. She says Graves discouraged her characters from talking to Zayn and suggested fetching Sylas; she suspects Sylas is nearby but has not seen him. Do not establish the culprit, an identical spell, presence/location, exact injury or mechanism. Oni form is observed, but exact supernatural type is a Wiley question.
+>
+> Source: [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-29 - Lore and Theory Evidence Supplement|December 29 evidence supplement]].
+
 ## Additional Details
 
 > [!warning]- Private audience — Session 15.5

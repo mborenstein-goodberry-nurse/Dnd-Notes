@@ -693,6 +693,11 @@ The original pre-session world overview explicitly mentions its **valuable trada
 
 *Attitude note (Session 45):* The delegation believes Isabelle and agrees to support her. The metadata reflects the recorded diplomatic reception, not the attitude of every inhabitant or the post-attack position of the kingdom.
 
+> [!note]- December 29 — historical political and ritual checkpoints
+> Original p. 40 “Found by Sylas Graymont,” recurring demon/devil summoning and [[Worlds/Astodan/People/Great Prophet Saladin|Great Prophet Saladin]] leadership; p. 46 corroborates leadership only. [[Campaigns/Sands of Desolation/Session Journal/Travel & Lore for Weary|Session 19]] Warrick names the site; [[Campaigns/Sands of Desolation/Session Journal/Leaving the Battlefield|Session 27]] Wonder recounts broader activity. [[Campaigns/Sands of Desolation/Session Journal/We find Thornwick's Son|Session 13]] earlier foes on approach is retrospective owner recollection. [[Campaigns/Sands of Desolation/Session Journal/The Meetings Keep Dragon On|Session 45]] delegates backed Isabelle at summit proposing Sylas’s removal; no individual identification of Saladin or ongoing Sylas authority. See [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Warrick’s Ritual and the Sovereign Theory|Warrick’s Ritual and the Sovereign Theory]].
+>
+> Source: [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-29 - Lore and Theory Evidence Supplement|December 29 evidence supplement]].
+
 ## Additional Details
 
 

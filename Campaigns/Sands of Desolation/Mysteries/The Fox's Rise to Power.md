@@ -64,6 +64,11 @@ tags: []
 
 - **[[Campaigns/Sands of Desolation/Session Journal/A Change of Feathers|A Change of Feathers]] (Session 77):** Frell marks Jonks; his fox-like features disappear and raven-like ones emerge. The next recap identifies Jonks as devoted to the Raven Queen. Mason tentatively recalls the Fox’s influence disappearing when the Raven Queen’s influence began. Neither the magical mechanism, any residual connection nor a universal method of removing Fox influence is established.
 
+> [!warning]- December 29 — Material Plane reach and chronology (restricted)
+> Mason reiterates S12 Fox identity and ownership of discussed coins. Emily recalls Fox encounter at ichor pool near [[Worlds/Astodan/Places/City of Rust|City of Rust]], followed by Nightwalker pursuit. Strengthens Material Plane activity comparison; S86.5 private vision only a visual comparator. Narci’s twenty-year Shadowfell estimate not first existence. See [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Fox and Black Ichor Theory|The Fox and Black Ichor Theory]].
+>
+> Source: [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-29 - Lore and Theory Evidence Supplement|December 29 evidence supplement]].
+
 ## Discoveries
 
 ### Sessions Referencing This Mystery

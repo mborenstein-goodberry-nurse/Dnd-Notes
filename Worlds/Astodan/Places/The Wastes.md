@@ -686,6 +686,11 @@ if (results.length) {
 
 - **[[All the Homies love Garth the Guild Guard]] (Session 58):** Sandstorm rises, blocks sunlight and leaves perpetual darkness. Land turns to dust and patches take on Shadowfell traits. Necrotic spires hold the two planes together.
 
+> [!warning]- December 29 — separate expedition comparator (restricted)
+> Emily recalls floating islands near [[Worlds/Astodan/Places/City of Rust|City of Rust]], small deserted chapel with black-ichor pool, Fox encounter, Nightwalker pursuit. Narci’s S52 surprise at Material Plane Nightwalkers supports anomaly comparison, not proven planar breach. See [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Fox and Black Ichor Theory|The Fox and Black Ichor Theory]], [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Planar Boundary Manipulation Theory|Planar Boundary Manipulation Theory]].
+>
+> Source: [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-29 - Lore and Theory Evidence Supplement|December 29 evidence supplement]].
+
 ## Additional Details
 
 

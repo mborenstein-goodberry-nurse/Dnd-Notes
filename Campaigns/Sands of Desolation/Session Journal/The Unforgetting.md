@@ -118,6 +118,11 @@ Soren awakens covered in blood but without pain. The devil withdraws the needle,
 >
 > The September theories included Arthur as the original blue soul/Xander, the mother as Sanica or a mechanical being, the two wives as one person, and Arthur occupying a robotic body. The December 14 correction establishes no blue soul, only red Soren and green Damien entering Xander’s body. Arthur’s origin is still unresolved; his imprisonment in a mechanical construct is privately confirmed, not his original nature. The mother and wives’ identities, the cause of the group’s dissolution, and Sylas’s role remain uncertain. See [[Trio Origin Theory]] and [[Reconstruction/Sands of Desolation/Grand Campaign Review/Private Encounter - The Trio in the Pirate Kingdom|restricted private encounter]].
 
+> [!warning]- December 29 — flashback compared with Fox-associated ichor (restricted)
+> This private Hell ordeal was a flashback-like vision, not Thornwick’s dream. Historical date, accuracy and cause of the mother’s affliction unverified. See [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Fox and Black Ichor Theory|The Fox and Black Ichor Theory]], [[Campaigns/Sands of Desolation/Mysteries/The Identity of Soren’s Mother|The Identity of Soren’s Mother]]; no confirmed direct contact with Fox or ownership of Xander coin.
+>
+> Source: [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-29 - Lore and Theory Evidence Supplement|December 29 evidence supplement]].
+
 ## ✧ Questions & Mysteries
 
 > [!note]- Private character questions

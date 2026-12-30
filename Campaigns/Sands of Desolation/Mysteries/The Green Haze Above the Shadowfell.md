@@ -36,6 +36,11 @@ tags: []
 > [!note]- December 27 theory comparison (player-level)
 > The S57 recorded account of the Wastes describes land upheaving into dark continents in the sky; S63’s unusual overhead green haze looks like distant land. A24 describes it as “land in the far distance that you’re slowly getting closer to”; it is said to be miles above and unreachable. Whether this comparison described actual movement is unknown. If the planes visibly overlap, the haze could be the Material Plane or displaced land, but there is no verified identification or evidence that it changed after destruction of the beacons. Compare [[Planar Boundary Manipulation Theory]] and [[Shadowfell Investigation and Planar Convergence Theory]].
 
+> [!warning]- December 29 — Wastes comparator (restricted)
+> Emily could not recall whether the haze looked like land masses or a landscape; ask Wiley. Separate floating-island and Nightwalker recollection near [[Worlds/Astodan/Places/City of Rust|City of Rust]] is comparative, not haze identification. See [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Shadowfell Investigation and Planar Convergence Theory|Shadowfell Investigation and Planar Convergence Theory]].
+>
+> Source: [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-29 - Lore and Theory Evidence Supplement|December 29 evidence supplement]].
+
 ## Discoveries
 
 ### Sessions Referencing This Mystery

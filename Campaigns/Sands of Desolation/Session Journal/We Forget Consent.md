@@ -130,6 +130,11 @@ The party encounters the legless goblin shop again. [[Worlds/Astodan/People/Zort
 
 [[Campaigns/Sands of Desolation/Other/Soren|Soren]] is familiar with Intrix and the arch demons; the original journal attributes patronage to the dream visitor, but the exact patron relationship remains unverified. The notes suggest that the arch demons will be encountered soon. Intrix describes Arthur/Damien/Soren as a “Weapon that doesn't know what it is...” and identifies the [[Worlds/Astodan/People/Graves Hellborne|Pirate King]] as a source of information about their purpose. Intrix offers to facilitate the meeting by bringing the Pirate King to [[Worlds/Astodan/Places/Helm|Helm]]. Thornwick's madness is expected to last two more days, but Arthur cures it.
 
+> [!warning]- December 29 — Emily’s recollection of rescue (restricted)
+> Emily remembers [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]]/the trio and [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] infiltrating [[Worlds/Astodan/Places/The Pit|The Pit]] invisibly; dome-like eyes embedded in the ceiling detached toward disturbances; corridors and rooms contained body parts in jars. [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] was restrained on a slab with axe separately secured; [[Worlds/Astodan/People/Sylas|Sylas]] appeared in Oni form and threatened to use him in his next project. She recalls freeing a hand and the axe, enabling resistance, but is unclear on the capture, sequence and escape. Preserve [[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|Session 43]]'s established two Wish transports and unknown laboratory geography. Emily characterizes his experiments as humanoid compliance/conditioning; distinguish that from physical augmentation, soul manipulation and Chosen influence. Her belief Sylas did not identify the rescuers is recollection, not established certainty.
+>
+> Source: [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-29 - Lore and Theory Evidence Supplement|December 29 evidence supplement]].
+
 ## ✧ Questions & Mysteries
 
 - What did Guile communicate to Kona, and what caused Kona's later sense of mental clarity?

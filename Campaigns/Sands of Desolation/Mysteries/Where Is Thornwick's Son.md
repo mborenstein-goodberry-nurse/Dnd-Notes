@@ -77,6 +77,11 @@ tags: []
 
 - **[[Campaigns/Sands of Desolation/Session Journal/A Change of Feathers|A Change of Feathers]]–[[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]] (Sessions 77–78):** Frell and Slick promise information about a secret entrance to the City of Brass once the northern spire is destroyed. That condition is met. The promised route has not been disclosed, and the son’s location and condition remain unknown; no independent sighting or reunion occurs. The S13 scrying remains the last direct sighting of Johnwick.
 
+> [!warning]- December 29 — pool lead (restricted)
+> Emily recalls object at pool center associated by Thornwick with his son, uncertain mask/sword; Strength depletion, spontaneous Wish restoring clothing/equipment, Fox accusation and apparent son’s face melting. Lead destination unknown; no confirmed sighting of real child. Ask Dalton/Wiley. See [[Worlds/Astodan/Places/City of Rust|City of Rust]], [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Fox and Black Ichor Theory|The Fox and Black Ichor Theory]].
+>
+> Source: [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-29 - Lore and Theory Evidence Supplement|December 29 evidence supplement]].
+
 ## Discoveries
 
 ### Sessions Referencing This Mystery

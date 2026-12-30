@@ -677,6 +677,11 @@ if (results.length) {
 
 - **[[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] (Session 43):** Thornwick is interrogated and rescued from the Pit. The laboratory designation is DM-confirmed in Batch 13.
 
+> [!warning]- December 29 — recollected laboratory details (restricted)
+> Emily remembers [[Campaigns/Sands of Desolation/Other/Damien Castellanos|Damien]]/the trio and [[Campaigns/Sands of Desolation/The Party/Ozzy|Ozzy]] infiltrating [[Worlds/Astodan/Places/The Pit|The Pit]] invisibly; dome-like eyes embedded in the ceiling detached toward disturbances; corridors and rooms contained body parts in jars. [[Campaigns/Sands of Desolation/The Party/Thornwick|Thornwick]] was restrained on a slab with axe separately secured; [[Worlds/Astodan/People/Sylas|Sylas]] appeared in Oni form and threatened to use him in his next project. She recalls freeing a hand and the axe, enabling resistance, but is unclear on the capture, sequence and escape. Preserve [[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|Session 43]]'s established two Wish transports and unknown laboratory geography. Emily characterizes his experiments as humanoid compliance/conditioning; distinguish that from physical augmentation, soul manipulation and Chosen influence. Her belief Sylas did not identify the rescuers is recollection, not established certainty.
+>
+> Source: [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-29 - Lore and Theory Evidence Supplement|December 29 evidence supplement]].
+
 ## Additional Details
 
 

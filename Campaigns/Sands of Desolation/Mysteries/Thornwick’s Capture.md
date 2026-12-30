@@ -41,6 +41,11 @@ tags: []
 
 - **Resolution (Session 43):** [[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|We Forget Consent]] documents Ozzy and Damien infiltrating the prison and freeing Thornwick. Ozzy cast two Wish spells: one transported Thornwick, Damien and Thornwick’s possessions to the party; the next transported Ozzy. Sylas was encountered in the prison, but his precise responsibility for the capture is not established. Player confirms this supersedes the provisional Session 41 placement; the prison is identified by Wiley as [[Worlds/Astodan/Places/The Pit|The Pit]], a laboratory of unknown geographic location.
 
+> [!warning]- December 29 — laboratory detail (restricted)
+> Emily corroborates rescue and recalls slab restraint, body-part jars, mobile security eyes and experimental threat. [[Campaigns/Sands of Desolation/Session Journal/We Forget Consent|Session 43]] two Wish transports remain controlling; unknown location. Resolved capture remains resolved. See [[Worlds/Astodan/Places/The Pit|The Pit]].
+>
+> Source: [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-29 - Lore and Theory Evidence Supplement|December 29 evidence supplement]].
+
 ## Discoveries
 
 ### Sessions Referencing This Mystery

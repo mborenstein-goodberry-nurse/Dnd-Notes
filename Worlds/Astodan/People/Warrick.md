@@ -325,6 +325,11 @@ These events precede Sands of Desolation and are known from the player's retrosp
 
 - **[[Collin Fucks Me In-Game]] (Session 62):** Weary tells their parents that Warrick has changed with Narci’s guidance and asks them to trust him. The parents say fear of Warrick drove them into hiding; this is their account, not proof of his intentions. Warrick is not present.
 
+> [!warning]- December 29 — competing ritual source hypothesis (restricted)
+> [[Worlds/Astodan/People/Wonder|Wonder]]’s S27 account suggests wider Resurgence activity. Original p. 40 associates [[Worlds/Astodan/People/Sylas|Sylas]] with [[Worlds/Astodan/Places/Resurgence|Resurgence]], a potential ritual intermediary but not established patron/conspirator. [[Worlds/Astodan/People/The Sovereign|The Sovereign]] remains historical patron and strongest named deception lead; [[Worlds/Astodan/People/Great Prophet Saladin|Great Prophet Saladin]]’s involvement unknown. See [[Campaigns/Sands of Desolation/Player Knowledge & Theories/Warrick’s Ritual and the Sovereign Theory|Warrick’s Ritual and the Sovereign Theory]].
+>
+> Source: [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-29 - Lore and Theory Evidence Supplement|December 29 evidence supplement]].
+
 ## Additional Details
 
 

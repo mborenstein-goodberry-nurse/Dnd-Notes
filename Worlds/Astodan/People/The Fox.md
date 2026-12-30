@@ -327,6 +327,11 @@ if (mysteries.length) {
 - **[[Campaigns/Sands of Desolation/Session Journal/A Change of Feathers|A Change of Feathers]] (Session 77) — aftermath, not a Fox sighting: Jonks receives a raven-like transformation and an inscription denouncing the Fox; the following recap describes devotion to the Raven Queen. Whether all Fox influence was removed is unconfirmed.
 - **[[Campaigns/Sands of Desolation/Session Journal/Quicky Licky Thornwicky|Quicky Licky Thornwicky]] (Session 78) — aftermath: The northern spire is the second destroyed, fulfilling the minimum assigned objective; the third remains standing. No new direct appearance by the Fox, and no proof that every curse was removed.
 
+> [!warning]- December 29 — ichor association and chronology (restricted)
+> Mason reiterates coin ownership and identity at S12 breach, already OOC confirmed by Wiley. Emily recalls the separate Wastes pool encounter near [[Worlds/Astodan/Places/City of Rust|City of Rust]], followed by Nightwalker pursuit. Compare S11 coin/dream, S52 coins, S72 pool, S75 ichor-like creature and private S86.5 mother vision; no same-substance or family link proven. Narci’s ~20-year estimate concerns Shadowfell arrival. See [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Fox and Black Ichor Theory|The Fox and Black Ichor Theory]], [[Campaigns/Sands of Desolation/Mysteries/The Identity of Soren’s Mother|The Identity of Soren’s Mother]], [[Campaigns/Sands of Desolation/Mysteries/Where Is Thornwick's Son|Where Is Thornwick's Son]].
+>
+> Source: [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-29 - Lore and Theory Evidence Supplement|December 29 evidence supplement]].
+
 ## Additional Details
 
 > [!warning]- Private character chronology

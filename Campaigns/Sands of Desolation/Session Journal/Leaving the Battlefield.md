@@ -127,6 +127,11 @@ By morning the DM confirmed the group had received a long rest, its acute exhaus
 
 The group set out with **Nocturne** guiding a route over the mountains rather than risking unreliable tunnels or the main entrance. They crossed ridges and descended toward greener land after a long, difficult trek. At last they emerged into **[[Worlds/Astodan/Places/Foo Fighters|Foo Fighters]] territory**, beyond the immediate reach of the Caldera. They had escaped the battlefield, but carried the divided engine and the unresolved effects of a bitter night with them. After leaving the Caldera, [[Worlds/Astodan/People/Wonder|Wonder]] reunited with [[Worlds/Astodan/People/Warrick|Warrick]].
 
+> [!note]- December 29 — recorded Wonder dialogue
+> C08 ~00:28:00: [[Worlds/Astodan/People/Wonder|Wonder]] says “We were releasing demons. [...] The resurgence was kicking. We had slaughtered a lot of people.” She names Gideon as her patron in the exchange. Insight supports sincerity, not objective completeness. Earlier demonic activity in [[Worlds/Astodan/Places/Resurgence|Resurgence]] supported, not service to [[Worlds/Astodan/People/Sylas|Sylas]] or [[Worlds/Astodan/People/Great Prophet Saladin|Great Prophet Saladin]].
+>
+> Source: [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-29 - Lore and Theory Evidence Supplement|December 29 evidence supplement]].
+
 ## ✧ Questions & Mysteries
 
 - Was the [[Worlds/Astodan/People/The Sovereign|Sovereign]] permanently destroyed? What happened to the hearts or pods the party believed were left when its corpse was expelled?

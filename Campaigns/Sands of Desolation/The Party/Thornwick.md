@@ -423,6 +423,11 @@ The separate, undated Wastes expedition with Damien after S28 and before S37 exp
 - S50 three Wishes: reported change of Johnwick's heart, safe transport outside Renline, weapon promised and received S53. Efreeti unable to restore Arthur. S64 Thornwick explains he wants his son to be well, even if he cannot forgive or reunite; unknown pact price/aura. S72 Fox severs wing connections; Damien assists in relearning walking. Patron offers aid after 2–3 days or possible stronger boon after one week without flight or relying on genie repair. S75 one wing restored at spire's destruction, S78 flies with impairment; no established fulfillment, breach or boon.
 - S75 Fox claims Johnwick wants to see his father and lacks mouth and legs, unverified; Thornwick vows to erase the Fox. S78 risks his life to activate paired bombs, asks others to save his son if he dies. Northern spire satisfies condition for secret entrance; route not yet disclosed. [[Reunite Thornwick with His Son]] remains active.
 
+> [!warning]- December 29 — Wastes pool and confinement (restricted)
+> Emily recalls Strength depletion and spontaneous Wish restoring clothing/equipment during floating-island chapel pool entry, Fox encounter, apparent son and Nightwalker pursuit. Exact object, death state, numbers and mechanisms uncertain. Preserve prior clothing effect, no new death or quest resolution. S43 rescue recollection adds slab restraint and threat. See [[Campaigns/Sands of Desolation/Mysteries/Where Is Thornwick's Son|Where Is Thornwick's Son]], [[Campaigns/Sands of Desolation/Player Knowledge & Theories/The Fox and Black Ichor Theory|The Fox and Black Ichor Theory]], [[Worlds/Astodan/Places/The Pit|The Pit]].
+>
+> Source: [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-29 - Lore and Theory Evidence Supplement|December 29 evidence supplement]].
+
 ## Additional Details
 
 

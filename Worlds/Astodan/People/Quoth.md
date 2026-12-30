@@ -289,6 +289,11 @@ if (mysteries.length) {
 
 Earlier undated encounter: Arthur and Thornwick found Quoth tending the badly injured Zayn on life support in the Pirate King’s castle basement. Arthur used Lay on Hands to help Zayn. Exact session remains unverified.
 
+> [!warning]- December 29 — earlier form and encounter (restricted)
+> Emily corroborates a bipedal/birdlike Quoth in hidden catacombs of [[Worlds/Astodan/Places/New Phyrexia|New Phyrexia]], leading Soren/Thornwick to Zayn; after natural 1 Insight Arthur expended healing, apparent stabilization. Date, form mechanics and current form uncertain. See [[Campaigns/Sands of Desolation/Session Journal/A Voice in the Void|Session 80.5]], [[Worlds/Astodan/People/Zayn Elrash|Zayn Elrash]].
+>
+> Source: [[Reconstruction/Sands of Desolation/Production Supplemental Updates/2026-12-29 - Lore and Theory Evidence Supplement|December 29 evidence supplement]].
+
 ## Additional Details
 
 ### Mechanical continuity (OOC)
